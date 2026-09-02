@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hi-history 仓库治理与协作规范</title>
+  <style>
+    :root { --paper:#f4f5f1; --card:#fff; --ink:#1f2925; --muted:#5f6964; --line:#d4d9d5; --green:#216149; --green-soft:#e3f0e9; --amber:#7b5a20; --amber-soft:#f8efd9; --red:#8a433e; --red-soft:#f8e5e2; --width:920px; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.72 ui-serif,"Songti SC","Noto Serif CJK SC",serif; }
+    a { color:var(--green); text-underline-offset:.16em; }
+    :focus-visible { outline:3px solid #bd7828; outline-offset:3px; }
+    .shell { width:min(calc(100% - 2rem),var(--width)); margin-inline:auto; }
+    header { padding:clamp(3rem,10vw,6rem) 0 2.5rem; }
+    .eyebrow { margin:0 0 .8rem; color:var(--green); font:700 .78rem/1.2 ui-sans-serif,system-ui,sans-serif; letter-spacing:.11em; text-transform:uppercase; }
+    h1,h2,h3 { line-height:1.25; }
+    h1 { max-width:13em; margin:0; font-size:clamp(2.15rem,7vw,4rem); }
+    h2 { margin:0 0 1rem; font-size:clamp(1.5rem,4vw,2.25rem); }
+    h3 { margin:0 0 .45rem; font-size:1.08rem; }
+    .lede,.intro { color:var(--muted); }
+    .lede { max-width:48rem; font-size:1.08rem; }
+    nav { position:sticky; top:0; z-index:2; border-block:1px solid var(--line); background:rgba(244,245,241,.94); backdrop-filter:blur(8px); }
+    nav ul { display:flex; gap:1rem; margin:0; padding:.8rem 0; overflow-x:auto; list-style:none; white-space:nowrap; }
+    nav a { color:var(--ink); font:700 .82rem/1 ui-sans-serif,system-ui,sans-serif; text-decoration:none; }
+    section { padding:clamp(2.5rem,7vw,4.8rem) 0; border-bottom:1px solid var(--line); scroll-margin-top:3.5rem; }
+    .grid { display:grid; gap:1rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .card,.callout { padding:1.05rem 1.15rem; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+    .callout { border-left:4px solid var(--green); background:var(--green-soft); }
+    .callout.warn { border-left-color:var(--amber); background:var(--amber-soft); }
+    .callout.danger { border-left-color:var(--red); background:var(--red-soft); }
+    .flow { display:grid; grid-template-columns:repeat(5,minmax(125px,1fr)); gap:.7rem; margin:1.2rem 0; overflow-x:auto; }
+    .step { min-width:125px; padding:.8rem; border:1px solid var(--line); border-radius:10px; background:var(--card); text-align:center; font:700 .88rem/1.4 ui-sans-serif,system-ui,sans-serif; }
+    .step small { display:block; margin-top:.3rem; color:var(--muted); font-weight:500; }
+    .step:not(:last-child)::after { content:"→"; float:right; margin-right:-1.15rem; color:var(--green); font-size:1.25rem; }
+    .table { overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:620px; }
+    th,td { padding:.78rem .85rem; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { background:#edf2ee; font:700 .8rem/1.35 ui-sans-serif,system-ui,sans-serif; }
+    tr:last-child td { border-bottom:0; }
+    code { padding:.08em .3em; border-radius:4px; background:#edf0ec; font: .9em ui-monospace,SFMono-Regular,Menlo,monospace; overflow-wrap:anywhere; word-break:break-word; }
+    footer { padding:2.5rem 0 4rem; color:var(--muted); font-size:.9rem; }
+    @media (max-width:680px) { .grid { grid-template-columns:1fr; } .step:not(:last-child)::after { display:none; } }
+    @media print { body { background:#fff; } nav { display:none; } section { padding:1.5rem 0; } .card,.callout,.table { break-inside:avoid; box-shadow:none; } a { color:inherit; } }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <p class="eyebrow">Repository governance · v0</p>
+    <h1>仓库治理与协作规范</h1>
+    <p class="lede">为当前以架构和产品化文档为主的 hi-history 建立最小协作边界。它约束如何协作，不把设计文字误作实现或发布事实。</p>
+  </header>
+  <nav aria-label="页内目录"><div class="shell"><ul><li><a href="#flow">分支流向</a></li><li><a href="#actions">授权与证据</a></li><li><a href="#worktree">并行写入</a></li><li><a href="#authority">文档状态</a></li><li><a href="#task">任务与 ADR</a></li><li><a href="#limits">当前边界</a></li></ul></div></nav>
+  <main>
+    <section id="flow"><div class="shell">
+      <h2>01. 分支流向</h2>
+      <p class="intro">一个任务从一个任务分支开始，按固定方向逐级提升。长期分支不承接直接开发；每次跨级均以目标分支 PR、审查和当时的验收为准。</p>
+      <div class="flow" aria-label="分支流向"><div class="step">task<small>一任务一分支</small></div><div class="step">development<small>日常集成</small></div><div class="step">staging<small>候选验证</small></div><div class="step">production<small>生产候选</small></div><div class="step">master<small>正式主线</small></div></div>
+      <div class="callout danger"><strong>长期分支保护。</strong><code>development</code>、<code>staging</code>、<code>production</code>、<code>master</code> 均是应受保护的长期分支，禁止日常直接开发、直接提交和强推。托管平台保护状态当前为 <code>待配置/待验证</code>；只有取得平台配置证据后才能称为“已保护”。</div>
+      <p>任务分支格式为 <code>&lt;type&gt;/YYMMDD_slug</code>，例如 <code>docs/260826_repo-governance</code>。同一目标的后续提交继续使用这一分支，不为每个提交再开分支。</p>
+      <div class="callout warn"><strong>初始化例外。</strong>当前旧式工作区固定为 <code>development@14006a1a88d475f937e844bbc0811a968baa7f7c</code>。只允许按 <a href="../CONTRIBUTING.md">CONTRIBUTING 清单</a>，在分别取得暂存、提交、推送授权后直接建立一次基线；记录本地/远端 SHA 与同步结果后例外终止。之后新任务只能从最新干净的 <code>development@SHA</code> 建分支。</div>
+    </div></section>
+    <section id="actions"><div class="shell">
+      <h2>02. 授权和证据不是同一件事</h2>
+      <div class="table"><table><thead><tr><th>动作</th><th>单独授权</th><th>最小证据</th><th>不代表</th></tr></thead><tbody>
+        <tr><td>编辑</td><td>明确文件与目标</td><td>变更范围、差异检查</td><td>已暂存或可交付</td></tr>
+        <tr><td>暂存</td><td>明确暂存路径</td><td><code>git diff --cached --name-only</code></td><td>已提交</td></tr>
+        <tr><td>提交</td><td>明确提交意图和消息</td><td>精确暂存、<code>git diff --cached --check</code>、提交 SHA</td><td>已推送或已审查</td></tr>
+        <tr><td>推送</td><td>明确推送目标</td><td>远端分支与同步结果</td><td>已创建 PR 或已发布</td></tr>
+        <tr><td>创建 PR</td><td>明确源/目标分支</td><td>PR 链接、目标与审查范围</td><td>已合并或已发布</td></tr>
+        <tr><td>合并</td><td>明确合并目标与方式</td><td>审查记录、合并 SHA 与目标分支状态</td><td>已发布</td></tr>
+        <tr><td>发布</td><td>明确环境与发布对象</td><td>发布记录与相应运行验证</td><td>设计或 Git 状态已自动生效</td></tr>
+      </tbody></table></div>
+      <p>提交消息采用中文 Conventional Commit：<code>docs: 补充仓库治理协作规范</code>。只精确暂存本任务路径：<code>git add -- &lt;path...&gt;</code>；禁止用 <code>git add .</code> 和 <code>git add -A</code> 把他人或无关改动带入交付。</p>
+    </div></section>
+    <section id="worktree"><div class="shell">
+      <h2>03. 默认单写者，必要时隔离并行</h2>
+      <div class="grid"><article class="card"><h3>默认</h3><p>一份检出同一时刻只安排一名写作者。其他参与者可读、审查或提供证据，但不得同时改写同一共享工作区。</p></article><article class="card"><h3>真正并行</h3><p>先登记绝对路径、唯一分支、基线 SHA、负责人、精确读写集合与开始状态，并核对 <code>git worktree list --porcelain</code>；再创建注册 worktree。同一分支不得多处写入。</p></article><article class="card"><h3>合并后</h3><p>负责人记录完成/交接/废弃状态、合并 SHA、未交接改动与结束复核；确认无保留任务后清理并留下证据。</p></article><article class="card"><h3>遇到冲突</h3><p>发现脏文件、基线不明、读写范围重叠或他人正在写入时停止，不自动 stash、reset、清理、换分支或改写历史。</p></article></div>
+    </div></section>
+    <section id="authority"><div class="shell">
+      <h2>04. 文档有层级，状态有证据</h2>
+      <div class="table"><table><thead><tr><th>层级</th><th>负责什么</th><th>不能替代什么</th></tr></thead><tbody>
+        <tr><td>根目录 <code>README.md</code></td><td>项目入口、阶段、总边界与导航</td><td>专题契约或实现证据</td></tr>
+        <tr><td><code>docs/README.md</code> 与专题文档</td><td>术语、具体约束、设计选择和开放问题</td><td>已存在的源码、测试或运行结果</td></tr>
+        <tr><td><code>docs/决策记录/</code></td><td>未被替代的 ADR 约束现行设计意图；被替代记录保留历史</td><td>实现、测试或发布事实</td></tr>
+        <tr><td>源码、测试、运行/发布记录</td><td>实施、验证与发布事实</td><td>未被记录的设计意图</td></tr>
+      </tbody></table></div>
+      <div class="table"><table><thead><tr><th>状态</th><th>含义</th><th>至少需要</th></tr></thead><tbody>
+        <tr><td><code>proposal</code></td><td>提议，尚待选择</td><td>问题、边界和待决项</td></tr>
+        <tr><td><code>selected</code></td><td>已选定的方向</td><td>取舍理由和决定记录</td></tr>
+        <tr><td><code>implemented</code></td><td>已落到源码或配置</td><td>可定位的实现引用</td></tr>
+        <tr><td><code>verified</code></td><td>已按明确条件验证</td><td>测试、人工验收或运行证据</td></tr>
+        <tr><td><code>released</code></td><td>已完成受控发布</td><td>发布对象、时间和发布证据</td></tr><tr><td><code>superseded</code></td><td>决定已被新 ADR 替代</td><td><code>superseded_by</code> 指向</td></tr>
+      </tbody></table></div>
+      <div class="callout"><strong>不可跳步表述。</strong>设计文档中的候选或已选技术只能是 <code>proposal</code> 或 <code>selected</code>，除非有对应源码、测试或发布证据。设计不等于实现；实现不等于验证；验证不等于发布。</div>
+    </div></section>
+    <section id="task"><div class="shell">
+      <h2>05. 任务契约与 ADR</h2>
+      <p>每项任务使用 <a href="协作任务模板.md">协作任务模板</a>，至少写明输入、基线、读写范围、非目标、验收条件、授权边界、交接人与未验证项。任务记录与 PR 必须互链，并记录源/目标 SHA、评审证据、合并 SHA、下一负责人和 worktree 结束状态。</p>
+      <p>每次 <code>task → development → staging → production → master</code> 都是独立提升，分别保留 PR、目标环境验收和未验证边界；前一级通过不能替代后一级验证。</p>
+      <p>当决定影响系统边界、权威数据、持久化兼容、外部模型或权限、交付形态，或撤回成本高时，应创建 ADR。ADR 的编号、模板和状态说明在 <a href="决策记录/README.md">决策记录目录</a>；它记录为何选择，不代替实现或测试。</p>
+    </div></section>
+    <section id="limits"><div class="shell">
+      <h2>06. 当前不建设的门禁</h2>
+      <p>本仓库尚无可执行源码与 CI 基础。此次治理不新增脚本、Git Hook、CI、依赖、<code>VERSION</code> 或 <code>CHANGELOG</code>，也不假定已有部署流程。待源码、测试和发布对象实际出现后，再以独立任务和 ADR 建设可运行、可验证的门禁。</p>
+    </div></section>
+  </main>
+  <footer class="shell">配套入口：<a href="README.md">文档索引</a>、<a href="协作任务模板.md">协作任务模板</a>、<a href="决策记录/README.md">ADR 说明</a>。</footer>
+</body>
+</html>

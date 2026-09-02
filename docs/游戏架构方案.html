@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>历史世界交互游戏：整体层级架构认知</title>
+  <style>
+    :root {
+      --paper: #f4efe5;
+      --surface: #fffdf8;
+      --ink: #24211d;
+      --muted: #686157;
+      --line: #d9cebd;
+      --red: #843735;
+      --red-soft: #f0dfd8;
+      --blue: #315e6c;
+      --blue-soft: #dfebee;
+      --green: #476448;
+      --green-soft: #e3ebdf;
+      --amber: #815f27;
+      --amber-soft: #f3e7ca;
+      --violet: #65527b;
+      --violet-soft: #e9e1ef;
+      --shadow: 0 12px 32px rgba(48, 39, 28, .08);
+      --radius: 14px;
+      --content: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(132, 55, 53, .09), transparent 31rem),
+        var(--paper);
+      font-family: ui-serif, "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+      line-height: 1.72;
+    }
+    a { color: var(--red); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #c66f3d; outline-offset: 3px; border-radius: 3px; }
+    h1, h2, h3, h4 { line-height: 1.25; letter-spacing: .02em; }
+    h1 { max-width: 14em; margin: 0; font-size: clamp(2.35rem, 6vw, 4.7rem); }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.7rem, 3.2vw, 2.55rem); }
+    h3 { margin: 0 0 .6rem; font-size: 1.18rem; }
+    h4 { margin: 0 0 .35rem; font-size: 1rem; }
+    p { margin: .55rem 0; }
+    ul, ol { padding-left: 1.3rem; }
+    li + li { margin-top: .25rem; }
+    code, .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .91em;
+    }
+    code { padding: .08em .34em; border-radius: 4px; background: rgba(68, 58, 44, .09); }
+    .skip-link {
+      position: fixed;
+      left: 1rem;
+      top: -5rem;
+      z-index: 30;
+      padding: .7rem 1rem;
+      color: var(--surface);
+      background: var(--ink);
+    }
+    .skip-link:focus { top: 1rem; }
+    .shell { width: min(calc(100% - 2rem), var(--content)); margin-inline: auto; }
+    .hero { padding: clamp(3.5rem, 9vw, 8rem) 0 3rem; }
+    .eyebrow {
+      margin-bottom: 1rem;
+      color: var(--red);
+      font: 750 .76rem/1.2 ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .lede { max-width: 820px; margin-top: 1.5rem; color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.28rem); }
+    .chips { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
+    .chip {
+      display: inline-flex;
+      padding: .35rem .72rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 253, 248, .58);
+      font: 650 .78rem/1.2 ui-sans-serif, system-ui, sans-serif;
+    }
+    .toc {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-block: 1px solid var(--line);
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
+      backdrop-filter: blur(12px);
+    }
+    .toc ul { display: flex; gap: 1.2rem; margin: 0; padding: .82rem 0; overflow-x: auto; list-style: none; }
+    .toc li { margin: 0; white-space: nowrap; }
+    .toc a { color: var(--ink); font: 680 .82rem/1 ui-sans-serif, system-ui, sans-serif; text-decoration: none; }
+    main section { padding: clamp(3rem, 7vw, 6rem) 0; scroll-margin-top: 3.6rem; }
+    main section + section { border-top: 1px solid var(--line); }
+    .section-intro { max-width: 840px; margin-bottom: 1.7rem; color: var(--muted); font-size: 1.04rem; }
+    .grid { display: grid; gap: 1rem; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card {
+      padding: 1.2rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: color-mix(in srgb, var(--surface) 89%, transparent);
+      box-shadow: var(--shadow);
+    }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .kicker { color: var(--red); font: 750 .72rem/1.2 ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .callout { padding: 1rem 1.2rem; border-left: 4px solid var(--red); background: var(--red-soft); }
+    .callout strong { color: var(--red); }
+    .callout.warn { border-left-color: var(--amber); background: var(--amber-soft); }
+    .callout.warn strong { color: var(--amber); }
+
+    .architecture-tree { display: grid; gap: 1rem; }
+    .system-group { padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .system-head { display: grid; grid-template-columns: 170px 1fr; gap: 1rem; align-items: start; margin-bottom: .8rem; }
+    .system-name { padding: .7rem; border-radius: 10px; color: #fff; background: var(--red); font: 750 .9rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+    .system-group:nth-child(2) .system-name { background: var(--green); }
+    .system-group:nth-child(3) .system-name { background: var(--violet); }
+    .level-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+    .level-node { min-height: 130px; padding: .9rem; border: 1px solid var(--line); border-top: 4px solid var(--red); border-radius: 10px; background: color-mix(in srgb, var(--surface) 94%, var(--red-soft)); }
+    .system-group:nth-child(2) .level-node { border-top-color: var(--green); }
+    .system-group:nth-child(3) .level-node { border-top-color: var(--violet); }
+    .level-id { display: block; margin-bottom: .25rem; color: var(--muted); font: 700 .72rem/1.2 ui-sans-serif, system-ui, sans-serif; }
+    .level-node p { color: var(--muted); font-size: .9rem; }
+
+    .layer { margin: 1rem 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .layer-head { display: grid; grid-template-columns: 86px 1fr; gap: 1rem; padding: 1rem 1.2rem; border-bottom: 1px solid var(--line); background: rgba(132, 55, 53, .055); }
+    .layer:nth-of-type(3n+2) .layer-head { background: rgba(71, 100, 72, .06); }
+    .layer:nth-of-type(3n) .layer-head { background: rgba(101, 82, 123, .06); }
+    .layer-number { color: var(--red); font: 800 1.35rem/1 ui-sans-serif, system-ui, sans-serif; }
+    .layer-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .layer-cell { padding: 1rem 1.2rem; border-right: 1px solid var(--line); }
+    .layer-cell:nth-child(3n) { border-right: 0; }
+    .layer-cell:nth-child(n+4) { border-top: 1px solid var(--line); }
+    .layer-cell h4 { color: var(--muted); font: 750 .76rem/1.3 ui-sans-serif, system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+    .layer-cell p { font-size: .92rem; }
+    .danger { color: var(--red); }
+
+    .authority-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+    .authority { padding: 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .authority b { display: block; margin-bottom: .35rem; color: var(--blue); }
+    .authority small { color: var(--muted); }
+
+    .flow { display: grid; grid-template-columns: repeat(6, minmax(130px, 1fr)); gap: .6rem; align-items: stretch; overflow-x: auto; padding: .5rem 0; }
+    .flow-step { position: relative; min-width: 130px; padding: .9rem .7rem; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); text-align: center; font: 680 .82rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+    .flow-step:not(:last-child)::after { content: "→"; position: absolute; right: -.56rem; top: 50%; z-index: 2; transform: translateY(-50%); color: var(--red); font-size: 1.2rem; }
+    .flow-step em { display: block; margin-top: .25rem; color: var(--muted); font: normal .72rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+    .sequence { counter-reset: seq; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem 1rem; padding: 0; list-style: none; }
+    .sequence li { position: relative; min-height: 64px; margin: 0; padding: .8rem .8rem .8rem 3.2rem; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+    .sequence li::before { counter-increment: seq; content: counter(seq); position: absolute; left: .8rem; top: .75rem; display: grid; width: 1.7rem; height: 1.7rem; place-items: center; border-radius: 50%; color: #fff; background: var(--red); font: 750 .75rem/1 ui-sans-serif, system-ui, sans-serif; }
+    .sequence small { display: block; color: var(--muted); }
+
+    .table-wrap { margin: 1rem 0 2rem; overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    table { width: 100%; border-collapse: collapse; font-size: .91rem; }
+    caption { padding: 1rem; color: var(--muted); text-align: left; font-style: italic; }
+    th, td { padding: .78rem .9rem; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    th { background: rgba(92, 72, 49, .07); font: 760 .78rem/1.35 ui-sans-serif, system-ui, sans-serif; letter-spacing: .02em; }
+    tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: rgba(132, 55, 53, .035); }
+    .tag { display: inline-block; padding: .12rem .46rem; border-radius: 999px; background: var(--blue-soft); color: var(--blue); font: 720 .7rem/1.45 ui-sans-serif, system-ui, sans-serif; white-space: nowrap; }
+    .tag.good { background: var(--green-soft); color: var(--green); }
+    .tag.partial { background: var(--amber-soft); color: var(--amber); }
+    .tag.no { background: var(--red-soft); color: var(--red); }
+    .contract { padding: 1rem; border: 1px solid var(--line); border-radius: 10px; background: #282721; color: #f3eee4; overflow-x: auto; }
+    .contract code { padding: 0; background: none; color: inherit; white-space: pre; }
+    footer { padding: 2.5rem 0 4rem; color: var(--muted); font-size: .86rem; }
+
+    @media (max-width: 900px) {
+      .grid.three, .authority-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .level-row, .layer-body { grid-template-columns: 1fr; }
+      .layer-cell { border-right: 0; border-top: 1px solid var(--line); }
+      .layer-cell:first-child { border-top: 0; }
+      .system-head { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .grid.two, .grid.three, .authority-grid, .sequence { grid-template-columns: 1fr; }
+      .toc { position: static; }
+      .layer-head { grid-template-columns: 62px 1fr; }
+      table { min-width: 760px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1c1a17;
+        --surface: #25221e;
+        --ink: #eee7dc;
+        --muted: #b9afa1;
+        --line: #4d463d;
+        --red: #e08f82;
+        --red-soft: #472c28;
+        --blue: #98c6d0;
+        --blue-soft: #263c41;
+        --green: #a8c79d;
+        --green-soft: #2e3e2c;
+        --amber: #e2bc72;
+        --amber-soft: #493b22;
+        --violet: #c6add9;
+        --violet-soft: #3b3045;
+        --shadow: none;
+      }
+      .contract { background: #10100e; }
+    }
+    @media print {
+      :root { --paper: #fff; --surface: #fff; --ink: #000; --muted: #444; --line: #aaa; --shadow: none; }
+      body { background: #fff; font-size: 10.5pt; }
+      .toc, .skip-link { display: none; }
+      .hero { padding: 1.4cm 0 .8cm; }
+      main section { padding: .9cm 0; }
+      .card, .system-group, .layer, .table-wrap, .authority { break-inside: avoid; box-shadow: none; }
+      a { color: #000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="hero shell">
+    <div class="eyebrow">Whole-game architecture proposal · v0.2</div>
+    <h1>历史世界交互游戏的整体层级架构认知</h1>
+    <p class="lede">这份 <code>proposal</code> 先回答“整个游戏由什么组成”，再回答“每一层有哪些技术选择”。它是认知地图：把玩家体验、叙事、人物认知、权威世界、史料内容、DSH 运行时和本地存储放进同一棵责任树，并明确谁拥有哪类数据、谁能改变世界；不代表已选定、已实现或已验证。</p>
+    <div class="chips" aria-label="架构原则">
+      <span class="chip">三大系统</span>
+      <span class="chip">九个层级</span>
+      <span class="chip">模型提出 · 世界裁决</span>
+      <span class="chip">本地数据主权</span>
+      <span class="chip">核心状态可恢复</span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="页内目录">
+    <div class="shell">
+      <ul>
+        <li><a href="#conclusion">结论</a></li>
+        <li><a href="#tree">系统树</a></li>
+        <li><a href="#layers">九层职责</a></li>
+        <li><a href="#authority">数据权属</a></li>
+        <li><a href="#dependencies">依赖边界</a></li>
+        <li><a href="#flows">运行闭环</a></li>
+        <li><a href="#contracts">跨层契约</a></li>
+        <li><a href="#dsh">DSH</a></li>
+        <li><a href="#choices">方案空间</a></li>
+        <li><a href="#quality">质量验收</a></li>
+        <li><a href="#decisions">开放决策</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="conclusion">
+      <div class="shell">
+        <div class="eyebrow">01 · Conclusion</div>
+        <h2>游戏不是一个大模型，而是三套系统共同运行</h2>
+        <p class="section-intro">可信体验来自三套系统的责任分离：体验系统决定玩家看见和能做什么；历史世界系统决定人物为什么行动以及世界发生了什么；运行支撑系统让这些能力可靠、可恢复地执行。</p>
+        <div class="grid three">
+          <article class="card">
+            <div class="kicker">系统 A</div>
+            <h3>游戏体验系统</h3>
+            <p>把复杂历史世界转化为玩家能理解、能选择、能获得反馈的场景。拥有体验规则、界面状态和叙事编排，不拥有世界真相。</p>
+          </article>
+          <article class="card">
+            <div class="kicker">系统 B</div>
+            <h3>历史世界系统</h3>
+            <p>维护人物的有限认知、权威世界状态与历史内容依据。它是游戏一致性的来源，也是“历史发生了什么”的唯一裁决中心。</p>
+          </article>
+          <article class="card">
+            <div class="kicker">系统 C</div>
+            <h3>运行支撑系统</h3>
+            <p>负责应用编排、可选 Agent 运行、存档、恢复、诊断和基础设施。DSH 的能力认知上落在这里，但代码上是可替换的外环适配器；它运行提案，不定义世界。</p>
+          </article>
+        </div>
+        <div class="callout" style="margin-top: 1rem">
+          <strong>最高约束：</strong>模型和人物 Agent 只能提出行动；只有权威世界模拟层能提交世界事件。史料不能直接改世界、人物信念不等于事实、叙事文本也不是存档状态。
+        </div>
+      </div>
+    </section>
+
+    <section id="tree">
+      <div class="shell">
+        <div class="eyebrow">02 · Responsibility tree</div>
+        <h2>三大系统、九个层级</h2>
+        <p class="section-intro">这是一棵“责任归属树”，不是简单调用栈。层级编号便于讨论边界；真实运行时会通过明确契约跨系统协作。</p>
+        <div class="architecture-tree" aria-label="游戏整体层级结构">
+          <article class="system-group">
+            <div class="system-head">
+              <div class="system-name">A · 游戏体验系统</div>
+              <p>回答“玩家扮演谁、能做什么、看见什么、为什么继续玩”。它消费世界投影，不直接写世界。</p>
+            </div>
+            <div class="level-row">
+              <div class="level-node"><span class="level-id">L1</span><h3>游戏规则与体验目标层</h3><p>角色定位、选择空间、反馈原则、局内目标与终局语义。</p></div>
+              <div class="level-node"><span class="level-id">L2</span><h3>交互与呈现层</h3><p>对话、地图、时间线、状态面板、输入解析与无障碍表达。</p></div>
+              <div class="level-node"><span class="level-id">L3</span><h3>叙事与场景编排层</h3><p>场景边界、视角、节奏、信息显隐与叙事反馈。</p></div>
+            </div>
+          </article>
+          <article class="system-group">
+            <div class="system-head">
+              <div class="system-name">B · 历史世界系统</div>
+              <p>回答“人物知道什么、为何这样做、世界实际发生了什么、这些设定依据什么”。</p>
+            </div>
+            <div class="level-row">
+              <div class="level-node"><span class="level-id">L4</span><h3>人物认知与决策层</h3><p>性格、目标、关系、信念、记忆、情绪与行动提案。</p></div>
+              <div class="level-node"><span class="level-id">L5</span><h3>权威世界模拟层</h3><p>世界状态、因果规则、逻辑时间、资源、不变量与事件提交。</p></div>
+              <div class="level-node"><span class="level-id">L6</span><h3>历史知识与内容层</h3><p>史料、证据、争议解释、实体、人物基线与场景内容包。</p></div>
+            </div>
+          </article>
+          <article class="system-group">
+            <div class="system-head">
+              <div class="system-name">C · 运行支撑系统</div>
+              <p>回答“如何执行、如何保存、如何更换模型和存储而不破坏上层语义”。</p>
+            </div>
+            <div class="level-row">
+              <div class="level-node"><span class="level-id">L7</span><h3>应用编排与 Agent 运行时层</h3><p>application 用例、会话、上下文装配、工具、任务、预算与模型路由；DSH 是可选 adapter。</p></div>
+              <div class="level-node"><span class="level-id">L8</span><h3>持久化、恢复与可观测层</h3><p>世界 journal、current state、periodic snapshot、迁移、追踪关联与故障恢复。</p></div>
+              <div class="level-node"><span class="level-id">L9</span><h3>基础设施与模型适配层</h3><p>本地文件或数据库、模型客户端、系统资源、加密与网络适配。</p></div>
+            </div>
+          </article>
+        </div>
+        <div class="callout warn" style="margin-top: 1rem">
+          <strong>原“五平面”如何处理：</strong>知识、世界、认知、交互叙事、运行时仍然成立，但它们是功能视角；九层结构进一步把交互与叙事拆开、把存储与基础设施从运行时拆开，因此更适合定义模块所有权和依赖。
+        </div>
+      </div>
+    </section>
+
+    <section id="layers">
+      <div class="shell">
+        <div class="eyebrow">03 · Layer contracts</div>
+        <h2>每一层负责什么，也明确不负责什么</h2>
+        <p class="section-intro">层级的价值不在名称，而在所有权。每层必须拥有自己的状态，通过契约接收输入和产生输出；“禁止事项”用于阻止大模型或便利代码穿透边界。</p>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L1</div><div><h3>游戏规则与体验目标层</h3><p>定义这是不是一款可理解、可选择、有反馈的游戏。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>玩家身份、可行动范围、局内目标、失败与终局语义、反馈粒度。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p><code>GameMode</code>、<code>PlayerRole</code>、<code>SessionGoal</code>、体验约束。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>产品意图、世界能力边界、内容范围和玩家状态投影。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p>允许的交互类型、反馈政策、场景目标与终局判定请求。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>只依赖稳定的世界能力说明和体验投影，不依赖具体模型。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>不直接修改人物、资源、时间或历史结果；不把胜负条件写进模型提示作为隐藏事实。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L2</div><div><h3>交互与呈现层</h3><p>负责玩家所见、所说、所点和系统反馈的可理解表达。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>对话界面、地图、人物面板、时间线、输入收集、提示与错误呈现。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p><code>ViewState</code>、输入草稿、本地偏好、加载与错误状态。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>玩家自然语言或操作、<code>PresentationProjection</code>、可解释拒绝原因。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p><code>PlayerIntent</code>、展示确认、视图查询与辅助功能事件。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>通过应用端口调用 L7，只读取为玩家准备的投影。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>不直连世界存储，不把生成文本当世界事件，不显示玩家不应知道的事实。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L3</div><div><h3>叙事与场景编排层</h3><p>把世界变化与人物表达组织成可玩的具体场景。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>场景开启与结束、参与者、叙事视角、节奏、信息显隐、对话行为和反馈组织。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p><code>SceneState</code>、<code>NarrativePlan</code>、<code>DialogueAct</code>、显隐计划。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>玩家意图、人物可见信念、世界事件投影和体验层目标。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p><code>SceneContext</code>、叙事草案约束、展示投影与人物交互请求。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>读取 L4/L5 的受限投影；需要生成能力时只声明运行时能力请求端口，由 L7 实现。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>导演不能为追求戏剧性伪造已发生事实，也不能替人物决定其尚未知晓的信息。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L4</div><div><h3>人物认知与决策层</h3><p>让同一世界中的不同人物产生稳定但不相同的判断。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>目标权衡、性格偏好、关系态度、信念更新、记忆、推理和行动选择。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p><code>Belief</code>、目标状态、关系态度、情节记忆和当前决策上下文。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>人物基线、可见世界投影、传闻、他人言行、记忆检索和场景约束。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p><code>ActionProposal</code>、<code>DialogueAct</code>、解释、信念更新请求。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>从 L6 获取版本化基线，从 L5 获取可见投影；只依赖抽象 Agent 能力端口，不导入 L7 或 DSH。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>人物不能读取全量世界真相；Agent 的推断、幻觉或愿望不能直接提交为事实。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L5</div><div><h3>权威世界模拟层</h3><p>整个游戏唯一有权回答“世界实际发生了什么”的层。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>状态归约、因果规则、制度与资源、不变量、逻辑时间、冲突裁决和事件提交。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p><code>WorldState</code>、语义事件账本、逻辑时钟、规则版本、分支和随机状态。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p><code>ActionProposal</code>、<code>TimeAdvance</code>、系统命令与版本化内容参数。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p><code>WorldEvent</code>、<code>StateDiff</code>、可见性投影和拒绝原因。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>依赖 L6 的已发布内容，通过 L8 的端口持久化；不依赖模型 SDK。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>不得接受自由文本直接写状态；不得让模型延迟、温度或供应商改变同一事件的归约结果。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L6</div><div><h3>历史知识与内容层</h3><p>保存“我们依据什么建模”，而不是宣称所有材料都是唯一真相。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>史料治理、实体对齐、时间范围、争议观点、可信度、人物基线蒸馏和内容包校验。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p><code>SourceRecord</code>、<code>KnowledgeAssertion</code>、人物基线、场景内容和证据关系。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>原始材料、编辑判断、结构化抽取、反例和内容版本。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p>可追溯知识、初始化数据、行为基线、规则参数和检索结果。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>依赖内容校验与存储端口；可用模型辅助抽取，但结果需治理。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>检索命中不等于历史有效；新材料不能绕过迁移直接改写运行中世界。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L7</div><div><h3>应用编排与 Agent 运行时层</h3><p>稳定用例属于 application；可选 Agent 运行可由 DSH adapter 承担。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>用例编排、会话、Agent 生命周期、上下文装配、工具权限、任务调度、预算、重试和模型路由。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p>应用用例权限、幂等与事务边界；可选运行时的 <code>AgentSession</code>、任务状态与短期轨迹不属于领域事实。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>应用命令、场景上下文、人物投影、工具定义和运行政策。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p>受约束的模型结果、工具调用、<code>ActionProposal</code>、超时或降级结果。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>application 调用 L3—L6 的公开领域端口并协调 Unit of Work；可选 DSH adapter 实现运行时能力端口。两者向下只经 L8/L9 的端口。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>运行时不能拥有世界真相，不能把 Agent session 日志冒充世界事件日志。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L8</div><div><h3>持久化、恢复与可观测层</h3><p>让核心状态可保存、解释并从故障中恢复，不要求所有对象事件溯源。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>world journal、current state、periodic snapshot、迁移、索引、追踪关联、备份与恢复。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p>持久化记录、<code>SnapshotMetadata</code>、<code>TraceLink</code>、迁移元数据、偏移量和校验哈希；完整运行轨迹留在有限期 runtime。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>领域事件、人物记忆记录、运行轨迹、快照请求和迁移计划。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p>恢复流、查询索引、分支视图、差异报告和诊断证据。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>通过 L9 使用文件、数据库、加密和备份；实现 L4/L5/L7 的持久化端口。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>存储结构不能定义领域语义；压缩不得删除无法从权威记录重建的事实。</p></div>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head"><div class="layer-number">L9</div><div><h3>基础设施与模型适配层</h3><p>封装机器、存储和模型供应商差异。</p></div></div>
+          <div class="layer-body">
+            <div class="layer-cell"><h4>核心职责</h4><p>文件或数据库适配、模型客户端、系统时钟、随机源、加密、缓存、网络和资源限制。</p></div>
+            <div class="layer-cell"><h4>拥有的数据</h4><p>连接配置、本地资源状态、适配器缓存和基础设施指标。</p></div>
+            <div class="layer-cell"><h4>输入</h4><p>上层端口调用、运行配置、设备能力和安全政策。</p></div>
+            <div class="layer-cell"><h4>输出</h4><p>稳定的存储、模型、时钟、随机数、加密与遥测能力。</p></div>
+            <div class="layer-cell"><h4>允许依赖</h4><p>可以依赖具体 SDK、操作系统和供应商；向上只暴露稳定端口。</p></div>
+            <div class="layer-cell"><h4 class="danger">禁止越权</h4><p>供应商返回格式、数据库表结构和网络状态不得泄漏成世界规则。</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="authority">
+      <div class="shell">
+        <div class="eyebrow">04 · Data authority</div>
+        <h2>先确定数据的主人，再讨论数据库</h2>
+        <p class="section-intro">同一段文字可能同时涉及史料、人物认知和叙事表达，但它们的权威等级不同。存储层负责保存副本，不因此成为语义所有者。</p>
+        <div class="authority-grid">
+          <article class="authority"><b>玩家体验规则</b><small>主人：L1</small><p>玩家角色、选择空间、反馈与终局语义。</p></article>
+          <article class="authority"><b>界面与输入状态</b><small>主人：L2</small><p>当前视图、输入草稿、加载与错误状态。</p></article>
+          <article class="authority"><b>场景与叙事计划</b><small>主人：L3</small><p>视角、参与者、显隐、节奏和表达组织。</p></article>
+          <article class="authority"><b>人物信念与记忆</b><small>主人：L4</small><p>人物主观认为发生了什么，不保证为真。</p></article>
+          <article class="authority"><b>世界事实</b><small>主人：L5</small><p>唯一权威状态、逻辑时间和已提交世界事件。</p></article>
+          <article class="authority"><b>历史材料与解释</b><small>主人：L6</small><p>来源、证据、争议、人物基线和内容版本。</p></article>
+          <article class="authority"><b>运行任务与模型轨迹</b><small>主人：L7</small><p>Agent 执行过程、工具、预算、错误与路由。</p></article>
+          <article class="authority"><b>持久化副本与索引</b><small>主人：L8 / L9</small><p>保存和恢复上述数据，但不改变其权威归属。</p></article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>三类最容易混淆的数据必须始终分开。</caption>
+            <thead><tr><th scope="col">数据</th><th scope="col">例子</th><th scope="col">能否改变世界</th><th scope="col">错误混用</th></tr></thead>
+            <tbody>
+              <tr><td>世界事实</td><td>某人到达某地、资源减少、制度生效</td><td>它本身就是已提交结果</td><td>用模型生成的句子直接当事实</td></tr>
+              <tr><td>人物信念</td><td>某人听说援军将至，置信度 0.6</td><td>只能通过人物行动间接影响</td><td>让人物自动知道全局数据库</td></tr>
+              <tr><td>表达文本</td><td>“援军或许明日便到”</td><td>不能；除非解析为提案并被裁决</td><td>把对话日志当世界事件日志</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="dependencies">
+      <div class="shell">
+        <div class="eyebrow">05 · Dependency rules</div>
+        <h2>意图向内下沉，事实以投影向外返回</h2>
+        <p class="section-intro">上层提出需求，下层提供能力；所有能改变世界的路径最终收束到 L5。运行时调用方向与源码依赖方向必须分开：执行时 L7 编排 L3—L6；代码上 L3—L6 只声明公开领域端口和所需的抽象能力端口，不导入 L7、DSH、模型供应商或数据库实现。</p>
+        <div class="flow" role="img" aria-label="玩家意图从体验层下沉到权威世界，世界事实再经认知和叙事投影返回界面">
+          <div class="flow-step">L2 玩家意图<em>自然语言 / 操作</em></div>
+          <div class="flow-step">L3 场景语义<em>对话行为 / 显隐</em></div>
+          <div class="flow-step">L4 行动提案<em>人物目标 / 信念</em></div>
+          <div class="flow-step">L5 权威裁决<em>规则 / 时间 / 不变量</em></div>
+          <div class="flow-step">L4/L3 投影<em>所知 / 叙事解释</em></div>
+          <div class="flow-step">L2 体验反馈<em>文本 / 状态 / 选择</em></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">调用方</th><th scope="col">目标</th><th scope="col">允许的契约</th><th scope="col">明确禁止</th></tr></thead>
+            <tbody>
+              <tr><td>L2 交互</td><td>L7 应用编排</td><td><code>PlayerIntent</code>、查询和取消</td><td>直连数据库或世界对象</td></tr>
+              <tr><td>L3 叙事</td><td>L4/L5 的只读投影</td><td><code>SceneContext</code>、可见事件和人物表达</td><td>为节奏伪造事实或人物知识</td></tr>
+              <tr><td>L4 人物</td><td>L5 世界</td><td><code>ActionProposal</code></td><td>直接写资源、关系或时间</td></tr>
+              <tr><td>L5 世界</td><td>L6 已发布内容</td><td>版本化规则参数和初始化数据</td><td>运行时采用未经治理的检索文本</td></tr>
+              <tr><td>L7 应用编排</td><td>L3—L6 公开领域端口</td><td>执行用例、查询投影、提交提案与裁决命令</td><td>导入内部对象或直接访问领域数据库</td></tr>
+              <tr><td>L3—L6 能力请求</td><td>由 L7 实现的抽象端口</td><td><code>AgentCapabilityPort</code>、任务、上下文与受限工具请求</td><td>导入 L7/DSH 实现，或把运行轨迹当领域事实</td></tr>
+              <tr><td>L4/L5/L7</td><td>L8 持久化端口</td><td>事件、快照、记忆和轨迹记录</td><td>依赖具体表结构或文件路径</td></tr>
+              <tr><td>L8</td><td>L9 基础设施</td><td>存储、加密、时钟、模型和资源适配</td><td>让供应商差异反向污染领域契约</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="flows">
+      <div class="shell">
+        <div class="eyebrow">06 · End-to-end flows</div>
+        <h2>两条闭环检验层级是否真实可用</h2>
+        <div class="grid two">
+          <article class="card">
+            <div class="kicker">闭环 A</div>
+            <h3>一次人物对话</h3>
+            <ol class="sequence">
+              <li><b>L2</b> 收集玩家话语。<small>只形成 PlayerIntent。</small></li>
+              <li><b>L1/L3</b> 确认可用交互和场景语义。<small>识别询问、承诺、威胁或行动意图。</small></li>
+              <li><b>L7</b> 装配受限上下文。<small>只包含人物可见信息和允许工具。</small></li>
+              <li><b>L4</b> 结合性格、目标、关系、信念和记忆作出判断。<small>生成 DialogueAct 或 ActionProposal。</small></li>
+              <li><b>L5</b> 校验会改变世界的提案。<small>接受、拒绝或延后，并提交 WorldEvent。</small></li>
+              <li><b>L3/L2</b> 基于结果生成表达和反馈。<small>文本可以变化，世界结果不能漂移。</small></li>
+            </ol>
+          </article>
+          <article class="card">
+            <div class="kicker">闭环 B</div>
+            <h3>一次世界时间推进</h3>
+            <ol class="sequence">
+              <li><b>L7</b> 提交时间推进任务。<small>调度不直接移动世界时钟。</small></li>
+              <li><b>L5</b> 按规则版本、固定顺序和随机状态处理到期事件。<small>提交 WorldEvent 与 StateDiff。</small></li>
+              <li><b>L5→L4</b> 依据位置与传播规则产生不同可见投影。<small>不是全员广播真相。</small></li>
+              <li><b>L4</b> 更新信念、目标、关系和记忆。<small>必要人物被唤醒并提出反应。</small></li>
+              <li><b>L5</b> 再次裁决人物反应。<small>形成新的事件链，而不是模型接管模拟。</small></li>
+              <li><b>L3/L2/L8</b> 编排值得呈现的变化并持久化检查点。<small>玩家看到结果，系统保留可恢复的核心状态与关联证据。</small></li>
+            </ol>
+          </article>
+        </div>
+        <div class="callout warn" style="margin-top: 1rem">
+          <strong>原子提交：</strong>模型超时、玩家取消或工具失败时，世界事件要么完整提交，要么完全不提交。重试使用幂等键，不能产生重复历史。
+        </div>
+      </div>
+    </section>
+
+    <section id="contracts">
+      <div class="shell">
+        <div class="eyebrow">07 · Cross-layer contracts</div>
+        <h2>跨层只传短契约，不共享内部对象</h2>
+        <p class="section-intro">所有对象装入共同信封，携带模式版本、世界分支、逻辑时间、来源和关联 ID。字段表达语义下限，不预设编程语言或存储技术。</p>
+        <div class="contract"><code>Envelope&lt;T&gt; {
+  objectId, objectType, schemaVersion,
+  branchId, logicalTime, correlationId,
+  sourceRefs[], payload: T
+}</code></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">契约</th><th scope="col">方向</th><th scope="col">最小语义</th><th scope="col">不代表</th></tr></thead>
+            <tbody>
+              <tr><td><code>PlayerIntent</code></td><td>L2 → L7/L3</td><td>玩家主体、原始输入、解析意图、目标和确认状态</td><td>已获准行动</td></tr>
+              <tr><td><code>SceneContext</code></td><td>L3 → L7/L4</td><td>场景、参与者、视角、允许行为和可见信息引用</td><td>完整世界快照</td></tr>
+              <tr><td><code>Belief</code></td><td>L4 内部及受限投影</td><td>主体、命题、立场、置信度、来源和有效时间</td><td>世界事实</td></tr>
+              <tr><td><code>ActionProposal</code></td><td>L4/L7 → L5</td><td>行动者、意图、目标、参数、依据、预算和幂等键</td><td>行动成功</td></tr>
+              <tr><td><code>WorldEvent</code></td><td>L5 → L4/L3/L8</td><td>已提交事实、参与者、原因、规则版本和随机证据</td><td>模型运行轨迹</td></tr>
+              <tr><td><code>StateDiff</code></td><td>L5 → 投影消费者</td><td>前后修订、变化实体、不变量结果和可见性提示</td><td>可直接展示的文本</td></tr>
+              <tr><td><code>PresentationProjection</code></td><td>L3/L7 → L2</td><td>当前角色可见的状态、选项、反馈与引用</td><td>底层领域对象</td></tr>
+              <tr><td><code>TraceLink</code></td><td>L7/L8 可观测索引</td><td><code>traceId</code>、<code>proposalId</code>、<code>eventId?</code>、状态</td><td>领域事件或人物记忆</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid three">
+          <article class="card"><h3>世界事件日志</h3><p>L5 拥有语义，L8 保存；记录世界最终发生了什么。</p></article>
+          <article class="card"><h3>人物认知与记忆记录</h3><p>L4 拥有语义，L8 保存；记录某人物如何得知和理解。</p></article>
+          <article class="card"><h3>Agent 运行轨迹</h3><p>可选 DSH adapter 拥有语义，runtime 有期限地保存脱敏诊断；存档仅留 <code>TraceLink</code>。</p></article>
+        </div>
+        <p class="section-intro">统一的数据落点为 <code>app-data/content.sqlite</code>（运行时只读）、<code>save.sqlite</code>、<code>runtime/</code>、<code>cache/</code> 与可选 <code>models/</code>。存档只保存领域状态、world journal、current state、periodic snapshot、迁移元数据和 <code>TraceLink</code>；模型资产不作为可重建缓存。</p>
+      </div>
+    </section>
+
+    <section id="dsh">
+      <div class="shell">
+        <div class="eyebrow">08 · DeepSeek Harness</div>
+        <h2>DSH 的能力认知上落在 L7，代码上是外环适配器</h2>
+        <p class="section-intro">本文把 DSH 视为可拔除的 Agent 运行时，不把它视为游戏引擎或领域模块。具体版本能力需在技术选型时重新核对；其 bridge 只经版本化 stdio 协议提交提案，不能越过 <code>application → world</code> 的提交边界。</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">能力</th><th scope="col">判断</th><th scope="col">合理职责</th><th scope="col">仍由游戏架构负责</th></tr></thead>
+            <tbody>
+              <tr><td>Agent 生命周期、任务与会话</td><td><span class="tag good">可解决</span></td><td>启动、暂停、恢复、取消、超时和并发</td><td>谁应在什么世界事件后被唤醒</td></tr>
+              <tr><td>上下文装配与工具调用</td><td><span class="tag good">可解决</span></td><td>提供受限上下文、能力与调用轨迹</td><td>可见性、业务权限和工具语义</td></tr>
+              <tr><td>模型路由、预算与降级</td><td><span class="tag good">可解决</span></td><td>选择模型，控制延迟、成本、重试和回退</td><td>任务质量门槛及数据出域政策</td></tr>
+              <tr><td>人物规划、对话与长期记忆流程</td><td><span class="tag partial">部分解决</span></td><td>执行推理、生成、摘要和检索流程</td><td>人物模型、记忆真实性、遗忘和冲突</td></tr>
+              <tr><td>多 Agent 调度与运行追踪</td><td><span class="tag partial">部分解决</span></td><td>并发、消息、轨迹和运行状态</td><td>领域冲突裁决、事件顺序和世界因果</td></tr>
+              <tr><td>权威世界状态与因果模拟</td><td><span class="tag no">不应解决</span></td><td>只能读取投影或提交提案</td><td>L5 的状态、规则、时钟、不变量和事件账本</td></tr>
+              <tr><td>史料真实性、人物心理与游戏设计</td><td><span class="tag no">不能替代</span></td><td>可以辅助抽取和提供候选</td><td>来源治理、行为基线、可玩性与体验判断</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">
+          <strong>DSH 工具边界：</strong>读取工具返回经过 L4/L5 可见性过滤的投影；命令工具只提交 <code>ActionProposal</code>。DSH 脱敏轨迹在 <code>runtime/</code> 有期限保存，存档仅以 <code>TraceLink</code> 关联；上下文压缩不能删除不可重建的领域事实。
+        </div>
+      </div>
+    </section>
+
+    <section id="choices">
+      <div class="shell">
+        <div class="eyebrow">09 · Architecture choices</div>
+        <h2>选项按责任层归位，而不是按开发顺序排列</h2>
+        <div class="grid three">
+          <article class="card"><div class="kicker">形态 A</div><h3>LLM 中心的即兴剧场</h3><p>L3—L5 大量折叠到 L7 的导演上下文，换取自由表达，接受弱一致性、弱回放和短局世界。选择它意味着不采用长期权威世界闭环。</p></article>
+          <article class="card"><div class="kicker">形态 B</div><h3>模拟器中心的角色游戏</h3><p>强化 L5，人物和叙事围绕确定性系统运行。适合资源、制度、地理和长期后果，但人物可能退化为规则外壳。</p></article>
+          <article class="card"><div class="kicker">形态 C</div><h3>认知驱动的混合世界</h3><p>同时强化 L4 与 L5：世界事实统一，人物因信息和立场不同而行动。适合对话、政治和信息博弈，复杂度也最高。</p></article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>这些是待决方案空间，不是已选实现或路线图。</caption>
+            <thead><tr><th scope="col">决策面</th><th scope="col">主责层</th><th scope="col">候选</th><th scope="col">选择依据</th></tr></thead>
+            <tbody>
+              <tr><td>世界状态</td><td>L5/L8</td><td>current state + append-only world journal + periodic snapshot / 其他模型</td><td>默认候选以恢复与审计为界，不要求所有对象事件溯源</td></tr>
+              <tr><td>历史知识</td><td>L6</td><td>结构化内容包 / 本地检索 / 时态知识图谱</td><td>材料规模、争议表达和实体推理深度</td></tr>
+              <tr><td>因果演进</td><td>L5</td><td>显式规则 / 效用概率 / Agent 提案+规则裁决</td><td>开放行动与确定性之间的比例</td></tr>
+              <tr><td>人物基线</td><td>L4/L6</td><td>标签阈值 / 目标价值关系 / 样例蒸馏+结构基线</td><td>人物数量、材料质量和行为可解释要求</td></tr>
+              <tr><td>认知传播</td><td>L4/L5</td><td>全知共享 / 可见性过滤 / 来源化信念图</td><td>信息差是不是核心玩法</td></tr>
+              <tr><td>对话语义</td><td>L2/L3</td><td>纯文本 / 对话行为+文本 / 受约束语义帧</td><td>对话是否会形成承诺、交易和世界后果</td></tr>
+              <tr><td>时间</td><td>L5</td><td>回合 / 离散事件时钟 / 连续时间队列</td><td>决策密度、世界跨度和重放要求</td></tr>
+              <tr><td>多 Agent</td><td>L7</td><td>逐人物串行 / 事件触发局部并行 / 分层组织 Agent</td><td>活跃人物规模与制度行为粒度</td></tr>
+              <tr><td>叙事控制</td><td>L3</td><td>完全涌现 / 导演软约束 / 章节硬门槛</td><td>系统真实性与戏剧节奏的优先关系</td></tr>
+              <tr><td>人物记忆</td><td>L4/L8</td><td>最近窗口 / 情节记忆+摘要 / 语义情节程序分层</td><td>长局连续性和人物学习深度</td></tr>
+              <tr><td>存档分支回放</td><td>L5/L8</td><td>快照复制 / 共同基线+事件分叉 / 关键节点</td><td>反事实比较、存储规模和版本兼容</td></tr>
+              <tr><td>模型路由</td><td>L7/L9</td><td>单模型 / 按任务路由 / 本地优先+远端回退</td><td>隐私、离线、成本、延迟和质量差异</td></tr>
+              <tr><td>内容与 MOD</td><td>L6/L9</td><td>内置固定 / 声明式内容包 / 沙箱脚本</td><td>第三方创作需求与安全、确定性成本</td></tr>
+              <tr><td>一致性验证</td><td>跨层</td><td>示例场景 / 不变量性质测试 / 重放差异+模型评测</td><td>规则稳定性、模型漂移和内容质量责任</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality">
+      <div class="shell">
+        <div class="eyebrow">10 · Quality and acceptance</div>
+        <h2>验收的是边界是否成立，不是文档是否写得完整</h2>
+        <div class="grid three">
+          <article class="card"><h3>本地优先</h3><p>知识、世界、人物认知和存档在本地可恢复；远端模型是可替换能力，离线降级必须明确。</p></article>
+          <article class="card"><h3>安全</h3><p>Agent 工具最小权限，模型不直接写存储；内容包、脚本、远端调用和数据出域分级治理。</p></article>
+          <article class="card"><h3>版本兼容</h3><p>事件、规则、知识、人物基线、提示、模型和契约均版本化；旧存档迁移可预演、可拒绝、保留原件。</p></article>
+          <article class="card"><h3>确定性</h3><p>同一世界版本、事件序列、逻辑时钟、处理顺序、规则和随机状态得到同一权威结果。</p></article>
+          <article class="card"><h3>恢复</h3><p>模型超时不能留下半提交；幂等键阻止重复事件；快照损坏、未知事件版本和失败分支有明确处理。</p></article>
+          <article class="card"><h3>可观测</h3><p>一次交互可跨意图、提案、事件、状态差异、信念、叙事和模型轨迹追踪，但三类日志不合并。</p></article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">架构断言</th><th scope="col">验证证据</th><th scope="col">失败说明</th></tr></thead>
+            <tbody>
+              <tr><td>任何世界变化都能追溯到 L5 事件</td><td>提案、裁决、事件、状态差异和关联 ID 完整</td><td>存在绕过权威核心的写路径</td></tr>
+              <tr><td>同一输入可恢复同一权威状态</td><td>固定事件、版本、顺序和随机状态的重放哈希</td><td>非确定性泄漏到世界核心</td></tr>
+              <tr><td>人物不能使用未获得的信息</td><td>信念来源链、可见性测试和对话引用检查</td><td>L4 泄漏 L5 全局真相</td></tr>
+              <tr><td>叙事不会改写已发生事实</td><td>表达文本引用事件或人物信念，世界日志无反向写入</td><td>L3 越权成为导演式世界引擎</td></tr>
+              <tr><td>模型失败不污染存档</td><td>超时、取消、重复响应和崩溃注入后的事件账本</td><td>L7 越过提交协议</td></tr>
+              <tr><td>历史材料与蒸馏基线可追溯</td><td>来源、时间范围、解释版本、反例和争议状态</td><td>L6 内容不可审计</td></tr>
+              <tr><td>替换模型或存储不改变领域语义</td><td>契约测试与相同领域输入的状态结果</td><td>L9 细节污染 L4/L5</td></tr>
+              <tr><td>升级不会静默改变旧世界</td><td>迁移预演、原版本回放和差异报告</td><td>版本边界不完整</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="decisions">
+      <div class="shell">
+        <div class="eyebrow">11 · Open decisions</div>
+        <h2>还需要产品约束回答的问题</h2>
+        <p class="section-intro">这些问题会改变层级内部实现，但不会改变“模型提出、世界裁决”和数据权属原则。它们是架构决策入口，不是开发步骤。</p>
+        <div class="grid two">
+          <article class="card"><h3>体验与时间</h3><ul><li>玩家扮演个体、组织还是跨时段观察者？</li><li>一局覆盖场景、数日、数年还是跨代？</li><li>失败、终局和继续演进分别意味着什么？</li></ul></article>
+          <article class="card"><h3>史实与反事实</h3><ul><li>史实是初始条件、概率先验、硬锚点还是证据材料？</li><li>分支世界与现实史料如何同时呈现而不混淆？</li><li>争议史料由谁决定可玩解释和置信度？</li></ul></article>
+          <article class="card"><h3>人物与认知</h3><ul><li>信息差是核心玩法还是可信度辅助？</li><li>逐人物持续模拟，还是进入因果邻域后才激活？</li><li>玩家能看到多少人物动机、来源和置信度？</li></ul></article>
+          <article class="card"><h3>运行与开放</h3><ul><li>哪些数据永不离开设备，远端模型如何授权和降级？</li><li>是否开放内容包、人物基线、规则或脚本扩展？</li><li>“真实”冲突时优先史料、制度因果、人物一致还是可玩性？</li></ul></article>
+        </div>
+        <div class="callout" style="margin-top: 1rem">
+          <strong>非目标：</strong>本文不决定具体朝代、人物、剧情、胜负条件、技术栈、模型供应商、部署平台、MVP、工期或开发路线图。候选方案只有形成独立决策记录后才成为项目约束。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <p>状态：<code>proposal</code> · 架构认知地图。它定义系统责任和判断标准，不代表仓库已存在对应选型、实现、验证或发布。</p>
+  </footer>
+</body>
+</html>

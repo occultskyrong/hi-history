@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>历史世界交互：模块化技术架构设计方案</title>
+  <style>
+    :root { --paper:#f0f2ee; --surface:#fcfdf9; --ink:#1c2924; --muted:#5d6b65; --line:#ccd5cf; --green:#21604b; --green-soft:#dcece4; --blue:#225f78; --blue-soft:#dcebf2; --amber:#825b1e; --amber-soft:#f5e9ce; --red:#893e38; --red-soft:#f3dfdc; --radius:14px; --content:1120px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; overflow-x:hidden; color:var(--ink); background:radial-gradient(circle at 90% 0, rgba(34,95,120,.12), transparent 32rem),var(--paper); font-family:ui-serif,"Songti SC","Noto Serif CJK SC",Georgia,serif; line-height:1.72; }
+    a { color:var(--green); text-underline-offset:.18em; }
+    a:hover { text-decoration-thickness:2px; }
+    :focus-visible { outline:3px solid #c67635; outline-offset:3px; border-radius:3px; }
+    h1,h2,h3 { line-height:1.25; letter-spacing:.012em; }
+    h1 { max-width:15em; margin:0; font-size:clamp(2.25rem,6vw,4.4rem); }
+    h2 { margin:0 0 1rem; font-size:clamp(1.6rem,3.2vw,2.35rem); }
+    h3 { margin:0 0 .5rem; font-size:1.1rem; }
+    p { margin:.55rem 0; }
+    li + li { margin-top:.28rem; }
+    code,.mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.9em; }
+    code { padding:.08em .3em; border-radius:4px; background:rgba(28,41,36,.09); overflow-wrap:anywhere; }
+    .skip { position:fixed; top:-5rem; left:1rem; z-index:30; padding:.7rem 1rem; color:#fff; background:var(--ink); }
+    .skip:focus { top:1rem; }
+    .shell { width:min(calc(100% - 2rem),var(--content)); margin-inline:auto; }
+    .hero { padding:clamp(3.2rem,9vw,7rem) 0 2.8rem; }
+    .eyebrow,.kicker { color:var(--green); font:750 .75rem/1.2 ui-sans-serif,system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+    .lede,.intro { max-width:880px; color:var(--muted); font-size:clamp(1.02rem,2vw,1.2rem); }
+    .chips { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.35rem; }
+    .chip,.tag { display:inline-block; padding:.28rem .62rem; border:1px solid var(--line); border-radius:999px; background:rgba(252,253,249,.75); font:700 .75rem/1.25 ui-sans-serif,system-ui,sans-serif; }
+    .tag { border:0; background:var(--green-soft); color:var(--green); }
+    .tag.warn { background:var(--amber-soft); color:var(--amber); }
+    .tag.no { background:var(--red-soft); color:var(--red); }
+    .toc { position:sticky; top:0; z-index:20; border-block:1px solid var(--line); background:color-mix(in srgb,var(--paper) 93%,transparent); backdrop-filter:blur(12px); }
+    .toc ul { display:flex; gap:1rem; margin:0; padding:.8rem 0; overflow-x:auto; list-style:none; }
+    .toc li { flex:0 0 auto; margin:0; }
+    .toc a { color:var(--ink); font:700 .8rem/1 ui-sans-serif,system-ui,sans-serif; text-decoration:none; }
+    main section { padding:clamp(2.8rem,7vw,5.2rem) 0; scroll-margin-top:3.5rem; }
+    main section + section { border-top:1px solid var(--line); }
+    .grid { display:grid; gap:1rem; }
+    .two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .card { min-width:0; padding:1.08rem; border:1px solid var(--line); border-radius:var(--radius); background:color-mix(in srgb,var(--surface) 92%,transparent); box-shadow:0 10px 26px rgba(29,52,43,.07); }
+    .card > :last-child { margin-bottom:0; }
+    .callout { margin-top:1rem; padding:1rem 1.15rem; border-left:4px solid var(--green); background:var(--green-soft); }
+    .callout.warn { border-left-color:var(--amber); background:var(--amber-soft); }
+    .callout.danger { border-left-color:var(--red); background:var(--red-soft); }
+    .table-wrap { margin:1rem 0; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); overflow:hidden; }
+    table { width:100%; border-collapse:collapse; table-layout:fixed; font-size:.9rem; }
+    caption { padding:.9rem; color:var(--muted); text-align:left; font-style:italic; }
+    th,td { padding:.78rem .85rem; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; word-break:normal; text-align:left; }
+    th { background:rgba(33,96,75,.07); font:750 .77rem/1.35 ui-sans-serif,system-ui,sans-serif; }
+    tr:last-child td { border-bottom:0; }
+    .diagram { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.6rem; margin-top:1rem; }
+    .node { min-width:0; padding:.8rem; border:1px solid var(--line); border-radius:10px; background:var(--surface); font:700 .82rem/1.4 ui-sans-serif,system-ui,sans-serif; text-align:center; }
+    .node small { display:block; margin-top:.25rem; color:var(--muted); font-weight:500; }
+    .node.emphasis { border-color:var(--green); background:var(--green-soft); }
+    .tree { margin:1rem 0; padding:1rem 1.15rem; overflow:auto; border-radius:10px; color:#edf6f0; background:#1c2924; }
+    .tree code { padding:0; background:transparent; color:inherit; white-space:pre; }
+    .checklist { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; padding:0; list-style:none; }
+    .checklist li { position:relative; margin:0; padding:.75rem .85rem .75rem 2.5rem; border:1px solid var(--line); border-radius:10px; background:var(--surface); }
+    .checklist li::before { content:"✓"; position:absolute; left:.85rem; color:var(--green); font-weight:800; }
+    footer { padding:2rem 0 4rem; color:var(--muted); font-size:.86rem; }
+    @media (max-width:860px) { .three { grid-template-columns:1fr; } .diagram { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:660px) { .two,.checklist { grid-template-columns:1fr; } table,tbody,tr,th,td { display:block; width:100%; } thead { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; } td { padding-left:1rem; } td::before { content:attr(data-label); display:block; margin-bottom:.22rem; color:var(--muted); font:700 .72rem/1.25 ui-sans-serif,system-ui,sans-serif; } .hero { padding-top:3rem; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print { .toc,.skip { display:none; } body { background:#fff; } .card,.table-wrap { box-shadow:none; break-inside:avoid; } main section { padding:1.5rem 0; } a { color:inherit; } }
+    @media (prefers-color-scheme:dark) { :root { --paper:#17201d; --surface:#202a26; --ink:#edf2ee; --muted:#b4c0ba; --line:#3b4b44; --green:#82c8aa; --green-soft:#253e34; --blue:#84bdd4; --blue-soft:#253b44; --amber:#dfbd7a; --amber-soft:#463a24; --red:#e3a09a; --red-soft:#4a302d; } .tree { background:#111815; } code { background:rgba(255,255,255,.08); } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="hero shell">
+    <p class="eyebrow">Architecture proposal · 2026-08-26</p>
+    <h1>模块化技术架构设计方案</h1>
+    <p class="lede">以单一权责与最小必要为准则，将历史世界交互产品收敛为<strong>模块化单体</strong>，并把 DeepSeek Harness（DSH）限制为可拔除的运行时 sidecar。本文件是 <code>proposal</code>，不是已选定、已实现或已验证的事实。</p>
+    <div class="chips" aria-label="候选基线">
+      <span class="chip">Tauri 2</span><span class="chip">Rust 模块化单体</span><span class="chip">SQLite + FTS5</span><span class="chip">TypeScript WebView UI</span><span class="chip">可选 DSH bridge</span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="页内目录"><div class="shell"><ul>
+    <li><a href="#review">审查</a></li><li><a href="#problem">问题</a></li><li><a href="#modules">模块</a></li><li><a href="#dependencies">依赖</a></li><li><a href="#runtime">运行</a></li><li><a href="#data">数据</a></li><li><a href="#search">搜索</a></li><li><a href="#dsh">DSH</a></li><li><a href="#delivery">交付</a></li><li><a href="#failure">降级</a></li><li><a href="#acceptance">验收</a></li><li><a href="#sources">来源</a></li>
+  </ul></div></nav>
+
+  <main id="main">
+    <section id="review"><div class="shell">
+      <h2>01. 对既有方案的审查结论</h2>
+      <p class="intro">三系统九层保留为帮助讨论的<strong>认知地图</strong>，不直接充当工程模块边界。模块应由状态所有权、公开契约与可替换性定义，而非由图上的层号定义。</p>
+      <div class="grid two">
+        <article class="card"><p class="kicker">保留的正确基础</p><h3>不可妥协的领域约束</h3><ul><li>世界事实只有一条权威写入路径。</li><li>人物信念、记忆与目标不等于世界事实。</li><li>可替换内容与玩家存档分离。</li><li>模型、DSH 或 UI 失败不得留下半提交世界状态。</li></ul></article>
+        <article class="card"><p class="kicker">需要收敛的问题</p><h3>地图不能替代模块</h3><ul><li>L7 同时放入应用编排与 Agent 运行，混合了稳定用例和可替换运行时。</li><li>L8 同时放入持久化与可观测，混合了事务事实和诊断轨迹。</li><li>事件日志候选与验收口径不一致，易误导为所有对象必须事件溯源。</li><li>DSH 仍为 developer preview，不能成为领域核心依赖。</li></ul></article>
+      </div>
+      <div class="callout warn"><strong>从默认基线移出：</strong><code>sqlite-vec</code>、独立内容下载、以及三平台同时验收。它们均有价值，但当前没有构成最小闭环的证据；向量检索、内容分发和平台声明分别在满足后文条件后再通过 ADR 选入或扩展。</div>
+      <div class="callout"><strong>文档关系：</strong>三份架构文档共同构成同一 <code>proposal</code>：三系统九层说明认知层级，本文把它投影为工程所有权，产品化文档把同一边界投影为本地桌面交付。它们不是互斥方案；未形成 ADR 前均不代表 <code>selected</code>。</div>
+    </div></section>
+
+    <section id="problem"><div class="shell">
+      <h2>02. 第一性问题与最小闭环</h2>
+      <p class="intro">系统只需完成六件事：接收玩家意图、查询有证据的内容、产生人物提案、权威裁决世界、呈现结果、本地保存和恢复；模型调用只是可选增强。其余能力必须证明必要性，不能反过来决定领域形状。</p>
+      <div class="diagram" aria-label="最小闭环">
+        <div class="node">玩家意图<small>输入</small></div><div class="node">有证据的查询<small>内容只读</small></div><div class="node">人物提案<small>不是事实</small></div><div class="node emphasis">权威裁决<small>唯一写入</small></div><div class="node">可见结果与存档<small>恢复与呈现</small></div>
+      </div>
+      <div class="callout"><strong>边界判断：</strong>如果一个能力不直接支撑上述闭环，也不承担清晰的适配职责，它就不应成为默认模块或默认依赖。</div>
+    </div></section>
+
+    <section id="modules"><div class="shell">
+      <h2>03. 六个所有权模块</h2>
+      <p class="intro">每个模块拥有一种可解释的业务状态及其规则；其他模块只能经公开 API 观察投影或提交命令。这里的“拥有”是语义权威，不等于某个 SQLite 表或进程。</p>
+      <div class="table-wrap"><table>
+        <caption>业务模块的最小职责。输入与输出均为契约，不允许以内部对象、表结构或 SDK 类型泄漏实现。</caption>
+        <thead><tr><th>模块</th><th>输入</th><th>输出</th><th>拥有状态</th><th>不负责</th></tr></thead>
+        <tbody>
+          <tr><td data-label="模块"><strong><code>client</code></strong></td><td data-label="输入">用户输入、可见投影、界面导航</td><td data-label="输出">已校验格式的玩家意图、显示操作</td><td data-label="拥有状态">瞬时视图状态、输入草稿、可访问性状态</td><td data-label="不负责">规则裁决、SQL、人物真相、模型会话、存档事务</td></tr>
+          <tr><td data-label="模块"><strong><code>application</code></strong></td><td data-label="输入">意图、命令、查询请求、幂等键</td><td data-label="输出">用例结果、领域命令、可见投影、错误分类</td><td data-label="拥有状态">用例权限、幂等与跨模块事务边界</td><td data-label="不负责">自定义世界规则、持久化物理实现、模型供应商选择</td></tr>
+          <tr><td data-label="模块"><strong><code>world</code></strong></td><td data-label="输入">经授权的世界命令、规则版本、随机证据</td><td data-label="输出">已裁决世界事件、当前状态、时间推进结果</td><td data-label="拥有状态">唯一世界事实、规则、时间、世界事件</td><td data-label="不负责">人物私有信念、叙事文案、内容检索、DSH 轨迹</td></tr>
+          <tr><td data-label="模块"><strong><code>actors</code></strong></td><td data-label="输入">可见世界投影、内容证据、人物指令</td><td data-label="输出">信念更新、目标、记忆、<code>ActionProposal</code></td><td data-label="拥有状态">人物信念、目标、记忆与提案</td><td data-label="不负责">把提案写成世界事实、直接推进时间、拥有模型运行时</td></tr>
+          <tr><td data-label="模块"><strong><code>content</code></strong></td><td data-label="输入">结构化过滤、别名、全文查询</td><td data-label="输出">带来源、有效时间和版本的证据结果</td><td data-label="拥有状态">版本化史料实体基线与查询语义；运行时只读</td><td data-label="不负责">玩家进度、世界事实、可写存档、模型记忆</td></tr>
+          <tr><td data-label="模块"><strong><code>interaction</code></strong></td><td data-label="输入">世界/人物受限投影、场景请求、已裁决事件</td><td data-label="输出">场景、对话行为、可见投影与可选动作</td><td data-label="拥有状态">场景语义、交互行为、呈现投影</td><td data-label="不负责">修改世界、绕过可见性读取内容、保存模型轨迹</td></tr>
+        </tbody>
+      </table></div>
+      <div class="callout danger"><strong>关键区别：</strong><code>ActionProposal</code> 只是演员或运行时提出的候选；只有 <code>world</code> 经规则裁决后产生的 <code>WorldEvent</code> 才是世界事实。</div>
+    </div></section>
+
+    <section id="dependencies"><div class="shell">
+      <h2>04. 依赖 DAG：运行调用不等于源码依赖</h2>
+      <p class="intro">运行时由 <code>application</code> 组织一次用例；源码层面则以稳定的公共 API 和极小 <code>kernel/contracts</code> 隔离领域模块。两种箭头不能混为一谈。</p>
+      <div class="grid two">
+        <article class="card"><p class="kicker">运行调用</p><h3>用例编排</h3><p><code>client → application → world / actors / content / interaction</code></p><p>应用层负责权限、幂等、查询组合与 Unit of Work；领域模块不相互取得内部对象。</p></article>
+        <article class="card"><p class="kicker">源码依赖</p><h3>只向稳定契约靠拢</h3><p><code>client → application → domain public APIs</code></p><p><code>world</code>、<code>actors</code>、<code>content</code>、<code>interaction</code> 仅依赖 <code>kernel/contracts</code>，彼此不导入内部实现。</p></article>
+      </div>
+      <div class="diagram" aria-label="源码依赖方向" style="margin-top:1rem">
+        <div class="node">client → application<small>仅调用公开用例</small></div><div class="node">application → domain APIs<small>编排公开端口</small></div><div class="node">domain modules → contracts<small>彼此不互相导入</small></div><div class="node emphasis">adapters → inward ports<small>实现内层声明的端口</small></div><div class="node">composition root<small>只负责组装</small></div>
+      </div>
+      <ul>
+        <li>源码依赖明确为 <code>adapters → ports/contracts</code>；<code>domain</code> 与 <code>application</code> 不依赖任何具体适配器。</li>
+        <li><code>composition root</code> 是唯一组装位置，选择具体适配器并连接端口。</li>
+        <li>禁止循环依赖：若两个领域模块需要交互，由应用用例编排，或在 <code>kernel/contracts</code> 形成更小的共享契约。</li>
+      </ul>
+      <div class="callout"><strong>适配器环，不是业务模块：</strong><code>sqlite</code>、<code>agent-runtime-dsh</code>、<code>platform-tauri</code> 与可选模型供应商均位于外环。替换其一不应要求重写领域规则。</div>
+    </div></section>
+
+    <section id="runtime"><div class="shell">
+      <h2>05. 最小物理部署与一次交互时序</h2>
+      <p class="intro">物理形态只包含一个桌面主进程，以及按需启动的 DSH bridge sidecar；没有微服务、容器、开放本机端口或独立数据库服务。</p>
+      <div class="grid two">
+        <article class="card"><p class="kicker">主进程</p><h3><code>hi-history</code> 桌面应用</h3><p>Tauri WebView、Rust 模块化核心与 SQLite 适配器在同一应用边界内运行。它是唯一可以打开 <code>save.sqlite</code> 写事务的进程。</p></article>
+        <article class="card"><p class="kicker">可选 sidecar</p><h3>DSH bridge</h3><p>通过版本化 stdio 协议被主进程管理；它能请求受限工具和提交提案，但世界提交只能走 <code>application → world</code> 命令端口。</p></article>
+      </div>
+      <ol>
+        <li><strong><code>client</code></strong> 将玩家输入发送给 <code>application</code>，附带主体和幂等键。</li>
+        <li><strong><code>application</code></strong> 校验权限，向 <code>content</code> 查询证据，并取得 <code>world</code>/<code>actors</code> 的受限投影。</li>
+        <li><strong><code>actors</code></strong> 依据可见信息形成 <code>ActionProposal</code>；可选 DSH 只能协助生成或编排这一提案。</li>
+        <li><strong><code>application</code></strong> 是唯一事务协调者：<code>world</code> 只裁决并返回 <code>WorldEvent</code>/<code>StateDiff</code>，<code>actors</code> 与 <code>interaction</code> 各自依据已裁决结果计算自己的状态变化；SQLite Unit of Work 适配器仅把这些模块结果在同一事务中提交。</li>
+        <li><strong><code>interaction</code></strong> 从已提交结果生成可见投影；<code>client</code> 只呈现投影，不回写领域对象。</li>
+      </ol>
+    </div></section>
+
+    <section id="data"><div class="shell">
+      <h2>06. 数据：两库、一个写入口、四类本地材料</h2>
+      <div class="grid three">
+        <article class="card"><p class="kicker">版本化只读</p><h3><code>content.sqlite</code></h3><p>史料实体、别名、来源、时间有效性与 FTS5 索引。随应用交付，但在协议上与应用版本分离；运行时不写。</p></article>
+        <article class="card"><p class="kicker">唯一可写</p><h3><code>save.sqlite</code></h3><p>玩家世界、演员状态、场景状态与迁移元数据。仅由 <code>application</code> Unit of Work 单写；内容包绝不覆盖它。</p></article>
+        <article class="card"><p class="kicker">可清理但保留策略不同</p><h3><code>runtime/</code> 与 <code>cache/</code></h3><p><code>runtime/</code> 保存有保留期限的脱敏 DSH 轨迹与诊断；<code>cache/</code> 只保存可随时重建的派生产物。存档只保留 <code>TraceLink</code>，不把运行轨迹当领域事实。</p></article>
+      </div>
+      <p class="intro">应用数据根目录固定表达为 <code>app-data/content.sqlite</code>、<code>save.sqlite</code>、<code>runtime/</code>、<code>cache/</code> 与可选 <code>models/</code>：内容库运行时只读；存档只保存领域状态、world journal、current state、snapshot、迁移元数据与 <code>TraceLink</code>；模型资产不可被当作可重建缓存。</p>
+      <div class="table-wrap"><table>
+        <caption><code>save.sqlite</code> 的恢复模型：既保留审计性，也避免把所有对象强制事件溯源。</caption>
+        <thead><tr><th>材料</th><th>用途</th><th>规则</th></tr></thead>
+        <tbody>
+          <tr><td data-label="材料">append-only event journal</td><td data-label="用途">记录已裁决的世界事件与必要原因</td><td data-label="规则">只追加；不是 Agent 会话日志，也不要求所有临时对象都以事件表示。</td></tr>
+          <tr><td data-label="材料">current state</td><td data-label="用途">快速读取当前世界、演员与场景状态</td><td data-label="规则">各所有权模块分别计算自己的变化，由 <code>application</code> 协调并由 Unit of Work 适配器与世界事件在同一事务中提交。</td></tr>
+          <tr><td data-label="材料">periodic snapshot</td><td data-label="用途">缩短恢复和回放距离</td><td data-label="规则">由已提交状态导出；可验证而非独立真相来源。</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li>密钥进入操作系统 keychain，不进入 SQLite、内容包、存档导出或日志。</li>
+        <li>使用 WAL 时，备份必须执行 checkpoint 或使用 SQLite backup API；禁止在运行中只热复制单个数据库文件。</li>
+        <li>崩溃或模型失败发生在提交前则丢弃提案；发生在提交后则按 journal、状态和快照恢复，绝不补写猜测的事件。</li>
+      </ul>
+    </div></section>
+
+    <section id="search"><div class="shell">
+      <h2>07. 搜索：先可判定，再谈语义增强</h2>
+      <p class="intro">唯一默认基线是<strong>结构化过滤 + 精确别名 + FTS5</strong>。查询结果必须带来源、版本和有效时间，且先按实体、时间、可见性等硬条件过滤。</p>
+      <div class="grid two">
+        <article class="card"><p class="kicker">默认纳入</p><h3>可解释检索</h3><p>别名表解决人名、官职、地名等精确匹配；FTS5 负责全文召回。检索只读 <code>content.sqlite</code>，不成为世界事实来源。</p></article>
+        <article class="card"><p class="kicker">暂不纳入</p><h3>向量召回与 <code>sqlite-vec</code></h3><p>不在默认技术栈中。只有真实语料上 Recall/MRR 出现显著提升，并且包体、许可证和目标平台均可接受时，才以 ADR 决定是否加入。</p></article>
+      </div>
+    </div></section>
+
+    <section id="dsh"><div class="shell">
+      <h2>08. DSH：可选能力，不是领域所有者</h2>
+      <p class="intro">DSH 的候选能力是会话、插件、工具、追踪和模型编排。它不拥有任何人物状态、世界事实、权限或事务；其全部世界影响必须收束为 <code>ActionProposal</code>。</p>
+      <div class="grid two">
+        <article class="card"><p class="kicker">允许</p><h3>受限 bridge 职责</h3><ul><li>通过版本化 stdio 协议管理会话与插件工具。</li><li>请求经过可见性过滤的查询投影。</li><li>产生可验证的提案与可清理脱敏轨迹。</li><li>在 feature flag 开启时调用已授权模型适配器。</li></ul></article>
+        <article class="card"><p class="kicker">禁止</p><h3>不可越过的边界</h3><ul><li>直接更新 <code>save.sqlite</code> 或访问 SQLite 业务表。</li><li>宣布或持久化世界事实、批准权限、开启事务。</li><li>把 session 或 trace 当作世界事件或人物记忆。</li><li>以未验证的跨平台 sidecar 打包能力作为交付前提。</li></ul></article>
+      </div>
+      <div class="callout warn"><strong>preview 防线：</strong>因 DSH 处于 developer preview，候选集成必须版本钉死、契约回放、feature flag 和失败降级。若 bridge 启动、协议协商或模型调用失败，主应用仍可读档、检索、执行确定性规则交互；其目标平台打包可行性尚未验证，不能写成“已能全平台 sidecar”。</div>
+    </div></section>
+
+    <section id="delivery"><div class="shell">
+      <h2>09. 产品化最低线与合同导向目录</h2>
+      <p class="intro">只对明确声明支持的平台验收。最低交付线是签名安装包、隔离的应用数据目录、迁移前备份和失败回滚，以及基础内容包随应用交付；手动签名完整包更新即可，自动更新与独立内容下载后置。</p>
+      <div class="grid two">
+        <article class="card"><p class="kicker">技术基线 · proposal</p><h3>少锁定、可验证</h3><p>Tauri 2 作为桌面外壳，Rust 模块化单体作为核心，SQLite + FTS5 为本地存储和搜索，TypeScript WebView UI 的具体框架留待交互原型验证；DSH bridge 是可选适配器。Rust SQLite 库或 ORM 不在缺乏证据时提前锁死。</p></article>
+        <article class="card"><p class="kicker">更新与恢复</p><h3>先保护存档</h3><p>应用升级先兼容检查，再备份、迁移和启动；失败则回滚到可恢复的备份。内容库可随安装包交付但拥有独立版本协议，绝不覆盖玩家存档。</p></article>
+      </div>
+      <div class="tree" aria-label="建议物理目录树"><code>hi-history/
+├── composition-root/       # 组装 ports 与具体 adapters
+├── kernel/contracts/       # 小型公开值对象、端口、事件契约
+├── modules/
+│   ├── client/             # WebView 命令边界与视图契约
+│   ├── application/        # 用例、权限、幂等、Unit of Work
+│   ├── world/              # 世界事实、规则、时间、事件
+│   ├── actors/             # 信念、目标、记忆、提案
+│   ├── content/            # 版本化只读内容与查询
+│   └── interaction/        # 场景、行为、可见投影
+├── adapters/
+│   ├── sqlite/             # 内容/存档端口实现
+│   ├── platform-tauri/     # 窗口、目录、keychain、打包边界
+│   ├── agent-runtime-dsh/  # 可选 stdio bridge
+│   └── model-provider/     # 可选供应商端口实现
+└── app-data/               # 运行时数据根目录
+    ├── content.sqlite      # 版本化只读内容与 FTS5
+    ├── save.sqlite         # 唯一可写玩家数据
+    ├── runtime/            # 有保留期限的脱敏轨迹与诊断
+    ├── cache/              # 可随时删除和重建的派生产物
+    └── models/             # 可选模型资产，不当作可重建缓存</code></div>
+      <p>此树只表达合同和依赖方向，不表示仓库已经有上述源码、目录或实现。</p>
+    </div></section>
+
+    <section id="failure"><div class="shell">
+      <h2>10. 故障降级</h2>
+      <div class="table-wrap"><table>
+        <caption>每种失败都应留下可解释的结果，不把不确定性写进世界。</caption>
+        <thead><tr><th>故障</th><th>处理</th><th>仍可用的能力</th></tr></thead>
+        <tbody>
+          <tr><td data-label="故障">DSH bridge 未启动、崩溃或协议不匹配</td><td data-label="处理">禁用 feature flag，保留脱敏诊断；不重试写入</td><td data-label="仍可用的能力">读档、FTS5 查询、确定性规则交互、模板化呈现</td></tr>
+          <tr><td data-label="故障">模型超时、取消或输出不合约</td><td data-label="处理">丢弃未提交提案；不打开事务，不自动补偿</td><td data-label="仍可用的能力">同一用例可走非模型路径，世界保持原状</td></tr>
+          <tr><td data-label="故障">内容库不兼容或校验失败</td><td data-label="处理">拒绝激活，继续使用上一个可验证内容版本</td><td data-label="仍可用的能力">既有存档与已验证内容</td></tr>
+          <tr><td data-label="故障">存档迁移或写事务失败</td><td data-label="处理">回滚事务，恢复迁移前备份；报告可操作错误</td><td data-label="仍可用的能力">旧版本可读的存档，不产生半迁移状态</td></tr>
+        </tbody>
+      </table></div>
+    </div></section>
+
+    <section id="acceptance"><div class="shell">
+      <h2>11. 验收断言与明确移除项</h2>
+      <p class="intro">以下是候选方案的可观察断言，不是本仓库已拥有的测试或发布证据。</p>
+      <ul class="checklist">
+        <li>任意世界事实只能通过 <code>application → world</code> 命令端口改变；UI、DSH、模型和 SQLite 适配器均不能绕过它。</li>
+        <li>重复提交同一幂等键不产生重复世界事件；<code>world</code>、<code>actors</code>、<code>interaction</code> 各自产生本模块变化，<code>application</code> 协调 Unit of Work 将其与事件原子提交，任何模块不得代写其他模块的状态。</li>
+        <li>人物提案不等于事实；只有裁决后的事件可进入 journal，人物信念不会反向篡改世界。</li>
+        <li>内容查询返回来源、内容版本和有效性依据；FTS5 在无向量能力时覆盖默认检索路径。</li>
+        <li>删除 <code>runtime/</code> 或 <code>cache/</code> 不损坏存档；存档仅通过 <code>TraceLink</code> 关联运行轨迹。</li>
+        <li>WAL 存档通过 checkpoint 或 backup API 备份和恢复；不以复制单一文件冒充热备份。</li>
+        <li>在声明支持的每个平台上，签名完整安装包可安装、创建隔离数据目录、升级前备份并在迁移失败后恢复。</li>
+        <li>DSH 被禁用或不可用时，应用可启动并执行非模型核心闭环；sidecar 打包能力须逐目标平台另行验证。</li>
+      </ul>
+      <div class="callout danger"><strong>明确不要：</strong>无账号、云存档、多人、MOD、图数据库、向量数据库、本地大模型默认包；无微服务、容器、独立数据库服务、开放本机端口；无默认自动更新或独立内容下载。任何重新引入均需说明新的所有权、依赖、数据迁移与验收，并以 ADR 作出选择。</div>
+    </div></section>
+
+    <section id="sources"><div class="shell">
+      <h2>12. 官方事实来源与重新核验</h2>
+      <p class="intro">以下链接用于限定候选能力，不证明本仓库已安装、打包或验证任何依赖。实现时须重新核验版本、许可、平台兼容性和官方表述。</p>
+      <ul>
+        <li><a href="https://deepseek.com/harness/en/">DeepSeek Harness 官方页</a>：developer preview、everything plugin 与 traceable 等当前官方能力表述的核验入口。</li>
+        <li><a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness GitHub 仓库</a>：版本、发布物与集成材料的重新核验入口。</li>
+        <li><a href="https://v2.tauri.app/develop/sidecar/">Tauri 2 Sidecar 文档</a>：sidecar 的打包与调用边界。</li>
+        <li><a href="https://www.sqlite.org/wal.html">SQLite WAL 文档</a>：WAL、检查点和备份时需要保留状态的约束。</li>
+        <li><a href="https://www.sqlite.org/fts5.html">SQLite FTS5 文档</a>：全文索引与查询能力的核验入口。</li>
+      </ul>
+    </div></section>
+  </main>
+
+  <footer class="shell"><p>状态：<code>proposal</code> · 日期：2026-08-26 · 本文提出候选模块边界，不代表选型、源码、打包、测试或发布已经完成。</p></footer>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>历史世界交互游戏：最小产品化技术方案</title>
+  <style>
+    :root {
+      --paper: #eef1ed;
+      --surface: #fbfcf8;
+      --ink: #1e2925;
+      --muted: #5f6d67;
+      --line: #cdd6d0;
+      --green: #205f4a;
+      --green-soft: #dcebe4;
+      --blue: #285f78;
+      --blue-soft: #dcebf1;
+      --amber: #835d20;
+      --amber-soft: #f5e9cd;
+      --red: #873f39;
+      --red-soft: #f1dfdc;
+      --violet: #65517b;
+      --shadow: 0 12px 30px rgba(29, 52, 43, .08);
+      --radius: 14px;
+      --content: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 90% 0%, rgba(40, 95, 120, .12), transparent 30rem),
+        var(--paper);
+      font-family: ui-serif, "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+      line-height: 1.7;
+    }
+    a { color: var(--green); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #c67635; outline-offset: 3px; border-radius: 3px; }
+    h1, h2, h3 { line-height: 1.25; letter-spacing: .015em; }
+    h1 { max-width: 15em; margin: 0; font-size: clamp(2.3rem, 6vw, 4.5rem); }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.65rem, 3.2vw, 2.45rem); }
+    h3 { margin: 0 0 .55rem; font-size: 1.15rem; }
+    p { margin: .55rem 0; }
+    ul, ol { padding-left: 1.3rem; }
+    li + li { margin-top: .28rem; }
+    code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+    code { padding: .08em .32em; border-radius: 4px; background: rgba(31, 52, 45, .09); }
+    .skip-link { position: fixed; left: 1rem; top: -5rem; z-index: 40; padding: .7rem 1rem; color: white; background: var(--ink); }
+    .skip-link:focus { top: 1rem; }
+    .shell { width: min(calc(100% - 2rem), var(--content)); margin-inline: auto; }
+    .hero { padding: clamp(3.4rem, 9vw, 7.5rem) 0 3rem; }
+    .eyebrow { margin-bottom: 1rem; color: var(--green); font: 750 .76rem/1.2 ui-sans-serif, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+    .lede { max-width: 860px; margin-top: 1.4rem; color: var(--muted); font-size: clamp(1.04rem, 2vw, 1.25rem); }
+    .chips { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.4rem; }
+    .chip { padding: .34rem .7rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(251, 252, 248, .72); font: 680 .78rem/1.2 ui-sans-serif, system-ui, sans-serif; }
+    .toc { position: sticky; top: 0; z-index: 20; border-block: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(12px); }
+    .toc ul { display: flex; gap: 1.15rem; margin: 0; padding: .82rem 0; overflow-x: auto; list-style: none; }
+    .toc li { margin: 0; white-space: nowrap; }
+    .toc a { color: var(--ink); font: 680 .81rem/1 ui-sans-serif, system-ui, sans-serif; text-decoration: none; }
+    main section { padding: clamp(3rem, 7vw, 5.6rem) 0; scroll-margin-top: 3.6rem; }
+    main section + section { border-top: 1px solid var(--line); }
+    .section-intro { max-width: 860px; margin-bottom: 1.6rem; color: var(--muted); font-size: 1.03rem; }
+    .grid { display: grid; gap: 1rem; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card { padding: 1.15rem; border: 1px solid var(--line); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 91%, transparent); box-shadow: var(--shadow); }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .kicker { color: var(--green); font: 750 .71rem/1.2 ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .callout { padding: 1rem 1.2rem; border-left: 4px solid var(--green); background: var(--green-soft); }
+    .callout.warn { border-left-color: var(--amber); background: var(--amber-soft); }
+    .callout.danger { border-left-color: var(--red); background: var(--red-soft); }
+    .decision { display: grid; grid-template-columns: 160px 1fr; gap: 1rem; padding: 1.1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    .decision-mark { color: var(--green); font: 800 .9rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+    .decision strong { display: block; margin-bottom: .35rem; font-size: 1.08rem; }
+    .table-wrap { margin: 1rem 0 1.6rem; overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+    table { width: 100%; border-collapse: collapse; font-size: .91rem; }
+    caption { padding: 1rem; color: var(--muted); text-align: left; font-style: italic; }
+    th, td { padding: .78rem .9rem; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    th { background: rgba(31, 95, 74, .07); font: 760 .78rem/1.35 ui-sans-serif, system-ui, sans-serif; }
+    tr:last-child td { border-bottom: 0; }
+    .tag { display: inline-block; padding: .12rem .45rem; border-radius: 999px; background: var(--green-soft); color: var(--green); font: 720 .7rem/1.45 ui-sans-serif, system-ui, sans-serif; white-space: nowrap; }
+    .tag.optional { background: var(--amber-soft); color: var(--amber); }
+    .tag.no { background: var(--red-soft); color: var(--red); }
+    .flow { display: grid; grid-template-columns: repeat(6, minmax(135px, 1fr)); gap: .6rem; overflow-x: auto; padding: .4rem 0; }
+    .flow-step { position: relative; min-width: 135px; padding: .9rem .7rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: center; font: 680 .81rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+    .flow-step:not(:last-child)::after { content: "→"; position: absolute; right: -.57rem; top: 50%; z-index: 2; transform: translateY(-50%); color: var(--green); font-size: 1.2rem; }
+    .flow-step small { display: block; margin-top: .25rem; color: var(--muted); font-weight: 500; }
+    .stack { display: grid; gap: .7rem; }
+    .stack-row { display: grid; grid-template-columns: 150px 1fr 160px; gap: 1rem; align-items: center; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .stack-row b { color: var(--green); }
+    .stack-row span:last-child { color: var(--muted); font-size: .85rem; text-align: right; }
+    .file-tree { padding: 1rem 1.2rem; overflow-x: auto; border-radius: 10px; color: #eef6f1; background: #1e2925; }
+    .file-tree code { padding: 0; color: inherit; background: none; white-space: pre; }
+    .checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; padding: 0; list-style: none; }
+    .checklist li { margin: 0; padding: .8rem 1rem .8rem 2.7rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); position: relative; }
+    .checklist li::before { content: "✓"; position: absolute; left: .9rem; color: var(--green); font-weight: 800; }
+    .sources li { overflow-wrap: anywhere; }
+    footer { padding: 2.5rem 0 4rem; color: var(--muted); font-size: .86rem; }
+
+    @media (max-width: 840px) {
+      .grid.three { grid-template-columns: 1fr; }
+      .stack-row { grid-template-columns: 110px 1fr; }
+      .stack-row span:last-child { grid-column: 2; text-align: left; }
+    }
+    @media (max-width: 680px) {
+      .grid.two, .checklist { grid-template-columns: 1fr; }
+      .decision { grid-template-columns: 1fr; }
+      .hero { padding-top: 3rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      .toc, .skip-link { display: none; }
+      body { background: white; }
+      .card, .decision, .table-wrap { box-shadow: none; break-inside: avoid; }
+      main section { padding: 1.6rem 0; }
+      a { color: inherit; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #17201d;
+        --surface: #202a26;
+        --ink: #edf2ee;
+        --muted: #b4c0ba;
+        --line: #3b4b44;
+        --green: #82c8aa;
+        --green-soft: #253e34;
+        --blue: #84bdd4;
+        --blue-soft: #253b44;
+        --amber: #dfbd7a;
+        --amber-soft: #463a24;
+        --red: #e3a09a;
+        --red-soft: #4a302d;
+        --shadow: none;
+      }
+      code { background: rgba(255, 255, 255, .08); }
+      .file-tree { background: #111815; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="hero shell">
+    <p class="eyebrow">Productization proposal · v0.1</p>
+    <h1>最小产品化技术方案</h1>
+    <p class="lede">把三系统九层的认知地图与六模块工程边界投影为一个用户可直接安装、无需另配数据库、能离线保存的桌面产品。本文是 <code>proposal</code>，只描述最小默认方案、替换条件和产品闭环，不代表已选定、已实现或已验证。</p>
+    <div class="chips" aria-label="默认技术栈">
+      <span class="chip">Tauri 2 客户端</span>
+      <span class="chip">Rust 模块化单体</span>
+      <span class="chip">SQLite + FTS5</span>
+      <span class="chip">可选 DSH bridge</span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="页内目录">
+    <div class="shell">
+      <ul>
+        <li><a href="#decision">结论</a></li>
+        <li><a href="#mapping">层级映射</a></li>
+        <li><a href="#storage">数据存储</a></li>
+        <li><a href="#search">搜索命中</a></li>
+        <li><a href="#client">客户端</a></li>
+        <li><a href="#delivery">安装更新</a></li>
+        <li><a href="#failure">故障降级</a></li>
+        <li><a href="#acceptance">验收</a></li>
+        <li><a href="#sources">依据</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="decision">
+      <div class="shell">
+        <h2>01. 默认结论</h2>
+        <p class="section-intro">默认方案针对单机、文本与数据驱动、长期存档的历史世界交互游戏。它优先解决安装门槛、数据权威性、搜索可解释性和升级不丢档。</p>
+        <div class="decision">
+          <div class="decision-mark">推荐基线</div>
+          <div>
+            <strong>Tauri 2 + Rust 模块化单体 + SQLite/FTS5</strong>
+            <p>安装包内带齐基础闭环所需组件；玩家不安装数据库、Node.js、Python 或本地服务。SQLite 保存内容与存档，FTS5 承担默认全文检索。DSH bridge 与模型是可拔除增强，不拥有世界真相。</p>
+          </div>
+        </div>
+        <div class="grid three" style="margin-top:1rem">
+          <article class="card">
+            <p class="kicker">必须成立</p>
+            <h3>无运维安装</h3>
+            <p>下载、安装、启动即可进入游戏。不得要求玩家配置数据库、容器、端口或命令行环境。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">必须成立</p>
+            <h3>单一权威写入</h3>
+            <p>L5 世界状态只能经规则校验后写入存档；UI、模型和 DSH 均不可直接改库。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">暂不包含</p>
+            <h3>非最小范围</h3>
+            <p>账号系统、云存档、多人联机、创意工坊和大型本地模型不进入基础安装包。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mapping">
+      <div class="shell">
+        <h2>02. 技术只服务于层级边界</h2>
+        <p class="section-intro">客户端不是新的业务权威层。L1—L3 投影到 <code>client</code>/<code>interaction</code>，L4 到 <code>actors</code>，L5 到 <code>world</code>，L6 到 <code>content</code>；L7 的稳定用例部分到 <code>application</code>，可选 Agent 运行经 DSH adapter；L8 经 <code>application</code> 的 Unit of Work 与 SQLite adapter 持久化，L9 是外环 adapters。</p>
+        <div class="stack" role="list" aria-label="运行栈与架构层映射">
+          <div class="stack-row" role="listitem"><b>桌面 UI</b><span>Tauri WebView 呈现对话、人物、地图、时间线与存档界面；只调用类型化命令。</span><span>L2 / L3</span></div>
+          <div class="stack-row" role="listitem"><b>Rust 模块化核心</b><span><code>application</code> 实现用例、权限、输入验证与唯一事务协调；<code>world</code> 是世界事实唯一裁决者。</span><span>L4—L8</span></div>
+          <div class="stack-row" role="listitem"><b>可选 DSH bridge</b><span>经版本化 stdio 协议提供 Agent 循环、工具调用和短期轨迹；只能提交提案，不能拥有领域状态。</span><span>L7 adapter</span></div>
+          <div class="stack-row" role="listitem"><b>SQLite adapter</b><span>原子提交 <code>application</code> 协调的模块变化；数据库文件不是业务权威层。</span><span>L8 → L9</span></div>
+          <div class="stack-row" role="listitem"><b>平台适配</b><span>文件目录、密钥、更新、日志与模型接口；不把供应商能力泄漏进领域规则。</span><span>L9</span></div>
+        </div>
+        <div class="callout danger" style="margin-top:1rem"><strong>禁止：</strong>WebView 直接执行 SQL；DSH 直接更新世界表；模型输出作为已发生事实；搜索索引反向成为权威数据源。</div>
+      </div>
+    </section>
+
+    <section id="storage">
+      <div class="shell">
+        <h2>03. 本地数据：SQLite，但不做“一锅库”</h2>
+        <p class="section-intro">SQLite 是嵌入式单文件数据库，不需要独立服务；事务、索引、JSON 字段和 FTS5 足以覆盖单机历史世界的结构化状态与全文搜索。关键不是只有一个文件，而是明确哪些数据可替换、哪些数据绝不能丢。</p>
+        <div class="grid three">
+          <article class="card">
+            <p class="kicker">随内容包更新</p>
+            <h3><code>content.sqlite</code></h3>
+            <p>史料来源、断言、人物与地点、别名、时间范围、关系、性格基线、文本切片和 FTS 索引。运行时主要只读，可校验后整体替换。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">不可覆盖的持久化副本</p>
+            <h3><code>save.sqlite</code></h3>
+            <p>保存领域状态、world journal、current state、periodic snapshot、迁移元数据和 <code>TraceLink</code>。不保存完整 DSH trace；只能迁移，不能被内容包覆盖。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">可重新生成</p>
+            <h3><code>runtime/</code> 与 <code>cache/</code></h3>
+            <p><code>runtime/</code> 保存有保留期限的脱敏轨迹与诊断；<code>cache/</code> 保存可随时重建的派生产物，不参与世界真相恢复。</p>
+          </article>
+        </div>
+        <div class="file-tree" style="margin-top:1rem" aria-label="用户数据目录示例"><code>app-data/
+├── content.sqlite           # 版本化、运行时只读内容与 FTS5
+├── save.sqlite              # 玩家领域状态与恢复材料
+├── backups/                 # 升级前滚动备份
+├── runtime/                 # 有保留期限的脱敏轨迹与诊断
+├── cache/
+│   └── search/              # 可重建检索缓存
+├── models/                  # 可选模型资产，不是缓存
+└── settings.json            # 非敏感设置</code></div>
+        <div class="table-wrap">
+          <table>
+            <caption>SQLite 的使用边界</caption>
+            <thead><tr><th>问题</th><th>最小处理</th><th>理由</th></tr></thead>
+            <tbody>
+              <tr><td>灵活内容字段</td><td>稳定字段关系化；来源扩展元数据可用 JSON</td><td>核心过滤仍可索引，避免把全部内容塞进不可约束的 JSON。</td></tr>
+              <tr><td>并发读写</td><td>Rust 核心集中写入；运行中可启用 WAL</td><td>允许检索读取与状态写入并行，但备份必须包含检查点策略，不能只复制主文件。</td></tr>
+              <tr><td>版本升级</td><td>每库记录 <code>schema_version</code>；迁移事务化</td><td>内容库与存档库独立演进，失败时能恢复旧存档。</td></tr>
+              <tr><td>跨库查询</td><td>应用核心按 ID 聚合；必要时只读 <code>ATTACH</code></td><td>保持内容包可替换，不让外键把玩家存档绑死在某一内容版本。</td></tr>
+              <tr><td>密钥</td><td>存操作系统密钥库，不进 SQLite</td><td>数据库备份、日志或导出不应携带模型供应商凭据。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="search">
+      <div class="shell">
+        <h2>04. 搜索命中率：先让数据可判定</h2>
+        <p class="section-intro">历史游戏中的“命中”不只是文本相似。结果必须同时满足人物身份、年代有效性、地点、来源可信度、当前世界分支和角色可见范围。默认只采用结构化过滤、精确别名与 FTS5。</p>
+        <div class="flow" aria-label="默认检索流程">
+          <div class="flow-step">查询归一化<small>繁简、异体、别名</small></div>
+          <div class="flow-step">精确命中<small>人物、官职、地名</small></div>
+          <div class="flow-step">范围过滤<small>时间、分支、可见性</small></div>
+          <div class="flow-step">FTS5 召回<small>trigram + BM25</small></div>
+          <div class="flow-step">融合与证据<small>重排、引用、去重</small></div>
+        </div>
+        <div class="grid two" style="margin-top:1rem">
+          <article class="card">
+            <p class="kicker">默认必选</p>
+            <h3>SQLite FTS5</h3>
+            <ul>
+              <li>中文文本使用 trigram 子串索引，结果按内置 BM25 与字段权重排序。</li>
+              <li>少于 3 个 Unicode 字符的查询不能依赖 trigram 全文匹配，先查人物别名、地名、官职等精确表。</li>
+              <li>正文、标题、人物名、来源名分别赋权；命中结果必须返回来源 ID 与有效时间。</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="kicker">后置扩展</p>
+            <h3>向量召回</h3>
+            <p>不进入默认基线。只有真实语料证明 FTS5 无法满足需求，并能说明包体、许可证、平台和可重建索引策略时，才以 ADR 讨论引入。</p>
+          </article>
+        </div>
+        <div class="callout warn" style="margin-top:1rem"><strong>最重要的命中率工程：</strong>维护实体规范名与别名、史料断言的生效/失效时间、人物可知范围、来源等级和世界分支 ID。没有这些字段，换更强的向量模型也会“语义相似但历史错误”。</div>
+        <div class="table-wrap">
+          <table>
+            <caption>检索质量门槛，不以“看起来像”代替可测量结果</caption>
+            <thead><tr><th>指标</th><th>验证什么</th><th>最低验收方式</th></tr></thead>
+            <tbody>
+              <tr><td><code>Recall@20</code></td><td>应找到的史料是否进入候选集</td><td>维护人工标注的真实问题集，并按人物/年代/查询长度分桶。</td></tr>
+              <tr><td><code>MRR@10</code> 或 <code>nDCG@10</code></td><td>高价值结果是否排在前面</td><td>对精确名、别名、描述性查询分别统计，不能只报平均值。</td></tr>
+              <tr><td>错误时代泄漏率</td><td>结果是否来自不可能的时间</td><td>对每条候选执行时间与世界分支硬过滤，目标为 0。</td></tr>
+              <tr><td>人物知识泄漏率</td><td>角色是否获得其不可能知道的信息</td><td>用可见性策略测试集验证，目标为 0。</td></tr>
+              <tr><td>P95 延迟 / 零结果率</td><td>本地体验是否稳定</td><td>在最低配置与冷启动下测量，并记录 FTS-only 降级表现。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="client">
+      <div class="shell">
+        <h2>05. 客户端外壳：默认 Tauri，保留引擎替换口</h2>
+        <p class="section-intro">这个产品当前的核心负载是对话、文本、人物关系、时间线和本地数据，不是实时物理与大型 3D 场景。因此默认采用 Tauri 2；如果体验目标后来变成强实时 2D/3D，再在 L2 更换 Godot，领域与数据契约不随之重写。</p>
+        <div class="table-wrap">
+          <table>
+            <caption>客户端方案选择</caption>
+            <thead><tr><th>方案</th><th>适合条件</th><th>代价</th><th>结论</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Tauri 2</strong></td><td>文本/数据主导；需要 Rust 本地核心、系统 WebView、可选 bridge 和原生安装包。</td><td>各平台 WebView 有差异，需要逐平台测试。</td><td><span class="tag">默认</span></td></tr>
+              <tr><td><strong>Electron</strong></td><td>团队完全依赖 Node/Chromium 行为或必须使用其成熟桌面插件生态。</td><td>需要随应用打包 Electron 运行时，分发体积与资源基线更高。</td><td><span class="tag optional">备选</span></td></tr>
+              <tr><td><strong>Godot</strong></td><td>镜头、动画、地图操作、实时渲染或物理成为核心玩法。</td><td>本地数据库、DSH 和业务 UI 需要更多桥接。</td><td><span class="tag optional">条件替换</span></td></tr>
+              <tr><td><strong>浏览器 + 本地服务</strong></td><td>仅内部原型或开发调试。</td><td>端口、服务生命周期与环境安装暴露给玩家。</td><td><span class="tag no">不作为产品</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <p class="kicker">进程边界</p>
+            <h3>UI → Rust → DSH</h3>
+            <p>WebView 只能调用白名单 Tauri commands。Rust 核心通过版本化 stdio 管理可选 DSH bridge，负责超时、取消、崩溃重启和协议检查；不公开监听端口。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">DSH 定位</p>
+            <h3>集成，不分叉</h3>
+            <p>通过自有 profile/plugin 把“检索史料、读取认知、提出意图、生成叙事”暴露为工具；固定兼容版本。DSH 当前仍是开发者预览，升级必须先通过轨迹回放与契约测试。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery">
+      <div class="shell">
+        <h2>06. 安装与存档必须分开</h2>
+        <p class="section-intro">应用、基础内容、模型资产和玩家存档具有不同生命周期。默认基础包随应用交付并保护存档；自动更新和独立内容下载属于后置扩展。</p>
+        <div class="grid three">
+          <article class="card">
+            <p class="kicker">基础安装包</p>
+            <h3>可以直接游玩</h3>
+            <p>Tauri 应用、Rust 核心、SQLite 能力、基础内容包、默认规则与离线降级资源。DSH 仅在启用且目标平台另行验证后随包；基础闭环不以它为前提。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">独立内容包</p>
+            <h3>小步更新</h3>
+            <p>后置扩展：只有出现独立内容分发需求并形成 ADR 后，才定义清单、哈希、兼容区间和原子切换。</p>
+          </article>
+          <article class="card">
+            <p class="kicker">可选模型包</p>
+            <h3>按设备安装</h3>
+            <p>大型本地对话或嵌入模型不随基础包强制分发。玩家可选下载；远程模型凭据放系统密钥库。</p>
+          </article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>桌面交付闭环</caption>
+            <thead><tr><th>阶段</th><th>最小措施</th><th>不可省略的失败处理</th></tr></thead>
+            <tbody>
+              <tr><td>构建</td><td>只为明确声明支持的平台构建；DSH 仅在该平台验证后随包。</td><td>构建产物记录版本、提交、依赖清单与哈希。</td></tr>
+              <tr><td>签名</td><td>按明确支持的平台签名；更新机制后置。</td><td>签名或哈希验证失败即拒绝安装。</td></tr>
+              <tr><td>首次启动</td><td>建立平台应用数据目录，复制或验证核心内容，创建存档库。</td><td>任何步骤失败都不留下半初始化存档。</td></tr>
+              <tr><td>应用升级</td><td>先检查协议和数据兼容，再备份存档、事务化迁移、启动新版本。</td><td>迁移失败恢复备份；不可静默启动不兼容版本。</td></tr>
+              <tr><td>内容升级</td><td>随应用更新基础内容；独立下载另以 ADR 设计。</td><td>内容库绝不覆盖玩家存档。</td></tr>
+              <tr><td>卸载/迁移</td><td>默认保留存档并明确提示；提供单文件导出/导入。</td><td>导出包含清单和校验，但不包含密钥与可重建缓存。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout"><strong>分发渠道原则：</strong>官网安装包、Steam 或其他商店只属于 L9 渠道适配。同一份存档和内容协议不因渠道改变；成就、云存档等渠道能力以后通过适配器加入。</div>
+      </div>
+    </section>
+
+    <section id="failure">
+      <div class="shell">
+        <h2>07. 产品必须在智能能力失败时仍然可用</h2>
+        <p class="section-intro">模型和 DSH 是增强交互的运行时，不是启动游戏、读取存档或维持世界一致性的前提。所有可选能力都要有明确降级路径。</p>
+        <div class="table-wrap">
+          <table>
+            <caption>关键故障与用户可理解的结果</caption>
+            <thead><tr><th>故障</th><th>自动处理</th><th>用户结果</th></tr></thead>
+            <tbody>
+              <tr><td>可重建检索缓存缺失或损坏</td><td>标记缓存失效并重建；检索继续走 FTS5。</td><td>仍可搜索，不影响世界状态。</td></tr>
+              <tr><td>DSH bridge 启动失败/版本不兼容</td><td>终止 bridge，保存脱敏诊断，禁用自由对话。</td><td>可读档、查看世界、使用规则化交互，不破坏状态。</td></tr>
+              <tr><td>已授权的本地/远程模型不可用</td><td>只在既有授权范围内切换备选适配器；均不可用时使用模板叙事。</td><td>世界推进仍由确定性规则完成，不以降级为由扩大数据出域。</td></tr>
+              <tr><td>基础内容不兼容或校验失败</td><td>拒绝激活并保留可恢复的已安装版本。</td><td>不产生半更新状态。</td></tr>
+              <tr><td>存档迁移失败</td><td>回滚事务并恢复升级前备份。</td><td>提示版本不兼容，不以空档继续运行。</td></tr>
+              <tr><td>应用崩溃</td><td>从已提交事件和最近快照恢复；未提交意图作废。</td><td>最多重做一个尚未确认的交互，不产生幽灵事件。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="acceptance">
+      <div class="shell">
+        <h2>08. 产品化最低验收</h2>
+        <p class="section-intro">满足以下条件，才能把“架构可以实现”称为“产品可以交付”。具体数值阈值应由目标设备和内容规模基准测试确定，本文不虚设性能数字。</p>
+        <ul class="checklist">
+          <li>全新系统无需数据库、Node.js、Python、容器或命令行即可安装启动。</li>
+          <li>断网时可创建/读取存档、推进确定性世界规则并使用 FTS5 搜索。</li>
+          <li>WebView、DSH、模型均无法绕过 Rust 核心直接写入权威世界状态。</li>
+          <li>检索结果带来源、有效时间和可见性依据；错误时代与人物知识泄漏测试为零。</li>
+          <li>缓存删除后能够自动重建；默认 FTS5 检索不依赖向量能力。</li>
+          <li>应用、基础内容、DSH 协议和存档分别版本化，并在启动前完成兼容检查。</li>
+          <li>更新被中断、内容损坏或迁移失败时，旧版本存档仍可恢复。</li>
+          <li>每个明确声明支持的平台均完成安装、升级、卸载和首次启动验证。</li>
+          <li>密钥不进入 SQLite、日志、存档导出或内容包；诊断日志默认脱敏。</li>
+          <li>同一事件日志在相同规则与随机种子下可重放到相同权威世界状态。</li>
+        </ul>
+        <div class="callout warn" style="margin-top:1rem"><strong>远程模型出域规则：</strong>默认关闭，首次启用必须明确告知并取得同意；只发送角色当下可见、完成最小化与脱敏的上下文，不发送完整存档、原始史料库或密钥。玩家拒绝后仍可使用本地 FTS5、规则交互和模板叙事。</div>
+        <div class="callout warn" style="margin-top:1rem"><strong>尚待真实数据决定：</strong>前端框架、嵌入模型、向量召回、最低硬件、是否内置本地对话模型、独立内容下载和平台范围。它们必须由语料命中率、延迟、包体、许可证和目标平台验证选择，而不是在架构文档中提前锁死。</div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="shell">
+        <h2>09. 官方资料依据</h2>
+        <p class="section-intro">以下资料用于核对能力边界，不代表本仓库已经引入相应依赖。版本与许可应在实际实现时重新锁定和审计。</p>
+        <ul class="sources">
+          <li><a href="https://www.sqlite.org/whentouse.html">SQLite Appropriate Uses</a>与<a href="https://www.sqlite.org/fts5.html">SQLite FTS5</a>：本地应用的嵌入式数据存储，以及 trigram 子串检索、短查询限制、BM25 排序与字段权重。</li>
+          <li><a href="https://www.sqlite.org/json1.html">SQLite JSON Functions</a>：SQLite 内置 JSON 能力及格式边界。</li>
+          <li><a href="https://www.sqlite.org/wal.html">SQLite Write-Ahead Logging</a>：WAL 并发、检查点以及复制数据库时必须保留 WAL 状态的注意事项。</li>
+          <li><a href="https://v2.tauri.app/concept/architecture/">Tauri 架构</a>、<a href="https://v2.tauri.app/develop/sidecar/">外部二进制</a>、<a href="https://v2.tauri.app/distribute/">桌面分发</a>与<a href="https://v2.tauri.app/plugin/updater/">更新器</a>：WebView/Rust 边界、sidecar、安装包与签名更新。</li>
+          <li><a href="https://www.electronjs.org/docs/latest/tutorial/distribution-overview">Electron 分发概览</a>：Electron 备选方案的打包、签名与更新要求。</li>
+          <li><a href="https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html">Godot 项目导出</a>：强实时 2D/3D 体验下的客户端引擎备选。</li>
+          <li><a href="https://deepseek.com/harness/en/">DeepSeek Harness 官方页</a>与<a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness GitHub 仓库</a>：developer preview、版本与集成材料的重新核验入口。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <p>状态：<code>proposal</code> · 文档版本 v0.1 · 不代表依赖已经安装、应用已经打包、平台已经验证或商店已经发布。</p>
+  </footer>
+</body>
+</html>
