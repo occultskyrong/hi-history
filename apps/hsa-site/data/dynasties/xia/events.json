@@ -1,0 +1,335 @@
+[
+  {
+    "id": "xia--2070-yu-founding",
+    "year": -2070,
+    "date": "传统年表排序锚点（约前2070，非精确纪年）",
+    "title": "禹受禅与夏的建立",
+    "summary": "传世文献把禹治水成功、受舜禅让与划分九州相连；禹的政治中心被置于中原。",
+    "people": [
+      "禹"
+    ],
+    "places": [
+      "阳城",
+      "中原"
+    ],
+    "topics": [
+      "建国",
+      "传统纪年"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 5,
+      "temporalReach": 4,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--2060-qi-succession",
+    "year": -2060,
+    "date": "传统年表排序锚点（约前2060，非精确纪年）",
+    "title": "启继位与世袭转折",
+    "summary": "传统叙事称禹死后启排除伯益并取得统治权；王位由禅让转向家族世袭；诸部族对这一变化并非同时接受。",
+    "people": [
+      "启"
+    ],
+    "places": [
+      "中原"
+    ],
+    "topics": [
+      "继承",
+      "制度"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 5,
+      "temporalReach": 4,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--2050-battle-gan",
+    "year": -2050,
+    "date": "传统年表排序锚点（约前2050，非精确纪年）",
+    "title": "甘之战",
+    "summary": "有扈氏拒绝启的统治安排；启在甘地誓师并交战；战后有扈氏被压服，世袭王权获得进一步巩固。",
+    "people": [
+      "启"
+    ],
+    "places": [
+      "甘"
+    ],
+    "topics": [
+      "战争",
+      "王权"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 2,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1970-taikang-loss",
+    "year": -1970,
+    "date": "传统年表排序锚点（约前1970，非精确纪年）",
+    "title": "太康失国",
+    "summary": "太康长期在外田猎，王畿控制松弛；后羿据守归途并夺取政权；夏后氏由此进入长期失势阶段。",
+    "people": [
+      "太康",
+      "后羿"
+    ],
+    "places": [
+      "斟鄩"
+    ],
+    "topics": [
+      "政变",
+      "王权"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1950-houyi-regency",
+    "year": -1950,
+    "date": "传统年表排序锚点（约前1950，非精确纪年）",
+    "title": "后羿代夏",
+    "summary": "后羿依靠东夷有穷氏武力控制夏政；他先立仲康、相等名义君主，继而自居统治中心；寒浞随后又取代后羿。",
+    "people": [
+      "后羿"
+    ],
+    "places": [
+      "穷石"
+    ],
+    "topics": [
+      "政权更迭"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1900-hanzhuo-usurpation",
+    "year": -1900,
+    "date": "传统年表排序锚点（约前1900，非精确纪年）",
+    "title": "寒浞夺取政权",
+    "summary": "寒浞利用后羿失去部众支持的时机发动袭杀；他控制有穷氏军事力量并攻灭相；少康一支被迫在诸侯间流亡。",
+    "people": [
+      "寒浞",
+      "少康"
+    ],
+    "places": [
+      "寒国"
+    ],
+    "topics": [
+      "政变",
+      "流亡"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1880-shaokang-restoration",
+    "year": -1880,
+    "date": "传统年表排序锚点（约前1880，非精确纪年）",
+    "title": "少康复国",
+    "summary": "少康先依附有虞氏并积聚田邑与军力；他联络斟灌、斟寻旧部，分别攻击寒浞及其子；夏后氏统治在传统叙事中得以恢复。",
+    "people": [
+      "少康"
+    ],
+    "places": [
+      "有虞",
+      "斟鄩"
+    ],
+    "topics": [
+      "复国",
+      "联盟"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 4,
+      "temporalReach": 4,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1850-zhu-succession",
+    "year": -1850,
+    "date": "传统年表排序锚点（约前1850，非精确纪年）",
+    "title": "杼继位",
+    "summary": "少康之后杼继承夏后氏统治；王权在复国后重新组织贡赋和军事；夏的活动范围继续向东方扩展。",
+    "people": [
+      "杼"
+    ],
+    "places": [
+      "中原"
+    ],
+    "topics": [
+      "继承",
+      "重建"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 2,
+      "narrativeCentrality": 2,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1750-zhu-eastern-campaign",
+    "year": -1750,
+    "date": "传统年表排序锚点（约前1750，非精确纪年）",
+    "title": "杼经营东夷",
+    "summary": "传世记载把杼与征伐东夷、制作甲胄相联系；夏后氏试图控制东方交通与贡赋。",
+    "people": [
+      "杼"
+    ],
+    "places": [
+      "东夷地区"
+    ],
+    "topics": [
+      "边疆",
+      "军事"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1680-kongjia-rule",
+    "year": -1680,
+    "date": "传统年表排序锚点（约前1680，非精确纪年）",
+    "title": "孔甲时期王权失序",
+    "summary": "传统文献称孔甲好方鬼神而疏于政事；诸侯与王室关系日益离散。",
+    "people": [
+      "孔甲"
+    ],
+    "places": [
+      "中原"
+    ],
+    "topics": [
+      "政治",
+      "史料辨析"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 2,
+      "temporalReach": 3,
+      "spatialReach": 2,
+      "narrativeCentrality": 3,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1620-jie-crisis",
+    "year": -1620,
+    "date": "传统年表排序锚点（约前1620，非精确纪年）",
+    "title": "桀在位与诸侯离心",
+    "summary": "夏桀加强征发并与多方诸侯冲突；商部族在成汤领导下逐步联合反夏力量；夏王室的军事与政治支持持续收缩。",
+    "people": [
+      "夏桀",
+      "成汤"
+    ],
+    "places": [
+      "斟鄩",
+      "亳"
+    ],
+    "topics": [
+      "政治危机",
+      "联盟"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "xia--1600-mingtiao",
+    "year": -1600,
+    "date": "传统年表排序锚点（约前1600，非精确纪年）",
+    "title": "鸣条之战与夏亡",
+    "summary": "成汤在与夏桀决裂后整合诸侯军队；双方在鸣条一带决战，夏军败退；桀被放逐，商取代夏成为传统王朝序列中的新中心。",
+    "people": [
+      "夏桀",
+      "成汤"
+    ],
+    "places": [
+      "鸣条"
+    ],
+    "topics": [
+      "战争",
+      "改朝换代"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 5,
+      "structuralChange": 5,
+      "temporalReach": 5,
+      "spatialReach": 4,
+      "narrativeCentrality": 5,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  }
+]

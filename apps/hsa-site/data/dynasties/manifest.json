@@ -1,0 +1,782 @@
+{
+  "version": "0.55.0",
+  "schemaVersion": 1,
+  "eventCount": 849,
+  "personCount": 1531,
+  "subEventCount": 277,
+  "sharedPeople": 2,
+  "dynasties": [
+    {
+      "id": "xia",
+      "name": "夏",
+      "years": "约前2070—约前1600",
+      "status": "published",
+      "counts": {
+        "events": 12,
+        "details": 12,
+        "processes": 0,
+        "people": 10
+      },
+      "periods": [
+        {
+          "id": "xia-traditional-foundation",
+          "name": "传统叙事中的建立与失国",
+          "years": "约前2070—约前1900",
+          "start": -2070,
+          "end": -1900,
+          "status": "published"
+        },
+        {
+          "id": "xia-late-traditional",
+          "name": "少康复国至夏商更替",
+          "years": "约前1899—约前1600",
+          "start": -1899,
+          "end": -1600,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "shang",
+      "name": "商",
+      "years": "约前1600—前1046",
+      "status": "published",
+      "counts": {
+        "events": 14,
+        "details": 14,
+        "processes": 0,
+        "people": 12
+      },
+      "periods": [
+        {
+          "id": "shang-early",
+          "name": "早商与多次迁都",
+          "years": "约前1600—约前1301",
+          "start": -1600,
+          "end": -1301,
+          "status": "published"
+        },
+        {
+          "id": "shang-yin",
+          "name": "殷墟晚商",
+          "years": "约前1300—前1046",
+          "start": -1300,
+          "end": -1046,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "zhou",
+      "name": "周",
+      "years": "前1046—前256",
+      "status": "published",
+      "counts": {
+        "events": 54,
+        "details": 54,
+        "processes": 0,
+        "people": 142
+      },
+      "periods": [
+        {
+          "id": "zhou-western",
+          "name": "西周",
+          "years": "前1046—前771",
+          "start": -1046,
+          "end": -771,
+          "status": "published"
+        },
+        {
+          "id": "zhou-spring-autumn",
+          "name": "东周·春秋",
+          "years": "前770—前476",
+          "start": -770,
+          "end": -476,
+          "status": "published"
+        },
+        {
+          "id": "zhou-warring-states",
+          "name": "东周·战国",
+          "years": "前475—前256",
+          "start": -475,
+          "end": -256,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "qin",
+      "name": "秦",
+      "years": "前221—前206",
+      "status": "published",
+      "counts": {
+        "events": 27,
+        "details": 27,
+        "processes": 0,
+        "people": 23
+      },
+      "periods": [
+        {
+          "id": "qin-unification",
+          "name": "统一与帝国建设",
+          "years": "前221—前210",
+          "start": -221,
+          "end": -210,
+          "status": "published"
+        },
+        {
+          "id": "qin-collapse",
+          "name": "秦末战争与覆亡",
+          "years": "前209—前206",
+          "start": -209,
+          "end": -206,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "han",
+      "name": "汉",
+      "years": "前206—220",
+      "status": "published",
+      "counts": {
+        "events": 94,
+        "details": 94,
+        "processes": 3,
+        "people": 161
+      },
+      "periods": [
+        {
+          "id": "han-founding",
+          "name": "楚汉战争与西汉建立",
+          "years": "前206—前180",
+          "start": -206,
+          "end": -180,
+          "status": "published"
+        },
+        {
+          "id": "han-wenjing",
+          "name": "文景治理与诸侯国调整",
+          "years": "前179—前141",
+          "start": -179,
+          "end": -141,
+          "status": "published"
+        },
+        {
+          "id": "han-wudi",
+          "name": "武帝扩张与国家重构",
+          "years": "前140—前87",
+          "start": -140,
+          "end": -87,
+          "status": "published"
+        },
+        {
+          "id": "han-zhaoxuan",
+          "name": "昭宣政治与西域经营",
+          "years": "前86—前49",
+          "start": -86,
+          "end": -49,
+          "status": "published"
+        },
+        {
+          "id": "han-late-western",
+          "name": "元成哀平、新莽与群雄过渡",
+          "years": "前48—24",
+          "start": -48,
+          "end": 24,
+          "status": "published"
+        },
+        {
+          "id": "han-eastern-restoration",
+          "name": "光武中兴与东汉重建",
+          "years": "25—88",
+          "start": 25,
+          "end": 88,
+          "status": "published"
+        },
+        {
+          "id": "han-mid-eastern",
+          "name": "外戚宦官与边疆变化",
+          "years": "89—159",
+          "start": 89,
+          "end": 159,
+          "status": "published"
+        },
+        {
+          "id": "han-collapse",
+          "name": "党锢、黄巾与汉末分裂",
+          "years": "160—220",
+          "start": 160,
+          "end": 220,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "three-kingdoms",
+      "name": "三国",
+      "years": "220—280",
+      "status": "published",
+      "counts": {
+        "events": 44,
+        "details": 44,
+        "processes": 0,
+        "people": 99
+      },
+      "periods": [
+        {
+          "id": "three-kingdoms-foundation",
+          "name": "魏蜀吴相继建国",
+          "years": "220—229",
+          "start": 220,
+          "end": 229,
+          "status": "published"
+        },
+        {
+          "id": "three-kingdoms-power-shift",
+          "name": "对峙与司马氏掌权",
+          "years": "230—263",
+          "start": 230,
+          "end": 263,
+          "status": "published"
+        },
+        {
+          "id": "three-kingdoms-ending",
+          "name": "蜀亡、晋代魏与吴亡",
+          "years": "264—280",
+          "start": 264,
+          "end": 280,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "jin-sixteen-kingdoms",
+      "name": "晋与十六国",
+      "years": "265—439",
+      "status": "published",
+      "counts": {
+        "events": 68,
+        "details": 68,
+        "processes": 0,
+        "people": 161
+      },
+      "periods": [
+        {
+          "id": "jin-western",
+          "name": "西晋统一与八王之乱",
+          "years": "265—304",
+          "start": 265,
+          "end": 304,
+          "status": "published"
+        },
+        {
+          "id": "jin-eastern-formation",
+          "name": "永嘉南渡与东晋前期",
+          "years": "305—383",
+          "start": 305,
+          "end": 383,
+          "status": "published"
+        },
+        {
+          "id": "jin-sixteen-kingdoms-rise",
+          "name": "北方诸国重组、东晋末局与十六国终结",
+          "years": "384—439",
+          "start": 384,
+          "end": 439,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "southern-northern-dynasties",
+      "name": "南北朝",
+      "years": "420—589",
+      "status": "published",
+      "counts": {
+        "events": 35,
+        "details": 35,
+        "processes": 0,
+        "people": 68
+      },
+      "periods": [
+        {
+          "id": "southern-northern-formation",
+          "name": "刘宋、北魏与南北格局形成",
+          "years": "420—523",
+          "start": 420,
+          "end": 523,
+          "status": "published"
+        },
+        {
+          "id": "southern-northern-division",
+          "name": "六镇之乱与东西魏、梁陈更替",
+          "years": "524—557",
+          "start": 524,
+          "end": 557,
+          "status": "published"
+        },
+        {
+          "id": "southern-northern-unification",
+          "name": "北周统一北方至隋灭陈",
+          "years": "558—589",
+          "start": 558,
+          "end": 589,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "sui",
+      "name": "隋",
+      "years": "581—618",
+      "status": "published",
+      "counts": {
+        "events": 32,
+        "details": 32,
+        "processes": 5,
+        "people": 36
+      },
+      "periods": [
+        {
+          "id": "sui-establishment",
+          "name": "隋文帝与统一",
+          "years": "581—603",
+          "start": 581,
+          "end": 603,
+          "status": "published"
+        },
+        {
+          "id": "sui-yangdi",
+          "name": "隋炀帝时期",
+          "years": "604—616",
+          "start": 604,
+          "end": 616,
+          "status": "published"
+        },
+        {
+          "id": "sui-collapse",
+          "name": "群雄与易代",
+          "years": "617—618",
+          "start": 617,
+          "end": 618,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "tang",
+      "name": "唐及同期东北、西南政权",
+      "years": "618—907（并立政权史事至926）",
+      "status": "published",
+      "counts": {
+        "events": 107,
+        "details": 107,
+        "processes": 8,
+        "people": 244
+      },
+      "periods": [
+        {
+          "id": "tang-founding",
+          "name": "建立初期",
+          "years": "618—626",
+          "start": 618,
+          "end": 626,
+          "status": "published"
+        },
+        {
+          "id": "tang-zhenguan-expansion",
+          "name": "贞观扩张",
+          "years": "627—649",
+          "start": 627,
+          "end": 649,
+          "status": "published"
+        },
+        {
+          "id": "tang-gaozong-wuzhou-expansion",
+          "name": "高宗与武周",
+          "years": "650—705",
+          "start": 650,
+          "end": 705,
+          "status": "published"
+        },
+        {
+          "id": "tang-kaiyuan-anshi",
+          "name": "开元至安史",
+          "years": "706—763",
+          "start": 706,
+          "end": 763,
+          "status": "published"
+        },
+        {
+          "id": "tang-middle-late",
+          "name": "中晚唐及渤海延续",
+          "years": "764—926",
+          "start": 764,
+          "end": 926,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "five-dynasties",
+      "name": "五代十国",
+      "years": "902—979",
+      "status": "published",
+      "counts": {
+        "events": 47,
+        "details": 47,
+        "processes": 9,
+        "people": 46
+      },
+      "periods": [
+        {
+          "id": "five-later-liang",
+          "name": "杨吴建国、后梁与诸国并立",
+          "years": "902—922",
+          "start": 902,
+          "end": 922,
+          "status": "published"
+        },
+        {
+          "id": "five-later-tang",
+          "name": "后唐扩张与重组",
+          "years": "923—935",
+          "start": 923,
+          "end": 935,
+          "status": "published"
+        },
+        {
+          "id": "five-later-jin",
+          "name": "后晋、契丹与南方政权",
+          "years": "936—946",
+          "start": 936,
+          "end": 946,
+          "status": "published"
+        },
+        {
+          "id": "five-later-han",
+          "name": "辽灭晋与后汉短局",
+          "years": "947—950",
+          "start": 947,
+          "end": 950,
+          "status": "published"
+        },
+        {
+          "id": "five-later-zhou",
+          "name": "后周改革与宋初鼎革",
+          "years": "951—960",
+          "start": 951,
+          "end": 960,
+          "status": "published"
+        },
+        {
+          "id": "five-kingdoms-end",
+          "name": "十国政权的次第收束",
+          "years": "961—979",
+          "start": 961,
+          "end": 979,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "liao",
+      "name": "辽与西辽",
+      "years": "916—1218",
+      "status": "published",
+      "counts": {
+        "events": 29,
+        "details": 29,
+        "processes": 0,
+        "people": 46
+      },
+      "periods": [
+        {
+          "id": "liao-foundation",
+          "name": "契丹建国与南下中原",
+          "years": "916—947",
+          "start": 916,
+          "end": 947,
+          "status": "published"
+        },
+        {
+          "id": "liao-song-fall",
+          "name": "宋辽对峙与辽末危机",
+          "years": "948—1123",
+          "start": 948,
+          "end": 1123,
+          "status": "published"
+        },
+        {
+          "id": "western-liao-continuation",
+          "name": "耶律大石西迁、金灭辽与西辽延续",
+          "years": "1124—1218",
+          "start": 1124,
+          "end": 1218,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "name": "宋与大理",
+      "years": "937—1279",
+      "status": "published",
+      "counts": {
+        "events": 68,
+        "details": 68,
+        "processes": 9,
+        "people": 92
+      },
+      "periods": [
+        {
+          "id": "northern-song-founding",
+          "name": "大理建立、北宋建国与统一",
+          "years": "937—1003",
+          "start": 937,
+          "end": 1003,
+          "status": "published"
+        },
+        {
+          "id": "northern-song-reform",
+          "name": "北宋和战与变法",
+          "years": "1004—1126",
+          "start": 1004,
+          "end": 1126,
+          "status": "published"
+        },
+        {
+          "id": "song-south-transition",
+          "name": "靖康与南渡",
+          "years": "1127—1141",
+          "start": 1127,
+          "end": 1141,
+          "status": "published"
+        },
+        {
+          "id": "southern-song-standoff",
+          "name": "南宋对峙时期",
+          "years": "1142—1233",
+          "start": 1142,
+          "end": 1233,
+          "status": "published"
+        },
+        {
+          "id": "southern-song-end",
+          "name": "南宋末局",
+          "years": "1234—1279",
+          "start": 1234,
+          "end": 1279,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "western-xia",
+      "name": "西夏",
+      "years": "1038—1227",
+      "status": "published",
+      "counts": {
+        "events": 20,
+        "details": 20,
+        "processes": 0,
+        "people": 26
+      },
+      "periods": [
+        {
+          "id": "western-xia-founding",
+          "name": "元昊建国与宋夏战争",
+          "years": "1038—1081",
+          "start": 1038,
+          "end": 1081,
+          "status": "published"
+        },
+        {
+          "id": "western-xia-late",
+          "name": "后期统治与蒙古灭夏",
+          "years": "1082—1227",
+          "start": 1082,
+          "end": 1227,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "jin",
+      "name": "金",
+      "years": "1115—1234",
+      "status": "published",
+      "counts": {
+        "events": 31,
+        "details": 31,
+        "processes": 0,
+        "people": 35
+      },
+      "periods": [
+        {
+          "id": "jin-rise",
+          "name": "建国、灭辽与灭北宋",
+          "years": "1115—1127",
+          "start": 1115,
+          "end": 1127,
+          "status": "published"
+        },
+        {
+          "id": "jin-standoff-fall",
+          "name": "宋金对峙与蒙古灭金",
+          "years": "1128—1234",
+          "start": 1128,
+          "end": 1234,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "yuan",
+      "name": "元与北元",
+      "years": "1271—1635",
+      "status": "published",
+      "counts": {
+        "events": 53,
+        "details": 53,
+        "processes": 1,
+        "people": 42
+      },
+      "periods": [
+        {
+          "id": "yuan-kublai",
+          "name": "世祖建元与统一",
+          "years": "1271—1294",
+          "start": 1271,
+          "end": 1294,
+          "status": "published"
+        },
+        {
+          "id": "yuan-middle",
+          "name": "成宗至仁宗",
+          "years": "1295—1322",
+          "start": 1295,
+          "end": 1322,
+          "status": "published"
+        },
+        {
+          "id": "yuan-succession",
+          "name": "英宗至文宗政局",
+          "years": "1323—1332",
+          "start": 1323,
+          "end": 1332,
+          "status": "published"
+        },
+        {
+          "id": "yuan-collapse",
+          "name": "顺帝、元末战争与北元延续",
+          "years": "1333—1635",
+          "start": 1333,
+          "end": 1635,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "ming",
+      "name": "明与南明",
+      "years": "1368—1662",
+      "status": "published",
+      "counts": {
+        "events": 62,
+        "details": 62,
+        "processes": 9,
+        "people": 152
+      },
+      "periods": [
+        {
+          "id": "ming-founding",
+          "name": "洪武建国与制度重构",
+          "years": "1368—1398",
+          "start": 1368,
+          "end": 1398,
+          "status": "published"
+        },
+        {
+          "id": "ming-yongle",
+          "name": "靖难、永乐与仁宣",
+          "years": "1399—1435",
+          "start": 1399,
+          "end": 1435,
+          "status": "published"
+        },
+        {
+          "id": "ming-mid",
+          "name": "土木之变至弘治",
+          "years": "1436—1505",
+          "start": 1436,
+          "end": 1505,
+          "status": "published"
+        },
+        {
+          "id": "ming-jiajing",
+          "name": "正德、嘉靖与隆庆",
+          "years": "1506—1572",
+          "start": 1506,
+          "end": 1572,
+          "status": "published"
+        },
+        {
+          "id": "ming-wanli",
+          "name": "万历改革、三大征与党争",
+          "years": "1573—1620",
+          "start": 1573,
+          "end": 1620,
+          "status": "published"
+        },
+        {
+          "id": "ming-collapse",
+          "name": "辽东危机、北京失守与南明延续",
+          "years": "1621—1662",
+          "start": 1621,
+          "end": 1662,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "qing",
+      "name": "后金与清",
+      "years": "1616—1912",
+      "status": "published",
+      "counts": {
+        "events": 52,
+        "details": 52,
+        "processes": 0,
+        "people": 134
+      },
+      "periods": [
+        {
+          "id": "qing-conquest",
+          "name": "后金建立、改号清、入关与南明战争",
+          "years": "1616—1661",
+          "start": 1616,
+          "end": 1661,
+          "status": "published"
+        },
+        {
+          "id": "qing-consolidation",
+          "name": "统一、改革与帝国扩张",
+          "years": "1662—1799",
+          "start": 1662,
+          "end": 1799,
+          "status": "published"
+        },
+        {
+          "id": "qing-crisis",
+          "name": "内外危机、改革与退位",
+          "years": "1800—1912",
+          "start": 1800,
+          "end": 1912,
+          "status": "published"
+        }
+      ]
+    }
+  ]
+}

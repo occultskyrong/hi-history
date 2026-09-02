@@ -1,0 +1,5835 @@
+{
+  "li-cunxu": {
+    "profile": {
+      "id": "li-cunxu",
+      "name": "李存勖",
+      "otherNames": [
+        "后唐庄宗"
+      ],
+      "period": "五代十国",
+      "identity": "晋王 · 后唐庄宗",
+      "bio": "继承河东晋国，923年灭后梁建后唐，926年死于兵变。",
+      "arc": "梁晋战争、灭梁灭蜀与兴教门兵变构成其迅速扩张又崩解的主线。"
+    },
+    "detail": {
+      "id": "li-cunxu",
+      "lifespan": "885—926",
+      "origin": "沙陀军事集团首领李克用之子。",
+      "roles": [
+        "晋王",
+        "后唐庄宗"
+      ],
+      "lifeStages": [
+        {
+          "years": "885—908",
+          "title": "河东继承人",
+          "text": "随父参与梁晋竞争。"
+        },
+        {
+          "years": "908—923",
+          "title": "晋王",
+          "text": "稳定河东并夺河北。"
+        },
+        {
+          "years": "923—926",
+          "title": "后唐庄宗",
+          "text": "灭梁、灭蜀后死于兵变。"
+        }
+      ],
+      "legacy": "梁晋战争、灭梁灭蜀与兴教门兵变构成其迅速扩张又崩解的主线。",
+      "sourceNote": "《旧五代史》卷27—30；《新五代史》卷5。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0908-jin-succession",
+        "year": 908,
+        "date": "开平二年正月",
+        "title": "李克用去世，李存勖继掌河东",
+        "summary": "晋王李克用去世，李存勖在太原继位，稳定内部后继续与后梁争夺河北。",
+        "people": [
+          "李克用",
+          "李存勖"
+        ],
+        "places": [
+          "太原",
+          "河东",
+          "河北"
+        ],
+        "topics": [
+          "晋国",
+          "继承",
+          "梁晋战争"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0914-yan-end",
+        "year": 914,
+        "date": "后梁乾化四年正月",
+        "title": "晋军攻破幽州，燕政权覆亡",
+        "summary": "李存勖军长期围攻幽州并切断外援，刘守光出逃被俘，燕政权结束，晋取得河北北部的重要基地。",
+        "people": [
+          "李存勖",
+          "刘守光"
+        ],
+        "places": [
+          "幽州",
+          "太原",
+          "沧州"
+        ],
+        "topics": [
+          "燕",
+          "晋",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0921-zhao-wangrong-killed",
+        "regimeIds": [
+          "zhao-wangrong"
+        ],
+        "year": 921,
+        "date": "921年三月",
+        "title": "张文礼杀王镕夺镇州，成德赵国易主",
+        "summary": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。",
+        "people": [
+          "王镕",
+          "张文礼",
+          "王昭诲",
+          "李存勖"
+        ],
+        "places": [
+          "镇州",
+          "成德",
+          "河北"
+        ],
+        "topics": [
+          "牙兵政变",
+          "藩镇易主",
+          "赵国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0923-later-tang",
+        "year": 923,
+        "date": "同光元年十月",
+        "title": "李存勖灭后梁，建立后唐",
+        "summary": "李存勖先在魏州称帝、国号唐，随后奇袭郓州并攻入开封，后梁末帝自杀。",
+        "people": [
+          "李存勖",
+          "朱友贞"
+        ],
+        "places": [
+          "魏州",
+          "郓州",
+          "开封",
+          "洛阳"
+        ],
+        "topics": [
+          "后唐",
+          "后梁灭亡",
+          "梁晋战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0924-qi-li-maozhen-submits",
+        "regimeIds": [
+          "qi-limaozhen"
+        ],
+        "year": 924,
+        "date": "924年正月",
+        "title": "李茂贞受后唐册封，岐国结束独立建制",
+        "summary": "后唐灭梁后，凤翔的李茂贞面对中原政权更替，未再沿用与后梁对抗时的独立姿态；他遣使向后唐表示臣属，要求以原有凤翔军镇及岐王旧号纳入新朝名分；庄宗改封李茂贞为秦王，凤翔的王府名义由此转为后唐藩封；册封并未改变凤翔在关中西部的军镇资源，却改变了其对外文书与朝贡关系；李茂贞仍据凤翔处理军政，后唐则以王爵和节度使体系确认其地位；同年李茂贞卒，子李从曮承接凤翔事务时不再以岐国名号自立；这次受封是岐王政权由唐末藩镇式自主转入五代藩镇秩序的一项具体手续。",
+        "people": [
+          "李茂贞",
+          "李存勖",
+          "李从曮"
+        ],
+        "places": [
+          "凤翔",
+          "洛阳",
+          "关中"
+        ],
+        "topics": [
+          "藩镇归附",
+          "后唐册封",
+          "岐国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0925-former-shu",
+        "year": 925,
+        "date": "同光三年十一月",
+        "title": "后唐出兵灭前蜀",
+        "summary": "后唐军由关中入蜀，前蜀后主王衍出降；后唐很快又因主将与朝廷矛盾陷入西川动荡。",
+        "people": [
+          "李存勖",
+          "王衍"
+        ],
+        "places": [
+          "成都",
+          "剑门",
+          "关中"
+        ],
+        "topics": [
+          "前蜀",
+          "后唐",
+          "统一战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0926-xingjiao",
+        "year": 926,
+        "date": "同光四年四月",
+        "title": "兴教门之变与李嗣源即位",
+        "summary": "后唐各地兵变扩大，李存勖在洛阳兴教门中流矢身亡，李嗣源随后入洛阳即位。",
+        "people": [
+          "李存勖",
+          "李嗣源"
+        ],
+        "places": [
+          "邺都",
+          "洛阳",
+          "兴教门"
+        ],
+        "topics": [
+          "后唐",
+          "兵变",
+          "皇位继承"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-01",
+        "date": "923年前",
+        "title": "河东控制河北并积累攻梁条件",
+        "role": "晋王",
+        "action": "整合河东军并向河北推进。",
+        "result": "后梁北线被压缩，晋军获得南下的出发点。"
+      },
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-02",
+        "date": "同光元年四月—五月",
+        "title": "魏州称帝建立后唐",
+        "role": "后唐庄宗",
+        "action": "在魏州称帝并以唐号发布军政命令。",
+        "result": "河东政权从地方晋王体系转为争夺中原的皇帝政权。"
+      },
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-03",
+        "date": "923年秋",
+        "title": "后唐奇袭郓州",
+        "role": "后唐统帅",
+        "action": "集中机动兵力突袭郓州。",
+        "result": "后梁东线防御松动，后唐获得继续南下的通道。"
+      },
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-04",
+        "date": "923年十月",
+        "title": "后唐攻入开封",
+        "role": "后唐皇帝、远征统帅",
+        "action": "率后唐军攻入开封并接管后梁中枢。",
+        "result": "后梁失去都城和继续组织全国抵抗的核心。"
+      },
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-05",
+        "date": "同光元年十月",
+        "title": "后梁末帝自杀，后梁灭亡",
+        "role": "后唐庄宗",
+        "action": "接管后梁宫城和官署。",
+        "result": "后唐成为中原主导政权。"
+      },
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-06",
+        "date": "923年末—924年",
+        "title": "后唐在洛阳重建中枢",
+        "role": "后唐庄宗",
+        "action": "在洛阳安排新朝廷并接收后梁官署。",
+        "result": "后唐取得中原王朝的行政中心，但地方治理和军队安置仍待完成。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-01",
+        "date": "926年三月",
+        "title": "邺都驻军发生兵变，庄宗派李嗣源北上处置",
+        "role": "后唐庄宗",
+        "action": "命李嗣源率军北上处置邺都兵变。",
+        "result": "中央暂时把平乱重任交给一名拥有独立声望的旧将。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-02",
+        "date": "926年三月",
+        "title": "李嗣源被兵变军裹挟，转而脱离庄宗控制",
+        "role": "后唐庄宗",
+        "action": "认定李嗣源无法继续受控并调集军队准备阻止其南下。",
+        "result": "平乱任务转化为中央与李嗣源集团的军事对抗。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-03",
+        "date": "926年三月末",
+        "title": "李嗣源向汴洛推进，庄宗调兵未能恢复军心",
+        "role": "后唐庄宗",
+        "action": "调兵防守洛阳并试图亲自稳定军心。",
+        "result": "皇帝仍控制宫城，却无法恢复各军对命令和奖赏的信任。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-04",
+        "date": "926年四月",
+        "title": "郭从谦发动兴教门之变，李存勖中箭身亡",
+        "role": "后唐庄宗",
+        "action": "亲自率近卫抵抗宫门兵变，受伤后死亡。",
+        "result": "庄宗政权失去最高统帅，洛阳中央迅速瓦解。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "li-keyong",
+        "count": 1
+      },
+      {
+        "personId": "liu-shouguang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-738b-9555",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5f20-6587-793c",
+        "count": 1
+      },
+      {
+        "personId": "corpus-738b-662d-8bf2",
+        "count": 1
+      },
+      {
+        "personId": "zhu-you-zhen",
+        "count": 1
+      },
+      {
+        "personId": "corpus-674e-8302-8d1e",
+        "count": 1
+      },
+      {
+        "personId": "corpus-674e-4ece-66ee",
+        "count": 1
+      }
+    ]
+  },
+  "li-siyuan": {
+    "profile": {
+      "id": "li-siyuan",
+      "name": "李嗣源",
+      "otherNames": [
+        "后唐明宗"
+      ],
+      "period": "五代十国",
+      "identity": "后唐明宗",
+      "bio": "庄宗时期大将，926年兵变后即位，调整后唐治理。",
+      "arc": "军功旧将、被迫脱离和入洛即位展示五代兵变中的个人选择与军队结构。"
+    },
+    "detail": {
+      "id": "li-siyuan",
+      "lifespan": "867—933",
+      "origin": "沙陀部将，李克用养子。",
+      "roles": [
+        "后唐明宗"
+      ],
+      "lifeStages": [
+        {
+          "years": "867—923",
+          "title": "河东将领",
+          "text": "长期随李克用父子征战。"
+        },
+        {
+          "years": "923—926",
+          "title": "后唐大将",
+          "text": "参与灭梁与镇压。"
+        },
+        {
+          "years": "926—933",
+          "title": "后唐明宗",
+          "text": "即位并调整财政用人。"
+        }
+      ],
+      "legacy": "军功旧将、被迫脱离和入洛即位展示五代兵变中的个人选择与军队结构。",
+      "sourceNote": "《旧五代史》卷35—44；《新五代史》卷6。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0926-xingjiao",
+        "year": 926,
+        "date": "同光四年四月",
+        "title": "兴教门之变与李嗣源即位",
+        "summary": "后唐各地兵变扩大，李存勖在洛阳兴教门中流矢身亡，李嗣源随后入洛阳即位。",
+        "people": [
+          "李存勖",
+          "李嗣源"
+        ],
+        "places": [
+          "邺都",
+          "洛阳",
+          "兴教门"
+        ],
+        "topics": [
+          "后唐",
+          "兵变",
+          "皇位继承"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0928-ganzhou-uyghur-renyu-tribute",
+        "regimeIds": [
+          "ganzhou-uyghur"
+        ],
+        "year": 928,
+        "date": "928年",
+        "title": "甘州回鹘仁裕入朝，后唐以舅甥礼相待",
+        "summary": "后唐天成三年，甘州回鹘首领仁裕遣使并亲自入朝，河西回鹘与中原朝廷的往来由此留下明确纪年；后唐朝廷按五代时期对回鹘的惯例，以亲属化的舅甥称谓回报使节；仁裕携带的朝贡物与礼仪往复，表明甘州并非只在河西走廊内部活动；甘州回鹘通过朝贡保持与中原的物资和政治联系，并没有因此成为后唐的内地州县。",
+        "people": [
+          "仁裕",
+          "李嗣源"
+        ],
+        "places": [
+          "甘州",
+          "洛阳",
+          "河西走廊"
+        ],
+        "topics": [
+          "朝贡",
+          "回鹘",
+          "后唐外交"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0930-an-chonghui",
+        "year": 930,
+        "date": "长兴元年—三年",
+        "title": "安重诲失势，后唐明宗朝权力重组",
+        "summary": "枢密使安重诲长期掌握军政后与藩镇、皇子冲突加深，李嗣源解除其职权并处死，中枢平衡被打破。",
+        "people": [
+          "李嗣源"
+        ],
+        "places": [
+          "洛阳",
+          "河中"
+        ],
+        "topics": [
+          "后唐",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": false
+      },
+      {
+        "id": "five-dynasties-0933-mingzong-death",
+        "year": 933,
+        "date": "长兴四年十一月",
+        "title": "明宗去世，后唐继承危机爆发",
+        "summary": "李嗣源病重时秦王李从荣试图控制宫城失败被杀；明宗随后去世，宋王李从厚即位，外镇不满迅速升级。",
+        "people": [
+          "李嗣源"
+        ],
+        "places": [
+          "洛阳",
+          "魏州",
+          "凤翔"
+        ],
+        "topics": [
+          "后唐",
+          "皇位"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-01",
+        "date": "926年三月",
+        "title": "邺都驻军发生兵变，庄宗派李嗣源北上处置",
+        "role": "后唐大将",
+        "action": "接受命令前往邺都，试图恢复军令。",
+        "result": "本人离开洛阳中枢并进入兵变军队控制范围。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-02",
+        "date": "926年三月",
+        "title": "李嗣源被兵变军裹挟，转而脱离庄宗控制",
+        "role": "后唐大将、兵变军拥戴对象",
+        "action": "在兵变军控制下接收部队并开始向南移动。",
+        "result": "李嗣源事实上脱离庄宗军令，成为另一权力中心。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-03",
+        "date": "926年三月末",
+        "title": "李嗣源向汴洛推进，庄宗调兵未能恢复军心",
+        "role": "北方军队统帅",
+        "action": "向汴州和洛阳方向推进，并接受沿途军队、官员归附。",
+        "result": "其集团获得粮道和进入都城的政治条件。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-04",
+        "date": "926年四月",
+        "title": "郭从谦发动兴教门之变，李存勖中箭身亡",
+        "role": "南下中的后唐大将",
+        "action": "继续率军逼近洛阳，并等待都城权力变化。",
+        "result": "庄宗死亡使其从外部对手变成最有实力的接收者。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-05",
+        "date": "926年四月",
+        "title": "李嗣源进入洛阳，接收官署与禁军",
+        "role": "后唐大将、权力接收者",
+        "action": "进入洛阳并接管宫城、官署与禁军，安抚旧臣。",
+        "result": "后唐中央没有长期停摆，军政资源转入李嗣源控制。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-05",
+        "date": "926年四月",
+        "title": "李嗣源进入洛阳，接收官署与禁军",
+        "role": "军政重组主持者",
+        "action": "保留后唐国号和主要官署，重新确认官员与军镇职权。",
+        "result": "旧制度获得连续运行，新主不必另建全部中央机构。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-06",
+        "date": "926年四月以后",
+        "title": "李嗣源即位，后唐由庄宗朝转入明宗朝",
+        "role": "后唐明宗",
+        "action": "在洛阳即皇帝位并重新任命朝臣、军镇。",
+        "result": "后唐中央完成权力交接，进入明宗统治。"
+      },
+      {
+        "processId": "five-dynasties-0926-xingjiao",
+        "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+        "subEventId": "five-xingjiao-06",
+        "date": "926年四月以后",
+        "title": "李嗣源即位，后唐由庄宗朝转入明宗朝",
+        "role": "新朝最高统帅",
+        "action": "重新安排参与兵变的军队和地方将领，防止拥立联盟立即分裂。",
+        "result": "政变被转化为可以继续运作的中央军政秩序。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      },
+      {
+        "personId": "corpus-4ec1-88d5",
+        "count": 1
+      }
+    ]
+  },
+  "zhu-you-zhen": {
+    "profile": {
+      "id": "zhu-you-zhen",
+      "name": "朱友贞",
+      "otherNames": [
+        "后梁末帝"
+      ],
+      "period": "五代十国",
+      "identity": "后梁末帝",
+      "bio": "912年即位，在梁晋战争持续失利、开封失守之际自杀，后梁灭亡。",
+      "arc": "仓促继位、前线失势与都城陷落构成其统治主线，不能与早已去世的朱温混同。"
+    },
+    "detail": {
+      "id": "zhu-you-zhen",
+      "lifespan": "888—923",
+      "origin": "后梁太祖朱温第三子。",
+      "roles": [
+        "后梁末帝"
+      ],
+      "lifeStages": [
+        {
+          "years": "888—912",
+          "title": "后梁宗室",
+          "text": "在朱温建立的政权中受封。"
+        },
+        {
+          "years": "912—923",
+          "title": "后梁皇帝",
+          "text": "持续与河东晋军争夺河北。"
+        },
+        {
+          "years": "923",
+          "title": "开封失守",
+          "text": "后唐军逼近后自杀，后梁皇统终结。"
+        }
+      ],
+      "legacy": "仓促继位、前线失势与都城陷落构成其统治主线，不能与早已去世的朱温混同。",
+      "sourceNote": "《旧五代史》卷10《梁书末帝纪》；《资治通鉴》卷272。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0923-later-tang",
+        "year": 923,
+        "date": "同光元年十月",
+        "title": "李存勖灭后梁，建立后唐",
+        "summary": "李存勖先在魏州称帝、国号唐，随后奇袭郓州并攻入开封，后梁末帝自杀。",
+        "people": [
+          "李存勖",
+          "朱友贞"
+        ],
+        "places": [
+          "魏州",
+          "郓州",
+          "开封",
+          "洛阳"
+        ],
+        "topics": [
+          "后唐",
+          "后梁灭亡",
+          "梁晋战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0923-later-tang",
+        "processTitle": "李存勖灭后梁：后唐取得中原主导权",
+        "subEventId": "five-dynasties-0923-later-tang-05",
+        "date": "同光元年十月",
+        "title": "后梁末帝自杀，后梁灭亡",
+        "role": "后梁末帝",
+        "action": "在后唐攻入开封后自杀。",
+        "result": "后梁皇帝系统终结。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "liu-shouguang": {
+    "profile": {
+      "id": "liu-shouguang",
+      "name": "刘守光",
+      "period": "五代十国",
+      "identity": "幽州节度使 · 燕帝",
+      "bio": "据幽州称帝建燕，后被李存勖攻灭。",
+      "arc": "父子内斗、幽州称帝与晋军围攻构成其短暂政权线。"
+    },
+    "detail": {
+      "id": "liu-shouguang",
+      "lifespan": "生年不详—914",
+      "origin": "深州乐寿人，刘仁恭之子。",
+      "roles": [
+        "幽州节度使",
+        "燕帝"
+      ],
+      "lifeStages": [
+        {
+          "years": "唐末",
+          "title": "幽州军镇",
+          "text": "在父亲刘仁恭集团中掌军。"
+        },
+        {
+          "years": "911",
+          "title": "称帝建燕",
+          "text": "以幽州为都。"
+        },
+        {
+          "years": "913—914",
+          "title": "败亡",
+          "text": "被晋军俘杀。"
+        }
+      ],
+      "legacy": "父子内斗、幽州称帝与晋军围攻构成其短暂政权线。",
+      "sourceNote": "《新五代史》卷39《刘守光传》；《资治通鉴》卷268—269。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0910-yan-yangwu",
+        "year": 910,
+        "date": "天祐七年前后",
+        "title": "燕、晋、梁争夺河北，杨吴稳固淮南",
+        "summary": "刘守光在幽州称帝建燕，梁晋围绕河北持续交战；与此同时杨吴在淮南形成相对稳定的军政体系。",
+        "people": [
+          "刘守光"
+        ],
+        "places": [
+          "幽州",
+          "河北",
+          "扬州"
+        ],
+        "topics": [
+          "燕",
+          "杨吴",
+          "并行政权"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0914-yan-end",
+        "year": 914,
+        "date": "后梁乾化四年正月",
+        "title": "晋军攻破幽州，燕政权覆亡",
+        "summary": "李存勖军长期围攻幽州并切断外援，刘守光出逃被俘，燕政权结束，晋取得河北北部的重要基地。",
+        "people": [
+          "李存勖",
+          "刘守光"
+        ],
+        "places": [
+          "幽州",
+          "太原",
+          "沧州"
+        ],
+        "topics": [
+          "燕",
+          "晋",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "yang-xingmi": {
+    "profile": {
+      "id": "yang-xingmi",
+      "name": "杨行密",
+      "period": "五代十国",
+      "identity": "吴王 · 淮南节度使",
+      "bio": "唐末控制淮南，奠定杨吴政权基础。",
+      "arc": "由地方军人、争夺扬州到建立吴国秩序，其遗产由徐氏掌权后延续。"
+    },
+    "detail": {
+      "id": "yang-xingmi",
+      "lifespan": "852—905",
+      "origin": "庐州合肥人。",
+      "roles": [
+        "吴王",
+        "淮南节度使"
+      ],
+      "lifeStages": [
+        {
+          "years": "852—887",
+          "title": "起兵与据庐州",
+          "text": "在淮南战争中崛起。"
+        },
+        {
+          "years": "887—902",
+          "title": "争夺淮南",
+          "text": "控制扬州并扩张。"
+        },
+        {
+          "years": "902—905",
+          "title": "吴王",
+          "text": "建立继承体系。"
+        }
+      ],
+      "legacy": "由地方军人、争夺扬州到建立吴国秩序，其遗产由徐氏掌权后延续。",
+      "sourceNote": "《新五代史》卷61《吴世家》；《十国春秋》吴卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0902-yangxingmi-wu-wang",
+        "year": 902,
+        "date": "902年",
+        "title": "唐封杨行密为吴王",
+        "summary": "天复二年，杨行密已据扬州、庐州等淮南州镇，与朱全忠控制的汴梁相持。唐昭宗在唐廷权力衰落的处境下下诏，封杨行密为吴王，仍以淮南节度使的军府为其统治骨架；杨行密接受王号后，并未迁离扬州赴朝，而是在扬州继续统率牙兵、处理盐运和漕粮；吴王名号使淮南各州向杨氏呈递文书时有了高于普通节度使的政治等级；他又以王府名义任命幕僚和将校，将淮南的战时军令同地方征收衔接；唐廷保留册封形式，实际无力派驻官员接管扬州；杨吴由此形成以唐朝封爵为外壳、以淮南军府为实质的区域政权。",
+        "people": [
+          "杨行密",
+          "唐昭宗"
+        ],
+        "places": [
+          "扬州",
+          "淮南",
+          "汴梁"
+        ],
+        "topics": [
+          "杨吴",
+          "唐末藩镇",
+          "册封"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5510-662d-5b97",
+        "count": 1
+      }
+    ]
+  },
+  "liu-yan": {
+    "profile": {
+      "id": "liu-yan",
+      "name": "刘龑",
+      "otherNames": [
+        "南汉高祖"
+      ],
+      "period": "五代十国",
+      "identity": "南汉高祖",
+      "bio": "917年在广州称帝，建立南汉。",
+      "arc": "海贸、岭南军镇和独立建国构成其政治生涯。"
+    },
+    "detail": {
+      "id": "liu-yan",
+      "lifespan": "889—942",
+      "origin": "祖籍上蔡，家族长期经营岭南。",
+      "roles": [
+        "南汉高祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "889—911",
+          "title": "岭南刘氏",
+          "text": "随兄长经营清海军。"
+        },
+        {
+          "years": "911—917",
+          "title": "接掌岭南",
+          "text": "稳定广州政权。"
+        },
+        {
+          "years": "917—942",
+          "title": "南汉皇帝",
+          "text": "建国并经营岭南。"
+        }
+      ],
+      "legacy": "海贸、岭南军镇和独立建国构成其政治生涯。",
+      "sourceNote": "《新五代史》卷65《南汉世家》；《十国春秋》南汉卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0917-southern-han",
+        "year": 917,
+        "date": "乾亨元年",
+        "title": "刘龑在广州称帝建立南汉",
+        "summary": "刘龑依托岭南军政与海贸资源在广州称帝，国号大越，次年改为汉。",
+        "people": [
+          "刘龑"
+        ],
+        "places": [
+          "广州",
+          "岭南",
+          "南海"
+        ],
+        "topics": [
+          "南汉",
+          "建国",
+          "海贸"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "qian-liu": {
+    "profile": {
+      "id": "qian-liu",
+      "name": "钱镠",
+      "otherNames": [
+        "吴越武肃王"
+      ],
+      "period": "五代十国",
+      "identity": "吴越武肃王",
+      "bio": "唐末平定两浙，历受中原王朝册封，建立吴越。",
+      "arc": "地方军人、两浙统治者与跨政权称臣者三重身份共同解释吴越稳定。"
+    },
+    "detail": {
+      "id": "qian-liu",
+      "lifespan": "852—932",
+      "origin": "杭州临安人。",
+      "roles": [
+        "吴越武肃王"
+      ],
+      "lifeStages": [
+        {
+          "years": "852—887",
+          "title": "乡兵起家",
+          "text": "参加两浙战争。"
+        },
+        {
+          "years": "887—907",
+          "title": "控制两浙",
+          "text": "获节度使和王爵。"
+        },
+        {
+          "years": "907—932",
+          "title": "吴越王",
+          "text": "经营水利、海贸与外交。"
+        }
+      ],
+      "legacy": "地方军人、两浙统治者与跨政权称臣者三重身份共同解释吴越稳定。",
+      "sourceNote": "《新五代史》卷67《吴越世家》；《十国春秋》吴越卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0918-wuyue",
+        "year": 918,
+        "date": "后梁贞明四年前后",
+        "title": "吴越在后梁秩序下经营两浙",
+        "summary": "钱镠在后梁册封体系下维持吴越统治，对中原王朝称臣，同时经营海塘、港口与地方秩序。",
+        "people": [
+          "钱镠"
+        ],
+        "places": [
+          "杭州",
+          "两浙",
+          "钱塘江"
+        ],
+        "topics": [
+          "吴越",
+          "水利",
+          "外交"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "wang-yan": {
+    "profile": {
+      "id": "wang-yan",
+      "name": "王衍",
+      "period": "五代十国",
+      "identity": "前蜀后主",
+      "bio": "继承前蜀，925年向后唐出降，次年遇害。",
+      "arc": "宫廷继承、边备松弛与快速亡国构成其生平主线。"
+    },
+    "detail": {
+      "id": "wang-yan",
+      "lifespan": "899—926",
+      "origin": "前蜀高祖王建幼子。",
+      "roles": [
+        "前蜀后主"
+      ],
+      "lifeStages": [
+        {
+          "years": "899—918",
+          "title": "蜀王子",
+          "text": "被立为继承人。"
+        },
+        {
+          "years": "918—925",
+          "title": "前蜀后主",
+          "text": "统治成都政权。"
+        },
+        {
+          "years": "925—926",
+          "title": "出降与遇害",
+          "text": "降后唐后被杀。"
+        }
+      ],
+      "legacy": "宫廷继承、边备松弛与快速亡国构成其生平主线。",
+      "sourceNote": "《新五代史》卷63《前蜀世家》；《十国春秋》前蜀卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0925-former-shu",
+        "year": 925,
+        "date": "同光三年十一月",
+        "title": "后唐出兵灭前蜀",
+        "summary": "后唐军由关中入蜀，前蜀后主王衍出降；后唐很快又因主将与朝廷矛盾陷入西川动荡。",
+        "people": [
+          "李存勖",
+          "王衍"
+        ],
+        "places": [
+          "成都",
+          "剑门",
+          "关中"
+        ],
+        "topics": [
+          "前蜀",
+          "后唐",
+          "统一战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "meng-zhixiang": {
+    "profile": {
+      "id": "meng-zhixiang",
+      "name": "孟知祥",
+      "otherNames": [
+        "后蜀高祖"
+      ],
+      "period": "五代十国",
+      "identity": "西川节度使 · 后蜀高祖",
+      "bio": "受后唐任命镇守西川，逐步独立并建立后蜀。",
+      "arc": "中原派任、西川自主与称帝说明军镇如何转化为十国王朝。"
+    },
+    "detail": {
+      "id": "meng-zhixiang",
+      "lifespan": "874—934",
+      "origin": "邢州龙冈人，后唐外戚与将领。",
+      "roles": [
+        "西川节度使",
+        "后蜀高祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "874—925",
+          "title": "后唐将领",
+          "text": "进入李克用家族网络。"
+        },
+        {
+          "years": "925—933",
+          "title": "西川经营",
+          "text": "接收前蜀并对抗中央。"
+        },
+        {
+          "years": "934",
+          "title": "建立后蜀",
+          "text": "称帝后不久去世。"
+        }
+      ],
+      "legacy": "中原派任、西川自主与称帝说明军镇如何转化为十国王朝。",
+      "sourceNote": "《新五代史》卷64《后蜀世家》；《十国春秋》后蜀卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0934-later-shu",
+        "year": 934,
+        "date": "明德元年",
+        "title": "孟知祥在成都称帝，后蜀建立",
+        "summary": "孟知祥在控制西川多年后于成都称帝，建立后蜀；不久去世，由孟昶继位。",
+        "people": [
+          "孟知祥",
+          "孟昶"
+        ],
+        "places": [
+          "成都",
+          "西川"
+        ],
+        "topics": [
+          "后蜀",
+          "建国",
+          "四川"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "meng-chang",
+        "count": 1
+      }
+    ]
+  },
+  "meng-chang": {
+    "profile": {
+      "id": "meng-chang",
+      "name": "孟昶",
+      "otherNames": [
+        "后蜀后主"
+      ],
+      "period": "五代十国",
+      "identity": "后蜀后主",
+      "bio": "继承后蜀统治三十余年，965年降宋。",
+      "arc": "长期守成、边防失衡与降宋构成四川政权最后阶段。"
+    },
+    "detail": {
+      "id": "meng-chang",
+      "lifespan": "919—965",
+      "origin": "孟知祥之子。",
+      "roles": [
+        "后蜀后主"
+      ],
+      "lifeStages": [
+        {
+          "years": "919—934",
+          "title": "西川继承人",
+          "text": "随父进入成都政权。"
+        },
+        {
+          "years": "934—964",
+          "title": "后蜀皇帝",
+          "text": "维持四川独立。"
+        },
+        {
+          "years": "965",
+          "title": "降宋",
+          "text": "成都开城后被迁开封。"
+        }
+      ],
+      "legacy": "长期守成、边防失衡与降宋构成四川政权最后阶段。",
+      "sourceNote": "《新五代史》卷64；《十国春秋》后蜀卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0934-later-shu",
+        "year": 934,
+        "date": "明德元年",
+        "title": "孟知祥在成都称帝，后蜀建立",
+        "summary": "孟知祥在控制西川多年后于成都称帝，建立后蜀；不久去世，由孟昶继位。",
+        "people": [
+          "孟知祥",
+          "孟昶"
+        ],
+        "places": [
+          "成都",
+          "西川"
+        ],
+        "topics": [
+          "后蜀",
+          "建国",
+          "四川"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0965-later-shu",
+        "year": 965,
+        "date": "乾德三年正月",
+        "title": "宋军灭后蜀",
+        "summary": "宋军分路入蜀，孟昶在成都出降，后蜀灭亡；接收后的军纪、赋税与地方反抗仍持续。",
+        "people": [
+          "赵匡胤",
+          "孟昶"
+        ],
+        "places": [
+          "成都",
+          "剑门",
+          "夔州"
+        ],
+        "topics": [
+          "后蜀",
+          "宋统一",
+          "四川"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "meng-zhixiang",
+        "count": 1
+      },
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  },
+  "shi-jingtang": {
+    "profile": {
+      "id": "shi-jingtang",
+      "name": "石敬瑭",
+      "otherNames": [
+        "后晋高祖"
+      ],
+      "period": "五代十国",
+      "identity": "河东节度使 · 后晋高祖",
+      "bio": "借契丹援军灭后唐，建立后晋并割让燕云十六州。",
+      "arc": "军镇自保、跨政权结盟和中原称帝使其成为辽晋关系的关键人物。"
+    },
+    "detail": {
+      "id": "shi-jingtang",
+      "lifespan": "892—942",
+      "origin": "沙陀人，后唐明宗女婿。",
+      "roles": [
+        "河东节度使",
+        "后晋高祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "892—933",
+          "title": "后唐将领",
+          "text": "以军功和婚姻进入核心。"
+        },
+        {
+          "years": "934—936",
+          "title": "镇河东与反叛",
+          "text": "因中央猜忌起兵。"
+        },
+        {
+          "years": "936—942",
+          "title": "后晋皇帝",
+          "text": "依契丹建国并维持臣属关系。"
+        }
+      ],
+      "legacy": "军镇自保、跨政权结盟和中原称帝使其成为辽晋关系的关键人物。",
+      "sourceNote": "《旧五代史》卷75—81；《新五代史》卷8。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0936-later-jin",
+        "year": 936,
+        "date": "天福元年十一月",
+        "title": "石敬瑭借契丹援助建立后晋",
+        "summary": "河东节度使石敬瑭反后唐，向契丹求援，在太原称帝；后唐灭亡，后晋进入洛阳。",
+        "people": [
+          "石敬瑭",
+          "李从珂",
+          "耶律德光"
+        ],
+        "places": [
+          "太原",
+          "洛阳",
+          "契丹"
+        ],
+        "topics": [
+          "后晋",
+          "契丹",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0942-shi-chonggui",
+        "year": 942,
+        "date": "天福七年六月",
+        "title": "石敬瑭去世，石重贵即位",
+        "summary": "后晋高祖石敬瑭去世后，重臣拥立侄儿石重贵而非幼子；新帝对契丹改称孙而不称臣，双方关系恶化。",
+        "people": [
+          "石敬瑭",
+          "耶律德光"
+        ],
+        "places": [
+          "开封",
+          "契丹上京"
+        ],
+        "topics": [
+          "后晋",
+          "皇位",
+          "契丹"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "liao-0936-sixteen-prefectures",
+        "year": 936,
+        "date": "936年",
+        "title": "援立石敬瑭与取得燕云",
+        "summary": "石敬瑭反后唐并向契丹求援；契丹军南下击败后唐援军，帮助其建立后晋；后晋割让燕云十六州并岁输财物。",
+        "people": [
+          "耶律德光",
+          "石敬瑭"
+        ],
+        "places": [
+          "太原",
+          "幽州"
+        ],
+        "topics": [
+          "外交",
+          "燕云"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-01",
+        "date": "934—936年",
+        "title": "河东与后唐中枢关系恶化",
+        "role": "河东节度使",
+        "action": "在太原据守并拒绝接受后唐中枢的调动安排。",
+        "result": "后唐必须以军事方式处理河东，而石敬瑭开始寻找外部援助。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-02",
+        "date": "936年夏",
+        "title": "石敬瑭向契丹求援",
+        "role": "河东反唐首领",
+        "action": "向契丹提出军事援助与政治条件。",
+        "result": "河东获得外部军事支持，但后晋未来的外交和边界成本被提前锁定。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-03",
+        "date": "936年秋",
+        "title": "契丹军南下援太原",
+        "role": "河东节度使",
+        "action": "依托契丹援军守住太原并继续反后唐。",
+        "result": "后晋建立的军事条件形成。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-04",
+        "date": "天福元年十一月",
+        "title": "太原称帝，后晋建立",
+        "role": "后晋高祖",
+        "action": "在太原即帝位，建立后晋。",
+        "result": "河东反叛获得中原皇帝名号。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-05",
+        "date": "936年冬—937年",
+        "title": "后唐防线崩溃，后晋进入洛阳",
+        "role": "后晋高祖",
+        "action": "随援军向中原推进并接管后唐旧地。",
+        "result": "后晋进入洛阳，后唐末帝失去政权。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-06",
+        "date": "936年后",
+        "title": "燕云十六州与臣属关系落地",
+        "role": "后晋高祖",
+        "action": "履行与契丹交换援军时形成的割地、称臣和岁输安排。",
+        "result": "后晋获得皇帝名号，但北方门户与外交自主空间收缩。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yelu-deguang",
+        "count": 3
+      },
+      {
+        "personId": "li-congke",
+        "count": 1
+      }
+    ]
+  },
+  "li-congke": {
+    "profile": {
+      "id": "li-congke",
+      "name": "李从珂",
+      "otherNames": [
+        "后唐末帝"
+      ],
+      "period": "五代十国",
+      "identity": "后唐末帝",
+      "bio": "以军功和政变取得帝位，在石敬瑭联辽起兵后失去河东与洛阳，最终自焚。",
+      "arc": "军功继承、宫廷夺位与军镇失控说明后唐末期中央权威的脆弱。"
+    },
+    "detail": {
+      "id": "li-congke",
+      "lifespan": "885—937",
+      "origin": "后唐明宗李嗣源养子。",
+      "roles": [
+        "后唐末帝"
+      ],
+      "lifeStages": [
+        {
+          "years": "885—933",
+          "title": "后唐将领",
+          "text": "随李嗣源征战并镇守地方。"
+        },
+        {
+          "years": "934",
+          "title": "起兵即位",
+          "text": "反对潞王调动并进入洛阳。"
+        },
+        {
+          "years": "936—937",
+          "title": "河东战争与败亡",
+          "text": "围攻太原失败，后晋军逼近洛阳后自焚。"
+        }
+      ],
+      "legacy": "军功继承、宫廷夺位与军镇失控说明后唐末期中央权威的脆弱。",
+      "sourceNote": "《旧五代史》卷48—50《唐书末帝纪》；《资治通鉴》卷279—280。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0936-later-jin",
+        "year": 936,
+        "date": "天福元年十一月",
+        "title": "石敬瑭借契丹援助建立后晋",
+        "summary": "河东节度使石敬瑭反后唐，向契丹求援，在太原称帝；后唐灭亡，后晋进入洛阳。",
+        "people": [
+          "石敬瑭",
+          "李从珂",
+          "耶律德光"
+        ],
+        "places": [
+          "太原",
+          "洛阳",
+          "契丹"
+        ],
+        "topics": [
+          "后晋",
+          "契丹",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-01",
+        "date": "934—936年",
+        "title": "河东与后唐中枢关系恶化",
+        "role": "后唐末帝",
+        "action": "调动河东军镇并派军围攻太原。",
+        "result": "中央与河东的猜疑转化为公开军事冲突。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "shi-jingtang",
+        "count": 1
+      },
+      {
+        "personId": "yelu-deguang",
+        "count": 1
+      }
+    ]
+  },
+  "yelu-deguang": {
+    "profile": {
+      "id": "yelu-deguang",
+      "name": "耶律德光",
+      "otherNames": [
+        "辽太宗"
+      ],
+      "period": "五代十国",
+      "identity": "辽太宗",
+      "bio": "继承契丹政权，扶立后晋并在947年灭晋入开封。",
+      "arc": "草原继承、燕云接收与中原远征连接辽从区域政权到帝国的扩张。"
+    },
+    "detail": {
+      "id": "yelu-deguang",
+      "lifespan": "902—947",
+      "origin": "辽太祖耶律阿保机次子。",
+      "roles": [
+        "辽太宗"
+      ],
+      "lifeStages": [
+        {
+          "years": "902—927",
+          "title": "契丹皇子",
+          "text": "参与早期扩张。"
+        },
+        {
+          "years": "927—936",
+          "title": "继位与南向",
+          "text": "稳定辽廷并介入河东。"
+        },
+        {
+          "years": "936—947",
+          "title": "燕云与灭晋",
+          "text": "取得十六州并进入开封。"
+        }
+      ],
+      "legacy": "草原继承、燕云接收与中原远征连接辽从区域政权到帝国的扩张。",
+      "sourceNote": "《辽史》卷3—4《太宗本纪》；《资治通鉴》后晋纪。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0936-later-jin",
+        "year": 936,
+        "date": "天福元年十一月",
+        "title": "石敬瑭借契丹援助建立后晋",
+        "summary": "河东节度使石敬瑭反后唐，向契丹求援，在太原称帝；后唐灭亡，后晋进入洛阳。",
+        "people": [
+          "石敬瑭",
+          "李从珂",
+          "耶律德光"
+        ],
+        "places": [
+          "太原",
+          "洛阳",
+          "契丹"
+        ],
+        "topics": [
+          "后晋",
+          "契丹",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0942-shi-chonggui",
+        "year": 942,
+        "date": "天福七年六月",
+        "title": "石敬瑭去世，石重贵即位",
+        "summary": "后晋高祖石敬瑭去世后，重臣拥立侄儿石重贵而非幼子；新帝对契丹改称孙而不称臣，双方关系恶化。",
+        "people": [
+          "石敬瑭",
+          "耶律德光"
+        ],
+        "places": [
+          "开封",
+          "契丹上京"
+        ],
+        "topics": [
+          "后晋",
+          "皇位",
+          "契丹"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0943-jin-liao-war",
+        "year": 943,
+        "date": "开运元年前后",
+        "title": "后晋与契丹战争全面爆发",
+        "summary": "契丹多路南下，后晋动员河北军镇迎战；前线反复胜负和将领离心使开封防线逐步失去可靠屏障。",
+        "people": [
+          "耶律德光"
+        ],
+        "places": [
+          "河北",
+          "澶州",
+          "恒州"
+        ],
+        "topics": [
+          "后晋",
+          "契丹",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": false
+      },
+      {
+        "id": "five-dynasties-0946-khitan-invasion",
+        "year": 946,
+        "date": "开运三年冬",
+        "title": "杜重威降契丹，后晋北方主力瓦解",
+        "summary": "后晋主力北进后被契丹军包围，统帅杜重威率军投降；耶律德光由河北直趋开封，后晋灭亡。",
+        "people": [
+          "耶律德光"
+        ],
+        "places": [
+          "中渡桥",
+          "恒州",
+          "开封"
+        ],
+        "topics": [
+          "后晋",
+          "契丹",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0947-khitan-kaifeng",
+        "year": 947,
+        "date": "开运四年正月",
+        "title": "契丹灭后晋并进入开封",
+        "summary": "后晋出帝停止对契丹称臣后战争升级，契丹主耶律德光攻入开封、后晋灭亡，并改国号为辽。",
+        "people": [
+          "耶律德光",
+          "石重贵"
+        ],
+        "places": [
+          "开封",
+          "契丹",
+          "中原"
+        ],
+        "topics": [
+          "辽",
+          "后晋灭亡",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "liao-0927-taizong-accession",
+        "year": 927,
+        "date": "天显元年",
+        "title": "耶律德光即位为辽太宗",
+        "summary": "天显元年，辽太祖耶律阿保机死后，契丹统治集团首先面对皇位继承与诸部归属的紧张局面；述律后并未立即依长子耶律倍继统，而以其在军政中的影响支持次子耶律德光掌握朝政；耶律倍为避免宗室冲突接受安排，耶律德光遂在群臣拥戴下即皇帝位，继续使用天显年号；新帝须同时维持对渤海故地、北方诸部和汉地降附者的控制，继位因此与军队统属不可分割；他保留阿保机时期南北面制度并逐步加强皇帝对契丹与汉人事务的分掌；辽朝没有因皇位竞争立即分裂，但耶律倍失位的安排仍为宗室关系留下长期阴影。",
+        "people": [
+          "耶律德光",
+          "述律后",
+          "耶律倍",
+          "耶律阿保机"
+        ],
+        "places": [
+          "上京",
+          "契丹",
+          "渤海故地",
+          "燕云"
+        ],
+        "topics": [
+          "皇位继承",
+          "契丹政治",
+          "辽太宗"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "liao-0936-sixteen-prefectures",
+        "year": 936,
+        "date": "936年",
+        "title": "援立石敬瑭与取得燕云",
+        "summary": "石敬瑭反后唐并向契丹求援；契丹军南下击败后唐援军，帮助其建立后晋；后晋割让燕云十六州并岁输财物。",
+        "people": [
+          "耶律德光",
+          "石敬瑭"
+        ],
+        "places": [
+          "太原",
+          "幽州"
+        ],
+        "topics": [
+          "外交",
+          "燕云"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "liao-0947-north-retreat",
+        "year": 947,
+        "date": "947年",
+        "title": "辽军北撤与中原失控",
+        "summary": "辽军在中原征发引起地方反抗，各地军镇拒绝服从；耶律德光决定率军北返；他途中病逝，辽放弃直接统治中原腹地。",
+        "people": [
+          "耶律德光"
+        ],
+        "places": [
+          "栾城"
+        ],
+        "topics": [
+          "撤军",
+          "治理"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "liao-0947-kaifeng",
+        "year": 947,
+        "date": "947年",
+        "title": "灭后晋与进入开封",
+        "summary": "后晋出帝拒绝继续臣属契丹，双方多次交战；耶律德光南下攻入开封，后晋灭亡；他改国号大辽，但因中原反抗与补给压力北撤。",
+        "people": [
+          "耶律德光"
+        ],
+        "places": [
+          "开封"
+        ],
+        "topics": [
+          "战争",
+          "国号"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-02",
+        "date": "936年夏",
+        "title": "石敬瑭向契丹求援",
+        "role": "辽太宗",
+        "action": "接受援助请求并准备南下。",
+        "result": "辽军取得介入中原权力竞争的正当理由和战略机会。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-03",
+        "date": "936年秋",
+        "title": "契丹军南下援太原",
+        "role": "辽军统帅",
+        "action": "率军南下并与石敬瑭军会合。",
+        "result": "后唐军无法继续以原有部署围困太原。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-05",
+        "date": "936年冬—937年",
+        "title": "后唐防线崩溃，后晋进入洛阳",
+        "role": "辽太宗",
+        "action": "以援助后晋为名推动后唐退让。",
+        "result": "契丹获得燕云和中原政治影响力。"
+      },
+      {
+        "processId": "five-dynasties-0936-later-jin",
+        "processTitle": "石敬瑭借契丹建立后晋：援军、称帝与割地",
+        "subEventId": "five-dynasties-0936-later-jin-06",
+        "date": "936年后",
+        "title": "燕云十六州与臣属关系落地",
+        "role": "辽太宗",
+        "action": "接收燕云并维持对后晋的宗主关系。",
+        "result": "辽控制南下战略通道，宋、辽关系的后续结构由此形成。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-01",
+        "date": "942—946年",
+        "title": "后晋改变对契丹的依附关系",
+        "role": "辽太宗",
+        "action": "要求后晋维持既有臣属和边界安排。",
+        "result": "谈判失败后准备以军事行动解决争议。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-02",
+        "date": "开运四年正月",
+        "title": "辽军南下突破后晋防线",
+        "role": "辽军统帅",
+        "action": "率军越过后晋北方防线向开封推进。",
+        "result": "后晋失去在河北组织长期防御的时间。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-03",
+        "date": "947年正月",
+        "title": "契丹进入开封，后晋灭亡",
+        "role": "辽太宗",
+        "action": "进入开封并接管后晋中枢。",
+        "result": "辽取得中原皇帝名号和开封行政资源。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-04",
+        "date": "947年春",
+        "title": "辽改国号并试图接管中原",
+        "role": "辽太宗",
+        "action": "在开封使用辽的皇帝名号并安排中原接管。",
+        "result": "辽获得短暂的中原中央控制，但基层执行困难迅速暴露。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-05",
+        "date": "947年春夏",
+        "title": "中原反抗与供给压力累积",
+        "role": "辽太宗",
+        "action": "在中原维持驻军并试图收取供给。",
+        "result": "辽军的长期占领能力受到运输和地方抵抗限制。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-06",
+        "date": "947年夏",
+        "title": "辽军北撤，中原权力真空出现",
+        "role": "辽太宗",
+        "action": "在中原占领成本上升后北撤。",
+        "result": "辽暂时放弃直接控制开封。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "shi-jingtang",
+        "count": 3
+      },
+      {
+        "personId": "li-congke",
+        "count": 1
+      },
+      {
+        "personId": "shi-chonggui",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8ff0-5f8b-540e",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8036-5f8b-500d",
+        "count": 1
+      },
+      {
+        "personId": "completion-liao-0916-founding-8036-5f8b-963f-4fdd-673a",
+        "count": 1
+      }
+    ]
+  },
+  "shi-chonggui": {
+    "profile": {
+      "id": "shi-chonggui",
+      "name": "石重贵",
+      "otherNames": [
+        "后晋出帝"
+      ],
+      "period": "五代十国",
+      "identity": "后晋出帝",
+      "bio": "942年继位后改变对契丹的臣属姿态，战争失利，于947年在开封出降。",
+      "arc": "继统、外交转向、边防瓦解与出降串联后晋最后五年的决策与后果。"
+    },
+    "detail": {
+      "id": "shi-chonggui",
+      "lifespan": "914—974",
+      "origin": "后晋高祖石敬瑭侄。",
+      "roles": [
+        "后晋出帝"
+      ],
+      "lifeStages": [
+        {
+          "years": "914—942",
+          "title": "后晋宗室",
+          "text": "随石氏集团进入中原政权。"
+        },
+        {
+          "years": "942—946",
+          "title": "后晋皇帝",
+          "text": "调整对辽关系并多次交战。"
+        },
+        {
+          "years": "947—974",
+          "title": "亡国与北迁",
+          "text": "开封陷落后被辽迁置。"
+        }
+      ],
+      "legacy": "继统、外交转向、边防瓦解与出降串联后晋最后五年的决策与后果。",
+      "sourceNote": "《旧五代史》卷84—85《晋书少帝纪》；《资治通鉴》卷286。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0947-khitan-kaifeng",
+        "year": 947,
+        "date": "开运四年正月",
+        "title": "契丹灭后晋并进入开封",
+        "summary": "后晋出帝停止对契丹称臣后战争升级，契丹主耶律德光攻入开封、后晋灭亡，并改国号为辽。",
+        "people": [
+          "耶律德光",
+          "石重贵"
+        ],
+        "places": [
+          "开封",
+          "契丹",
+          "中原"
+        ],
+        "topics": [
+          "辽",
+          "后晋灭亡",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-01",
+        "date": "942—946年",
+        "title": "后晋改变对契丹的依附关系",
+        "role": "后晋出帝",
+        "action": "在继承后试图降低对契丹的臣属姿态。",
+        "result": "契丹把后晋政策变化视为挑战，战争风险上升。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-02",
+        "date": "开运四年正月",
+        "title": "辽军南下突破后晋防线",
+        "role": "后晋出帝",
+        "action": "尝试调动中原军队应对南下。",
+        "result": "中央命令难以穿透州镇离散，防线继续瓦解。"
+      },
+      {
+        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processTitle": "契丹灭后晋并进入开封",
+        "subEventId": "five-dynasties-0947-khitan-kaifeng-03",
+        "date": "947年正月",
+        "title": "契丹进入开封，后晋灭亡",
+        "role": "后晋出帝",
+        "action": "在开封失守后出降。",
+        "result": "后晋皇统终止，后晋宗室被置于辽军控制下。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yelu-deguang",
+        "count": 1
+      }
+    ]
+  },
+  "li-bian": {
+    "profile": {
+      "id": "li-bian",
+      "name": "李昪",
+      "otherNames": [
+        "徐知诰",
+        "南唐烈祖"
+      ],
+      "period": "五代十国",
+      "identity": "齐帝 · 南唐烈祖",
+      "bio": "掌握杨吴中枢后于937年受禅建齐，939年恢复李姓并改国号唐。",
+      "arc": "养子身份、吴国权臣和唐室法统建构共同塑造其政治路线。"
+    },
+    "detail": {
+      "id": "li-bian",
+      "lifespan": "889—943",
+      "origin": "徐州人，原名徐知诰，徐温养子。",
+      "roles": [
+        "齐帝",
+        "南唐烈祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "889—909",
+          "title": "战乱与收养",
+          "text": "进入徐温家族。"
+        },
+        {
+          "years": "909—937",
+          "title": "控制杨吴",
+          "text": "逐步掌握军政。"
+        },
+        {
+          "years": "937—943",
+          "title": "建齐改唐",
+          "text": "受禅称帝并经营江淮。"
+        }
+      ],
+      "legacy": "养子身份、吴国权臣和唐室法统建构共同塑造其政治路线。",
+      "sourceNote": "《新五代史》卷62《南唐世家》；《十国春秋》南唐卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0937-southern-tang",
+        "year": 937,
+        "date": "升元元年—升元三年",
+        "title": "徐知诰代吴建齐，后改国号唐",
+        "summary": "掌握杨吴军政的徐知诰于937年接受禅让、先建国号齐；939年恢复李姓、改名李昪并改国号为唐，后世称南唐。",
+        "people": [
+          "李昪"
+        ],
+        "places": [
+          "金陵",
+          "扬州",
+          "江淮"
+        ],
+        "topics": [
+          "南唐",
+          "杨吴",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "li-jing-southern-tang": {
+    "profile": {
+      "id": "li-jing-southern-tang",
+      "name": "李璟",
+      "otherNames": [
+        "南唐元宗"
+      ],
+      "period": "五代十国",
+      "identity": "南唐元宗",
+      "bio": "继承南唐，先扩张闽楚，后在后周进攻下失去淮南。",
+      "arc": "扩张、接收失败和对后周称臣构成南唐由盛转守的主线。"
+    },
+    "detail": {
+      "id": "li-jing-southern-tang",
+      "lifespan": "916—961",
+      "origin": "李昪长子。",
+      "roles": [
+        "南唐元宗"
+      ],
+      "lifeStages": [
+        {
+          "years": "916—943",
+          "title": "南唐太子",
+          "text": "进入继承秩序。"
+        },
+        {
+          "years": "943—951",
+          "title": "扩张闽楚",
+          "text": "南唐疆域一度扩大。"
+        },
+        {
+          "years": "955—961",
+          "title": "淮南失守",
+          "text": "对后周称臣并去帝号。"
+        }
+      ],
+      "legacy": "扩张、接收失败和对后周称臣构成南唐由盛转守的主线。",
+      "sourceNote": "《新五代史》卷62；《十国春秋》南唐卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0945-min-end",
+        "year": 945,
+        "date": "保大三年",
+        "title": "南唐攻灭闽国，福建再度分裂",
+        "summary": "闽国内乱后南唐军进入建州，王延政出降；福州一带势力随后转受吴越控制，福建并未由南唐完整统一。",
+        "people": [
+          "李璟"
+        ],
+        "places": [
+          "建州",
+          "福州",
+          "福建"
+        ],
+        "topics": [
+          "闽国",
+          "南唐",
+          "吴越"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0951-chu-end",
+        "year": 951,
+        "date": "保大九年",
+        "title": "马楚内乱与南唐入湖南",
+        "summary": "马殷诸子争位导致楚国分裂，南唐军进入长沙；武平、荆南等地方力量又继续争夺湖南。",
+        "people": [
+          "李璟"
+        ],
+        "places": [
+          "长沙",
+          "湖南",
+          "朗州"
+        ],
+        "topics": [
+          "楚国",
+          "南唐",
+          "内乱"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0955-huainan",
+        "year": 955,
+        "date": "显德二年—五年",
+        "title": "后周三征南唐并取得淮南",
+        "summary": "柴荣连续向南唐用兵，后周最终取得淮河以南、长江以北多州，南唐去帝号、对周称臣。",
+        "people": [
+          "柴荣",
+          "李璟"
+        ],
+        "places": [
+          "淮南",
+          "寿州",
+          "扬州"
+        ],
+        "topics": [
+          "后周",
+          "南唐",
+          "统一战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 8
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-01",
+        "date": "954—955年",
+        "title": "高平后后周获得南征条件",
+        "role": "南唐元宗",
+        "action": "维持南唐对淮南的控制。",
+        "result": "南唐与后周的边界冲突集中到江淮。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-02",
+        "date": "显德二年（955）",
+        "title": "后周第一次南征，寿州方向开战",
+        "role": "南唐皇帝",
+        "action": "命守军依城和水道阻挡后周推进。",
+        "result": "南唐暂时保住主要城池，战争进入消耗阶段。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-03",
+        "date": "显德三年（956）",
+        "title": "后周扩大淮南攻势",
+        "role": "南唐元宗",
+        "action": "在前线防守与中央调度之间维持南唐军队。",
+        "result": "南唐的淮北防线和财政压力加重。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-04",
+        "date": "显德四年（957）",
+        "title": "淮南多州易手，南唐防线后撤",
+        "role": "南唐元宗",
+        "action": "从淮南北部撤守并寻求停战空间。",
+        "result": "南唐战略纵深缩小。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-05",
+        "date": "显德四年末—五年",
+        "title": "南唐去帝号并对后周称臣",
+        "role": "南唐元宗",
+        "action": "接受对后周称臣、去帝号的安排。",
+        "result": "南唐保住江南核心，但失去与后周平等称帝的名义。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-07",
+        "date": "958—959年",
+        "title": "南唐退守长江以南",
+        "role": "南唐元宗",
+        "action": "在江南重组防务和财政。",
+        "result": "南唐继续作为独立政权存在。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "chai-rong",
+        "count": 1
+      }
+    ]
+  },
+  "liu-zhiyuan": {
+    "profile": {
+      "id": "liu-zhiyuan",
+      "name": "刘知远",
+      "otherNames": [
+        "后汉高祖"
+      ],
+      "period": "五代十国",
+      "identity": "河东节度使 · 后汉高祖",
+      "bio": "辽灭后晋后在太原称帝，进入开封建立后汉。",
+      "arc": "河东军镇、辽军北撤和中原接收构成其短暂创业。"
+    },
+    "detail": {
+      "id": "liu-zhiyuan",
+      "lifespan": "895—948",
+      "origin": "沙陀人。",
+      "roles": [
+        "河东节度使",
+        "后汉高祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "895—936",
+          "title": "后晋将领",
+          "text": "随石敬瑭起兵。"
+        },
+        {
+          "years": "936—947",
+          "title": "河东节度使",
+          "text": "经营太原军政。"
+        },
+        {
+          "years": "947—948",
+          "title": "建立后汉",
+          "text": "入开封后不久去世。"
+        }
+      ],
+      "legacy": "河东军镇、辽军北撤和中原接收构成其短暂创业。",
+      "sourceNote": "《旧五代史》卷99—101；《新五代史》卷10。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0947-later-han",
+        "year": 947,
+        "date": "天福十二年二月—六月",
+        "title": "刘知远称帝建立后汉",
+        "summary": "河东节度使刘知远在太原称帝，趁辽军北撤进入开封，建立后汉。",
+        "people": [
+          "刘知远"
+        ],
+        "places": [
+          "太原",
+          "开封",
+          "河东"
+        ],
+        "topics": [
+          "后汉",
+          "建国",
+          "辽撤军"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0948-later-han-succession",
+        "year": 948,
+        "date": "乾祐元年正月",
+        "title": "刘知远去世，刘承祐继位",
+        "summary": "后汉建立不足一年刘知远即去世，年幼的刘承祐依靠杨邠、郭威等顾命大臣维持中枢，君臣猜疑逐步积累。",
+        "people": [
+          "刘知远",
+          "郭威"
+        ],
+        "places": [
+          "开封",
+          "邺都"
+        ],
+        "topics": [
+          "后汉",
+          "皇位"
+        ],
+        "sourceCount": 2,
+        "major": false
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "guo-wei",
+        "count": 1
+      }
+    ]
+  },
+  "guo-wei": {
+    "profile": {
+      "id": "guo-wei",
+      "name": "郭威",
+      "otherNames": [
+        "后周太祖"
+      ],
+      "period": "五代十国",
+      "identity": "枢密使 · 后周太祖",
+      "bio": "后汉顾命将领，因清洗危机起兵，951年建立后周。",
+      "arc": "军旅上升、顾命冲突和建周后的政策调整构成其生平。"
+    },
+    "detail": {
+      "id": "guo-wei",
+      "lifespan": "904—954",
+      "origin": "邢州尧山人。",
+      "roles": [
+        "枢密使",
+        "后周太祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "904—947",
+          "title": "军旅上升",
+          "text": "历仕后唐、后晋、后汉。"
+        },
+        {
+          "years": "947—950",
+          "title": "后汉重臣",
+          "text": "参与平乱并掌枢密。"
+        },
+        {
+          "years": "951—954",
+          "title": "后周皇帝",
+          "text": "建周并减轻部分苛政。"
+        }
+      ],
+      "legacy": "军旅上升、顾命冲突和建周后的政策调整构成其生平。",
+      "sourceNote": "《旧五代史》卷110—113；《新五代史》卷11。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0948-later-han-succession",
+        "year": 948,
+        "date": "乾祐元年正月",
+        "title": "刘知远去世，刘承祐继位",
+        "summary": "后汉建立不足一年刘知远即去世，年幼的刘承祐依靠杨邠、郭威等顾命大臣维持中枢，君臣猜疑逐步积累。",
+        "people": [
+          "刘知远",
+          "郭威"
+        ],
+        "places": [
+          "开封",
+          "邺都"
+        ],
+        "topics": [
+          "后汉",
+          "皇位"
+        ],
+        "sourceCount": 2,
+        "major": false
+      },
+      {
+        "id": "five-dynasties-0949-hezhong",
+        "year": 949,
+        "date": "乾祐二年夏",
+        "title": "郭威平定河中叛乱，禁军威望上升",
+        "summary": "李守贞等河中、凤翔、永兴军镇反叛，郭威长期围城并分别处置三镇，成为后汉最有实力的外征统帅。",
+        "people": [
+          "郭威"
+        ],
+        "places": [
+          "河中",
+          "凤翔",
+          "永兴"
+        ],
+        "topics": [
+          "后汉",
+          "藩镇",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": false
+      },
+      {
+        "id": "five-dynasties-0950-guo-wei",
+        "year": 950,
+        "date": "乾祐三年十一月",
+        "title": "郭威起兵进入开封，后汉覆亡",
+        "summary": "后汉隐帝清洗重臣失败，郭威由邺都起兵南下；隐帝兵败被杀，后汉中央政权终结。",
+        "people": [
+          "郭威"
+        ],
+        "places": [
+          "邺都",
+          "开封"
+        ],
+        "topics": [
+          "后汉",
+          "兵变",
+          "禁军"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0950-later-han-purge",
+        "year": 950,
+        "date": "乾祐三年十一月",
+        "title": "后汉宫廷清洗引发郭威起兵",
+        "summary": "刘承祐诛杀杨邠、史弘肇等顾命大臣，并命人处置在外的郭威；消息泄露后郭威由邺都南下，后汉覆亡。",
+        "people": [
+          "郭威"
+        ],
+        "places": [
+          "开封",
+          "邺都",
+          "澶州"
+        ],
+        "topics": [
+          "后汉",
+          "政变"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0951-later-zhou",
+        "year": 951,
+        "date": "广顺元年正月",
+        "title": "郭威建立后周，北汉同时立国",
+        "summary": "郭威在开封称帝建立后周；刘崇在太原称帝建立北汉，并依靠辽的支持与后周对抗。",
+        "people": [
+          "郭威",
+          "刘崇"
+        ],
+        "places": [
+          "开封",
+          "太原",
+          "辽"
+        ],
+        "topics": [
+          "后周",
+          "北汉",
+          "并行政权"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-01",
+        "date": "950年",
+        "title": "后汉中央清洗计划失败",
+        "role": "后汉枢密使、外镇统帅",
+        "action": "得知清洗计划后在邺都起兵。",
+        "result": "后汉中央无法继续以原有方式控制外镇军队。"
+      },
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-02",
+        "date": "950年冬",
+        "title": "郭威南下控制开封",
+        "role": "后汉重臣、起兵者",
+        "action": "率军南下并控制开封。",
+        "result": "后汉中央政权终止，郭威掌握中原军政中枢。"
+      },
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-03",
+        "date": "951年正月",
+        "title": "郭威受禅建立后周",
+        "role": "后周太祖",
+        "action": "在开封称帝并改国号为周。",
+        "result": "后周继承后汉中原官署、军队和财政框架。"
+      },
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-05",
+        "date": "951年后",
+        "title": "辽援介入后周与北汉对峙",
+        "role": "后周皇帝",
+        "action": "在中原整顿禁军和财政以应对北方压力。",
+        "result": "后周获得继续北进和处理南方的资源。"
+      },
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-06",
+        "date": "951年以后",
+        "title": "两套军政中心并存",
+        "role": "后周皇帝",
+        "action": "维持开封中央并准备扩张。",
+        "result": "后周成为中原主导政权。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "liu-zhiyuan",
+        "count": 1
+      },
+      {
+        "personId": "liu-chong",
+        "count": 1
+      }
+    ]
+  },
+  "liu-chong": {
+    "profile": {
+      "id": "liu-chong",
+      "name": "刘崇",
+      "otherNames": [
+        "刘旻",
+        "北汉世祖"
+      ],
+      "period": "五代十国",
+      "identity": "河东节度使 · 北汉世祖",
+      "bio": "后汉亡后在太原称帝建立北汉，并依辽抗后周。",
+      "arc": "宗族法统、河东基地与辽援共同维持北汉政权。"
+    },
+    "detail": {
+      "id": "liu-chong",
+      "lifespan": "895—954",
+      "origin": "后汉高祖刘知远之弟。",
+      "roles": [
+        "河东节度使",
+        "北汉世祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "895—947",
+          "title": "刘氏军将",
+          "text": "随兄经营河东。"
+        },
+        {
+          "years": "947—951",
+          "title": "河东留守",
+          "text": "后汉期间控制太原。"
+        },
+        {
+          "years": "951—954",
+          "title": "建立北汉",
+          "text": "与后周交战，死后由后继者延续。"
+        }
+      ],
+      "legacy": "宗族法统、河东基地与辽援共同维持北汉政权。",
+      "sourceNote": "《新五代史》卷70《东汉世家》；《十国春秋》北汉卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0951-later-zhou",
+        "year": 951,
+        "date": "广顺元年正月",
+        "title": "郭威建立后周，北汉同时立国",
+        "summary": "郭威在开封称帝建立后周；刘崇在太原称帝建立北汉，并依靠辽的支持与后周对抗。",
+        "people": [
+          "郭威",
+          "刘崇"
+        ],
+        "places": [
+          "开封",
+          "太原",
+          "辽"
+        ],
+        "topics": [
+          "后周",
+          "北汉",
+          "并行政权"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0954-gaoping",
+        "year": 954,
+        "date": "显德元年三月",
+        "title": "高平之战与周世宗整军",
+        "summary": "柴荣即位不久在高平击退北汉、辽联军，战后整顿禁军并淘汰临阵退却将士。",
+        "people": [
+          "柴荣",
+          "刘崇"
+        ],
+        "places": [
+          "高平",
+          "泽州",
+          "太原"
+        ],
+        "topics": [
+          "后周",
+          "北汉",
+          "军事改革"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-04",
+        "date": "951年",
+        "title": "刘崇在太原建立北汉",
+        "role": "河东节度使、北汉世祖",
+        "action": "在太原称帝，建立北汉。",
+        "result": "后汉法统以河东政权形式延续。"
+      },
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-05",
+        "date": "951年后",
+        "title": "辽援介入后周与北汉对峙",
+        "role": "北汉皇帝",
+        "action": "向辽寻求军事支持并经营太原防线。",
+        "result": "北汉在后周压力下延续下来。"
+      },
+      {
+        "processId": "five-dynasties-0951-later-zhou",
+        "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
+        "subEventId": "five-dynasties-0951-later-zhou-06",
+        "date": "951年以后",
+        "title": "两套军政中心并存",
+        "role": "北汉皇帝",
+        "action": "维持太原政权并寻求外援。",
+        "result": "北汉延续到宋太宗灭北汉的阶段。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "guo-wei",
+        "count": 1
+      },
+      {
+        "personId": "chai-rong",
+        "count": 1
+      }
+    ]
+  },
+  "chai-rong": {
+    "profile": {
+      "id": "chai-rong",
+      "name": "柴荣",
+      "otherNames": [
+        "后周世宗"
+      ],
+      "period": "五代十国",
+      "identity": "晋王 · 后周世宗",
+      "bio": "954年即位，整军后攻北汉、南唐和辽，在北伐途中病逝。",
+      "arc": "高平立威、军政改革、淮南战争与突然去世共同连接后周和宋初。"
+    },
+    "detail": {
+      "id": "chai-rong",
+      "lifespan": "921—959",
+      "origin": "邢州尧山人，郭威养子。",
+      "roles": [
+        "晋王",
+        "后周世宗"
+      ],
+      "lifeStages": [
+        {
+          "years": "921—954",
+          "title": "郭威养子",
+          "text": "参与商业与军政，成为继承人。"
+        },
+        {
+          "years": "954",
+          "title": "高平之战",
+          "text": "即位后稳定军队。"
+        },
+        {
+          "years": "955—959",
+          "title": "扩张与改革",
+          "text": "取淮南、北伐后病逝。"
+        }
+      ],
+      "legacy": "高平立威、军政改革、淮南战争与突然去世共同连接后周和宋初。",
+      "sourceNote": "《旧五代史》卷114—119；《新五代史》卷12。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0954-gaoping",
+        "year": 954,
+        "date": "显德元年三月",
+        "title": "高平之战与周世宗整军",
+        "summary": "柴荣即位不久在高平击退北汉、辽联军，战后整顿禁军并淘汰临阵退却将士。",
+        "people": [
+          "柴荣",
+          "刘崇"
+        ],
+        "places": [
+          "高平",
+          "泽州",
+          "太原"
+        ],
+        "topics": [
+          "后周",
+          "北汉",
+          "军事改革"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0955-huainan",
+        "year": 955,
+        "date": "显德二年—五年",
+        "title": "后周三征南唐并取得淮南",
+        "summary": "柴荣连续向南唐用兵，后周最终取得淮河以南、长江以北多州，南唐去帝号、对周称臣。",
+        "people": [
+          "柴荣",
+          "李璟"
+        ],
+        "places": [
+          "淮南",
+          "寿州",
+          "扬州"
+        ],
+        "topics": [
+          "后周",
+          "南唐",
+          "统一战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 8
+      },
+      {
+        "id": "five-dynasties-0959-shizong-death",
+        "year": 959,
+        "date": "显德六年六月",
+        "title": "周世宗去世，幼主即位",
+        "summary": "柴荣北伐取得瀛莫等地后病重去世，七岁的柴宗训即位，赵匡胤等高级禁军将领掌握关键兵权。",
+        "people": [
+          "柴荣",
+          "赵匡胤"
+        ],
+        "places": [
+          "开封",
+          "雄州",
+          "瓦桥关"
+        ],
+        "topics": [
+          "后周",
+          "皇位继承",
+          "禁军"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-01",
+        "date": "954—955年",
+        "title": "高平后后周获得南征条件",
+        "role": "后周世宗",
+        "action": "在高平后整顿禁军并决定把南线作为主要战场。",
+        "result": "后周具备连续投入南征的组织条件。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-02",
+        "date": "显德二年（955）",
+        "title": "后周第一次南征，寿州方向开战",
+        "role": "后周皇帝、南征统帅",
+        "action": "调度禁军和水陆运输进入淮南。",
+        "result": "后周取得若干前进据点，但未立即瓦解南唐防线。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-03",
+        "date": "显德三年（956）",
+        "title": "后周扩大淮南攻势",
+        "role": "后周世宗",
+        "action": "继续投入军队并推动沿淮推进。",
+        "result": "后周逐步取得淮南战略纵深。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-04",
+        "date": "显德四年（957）",
+        "title": "淮南多州易手，南唐防线后撤",
+        "role": "后周世宗",
+        "action": "把战场推进与州县接收结合。",
+        "result": "后周取得长江北岸和淮南财赋。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-05",
+        "date": "显德四年末—五年",
+        "title": "南唐去帝号并对后周称臣",
+        "role": "后周世宗",
+        "action": "以军事胜利和外交安排固定淮南成果。",
+        "result": "后周获得南下通道和对南唐的政治优势。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-06",
+        "date": "958年前后",
+        "title": "后周完成淮南接收",
+        "role": "后周世宗",
+        "action": "安排淮南州县、军队和财赋接收。",
+        "result": "后周取得可持续的南方财政与军事通道。"
+      },
+      {
+        "processId": "five-dynasties-0955-huainan",
+        "processTitle": "后周三征南唐：淮南从前线变为战略通道",
+        "subEventId": "five-dynasties-0955-huainan-07",
+        "date": "958—959年",
+        "title": "南唐退守长江以南",
+        "role": "后周世宗",
+        "action": "把淮南作为后续南北战略的前沿。",
+        "result": "后周取得对南唐的持续压力位置。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "liu-chong",
+        "count": 1
+      },
+      {
+        "personId": "li-jing-southern-tang",
+        "count": 1
+      },
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  },
+  "gao-jixing": {
+    "profile": {
+      "id": "gao-jixing",
+      "name": "高季兴",
+      "otherNames": [
+        "高季昌"
+      ],
+      "period": "五代十国",
+      "identity": "荆南武信王",
+      "bio": "朱温旧将，后据江陵形成荆南政权，在大国之间反复称臣。",
+      "arc": "从后梁将领到江陵小国之主，其生存策略体现交通枢纽与弱国外交。"
+    },
+    "detail": {
+      "id": "gao-jixing",
+      "lifespan": "858—929",
+      "origin": "陕州硖石人。",
+      "roles": [
+        "荆南武信王"
+      ],
+      "lifeStages": [
+        {
+          "years": "858—907",
+          "title": "后梁将领",
+          "text": "在朱温军中上升。"
+        },
+        {
+          "years": "907—924",
+          "title": "镇守荆南",
+          "text": "恢复江陵并扩大自主。"
+        },
+        {
+          "years": "924—929",
+          "title": "南平王",
+          "text": "在后唐与南方政权间周旋。"
+        }
+      ],
+      "legacy": "从后梁将领到江陵小国之主，其生存策略体现交通枢纽与弱国外交。",
+      "sourceNote": "《新五代史》卷69《南平世家》；《十国春秋》荆南卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0907-later-liang",
+        "year": 907,
+        "date": "开平元年四月",
+        "title": "朱温代唐建立后梁",
+        "summary": "朱温迫使唐哀帝禅位，在开封称帝建后梁；河东、淮南、吴越、荆南、蜀地等政权并未同时承认其统治。",
+        "people": [
+          "朱温",
+          "李克用",
+          "高季兴"
+        ],
+        "places": [
+          "开封",
+          "洛阳",
+          "河东"
+        ],
+        "topics": [
+          "后梁",
+          "唐亡",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0907-later-liang",
+        "processTitle": "朱温代唐：后梁建立与多中心格局公开化",
+        "subEventId": "five-dynasties-0907-later-liang-05",
+        "date": "907年后",
+        "title": "南方军镇保留独立政权线",
+        "role": "荆南地方首领",
+        "action": "依托江陵军府维持地方军政自主。",
+        "result": "荆南成为后梁与南方诸政权之间的并行力量。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "zhu-wen",
+        "count": 1
+      },
+      {
+        "personId": "li-keyong",
+        "count": 1
+      }
+    ]
+  },
+  "gao-jichong": {
+    "profile": {
+      "id": "gao-jichong",
+      "name": "高继冲",
+      "period": "五代十国",
+      "identity": "荆南末主",
+      "bio": "962年继位，次年面对宋军入境时出降。",
+      "arc": "短暂继位、江陵接收与入宋安置构成荆南和平终结的个人线。"
+    },
+    "detail": {
+      "id": "gao-jichong",
+      "lifespan": "943—973",
+      "origin": "荆南高氏宗室，高保融之子。",
+      "roles": [
+        "荆南末主"
+      ],
+      "lifeStages": [
+        {
+          "years": "943—962",
+          "title": "荆南宗室",
+          "text": "在高氏政权中成长。"
+        },
+        {
+          "years": "962—963",
+          "title": "继承国主",
+          "text": "在周边格局剧变中即位。"
+        },
+        {
+          "years": "963—973",
+          "title": "出降入宋",
+          "text": "纳土后受宋廷安置。"
+        }
+      ],
+      "legacy": "短暂继位、江陵接收与入宋安置构成荆南和平终结的个人线。",
+      "sourceNote": "《新五代史》卷69《南平世家》；《十国春秋》荆南卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0963-jingnan",
+        "year": 963,
+        "date": "建隆四年",
+        "title": "宋军接收荆南并控制湖南通道",
+        "summary": "宋军借道讨伐湖南时进入江陵，高继冲出降，荆南政权终结；随后宋军继续接收湖南。",
+        "people": [
+          "赵匡胤",
+          "高继冲"
+        ],
+        "places": [
+          "江陵",
+          "荆南",
+          "湖南"
+        ],
+        "topics": [
+          "荆南",
+          "宋统一",
+          "接收"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  },
+  "li-yu": {
+    "profile": {
+      "id": "li-yu",
+      "name": "李煜",
+      "otherNames": [
+        "南唐后主"
+      ],
+      "period": "五代十国",
+      "identity": "南唐后主 · 词人",
+      "bio": "961年继位，在宋压力下去帝号，975年出降。",
+      "arc": "作为亡国君主与词人的双重记忆必须分开：政治处境不能由文学天赋简单解释。"
+    },
+    "detail": {
+      "id": "li-yu",
+      "lifespan": "937—978",
+      "origin": "金陵人，南唐元宗李璟第六子。",
+      "roles": [
+        "南唐后主",
+        "词人"
+      ],
+      "lifeStages": [
+        {
+          "years": "937—961",
+          "title": "南唐宗室",
+          "text": "在金陵成长并成为继承人。"
+        },
+        {
+          "years": "961—975",
+          "title": "南唐国主",
+          "text": "对宋称臣并维持江南政权。"
+        },
+        {
+          "years": "975—978",
+          "title": "降宋生活",
+          "text": "迁开封后去世。"
+        }
+      ],
+      "legacy": "作为亡国君主与词人的双重记忆必须分开：政治处境不能由文学天赋简单解释。",
+      "sourceNote": "《新五代史》卷62《南唐世家》；《十国春秋》南唐卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0975-southern-tang",
+        "year": 975,
+        "date": "开宝八年十一月",
+        "title": "宋军攻入金陵，南唐后主出降",
+        "summary": "宋军渡江围攻金陵，南唐后主李煜出降；南唐政权结束，江南财赋与官僚逐步并入宋。",
+        "people": [
+          "赵匡胤",
+          "李煜"
+        ],
+        "places": [
+          "金陵",
+          "长江",
+          "江南"
+        ],
+        "topics": [
+          "南唐",
+          "宋统一",
+          "金陵"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  },
+  "liu-chang": {
+    "profile": {
+      "id": "liu-chang",
+      "name": "刘鋹",
+      "otherNames": [
+        "南汉后主"
+      ],
+      "period": "五代十国",
+      "identity": "南汉后主",
+      "bio": "958年继承南汉，971年广州失守后降宋。",
+      "arc": "宫廷用人、北方压力和出降构成南汉末期的个人故事线。"
+    },
+    "detail": {
+      "id": "liu-chang",
+      "lifespan": "943—980",
+      "origin": "南汉中宗刘晟长子。",
+      "roles": [
+        "南汉后主"
+      ],
+      "lifeStages": [
+        {
+          "years": "943—958",
+          "title": "南汉宗室",
+          "text": "在广州宫廷成长。"
+        },
+        {
+          "years": "958—971",
+          "title": "南汉国主",
+          "text": "依赖宦官并面对宋军南进。"
+        },
+        {
+          "years": "971—980",
+          "title": "降宋以后",
+          "text": "迁开封并受宋廷安置。"
+        }
+      ],
+      "legacy": "宫廷用人、北方压力和出降构成南汉末期的个人故事线。",
+      "sourceNote": "《新五代史》卷65《南汉世家》；《十国春秋》南汉卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0971-southern-han",
+        "year": 971,
+        "date": "开宝四年二月",
+        "title": "南汉灭亡，岭南归宋",
+        "summary": "宋军沿湘桂和北江方向南下，攻入广州，南汉后主刘鋹出降。",
+        "people": [
+          "赵匡胤",
+          "刘鋹"
+        ],
+        "places": [
+          "广州",
+          "贺州",
+          "岭南"
+        ],
+        "topics": [
+          "南汉",
+          "宋统一",
+          "岭南"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  },
+  "qian-chu": {
+    "profile": {
+      "id": "qian-chu",
+      "name": "钱俶",
+      "otherNames": [
+        "吴越忠懿王"
+      ],
+      "period": "五代十国",
+      "identity": "吴越忠懿王",
+      "bio": "后周、宋时期统治吴越，978年纳土入宋。",
+      "arc": "对中原称臣、协助宋战争与最终纳土构成吴越和平收束的故事线。"
+    },
+    "detail": {
+      "id": "qian-chu",
+      "lifespan": "929—988",
+      "origin": "杭州人，钱镠之孙。",
+      "roles": [
+        "吴越忠懿王"
+      ],
+      "lifeStages": [
+        {
+          "years": "929—948",
+          "title": "吴越宗室",
+          "text": "经历王位更替。"
+        },
+        {
+          "years": "948—978",
+          "title": "吴越王",
+          "text": "维持两浙稳定并奉中原正朔。"
+        },
+        {
+          "years": "978—988",
+          "title": "纳土后",
+          "text": "居宋廷并获优待。"
+        }
+      ],
+      "legacy": "对中原称臣、协助宋战争与最终纳土构成吴越和平收束的故事线。",
+      "sourceNote": "《新五代史》卷67《吴越世家》；《十国春秋》吴越卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0978-wuyue",
+        "year": 978,
+        "date": "太平兴国三年五月",
+        "title": "钱俶纳土，吴越和平并入宋朝",
+        "summary": "吴越王钱俶入朝后献出所辖州县、军队和户籍，吴越以较少战争破坏的方式并入宋朝。",
+        "people": [
+          "钱俶",
+          "赵光义"
+        ],
+        "places": [
+          "杭州",
+          "开封",
+          "两浙"
+        ],
+        "topics": [
+          "吴越",
+          "纳土",
+          "宋统一"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 7
+      },
+      {
+        "id": "song-0978-wuyue-submission",
+        "year": 978,
+        "date": "太平兴国三年 · 五月",
+        "title": "钱俶纳土，吴越并入宋朝",
+        "summary": "吴越王钱俶在开封上表献出所辖州县、军队与户籍，宋廷接收两浙；这是一次有军事压力背景、但未经大规模攻城的政权交接。",
+        "people": [
+          "钱俶",
+          "赵光义"
+        ],
+        "places": [
+          "杭州",
+          "开封",
+          "两浙"
+        ],
+        "topics": [
+          "吴越",
+          "纳土",
+          "统一",
+          "行政接收"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 7
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-01",
+        "date": "975年后",
+        "title": "南唐灭亡，吴越失去缓冲",
+        "role": "吴越忠懿王",
+        "action": "在南唐灭亡后维持两浙行政和对宋关系。",
+        "result": "吴越没有立即开战，而是进入更密集的交涉阶段。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-02",
+        "date": "978年前",
+        "title": "钱氏延续奉中原正朔的外交传统",
+        "role": "吴越国王",
+        "action": "延续对中原王朝的称臣和入贡关系。",
+        "result": "吴越与宋之间具备通过文书和朝觐处理政权交接的基础。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-03",
+        "date": "978年春",
+        "title": "钱俶入朝开封",
+        "role": "吴越国王、入朝者",
+        "action": "赴开封与宋廷处理两浙政权前途。",
+        "result": "吴越交接进入公开的中央谈判场景。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-04",
+        "date": "太平兴国三年五月",
+        "title": "钱俶上表献出两浙",
+        "role": "吴越忠懿王",
+        "action": "上表献出两浙州县、军队与户籍。",
+        "result": "吴越作为独立政权的行政权终止。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-05",
+        "date": "978年夏",
+        "title": "宋廷接收州县与军政资源",
+        "role": "原吴越国主",
+        "action": "配合交出地方军政控制。",
+        "result": "过渡未发展为大规模都城攻城。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-06",
+        "date": "978年后数年",
+        "title": "钱氏宗族与旧臣获安置",
+        "role": "归宋后的吴越旧主",
+        "action": "接受宋廷封授和居处安排。",
+        "result": "钱氏家族保留一定社会地位，吴越旧政权不再独立运作。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-01",
+        "date": "975年后",
+        "title": "南唐灭亡，吴越失去缓冲",
+        "role": "吴越忠懿王",
+        "action": "在南唐灭亡后维持两浙行政和对宋关系。",
+        "result": "吴越没有立即开战，而是进入更密集的交涉阶段。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-02",
+        "date": "978年前",
+        "title": "钱氏延续奉中原正朔的外交传统",
+        "role": "吴越国王",
+        "action": "延续对中原王朝的称臣和入贡关系。",
+        "result": "吴越与宋之间具备通过文书和朝觐处理政权交接的基础。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-03",
+        "date": "978年春",
+        "title": "钱俶入朝开封",
+        "role": "吴越国王、入朝者",
+        "action": "赴开封与宋廷处理两浙政权前途。",
+        "result": "吴越交接进入公开的中央谈判场景。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-04",
+        "date": "太平兴国三年五月",
+        "title": "钱俶上表献出两浙",
+        "role": "吴越忠懿王",
+        "action": "上表献出两浙州县、军队与户籍。",
+        "result": "吴越作为独立政权的行政权终止。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-05",
+        "date": "978年夏",
+        "title": "宋廷接收州县与军政资源",
+        "role": "原吴越国主",
+        "action": "配合交出地方军政控制。",
+        "result": "过渡未发展为大规模都城攻城。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-06",
+        "date": "978年后数年",
+        "title": "钱氏宗族与旧臣获安置",
+        "role": "归宋后的吴越旧主",
+        "action": "接受宋廷封授和居处安排。",
+        "result": "钱氏家族保留一定社会地位，吴越旧政权不再独立运作。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "zhao-guangyi",
+        "count": 2
+      }
+    ]
+  },
+  "liu-jiyuan": {
+    "profile": {
+      "id": "liu-jiyuan",
+      "name": "刘继元",
+      "period": "五代十国",
+      "identity": "北汉末帝",
+      "bio": "968年即位，979年太原被围后向宋出降。",
+      "arc": "依辽守太原、长期围城和最终出降构成北汉最后阶段。"
+    },
+    "detail": {
+      "id": "liu-jiyuan",
+      "lifespan": "约950—992",
+      "origin": "北汉睿宗刘钧养子。",
+      "roles": [
+        "北汉末帝"
+      ],
+      "lifeStages": [
+        {
+          "years": "约950—968",
+          "title": "宗室与养子",
+          "text": "进入继承序列。"
+        },
+        {
+          "years": "968—979",
+          "title": "北汉国主",
+          "text": "依托太原和辽援维持。"
+        },
+        {
+          "years": "979—992",
+          "title": "降宋",
+          "text": "北汉灭亡后受宋安置。"
+        }
+      ],
+      "legacy": "依辽守太原、长期围城和最终出降构成北汉最后阶段。",
+      "sourceNote": "《新五代史》卷70《东汉世家》；《十国春秋》北汉卷。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0979-northern-han",
+        "year": 979,
+        "date": "太平兴国四年五月",
+        "title": "北汉出降，五代十国割据格局收束",
+        "summary": "宋太宗围攻太原，北汉主刘继元在辽援受阻后出降；宋军随即转攻幽州却在高梁河失败。",
+        "people": [
+          "赵光义",
+          "刘继元"
+        ],
+        "places": [
+          "太原",
+          "高梁河",
+          "幽州"
+        ],
+        "topics": [
+          "北汉",
+          "宋统一",
+          "宋辽战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0979-northern-han",
+        "year": 979,
+        "date": "太平兴国四年 · 五月",
+        "title": "北汉降宋，五代割据格局基本结束",
+        "summary": "宋太宗集中兵力围攻太原并阻断辽援，北汉主刘继元出降；河东政权终结，宋廷开始接收太原及周边州县。",
+        "people": [
+          "赵光义",
+          "刘继元"
+        ],
+        "places": [
+          "太原",
+          "石岭关",
+          "河东"
+        ],
+        "topics": [
+          "统一",
+          "北汉",
+          "行政接收"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-01",
+        "date": "976—978年",
+        "title": "南方统一后北汉被孤立",
+        "role": "北汉末帝",
+        "action": "依托太原和辽援维持政权。",
+        "result": "北汉继续存在但战略纵深缩小。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-03",
+        "date": "979年春",
+        "title": "太原长期受围",
+        "role": "北汉末帝",
+        "action": "在太原城中维持守城和政权运作。",
+        "result": "城内补给和继续抵抗的条件逐步下降。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-04",
+        "date": "979年春夏",
+        "title": "辽援受阻，北汉外部通道关闭",
+        "role": "北汉末帝",
+        "action": "在辽援未能解除围城的情况下继续守城。",
+        "result": "出降成为现实政治选项。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-05",
+        "date": "太平兴国四年五月",
+        "title": "刘继元出降，北汉政权终结",
+        "role": "北汉末帝",
+        "action": "向宋军出降。",
+        "result": "北汉皇统和太原独立政权终止。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-06",
+        "date": "979年五月以后",
+        "title": "河东州县和军政资源转入宋朝",
+        "role": "降宋旧主",
+        "action": "接受宋廷安置。",
+        "result": "北汉宗室不再拥有独立政治权力。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "zhao-guangyi",
+        "count": 2
+      }
+    ]
+  },
+  "zhao-kuangyin": {
+    "profile": {
+      "id": "zhao-kuangyin",
+      "name": "赵匡胤",
+      "otherNames": [
+        "宋太祖"
+      ],
+      "period": "北宋",
+      "identity": "后周禁军将领 · 宋太祖",
+      "bio": "后周殿前都点检，960年在陈桥被拥立，建立宋朝，随后推进统一并调整禁军与地方权力。",
+      "arc": "从后周禁军统帅到宋朝开国皇帝，他的故事线围绕政权转换、统一与中央权力重建。"
+    },
+    "detail": {
+      "id": "zhao-kuangyin",
+      "lifespan": "927—976",
+      "origin": "《宋史》载为涿郡人，生于洛阳夹马营；出身累世军人家庭。",
+      "roles": [
+        "后周殿前都点检",
+        "宋朝开国皇帝",
+        "宋太祖"
+      ],
+      "lifeStages": [
+        {
+          "years": "927—959",
+          "title": "军旅与禁军晋升",
+          "text": "在后周军队中累积战功，至世宗朝掌殿前司。"
+        },
+        {
+          "years": "960",
+          "title": "陈桥与建宋",
+          "text": "禁军拥立后返开封受禅，建立宋朝。"
+        },
+        {
+          "years": "960—976",
+          "title": "统一与重建秩序",
+          "text": "通过征战、收权和官制安排扩大宋廷控制。"
+        }
+      ],
+      "legacy": "奠定北宋中央与禁军秩序；具体“杯酒释兵权”等故事细节需与后世编纂层次区分。",
+      "sourceNote": "《宋史》卷一《太祖本纪》；《皇宋通鉴长编纪事本末》卷一《受禅》。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0959-zhou-captures-yingmo",
+        "year": 959,
+        "date": "959年（后周显德六年）",
+        "title": "周世宗北伐夺取瀛州、莫州",
+        "summary": "显德六年，周世宗以北汉、契丹控制的北方州镇为目标再次北伐；周军先在河北方向集结，令将领分道推进以保障粮道和渡河通路；军队攻入瀛州、莫州周边后，守方不能维持原有防线；两州相继归附或被周军接收，使后周在河北的控制线向北延展；世宗随即考虑继续进取幽州一线，但军事行动尚未完成即因疾病返军；这一节点是具体的州城易手。",
+        "people": [
+          "周世宗柴荣",
+          "韩通",
+          "赵匡胤"
+        ],
+        "places": [
+          "瀛州",
+          "莫州",
+          "河北"
+        ],
+        "topics": [
+          "后周北伐",
+          "河北州镇",
+          "契丹关系"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0959-shizong-death",
+        "year": 959,
+        "date": "显德六年六月",
+        "title": "周世宗去世，幼主即位",
+        "summary": "柴荣北伐取得瀛莫等地后病重去世，七岁的柴宗训即位，赵匡胤等高级禁军将领掌握关键兵权。",
+        "people": [
+          "柴荣",
+          "赵匡胤"
+        ],
+        "places": [
+          "开封",
+          "雄州",
+          "瓦桥关"
+        ],
+        "topics": [
+          "后周",
+          "皇位继承",
+          "禁军"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0960-chenqiao",
+        "year": 960,
+        "date": "显德七年正月",
+        "title": "陈桥兵变与后周禅宋",
+        "summary": "赵匡胤率禁军北上途中在陈桥被拥立，返开封后接受后周恭帝禅位，建立宋朝。",
+        "people": [
+          "赵匡胤",
+          "赵光义"
+        ],
+        "places": [
+          "陈桥驿",
+          "开封"
+        ],
+        "topics": [
+          "宋建立",
+          "后周结束",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0963-jingnan",
+        "year": 963,
+        "date": "建隆四年",
+        "title": "宋军接收荆南并控制湖南通道",
+        "summary": "宋军借道讨伐湖南时进入江陵，高继冲出降，荆南政权终结；随后宋军继续接收湖南。",
+        "people": [
+          "赵匡胤",
+          "高继冲"
+        ],
+        "places": [
+          "江陵",
+          "荆南",
+          "湖南"
+        ],
+        "topics": [
+          "荆南",
+          "宋统一",
+          "接收"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0965-later-shu",
+        "year": 965,
+        "date": "乾德三年正月",
+        "title": "宋军灭后蜀",
+        "summary": "宋军分路入蜀，孟昶在成都出降，后蜀灭亡；接收后的军纪、赋税与地方反抗仍持续。",
+        "people": [
+          "赵匡胤",
+          "孟昶"
+        ],
+        "places": [
+          "成都",
+          "剑门",
+          "夔州"
+        ],
+        "topics": [
+          "后蜀",
+          "宋统一",
+          "四川"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0971-southern-han",
+        "year": 971,
+        "date": "开宝四年二月",
+        "title": "南汉灭亡，岭南归宋",
+        "summary": "宋军沿湘桂和北江方向南下，攻入广州，南汉后主刘鋹出降。",
+        "people": [
+          "赵匡胤",
+          "刘鋹"
+        ],
+        "places": [
+          "广州",
+          "贺州",
+          "岭南"
+        ],
+        "topics": [
+          "南汉",
+          "宋统一",
+          "岭南"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "five-dynasties-0975-southern-tang",
+        "year": 975,
+        "date": "开宝八年十一月",
+        "title": "宋军攻入金陵，南唐后主出降",
+        "summary": "宋军渡江围攻金陵，南唐后主李煜出降；南唐政权结束，江南财赋与官僚逐步并入宋。",
+        "people": [
+          "赵匡胤",
+          "李煜"
+        ],
+        "places": [
+          "金陵",
+          "长江",
+          "江南"
+        ],
+        "topics": [
+          "南唐",
+          "宋统一",
+          "金陵"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0960-chenqiao",
+        "year": 960,
+        "date": "建隆元年 · 正月",
+        "title": "陈桥兵变与宋朝建立",
+        "summary": "后周禁军北上途中在陈桥拥立赵匡胤；赵匡胤返抵开封，后周恭帝下诏禅位，赵匡胤即皇帝位并改国号为宋。",
+        "people": [
+          "赵匡胤",
+          "赵光义"
+        ],
+        "places": [
+          "陈桥驿",
+          "开封"
+        ],
+        "topics": [
+          "建国",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0961-military-command",
+        "year": 961,
+        "date": "建隆二年 · 闰三月—七月",
+        "title": "禁军统帅外调与中央收兵权",
+        "summary": "宋太祖先后把慕容延钊、韩令坤等高级将领外调为节度使，又解除石守信等人典禁兵的职务；军权重组是一个连续的人事与制度过程。",
+        "people": [
+          "赵匡胤"
+        ],
+        "places": [
+          "开封",
+          "真定",
+          "宋朝藩镇"
+        ],
+        "topics": [
+          "军制",
+          "中央集权",
+          "禁军"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "song-0963-jingnan",
+        "year": 963,
+        "date": "建隆四年 · 春",
+        "title": "荆南纳土与宋军入荆湖",
+        "summary": "宋廷因湖南张文表之乱出兵，荆南高继冲奉表纳土；江陵及其行政、粮运体系由此进入宋的统一进程。",
+        "people": [
+          "赵匡胤"
+        ],
+        "places": [
+          "江陵",
+          "荆门",
+          "荆湖"
+        ],
+        "topics": [
+          "统一",
+          "地方政权",
+          "军政"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "song-0965-houshu",
+        "year": 965,
+        "date": "乾德三年 · 正月",
+        "title": "后蜀归宋",
+        "summary": "宋军自荆湖方向进入四川，后蜀孟昶出降；成都及蜀地被纳入宋朝行政，但接收伴随军队调度与地方安抚。",
+        "people": [
+          "赵匡胤"
+        ],
+        "places": [
+          "成都",
+          "剑门",
+          "蜀地"
+        ],
+        "topics": [
+          "统一",
+          "西南",
+          "行政接收"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "song-0971-nanhan",
+        "year": 971,
+        "date": "开宝四年 · 十一月",
+        "title": "南汉归宋",
+        "summary": "宋军推进岭南，南汉主刘鋹出降；广州政权终结，岭南被纳入宋的行政与交通网络。",
+        "people": [
+          "赵匡胤"
+        ],
+        "places": [
+          "广州",
+          "岭南",
+          "番禺"
+        ],
+        "topics": [
+          "统一",
+          "岭南",
+          "海贸"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "song-0975-nantang",
+        "year": 975,
+        "date": "开宝八年 · 十一月",
+        "title": "南唐覆亡与江南纳入宋",
+        "summary": "宋军围攻金陵，南唐后主李煜出降；江南主要割据政权终结，宋朝获得富庶而复杂的江南财政与文化区域。",
+        "people": [
+          "赵匡胤"
+        ],
+        "places": [
+          "金陵",
+          "长江",
+          "江南"
+        ],
+        "topics": [
+          "统一",
+          "江南",
+          "财政"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0976-succession",
+        "year": 976,
+        "date": "开宝九年 · 十月",
+        "title": "宋太祖去世与太宗即位",
+        "summary": "赵匡胤在开封宫中去世，其弟赵光义随即即位；皇位由兄传弟成为宋初统一进程与宗室政治的新转折。",
+        "people": [
+          "赵匡胤",
+          "赵光义"
+        ],
+        "places": [
+          "开封",
+          "万岁殿"
+        ],
+        "topics": [
+          "皇位继承",
+          "宗室政治"
+        ],
+        "sourceCount": 3,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "song-0961-military-command",
+        "processTitle": "禁军统帅外调与中央收兵权",
+        "subEventId": "song-0961-military-command-01",
+        "date": "960—961年初",
+        "title": "开国皇权面对禁军结构",
+        "role": "宋太祖",
+        "action": "保留宿将官爵，同时重新设计禁军统帅与皇帝的关系。",
+        "result": "军权调整从人事和制度两端展开。"
+      },
+      {
+        "processId": "song-0961-military-command",
+        "processTitle": "禁军统帅外调与中央收兵权",
+        "subEventId": "song-0961-military-command-02",
+        "date": "建隆二年闰三月",
+        "title": "慕容延钊、韩令坤外调",
+        "role": "宋太祖",
+        "action": "先后调慕容延钊、韩令坤出任地方节度使。",
+        "result": "高级统帅不再直接掌握开封禁军。"
+      },
+      {
+        "processId": "song-0961-military-command",
+        "processTitle": "禁军统帅外调与中央收兵权",
+        "subEventId": "song-0961-military-command-03",
+        "date": "建隆二年七月",
+        "title": "石守信等宿将解除典禁兵职务",
+        "role": "宋太祖",
+        "action": "解除石守信等宿将典领禁兵的职务。",
+        "result": "京师禁军的直接指挥权进一步回到皇帝和中枢机构。"
+      },
+      {
+        "processId": "song-0961-military-command",
+        "processTitle": "禁军统帅外调与中央收兵权",
+        "subEventId": "song-0961-military-command-04",
+        "date": "961年后",
+        "title": "枢密与三衙形成分掌关系",
+        "role": "宋太祖",
+        "action": "通过机构分掌控制调兵和禁军任命。",
+        "result": "高级将领难以凭单一职位独占军令与部队。"
+      },
+      {
+        "processId": "song-0961-military-command",
+        "processTitle": "禁军统帅外调与中央收兵权",
+        "subEventId": "song-0961-military-command-05",
+        "date": "961年后数年",
+        "title": "功臣转入地方和荣养位置",
+        "role": "宋太祖",
+        "action": "用封赏和外任安置开国将领。",
+        "result": "军队没有因大规模清洗而立即失序，皇权逐步获得直接控制。"
+      },
+      {
+        "processId": "song-0961-military-command",
+        "processTitle": "禁军统帅外调与中央收兵权",
+        "subEventId": "song-0961-military-command-06",
+        "date": "宋初至后续朝代",
+        "title": "新军政结构在统一战争中被使用",
+        "role": "宋太祖",
+        "action": "在军制重组后继续组织统一战争。",
+        "result": "新军政框架进入实际战争检验。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-01",
+        "date": "959年六月—960年正月",
+        "title": "周世宗去世，幼主与高级禁军将领形成权力落差",
+        "role": "殿前都点检、禁军主将",
+        "action": "继续掌握殿前军主要指挥，并接受幼主朝廷调遣。",
+        "result": "赵匡胤成为中央面对外敌时最依赖的实兵将领。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-02",
+        "date": "960年正月初",
+        "title": "北边警报触发禁军北上，主力离开开封",
+        "role": "北征主帅",
+        "action": "奉命率禁军由开封北上，控制军队行军与营地。",
+        "result": "后周主力集中到赵匡胤个人指挥之下。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-03",
+        "date": "960年正月陈桥驻营",
+        "title": "将领集团在陈桥拥立赵匡胤",
+        "role": "禁军主帅、被拥立者",
+        "action": "接受将领与军士拥立，并以保护宫城和约束抢掠为返京条件。",
+        "result": "军队把服从对象由后周幼主转为赵匡胤。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-04",
+        "date": "兵变当日",
+        "title": "赵匡胤整束军纪并率禁军返回开封",
+        "role": "新拥立的军队统帅",
+        "action": "下令约束军队并率主力返开封，控制入城节奏。",
+        "result": "兵变军没有立即转成大规模抢掠，降低官署抵抗意愿。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-05",
+        "date": "960年正月",
+        "title": "禁军入城，中枢官署接受既成事实",
+        "role": "权力接收者",
+        "action": "控制开封主要军事节点并要求后周官署办理政权交接。",
+        "result": "都城没有形成长期攻防，新政权获得行政资源。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-06",
+        "date": "960年正月",
+        "title": "后周恭帝禅位，宋朝建立但全国尚未统一",
+        "role": "宋太祖",
+        "action": "接受禅位、建立宋朝并继续使用后周官僚和军事资源。",
+        "result": "中原完成名义上的王朝转换，宋朝获得统一战争基础。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "zhao-guangyi",
+        "count": 3
+      },
+      {
+        "personId": "corpus-5468-4e16-5b97-67f4-8363",
+        "count": 1
+      },
+      {
+        "personId": "corpus-97e9-901a",
+        "count": 1
+      },
+      {
+        "personId": "chai-rong",
+        "count": 1
+      },
+      {
+        "personId": "gao-jichong",
+        "count": 1
+      },
+      {
+        "personId": "meng-chang",
+        "count": 1
+      },
+      {
+        "personId": "liu-chang",
+        "count": 1
+      },
+      {
+        "personId": "li-yu",
+        "count": 1
+      }
+    ]
+  },
+  "zhao-guangyi": {
+    "profile": {
+      "id": "zhao-guangyi",
+      "name": "赵光义",
+      "otherNames": [
+        "宋太宗"
+      ],
+      "period": "北宋",
+      "identity": "晋王 · 宋太宗",
+      "bio": "赵匡胤之弟，976年即位；灭北汉后继续攻辽，在高梁河失利。",
+      "arc": "他的故事连接北汉灭亡与幽州战败，显示统一中原和处理宋辽边界是两个不同层次的问题。"
+    },
+    "detail": {
+      "id": "zhao-guangyi",
+      "lifespan": "939—997",
+      "origin": "《宋史》载生于浚仪官舍（开封），宋太祖赵匡胤之弟。",
+      "roles": [
+        "晋王",
+        "开封府尹",
+        "宋太宗"
+      ],
+      "lifeStages": [
+        {
+          "years": "939—976",
+          "title": "宗室与开封权力中心",
+          "text": "建宋后历任要职并长期居于京师政治核心。"
+        },
+        {
+          "years": "976—979",
+          "title": "即位与灭北汉",
+          "text": "继承帝位后亲征太原，北汉出降。"
+        },
+        {
+          "years": "979—997",
+          "title": "对辽战争与内政",
+          "text": "高梁河失利后仍多次经营北方边防。"
+        }
+      ],
+      "legacy": "完成对北汉的兼并并延续文官治理；即位过程与“烛影斧声”属于史料争议区。",
+      "sourceNote": "《宋史》卷四《太宗本纪》；《宋史纪事本末》卷十二《平北汉》。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0960-chenqiao",
+        "year": 960,
+        "date": "显德七年正月",
+        "title": "陈桥兵变与后周禅宋",
+        "summary": "赵匡胤率禁军北上途中在陈桥被拥立，返开封后接受后周恭帝禅位，建立宋朝。",
+        "people": [
+          "赵匡胤",
+          "赵光义"
+        ],
+        "places": [
+          "陈桥驿",
+          "开封"
+        ],
+        "topics": [
+          "宋建立",
+          "后周结束",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "five-dynasties-0978-wuyue",
+        "year": 978,
+        "date": "太平兴国三年五月",
+        "title": "钱俶纳土，吴越和平并入宋朝",
+        "summary": "吴越王钱俶入朝后献出所辖州县、军队和户籍，吴越以较少战争破坏的方式并入宋朝。",
+        "people": [
+          "钱俶",
+          "赵光义"
+        ],
+        "places": [
+          "杭州",
+          "开封",
+          "两浙"
+        ],
+        "topics": [
+          "吴越",
+          "纳土",
+          "宋统一"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 7
+      },
+      {
+        "id": "five-dynasties-0979-northern-han",
+        "year": 979,
+        "date": "太平兴国四年五月",
+        "title": "北汉出降，五代十国割据格局收束",
+        "summary": "宋太宗围攻太原，北汉主刘继元在辽援受阻后出降；宋军随即转攻幽州却在高梁河失败。",
+        "people": [
+          "赵光义",
+          "刘继元"
+        ],
+        "places": [
+          "太原",
+          "高梁河",
+          "幽州"
+        ],
+        "topics": [
+          "北汉",
+          "宋统一",
+          "宋辽战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0960-chenqiao",
+        "year": 960,
+        "date": "建隆元年 · 正月",
+        "title": "陈桥兵变与宋朝建立",
+        "summary": "后周禁军北上途中在陈桥拥立赵匡胤；赵匡胤返抵开封，后周恭帝下诏禅位，赵匡胤即皇帝位并改国号为宋。",
+        "people": [
+          "赵匡胤",
+          "赵光义"
+        ],
+        "places": [
+          "陈桥驿",
+          "开封"
+        ],
+        "topics": [
+          "建国",
+          "政权转换"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0976-succession",
+        "year": 976,
+        "date": "开宝九年 · 十月",
+        "title": "宋太祖去世与太宗即位",
+        "summary": "赵匡胤在开封宫中去世，其弟赵光义随即即位；皇位由兄传弟成为宋初统一进程与宗室政治的新转折。",
+        "people": [
+          "赵匡胤",
+          "赵光义"
+        ],
+        "places": [
+          "开封",
+          "万岁殿"
+        ],
+        "topics": [
+          "皇位继承",
+          "宗室政治"
+        ],
+        "sourceCount": 3,
+        "major": true
+      },
+      {
+        "id": "song-0978-wuyue-submission",
+        "year": 978,
+        "date": "太平兴国三年 · 五月",
+        "title": "钱俶纳土，吴越并入宋朝",
+        "summary": "吴越王钱俶在开封上表献出所辖州县、军队与户籍，宋廷接收两浙；这是一次有军事压力背景、但未经大规模攻城的政权交接。",
+        "people": [
+          "钱俶",
+          "赵光义"
+        ],
+        "places": [
+          "杭州",
+          "开封",
+          "两浙"
+        ],
+        "topics": [
+          "吴越",
+          "纳土",
+          "统一",
+          "行政接收"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 7
+      },
+      {
+        "id": "song-0979-gaolianghe",
+        "year": 979,
+        "date": "太平兴国四年 · 七月",
+        "title": "高梁河之战，宋军攻幽州失败",
+        "summary": "灭北汉后，宋太宗未作长期休整便转兵攻辽幽州；宋军在高梁河一带遭辽军反击后撤退，收复燕云的首次大规模尝试失败。",
+        "people": [
+          "赵光义"
+        ],
+        "places": [
+          "幽州",
+          "高梁河",
+          "燕云"
+        ],
+        "topics": [
+          "宋辽战争",
+          "燕云",
+          "军事失败"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0979-northern-han",
+        "year": 979,
+        "date": "太平兴国四年 · 五月",
+        "title": "北汉降宋，五代割据格局基本结束",
+        "summary": "宋太宗集中兵力围攻太原并阻断辽援，北汉主刘继元出降；河东政权终结，宋廷开始接收太原及周边州县。",
+        "people": [
+          "赵光义",
+          "刘继元"
+        ],
+        "places": [
+          "太原",
+          "石岭关",
+          "河东"
+        ],
+        "topics": [
+          "统一",
+          "北汉",
+          "行政接收"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "song-0986-yongxi-campaign",
+        "year": 986,
+        "date": "雍熙三年 · 正月—七月",
+        "title": "雍熙北伐由三路推进转为全线撤军",
+        "summary": "宋廷分三路攻辽，前期取得涿州及云、应、寰、朔等地，随后因粮运、军令和辽军反击而撤退；杨业在掩护迁民时兵败被俘。",
+        "people": [
+          "赵光义",
+          "杨业"
+        ],
+        "places": [
+          "涿州",
+          "飞狐",
+          "雁门",
+          "陈家谷"
+        ],
+        "topics": [
+          "宋辽战争",
+          "北伐",
+          "军令",
+          "后勤"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "song-0993-wang-xiaobo-li-shun",
+        "year": 993,
+        "date": "淳化四年—至道元年（993—995）",
+        "title": "王小波、李顺起事与成都争夺",
+        "summary": "四川在税役、专卖和兼并压力下爆发王小波起事；其死后李顺继续扩张并占领成都，宋军随后分路收复州县。",
+        "people": [
+          "王小波",
+          "李顺",
+          "赵光义"
+        ],
+        "places": [
+          "青神",
+          "邛州",
+          "成都",
+          "剑门"
+        ],
+        "topics": [
+          "民变",
+          "四川",
+          "财政",
+          "社会结构"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-01",
+        "date": "975年后",
+        "title": "南唐灭亡，吴越失去缓冲",
+        "role": "宋太宗",
+        "action": "接管江南后把吴越纳入统一议程。",
+        "result": "宋对吴越形成地缘包围。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-03",
+        "date": "978年春",
+        "title": "钱俶入朝开封",
+        "role": "宋太宗",
+        "action": "接见钱俶并推进吴越纳入宋朝的安排。",
+        "result": "宋廷取得以政治程序完成统一的机会。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-05",
+        "date": "978年夏",
+        "title": "宋廷接收州县与军政资源",
+        "role": "宋太宗",
+        "action": "下令接收吴越州县并重新配置官员军队。",
+        "result": "两浙进入宋朝行政和财赋网络。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-06",
+        "date": "978年后数年",
+        "title": "钱氏宗族与旧臣获安置",
+        "role": "宋太宗",
+        "action": "以封赏和安置处理吴越宗族。",
+        "result": "宋朝完成政治吸收而非仅军事占领。"
+      },
+      {
+        "processId": "five-dynasties-0978-wuyue",
+        "processTitle": "钱俶纳土：吴越并入宋朝的和平交接",
+        "subEventId": "five-dynasties-0978-wuyue-07",
+        "date": "978年后",
+        "title": "两浙进入宋朝财赋与海运体系",
+        "role": "宋太宗",
+        "action": "把两浙纳入宋朝州县和财赋体系。",
+        "result": "宋朝东南财政基础进一步扩大。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-01",
+        "date": "975年后",
+        "title": "南唐灭亡，吴越失去缓冲",
+        "role": "宋太宗",
+        "action": "接管江南后把吴越纳入统一议程。",
+        "result": "宋对吴越形成地缘包围。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-03",
+        "date": "978年春",
+        "title": "钱俶入朝开封",
+        "role": "宋太宗",
+        "action": "接见钱俶并推进吴越纳入宋朝的安排。",
+        "result": "宋廷取得以政治程序完成统一的机会。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-05",
+        "date": "978年夏",
+        "title": "宋廷接收州县与军政资源",
+        "role": "宋太宗",
+        "action": "下令接收吴越州县并重新配置官员军队。",
+        "result": "两浙进入宋朝行政和财赋网络。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-06",
+        "date": "978年后数年",
+        "title": "钱氏宗族与旧臣获安置",
+        "role": "宋太宗",
+        "action": "以封赏和安置处理吴越宗族。",
+        "result": "宋朝完成政治吸收而非仅军事占领。"
+      },
+      {
+        "processId": "song-0978-wuyue-submission",
+        "processTitle": "钱俶纳土：吴越并入宋朝的完整过程",
+        "subEventId": "song-0978-wuyue-submission-07",
+        "date": "978年后",
+        "title": "两浙进入宋朝财赋与海运体系",
+        "role": "宋太宗",
+        "action": "把两浙纳入宋朝州县和财赋体系。",
+        "result": "宋朝东南财政基础进一步扩大。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-01",
+        "date": "976—978年",
+        "title": "南方统一后北汉被孤立",
+        "role": "宋太宗",
+        "action": "把统一战略重心转向北汉。",
+        "result": "宋廷形成集中围攻太原的政治和军事条件。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-02",
+        "date": "979年正月—春",
+        "title": "宋军部署围城与阻援",
+        "role": "宋太宗、围城决策者",
+        "action": "调集诸军并安排太原外围阻援。",
+        "result": "北汉难以通过外部援军打破围城。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-03",
+        "date": "979年春",
+        "title": "太原长期受围",
+        "role": "宋太宗",
+        "action": "持续推进围城而未立即转向其他战场。",
+        "result": "太原被置于宋军主攻范围内。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-04",
+        "date": "979年春夏",
+        "title": "辽援受阻，北汉外部通道关闭",
+        "role": "宋太宗",
+        "action": "部署外围军队牵制或阻断辽援。",
+        "result": "北汉依赖外援的战略选择失效。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-05",
+        "date": "太平兴国四年五月",
+        "title": "刘继元出降，北汉政权终结",
+        "role": "宋太宗",
+        "action": "接受刘继元出降并接收太原。",
+        "result": "宋廷取得河东中枢和北汉官署。"
+      },
+      {
+        "processId": "song-0979-northern-han",
+        "processTitle": "北汉降宋：太原围城与河东接收",
+        "subEventId": "song-0979-northern-han-06",
+        "date": "979年五月以后",
+        "title": "河东州县和军政资源转入宋朝",
+        "role": "宋太宗",
+        "action": "安排河东州县和军政系统接收。",
+        "result": "北汉领地进入宋朝行政体系。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-01",
+        "date": "959年六月—960年正月",
+        "title": "周世宗去世，幼主与高级禁军将领形成权力落差",
+        "role": "赵氏宗亲与军政参与者",
+        "action": "维持与赵匡胤集团的联系并参与军政信息协调。",
+        "result": "赵氏内部形成可以在危机中快速行动的支持网络。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-02",
+        "date": "960年正月初",
+        "title": "北边警报触发禁军北上，主力离开开封",
+        "role": "赵氏军政支持者",
+        "action": "参与赵氏集团的联络并随局势准备返京接管。",
+        "result": "赵匡胤之外形成协助处理军队和都城事务的亲近力量。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-03",
+        "date": "960年正月陈桥驻营",
+        "title": "将领集团在陈桥拥立赵匡胤",
+        "role": "赵氏支持者",
+        "action": "参与拥立后的组织与联络，协助将军中决定转成返京方案。",
+        "result": "赵氏集团获得处理都城接管和宗室安全的执行力量。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-04",
+        "date": "兵变当日",
+        "title": "赵匡胤整束军纪并率禁军返回开封",
+        "role": "赵氏军政支持者",
+        "action": "协助联络城内外将领与官员，准备宫城和官署交接。",
+        "result": "返京行动获得内部接应和行政信息。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-05",
+        "date": "960年正月",
+        "title": "禁军入城，中枢官署接受既成事实",
+        "role": "赵氏核心成员",
+        "action": "协助接管宫城和军政网络，支持保护宗室与稳定官署。",
+        "result": "赵氏内部形成新朝初期的权力支柱。"
+      },
+      {
+        "processId": "five-dynasties-0960-chenqiao",
+        "processTitle": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
+        "subEventId": "five-chenqiao-06",
+        "date": "960年正月",
+        "title": "后周恭帝禅位，宋朝建立但全国尚未统一",
+        "role": "宋朝宗室核心",
+        "action": "进入新朝军政中枢并协助稳定禁军和宫廷。",
+        "result": "赵氏政权获得宗室层面的连续支持。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "zhao-kuangyin",
+        "count": 3
+      },
+      {
+        "personId": "qian-chu",
+        "count": 2
+      },
+      {
+        "personId": "liu-jiyuan",
+        "count": 2
+      },
+      {
+        "personId": "yang-ye",
+        "count": 1
+      },
+      {
+        "personId": "wang-xiaobo",
+        "count": 1
+      },
+      {
+        "personId": "li-shun",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-5efa": {
+    "profile": {
+      "id": "corpus-738b-5efa",
+      "name": "王建",
+      "period": "五代十国",
+      "identity": "前蜀、王建、唐末禅代相关人物",
+      "bio": "王建参与“王建在成都称帝建立前蜀”等事件。",
+      "arc": "907年参与“王建在成都称帝建立前蜀”。"
+    },
+    "detail": {
+      "id": "corpus-738b-5efa",
+      "lifespan": "史料活动期：907",
+      "origin": "主要活动于成都、西川、剑门、夔州。",
+      "roles": [
+        "前蜀",
+        "王建",
+        "唐末禅代"
+      ],
+      "lifeStages": [
+        {
+          "years": "907年",
+          "title": "王建在成都称帝建立前蜀",
+          "text": "唐哀帝禅位、后梁建立的消息传到西川后，王建拒绝承认朱温的朝廷。王建先控制成都、梓州及峡江要地，命幕僚按唐制准备朝仪和官名；907年，他在成都即皇帝位，国号蜀，仍沿用唐朝天复纪年，并设置朝廷官属；次年正月才改元武成，以新年号确认蜀廷独立纪年；他命将领分守剑门、夔州等关口，防止后梁军由关中和峡江进入；前蜀的建国因此既是成都的称帝仪式，也是西川军政机构脱离唐末藩镇序列的具体改造。"
+        }
+      ],
+      "legacy": "王建在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0907-wangjian-former-shu",
+        "year": 907,
+        "date": "907年",
+        "title": "王建在成都称帝建立前蜀",
+        "summary": "唐哀帝禅位、后梁建立的消息传到西川后，王建拒绝承认朱温的朝廷。王建先控制成都、梓州及峡江要地，命幕僚按唐制准备朝仪和官名；907年，他在成都即皇帝位，国号蜀，仍沿用唐朝天复纪年，并设置朝廷官属；次年正月才改元武成，以新年号确认蜀廷独立纪年；他命将领分守剑门、夔州等关口，防止后梁军由关中和峡江进入；前蜀的建国因此既是成都的称帝仪式，也是西川军政机构脱离唐末藩镇序列的具体改造。",
+        "people": [
+          "王建",
+          "唐哀帝",
+          "朱温"
+        ],
+        "places": [
+          "成都",
+          "西川",
+          "剑门",
+          "夔州"
+        ],
+        "topics": [
+          "前蜀",
+          "王建",
+          "唐末禅代"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5510-54c0-5e1d",
+        "count": 1
+      },
+      {
+        "personId": "zhu-wen",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5510-54c0-5e1d": {
+    "profile": {
+      "id": "corpus-5510-54c0-5e1d",
+      "name": "唐哀帝",
+      "period": "五代十国",
+      "identity": "前蜀、王建、唐末禅代相关人物",
+      "bio": "唐哀帝参与“王建在成都称帝建立前蜀”等事件。",
+      "arc": "907年参与“王建在成都称帝建立前蜀”。"
+    },
+    "detail": {
+      "id": "corpus-5510-54c0-5e1d",
+      "lifespan": "史料活动期：907",
+      "origin": "主要活动于成都、西川、剑门、夔州。",
+      "roles": [
+        "前蜀",
+        "王建",
+        "唐末禅代"
+      ],
+      "lifeStages": [
+        {
+          "years": "907年",
+          "title": "王建在成都称帝建立前蜀",
+          "text": "唐哀帝禅位、后梁建立的消息传到西川后，王建拒绝承认朱温的朝廷。王建先控制成都、梓州及峡江要地，命幕僚按唐制准备朝仪和官名；907年，他在成都即皇帝位，国号蜀，仍沿用唐朝天复纪年，并设置朝廷官属；次年正月才改元武成，以新年号确认蜀廷独立纪年；他命将领分守剑门、夔州等关口，防止后梁军由关中和峡江进入；前蜀的建国因此既是成都的称帝仪式，也是西川军政机构脱离唐末藩镇序列的具体改造。"
+        }
+      ],
+      "legacy": "唐哀帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0907-wangjian-former-shu",
+        "year": 907,
+        "date": "907年",
+        "title": "王建在成都称帝建立前蜀",
+        "summary": "唐哀帝禅位、后梁建立的消息传到西川后，王建拒绝承认朱温的朝廷。王建先控制成都、梓州及峡江要地，命幕僚按唐制准备朝仪和官名；907年，他在成都即皇帝位，国号蜀，仍沿用唐朝天复纪年，并设置朝廷官属；次年正月才改元武成，以新年号确认蜀廷独立纪年；他命将领分守剑门、夔州等关口，防止后梁军由关中和峡江进入；前蜀的建国因此既是成都的称帝仪式，也是西川军政机构脱离唐末藩镇序列的具体改造。",
+        "people": [
+          "王建",
+          "唐哀帝",
+          "朱温"
+        ],
+        "places": [
+          "成都",
+          "西川",
+          "剑门",
+          "夔州"
+        ],
+        "topics": [
+          "前蜀",
+          "王建",
+          "唐末禅代"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-738b-5efa",
+        "count": 1
+      },
+      {
+        "personId": "zhu-wen",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5f90-6e29": {
+    "profile": {
+      "id": "corpus-5f90-6e29",
+      "name": "徐温",
+      "period": "五代十国",
+      "identity": "杨吴、牙兵政变、徐温相关人物",
+      "bio": "徐温参与“徐温诛张颢并控制杨吴军政”等事件。",
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+    },
+    "detail": {
+      "id": "corpus-5f90-6e29",
+      "lifespan": "史料活动期：908",
+      "origin": "主要活动于扬州、淮南。",
+      "roles": [
+        "杨吴",
+        "牙兵政变",
+        "徐温"
+      ],
+      "lifeStages": [
+        {
+          "years": "908年",
+          "title": "徐温诛张颢并控制杨吴军政",
+          "text": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。"
+        }
+      ],
+      "legacy": "徐温在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0908-xuwen-zhanghao",
+        "year": 908,
+        "date": "908年",
+        "title": "徐温诛张颢并控制杨吴军政",
+        "summary": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。",
+        "people": [
+          "徐温",
+          "张颢",
+          "杨渥",
+          "杨隆演"
+        ],
+        "places": [
+          "扬州",
+          "淮南"
+        ],
+        "topics": [
+          "杨吴",
+          "牙兵政变",
+          "徐温"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5f20-98a2",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-6e25",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-9686-6f14",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5f20-98a2": {
+    "profile": {
+      "id": "corpus-5f20-98a2",
+      "name": "张颢",
+      "period": "五代十国",
+      "identity": "杨吴、牙兵政变、徐温相关人物",
+      "bio": "张颢参与“徐温诛张颢并控制杨吴军政”等事件。",
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+    },
+    "detail": {
+      "id": "corpus-5f20-98a2",
+      "lifespan": "史料活动期：908",
+      "origin": "主要活动于扬州、淮南。",
+      "roles": [
+        "杨吴",
+        "牙兵政变",
+        "徐温"
+      ],
+      "lifeStages": [
+        {
+          "years": "908年",
+          "title": "徐温诛张颢并控制杨吴军政",
+          "text": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。"
+        }
+      ],
+      "legacy": "张颢在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0908-xuwen-zhanghao",
+        "year": 908,
+        "date": "908年",
+        "title": "徐温诛张颢并控制杨吴军政",
+        "summary": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。",
+        "people": [
+          "徐温",
+          "张颢",
+          "杨渥",
+          "杨隆演"
+        ],
+        "places": [
+          "扬州",
+          "淮南"
+        ],
+        "topics": [
+          "杨吴",
+          "牙兵政变",
+          "徐温"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5f90-6e29",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-6e25",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-9686-6f14",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-6768-6e25": {
+    "profile": {
+      "id": "corpus-6768-6e25",
+      "name": "杨渥",
+      "period": "五代十国",
+      "identity": "杨吴、牙兵政变、徐温相关人物",
+      "bio": "杨渥参与“徐温诛张颢并控制杨吴军政”等事件。",
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+    },
+    "detail": {
+      "id": "corpus-6768-6e25",
+      "lifespan": "史料活动期：908",
+      "origin": "主要活动于扬州、淮南。",
+      "roles": [
+        "杨吴",
+        "牙兵政变",
+        "徐温"
+      ],
+      "lifeStages": [
+        {
+          "years": "908年",
+          "title": "徐温诛张颢并控制杨吴军政",
+          "text": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。"
+        }
+      ],
+      "legacy": "杨渥在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0908-xuwen-zhanghao",
+        "year": 908,
+        "date": "908年",
+        "title": "徐温诛张颢并控制杨吴军政",
+        "summary": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。",
+        "people": [
+          "徐温",
+          "张颢",
+          "杨渥",
+          "杨隆演"
+        ],
+        "places": [
+          "扬州",
+          "淮南"
+        ],
+        "topics": [
+          "杨吴",
+          "牙兵政变",
+          "徐温"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5f90-6e29",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5f20-98a2",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-9686-6f14",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-6768-9686-6f14": {
+    "profile": {
+      "id": "corpus-6768-9686-6f14",
+      "name": "杨隆演",
+      "period": "五代十国",
+      "identity": "杨吴、牙兵政变、徐温相关人物",
+      "bio": "杨隆演参与“徐温诛张颢并控制杨吴军政”等事件。",
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+    },
+    "detail": {
+      "id": "corpus-6768-9686-6f14",
+      "lifespan": "史料活动期：908",
+      "origin": "主要活动于扬州、淮南。",
+      "roles": [
+        "杨吴",
+        "牙兵政变",
+        "徐温"
+      ],
+      "lifeStages": [
+        {
+          "years": "908年",
+          "title": "徐温诛张颢并控制杨吴军政",
+          "text": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。"
+        }
+      ],
+      "legacy": "杨隆演在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0908-xuwen-zhanghao",
+        "year": 908,
+        "date": "908年",
+        "title": "徐温诛张颢并控制杨吴军政",
+        "summary": "杨渥在位时纵酒用人，徐温、张颢等牙将已握有扬州兵权。908年，张颢与徐温发动兵变杀死杨渥，拥立其弟杨隆演以维持杨氏宗主名义；兵变后张颢欲自立，徐温表面附从，暗中联结杨氏旧将和扬州牙兵；同年，徐温以张颢图谋篡夺为由派钟章突入牙堂，将张颢杀死并收编其部曲；杨隆演仍居君位，却不能直接掌握将领任免、军粮调拨和对外使节；徐温在扬州掌握军府实权，徐氏由此成为杨吴实际决策中心。",
+        "people": [
+          "徐温",
+          "张颢",
+          "杨渥",
+          "杨隆演"
+        ],
+        "places": [
+          "扬州",
+          "淮南"
+        ],
+        "topics": [
+          "杨吴",
+          "牙兵政变",
+          "徐温"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5f90-6e29",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5f20-98a2",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-6e25",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-5ef6-653f": {
+    "profile": {
+      "id": "corpus-738b-5ef6-653f",
+      "name": "王延政",
+      "period": "五代十国",
+      "identity": "闽国、殷国、王氏内争相关人物",
+      "bio": "王延政参与“王延政在建州称帝建殷”等事件。",
+      "arc": "943年参与“王延政在建州称帝建殷”。"
+    },
+    "detail": {
+      "id": "corpus-738b-5ef6-653f",
+      "lifespan": "史料活动期：943",
+      "origin": "主要活动于建州、福州、福建。",
+      "roles": [
+        "闽国",
+        "殷国",
+        "王氏内争"
+      ],
+      "lifeStages": [
+        {
+          "years": "943年",
+          "title": "王延政在建州称帝建殷",
+          "text": "闽王王延羲驻福州后，与据建州的弟弟王延政长期相疑，双方分别控制福建北部与沿海军镇。943年，王延政不再接受福州的王令，在建州称帝，国号殷，另置百官和年号；建州的军队、粮仓与文书由新设朝廷管理，王延政同时命部将防守通往福州和吴越方向的山路；福州王延羲则继续以闽国名义调兵，福建由一个王氏政权分裂为福州、建州两个相互敌对的中枢；两方争夺的不只是宗室名分，还包括建安山区的盐茶转运、州县赋役和将校归属；殷国建号后，邻近南唐、吴越得以分别同两方交涉，福建内部的军事边界被固定下来。"
+        }
+      ],
+      "legacy": "王延政在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0943-min-yin-split",
+        "year": 943,
+        "date": "943年",
+        "title": "王延政在建州称帝建殷",
+        "summary": "闽王王延羲驻福州后，与据建州的弟弟王延政长期相疑，双方分别控制福建北部与沿海军镇。943年，王延政不再接受福州的王令，在建州称帝，国号殷，另置百官和年号；建州的军队、粮仓与文书由新设朝廷管理，王延政同时命部将防守通往福州和吴越方向的山路；福州王延羲则继续以闽国名义调兵，福建由一个王氏政权分裂为福州、建州两个相互敌对的中枢；殷国建号后，邻近南唐、吴越得以分别同两方交涉，福建内部的军事边界被固定下来。",
+        "people": [
+          "王延政",
+          "王延羲"
+        ],
+        "places": [
+          "建州",
+          "福州",
+          "福建"
+        ],
+        "topics": [
+          "闽国",
+          "殷国",
+          "王氏内争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-738b-5ef6-7fb2",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-5ef6-7fb2": {
+    "profile": {
+      "id": "corpus-738b-5ef6-7fb2",
+      "name": "王延羲",
+      "period": "五代十国",
+      "identity": "闽国、殷国、王氏内争相关人物",
+      "bio": "王延羲参与“王延政在建州称帝建殷”等事件。",
+      "arc": "943年参与“王延政在建州称帝建殷”。"
+    },
+    "detail": {
+      "id": "corpus-738b-5ef6-7fb2",
+      "lifespan": "史料活动期：943",
+      "origin": "主要活动于建州、福州、福建。",
+      "roles": [
+        "闽国",
+        "殷国",
+        "王氏内争"
+      ],
+      "lifeStages": [
+        {
+          "years": "943年",
+          "title": "王延政在建州称帝建殷",
+          "text": "闽王王延羲驻福州后，与据建州的弟弟王延政长期相疑，双方分别控制福建北部与沿海军镇。943年，王延政不再接受福州的王令，在建州称帝，国号殷，另置百官和年号；建州的军队、粮仓与文书由新设朝廷管理，王延政同时命部将防守通往福州和吴越方向的山路；福州王延羲则继续以闽国名义调兵，福建由一个王氏政权分裂为福州、建州两个相互敌对的中枢；两方争夺的不只是宗室名分，还包括建安山区的盐茶转运、州县赋役和将校归属；殷国建号后，邻近南唐、吴越得以分别同两方交涉，福建内部的军事边界被固定下来。"
+        }
+      ],
+      "legacy": "王延羲在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0943-min-yin-split",
+        "year": 943,
+        "date": "943年",
+        "title": "王延政在建州称帝建殷",
+        "summary": "闽王王延羲驻福州后，与据建州的弟弟王延政长期相疑，双方分别控制福建北部与沿海军镇。943年，王延政不再接受福州的王令，在建州称帝，国号殷，另置百官和年号；建州的军队、粮仓与文书由新设朝廷管理，王延政同时命部将防守通往福州和吴越方向的山路；福州王延羲则继续以闽国名义调兵，福建由一个王氏政权分裂为福州、建州两个相互敌对的中枢；殷国建号后，邻近南唐、吴越得以分别同两方交涉，福建内部的军事边界被固定下来。",
+        "people": [
+          "王延政",
+          "王延羲"
+        ],
+        "places": [
+          "建州",
+          "福州",
+          "福建"
+        ],
+        "topics": [
+          "闽国",
+          "殷国",
+          "王氏内争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-738b-5ef6-653f",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-8036-5f8b-500d": {
+    "profile": {
+      "id": "corpus-8036-5f8b-500d",
+      "name": "耶律倍",
+      "period": "五代十国",
+      "identity": "渤海遗地、册封建置、契丹相关人物",
+      "bio": "耶律倍参与“契丹以渤海故地置东丹，耶律倍受封人皇王”、“耶律德光即位为辽太宗”等事件。",
+      "arc": "从926年的“契丹以渤海故地置东丹，耶律倍受封人皇王”延伸到927年的“耶律德光即位为辽太宗”。"
+    },
+    "detail": {
+      "id": "corpus-8036-5f8b-500d",
+      "lifespan": "史料活动期：926—927",
+      "origin": "主要活动于渤海上京、天福城、东丹、上京、契丹。",
+      "roles": [
+        "渤海遗地",
+        "册封建置",
+        "契丹",
+        "皇位继承"
+      ],
+      "lifeStages": [
+        {
+          "years": "926年",
+          "title": "契丹以渤海故地置东丹，耶律倍受封人皇王",
+          "text": "皇太子耶律倍被封为人皇王，负责东丹的名义统治；忽汗城改称天福城，成为这一新建置最初的政治中心；东丹沿用部分渤海官制与地方资源，同时置于契丹皇室父子关系之内；人皇王的称号、甘露年号和官属设置，显示其具有区别于辽本部的制度外观；耶律倍的地位又受制于辽太祖和契丹贵族，不能据此视为完全独立的继承国家；辽太祖去世后，耶律倍与耶律德光的关系紧张，东丹人口和都城安排亦被调整；二者共同支持东丹的特殊建置，却不足以证明它脱离辽廷而独立。"
+        },
+        {
+          "years": "天显元年",
+          "title": "耶律德光即位为辽太宗",
+          "text": "天显元年，辽太祖耶律阿保机死后，契丹统治集团首先面对皇位继承与诸部归属的紧张局面；述律后并未立即依长子耶律倍继统，而以其在军政中的影响支持次子耶律德光掌握朝政；耶律倍为避免宗室冲突接受安排，耶律德光遂在群臣拥戴下即皇帝位，继续使用天显年号；新帝须同时维持对渤海故地、北方诸部和汉地降附者的控制，继位因此与军队统属不可分割；他保留阿保机时期南北面制度并逐步加强皇帝对契丹与汉人事务的分掌，为此后南向用兵准备权力基础；直接结果是辽朝没有因皇位竞争立即分裂，但耶律倍失位的安排仍为宗室关系留下长期阴影。"
+        }
+      ],
+      "legacy": "耶律倍在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0926-eastern-dan-human-king",
+        "regimeIds": [
+          "eastern-dan"
+        ],
+        "year": 926,
+        "date": "926年",
+        "title": "契丹以渤海故地置东丹，耶律倍受封人皇王",
+        "summary": "皇太子耶律倍被封为人皇王，负责东丹的名义统治；忽汗城改称天福城，成为这一新建置最初的政治中心；东丹沿用部分渤海官制与地方资源，同时置于契丹皇室父子关系之内；人皇王的称号、甘露年号和官属设置；耶律倍的地位又受制于辽太祖和契丹贵族；辽太祖去世后，耶律倍与耶律德光的关系紧张，东丹人口和都城安排亦被调整；二者共同支持东丹的特殊建置。",
+        "people": [
+          "耶律阿保机",
+          "耶律倍"
+        ],
+        "places": [
+          "渤海上京",
+          "天福城",
+          "东丹"
+        ],
+        "topics": [
+          "渤海遗地",
+          "册封建置",
+          "契丹"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "liao-0927-taizong-accession",
+        "year": 927,
+        "date": "天显元年",
+        "title": "耶律德光即位为辽太宗",
+        "summary": "天显元年，辽太祖耶律阿保机死后，契丹统治集团首先面对皇位继承与诸部归属的紧张局面；述律后并未立即依长子耶律倍继统，而以其在军政中的影响支持次子耶律德光掌握朝政；耶律倍为避免宗室冲突接受安排，耶律德光遂在群臣拥戴下即皇帝位，继续使用天显年号；新帝须同时维持对渤海故地、北方诸部和汉地降附者的控制，继位因此与军队统属不可分割；他保留阿保机时期南北面制度并逐步加强皇帝对契丹与汉人事务的分掌；辽朝没有因皇位竞争立即分裂，但耶律倍失位的安排仍为宗室关系留下长期阴影。",
+        "people": [
+          "耶律德光",
+          "述律后",
+          "耶律倍",
+          "耶律阿保机"
+        ],
+        "places": [
+          "上京",
+          "契丹",
+          "渤海故地",
+          "燕云"
+        ],
+        "topics": [
+          "皇位继承",
+          "契丹政治",
+          "辽太宗"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "completion-liao-0916-founding-8036-5f8b-963f-4fdd-673a",
+        "count": 2
+      },
+      {
+        "personId": "yelu-deguang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8ff0-5f8b-540e",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-9555": {
+    "profile": {
+      "id": "corpus-738b-9555",
+      "name": "王镕",
+      "period": "五代十国",
+      "identity": "牙兵政变、藩镇易主、赵国相关人物",
+      "bio": "王镕参与“张文礼杀王镕夺镇州，成德赵国易主”等事件。",
+      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。"
+    },
+    "detail": {
+      "id": "corpus-738b-9555",
+      "lifespan": "史料活动期：921",
+      "origin": "主要活动于镇州、成德、河北。",
+      "roles": [
+        "牙兵政变",
+        "藩镇易主",
+        "赵国"
+      ],
+      "lifeStages": [
+        {
+          "years": "921年三月",
+          "title": "张文礼杀王镕夺镇州，成德赵国易主",
+          "text": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。"
+        }
+      ],
+      "legacy": "王镕在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0921-zhao-wangrong-killed",
+        "regimeIds": [
+          "zhao-wangrong"
+        ],
+        "year": 921,
+        "date": "921年三月",
+        "title": "张文礼杀王镕夺镇州，成德赵国易主",
+        "summary": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。",
+        "people": [
+          "王镕",
+          "张文礼",
+          "王昭诲",
+          "李存勖"
+        ],
+        "places": [
+          "镇州",
+          "成德",
+          "河北"
+        ],
+        "topics": [
+          "牙兵政变",
+          "藩镇易主",
+          "赵国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5f20-6587-793c",
+        "count": 1
+      },
+      {
+        "personId": "corpus-738b-662d-8bf2",
+        "count": 1
+      },
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5f20-6587-793c": {
+    "profile": {
+      "id": "corpus-5f20-6587-793c",
+      "name": "张文礼",
+      "period": "五代十国",
+      "identity": "牙兵政变、藩镇易主、赵国相关人物",
+      "bio": "张文礼参与“张文礼杀王镕夺镇州，成德赵国易主”等事件。",
+      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。"
+    },
+    "detail": {
+      "id": "corpus-5f20-6587-793c",
+      "lifespan": "史料活动期：921",
+      "origin": "主要活动于镇州、成德、河北。",
+      "roles": [
+        "牙兵政变",
+        "藩镇易主",
+        "赵国"
+      ],
+      "lifeStages": [
+        {
+          "years": "921年三月",
+          "title": "张文礼杀王镕夺镇州，成德赵国易主",
+          "text": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。"
+        }
+      ],
+      "legacy": "张文礼在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0921-zhao-wangrong-killed",
+        "regimeIds": [
+          "zhao-wangrong"
+        ],
+        "year": 921,
+        "date": "921年三月",
+        "title": "张文礼杀王镕夺镇州，成德赵国易主",
+        "summary": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。",
+        "people": [
+          "王镕",
+          "张文礼",
+          "王昭诲",
+          "李存勖"
+        ],
+        "places": [
+          "镇州",
+          "成德",
+          "河北"
+        ],
+        "topics": [
+          "牙兵政变",
+          "藩镇易主",
+          "赵国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-738b-9555",
+        "count": 1
+      },
+      {
+        "personId": "corpus-738b-662d-8bf2",
+        "count": 1
+      },
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-662d-8bf2": {
+    "profile": {
+      "id": "corpus-738b-662d-8bf2",
+      "name": "王昭诲",
+      "period": "五代十国",
+      "identity": "牙兵政变、藩镇易主、赵国相关人物",
+      "bio": "王昭诲参与“张文礼杀王镕夺镇州，成德赵国易主”等事件。",
+      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。"
+    },
+    "detail": {
+      "id": "corpus-738b-662d-8bf2",
+      "lifespan": "史料活动期：921",
+      "origin": "主要活动于镇州、成德、河北。",
+      "roles": [
+        "牙兵政变",
+        "藩镇易主",
+        "赵国"
+      ],
+      "lifeStages": [
+        {
+          "years": "921年三月",
+          "title": "张文礼杀王镕夺镇州，成德赵国易主",
+          "text": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。"
+        }
+      ],
+      "legacy": "王昭诲在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0921-zhao-wangrong-killed",
+        "regimeIds": [
+          "zhao-wangrong"
+        ],
+        "year": 921,
+        "date": "921年三月",
+        "title": "张文礼杀王镕夺镇州，成德赵国易主",
+        "summary": "成德节度使王镕长期以赵王名义据镇州，在梁、晋相争中保持本镇的军政与财赋；921年，部将张文礼因惧王镕诛杀而先发制人，率牙兵进入府第；王镕及其家属在兵变中遇害，成德军的既有领袖被直接替换；张文礼随即控制镇州城门、军府和文书，并以新主身份向外部势力通报；他先试图借后梁承认来稳定名分，同时又须面对晋军对河北的军事压力；王镕之子王昭诲逃离后向晋请求报仇，使成德内部兵变转为跨镇战争的触发点；李存勖命阎宝、李嗣昭等进攻镇州，张文礼在围困中病死，其子张处瑾继续守城。",
+        "people": [
+          "王镕",
+          "张文礼",
+          "王昭诲",
+          "李存勖"
+        ],
+        "places": [
+          "镇州",
+          "成德",
+          "河北"
+        ],
+        "topics": [
+          "牙兵政变",
+          "藩镇易主",
+          "赵国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-738b-9555",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5f20-6587-793c",
+        "count": 1
+      },
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-674e-8302-8d1e": {
+    "profile": {
+      "id": "corpus-674e-8302-8d1e",
+      "name": "李茂贞",
+      "period": "五代十国",
+      "identity": "藩镇归附、后唐册封、岐国相关人物",
+      "bio": "李茂贞参与“李茂贞受后唐册封，岐国结束独立建制”等事件。",
+      "arc": "924年参与“李茂贞受后唐册封，岐国结束独立建制”。"
+    },
+    "detail": {
+      "id": "corpus-674e-8302-8d1e",
+      "lifespan": "史料活动期：924",
+      "origin": "主要活动于凤翔、洛阳、关中。",
+      "roles": [
+        "藩镇归附",
+        "后唐册封",
+        "岐国"
+      ],
+      "lifeStages": [
+        {
+          "years": "924年正月",
+          "title": "李茂贞受后唐册封，岐国结束独立建制",
+          "text": "后唐灭梁后，凤翔的李茂贞面对中原政权更替，未再沿用与后梁对抗时的独立姿态；他遣使向后唐表示臣属，要求以原有凤翔军镇及岐王旧号纳入新朝名分；庄宗改封李茂贞为秦王，凤翔的王府名义由此转为后唐藩封；册封并未改变凤翔在关中西部的军镇资源，却改变了其对外文书与朝贡关系；李茂贞仍据凤翔处理军政，后唐则以王爵和节度使体系确认其地位；同年李茂贞卒，子李从曮承接凤翔事务时不再以岐国名号自立；这次受封是岐王政权由唐末藩镇式自主转入五代藩镇秩序的一项具体手续。"
+        }
+      ],
+      "legacy": "李茂贞在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0924-qi-li-maozhen-submits",
+        "regimeIds": [
+          "qi-limaozhen"
+        ],
+        "year": 924,
+        "date": "924年正月",
+        "title": "李茂贞受后唐册封，岐国结束独立建制",
+        "summary": "后唐灭梁后，凤翔的李茂贞面对中原政权更替，未再沿用与后梁对抗时的独立姿态；他遣使向后唐表示臣属，要求以原有凤翔军镇及岐王旧号纳入新朝名分；庄宗改封李茂贞为秦王，凤翔的王府名义由此转为后唐藩封；册封并未改变凤翔在关中西部的军镇资源，却改变了其对外文书与朝贡关系；李茂贞仍据凤翔处理军政，后唐则以王爵和节度使体系确认其地位；同年李茂贞卒，子李从曮承接凤翔事务时不再以岐国名号自立；这次受封是岐王政权由唐末藩镇式自主转入五代藩镇秩序的一项具体手续。",
+        "people": [
+          "李茂贞",
+          "李存勖",
+          "李从曮"
+        ],
+        "places": [
+          "凤翔",
+          "洛阳",
+          "关中"
+        ],
+        "topics": [
+          "藩镇归附",
+          "后唐册封",
+          "岐国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      },
+      {
+        "personId": "corpus-674e-4ece-66ee",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-674e-4ece-66ee": {
+    "profile": {
+      "id": "corpus-674e-4ece-66ee",
+      "name": "李从曮",
+      "period": "五代十国",
+      "identity": "藩镇归附、后唐册封、岐国相关人物",
+      "bio": "李从曮参与“李茂贞受后唐册封，岐国结束独立建制”等事件。",
+      "arc": "924年参与“李茂贞受后唐册封，岐国结束独立建制”。"
+    },
+    "detail": {
+      "id": "corpus-674e-4ece-66ee",
+      "lifespan": "史料活动期：924",
+      "origin": "主要活动于凤翔、洛阳、关中。",
+      "roles": [
+        "藩镇归附",
+        "后唐册封",
+        "岐国"
+      ],
+      "lifeStages": [
+        {
+          "years": "924年正月",
+          "title": "李茂贞受后唐册封，岐国结束独立建制",
+          "text": "后唐灭梁后，凤翔的李茂贞面对中原政权更替，未再沿用与后梁对抗时的独立姿态；他遣使向后唐表示臣属，要求以原有凤翔军镇及岐王旧号纳入新朝名分；庄宗改封李茂贞为秦王，凤翔的王府名义由此转为后唐藩封；册封并未改变凤翔在关中西部的军镇资源，却改变了其对外文书与朝贡关系；李茂贞仍据凤翔处理军政，后唐则以王爵和节度使体系确认其地位；同年李茂贞卒，子李从曮承接凤翔事务时不再以岐国名号自立；这次受封是岐王政权由唐末藩镇式自主转入五代藩镇秩序的一项具体手续。"
+        }
+      ],
+      "legacy": "李从曮在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0924-qi-li-maozhen-submits",
+        "regimeIds": [
+          "qi-limaozhen"
+        ],
+        "year": 924,
+        "date": "924年正月",
+        "title": "李茂贞受后唐册封，岐国结束独立建制",
+        "summary": "后唐灭梁后，凤翔的李茂贞面对中原政权更替，未再沿用与后梁对抗时的独立姿态；他遣使向后唐表示臣属，要求以原有凤翔军镇及岐王旧号纳入新朝名分；庄宗改封李茂贞为秦王，凤翔的王府名义由此转为后唐藩封；册封并未改变凤翔在关中西部的军镇资源，却改变了其对外文书与朝贡关系；李茂贞仍据凤翔处理军政，后唐则以王爵和节度使体系确认其地位；同年李茂贞卒，子李从曮承接凤翔事务时不再以岐国名号自立；这次受封是岐王政权由唐末藩镇式自主转入五代藩镇秩序的一项具体手续。",
+        "people": [
+          "李茂贞",
+          "李存勖",
+          "李从曮"
+        ],
+        "places": [
+          "凤翔",
+          "洛阳",
+          "关中"
+        ],
+        "topics": [
+          "藩镇归附",
+          "后唐册封",
+          "岐国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-674e-8302-8d1e",
+        "count": 1
+      },
+      {
+        "personId": "li-cunxu",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-4ec1-88d5": {
+    "profile": {
+      "id": "corpus-4ec1-88d5",
+      "name": "仁裕",
+      "period": "五代十国",
+      "identity": "朝贡、回鹘、后唐外交相关人物",
+      "bio": "仁裕参与“甘州回鹘仁裕入朝，后唐以舅甥礼相待”等事件。",
+      "arc": "928年参与“甘州回鹘仁裕入朝，后唐以舅甥礼相待”。"
+    },
+    "detail": {
+      "id": "corpus-4ec1-88d5",
+      "lifespan": "史料活动期：928",
+      "origin": "主要活动于甘州、洛阳、河西走廊。",
+      "roles": [
+        "朝贡",
+        "回鹘",
+        "后唐外交"
+      ],
+      "lifeStages": [
+        {
+          "years": "928年",
+          "title": "甘州回鹘仁裕入朝，后唐以舅甥礼相待",
+          "text": "后唐天成三年，甘州回鹘首领仁裕遣使并亲自入朝，河西回鹘与中原朝廷的往来由此留下明确纪年；后唐朝廷按五代时期对回鹘的惯例，以亲属化的舅甥称谓回报使节；仁裕携带的朝贡物与礼仪往复，表明甘州并非只在河西走廊内部活动；甘州回鹘通过朝贡保持与中原的物资和政治联系，并没有因此成为后唐的内地州县。"
+        }
+      ],
+      "legacy": "仁裕在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0928-ganzhou-uyghur-renyu-tribute",
+        "regimeIds": [
+          "ganzhou-uyghur"
+        ],
+        "year": 928,
+        "date": "928年",
+        "title": "甘州回鹘仁裕入朝，后唐以舅甥礼相待",
+        "summary": "后唐天成三年，甘州回鹘首领仁裕遣使并亲自入朝，河西回鹘与中原朝廷的往来由此留下明确纪年；后唐朝廷按五代时期对回鹘的惯例，以亲属化的舅甥称谓回报使节；仁裕携带的朝贡物与礼仪往复，表明甘州并非只在河西走廊内部活动；甘州回鹘通过朝贡保持与中原的物资和政治联系，并没有因此成为后唐的内地州县。",
+        "people": [
+          "仁裕",
+          "李嗣源"
+        ],
+        "places": [
+          "甘州",
+          "洛阳",
+          "河西走廊"
+        ],
+        "topics": [
+          "朝贡",
+          "回鹘",
+          "后唐外交"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "li-siyuan",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5468-4e16-5b97-67f4-8363": {
+    "profile": {
+      "id": "corpus-5468-4e16-5b97-67f4-8363",
+      "name": "周世宗柴荣",
+      "period": "五代十国",
+      "identity": "佛教政策、僧籍管理、国家财政相关人物",
+      "bio": "周世宗柴荣参与“周世宗下诏并省寺院、禁私度僧尼”、“周世宗北伐夺取瀛州、莫州”等事件。",
+      "arc": "从955年的“周世宗下诏并省寺院、禁私度僧尼”延伸到959年的“周世宗北伐夺取瀛州、莫州”。"
+    },
+    "detail": {
+      "id": "corpus-5468-4e16-5b97-67f4-8363",
+      "lifespan": "史料活动期：955—959",
+      "origin": "主要活动于开封、后周诸州、瀛州、莫州、河北。",
+      "roles": [
+        "佛教政策",
+        "僧籍管理",
+        "国家财政",
+        "后周北伐"
+      ],
+      "lifeStages": [
+        {
+          "years": "955年（后周显德二年）",
+          "title": "周世宗下诏并省寺院、禁私度僧尼",
+          "text": "后周世宗在高平整军之后把注意力转向寺院、僧籍和铜器的国家控制；朝廷先命有司核查天下寺院，区分有敕额者与无敕额、无定员者；诏令要求将无敕额寺院并省，所留寺院须受州府核验；又规定僧尼未经官方许可不得私自剃度，民间收徒不再能够直接取得僧籍；寺院原有的人口、田产和金属器物因而被纳入可统计、可处置的范围；这一政策不是唐武宗会昌毁佛的重演，而是显德朝以诏令、州县核验和僧帐管理处理财政与人力的具体措施。"
+        },
+        {
+          "years": "959年（后周显德六年）",
+          "title": "周世宗北伐夺取瀛州、莫州",
+          "text": "显德六年，周世宗以北汉、契丹控制的北方州镇为目标再次北伐；周军先在河北方向集结，令将领分道推进以保障粮道和渡河通路；军队攻入瀛州、莫州周边后，守方不能维持原有防线；两州相继归附或被周军接收，使后周在河北的控制线向北延展；世宗随即考虑继续进取幽州一线，但军事行动尚未完成即因疾病返军；这一节点是具体的州城易手，不应概括成后周已经收复燕云；其直接意义在于改变了河北北部的据点归属，并暴露出继续深入所需的补给与统帅稳定问题。"
+        }
+      ],
+      "legacy": "周世宗柴荣在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0955-zhou-buddhist-suppression",
+        "year": 955,
+        "date": "955年（后周显德二年）",
+        "title": "周世宗下诏并省寺院、禁私度僧尼",
+        "summary": "后周世宗在高平整军之后把注意力转向寺院、僧籍和铜器的国家控制；朝廷先命有司核查天下寺院，区分有敕额者与无敕额、无定员者；诏令要求将无敕额寺院并省，所留寺院须受州府核验；规定僧尼未经官方许可不得私自剃度，民间收徒不再能够直接取得僧籍；寺院原有的人口、田产和金属器物因而被纳入可统计、可处置的范围；这一政策不是唐武宗会昌毁佛的重演，而是显德朝以诏令、州县核验和僧帐管理处理财政与人力的具体措施。",
+        "people": [
+          "周世宗柴荣",
+          "王溥",
+          "后周州县官"
+        ],
+        "places": [
+          "开封",
+          "后周诸州"
+        ],
+        "topics": [
+          "佛教政策",
+          "僧籍管理",
+          "国家财政"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "five-dynasties-0959-zhou-captures-yingmo",
+        "year": 959,
+        "date": "959年（后周显德六年）",
+        "title": "周世宗北伐夺取瀛州、莫州",
+        "summary": "显德六年，周世宗以北汉、契丹控制的北方州镇为目标再次北伐；周军先在河北方向集结，令将领分道推进以保障粮道和渡河通路；军队攻入瀛州、莫州周边后，守方不能维持原有防线；两州相继归附或被周军接收，使后周在河北的控制线向北延展；世宗随即考虑继续进取幽州一线，但军事行动尚未完成即因疾病返军；这一节点是具体的州城易手。",
+        "people": [
+          "周世宗柴荣",
+          "韩通",
+          "赵匡胤"
+        ],
+        "places": [
+          "瀛州",
+          "莫州",
+          "河北"
+        ],
+        "topics": [
+          "后周北伐",
+          "河北州镇",
+          "契丹关系"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-738b-6ea5",
+        "count": 1
+      },
+      {
+        "personId": "corpus-540e-5468-5dde-53bf-5b98",
+        "count": 1
+      },
+      {
+        "personId": "corpus-97e9-901a",
+        "count": 1
+      },
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-540e-5468-5dde-53bf-5b98": {
+    "profile": {
+      "id": "corpus-540e-5468-5dde-53bf-5b98",
+      "name": "后周州县官",
+      "period": "五代十国",
+      "identity": "佛教政策、僧籍管理、国家财政相关人物",
+      "bio": "后周州县官参与“周世宗下诏并省寺院、禁私度僧尼”等事件。",
+      "arc": "955年参与“周世宗下诏并省寺院、禁私度僧尼”。"
+    },
+    "detail": {
+      "id": "corpus-540e-5468-5dde-53bf-5b98",
+      "lifespan": "史料活动期：955",
+      "origin": "主要活动于开封、后周诸州。",
+      "roles": [
+        "佛教政策",
+        "僧籍管理",
+        "国家财政"
+      ],
+      "lifeStages": [
+        {
+          "years": "955年（后周显德二年）",
+          "title": "周世宗下诏并省寺院、禁私度僧尼",
+          "text": "后周世宗在高平整军之后把注意力转向寺院、僧籍和铜器的国家控制；朝廷先命有司核查天下寺院，区分有敕额者与无敕额、无定员者；诏令要求将无敕额寺院并省，所留寺院须受州府核验；又规定僧尼未经官方许可不得私自剃度，民间收徒不再能够直接取得僧籍；寺院原有的人口、田产和金属器物因而被纳入可统计、可处置的范围；这一政策不是唐武宗会昌毁佛的重演，而是显德朝以诏令、州县核验和僧帐管理处理财政与人力的具体措施。"
+        }
+      ],
+      "legacy": "后周州县官在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0955-zhou-buddhist-suppression",
+        "year": 955,
+        "date": "955年（后周显德二年）",
+        "title": "周世宗下诏并省寺院、禁私度僧尼",
+        "summary": "后周世宗在高平整军之后把注意力转向寺院、僧籍和铜器的国家控制；朝廷先命有司核查天下寺院，区分有敕额者与无敕额、无定员者；诏令要求将无敕额寺院并省，所留寺院须受州府核验；规定僧尼未经官方许可不得私自剃度，民间收徒不再能够直接取得僧籍；寺院原有的人口、田产和金属器物因而被纳入可统计、可处置的范围；这一政策不是唐武宗会昌毁佛的重演，而是显德朝以诏令、州县核验和僧帐管理处理财政与人力的具体措施。",
+        "people": [
+          "周世宗柴荣",
+          "王溥",
+          "后周州县官"
+        ],
+        "places": [
+          "开封",
+          "后周诸州"
+        ],
+        "topics": [
+          "佛教政策",
+          "僧籍管理",
+          "国家财政"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5468-4e16-5b97-67f4-8363",
+        "count": 1
+      },
+      {
+        "personId": "corpus-738b-6ea5",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-97e9-901a": {
+    "profile": {
+      "id": "corpus-97e9-901a",
+      "name": "韩通",
+      "period": "五代十国",
+      "identity": "后周北伐、河北州镇、契丹关系相关人物",
+      "bio": "韩通参与“周世宗北伐夺取瀛州、莫州”等事件。",
+      "arc": "959年参与“周世宗北伐夺取瀛州、莫州”。"
+    },
+    "detail": {
+      "id": "corpus-97e9-901a",
+      "lifespan": "史料活动期：959",
+      "origin": "主要活动于瀛州、莫州、河北。",
+      "roles": [
+        "后周北伐",
+        "河北州镇",
+        "契丹关系"
+      ],
+      "lifeStages": [
+        {
+          "years": "959年（后周显德六年）",
+          "title": "周世宗北伐夺取瀛州、莫州",
+          "text": "显德六年，周世宗以北汉、契丹控制的北方州镇为目标再次北伐；周军先在河北方向集结，令将领分道推进以保障粮道和渡河通路；军队攻入瀛州、莫州周边后，守方不能维持原有防线；两州相继归附或被周军接收，使后周在河北的控制线向北延展；世宗随即考虑继续进取幽州一线，但军事行动尚未完成即因疾病返军；这一节点是具体的州城易手，不应概括成后周已经收复燕云；其直接意义在于改变了河北北部的据点归属，并暴露出继续深入所需的补给与统帅稳定问题。"
+        }
+      ],
+      "legacy": "韩通在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "five-dynasties-0959-zhou-captures-yingmo",
+        "year": 959,
+        "date": "959年（后周显德六年）",
+        "title": "周世宗北伐夺取瀛州、莫州",
+        "summary": "显德六年，周世宗以北汉、契丹控制的北方州镇为目标再次北伐；周军先在河北方向集结，令将领分道推进以保障粮道和渡河通路；军队攻入瀛州、莫州周边后，守方不能维持原有防线；两州相继归附或被周军接收，使后周在河北的控制线向北延展；世宗随即考虑继续进取幽州一线，但军事行动尚未完成即因疾病返军；这一节点是具体的州城易手。",
+        "people": [
+          "周世宗柴荣",
+          "韩通",
+          "赵匡胤"
+        ],
+        "places": [
+          "瀛州",
+          "莫州",
+          "河北"
+        ],
+        "topics": [
+          "后周北伐",
+          "河北州镇",
+          "契丹关系"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-5468-4e16-5b97-67f4-8363",
+        "count": 1
+      },
+      {
+        "personId": "zhao-kuangyin",
+        "count": 1
+      }
+    ]
+  }
+}

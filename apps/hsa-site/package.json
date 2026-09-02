@@ -1,0 +1,13 @@
+{
+  "name": "hsa-history-archive",
+  "version": "0.55.0",
+  "private": true,
+  "type": "module",
+  "description": "HSA 静态史料站；在本目录执行 npm start 启动。",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

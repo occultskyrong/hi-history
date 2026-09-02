@@ -1,0 +1,4096 @@
+{
+  "li-yuan": {
+    "profile": {
+      "id": "li-yuan",
+      "name": "李渊",
+      "otherNames": [
+        "唐高祖"
+      ],
+      "period": "隋末—唐初",
+      "identity": "唐王 · 唐高祖 · 太上皇",
+      "bio": "原隋唐国公、太原留守，隋末起兵进入长安。618年受禅建立唐朝，以长安为都，并在武德年间推进统一与制度建设。",
+      "arc": "他的故事从建国与分封诸子开始，随后贯穿东宫、秦王府之间的权力平衡，最终在玄武门事变后让位为太上皇。"
+    },
+    "detail": {
+      "id": "li-yuan",
+      "lifespan": "566—635",
+      "origin": "陇西成纪李氏；《旧唐书》载生于长安。",
+      "roles": [
+        "唐国公",
+        "太原留守",
+        "唐王",
+        "唐高祖",
+        "太上皇"
+      ],
+      "lifeStages": [
+        {
+          "years": "566—617",
+          "title": "隋朝贵族与太原重臣",
+          "text": "世袭唐国公，历任隋朝地方与中央职务，末年任太原留守。"
+        },
+        {
+          "years": "617—618",
+          "title": "太原起兵与进入长安",
+          "text": "以勤王名义起兵，攻取长安并拥立杨侑，逐步完成政权转换。"
+        },
+        {
+          "years": "618",
+          "title": "受禅建立唐朝",
+          "text": "杨侑让位后在太极殿即皇帝位，国号唐，年号武德，都长安。"
+        },
+        {
+          "years": "618—626",
+          "title": "武德统一与制度建设",
+          "text": "推进河西、河东、洛阳、河北、江南等地统一，并颁行律令。"
+        },
+        {
+          "years": "626—635",
+          "title": "退位为太上皇",
+          "text": "玄武门事变后让位给李世民，保留太上皇身份。"
+        }
+      ],
+      "legacy": "唐朝开国皇帝，奠定唐代中央官署、州县与统一政权的基础；继承人冲突的处理留下复杂政治遗产。",
+      "sourceNote": "《旧唐书》《新唐书》高祖本纪，《资治通鉴》卷185—191；出生月份和具体日期存在不同推算。"
+    },
+    "story": [
+      {
+        "id": "sui-0617-liyuan-jinyang",
+        "year": 617,
+        "date": "大业十三年",
+        "title": "李渊晋阳起兵，向长安推进",
+        "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
+        "people": [
+          "李渊",
+          "李密"
+        ],
+        "places": [
+          "晋阳",
+          "河东",
+          "长安"
+        ],
+        "topics": [
+          "起兵",
+          "建国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0617-changan",
+        "year": 617,
+        "date": "义宁元年十一月",
+        "title": "李渊攻入长安，拥立杨侑",
+        "summary": "李渊自晋阳南下进入关中，攻克长安后拥立代王杨侑为帝，以隋朝名义建立由唐王控制的关中政府。",
+        "people": [
+          "李渊",
+          "杨侑"
+        ],
+        "places": [
+          "晋阳",
+          "河东",
+          "长安"
+        ],
+        "topics": [
+          "政权",
+          "统一战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "tang-0618-establishment",
+        "year": 618,
+        "date": "武德元年 · 五月",
+        "title": "李渊受禅，唐朝建立",
+        "summary": "隋恭帝杨侑在长安让位于唐王李渊。李渊即皇帝位，改国号为唐；但洛阳、陇右、河北与江淮的战争仍未结束。",
+        "people": [
+          "李渊",
+          "杨侑",
+          "杨侗",
+          "李建成",
+          "李世民",
+          "李元吉"
+        ],
+        "places": [
+          "长安",
+          "太极殿",
+          "洛阳"
+        ],
+        "topics": [
+          "建国",
+          "制度"
+        ],
+        "sourceCount": 3,
+        "major": true
+      },
+      {
+        "id": "tang-0624-yang-wengan",
+        "year": 624,
+        "date": "武德七年 · 六月",
+        "title": "杨文干事件牵动东宫与秦王府",
+        "summary": "东宫属官私运铠甲事发，杨文干在庆州起兵；事件牵连东宫与秦王府，但李建成仍保有太子位。",
+        "people": [
+          "杨文干",
+          "李建成",
+          "李渊",
+          "李世民"
+        ],
+        "places": [
+          "仁智宫",
+          "庆州"
+        ],
+        "topics": [
+          "政治"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0626-taizong",
+        "year": 626,
+        "date": "武德九年 · 六月—八月",
+        "title": "李世民立为太子并即皇帝位",
+        "summary": "玄武门事变后三日，李世民被立为太子；八月受禅即位，是为唐太宗。",
+        "people": [
+          "李世民",
+          "李渊",
+          "魏征"
+        ],
+        "places": [
+          "长安",
+          "显德殿"
+        ],
+        "topics": [
+          "政治",
+          "皇位"
+        ],
+        "sourceCount": 3,
+        "major": true
+      },
+      {
+        "id": "tang-0626-xuanwumen",
+        "year": 626,
+        "date": "武德九年 · 六月初四",
+        "title": "玄武门之变",
+        "summary": "李世民在长安宫城北门内设伏，李建成、李元吉在交战中被杀，东宫与秦王府的政治冲突由此决断。",
+        "people": [
+          "李渊",
+          "李世民",
+          "李建成",
+          "李元吉",
+          "长孙无忌",
+          "尉迟敬德"
+        ],
+        "places": [
+          "玄武门",
+          "太极宫",
+          "长安"
+        ],
+        "topics": [
+          "政治",
+          "政变"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "tang-0626-xuanwumen",
+        "processTitle": "玄武门之变：东宫、秦王府与宫门控制",
+        "subEventId": "tang-0626-xuanwumen-process-05",
+        "date": "武德九年六月初四当日",
+        "title": "尉迟敬德入宫，李渊被迫面对既成事实",
+        "role": "唐高祖",
+        "action": "在得知李建成、李元吉死亡后召集大臣，确认必须重新安排太子和朝政。",
+        "result": "皇帝名义仍在，但实际权力平衡已被秦王府改写。"
+      },
+      {
+        "processId": "tang-0626-xuanwumen",
+        "processTitle": "玄武门之变：东宫、秦王府与宫门控制",
+        "subEventId": "tang-0626-xuanwumen-process-06",
+        "date": "武德九年六月—八月",
+        "title": "李世民立为太子并受禅即位",
+        "role": "唐高祖",
+        "action": "立李世民为太子，随后以禅让方式退出皇帝位。",
+        "result": "唐朝最高名义权力转入李世民。"
+      },
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-06",
+        "date": "618年五月—九月",
+        "title": "长安禅唐、洛阳立隋帝，宇文化及改号许",
+        "role": "唐王",
+        "action": "接受杨侑禅位，在太极殿即位，改元武德。",
+        "result": "封杨侑为酅国公。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "li-shimin",
+        "count": 4
+      },
+      {
+        "personId": "li-jiancheng",
+        "count": 3
+      },
+      {
+        "personId": "yang-you",
+        "count": 2
+      },
+      {
+        "personId": "li-yuanji",
+        "count": 2
+      },
+      {
+        "personId": "li-mi",
+        "count": 1
+      },
+      {
+        "personId": "yang-tong",
+        "count": 1
+      },
+      {
+        "personId": "yang-wengan",
+        "count": 1
+      },
+      {
+        "personId": "wei-zheng",
+        "count": 1
+      }
+    ]
+  },
+  "yang-you": {
+    "profile": {
+      "id": "yang-you",
+      "name": "杨侑",
+      "otherNames": [
+        "隋恭帝"
+      ],
+      "period": "隋末",
+      "identity": "隋恭帝 · 酅国公",
+      "bio": "隋炀帝之孙。617年被李渊拥立于长安，次年将帝位让给李渊，唐建立后被降封为酅国公。",
+      "arc": "在本站现有编年里，他的故事集中于隋唐易代：被拥立、让位，以及旧王朝名义在长安的终结。"
+    },
+    "detail": {
+      "id": "yang-you",
+      "lifespan": "605—619",
+      "origin": "隋宗室，元德太子杨昭之子、隋炀帝之孙；早年封代王。",
+      "roles": [
+        "隋代王",
+        "隋恭帝",
+        "长安名义君主",
+        "酅国公"
+      ],
+      "lifeStages": [
+        {
+          "years": "605—617",
+          "title": "隋宗室与代王",
+          "text": "作为杨昭之子成长于隋宗室体系，后受封代王。"
+        },
+        {
+          "years": "617—618",
+          "title": "长安即位",
+          "text": "李渊攻取长安后被拥立为帝，年号义宁，实际权力掌握在李渊一方。"
+        },
+        {
+          "years": "618",
+          "title": "禅位与隋唐易代",
+          "text": "将帝位让给李渊，降封酅国公，成为隋唐政权转换的名义见证者。"
+        },
+        {
+          "years": "618—619",
+          "title": "降封后的结局",
+          "text": "禅位后不久去世，具体死因史料未明，不应写成确定的谋杀结论。"
+        }
+      ],
+      "legacy": "长安隋廷最后的名义皇帝，其让位体现了唐朝建立所需的合法性程序。",
+      "sourceNote": "《隋书·恭帝纪》《旧唐书·高祖本纪》《资治通鉴》卷185—186；本地 HTML 仅覆盖其让位。"
+    },
+    "story": [
+      {
+        "id": "sui-0617-changan",
+        "year": 617,
+        "date": "义宁元年十一月",
+        "title": "李渊攻入长安，拥立杨侑",
+        "summary": "李渊自晋阳南下进入关中，攻克长安后拥立代王杨侑为帝，以隋朝名义建立由唐王控制的关中政府。",
+        "people": [
+          "李渊",
+          "杨侑"
+        ],
+        "places": [
+          "晋阳",
+          "河东",
+          "长安"
+        ],
+        "topics": [
+          "政权",
+          "统一战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "tang-0618-establishment",
+        "year": 618,
+        "date": "武德元年 · 五月",
+        "title": "李渊受禅，唐朝建立",
+        "summary": "隋恭帝杨侑在长安让位于唐王李渊。李渊即皇帝位，改国号为唐；但洛阳、陇右、河北与江淮的战争仍未结束。",
+        "people": [
+          "李渊",
+          "杨侑",
+          "杨侗",
+          "李建成",
+          "李世民",
+          "李元吉"
+        ],
+        "places": [
+          "长安",
+          "太极殿",
+          "洛阳"
+        ],
+        "topics": [
+          "建国",
+          "制度"
+        ],
+        "sourceCount": 3,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-03",
+        "date": "大业九年六月—七月（613）",
+        "title": "樊子盖守洛阳，卫文升援军转战邙山",
+        "role": "代王",
+        "action": "命卫文升从关中领兵救东都。",
+        "result": "援军进至洛阳城北，转战邙山。"
+      },
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-06",
+        "date": "618年五月—九月",
+        "title": "长安禅唐、洛阳立隋帝，宇文化及改号许",
+        "role": "隋恭帝",
+        "action": "禅位于唐，迁居代王府。",
+        "result": "随后被封酅国公。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "li-yuan",
+        "count": 2
+      },
+      {
+        "personId": "yang-tong",
+        "count": 1
+      },
+      {
+        "personId": "li-jiancheng",
+        "count": 1
+      },
+      {
+        "personId": "li-shimin",
+        "count": 1
+      },
+      {
+        "personId": "li-yuanji",
+        "count": 1
+      }
+    ]
+  },
+  "yang-tong": {
+    "profile": {
+      "id": "yang-tong",
+      "name": "杨侗",
+      "period": "隋末",
+      "identity": "隋越王 · 皇泰主",
+      "bio": "隋炀帝之孙。炀帝死后在洛阳即位，年号皇泰，后来受制于控制东都军政的王世充。",
+      "arc": "他的故事线与洛阳政权相连：在唐已建立的同时维持隋号，随后被王世充逼迫让位。"
+    },
+    "detail": {
+      "id": "yang-tong",
+      "lifespan": "生卒年不详",
+      "origin": "隋宗室，元德太子杨昭之子、隋炀帝之孙；主要活动于东都洛阳。",
+      "roles": [
+        "隋越王",
+        "皇泰主",
+        "洛阳隋廷名义君主",
+        "潞国公"
+      ],
+      "lifeStages": [
+        {
+          "years": "606—617",
+          "title": "越王与东都留守",
+          "text": "杨昭死后受封越王，隋炀帝巡幸时多次留守洛阳。"
+        },
+        {
+          "years": "618",
+          "title": "皇泰主即位",
+          "text": "隋炀帝死讯传到洛阳后，被洛阳官员拥立，年号皇泰。"
+        },
+        {
+          "years": "618—619",
+          "title": "受制于王世充",
+          "text": "王世充掌握洛阳军政，杨侗逐渐失去实际权力。"
+        },
+        {
+          "years": "619",
+          "title": "禅位与遇害",
+          "text": "被迫向王世充让位，随后被杀；出生年份和具体死日不宜虚构。"
+        }
+      ],
+      "legacy": "隋朝东都政权的最后名义中心；其与杨侑的称号相近，展示时必须明确区分。",
+      "sourceNote": "《旧唐书·王世充传》《隋书》相关纪，《资治通鉴》卷187；杨侗生年在史书中没有明确记录。"
+    },
+    "story": [
+      {
+        "id": "sui-0618-luoyang-court",
+        "year": 618,
+        "date": "义宁二年至皇泰元年",
+        "title": "洛阳隋廷延续，王世充控制东都",
+        "summary": "杨侗在洛阳继续代表隋廷，王世充掌握东都军政；长安唐朝建立后，洛阳仍是独立政治中心，直至次年王世充逼杨侗让位。",
+        "people": [
+          "杨侗",
+          "王世充"
+        ],
+        "places": [
+          "洛阳",
+          "东都"
+        ],
+        "topics": [
+          "政权",
+          "隋唐易代"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0618-establishment",
+        "year": 618,
+        "date": "武德元年 · 五月",
+        "title": "李渊受禅，唐朝建立",
+        "summary": "隋恭帝杨侑在长安让位于唐王李渊。李渊即皇帝位，改国号为唐；但洛阳、陇右、河北与江淮的战争仍未结束。",
+        "people": [
+          "李渊",
+          "杨侑",
+          "杨侗",
+          "李建成",
+          "李世民",
+          "李元吉"
+        ],
+        "places": [
+          "长安",
+          "太极殿",
+          "洛阳"
+        ],
+        "topics": [
+          "建国",
+          "制度"
+        ],
+        "sourceCount": 3,
+        "major": true
+      },
+      {
+        "id": "tang-0619-wang-shichong",
+        "year": 619,
+        "date": "武德二年 · 四月",
+        "title": "王世充废杨侗，在洛阳称帝",
+        "summary": "王世充逼隋越王杨侗让位，在洛阳建立郑政权，与唐及河北势力相对。",
+        "people": [
+          "王世充",
+          "杨侗"
+        ],
+        "places": [
+          "洛阳",
+          "新安",
+          "慈涧"
+        ],
+        "topics": [
+          "政权"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-01",
+        "date": "大业九年六月（613）",
+        "title": "杨玄感延迟漕运，在黎阳起兵",
+        "role": "越王",
+        "action": "收到唐祎报告后，与樊子盖准备城防。",
+        "result": "东都开始戒备。"
+      },
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-06",
+        "date": "618年五月—九月",
+        "title": "长安禅唐、洛阳立隋帝，宇文化及改号许",
+        "role": "越王，后称皇泰帝",
+        "action": "在洛阳被奉为帝，授李密官职，命其讨宇文化及。",
+        "result": "李密以皇泰朝廷所授名义继续作战。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "wang-shichong",
+        "count": 2
+      },
+      {
+        "personId": "li-yuan",
+        "count": 1
+      },
+      {
+        "personId": "yang-you",
+        "count": 1
+      },
+      {
+        "personId": "li-jiancheng",
+        "count": 1
+      },
+      {
+        "personId": "li-shimin",
+        "count": 1
+      },
+      {
+        "personId": "li-yuanji",
+        "count": 1
+      }
+    ]
+  },
+  "li-mi": {
+    "profile": {
+      "id": "li-mi",
+      "name": "李密",
+      "otherNames": [
+        "魏公"
+      ],
+      "period": "隋末—唐初",
+      "identity": "瓦岗军首领 · 魏公",
+      "bio": "隋末瓦岗军首领，曾在河南形成强大势力。被王世充击败后归唐，随后试图东行招集旧部。",
+      "arc": "他的本站故事从败归唐朝开始，在出关途中被盛彦师截杀结束，旧部则分散进入唐、郑与河北各军。"
+    },
+    "detail": {
+      "id": "li-mi",
+      "lifespan": "582—619",
+      "origin": "本辽东襄平，后居长安；出身北周、隋高门军功家族。",
+      "roles": [
+        "隋末谋臣",
+        "瓦岗军首领",
+        "魏公",
+        "归唐旧部首领"
+      ],
+      "lifeStages": [
+        {
+          "years": "582—617",
+          "title": "高门出身与隋末动乱",
+          "text": "出身关陇军功家族，隋末参与反隋政治与军事活动。"
+        },
+        {
+          "years": "617—618",
+          "title": "瓦岗军与魏公",
+          "text": "在河南形成强大势力，成为瓦岗军首领和魏公。"
+        },
+        {
+          "years": "618",
+          "title": "败于王世充后归唐",
+          "text": "王世充击败瓦岗军后由河南入潼关，接受李渊授予的官爵。"
+        },
+        {
+          "years": "618—619",
+          "title": "出关与熊耳山之死",
+          "text": "试图东行招集旧部，脱离唐军控制后被盛彦师设伏，最终被杀。"
+        }
+      ],
+      "legacy": "瓦岗集团由盛转衰、并被唐郑河北诸势力重新吸收的关键人物；其路线连接隋末群雄与唐初统一战争。",
+      "sourceNote": "《旧唐书·李密传》《新唐书·李密传》《资治通鉴》卷186；本地 HTML 直接覆盖其归唐、出关和被杀。"
+    },
+    "story": [
+      {
+        "id": "sui-0616-wagang",
+        "year": 616,
+        "date": "大业十二年",
+        "title": "瓦岗军壮大，隋末群雄格局成形",
+        "summary": "李密进入瓦岗军并逐步取得领导地位，瓦岗势力控制河南部分交通与仓储，隋廷在中原的基层控制松动。",
+        "people": [
+          "李密",
+          "杨广"
+        ],
+        "places": [
+          "瓦岗",
+          "荥阳",
+          "河南"
+        ],
+        "topics": [
+          "群雄",
+          "战争",
+          "财政"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "sui-0617-liyuan-jinyang",
+        "year": 617,
+        "date": "大业十三年",
+        "title": "李渊晋阳起兵，向长安推进",
+        "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
+        "people": [
+          "李渊",
+          "李密"
+        ],
+        "places": [
+          "晋阳",
+          "河东",
+          "长安"
+        ],
+        "topics": [
+          "起兵",
+          "建国"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0617-wagang-luokou",
+        "year": 617,
+        "date": "大业十三年春",
+        "title": "瓦岗军夺取洛口仓，李密称魏公",
+        "summary": "李密与翟让率瓦岗军攻取洛口仓，开仓吸纳饥民并设置政权机构，洛阳与运河粮运受到直接威胁。",
+        "people": [
+          "李密",
+          "杨广"
+        ],
+        "places": [
+          "洛口仓",
+          "洛阳",
+          "通济渠"
+        ],
+        "topics": [
+          "瓦岗",
+          "粮运",
+          "民变"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "tang-0618-li-mi",
+        "year": 618,
+        "date": "武德元年 · 十二月",
+        "title": "李密归唐后出关，被盛彦师截杀",
+        "summary": "瓦岗军首领李密归唐后试图东行招集旧部，在熊耳山一带遭唐将盛彦师设伏截杀。",
+        "people": [
+          "李密",
+          "王伯当",
+          "王世充",
+          "盛彦师"
+        ],
+        "places": [
+          "潼关",
+          "桃林",
+          "熊耳山"
+        ],
+        "topics": [
+          "人物",
+          "战争"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-02",
+        "date": "大业九年六月（613）",
+        "title": "杨玄感选择攻洛阳，渡河击败出城军",
+        "role": "杨玄感谋士",
+        "action": "提出北截归路、西取长安、袭取东都三条路线。",
+        "result": "杨玄感选定洛阳方向。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-05",
+        "date": "大业九年七月—八月（613）",
+        "title": "杨玄感西撤，停攻弘农后被追军击溃",
+        "role": "杨玄感谋士",
+        "action": "劝杨玄感快速入关，不要停攻弘农。",
+        "result": "建议未被采纳，军队被隋军追及。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-06",
+        "date": "大业九年八月—十二月（613）",
+        "title": "杨玄感命弟杀己，隋廷追捕与处决党与",
+        "role": "杨玄感谋士",
+        "action": "在押送途中以财物、酒食松懈守卒，夜间穿墙逃走。",
+        "result": "离开押解队伍。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 2
+      },
+      {
+        "personId": "li-yuan",
+        "count": 1
+      },
+      {
+        "personId": "wang-bodang",
+        "count": 1
+      },
+      {
+        "personId": "wang-shichong",
+        "count": 1
+      },
+      {
+        "personId": "sheng-yanshi",
+        "count": 1
+      }
+    ]
+  },
+  "wang-shichong": {
+    "profile": {
+      "id": "wang-shichong",
+      "name": "王世充",
+      "period": "隋末—唐初",
+      "identity": "洛阳军政首领 · 郑帝",
+      "bio": "原隋官员，隋末控制洛阳军政，击败李密后逼杨侗让位，建立郑政权。",
+      "arc": "从击败李密、在洛阳称帝，到被唐军围困、失去窦建德外援并出降，他的故事线是洛阳政权兴亡的主轴。"
+    },
+    "detail": {
+      "id": "wang-shichong",
+      "lifespan": "生年不详—621",
+      "origin": "《旧唐书》称本姓支、西域胡人；政治活动中心为隋东都洛阳，现代民族分类不宜直接套用。",
+      "roles": [
+        "隋军将领",
+        "江都通守",
+        "洛阳军政首领",
+        "郑帝",
+        "降唐者"
+      ],
+      "lifeStages": [
+        {
+          "years": "隋末—618",
+          "title": "隋军与洛阳军政",
+          "text": "在隋末军政危机中掌握洛阳，逐渐成为东都实际控制者。"
+        },
+        {
+          "years": "618",
+          "title": "击败李密",
+          "text": "在洛阳方向击败李密，瓦岗军旧部和河南州县格局由此改变。"
+        },
+        {
+          "years": "619",
+          "title": "废杨侗建立郑政权",
+          "text": "逼迫杨侗禅位，自称皇帝，国号郑。"
+        },
+        {
+          "years": "620—621",
+          "title": "洛阳被围与降唐",
+          "text": "唐军围攻洛阳，窦建德援军在虎牢败亡后出城投降，后来在押送途中被独孤修德杀死。"
+        }
+      ],
+      "legacy": "洛阳郑政权兴亡的中心人物；其族属、出生年与部分政治动机需以原典措辞呈现，避免现代化推断。",
+      "sourceNote": "《旧唐书·王世充窦建德传》《新唐书》相关传，《资治通鉴》卷187—189；本地 HTML 覆盖称帝、围城与投降。"
+    },
+    "story": [
+      {
+        "id": "sui-0618-luoyang-court",
+        "year": 618,
+        "date": "义宁二年至皇泰元年",
+        "title": "洛阳隋廷延续，王世充控制东都",
+        "summary": "杨侗在洛阳继续代表隋廷，王世充掌握东都军政；长安唐朝建立后，洛阳仍是独立政治中心，直至次年王世充逼杨侗让位。",
+        "people": [
+          "杨侗",
+          "王世充"
+        ],
+        "places": [
+          "洛阳",
+          "东都"
+        ],
+        "topics": [
+          "政权",
+          "隋唐易代"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0618-li-mi",
+        "year": 618,
+        "date": "武德元年 · 十二月",
+        "title": "李密归唐后出关，被盛彦师截杀",
+        "summary": "瓦岗军首领李密归唐后试图东行招集旧部，在熊耳山一带遭唐将盛彦师设伏截杀。",
+        "people": [
+          "李密",
+          "王伯当",
+          "王世充",
+          "盛彦师"
+        ],
+        "places": [
+          "潼关",
+          "桃林",
+          "熊耳山"
+        ],
+        "topics": [
+          "人物",
+          "战争"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0619-wang-shichong",
+        "year": 619,
+        "date": "武德二年 · 四月",
+        "title": "王世充废杨侗，在洛阳称帝",
+        "summary": "王世充逼隋越王杨侗让位，在洛阳建立郑政权，与唐及河北势力相对。",
+        "people": [
+          "王世充",
+          "杨侗"
+        ],
+        "places": [
+          "洛阳",
+          "新安",
+          "慈涧"
+        ],
+        "topics": [
+          "政权"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0620-luoyang",
+        "year": 620,
+        "date": "武德三年 · 七月—十二月",
+        "title": "李世民东征，包围洛阳",
+        "summary": "唐军出潼关东进，逐步切断洛阳外围道路与粮区，郑政权的活动空间不断缩小。",
+        "people": [
+          "李世民",
+          "王世充",
+          "屈突通"
+        ],
+        "places": [
+          "潼关",
+          "慈涧",
+          "洛阳"
+        ],
+        "topics": [
+          "战争"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0621-hulao",
+        "year": 621,
+        "date": "武德四年 · 五月",
+        "title": "虎牢之战，窦建德被俘",
+        "summary": "唐军待夏军列阵疲敝后渡汜水出击，前后夹攻。窦建德兵败被俘，洛阳失去外援。",
+        "people": [
+          "李世民",
+          "窦建德",
+          "王世充",
+          "秦叔宝",
+          "程知节"
+        ],
+        "places": [
+          "虎牢",
+          "汜水",
+          "洛阳"
+        ],
+        "topics": [
+          "战争"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "tang-0621-zheng-xia-end",
+        "year": 621,
+        "date": "武德四年 · 五月—七月",
+        "title": "王世充降唐，郑与夏政权结束",
+        "summary": "王世充在洛阳出降，唐军接管宫城与州县；郑、夏辖区并入唐朝，但河北旧部并未全部解散。",
+        "people": [
+          "王世充",
+          "窦建德",
+          "独孤修德"
+        ],
+        "places": [
+          "洛阳",
+          "长安"
+        ],
+        "topics": [
+          "政权",
+          "战争"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "tang-0621-hulao",
+        "processTitle": "虎牢之战：阻援、列阵与窦建德被俘",
+        "subEventId": "tang-0621-hulao-process-01",
+        "date": "武德四年二月—三月",
+        "title": "窦建德西援洛阳，李世民分兵据虎牢",
+        "role": "郑王",
+        "action": "向窦建德求援并继续依托洛阳城防坚持。",
+        "result": "郑政权暂时获得外部援军希望，但无法解除唐军围城。"
+      },
+      {
+        "processId": "tang-0621-hulao",
+        "processTitle": "虎牢之战：阻援、列阵与窦建德被俘",
+        "subEventId": "tang-0621-hulao-process-02",
+        "date": "武德四年三—四月",
+        "title": "唐军守关，夏军无法迫使其离开虎牢",
+        "role": "郑王",
+        "action": "在洛阳坚持城防并等待夏军突破虎牢。",
+        "result": "郑军继续被围，外援仍停留在关外。"
+      },
+      {
+        "processId": "tang-0621-hulao",
+        "processTitle": "虎牢之战：阻援、列阵与窦建德被俘",
+        "subEventId": "tang-0621-hulao-process-05",
+        "date": "武德四年五月",
+        "title": "窦建德被俘，王世充的援军路线断绝",
+        "role": "郑王",
+        "action": "在洛阳继续守城，无法再依靠窦建德打通外线。",
+        "result": "郑政权的粮道、援军和谈判空间同步缩小。"
+      },
+      {
+        "processId": "tang-0621-hulao",
+        "processTitle": "虎牢之战：阻援、列阵与窦建德被俘",
+        "subEventId": "tang-0621-hulao-process-06",
+        "date": "武德四年五月—七月",
+        "title": "王世充降唐，洛阳并入唐的统一战争",
+        "role": "郑王",
+        "action": "在外援断绝、洛阳围困持续后向唐军出降。",
+        "result": "郑政权中央结束，洛阳转入唐军控制。"
+      },
+      {
+        "processId": "sui-0605-grand-canal",
+        "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
+        "subEventId": "sui-canal-05",
+        "date": "大业六—七年（610—611）",
+        "title": "江南河与巡幸设施营建，杨广转赴河北",
+        "role": "江都郡丞",
+        "action": "上奏张衡缩减江都供奉物品。",
+        "result": "张衡被免后，受命领江都宫监。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-tong",
+        "count": 2
+      },
+      {
+        "personId": "li-shimin",
+        "count": 2
+      },
+      {
+        "personId": "dou-jiande",
+        "count": 2
+      },
+      {
+        "personId": "li-mi",
+        "count": 1
+      },
+      {
+        "personId": "wang-bodang",
+        "count": 1
+      },
+      {
+        "personId": "sheng-yanshi",
+        "count": 1
+      },
+      {
+        "personId": "qu-tutong",
+        "count": 1
+      },
+      {
+        "personId": "qin-shubao",
+        "count": 1
+      }
+    ]
+  },
+  "tuli-qaghan": {
+    "profile": {
+      "id": "tuli-qaghan",
+      "name": "突利可汗",
+      "period": "唐初",
+      "identity": "东突厥小可汗",
+      "bio": "东突厥小可汗，是颉利可汗的侄辈与部属首领，并非颉利的别名。",
+      "arc": "他的故事线与颉利并行：参与边州进攻与渭水交涉，体现突厥内部并非单一首领结构。"
+    },
+    "detail": {
+      "id": "tuli-qaghan",
+      "lifespan": "生卒未详（当前资料集未收录）",
+      "origin": "东突厥可汗体系；具体部落、出生地未详。",
+      "roles": [
+        "东突厥小可汗",
+        "颉利可汗部属首领",
+        "边州进攻参与者",
+        "渭水交涉参与者"
+      ],
+      "lifeStages": [
+        {
+          "years": "武德八年七月至八月（625）",
+          "title": "参与多线南下",
+          "text": "与颉利可汗部共同从塞北南下，参与灵州、并州、潞州等方向的军事行动。"
+        },
+        {
+          "years": "武德九年八月（626）",
+          "title": "参与渭水便桥会盟",
+          "text": "随颉利可汗进至渭水，并参与之后的交涉和撤军。"
+        },
+        {
+          "years": "当前资料边界",
+          "title": "身份关系待专门核定",
+          "text": "当前材料只确认两次南下与会盟；其亲属、部属关系及后来归唐过程需另据突厥传补证。"
+        }
+      ],
+      "legacy": "当前资料中，他的主要作用是说明东突厥并非单一首领结构；其与颉利的亲属、部属关系应另以突厥史料核定。",
+      "sourceNote": "对应 tang-0625-turks、tang-0626-wei-river；证据包括《旧唐书》卷一、卷二、《资治通鉴》卷一九一、《新唐书》卷二。"
+    },
+    "story": [
+      {
+        "id": "sui-0599-qimin-tujue",
+        "year": 599,
+        "date": "开皇十九年冬",
+        "title": "隋朝接纳突利，扶立启民可汗",
+        "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
+        "people": [
+          "杨坚",
+          "突利可汗",
+          "启民可汗",
+          "达头可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "长安",
+          "河套",
+          "朔州",
+          "突厥牙帐"
+        ],
+        "topics": [
+          "突厥",
+          "册封",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "tang-0625-turks",
+        "year": 625,
+        "date": "武德八年 · 七月—八月",
+        "title": "东突厥连续进入河东、关中北部",
+        "summary": "颉利、突利可汗部从多线南下，唐廷同时采取迎击、设防和遣使交涉。",
+        "people": [
+          "颉利可汗",
+          "突利可汗",
+          "李世民",
+          "李元吉"
+        ],
+        "places": [
+          "灵州",
+          "并州",
+          "潞州",
+          "关中"
+        ],
+        "topics": [
+          "战争",
+          "突厥"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0626-wei-river",
+        "year": 626,
+        "date": "武德九年 · 八月",
+        "title": "突厥进抵渭水，便桥会盟",
+        "summary": "突厥军进至长安北面的渭水。双方没有在城下大会战，而是经交涉在便桥结盟后撤军。",
+        "people": [
+          "李世民",
+          "颉利可汗",
+          "突利可汗"
+        ],
+        "places": [
+          "渭水",
+          "便桥",
+          "长安"
+        ],
+        "topics": [
+          "外交",
+          "突厥"
+        ],
+        "sourceCount": 3,
+        "major": true
+      },
+      {
+        "id": "tang-0630-eastern-tujue",
+        "year": 630,
+        "date": "贞观四年",
+        "title": "东突厥败亡，颉利可汗被擒",
+        "summary": "唐军在漠南方向连续行动，东突厥汗国核心力量瓦解，颉利可汗被擒；唐廷随后重新安排突厥部众与北方边防。",
+        "people": [
+          "李世民",
+          "李靖",
+          "颉利可汗",
+          "突利可汗"
+        ],
+        "places": [
+          "漠南",
+          "定襄",
+          "长安"
+        ],
+        "topics": [
+          "边疆",
+          "战争",
+          "外交"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "tang-0630-eastern-tujue",
+        "processTitle": "东突厥败亡：渭水会盟后的边疆反攻",
+        "subEventId": "tang-0630-eastern-tujue-process-01",
+        "date": "武德九年八月—九月（626）",
+        "title": "颉利进抵渭水，唐廷以会盟换取撤军",
+        "role": "东突厥小可汗",
+        "action": "随颉利南下并参与突厥方面的军事与外交行动。",
+        "result": "突厥内部不同首领共同施压唐廷。"
+      },
+      {
+        "processId": "tang-0630-eastern-tujue",
+        "processTitle": "东突厥败亡：渭水会盟后的边疆反攻",
+        "subEventId": "tang-0630-eastern-tujue-process-02",
+        "date": "626—628",
+        "title": "唐廷修整北边，突厥内部关系出现裂缝",
+        "role": "东突厥小可汗",
+        "action": "在与颉利的关系紧张时寻求自身部众和地位的安全。",
+        "result": "东突厥内部出现可被唐廷利用的政治分歧。"
+      },
+      {
+        "processId": "tang-0630-eastern-tujue",
+        "processTitle": "东突厥败亡：渭水会盟后的边疆反攻",
+        "subEventId": "tang-0630-eastern-tujue-process-06",
+        "date": "贞观四年以后",
+        "title": "唐廷安置突厥部众，北方秩序进入新阶段",
+        "role": "东突厥旧部首领",
+        "action": "在东突厥瓦解后接受唐廷安排并参与旧部关系重组。",
+        "result": "唐廷通过分封、安置和首领关系管理北方部众。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "jieli-qaghan",
+        "count": 3
+      },
+      {
+        "personId": "li-shimin",
+        "count": 3
+      },
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "corpus-542f-6c11-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8fbe-5934-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-957f-5b59-665f",
+        "count": 1
+      },
+      {
+        "personId": "li-yuanji",
+        "count": 1
+      },
+      {
+        "personId": "li-jing",
+        "count": 1
+      }
+    ]
+  },
+  "yuwen-chan": {
+    "profile": {
+      "id": "yuwen-chan",
+      "name": "宇文阐",
+      "period": "北周",
+      "identity": "北周静帝 · 隋唐易代的名义君主",
+      "bio": "北周末代皇帝，581 年将帝位让给杨坚，随后降封。",
+      "arc": "他的故事线很短，却是隋以禅让形式建立合法性的关键节点。"
+    },
+    "detail": {
+      "id": "yuwen-chan",
+      "lifespan": "573—581",
+      "origin": "北周宗室，周宣帝宇文赟之子。",
+      "roles": [
+        "北周皇太子",
+        "北周静帝",
+        "禅让名义主体"
+      ],
+      "lifeStages": [
+        {
+          "years": "573—579",
+          "title": "北周宗室",
+          "text": "作为周宣帝之子成长于宫廷，早年实际事迹材料有限。"
+        },
+        {
+          "years": "579—581",
+          "title": "幼年即位",
+          "text": "周宣帝去世后即位，朝政由辅政集团掌握。"
+        },
+        {
+          "years": "581",
+          "title": "禅让与降封",
+          "text": "把帝位让给杨坚，隋建立后退出皇位。"
+        }
+      ],
+      "legacy": "其禅让为隋朝建立提供形式上的前朝合法性。",
+      "sourceNote": "《隋书》卷一，《资治通鉴》卷175；关于禅让意愿不宜作心理推断。"
+    },
+    "story": [
+      {
+        "id": "sui-0581-establishment",
+        "year": 581,
+        "date": "开皇元年·二月",
+        "title": "杨坚受禅，隋朝建立",
+        "summary": "杨坚接受周静帝宇文阐禅让，在长安即皇帝位，改国号为隋；新朝承接北周的中央与州县框架。",
+        "people": [
+          "杨坚",
+          "宇文阐"
+        ],
+        "places": [
+          "长安",
+          "大兴宫"
+        ],
+        "topics": [
+          "建国",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      }
+    ]
+  },
+  "gao-jiong": {
+    "profile": {
+      "id": "gao-jiong",
+      "name": "高颎",
+      "period": "北周—隋",
+      "identity": "隋初宰相 · 制度与军事重臣",
+      "bio": "隋初重臣，参与受禅后政务、律令和灭陈战争，晚年因政治关系失势。",
+      "arc": "从辅佐杨坚到参与统一与户籍财政整顿，他代表隋初制度化的一条线索。"
+    },
+    "detail": {
+      "id": "gao-jiong",
+      "lifespan": "约 541—607",
+      "origin": "渤海蓨县高氏；关陇政治网络成员。",
+      "roles": [
+        "隋相",
+        "律令参与者",
+        "灭陈军事谋划者",
+        "户籍财政顾问"
+      ],
+      "lifeStages": [
+        {
+          "years": "北周末",
+          "title": "进入关陇政治核心",
+          "text": "以才干进入杨坚政治网络，具体早年经历以本传为准。"
+        },
+        {
+          "years": "581—589",
+          "title": "辅佐建隋与灭陈",
+          "text": "参与政务和南伐部署，支持隋统一。"
+        },
+        {
+          "years": "589—开皇末",
+          "title": "制度与财政整顿",
+          "text": "参与律令、户籍和国家动员体系建设。"
+        },
+        {
+          "years": "晚年",
+          "title": "与文帝关系转折",
+          "text": "政治地位下降，后被隋廷处置。"
+        }
+      ],
+      "legacy": "隋初中央集权与统一战争的重要执行者，亦提示功臣政治存在风险。",
+      "sourceNote": "《隋书》卷四十一，《资治通鉴》卷175—180；具体参与条文需查刑法志。"
+    },
+    "story": [
+      {
+        "id": "sui-0583-kaihuang-law",
+        "year": 583,
+        "date": "开皇初年·约开皇三年",
+        "title": "开皇律令修订，北方制度重新整饬",
+        "summary": "隋廷在开皇初年组织修订律令，逐步形成以开皇律为代表的法律与行政规范，并在北方州县推行。",
+        "people": [
+          "杨坚",
+          "高颎"
+        ],
+        "places": [
+          "长安",
+          "北方州县"
+        ],
+        "topics": [
+          "制度",
+          "律法"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "sui-0589-unification-chen",
+        "year": 589,
+        "date": "开皇九年·正月至二月",
+        "title": "隋灭陈，南北再次统一",
+        "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
+        "people": [
+          "杨坚",
+          "杨广",
+          "高颎",
+          "陈叔宝"
+        ],
+        "places": [
+          "长江",
+          "建康",
+          "江南"
+        ],
+        "topics": [
+          "统一",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0594-supply-register",
+        "year": 594,
+        "date": "开皇十四年（594）前后",
+        "title": "大索貌阅与输籍法，户籍财政进一步整顿",
+        "summary": "隋廷在开皇中期整顿户籍与赋役，通过大索貌阅、输籍等办法核实户口、调整课役，削弱地方豪强隐匿编户。",
+        "people": [
+          "杨坚",
+          "高颎"
+        ],
+        "places": [
+          "关中",
+          "北方州县"
+        ],
+        "topics": [
+          "财政",
+          "户籍",
+          "制度"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-01",
+        "date": "开皇八年（588）",
+        "title": "隋廷集结多路军队，确定灭陈方向",
+        "role": "元帅长史",
+        "action": "随杨广军任元帅长史，参与诸军调度。",
+        "result": "隋军分路集结准备渡江。"
+      },
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-04",
+        "date": "开皇九年正月—四月（589）",
+        "title": "韩擒虎进入建康，陈叔宝被俘北迁",
+        "role": "元帅长史",
+        "action": "与裴矩收取陈朝图籍并封存府库。",
+        "result": "陈朝文书和府库转由隋军接收。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 3
+      },
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "chen-shubao",
+        "count": 1
+      }
+    ]
+  },
+  "yang-yong": {
+    "profile": {
+      "id": "yang-yong",
+      "name": "杨勇",
+      "period": "隋",
+      "identity": "隋文帝长子 · 废太子",
+      "bio": "隋文帝长子，曾为太子，后被废，604 年前后在宫廷继统叙事中去世。",
+      "arc": "他的故事线反映隋代储位重排，以及杨广即位前的宗室政治。"
+    },
+    "detail": {
+      "id": "yang-yong",
+      "lifespan": "生年约 568—604",
+      "origin": "隋文帝长子，独孤皇后所生。",
+      "roles": [
+        "皇太子",
+        "隋宗室",
+        "废太子"
+      ],
+      "lifeStages": [
+        {
+          "years": "隋初",
+          "title": "宗室长子",
+          "text": "作为文帝长子进入储位竞争，早年细节不扩写。"
+        },
+        {
+          "years": "开皇年间",
+          "title": "出任太子",
+          "text": "一度确立为继承人，参与朝廷事务。"
+        },
+        {
+          "years": "晚年",
+          "title": "废黜与失势",
+          "text": "因宫廷政治和继统争议被废，随后去世。"
+        }
+      ],
+      "legacy": "杨勇的废黜是理解杨广继统与隋宫廷政治的重要背景。",
+      "sourceNote": "《隋书》卷四十五，《资治通鉴》卷178—180；具体死因和宫廷细节有叙事差异。"
+    },
+    "story": [
+      {
+        "id": "sui-0600-yangyong-deposed",
+        "year": 600,
+        "date": "开皇二十年十一月",
+        "title": "杨坚废杨勇，立杨广为太子",
+        "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
+        "people": [
+          "杨坚",
+          "杨勇",
+          "杨广",
+          "独孤皇后",
+          "杨素"
+        ],
+        "places": [
+          "大兴城",
+          "东宫",
+          "长安"
+        ],
+        "topics": [
+          "继承",
+          "皇室",
+          "宫廷政治"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0604-yangdi-succession",
+        "year": 604,
+        "date": "仁寿四年·七月",
+        "title": "杨广即位，隋进入炀帝时期",
+        "summary": "隋文帝杨坚在仁寿宫去世，杨广即皇帝位，改元大业；继统伴随东宫旧案与宫廷权力重组。",
+        "people": [
+          "杨广",
+          "杨坚",
+          "杨勇"
+        ],
+        "places": [
+          "仁寿宫",
+          "长安"
+        ],
+        "topics": [
+          "皇位",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 2
+      },
+      {
+        "personId": "yang-guang",
+        "count": 2
+      },
+      {
+        "personId": "corpus-72ec-5b64-7687-540e",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-7d20",
+        "count": 1
+      }
+    ]
+  },
+  "chen-shubao": {
+    "profile": {
+      "id": "chen-shubao",
+      "name": "陈叔宝",
+      "period": "陈—隋",
+      "identity": "陈后主 · 南陈末代皇帝",
+      "bio": "陈宣帝之子，582 年即位，589 年隋灭陈时被俘，后迁居长安。",
+      "arc": "他的故事线连接建康政权的末期运作、隋灭陈和南北统一后的降者处置。"
+    },
+    "detail": {
+      "id": "chen-shubao",
+      "lifespan": "553—604",
+      "origin": "陈宣帝之子，南朝陈宗室。",
+      "roles": [
+        "陈太子",
+        "陈后主",
+        "建康政权首脑",
+        "隋代降者"
+      ],
+      "lifeStages": [
+        {
+          "years": "553—582",
+          "title": "南陈宗室与太子",
+          "text": "在陈廷成长并承接皇位。"
+        },
+        {
+          "years": "582—589",
+          "title": "统治建康",
+          "text": "面对隋统一北方后的军事压力，维持江南朝廷。"
+        },
+        {
+          "years": "589",
+          "title": "被隋俘获",
+          "text": "建康陷落后被带往长安，陈中央政权终止。"
+        }
+      ],
+      "legacy": "陈朝终结与南北统一的名义见证者；其形象不应只由后世亡国叙事定义。",
+      "sourceNote": "《陈书》后主纪、《隋书》卷三、《资治通鉴》卷179。"
+    },
+    "story": [
+      {
+        "id": "sui-0589-unification-chen",
+        "year": 589,
+        "date": "开皇九年·正月至二月",
+        "title": "隋灭陈，南北再次统一",
+        "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
+        "people": [
+          "杨坚",
+          "杨广",
+          "高颎",
+          "陈叔宝"
+        ],
+        "places": [
+          "长江",
+          "建康",
+          "江南"
+        ],
+        "topics": [
+          "统一",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-02",
+        "date": "开皇九年正月",
+        "title": "隋军多路渡江，陈朝外线被分割",
+        "role": "陈朝皇帝",
+        "action": "召集将臣戒严，命诸将分领军队、樊猛领舟师守白下。",
+        "result": "陈军分别布防建康及长江沿岸。"
+      },
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-03",
+        "date": "开皇九年正月下旬",
+        "title": "建康外围交战，陈军溃散，任忠降隋",
+        "role": "陈朝皇帝",
+        "action": "未采萧摩诃早战及任忠固守之议，后来命各军出战。",
+        "result": "陈军在建康外围战败，任忠转降隋军。"
+      },
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-04",
+        "date": "开皇九年正月—四月（589）",
+        "title": "韩擒虎进入建康，陈叔宝被俘北迁",
+        "role": "陈朝皇帝",
+        "action": "与张丽华、孔贵嫔藏入景阳井，被隋兵搜获。",
+        "result": "被押解北迁，四月获杨坚赦免死罪。"
+      },
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-05",
+        "date": "589年春—其后数月",
+        "title": "江南州郡改受隋廷号令",
+        "role": "陈朝降主",
+        "action": "按隋方要求写信给陈军将领和冼夫人。",
+        "result": "手书被送到各处，陈军相继停止抵抗。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "gao-jiong",
+        "count": 1
+      }
+    ]
+  },
+  "yuwen-kai": {
+    "profile": {
+      "id": "yuwen-kai",
+      "name": "宇文恺",
+      "period": "隋",
+      "identity": "隋代城市与水利工程规划者",
+      "bio": "隋代工官与建筑规划者，参与大兴、东都及运河相关工程。",
+      "arc": "他的故事线把炀帝时代的城市、宫殿和交通工程连接起来，但工程责任需按项目区分。"
+    },
+    "detail": {
+      "id": "yuwen-kai",
+      "lifespan": "生卒年约不详—612",
+      "origin": "北周宗室后裔，工艺与规划家族。",
+      "roles": [
+        "营造总监",
+        "东都规划者",
+        "宫城工程参与者"
+      ],
+      "lifeStages": [
+        {
+          "years": "北周末—隋初",
+          "title": "工官成长",
+          "text": "以营造和规划才能进入隋廷，早年具体事迹有限。"
+        },
+        {
+          "years": "581—604",
+          "title": "大兴与制度工程",
+          "text": "参与隋初都城、宫城和相关营造。"
+        },
+        {
+          "years": "605—612",
+          "title": "东都与交通工程",
+          "text": "参与洛阳东都和运河体系的规划执行。"
+        }
+      ],
+      "legacy": "隋代都城和国家工程知识的代表人物；不能把所有工程民力后果归于个人。",
+      "sourceNote": "《隋书》卷六十八，《资治通鉴》卷181；出生与死亡年份需以本传校核。"
+    },
+    "story": [
+      {
+        "id": "sui-0584-guangtong-canal",
+        "year": 584,
+        "date": "开皇四年",
+        "title": "宇文恺开凿广通渠，转运关中粮食",
+        "summary": "关中漕运受渭水浅涩牵制，隋文帝命宇文恺勘定自大兴东北通向潼关的水道，征发夫役开凿广通渠；工匠与役夫依地势疏浚渠道、设置闸堰，漕船由黄河转入关中，京师仓储获得较稳定的粮食输入；朝廷把渠务交由有关官司管理，并以水运接续地方输送，减轻陆路车牛在丰歉年之间承担的转粮压力。",
+        "people": [
+          "杨坚",
+          "宇文恺"
+        ],
+        "places": [
+          "大兴城",
+          "渭水",
+          "潼关",
+          "黄河"
+        ],
+        "topics": [
+          "运河",
+          "漕运",
+          "工程"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "sui-0605-dongdu",
+        "year": 605,
+        "date": "大业元年",
+        "title": "营建东都洛阳",
+        "summary": "隋炀帝下诏营建东京洛阳，宇文恺等负责城市与宫殿规划；洛阳成为连接关中、河北和江淮的政治交通枢纽。",
+        "people": [
+          "杨广",
+          "宇文恺"
+        ],
+        "places": [
+          "洛阳",
+          "黄河流域"
+        ],
+        "topics": [
+          "城市",
+          "制度",
+          "工程"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0605-grand-canal",
+        "year": 605,
+        "date": "大业元年起",
+        "title": "通济渠等运河工程展开",
+        "summary": "隋廷开凿通济渠并连接既有河道，随后继续推进永济渠、江南河等工程，逐步连接黄河、淮河与江南。",
+        "people": [
+          "杨广",
+          "宇文恺"
+        ],
+        "places": [
+          "黄河",
+          "淮河",
+          "江都",
+          "江南"
+        ],
+        "topics": [
+          "水利",
+          "交通",
+          "财政"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0605-grand-canal",
+        "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
+        "subEventId": "sui-canal-01",
+        "date": "仁寿四年—大业二年（604—606）",
+        "title": "洛阳营建东京，同时开通济渠",
+        "role": "将作大匠",
+        "action": "奉命与杨素、杨达营建东京。",
+        "result": "工程完成后获进位开府仪同三司。"
+      },
+      {
+        "processId": "sui-0612-gaoli-first",
+        "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
+        "subEventId": "sui-gaoli-02",
+        "date": "大业八年三月（612）",
+        "title": "初渡辽水受挫，接长浮桥后进围辽东城",
+        "role": "工部尚书",
+        "action": "在辽水西岸架设三道浮桥。",
+        "result": "桥体未及东岸，初次渡河受阻。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 2
+      },
+      {
+        "personId": "yang-jian",
+        "count": 1
+      }
+    ]
+  },
+  "murong-fuyun": {
+    "profile": {
+      "id": "murong-fuyun",
+      "name": "慕容伏允",
+      "period": "吐谷浑—隋唐",
+      "identity": "吐谷浑可汗",
+      "bio": "吐谷浑王族首领，隋大业年间面对隋军进入河湟，后在唐初继续与唐交战。",
+      "arc": "他的故事线体现河湟部族政权在隋唐边疆压力下的迁徙、抵抗与政治转折。"
+    },
+    "detail": {
+      "id": "murong-fuyun",
+      "lifespan": "生卒年不详—约 635",
+      "origin": "吐谷浑慕容氏王族。",
+      "roles": [
+        "吐谷浑可汗",
+        "河湟边疆首领",
+        "隋唐对手"
+      ],
+      "lifeStages": [
+        {
+          "years": "隋前期",
+          "title": "吐谷浑王族",
+          "text": "早年事迹需以吐谷浑相关本传和通鉴为准。"
+        },
+        {
+          "years": "608",
+          "title": "面对隋军西进",
+          "text": "隋军进入河湟后退避，王族与部众流动加剧。"
+        },
+        {
+          "years": "635前后",
+          "title": "唐初战事",
+          "text": "唐军西进后其政权继续承受压力，结局记载有异文。"
+        }
+      ],
+      "legacy": "河湟边疆政治的参与者，说明军事击破与长期治理并非同一件事。",
+      "sourceNote": "《隋书》卷四、《旧唐书》吐谷浑传、《资治通鉴》卷181、193；卒年与结局需复核。"
+    },
+    "story": [
+      {
+        "id": "sui-0608-tuyuhun",
+        "year": 608,
+        "date": "大业四年",
+        "title": "隋军进攻吐谷浑，河湟与西域通道重组",
+        "summary": "隋军进入河湟及吐谷浑地区，慕容伏允败走，隋试图以郡县和军镇经营通向西域的交通。",
+        "people": [
+          "杨广",
+          "慕容伏允"
+        ],
+        "places": [
+          "河湟",
+          "青海",
+          "吐谷浑"
+        ],
+        "topics": [
+          "边疆",
+          "战争"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0635-tuyuhun",
+        "year": 635,
+        "date": "贞观九年",
+        "title": "唐军击破吐谷浑，河湟边防再调整",
+        "summary": "吐谷浑内部与唐关系恶化后，唐军西进，慕容伏允败走；唐廷在河湟重新布置军政关系。",
+        "people": [
+          "李靖",
+          "慕容伏允"
+        ],
+        "places": [
+          "河湟",
+          "青海",
+          "吐谷浑"
+        ],
+        "topics": [
+          "边疆",
+          "战争"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "li-jing",
+        "count": 1
+      }
+    ]
+  },
+  "gao-yuan": {
+    "profile": {
+      "id": "gao-yuan",
+      "name": "高元",
+      "period": "高句丽",
+      "identity": "高句丽婴阳王 · 隋高句丽战争时期君主",
+      "bio": "高句丽平原王之子，约590年即位；在隋文帝、隋炀帝多次东征期间组织高句丽城防与纵深应对，618年去世。",
+      "arc": "他的故事线连接598年隋文帝出兵、612—614年隋炀帝远征与高句丽在辽东、平壤方向的持续防御。"
+    },
+    "detail": {
+      "id": "gao-yuan",
+      "lifespan": "生年不详—618（在位约590—618）",
+      "origin": "高句丽王族，平原王之子；谥号婴阳王。",
+      "roles": [
+        "高句丽王",
+        "婴阳王",
+        "隋高句丽战争时期君主"
+      ],
+      "lifeStages": [
+        {
+          "years": "约590—598",
+          "title": "即位与隋朝册封",
+          "text": "继承王位后与隋朝维持册封关系，边境关系随后转趋紧张。"
+        },
+        {
+          "years": "598",
+          "title": "应对隋文帝出兵",
+          "text": "高句丽进入辽西方向的军事冲突后，隋军因海况、疫病与补给等因素退兵。"
+        },
+        {
+          "years": "611—614",
+          "title": "抵御隋炀帝远征",
+          "text": "依托辽东诸城和纵深防御应对隋军水陆进攻，并以请降交涉促成阶段性撤军。"
+        }
+      ],
+      "legacy": "隋高句丽战争时期的在位君主；应与642年被拥立、668年亡国的宝藏王高藏严格区分。",
+      "sourceNote": "《隋书》卷六十七、卷八十一至八十四相关记载；《三国史记》卷二十；《资治通鉴》卷178、182—183。"
+    },
+    "story": [
+      {
+        "id": "sui-0598-goguryeo",
+        "year": 598,
+        "date": "开皇十八年",
+        "title": "隋第一次征高句丽失利",
+        "summary": "高句丽军进入辽西后，隋文帝命汉王杨谅率水陆军出征；雨季、疾病、补给和海况使军队未能形成有效攻势。",
+        "people": [
+          "杨坚",
+          "高元"
+        ],
+        "places": [
+          "辽西",
+          "辽河",
+          "渤海"
+        ],
+        "topics": [
+          "高句丽",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0612-gaoli-first",
+        "year": 612,
+        "date": "大业八年",
+        "title": "第一次征高句丽，隋军围辽东而退",
+        "summary": "隋炀帝大举征高句丽，隋军围攻辽东城并进至平壤方向，因行军、补给和战场抵抗等问题退兵。",
+        "people": [
+          "杨广",
+          "高元"
+        ],
+        "places": [
+          "辽东",
+          "平壤",
+          "大同江"
+        ],
+        "topics": [
+          "战争",
+          "边疆"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0614-gaoli-second",
+        "year": 614,
+        "date": "大业十年",
+        "title": "第二次征高句丽，隋廷以和议收束",
+        "summary": "隋炀帝再次征高句丽，高句丽王高元遣使请降并送还相关人员，隋廷接受阶段性和议，远征未形成稳定战略结局。",
+        "people": [
+          "杨广",
+          "高元"
+        ],
+        "places": [
+          "辽东",
+          "涿郡",
+          "高句丽"
+        ],
+        "topics": [
+          "战争",
+          "外交"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 2
+      },
+      {
+        "personId": "yang-jian",
+        "count": 1
+      }
+    ]
+  },
+  "yang-xuangan": {
+    "profile": {
+      "id": "yang-xuangan",
+      "name": "杨玄感",
+      "period": "隋末",
+      "identity": "隋勋贵 · 613 年起兵者",
+      "bio": "杨素之子，隋军征高句丽期间在黎阳起兵，进逼洛阳失败后自杀。",
+      "arc": "他的故事线把勋贵网络、远征空隙和隋末政治反叛连接起来。"
+    },
+    "detail": {
+      "id": "yang-xuangan",
+      "lifespan": "生卒年不详—613",
+      "origin": "弘农杨氏，隋名将杨素之子。",
+      "roles": [
+        "隋勋贵",
+        "礼部尚书",
+        "反隋起兵者"
+      ],
+      "lifeStages": [
+        {
+          "years": "隋前期",
+          "title": "勋贵子弟",
+          "text": "承继杨素家族声望，具体早年事迹不以传闻补写。"
+        },
+        {
+          "years": "大业初",
+          "title": "入朝任职",
+          "text": "在隋廷拥有官职与政治关系。"
+        },
+        {
+          "years": "613",
+          "title": "黎阳起兵",
+          "text": "趁远征主力在外进逼洛阳，失败后自杀。"
+        }
+      ],
+      "legacy": "隋末内乱的重要节点人物；其动机同时包含家族政治、政策不满与个人权力因素。",
+      "sourceNote": "《隋书》卷七十、《资治通鉴》卷183；参与者与纲领存在不同叙述。"
+    },
+    "story": [
+      {
+        "id": "sui-0613-yangxuangan",
+        "year": 613,
+        "date": "大业九年",
+        "title": "杨玄感起兵，隋军征高句丽期间爆发内乱",
+        "summary": "杨玄感在黎阳起兵，向洛阳进军；隋廷从高句丽战线调军回救，叛乱被平定，但中央动员和政治信任受到冲击。",
+        "people": [
+          "杨玄感",
+          "杨广"
+        ],
+        "places": [
+          "黎阳",
+          "洛阳",
+          "弘农"
+        ],
+        "topics": [
+          "内乱",
+          "战争",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-01",
+        "date": "大业九年六月（613）",
+        "title": "杨玄感延迟漕运，在黎阳起兵",
+        "role": "礼部尚书",
+        "action": "拖延粮运，以讨来护儿为名封闭黎阳、征集男丁，设置官属并誓师。",
+        "result": "据黎阳起兵，唐祎逃回报告东都。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-02",
+        "date": "大业九年六月（613）",
+        "title": "杨玄感选择攻洛阳，渡河击败出城军",
+        "role": "礼部尚书",
+        "action": "改从汲郡渡河，分兵从洛水、邙山进攻洛阳。",
+        "result": "前军击败东都出战部队，主力驻上春门。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-03",
+        "date": "大业九年六月—七月（613）",
+        "title": "樊子盖守洛阳，卫文升援军转战邙山",
+        "role": "礼部尚书",
+        "action": "命韦福嗣写信招樊子盖，集中兵力攻城并迎击卫文升援军。",
+        "result": "未攻下洛阳，弟杨玄挺中箭身亡。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-04",
+        "date": "大业九年六月—七月（613）",
+        "title": "杨广撤回辽东诸军，调兵援洛阳",
+        "role": "礼部尚书",
+        "action": "计划阻止屈突通渡河，却受樊子盖出兵牵制。",
+        "result": "未能阻渡，后转议入关。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-05",
+        "date": "大业九年七月—八月（613）",
+        "title": "杨玄感西撤，停攻弘农后被追军击溃",
+        "role": "礼部尚书",
+        "action": "解除洛阳之围，向潼关西撤，途中停攻弘农宫。",
+        "result": "三日未克，被追兵赶上，董杜原再败。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-06",
+        "date": "大业九年八月—十二月（613）",
+        "title": "杨玄感命弟杀己，隋廷追捕与处决党与",
+        "role": "礼部尚书",
+        "action": "败走葭芦戍，命杨积善杀死自己。",
+        "result": "首级被送往行在，尸体在东都被陈示焚毁。"
+      },
+      {
+        "processId": "sui-0605-grand-canal",
+        "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
+        "subEventId": "sui-canal-06",
+        "date": "大业七—九年（611—613）",
+        "title": "运河转输北征军粮，黎阳督运者起兵",
+        "role": "礼部尚书",
+        "action": "在黎阳延迟漕船，借督运征集官吏和劳力。",
+        "result": "随后据黎阳起兵。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      }
+    ]
+  },
+  "yuwen-huaji": {
+    "profile": {
+      "id": "yuwen-huaji",
+      "name": "宇文化及",
+      "period": "隋末",
+      "identity": "隋禁军将领 · 江都政变首领",
+      "bio": "宇文述之子，618 年在江都发动政变并杀隋炀帝，后北上建立短暂政权。",
+      "arc": "他的故事线以江都军队离心和隋皇帝中心分裂为核心，而非单一个人野心叙事。"
+    },
+    "detail": {
+      "id": "yuwen-huaji",
+      "lifespan": "生年不详—619",
+      "origin": "代郡宇文氏；隋将宇文述之子。",
+      "roles": [
+        "禁军将领",
+        "江都政变首领",
+        "许国公"
+      ],
+      "lifeStages": [
+        {
+          "years": "隋前期",
+          "title": "将门子弟",
+          "text": "继承宇文述家族的军政关系。"
+        },
+        {
+          "years": "大业年间",
+          "title": "随炀帝南巡",
+          "text": "在江都禁军体系中获得影响力。"
+        },
+        {
+          "years": "618—619",
+          "title": "政变与北上",
+          "text": "杀杨广后拥立杨浩，北上途中与李密等竞争，最终败亡。"
+        }
+      ],
+      "legacy": "江都政变的执行者，显示隋末军队与皇帝之间的结构性脱节。",
+      "sourceNote": "《隋书》卷八十五、《资治通鉴》卷185—186；政变细节和杨浩地位有异文。"
+    },
+    "story": [
+      {
+        "id": "sui-0618-jiangdu-coup",
+        "year": 618,
+        "date": "大业十四年·三月",
+        "title": "江都政变，宇文化及弑杀杨广",
+        "summary": "隋炀帝在江都被宇文化及等禁军将领发动政变杀害，隋廷失去实际统治核心，群雄争夺进入最后阶段。",
+        "people": [
+          "杨广",
+          "宇文化及"
+        ],
+        "places": [
+          "江都",
+          "江都宫"
+        ],
+        "topics": [
+          "政变",
+          "隋亡"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0618-yuwen-north",
+        "year": 618,
+        "date": "大业十四年夏秋",
+        "title": "宇文化及挟江都军北上，隋末力量再分流",
+        "summary": "弑杀杨广后，宇文化及拥立杨浩并率骁果军北上；军队在河南、河北连续作战和离散，江都集团未能重建中央。",
+        "people": [
+          "宇文化及",
+          "杨广"
+        ],
+        "places": [
+          "江都",
+          "彭城",
+          "魏县"
+        ],
+        "topics": [
+          "政变",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": false
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-02",
+        "date": "大业十四年三月（618）",
+        "title": "司马德戡等约定起兵，宇文化及接受推举",
+        "role": "右屯卫将军",
+        "action": "在宇文智及等人推举后接受领头夺权的安排。",
+        "result": "司马德戡等约定起事，宫门人员准备内应。"
+      },
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-04",
+        "date": "618年三月",
+        "title": "杨广被缢杀，叛军拥立杨浩",
+        "role": "兵变首领",
+        "action": "入朝堂受称丞相，命将杨广押回寝殿，随后拥立杨浩并安排官属。",
+        "result": "杨广被杀，军政号令由宇文化及掌握。"
+      },
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-05",
+        "date": "618年三月—春末",
+        "title": "江都军夺舟北行，宇文化及杀司马德戡",
+        "role": "大丞相",
+        "action": "留陈棱守江都，夺舟北行；平定麦孟才等袭营及司马德戡谋变。",
+        "result": "掌握北行军队，进入归降的东郡。"
+      },
+      {
+        "processId": "sui-0618-jiangdu-coup",
+        "processTitle": "江都政变：禁军离心与隋炀帝之死",
+        "subEventId": "sui-0618-jiangdu-coup-process-06",
+        "date": "618年五月—九月",
+        "title": "长安禅唐、洛阳立隋帝，宇文化及改号许",
+        "role": "大丞相，后为许帝",
+        "action": "与李密交战后退魏县，毒死杨浩，自立为帝。",
+        "result": "以许为国号，改元天寿。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 2
+      }
+    ]
+  },
+  "corpus-6768-7d20": {
+    "profile": {
+      "id": "corpus-6768-7d20",
+      "name": "杨素",
+      "period": "隋",
+      "identity": "平叛、江南、州县治理相关人物",
+      "bio": "杨素参与“杨素分路平定江南州县反叛”、“隋文帝幸仁寿宫与离宫政治”、“杨坚废杨勇，立杨广为太子”等事件。",
+      "arc": "从590年的“杨素分路平定江南州县反叛”延伸到600年的“杨坚废杨勇，立杨广为太子”。"
+    },
+    "detail": {
+      "id": "corpus-6768-7d20",
+      "lifespan": "史料活动期：590—600",
+      "origin": "主要活动于江南、婺州、苏州、浙江、仁寿宫。",
+      "roles": [
+        "平叛",
+        "江南",
+        "州县治理",
+        "隋文帝"
+      ],
+      "lifeStages": [
+        {
+          "years": "开皇十年十一月",
+          "title": "杨素分路平定江南州县反叛",
+          "text": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。"
+        },
+        {
+          "years": "595年",
+          "title": "隋文帝幸仁寿宫与离宫政治",
+          "text": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计，仁寿宫的落成显示隋廷能将皇帝行幸、山地宫苑和关中交通组织在同一空间；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；即时结果是文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。"
+        },
+        {
+          "years": "开皇二十年十一月",
+          "title": "杨坚废杨勇，立杨广为太子",
+          "text": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。"
+        }
+      ],
+      "legacy": "杨素在本站的故事由3个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及3个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0590-jiangnan-rebellions",
+        "year": 590,
+        "date": "开皇十年十一月",
+        "title": "杨素分路平定江南州县反叛",
+        "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "王国庆",
+          "高智慧"
+        ],
+        "places": [
+          "江南",
+          "婺州",
+          "苏州",
+          "浙江"
+        ],
+        "topics": [
+          "平叛",
+          "江南",
+          "州县治理"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0595-renshou-palace-completion",
+        "year": 595,
+        "date": "595年",
+        "title": "隋文帝幸仁寿宫与离宫政治",
+        "summary": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "独孤皇后"
+        ],
+        "places": [
+          "仁寿宫",
+          "长安"
+        ],
+        "topics": [
+          "隋文帝",
+          "仁寿宫",
+          "杨素",
+          "离宫"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0600-yangyong-deposed",
+        "year": 600,
+        "date": "开皇二十年十一月",
+        "title": "杨坚废杨勇，立杨广为太子",
+        "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
+        "people": [
+          "杨坚",
+          "杨勇",
+          "杨广",
+          "独孤皇后",
+          "杨素"
+        ],
+        "places": [
+          "大兴城",
+          "东宫",
+          "长安"
+        ],
+        "topics": [
+          "继承",
+          "皇室",
+          "宫廷政治"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-06",
+        "date": "开皇九—十年（589—590）",
+        "title": "隋廷接收陈境，平定江南起兵",
+        "role": "隋军行军元帅",
+        "action": "率军由京口、晋陵、无锡南进，追高智慧入闽。",
+        "result": "王国庆交出高智慧，余部归降。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 3
+      },
+      {
+        "personId": "corpus-72ec-5b64-7687-540e",
+        "count": 2
+      },
+      {
+        "personId": "corpus-738b-56fd-5e86",
+        "count": 1
+      },
+      {
+        "personId": "corpus-9ad8-667a-6167",
+        "count": 1
+      },
+      {
+        "personId": "yang-yong",
+        "count": 1
+      },
+      {
+        "personId": "yang-guang",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-56fd-5e86": {
+    "profile": {
+      "id": "corpus-738b-56fd-5e86",
+      "name": "王国庆",
+      "period": "隋",
+      "identity": "平叛、江南、州县治理相关人物",
+      "bio": "王国庆参与“杨素分路平定江南州县反叛”等事件。",
+      "arc": "590年参与“杨素分路平定江南州县反叛”。"
+    },
+    "detail": {
+      "id": "corpus-738b-56fd-5e86",
+      "lifespan": "史料活动期：590",
+      "origin": "主要活动于江南、婺州、苏州、浙江。",
+      "roles": [
+        "平叛",
+        "江南",
+        "州县治理"
+      ],
+      "lifeStages": [
+        {
+          "years": "开皇十年十一月",
+          "title": "杨素分路平定江南州县反叛",
+          "text": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。"
+        }
+      ],
+      "legacy": "王国庆在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0590-jiangnan-rebellions",
+        "year": 590,
+        "date": "开皇十年十一月",
+        "title": "杨素分路平定江南州县反叛",
+        "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "王国庆",
+          "高智慧"
+        ],
+        "places": [
+          "江南",
+          "婺州",
+          "苏州",
+          "浙江"
+        ],
+        "topics": [
+          "平叛",
+          "江南",
+          "州县治理"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-7d20",
+        "count": 1
+      },
+      {
+        "personId": "corpus-9ad8-667a-6167",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-9ad8-667a-6167": {
+    "profile": {
+      "id": "corpus-9ad8-667a-6167",
+      "name": "高智慧",
+      "period": "隋",
+      "identity": "平叛、江南、州县治理相关人物",
+      "bio": "高智慧参与“杨素分路平定江南州县反叛”等事件。",
+      "arc": "590年参与“杨素分路平定江南州县反叛”。"
+    },
+    "detail": {
+      "id": "corpus-9ad8-667a-6167",
+      "lifespan": "史料活动期：590",
+      "origin": "主要活动于江南、婺州、苏州、浙江。",
+      "roles": [
+        "平叛",
+        "江南",
+        "州县治理"
+      ],
+      "lifeStages": [
+        {
+          "years": "开皇十年十一月",
+          "title": "杨素分路平定江南州县反叛",
+          "text": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。"
+        }
+      ],
+      "legacy": "高智慧在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0590-jiangnan-rebellions",
+        "year": 590,
+        "date": "开皇十年十一月",
+        "title": "杨素分路平定江南州县反叛",
+        "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "王国庆",
+          "高智慧"
+        ],
+        "places": [
+          "江南",
+          "婺州",
+          "苏州",
+          "浙江"
+        ],
+        "topics": [
+          "平叛",
+          "江南",
+          "州县治理"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6768-7d20",
+        "count": 1
+      },
+      {
+        "personId": "corpus-738b-56fd-5e86",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-542f-6c11-53ef-6c57": {
+    "profile": {
+      "id": "corpus-542f-6c11-53ef-6c57",
+      "name": "启民可汗",
+      "period": "隋",
+      "identity": "突厥、册封、边防相关人物",
+      "bio": "启民可汗参与“隋朝接纳突利，扶立启民可汗”、“隋炀帝巡幸榆林与启民可汗迎谒”等事件。",
+      "arc": "从599年的“隋朝接纳突利，扶立启民可汗”延伸到607年的“隋炀帝巡幸榆林与启民可汗迎谒”。"
+    },
+    "detail": {
+      "id": "corpus-542f-6c11-53ef-6c57",
+      "lifespan": "史料活动期：599—607",
+      "origin": "主要活动于长安、河套、朔州、突厥牙帐、东都洛阳。",
+      "roles": [
+        "突厥",
+        "册封",
+        "边防",
+        "隋炀帝北巡"
+      ],
+      "lifeStages": [
+        {
+          "years": "开皇十九年冬",
+          "title": "隋朝接纳突利，扶立启民可汗",
+          "text": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。"
+        },
+        {
+          "years": "607年",
+          "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+          "text": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从，并以观礼、陈设和仪卫显示中原皇帝的威仪；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。"
+        }
+      ],
+      "legacy": "启民可汗在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0599-qimin-tujue",
+        "year": 599,
+        "date": "开皇十九年冬",
+        "title": "隋朝接纳突利，扶立启民可汗",
+        "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
+        "people": [
+          "杨坚",
+          "突利可汗",
+          "启民可汗",
+          "达头可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "长安",
+          "河套",
+          "朔州",
+          "突厥牙帐"
+        ],
+        "topics": [
+          "突厥",
+          "册封",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0607-yulin-qimin-audience",
+        "year": 607,
+        "date": "607年",
+        "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+        "people": [
+          "隋炀帝杨广",
+          "启民可汗",
+          "隋朝随行官员"
+        ],
+        "places": [
+          "东都洛阳",
+          "并州",
+          "雁门",
+          "榆林郡"
+        ],
+        "topics": [
+          "隋炀帝北巡",
+          "榆林",
+          "启民可汗",
+          "隋突厥关系"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "tuli-qaghan",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8fbe-5934-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-957f-5b59-665f",
+        "count": 1
+      },
+      {
+        "personId": "corpus-968b-7080-5e1d-6768-5e7f",
+        "count": 1
+      },
+      {
+        "personId": "corpus-968b-671d-968f-884c-5b98-5458",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-8fbe-5934-53ef-6c57": {
+    "profile": {
+      "id": "corpus-8fbe-5934-53ef-6c57",
+      "name": "达头可汗",
+      "period": "隋",
+      "identity": "突厥、册封、边防相关人物",
+      "bio": "达头可汗参与“隋朝接纳突利，扶立启民可汗”等事件。",
+      "arc": "599年参与“隋朝接纳突利，扶立启民可汗”。"
+    },
+    "detail": {
+      "id": "corpus-8fbe-5934-53ef-6c57",
+      "lifespan": "史料活动期：599",
+      "origin": "主要活动于长安、河套、朔州、突厥牙帐。",
+      "roles": [
+        "突厥",
+        "册封",
+        "边防"
+      ],
+      "lifeStages": [
+        {
+          "years": "开皇十九年冬",
+          "title": "隋朝接纳突利，扶立启民可汗",
+          "text": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。"
+        }
+      ],
+      "legacy": "达头可汗在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0599-qimin-tujue",
+        "year": 599,
+        "date": "开皇十九年冬",
+        "title": "隋朝接纳突利，扶立启民可汗",
+        "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
+        "people": [
+          "杨坚",
+          "突利可汗",
+          "启民可汗",
+          "达头可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "长安",
+          "河套",
+          "朔州",
+          "突厥牙帐"
+        ],
+        "topics": [
+          "突厥",
+          "册封",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "tuli-qaghan",
+        "count": 1
+      },
+      {
+        "personId": "corpus-542f-6c11-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-957f-5b59-665f",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-957f-5b59-665f": {
+    "profile": {
+      "id": "corpus-957f-5b59-665f",
+      "name": "长孙晟",
+      "period": "隋",
+      "identity": "突厥、册封、边防相关人物",
+      "bio": "长孙晟参与“隋朝接纳突利，扶立启民可汗”等事件。",
+      "arc": "599年参与“隋朝接纳突利，扶立启民可汗”。"
+    },
+    "detail": {
+      "id": "corpus-957f-5b59-665f",
+      "lifespan": "史料活动期：599",
+      "origin": "主要活动于长安、河套、朔州、突厥牙帐。",
+      "roles": [
+        "突厥",
+        "册封",
+        "边防"
+      ],
+      "lifeStages": [
+        {
+          "years": "开皇十九年冬",
+          "title": "隋朝接纳突利，扶立启民可汗",
+          "text": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。"
+        }
+      ],
+      "legacy": "长孙晟在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0599-qimin-tujue",
+        "year": 599,
+        "date": "开皇十九年冬",
+        "title": "隋朝接纳突利，扶立启民可汗",
+        "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
+        "people": [
+          "杨坚",
+          "突利可汗",
+          "启民可汗",
+          "达头可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "长安",
+          "河套",
+          "朔州",
+          "突厥牙帐"
+        ],
+        "topics": [
+          "突厥",
+          "册封",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 1
+      },
+      {
+        "personId": "tuli-qaghan",
+        "count": 1
+      },
+      {
+        "personId": "corpus-542f-6c11-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8fbe-5934-53ef-6c57",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-72ec-5b64-7687-540e": {
+    "profile": {
+      "id": "corpus-72ec-5b64-7687-540e",
+      "name": "独孤皇后",
+      "period": "隋",
+      "identity": "隋文帝、仁寿宫、杨素相关人物",
+      "bio": "独孤皇后参与“隋文帝幸仁寿宫与离宫政治”、“杨坚废杨勇，立杨广为太子”等事件。",
+      "arc": "从595年的“隋文帝幸仁寿宫与离宫政治”延伸到600年的“杨坚废杨勇，立杨广为太子”。"
+    },
+    "detail": {
+      "id": "corpus-72ec-5b64-7687-540e",
+      "lifespan": "史料活动期：595—600",
+      "origin": "主要活动于仁寿宫、长安、大兴城、东宫。",
+      "roles": [
+        "隋文帝",
+        "仁寿宫",
+        "杨素",
+        "离宫"
+      ],
+      "lifeStages": [
+        {
+          "years": "595年",
+          "title": "隋文帝幸仁寿宫与离宫政治",
+          "text": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计，仁寿宫的落成显示隋廷能将皇帝行幸、山地宫苑和关中交通组织在同一空间；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；即时结果是文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。"
+        },
+        {
+          "years": "开皇二十年十一月",
+          "title": "杨坚废杨勇，立杨广为太子",
+          "text": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。"
+        }
+      ],
+      "legacy": "独孤皇后在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及3个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0595-renshou-palace-completion",
+        "year": 595,
+        "date": "595年",
+        "title": "隋文帝幸仁寿宫与离宫政治",
+        "summary": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "独孤皇后"
+        ],
+        "places": [
+          "仁寿宫",
+          "长安"
+        ],
+        "topics": [
+          "隋文帝",
+          "仁寿宫",
+          "杨素",
+          "离宫"
+        ],
+        "sourceCount": 2,
+        "major": true
+      },
+      {
+        "id": "sui-0600-yangyong-deposed",
+        "year": 600,
+        "date": "开皇二十年十一月",
+        "title": "杨坚废杨勇，立杨广为太子",
+        "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
+        "people": [
+          "杨坚",
+          "杨勇",
+          "杨广",
+          "独孤皇后",
+          "杨素"
+        ],
+        "places": [
+          "大兴城",
+          "东宫",
+          "长安"
+        ],
+        "topics": [
+          "继承",
+          "皇室",
+          "宫廷政治"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-jian",
+        "count": 2
+      },
+      {
+        "personId": "corpus-6768-7d20",
+        "count": 2
+      },
+      {
+        "personId": "yang-yong",
+        "count": 1
+      },
+      {
+        "personId": "yang-guang",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-9648-68f1": {
+    "profile": {
+      "id": "corpus-9648-68f1",
+      "name": "陈棱",
+      "period": "隋",
+      "identity": "海军、海外、军事相关人物",
+      "bio": "陈棱参与“陈棱率舟师至流求，掠还俘获”、“李子通入据江都，称帝建吴”等事件。",
+      "arc": "从610年的“陈棱率舟师至流求，掠还俘获”延伸到619年的“李子通入据江都，称帝建吴”。"
+    },
+    "detail": {
+      "id": "corpus-9648-68f1",
+      "lifespan": "史料活动期：610—619",
+      "origin": "主要活动于义安、东南沿海、流求、东都洛阳、海陵。",
+      "roles": [
+        "海军",
+        "海外",
+        "军事",
+        "隋末群雄"
+      ],
+      "lifeStages": [
+        {
+          "years": "大业六年春",
+          "title": "陈棱率舟师至流求，掠还俘获",
+          "text": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。"
+        },
+        {
+          "years": "619年（唐武德二年）",
+          "title": "李子通入据江都，称帝建吴",
+          "text": "李子通从海陵起兵后进攻江都太守陈棱，陈棱向沈法兴、杜伏威求援，三方军队分别驻于清流、扬子和江都周边；李子通采纳纳言毛文深的计策，招募江南人伪装成沈法兴部众，于夜间袭击杜伏威军营；杜伏威误以为沈法兴先发难，转而派兵袭击沈法兴，沈法兴也因相疑不敢先战；李子通乘两军互相猜忌，集中精锐攻陷江都，陈棱逃往杜伏威处；他进入江都后收纳陈棱部众，僭即皇帝位，国号吴，建元明政；乐伯通率万余人来降，李子通任其为尚书左仆射，并以李百药掌文檄、殷芊掌礼乐，开始配置文武官属。"
+        }
+      ],
+      "legacy": "陈棱在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0610-liuqiu-expedition",
+        "year": 610,
+        "date": "大业六年春",
+        "title": "陈棱率舟师至流求，掠还俘获",
+        "summary": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。",
+        "people": [
+          "杨广",
+          "陈棱",
+          "张镇周"
+        ],
+        "places": [
+          "义安",
+          "东南沿海",
+          "流求",
+          "东都洛阳"
+        ],
+        "topics": [
+          "海军",
+          "海外",
+          "军事"
+        ],
+        "sourceCount": 2
+      },
+      {
+        "id": "tang-0619-li-zitong-proclaims-wu",
+        "regimeIds": [
+          "wu-lizitong"
+        ],
+        "year": 619,
+        "date": "619年（唐武德二年）",
+        "title": "李子通入据江都，称帝建吴",
+        "summary": "李子通从海陵起兵后进攻江都太守陈棱，陈棱向沈法兴、杜伏威求援，三方军队分别驻于清流、扬子和江都周边；李子通采纳纳言毛文深的计策，招募江南人伪装成沈法兴部众，于夜间袭击杜伏威军营；杜伏威误以为沈法兴先发难，转而派兵袭击沈法兴，沈法兴也因相疑不敢先战；李子通乘两军互相猜忌，集中精锐攻陷江都，陈棱逃往杜伏威处；他进入江都后收纳陈棱部众，僭即皇帝位，国号吴，建元明政；乐伯通率万余人来降，李子通任其为尚书左仆射，并以李百药掌文檄、殷芊掌礼乐，开始配置文武官属。",
+        "people": [
+          "李子通",
+          "陈棱",
+          "沈法兴",
+          "杜伏威",
+          "毛文深",
+          "乐伯通",
+          "李百药",
+          "殷芊"
+        ],
+        "places": [
+          "海陵",
+          "江都",
+          "清流",
+          "扬子"
+        ],
+        "topics": [
+          "隋末群雄",
+          "吴",
+          "江都",
+          "谋略",
+          "建元"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5f20-9547-5468",
+        "count": 1
+      },
+      {
+        "personId": "corpus-674e-5b50-901a",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6c88-6cd5-5174",
+        "count": 1
+      },
+      {
+        "personId": "du-fuwei",
+        "count": 1
+      },
+      {
+        "personId": "corpus-6bdb-6587-6df1",
+        "count": 1
+      },
+      {
+        "personId": "corpus-4e50-4f2f-901a",
+        "count": 1
+      },
+      {
+        "personId": "corpus-674e-767e-836f",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5f20-9547-5468": {
+    "profile": {
+      "id": "corpus-5f20-9547-5468",
+      "name": "张镇周",
+      "period": "隋",
+      "identity": "海军、海外、军事相关人物",
+      "bio": "张镇周参与“陈棱率舟师至流求，掠还俘获”等事件。",
+      "arc": "610年参与“陈棱率舟师至流求，掠还俘获”。"
+    },
+    "detail": {
+      "id": "corpus-5f20-9547-5468",
+      "lifespan": "史料活动期：610",
+      "origin": "主要活动于义安、东南沿海、流求、东都洛阳。",
+      "roles": [
+        "海军",
+        "海外",
+        "军事"
+      ],
+      "lifeStages": [
+        {
+          "years": "大业六年春",
+          "title": "陈棱率舟师至流求，掠还俘获",
+          "text": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。"
+        }
+      ],
+      "legacy": "张镇周在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0610-liuqiu-expedition",
+        "year": 610,
+        "date": "大业六年春",
+        "title": "陈棱率舟师至流求，掠还俘获",
+        "summary": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。",
+        "people": [
+          "杨广",
+          "陈棱",
+          "张镇周"
+        ],
+        "places": [
+          "义安",
+          "东南沿海",
+          "流求",
+          "东都洛阳"
+        ],
+        "topics": [
+          "海军",
+          "海外",
+          "军事"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-9648-68f1",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-738b-8584": {
+    "profile": {
+      "id": "corpus-738b-8584",
+      "name": "王薄",
+      "period": "隋",
+      "identity": "民变、徭役、隋末相关人物",
+      "bio": "王薄参与“王薄据长白山起兵，作《无向辽东浪死歌》”等事件。",
+      "arc": "611年参与“王薄据长白山起兵，作《无向辽东浪死歌》”。"
+    },
+    "detail": {
+      "id": "corpus-738b-8584",
+      "lifespan": "史料活动期：611",
+      "origin": "主要活动于长白山、齐郡、邹平、辽东。",
+      "roles": [
+        "民变",
+        "徭役",
+        "隋末"
+      ],
+      "lifeStages": [
+        {
+          "years": "大业七年春",
+          "title": "王薄据长白山起兵，作《无向辽东浪死歌》",
+          "text": "隋廷征发山东民众赴辽东服役，齐郡邹平人王薄在长白山聚集逃役者，以歌辞指陈徭役与远征之苦；王薄部众在山泽间往来，袭扰地方道路，郡县守令增派差役守仓巡道，并把姓名和人数报送朝廷；隋炀帝仍命地方官追捕首领、催办征发，逃亡者继续投向山寨，这一支起兵由具体征役压力触发而未能被初期官军迅速消散。"
+        }
+      ],
+      "legacy": "王薄在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0611-wangbo-uprising",
+        "year": 611,
+        "date": "大业七年春",
+        "title": "王薄据长白山起兵，作《无向辽东浪死歌》",
+        "summary": "隋廷征发山东民众赴辽东服役，齐郡邹平人王薄在长白山聚集逃役者，以歌辞指陈徭役与远征之苦；王薄部众在山泽间往来，袭扰地方道路，郡县守令增派差役守仓巡道，并把姓名和人数报送朝廷；隋炀帝仍命地方官追捕首领、催办征发，逃亡者继续投向山寨，这一支起兵由具体征役压力触发而未能被初期官军迅速消散。",
+        "people": [
+          "杨广",
+          "王薄"
+        ],
+        "places": [
+          "长白山",
+          "齐郡",
+          "邹平",
+          "辽东"
+        ],
+        "topics": [
+          "民变",
+          "徭役",
+          "隋末"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-59cb-6bd5-53ef-6c57": {
+    "profile": {
+      "id": "corpus-59cb-6bd5-53ef-6c57",
+      "name": "始毕可汗",
+      "period": "隋",
+      "identity": "突厥、围城、隋末相关人物",
+      "bio": "始毕可汗参与“始毕可汗围雁门，隋炀帝突围南返”等事件。",
+      "arc": "615年参与“始毕可汗围雁门，隋炀帝突围南返”。"
+    },
+    "detail": {
+      "id": "corpus-59cb-6bd5-53ef-6c57",
+      "lifespan": "史料活动期：615",
+      "origin": "主要活动于雁门郡、代州、北方边塞。",
+      "roles": [
+        "突厥",
+        "围城",
+        "隋末"
+      ],
+      "lifeStages": [
+        {
+          "years": "大业十一年八月",
+          "title": "始毕可汗围雁门，隋炀帝突围南返",
+          "text": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。"
+        }
+      ],
+      "legacy": "始毕可汗在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0615-yanmen-siege",
+        "year": 615,
+        "date": "大业十一年八月",
+        "title": "始毕可汗围雁门，隋炀帝突围南返",
+        "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
+        "people": [
+          "杨广",
+          "始毕可汗",
+          "义成公主",
+          "萧皇后"
+        ],
+        "places": [
+          "雁门郡",
+          "代州",
+          "北方边塞"
+        ],
+        "topics": [
+          "突厥",
+          "围城",
+          "隋末"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-4e49-6210-516c-4e3b",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8427-7687-540e",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-4e49-6210-516c-4e3b": {
+    "profile": {
+      "id": "corpus-4e49-6210-516c-4e3b",
+      "name": "义成公主",
+      "period": "隋",
+      "identity": "突厥、围城、隋末相关人物",
+      "bio": "义成公主参与“始毕可汗围雁门，隋炀帝突围南返”等事件。",
+      "arc": "615年参与“始毕可汗围雁门，隋炀帝突围南返”。"
+    },
+    "detail": {
+      "id": "corpus-4e49-6210-516c-4e3b",
+      "lifespan": "史料活动期：615",
+      "origin": "主要活动于雁门郡、代州、北方边塞。",
+      "roles": [
+        "突厥",
+        "围城",
+        "隋末"
+      ],
+      "lifeStages": [
+        {
+          "years": "大业十一年八月",
+          "title": "始毕可汗围雁门，隋炀帝突围南返",
+          "text": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。"
+        }
+      ],
+      "legacy": "义成公主在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0615-yanmen-siege",
+        "year": 615,
+        "date": "大业十一年八月",
+        "title": "始毕可汗围雁门，隋炀帝突围南返",
+        "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
+        "people": [
+          "杨广",
+          "始毕可汗",
+          "义成公主",
+          "萧皇后"
+        ],
+        "places": [
+          "雁门郡",
+          "代州",
+          "北方边塞"
+        ],
+        "topics": [
+          "突厥",
+          "围城",
+          "隋末"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-59cb-6bd5-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-8427-7687-540e",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-8427-7687-540e": {
+    "profile": {
+      "id": "corpus-8427-7687-540e",
+      "name": "萧皇后",
+      "period": "隋",
+      "identity": "突厥、围城、隋末相关人物",
+      "bio": "萧皇后参与“始毕可汗围雁门，隋炀帝突围南返”等事件。",
+      "arc": "615年参与“始毕可汗围雁门，隋炀帝突围南返”。"
+    },
+    "detail": {
+      "id": "corpus-8427-7687-540e",
+      "lifespan": "史料活动期：615",
+      "origin": "主要活动于雁门郡、代州、北方边塞。",
+      "roles": [
+        "突厥",
+        "围城",
+        "隋末"
+      ],
+      "lifeStages": [
+        {
+          "years": "大业十一年八月",
+          "title": "始毕可汗围雁门，隋炀帝突围南返",
+          "text": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。"
+        }
+      ],
+      "legacy": "萧皇后在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0615-yanmen-siege",
+        "year": 615,
+        "date": "大业十一年八月",
+        "title": "始毕可汗围雁门，隋炀帝突围南返",
+        "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
+        "people": [
+          "杨广",
+          "始毕可汗",
+          "义成公主",
+          "萧皇后"
+        ],
+        "places": [
+          "雁门郡",
+          "代州",
+          "北方边塞"
+        ],
+        "topics": [
+          "突厥",
+          "围城",
+          "隋末"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "yang-guang",
+        "count": 1
+      },
+      {
+        "personId": "corpus-59cb-6bd5-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-4e49-6210-516c-4e3b",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-968b-6587-5e1d": {
+    "profile": {
+      "id": "corpus-968b-6587-5e1d",
+      "name": "隋文帝",
+      "period": "隋",
+      "identity": "义仓、隋代经济、救荒相关人物",
+      "bio": "隋文帝参与“长孙平建议置义仓，隋文帝下诏施行”等事件。",
+      "arc": "585年参与“长孙平建议置义仓，隋文帝下诏施行”。"
+    },
+    "detail": {
+      "id": "corpus-968b-6587-5e1d",
+      "lifespan": "史料活动期：585",
+      "origin": "主要活动于大兴城、州县、乡社。",
+      "roles": [
+        "义仓",
+        "隋代经济",
+        "救荒",
+        "粮食储备"
+      ],
+      "lifeStages": [
+        {
+          "years": "585年（隋开皇五年五月）",
+          "title": "长孙平建议置义仓，隋文帝下诏施行",
+          "text": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限，说明制度并非一诏即定。"
+        }
+      ],
+      "legacy": "隋文帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0585-yicang-system",
+        "year": 585,
+        "date": "585年（隋开皇五年五月）",
+        "title": "长孙平建议置义仓，隋文帝下诏施行",
+        "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限。",
+        "people": [
+          "隋文帝",
+          "长孙平"
+        ],
+        "places": [
+          "大兴城",
+          "州县",
+          "乡社"
+        ],
+        "topics": [
+          "义仓",
+          "隋代经济",
+          "救荒",
+          "粮食储备"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-957f-5b59-5e73",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-957f-5b59-5e73": {
+    "profile": {
+      "id": "corpus-957f-5b59-5e73",
+      "name": "长孙平",
+      "period": "隋",
+      "identity": "义仓、隋代经济、救荒相关人物",
+      "bio": "长孙平参与“长孙平建议置义仓，隋文帝下诏施行”等事件。",
+      "arc": "585年参与“长孙平建议置义仓，隋文帝下诏施行”。"
+    },
+    "detail": {
+      "id": "corpus-957f-5b59-5e73",
+      "lifespan": "史料活动期：585",
+      "origin": "主要活动于大兴城、州县、乡社。",
+      "roles": [
+        "义仓",
+        "隋代经济",
+        "救荒",
+        "粮食储备"
+      ],
+      "lifeStages": [
+        {
+          "years": "585年（隋开皇五年五月）",
+          "title": "长孙平建议置义仓，隋文帝下诏施行",
+          "text": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限，说明制度并非一诏即定。"
+        }
+      ],
+      "legacy": "长孙平在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0585-yicang-system",
+        "year": 585,
+        "date": "585年（隋开皇五年五月）",
+        "title": "长孙平建议置义仓，隋文帝下诏施行",
+        "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限。",
+        "people": [
+          "隋文帝",
+          "长孙平"
+        ],
+        "places": [
+          "大兴城",
+          "州县",
+          "乡社"
+        ],
+        "topics": [
+          "义仓",
+          "隋代经济",
+          "救荒",
+          "粮食储备"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-968b-6587-5e1d",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-968b-7080-5e1d": {
+    "profile": {
+      "id": "corpus-968b-7080-5e1d",
+      "name": "隋炀帝",
+      "period": "隋",
+      "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
+      "bio": "隋炀帝参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
+      "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。"
+    },
+    "detail": {
+      "id": "corpus-968b-7080-5e1d",
+      "lifespan": "史料活动期：609",
+      "origin": "主要活动于张掖、河西走廊、吐谷浑、河湟。",
+      "roles": [
+        "隋炀帝西巡",
+        "河西",
+        "吐谷浑",
+        "西域交通"
+      ],
+      "lifeStages": [
+        {
+          "years": "609年",
+          "title": "隋炀帝西巡河西与吐谷浑归附",
+          "text": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。"
+        }
+      ],
+      "legacy": "隋炀帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0609-yangdi-hexi-tour",
+        "year": 609,
+        "date": "609年",
+        "title": "隋炀帝西巡河西与吐谷浑归附",
+        "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
+        "people": [
+          "隋炀帝",
+          "伏允",
+          "裴矩",
+          "宇文述"
+        ],
+        "places": [
+          "张掖",
+          "河西走廊",
+          "吐谷浑",
+          "河湟"
+        ],
+        "topics": [
+          "隋炀帝西巡",
+          "河西",
+          "吐谷浑",
+          "西域交通"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-4f0f-5141",
+        "count": 1
+      },
+      {
+        "personId": "corpus-88f4-77e9",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5b87-6587-8ff0",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-4f0f-5141": {
+    "profile": {
+      "id": "corpus-4f0f-5141",
+      "name": "伏允",
+      "period": "隋",
+      "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
+      "bio": "伏允参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
+      "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。"
+    },
+    "detail": {
+      "id": "corpus-4f0f-5141",
+      "lifespan": "史料活动期：609",
+      "origin": "主要活动于张掖、河西走廊、吐谷浑、河湟。",
+      "roles": [
+        "隋炀帝西巡",
+        "河西",
+        "吐谷浑",
+        "西域交通"
+      ],
+      "lifeStages": [
+        {
+          "years": "609年",
+          "title": "隋炀帝西巡河西与吐谷浑归附",
+          "text": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。"
+        }
+      ],
+      "legacy": "伏允在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0609-yangdi-hexi-tour",
+        "year": 609,
+        "date": "609年",
+        "title": "隋炀帝西巡河西与吐谷浑归附",
+        "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
+        "people": [
+          "隋炀帝",
+          "伏允",
+          "裴矩",
+          "宇文述"
+        ],
+        "places": [
+          "张掖",
+          "河西走廊",
+          "吐谷浑",
+          "河湟"
+        ],
+        "topics": [
+          "隋炀帝西巡",
+          "河西",
+          "吐谷浑",
+          "西域交通"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-968b-7080-5e1d",
+        "count": 1
+      },
+      {
+        "personId": "corpus-88f4-77e9",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5b87-6587-8ff0",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-88f4-77e9": {
+    "profile": {
+      "id": "corpus-88f4-77e9",
+      "name": "裴矩",
+      "period": "隋",
+      "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
+      "bio": "裴矩参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
+      "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。"
+    },
+    "detail": {
+      "id": "corpus-88f4-77e9",
+      "lifespan": "史料活动期：609",
+      "origin": "主要活动于张掖、河西走廊、吐谷浑、河湟。",
+      "roles": [
+        "隋炀帝西巡",
+        "河西",
+        "吐谷浑",
+        "西域交通"
+      ],
+      "lifeStages": [
+        {
+          "years": "609年",
+          "title": "隋炀帝西巡河西与吐谷浑归附",
+          "text": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。"
+        }
+      ],
+      "legacy": "裴矩在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0609-yangdi-hexi-tour",
+        "year": 609,
+        "date": "609年",
+        "title": "隋炀帝西巡河西与吐谷浑归附",
+        "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
+        "people": [
+          "隋炀帝",
+          "伏允",
+          "裴矩",
+          "宇文述"
+        ],
+        "places": [
+          "张掖",
+          "河西走廊",
+          "吐谷浑",
+          "河湟"
+        ],
+        "topics": [
+          "隋炀帝西巡",
+          "河西",
+          "吐谷浑",
+          "西域交通"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-968b-7080-5e1d",
+        "count": 1
+      },
+      {
+        "personId": "corpus-4f0f-5141",
+        "count": 1
+      },
+      {
+        "personId": "corpus-5b87-6587-8ff0",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-5b87-6587-8ff0": {
+    "profile": {
+      "id": "corpus-5b87-6587-8ff0",
+      "name": "宇文述",
+      "period": "隋",
+      "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
+      "bio": "宇文述参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
+      "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。"
+    },
+    "detail": {
+      "id": "corpus-5b87-6587-8ff0",
+      "lifespan": "史料活动期：609",
+      "origin": "主要活动于张掖、河西走廊、吐谷浑、河湟。",
+      "roles": [
+        "隋炀帝西巡",
+        "河西",
+        "吐谷浑",
+        "西域交通"
+      ],
+      "lifeStages": [
+        {
+          "years": "609年",
+          "title": "隋炀帝西巡河西与吐谷浑归附",
+          "text": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。"
+        }
+      ],
+      "legacy": "宇文述在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0609-yangdi-hexi-tour",
+        "year": 609,
+        "date": "609年",
+        "title": "隋炀帝西巡河西与吐谷浑归附",
+        "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
+        "people": [
+          "隋炀帝",
+          "伏允",
+          "裴矩",
+          "宇文述"
+        ],
+        "places": [
+          "张掖",
+          "河西走廊",
+          "吐谷浑",
+          "河湟"
+        ],
+        "topics": [
+          "隋炀帝西巡",
+          "河西",
+          "吐谷浑",
+          "西域交通"
+        ],
+        "sourceCount": 2
+      }
+    ],
+    "processActions": [
+      {
+        "processId": "sui-0589-unification-chen",
+        "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
+        "subEventId": "sui-0589-unification-chen-process-05",
+        "date": "589年春—其后数月",
+        "title": "江南州郡改受隋廷号令",
+        "role": "隋军将领",
+        "action": "与燕荣水陆进攻吴会，突破晋陵、太湖一带防线。",
+        "result": "萧岩等在会稽投降。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-04",
+        "date": "大业九年六月—七月（613）",
+        "title": "杨广撤回辽东诸军，调兵援洛阳",
+        "role": "隋军将领",
+        "action": "驰驿征集各郡兵马，前往救援东都。",
+        "result": "与其他援军合力攻击杨军。"
+      },
+      {
+        "processId": "sui-0613-yangxuangan",
+        "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
+        "subEventId": "sui-0613-yangxuangan-process-05",
+        "date": "大业九年七月—八月（613）",
+        "title": "杨玄感西撤，停攻弘农后被追军击溃",
+        "role": "隋军将领",
+        "action": "与卫文升、来护儿、屈突通跟进杨军。",
+        "result": "追及皇天原，并在董杜原击溃杨军。"
+      },
+      {
+        "processId": "sui-0612-gaoli-first",
+        "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
+        "subEventId": "sui-gaoli-03",
+        "date": "大业八年春—六月（612）",
+        "title": "辽东守军反复请降，九军进至鸭绿水缺粮",
+        "role": "扶余道将领",
+        "action": "领一路陆军向鸭绿水推进，部众携带长期口粮和军械。",
+        "result": "因负担过重，有士卒埋弃粮食，沿途出现缺粮。"
+      },
+      {
+        "processId": "sui-0612-gaoli-first",
+        "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
+        "subEventId": "sui-gaoli-04",
+        "date": "大业八年六月—七月（612）",
+        "title": "来护儿水军败退，陆路九军深入平壤近郊",
+        "role": "隋军将领",
+        "action": "与诸将会于鸭绿水西岸，后随于仲文继续进军。",
+        "result": "九军渡萨水，在距平壤三十里的山地驻营，未与水军会合。"
+      },
+      {
+        "processId": "sui-0612-gaoli-first",
+        "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
+        "subEventId": "sui-gaoli-05",
+        "date": "大业八年七月（612）",
+        "title": "隋军撤退至萨水遭袭，各军溃回辽东",
+        "role": "隋军将领",
+        "action": "接受乙支文德提出的退兵朝见条件，领九军撤回。",
+        "result": "萨水渡河时遭袭，各军溃散，回到辽东后被拘。"
+      },
+      {
+        "processId": "sui-0612-gaoli-first",
+        "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
+        "subEventId": "sui-gaoli-06",
+        "date": "大业八年七月—九年三月（612—613）",
+        "title": "隋廷处置败将，次年重新征军出辽东",
+        "role": "隋军将领",
+        "action": "败回后被拘，免为平民，次年获复官爵。",
+        "result": "重新参与第二次亲征的军队部署。"
+      }
+    ],
+    "connections": [
+      {
+        "personId": "corpus-968b-7080-5e1d",
+        "count": 1
+      },
+      {
+        "personId": "corpus-4f0f-5141",
+        "count": 1
+      },
+      {
+        "personId": "corpus-88f4-77e9",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-968b-7080-5e1d-6768-5e7f": {
+    "profile": {
+      "id": "corpus-968b-7080-5e1d-6768-5e7f",
+      "name": "隋炀帝杨广",
+      "period": "隋",
+      "identity": "隋炀帝北巡、榆林、启民可汗相关人物",
+      "bio": "隋炀帝杨广参与“隋炀帝巡幸榆林与启民可汗迎谒”等事件。",
+      "arc": "607年参与“隋炀帝巡幸榆林与启民可汗迎谒”。"
+    },
+    "detail": {
+      "id": "corpus-968b-7080-5e1d-6768-5e7f",
+      "lifespan": "史料活动期：607",
+      "origin": "主要活动于东都洛阳、并州、雁门、榆林郡。",
+      "roles": [
+        "隋炀帝北巡",
+        "榆林",
+        "启民可汗",
+        "隋突厥关系"
+      ],
+      "lifeStages": [
+        {
+          "years": "607年",
+          "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+          "text": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从，并以观礼、陈设和仪卫显示中原皇帝的威仪；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。"
+        }
+      ],
+      "legacy": "隋炀帝杨广在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0607-yulin-qimin-audience",
+        "year": 607,
+        "date": "607年",
+        "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+        "people": [
+          "隋炀帝杨广",
+          "启民可汗",
+          "隋朝随行官员"
+        ],
+        "places": [
+          "东都洛阳",
+          "并州",
+          "雁门",
+          "榆林郡"
+        ],
+        "topics": [
+          "隋炀帝北巡",
+          "榆林",
+          "启民可汗",
+          "隋突厥关系"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-542f-6c11-53ef-6c57",
+        "count": 1
+      },
+      {
+        "personId": "corpus-968b-671d-968f-884c-5b98-5458",
+        "count": 1
+      }
+    ]
+  },
+  "corpus-968b-671d-968f-884c-5b98-5458": {
+    "profile": {
+      "id": "corpus-968b-671d-968f-884c-5b98-5458",
+      "name": "隋朝随行官员",
+      "period": "隋",
+      "identity": "隋炀帝北巡、榆林、启民可汗相关人物",
+      "bio": "隋朝随行官员参与“隋炀帝巡幸榆林与启民可汗迎谒”等事件。",
+      "arc": "607年参与“隋炀帝巡幸榆林与启民可汗迎谒”。"
+    },
+    "detail": {
+      "id": "corpus-968b-671d-968f-884c-5b98-5458",
+      "lifespan": "史料活动期：607",
+      "origin": "主要活动于东都洛阳、并州、雁门、榆林郡。",
+      "roles": [
+        "隋炀帝北巡",
+        "榆林",
+        "启民可汗",
+        "隋突厥关系"
+      ],
+      "lifeStages": [
+        {
+          "years": "607年",
+          "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+          "text": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从，并以观礼、陈设和仪卫显示中原皇帝的威仪；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。"
+        }
+      ],
+      "legacy": "隋朝随行官员在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+    },
+    "story": [
+      {
+        "id": "sui-0607-yulin-qimin-audience",
+        "year": 607,
+        "date": "607年",
+        "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+        "people": [
+          "隋炀帝杨广",
+          "启民可汗",
+          "隋朝随行官员"
+        ],
+        "places": [
+          "东都洛阳",
+          "并州",
+          "雁门",
+          "榆林郡"
+        ],
+        "topics": [
+          "隋炀帝北巡",
+          "榆林",
+          "启民可汗",
+          "隋突厥关系"
+        ],
+        "sourceCount": 2,
+        "major": true
+      }
+    ],
+    "processActions": [],
+    "connections": [
+      {
+        "personId": "corpus-968b-7080-5e1d-6768-5e7f",
+        "count": 1
+      },
+      {
+        "personId": "corpus-542f-6c11-53ef-6c57",
+        "count": 1
+      }
+    ]
+  }
+}

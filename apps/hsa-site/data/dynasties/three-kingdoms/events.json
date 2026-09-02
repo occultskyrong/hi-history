@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "three-kingdoms-0220-wei",
+    "year": 220,
+    "date": "220年",
+    "title": "曹丕代汉建魏",
+    "summary": "曹操死后曹丕继承魏王与丞相权力；汉献帝通过禅让程序退位；曹丕在洛阳称帝，东汉名义终结。",
+    "people": [
+      "曹丕"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "建国",
+      "禅让"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 5,
+      "temporalReach": 4,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0221-shu",
+    "year": 221,
+    "date": "221年",
+    "title": "刘备称帝建汉",
+    "summary": "曹丕代汉后，刘备集团以延续汉统为政治依据；刘备在成都称帝；益州政权由汉中王府转为皇帝朝廷。",
+    "people": [
+      "刘备"
+    ],
+    "places": [
+      "成都"
+    ],
+    "topics": [
+      "建国",
+      "正统"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 4,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0222-yiling",
+    "year": 222,
+    "date": "222年",
+    "title": "夷陵之战",
+    "summary": "刘备为夺回荆州沿长江东进，蜀军连营深入吴境；陆逊避战待蜀军疲惫后发动火攻；蜀军大败退至白帝城。",
+    "people": [
+      "刘备",
+      "陆逊"
+    ],
+    "places": [
+      "夷陵",
+      "白帝城"
+    ],
+    "topics": [
+      "战争",
+      "吴蜀关系"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 3,
+      "temporalReach": 4,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0222-jiangling-zhu-ran",
+    "year": 222,
+    "date": "222年（魏黄初三年、吴黄武元年）",
+    "title": "魏军围江陵与朱然坚守",
+    "summary": "魏文帝黄初三年、吴黄武元年秋，曹真、夏侯尚、张郃率魏军围攻江陵；孙权任朱然为江陵守将，令他凭城拒敌并守住吴军在南郡的据点；魏军筑围堑、截断外援，朱然以五千兵坚守，城中粮械渐趋紧张；吴军援兵在西陵和长江沿线受到压力，仍设法牵制魏军的水陆推进；朱然抓住魏军营垒间隙出兵袭击，维持守城部曲的战意和城内秩序；围城延续六个月，曹真等反复攻城而不能拔取江陵；孙权与陆逊保持西陵方向的支援和警戒，使魏军无法把南郡突破扩成纵深进展；魏军最后撤离江陵，吴国保有城池与荆州东部通道，朱然的守城行动成为夷陵战后稳定吴方防线的明确战果，朱然还派兵破坏围堑",
+    "people": [
+      "朱然",
+      "曹真",
+      "夏侯尚",
+      "张郃",
+      "孙权",
+      "陆逊"
+    ],
+    "places": [
+      "江陵",
+      "南郡",
+      "西陵",
+      "长江"
+    ],
+    "topics": [
+      "吴魏战争",
+      "江陵守城",
+      "夷陵战后"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0222-zheng-quan-baidi",
+    "year": 222,
+    "date": "222年十月至十二月（魏黄初三年、蜀汉章武二年、吴黄武元年）",
+    "title": "孙权遣郑泉聘白帝恢复吴蜀通使",
+    "summary": "夷陵之战后，刘备败退白帝并暂据峡口，吴蜀因荆州争议和兵事而断绝往来；章武二年冬十月，孙权闻刘备住白帝而遣使请和，刘备接受后遣太中大夫宗瑋报命；孙权在魏军南征、吴军临江拒守的压力下，仍要确认蜀方是否真正收兵；黄武元年十二月，孙权遣太中大夫郑泉到白帝聘刘备，正式接续宗瑋带来的求和回应；刘备问孙权为何不答书，郑泉以曹操父子篡汉、刘备为宗室却先自立为由解释吴方迟疑；刘备听后惭愧，没有以再次进军回应郑泉，吴方获得观察蜀军意图的直接渠道；这次外交没有解决荆州归属、称号和边境驻军等长期争议，却把夷陵败后可能继续升级的战事转成可往返的政治交涉；孙权因此暂时减轻西线压力，刘备也在白帝保留了与吴议和的空间",
+    "people": [
+      "孙权",
+      "郑泉",
+      "刘备",
+      "宗瑋"
+    ],
+    "places": [
+      "白帝城",
+      "夷陵",
+      "武昌",
+      "荆州"
+    ],
+    "topics": [
+      "吴蜀外交",
+      "郑泉出使",
+      "战后和解"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0223-baidi",
+    "year": 223,
+    "date": "223年",
+    "title": "刘备去世与诸葛亮辅政",
+    "summary": "夷陵败后刘备驻白帝城并病重；他托孤诸葛亮、李严后去世；刘禅即位，蜀汉重新与孙吴修复联盟。",
+    "people": [
+      "刘备",
+      "诸葛亮"
+    ],
+    "places": [
+      "白帝城",
+      "成都"
+    ],
+    "topics": [
+      "继承",
+      "辅政"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0224-guangling-defense",
+    "year": 224,
+    "date": "224年九月（吴黄武三年）",
+    "title": "曹丕广陵伐吴与孙权江防",
+    "summary": "魏文帝黄初五年、吴黄武三年九月，曹丕亲临广陵并在江北部署大军；魏军以广陵为前进支点，沿淮水和江岸观察渡江条件，显露南下伐吴意图；孙权没有把主力引出江面决战，而命将领在广陵对岸、石头和江乘一线加强警戒；吴军连夜修筑疑城、设置木栅，使北岸望见连续防御设施和严整队列；江风水势、江面距离与吴军守备让魏军找不到可以迅速突破的渡口；曹丕登高远望长江，承认江东有能守之人，未再贸然强渡；魏军既不能迫使孙权接受会战，也未能夺取吴方江防据点；曹丕遂于当年退还，广陵行动以吴军守住长江、魏军无功收兵告终，吴方舟师始终据险待敌，北岸未得立营",
+    "people": [
+      "曹丕",
+      "孙权",
+      "孙韶",
+      "张承"
+    ],
+    "places": [
+      "广陵",
+      "长江",
+      "石头",
+      "江乘",
+      "淮水"
+    ],
+    "topics": [
+      "曹魏伐吴",
+      "江防",
+      "广陵"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0225-zhuge-liang-southern-campaign",
+    "year": 225,
+    "date": "公元225年（蜀汉建兴三年）",
+    "title": "诸葛亮南征与南中安置",
+    "summary": "225年春，诸葛亮在蜀汉后方粮食与兵甲已备、又已同东吴修好的条件下南征；南中叛乱的核心并非一场孤立战斗，雍闿、高定等先后反叛，孟获又聚集其余部众抵抗；诸葛亮由越巂方向进入，李恢自益州、马忠自牂柯分路推进；蜀军击破叛军并至滇池，孟获在叙事中成为可代表夷汉部众的关键人物；平定后，诸葛亮不以长期驻外军和外来官吏直接接管为办法，而保留和任用当地渠率；这样既可免除驻军转运之费，也可减少新败部众因猜忌再起的风险；南中所出金银、丹漆、耕牛和战马随后成为军国资源。",
+    "people": [
+      "诸葛亮",
+      "孟获",
+      "雍闿",
+      "高定",
+      "李恢",
+      "马忠"
+    ],
+    "places": [
+      "南中",
+      "越巂",
+      "牂柯",
+      "滇池",
+      "益州"
+    ],
+    "topics": [
+      "平叛",
+      "边地治理",
+      "蜀汉"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 4,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0226-mingdi",
+    "year": 226,
+    "date": "226年",
+    "title": "魏明帝即位",
+    "summary": "曹丕病逝前指定曹真、陈群、司马懿等辅政；曹叡在洛阳继位；魏廷继续应对蜀汉北伐与孙吴边境压力。",
+    "people": [
+      "曹丕",
+      "曹叡"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "继承",
+      "辅政"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial",
+    "year": 227,
+    "date": "公元227年（蜀汉建兴五年）",
+    "title": "诸葛亮北驻汉中与上《出师表》",
+    "summary": "227年，诸葛亮率蜀汉诸军北驻汉中，把后方整备转化为北伐前沿部署；他命张裔、蒋琬统留府事；临行前，他向刘禅上表；表文要求宫府赏罚一致、任用郭攸之、费祎、董允等人，并推举向宠主持军营事务；诸葛亮又回顾五月渡泸和南方既定，明确此时“兵甲已足”才提出北定中原；他的行动不是当年立即取得关陇的战果，而是将汉中作为主力驻地和后续进军出发点。",
+    "people": [
+      "诸葛亮",
+      "刘禅",
+      "张裔",
+      "蒋琬",
+      "郭攸之",
+      "费祎",
+      "董允",
+      "向宠"
+    ],
+    "places": [
+      "汉中",
+      "成都",
+      "益州",
+      "南阳"
+    ],
+    "topics": [
+      "北伐准备",
+      "军政",
+      "蜀汉"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0228-shiting-lu-xun",
+    "year": 228,
+    "date": "228年（魏太和二年、吴黄武七年）",
+    "title": "陆逊石亭击破曹休",
+    "summary": "魏太和二年、吴黄武七年，鄱阳太守周鲂连续上表自称受吴廷猜责，制造愿意投魏的假象；曹休相信周鲂的降意，率步骑向皖、石亭方向推进，离开原有防区；孙权任陆逊为大都督，授黄钺并令朱桓、全琮分路配合夹击；陆逊先让吴军收缩锋线，等魏军深入后在石亭发动突然突击；曹休部众在退路和粮道上受到压力，魏军阵列被打散，吴军斩获和俘获甚多；曹休退回魏境后因背部创伤发作，次年病卒，魏军主将由此失去再战能力；孙权能够把诈降、诱进和集中指挥结合起来击破曹魏名将；吴军没有继续追入魏境，而把战果用于稳固皖口、濡须及江东外围防线，诈降效果显现",
+    "people": [
+      "陆逊",
+      "周鲂",
+      "曹休",
+      "孙权",
+      "朱桓",
+      "全琮"
+    ],
+    "places": [
+      "石亭",
+      "皖",
+      "鄱阳",
+      "濡须"
+    ],
+    "topics": [
+      "石亭之战",
+      "诈降",
+      "吴魏战争"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0228-jieting-defeat-and-command-accountability",
+    "year": 228,
+    "date": "公元228年春（蜀汉建兴六年）",
+    "title": "街亭失守与诸葛亮自贬",
+    "summary": "228年春，诸葛亮北出时以赵云、邓芝据箕谷为疑军，自己率主力攻祁山；天水、南安、安定三郡响应，魏朝因蜀军突然出现而震动；诸葛亮没有让魏延、吴懿为前锋，而令马谡督诸军守街亭；马谡违背节度，舍水上山而未下据城，张郃断绝其汲道后击破蜀军；王平先前多次劝谏未被采纳，在败军中以所部鸣鼓自守并收拢散兵；街亭失守使诸葛亮主力失去前进据点，只能拔西县千余家还汉中；马谡被下狱处死，诸葛亮又上疏请求自贬三等，刘禅以右将军行丞相事；这一处理把个人任用失误转为全军的法纪问题。",
+    "people": [
+      "诸葛亮",
+      "马谡",
+      "张郃",
+      "王平",
+      "赵云",
+      "邓芝",
+      "刘禅"
+    ],
+    "places": [
+      "祁山",
+      "街亭",
+      "箕谷",
+      "西县",
+      "汉中"
+    ],
+    "topics": [
+      "北伐",
+      "战役",
+      "军纪"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 2,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0229-wu",
+    "year": 229,
+    "date": "229年",
+    "title": "孙权称帝建吴",
+    "summary": "孙权长期以吴王名义控制江东；在与蜀汉重新结盟后，他于武昌称帝，随后迁都建业；魏蜀吴三方皇帝政权并立成形。",
+    "people": [
+      "孙权"
+    ],
+    "places": [
+      "武昌",
+      "建业"
+    ],
+    "topics": [
+      "建国",
+      "三国"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 4,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0229-jianye-capital",
+    "year": 229,
+    "date": "229年九月（吴黄龙元年）",
+    "title": "孙权迁都建业",
+    "summary": "黄龙元年九月，孙权在武昌完成称帝后的礼制与政务安排，决定把吴都从武昌迁往建业；迁都诏令同时牵动宫城、府署和长江交通，吴廷需要让新都能够承接皇帝日常政务；建业位于江东腹心，便于孙权把江东旧治、江南水道和京师官署连接起来；孙权命上大将军陆逊留镇武昌，辅佐太子孙登并掌握武昌留事；这一人事安排使武昌继续承担荆州方向的军政警戒，避免迁都造成西线空虚；吴廷由武昌主治转为建业主都、武昌留镇的分工，军政重心随之重新配置；迁都以后，孙权仍须面对魏军临江窥伺，故没有撤掉武昌和沿江守备；建业自此成为吴国政治中心，孙权以都城搬迁和辅政配置同时回应皇权继承与北方压力",
+    "people": [
+      "孙权",
+      "陆逊",
+      "孙登"
+    ],
+    "places": [
+      "武昌",
+      "建业",
+      "石头",
+      "江东"
+    ],
+    "topics": [
+      "迁都",
+      "皇权继承",
+      "吴国政务"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 4,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0230-yizhou-voyage",
+    "year": 230,
+    "date": "230年",
+    "title": "孙权遣卫温诸葛直航海求夷洲",
+    "summary": "230年，孙权为寻求海外人口与资源，命卫温、诸葛直率万人浮海求夷洲及亶洲；二人自东吴沿海出发，航行中遭遇风浪、疫病与补给困难；船队最终到达夷洲并掠得数千人返还，而未能抵达传说中的亶洲；孙权原意是以跨海行动补充江东人口，却因远航损耗很大而未达预期；卫温、诸葛直因未至亶洲、士卒死亡多而被问罪；东吴在陆上与魏、蜀对峙之外，也曾动员国家兵力进行大规模海上探索；其结果并未形成稳定海外统治，却留下三国时期东南海域航行、动员和行政问责的具体记录。",
+    "people": [
+      "孙权",
+      "卫温",
+      "诸葛直"
+    ],
+    "places": [
+      "建业",
+      "夷洲",
+      "亶洲",
+      "东海"
+    ],
+    "topics": [
+      "东吴海航",
+      "夷洲",
+      "海上探索",
+      "行政问责"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 1,
+      "structuralChange": 1,
+      "temporalReach": 1,
+      "spatialReach": 4,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0231-qishan-campaign-and-zhanghe-death",
+    "year": 231,
+    "date": "公元231年（蜀汉建兴九年）",
+    "title": "祁山之役与张郃阵亡",
+    "summary": "231年，诸葛亮再出祁山并使用木牛运输，以解决此前北伐所受的山地粮运限制；魏明帝因曹真有疾，令司马懿西屯长安，统张郃、费曜、戴陵、郭淮等拒蜀；司马懿留下精兵守上邽后西救祁山，诸葛亮分兵围攻并在上邽附近击退郭淮、费曜等；蜀军随后割取魏军麦田，与司马懿在上邽以东相持，魏军依险而不轻战；在鹵城附近，张郃主张利用蜀军远来粮少的处境布置奇兵，司马懿未采纳；五月魏军出击，魏延、高翔、吴班迎战并击破魏军；六月诸葛亮因粮尽撤军，张郃奉命追击至木门，在蜀军高处伏弩中箭而卒。",
+    "people": [
+      "诸葛亮",
+      "司马懿",
+      "张郃",
+      "魏延",
+      "高翔",
+      "吴班",
+      "郭淮",
+      "费曜"
+    ],
+    "places": [
+      "祁山",
+      "上邽",
+      "鹵城",
+      "木门",
+      "长安"
+    ],
+    "topics": [
+      "北伐",
+      "补给",
+      "战役"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0233-gongsun-yuan-betrayal",
+    "year": 233,
+    "date": "233年三月（吴嘉禾二年）",
+    "title": "孙权册封公孙渊反遭辽东背叛",
+    "summary": "嘉禾二年三月，辽东太守公孙渊先遣宿舒、孙综向孙权称藩并献貂马，孙权因而授予他超出常例的爵位；顾雍、薛综等大臣认为公孙渊尚不可信，劝孙权缩小使团并只作一般护送；孙权没有采纳这项劝告，命张弥、许晏、贺达率万人携金宝、九锡和海船前往辽东；使团目标是册封公孙渊为燕王，借辽东牵制曹魏并扩大吴国北方联络；公孙渊在吴使抵达襄平后改变立场，杀张弥、许晏等使者并把首级送给魏国；辽东方面还没收吴方金宝、兵资和随行物品，册封行动由结盟转成使团覆没；孙权闻变后大怒，准备亲自征讨公孙渊，薛综等苦谏才使他停止出兵；吴廷从此面对海路册封和远方结盟的现实风险，公孙渊则成为吴魏关系中的新对抗因素",
+    "people": [
+      "孙权",
+      "公孙渊",
+      "张弥",
+      "许晏",
+      "贺达",
+      "顾雍",
+      "薛综"
+    ],
+    "places": [
+      "辽东",
+      "襄平",
+      "东吴",
+      "海路"
+    ],
+    "topics": [
+      "辽东外交",
+      "册封",
+      "吴魏关系"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0234-wuzhang",
+    "year": 234,
+    "date": "234年",
+    "title": "五丈原对峙与诸葛亮去世",
+    "summary": "诸葛亮第五次北伐出斜谷，在五丈原屯田并与司马懿对峙；魏军坚守避免决战；诸葛亮病逝后蜀军有序撤退。",
+    "people": [
+      "诸葛亮",
+      "司马懿"
+    ],
+    "places": [
+      "五丈原"
+    ],
+    "topics": [
+      "战争",
+      "北伐"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 3,
+      "temporalReach": 4,
+      "spatialReach": 3,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0234-hefei-new-city",
+    "year": 234,
+    "date": "234年五月（魏青龙二年）",
+    "title": "孙权攻合肥新城与满宠守城",
+    "summary": "魏青龙二年五月，孙权趁蜀相诸葛亮出武功、魏明帝西援司马懿之机，率大军围攻合肥新城；满宠在寿春闻报后迅速调集救兵，把勇士和油布、松枝等守城物资送入新城；孙权命吴军堆土筑垒、推进攻具，试图以持续压迫夺取这座新筑堡垒；满宠选择夜间焚烧吴军攻具，火势使城外营地暴露，魏军还射杀孙权侄孙泰；吴军没有因局部攻势打开缺口，魏军守军也避免出城与大军决战；曹叡从长安方向回援后，孙权判断合肥难取，撤军返回江东；这场攻防保住了魏国淮南门户；孙权未能把蜀魏相持转化为吴军在淮南的长期据点，合肥新城继续控制寿春东面的通道",
+    "people": [
+      "孙权",
+      "满宠",
+      "曹叡",
+      "孙泰",
+      "诸葛亮",
+      "司马懿"
+    ],
+    "places": [
+      "合肥新城",
+      "寿春",
+      "淮南",
+      "长安"
+    ],
+    "topics": [
+      "合肥攻防",
+      "魏吴战争",
+      "城防"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0238-liaodong",
+    "year": 238,
+    "date": "238年",
+    "title": "魏灭公孙渊",
+    "summary": "公孙渊在辽东自立燕王并与魏决裂；司马懿率军围襄平，利用雨季后水退发动总攻；公孙氏政权覆灭，辽东重新归魏。",
+    "people": [
+      "司马懿"
+    ],
+    "places": [
+      "襄平",
+      "辽东"
+    ],
+    "topics": [
+      "战争",
+      "边疆"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 4,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0239-caofang-accession",
+    "year": 239,
+    "date": "239年",
+    "title": "魏明帝曹叡崩与曹芳即位",
+    "summary": "景初三年正月丁亥，曹叡从河内急召太尉司马懿入洛阳，在嘉福殿卧内执其手托付后事；皇帝又指着御侧的齐王曹芳，明言要曹爽与司马懿共同辅佐这个少子；司马懿顿首流涕后，曹叡当日崩于嘉福殿，灵柩暂殡九龙前殿；朝廷以曹芳承统，正月癸丑葬高平陵，丧礼与新君名分在同一月内衔接；《资治通鉴》补出曹爽先受遗诏、司马懿后至的过程，使两人入辅的次序更清楚；曹芳年幼，曹爽以大将军、司马懿以太尉同列，近侍禁军的调度随之成为辅政实际运作的关键；这次交接的即时完成，是洛阳宫中由明帝亲授遗命、少帝继位并设两辅臣的一整套连续动作。",
+    "people": [
+      "曹叡",
+      "曹芳",
+      "曹爽",
+      "司马懿"
+    ],
+    "places": [
+      "洛阳",
+      "嘉福殿"
+    ],
+    "topics": [
+      "魏帝继承",
+      "辅政",
+      "曹爽",
+      "司马懿"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0241-shaopi-wang-ling",
+    "year": 241,
+    "date": "241年四月（吴赤乌四年）",
+    "title": "全琮芍陂战王凌与诸葛恪攻六安",
+    "summary": "赤乌四年四月，孙权令全琮率军进攻淮南芍陂，命诸葛恪另向六安推进，吴军同时把压力放到淮南多个节点；全琮部队先破坏芍陂堤塘，焚烧安城积谷并掠取居民，意在削弱王凌所守淮南的粮道；王凌率魏军迎击，全琮军在堤塘一带交锋，秦晃等吴将战死；诸葛恪攻六安却未能迫使魏军弃城，吴军两路都没有取得稳定的北岸据点；孙权又令朱然攻樊、诸葛瑾取柤中，试图使魏军分散到淮南与荆襄两面；王凌守住主要防线后，吴军撤回江东，芍陂和六安仍在魏国控制之下；吴军虽造成仓储和民户损失，却没有改变魏国在寿春周边的驻防格局",
+    "people": [
+      "全琮",
+      "王凌",
+      "诸葛恪",
+      "孙权",
+      "秦晃",
+      "朱然",
+      "诸葛瑾"
+    ],
+    "places": [
+      "芍陂",
+      "六安",
+      "寿春",
+      "樊城",
+      "柤中"
+    ],
+    "topics": [
+      "淮南战事",
+      "芍陂",
+      "吴魏边境"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0244-xingshi-defense",
+    "year": 244,
+    "date": "公元244年（蜀汉延熙七年、魏正始五年）",
+    "title": "兴势之战与蜀汉守汉中",
+    "summary": "244年，魏大将军曹爽与夏侯玄率十余万人由骆谷入汉中，意图以大军压迫蜀汉北部；汉中守军不足三万，蜀方最初有人主张闭城待援，王平认为若任敌军越过关口，百姓和田谷将直接暴露；王平与刘敏先据兴势，多张旗帜绵延百余里以造成兵力充实的态势；曹爽军到兴势后难以前进，关中以及氐羌地区的转输又不能持续供给，牲畜死亡、道路疲弊；费祎奉节自成都赴援，并推进到三岭，准备截击魏军退路；魏军参军杨伟劝曹爽速还，夏侯玄亦因险阻和退路风险转而支持撤军；魏军五月撤退时争险苦战，虽得通过而死伤甚众。",
+    "people": [
+      "曹爽",
+      "夏侯玄",
+      "王平",
+      "刘敏",
+      "费祎",
+      "杨伟",
+      "司马懿"
+    ],
+    "places": [
+      "骆谷",
+      "汉中",
+      "兴势",
+      "三岭",
+      "关中"
+    ],
+    "topics": [
+      "防御战",
+      "汉中",
+      "蜀汉"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 2,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0245-second-palace-dispute-and-lu-xun-death",
+    "year": 245,
+    "date": "公元245年（吴赤乌八年、魏正始六年）",
+    "title": "二宫之争扩大与陆逊去世",
+    "summary": "245年，孙权太子孙和与鲁王孙霸的支持者在吴廷形成相互竞争的派系，继承秩序成为公开的政务冲突；全公主因与太子生母王夫人不和，多次诋毁太子，杨竺、全寄等又依附鲁王；陆逊以丞相身份上疏，强调太子为正统、鲁王应有等差，要求使二者各得其所；陆逊又希望赴建业面陈嫡庶之分，但没有得到许可；其外甥顾谭、顾承、姚信因亲附太子被流徙，太子太傅吾粲因与陆逊通书而下狱死；孙权屡遣中使责问陆逊，陆逊愤恚而卒，其子陆抗继领部众。",
+    "people": [
+      "孙权",
+      "孙和",
+      "孙霸",
+      "陆逊",
+      "全公主",
+      "杨竺",
+      "顾谭",
+      "顾承",
+      "吾粲",
+      "陆抗"
+    ],
+    "places": [
+      "建业",
+      "武昌",
+      "交州",
+      "吴"
+    ],
+    "topics": [
+      "继承危机",
+      "东吴",
+      "朝政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0246-jiangwan-feiyi",
+    "year": 246,
+    "date": "246年（蜀汉延熙九年）",
+    "title": "蒋琬病卒与费祎接掌辅政",
+    "summary": "蜀汉延熙九年，蒋琬在涪县长期主持军政后病势加重，向后主刘禅交代内外事务；蒋琬去世前，费祎已经接任尚书令并承担朝廷文书与军政协调；刘禅以费祎承接中枢职位，使其成为诸葛亮之后又一位能够统筹内外的辅政大臣；姜维等将领仍在汉中和陇右方向经营北伐，边防军令需要成都与前线保持稳定联络；费祎继承蒋琬较为谨慎的用兵取向，先维持汉中防线、仓储和国内输送；蜀廷没有因丞相系统更替而立即发动大规模战役，军国决策转由费祎与姜维分担；蒋琬病卒由个人死亡转为蜀汉辅政链条的明确换班，尚书台成为新一轮军政协调的中心；费祎掌中枢后，蜀汉继续保留诸葛亮以来的内廷文书与边将协作方式",
+    "people": [
+      "蒋琬",
+      "费祎",
+      "刘禅",
+      "姜维"
+    ],
+    "places": [
+      "涪县",
+      "成都",
+      "汉中",
+      "陇右"
+    ],
+    "topics": [
+      "蜀汉辅政",
+      "蒋琬",
+      "费祎"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0247-jiangwei-longxi-campaign",
+    "year": 247,
+    "date": "247年",
+    "title": "姜维出兵陇西与羌胡部落归附",
+    "summary": "蜀汉延熙十年，姜维由汉中北出陇西，驻军狄道，先把军队分为两路：句安、李歆奉命安抚羌胡，阴平太守申耽留守狄道；魏雍州刺史郭淮判断蜀军意在吸纳河、陇部落，遂率军自关中西赴，先攻留在狄道的部队；郭淮在洮水一带追击句安、李歆，二将不能保住营垒，被迫退向蜀军；姜维闻魏军逼近，从狄道转军救援，选择在洮西与郭淮交锋；魏方因地势和补给仍能维持推进，蜀军未能把归附的羌胡固定为稳定据点；这一年的结果是姜维撤离陇西，魏军重新压住狄道、洮水之间的交通与部落联系。",
+    "people": [
+      "姜维",
+      "郭淮",
+      "夏侯霸",
+      "迷当"
+    ],
+    "places": [
+      "陇西",
+      "洮西",
+      "狄道"
+    ],
+    "topics": [
+      "姜维北伐",
+      "陇右",
+      "羌胡",
+      "魏蜀战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0249-gaopingling",
+    "year": 249,
+    "date": "249年",
+    "title": "高平陵之变",
+    "summary": "曹爽陪魏帝曹芳出洛阳祭陵，司马懿在都城发动政变；他控制武库与宫门并迫使曹爽交权；曹爽集团被诛，司马氏掌握魏廷实权。",
+    "people": [
+      "司马懿",
+      "曹爽"
+    ],
+    "places": [
+      "洛阳",
+      "高平陵"
+    ],
+    "topics": [
+      "政变",
+      "权力转移"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 5,
+      "structuralChange": 4,
+      "temporalReach": 4,
+      "spatialReach": 4,
+      "narrativeCentrality": 5,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0251-wang-ling-rebellion",
+    "year": 251,
+    "date": "251年",
+    "title": "司马懿平定王凌淮南起兵",
+    "summary": "251年，太尉王凌因不满魏帝曹芳及司马氏辅政，联络兖州刺史令狐愚，谋立楚王曹彪；密谋泄露后，司马懿奉魏帝诏令率军东出，直趋王凌所在的寿春与项城方向；王凌原拟依淮南兵力据守并等待内应，却在司马懿快速抵达、部众动摇后选择投降；司马懿受降后遣其赴京，王凌途中服毒而死；曹彪随后被迫自尽，令狐愚虽已病死，其宗族与党羽仍受追究；《资治通鉴》补足王凌谋立楚王、司马懿疾进和处置曹彪的先后；高平陵政变后的曹魏宗室与地方都督，已把对司马氏辅政的抵抗转化为公开军事风险；平乱未改变曹魏名义皇统，却进一步强化了司马懿对禁军、诏令和地方军政的掌握；王凌案也成为其后淮南三叛连续链条的第一个关键节点。",
+    "people": [
+      "王凌",
+      "司马懿",
+      "令狐愚",
+      "曹彪",
+      "曹芳"
+    ],
+    "places": [
+      "寿春",
+      "项城",
+      "淮南",
+      "洛阳"
+    ],
+    "topics": [
+      "王凌之乱",
+      "曹魏后期",
+      "司马懿",
+      "淮南叛乱"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0252-dongxing-battle",
+    "year": 252,
+    "date": "公元252年冬（吴建兴元年、魏嘉平四年）",
+    "title": "东兴之战",
+    "summary": "252年冬，诸葛恪在东兴重修大堤，并在堤两侧筑城，留全端、留略分守；魏方面把这一水陆据点视为可趁吴军未及救援时夺取的目标，王昶、毌丘俭、胡遵、诸葛诞等分三路进攻；胡遵与诸葛诞率约七万人攻东兴，架设浮桥并分兵攻两城；诸葛恪率军急赴救援，以丁奉、吕据、留赞、唐咨为前部；丁奉主动令所部走近道，趁北风举帆二日到东关，又在大雪严寒中趁魏军置酒未备发起突击；吴军突破魏军前屯后，吕据等继至，魏军争渡浮桥而桥断，死者与溺者众多；魏军撤退，东兴守备得以保全。",
+    "people": [
+      "诸葛恪",
+      "丁奉",
+      "吕据",
+      "留赞",
+      "唐咨",
+      "胡遵",
+      "诸葛诞",
+      "王昶",
+      "毌丘俭",
+      "全端",
+      "留略"
+    ],
+    "places": [
+      "东兴",
+      "东关",
+      "巢湖",
+      "徐塘",
+      "南郡",
+      "武昌"
+    ],
+    "topics": [
+      "水陆战",
+      "东吴",
+      "魏吴战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command",
+    "year": 253,
+    "date": "公元253年（蜀汉延熙十六年、魏嘉平五年）",
+    "title": "费祎遇刺与姜维扩军北出",
+    "summary": "253年正月，蜀汉大将军费祎在汉寿与诸将大会，魏降人郭循在席间刺杀费祎；费祎去世后，姜维率数万人从石营出发，经董亭进围南安；魏雍州刺史陈泰率军到洛门解围，姜维因粮尽撤军。",
+    "people": [
+      "费祎",
+      "郭循",
+      "张嶷",
+      "姜维",
+      "陈泰"
+    ],
+    "places": [
+      "汉寿",
+      "石营",
+      "董亭",
+      "南安",
+      "洛门"
+    ],
+    "topics": [
+      "刺杀",
+      "北伐",
+      "蜀汉"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0254-sima-shi-deposes-cao-fang",
+    "year": 254,
+    "date": "公元254年秋（魏正元元年）",
+    "title": "司马师废魏帝曹芳、迎立曹髦",
+    "summary": "254年，司马师掌握魏国中枢后，以皇帝曹芳不亲万机、失于礼法等理由推动废立；此前李丰、夏侯玄、张缉等案已使朝中反司马师力量受挫，司马师转向废帝；九月，他把意图上闻皇太后，太后下令令高柔奉策、遣曹芳归齐王藩；朝臣在司马师面前以伊尹放太甲、霍光废昌邑为比，认可由其定策；曹芳被迁出洛阳，按藩国礼制安置；太后原拟迎彭城王据，后改议以文帝之孙、高贵乡公曹髦为明帝嗣；十月曹髦抵洛阳即皇帝位并改元；由此魏帝的选择权转入司马师控制的中枢。",
+    "people": [
+      "司马师",
+      "曹芳",
+      "曹髦",
+      "郭太后",
+      "高柔",
+      "李丰",
+      "夏侯玄",
+      "张缉"
+    ],
+    "places": [
+      "洛阳",
+      "永宁宫",
+      "河内",
+      "元城",
+      "太极殿"
+    ],
+    "topics": [
+      "废立",
+      "曹魏",
+      "政变"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 4,
+      "temporalReach": 3,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0255-rebellion",
+    "year": 255,
+    "date": "255年",
+    "title": "毌丘俭文钦起兵",
+    "summary": "司马师废曹芳后，镇守淮南的毌丘俭、文钦以讨司马氏为名起兵；司马师亲征并切断其外援；起兵失败，淮南军政进一步受司马氏控制。",
+    "people": [
+      "司马师"
+    ],
+    "places": [
+      "寿春"
+    ],
+    "topics": [
+      "叛乱",
+      "权力转移"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0255-taoxi-battle-and-didao-siege",
+    "year": 255,
+    "date": "公元255年（蜀汉延熙十八年、魏正元二年）",
+    "title": "洮西之战与围狄道",
+    "summary": "255年，姜维与夏侯霸出狄道北伐，在洮西击败魏雍州刺史王经；魏军死者甚众，王经退入狄道城固守，姜维随即围城；蜀汉方面把洮西胜利视为向陇右扩张的机会，但魏方并未放弃西线，陈泰率军赴救；邓艾在战后分析中指出魏军兵器、兵员、仓廪和四郡守备皆受损，却仍认为姜维会再来；陈泰推进到狄道附近后，姜维没有攻克城池而退住钟题；围城因此被魏军增援终止，未形成新郡治控制；蜀军取得野战优势和俘获、杀伤，却未能将围城转为占领狄道。",
+    "people": [
+      "姜维",
+      "夏侯霸",
+      "王经",
+      "陈泰",
+      "邓艾"
+    ],
+    "places": [
+      "狄道",
+      "洮西",
+      "钟题",
+      "陇右",
+      "雍州"
+    ],
+    "topics": [
+      "北伐",
+      "野战",
+      "围城"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0256-dangu-defeat",
+    "year": 256,
+    "date": "公元256年（蜀汉延熙十九年、魏甘露元年）",
+    "title": "段谷之战与姜维引咎自贬",
+    "summary": "256年，姜维在洮西、围狄道之后仍驻钟题，重新整勒戎马并与镇西大将军胡济约会于上邽；姜维本年再出时先趋祁山，因邓艾已有防备而转由董亭向南安，再渡渭水东行趋上邽；胡济未按约到达，使蜀军在会师与侧翼协同上失去预定支撑；邓艾据武城山拒击，双方在段谷交战，蜀军大败；士卒星散，死者甚众，陇西一带亦随之骚动；姜维上书谢过，请求自贬，朝廷改以卫将军行大将军事；这一处分保留其统军职能，但显著降低正式官位；段谷战的影响首先是对蜀军兵力、边地秩序和姜维个人军权的削减，而不是当年立即导致蜀汉灭亡。",
+    "people": [
+      "姜维",
+      "胡济",
+      "邓艾"
+    ],
+    "places": [
+      "钟题",
+      "祁山",
+      "董亭",
+      "南安",
+      "上邽",
+      "武城山",
+      "段谷"
+    ],
+    "topics": [
+      "北伐",
+      "战役",
+      "问责"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0257-zhuge-dan-shouchun",
+    "year": 257,
+    "date": "257年",
+    "title": "诸葛诞据寿春起兵反司马昭",
+    "summary": "257年，镇东大将军诸葛诞在寿春接到征召入朝的诏令后，判断司马昭将夺其兵权，遂杀扬州刺史乐綝、据城起兵；他以保卫魏室为名，联络吴国并招纳淮南士民，寿春由魏国东南军镇转为反司马氏的据点；司马昭亲率大军围攻，试图以兵力、断粮和离间而非急攻收束叛乱；东吴遣朱异等救援，后又派全怿等入淮，但未能解除寿春包围；诸葛诞初期拥有数万部众和城防，却因长期围困、补给紧张与吴魏协调困难逐步失去支持；258年城破后诸葛诞被杀，司马昭完成对淮南的第三次大规模镇压。",
+    "people": [
+      "诸葛诞",
+      "司马昭",
+      "乐綝",
+      "朱异",
+      "全怿"
+    ],
+    "places": [
+      "寿春",
+      "扬州",
+      "淮南",
+      "建业"
+    ],
+    "topics": [
+      "诸葛诞之乱",
+      "淮南三叛",
+      "司马昭",
+      "魏吴关系"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 3,
+      "structuralChange": 3,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 3,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0258-sima-zhao",
+    "year": 258,
+    "date": "258年",
+    "title": "诸葛诞败亡与司马昭扩大权力",
+    "summary": "司马昭调集军队长期围困寿春，切断诸葛诞与孙吴援军联系；诸葛诞突围失败被杀；淮南最后一次大规模反司马氏起兵结束，司马昭控制进一步扩大。",
+    "people": [
+      "司马昭"
+    ],
+    "places": [
+      "寿春"
+    ],
+    "topics": [
+      "权臣",
+      "叛乱"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0260-caomao",
+    "year": 260,
+    "date": "260年",
+    "title": "曹髦被杀与曹奂继位",
+    "summary": "魏帝曹髦不愿继续受制于司马昭，率少数宫中人员出兵；贾充部下成济在洛阳街巷将曹髦杀死；司马氏另立曹奂，魏帝权力更加名义化。",
+    "people": [
+      "司马昭",
+      "曹髦"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "权臣",
+      "继承"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 4,
+      "temporalReach": 3,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0263-shu-fall",
+    "year": 263,
+    "date": "263年",
+    "title": "魏灭蜀汉",
+    "summary": "魏军分钟会、邓艾等路线进攻汉中与剑阁；邓艾偷渡阴平直抵成都附近；刘禅开城投降，蜀汉灭亡。",
+    "people": [
+      "司马昭",
+      "刘禅"
+    ],
+    "places": [
+      "汉中",
+      "成都"
+    ],
+    "topics": [
+      "战争",
+      "灭国"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 4,
+      "temporalReach": 4,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0264-sunhao",
+    "year": 264,
+    "date": "264年",
+    "title": "孙皓即位",
+    "summary": "吴景帝孙休去世后，群臣在外部压力下选择孙皓继位；新帝初期实行赈恤，随后统治日趋严酷；吴国内部资源与人心持续耗损。",
+    "people": [
+      "孙皓"
+    ],
+    "places": [
+      "建业"
+    ],
+    "topics": [
+      "继承",
+      "政治"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0264-zhonghui",
+    "year": 264,
+    "date": "264年",
+    "title": "钟会之乱",
+    "summary": "灭蜀后钟会与姜维谋划在成都反叛司马昭；钟会试图扣押魏军将领并重组军队；军中兵变爆发，钟会、姜维均被杀。",
+    "people": [
+      "钟会",
+      "姜维"
+    ],
+    "places": [
+      "成都"
+    ],
+    "topics": [
+      "兵变",
+      "灭蜀余波"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 1,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0265-jin",
+    "year": 265,
+    "date": "265年",
+    "title": "司马炎代魏建晋",
+    "summary": "司马昭死后司马炎继承晋王；魏帝曹奂依禅让程序退位；司马炎在洛阳称帝，西晋建立。",
+    "people": [
+      "司马炎"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "建国",
+      "禅让"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 5,
+      "temporalReach": 4,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0272-xiling",
+    "year": 272,
+    "date": "272年",
+    "title": "西陵之战",
+    "summary": "吴将步阐据西陵降晋，晋军沿长江接应；陆抗分兵围城并阻断晋援；步阐败亡，吴暂时守住荆州西部门户。",
+    "people": [
+      "陆抗"
+    ],
+    "places": [
+      "西陵"
+    ],
+    "topics": [
+      "战争",
+      "吴晋对峙"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 2,
+      "structuralChange": 2,
+      "temporalReach": 2,
+      "spatialReach": 3,
+      "narrativeCentrality": 2,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0279-jin-invasion",
+    "year": 279,
+    "date": "279年",
+    "title": "晋军六路伐吴",
+    "summary": "晋武帝在王濬造船与边境准备完成后下令伐吴；六路大军从长江上游和北岸并进；吴军指挥分散，沿江防线连续失守。",
+    "people": [
+      "司马炎",
+      "王濬"
+    ],
+    "places": [
+      "长江",
+      "建业"
+    ],
+    "topics": [
+      "战争",
+      "统一"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "causalReach": 4,
+      "structuralChange": 3,
+      "temporalReach": 3,
+      "spatialReach": 4,
+      "narrativeCentrality": 4,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "three-kingdoms-0280-wu-fall",
+    "year": 280,
+    "date": "280年",
+    "title": "孙皓降晋与三国终结",
+    "summary": "王濬水军突破长江防线直抵建业；孙皓在石头城外准备受降仪式；吴地州郡相继归晋，三国长期分裂告终。",
+    "people": [
+      "孙皓",
+      "王濬"
+    ],
+    "places": [
+      "建业"
+    ],
+    "topics": [
+      "灭国",
+      "统一"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "causalReach": 5,
+      "structuralChange": 4,
+      "temporalReach": 4,
+      "spatialReach": 4,
+      "narrativeCentrality": 5,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  }
+]

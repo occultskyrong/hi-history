@@ -1,0 +1,2722 @@
+{
+  "ming-1399-jingnan": {
+    "eventId": "ming-1399-jingnan",
+    "title": "靖难之役：削藩冲突至南京政权转换",
+    "span": "建文元年—四年（1399—1402）",
+    "granularity": "standard",
+    "overview": "削藩造成的中央—藩王冲突，经北平起兵、多线拉锯和长江防线突破，最终导致南京政权更替；建文帝此后下落不明。",
+    "subevents": [
+      {
+        "id": "ming-jingnan-01",
+        "parentEventId": "ming-1399-jingnan",
+        "sequence": 1,
+        "phase": "冲突升级",
+        "date": "1398年—1399年六月",
+        "title": "建文朝削藩使北平关系全面紧张",
+        "summary": "建文朝连续处置多位藩王，燕王朱棣的卫所与政治安全感受到直接威胁，中央与北平的谈判空间迅速缩小。",
+        "narrative": "洪武帝死后，建文朝试图收缩藩王的军事和政治自主性。燕王在北平拥有长期经营的军政基础，削藩措施既是中央制度调整，也被燕王集团理解为生存威胁，双方开始围绕诏令、卫所和人员控制对峙。",
+        "places": [
+          "南京",
+          "北平"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-yunwen",
+            "personName": "朱允炆",
+            "role": "明建文帝",
+            "action": "推动削减藩王权力并处分部分宗王。",
+            "target": "诸藩王",
+            "result": "中央与北方藩王的关系急剧恶化。"
+          },
+          {
+            "personId": "zhu-di",
+            "personName": "朱棣",
+            "role": "燕王",
+            "action": "维持北平军政网络并准备应对中央处置。",
+            "target": "北平卫所",
+            "result": "北平成为可持续抵抗的基地。"
+          }
+        ],
+        "consequence": "继承后的权力边界争议转为军事对抗准备。",
+        "transition": "北平的紧张局势在同年七月转为公开起兵。",
+        "evidence": [
+          {
+            "title": "《明史》卷4 · 恭闵帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74"
+          },
+          {
+            "title": "《明史纪事本末》卷16 · 燕王起兵",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "削藩设计者及各辅臣的具体责任。"
+        ]
+      },
+      {
+        "id": "ming-jingnan-02",
+        "parentEventId": "ming-1399-jingnan",
+        "sequence": 2,
+        "phase": "北方起兵",
+        "date": "1399年七月",
+        "title": "朱棣以“靖难”为名在北平起兵",
+        "summary": "朱棣宣布起兵并以“靖难”命名行动，北平军政资源被转入战争，建文朝随即组织中央军北上应对。",
+        "narrative": "建文元年七月，朱棣在北平发动武装行动，以“靖难”为政治命名。这个名称属于燕王一方的合法性表达；战争开始后，地方官员、卫所和运输网络的归附反复变化。",
+        "places": [
+          "北平",
+          "通州"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-di",
+            "personName": "朱棣",
+            "role": "燕王、起兵者",
+            "action": "发布起兵主张并调动北平守军与属地资源。",
+            "target": "北平军政系统",
+            "result": "靖难之役由政治冲突进入公开内战。"
+          },
+          {
+            "personId": "zhu-yunwen",
+            "personName": "朱允炆",
+            "role": "明建文帝",
+            "action": "命中央军与地方官员组织讨燕行动。",
+            "target": "北方州县",
+            "result": "中央需在北方迅速建立新的战时指挥链。"
+          }
+        ],
+        "consequence": "内战扩大为围绕北平、河北和山东交通线的军事竞争。",
+        "transition": "中央军北上后，双方首先围绕北平及其周边展开反复攻守。",
+        "evidence": [
+          {
+            "title": "《明史》卷4 · 恭闵帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74"
+          },
+          {
+            "title": "《明史纪事本末》卷16 · 燕王起兵",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "“清君侧”等口号的实际支持范围，不能与后来的胜利叙事混同。"
+        ]
+      },
+      {
+        "id": "ming-jingnan-03",
+        "parentEventId": "ming-1399-jingnan",
+        "sequence": 3,
+        "phase": "北方拉锯",
+        "date": "1399年秋—1400年",
+        "title": "北平周边攻守与白沟河等战事改变主动权",
+        "summary": "中央军与燕军在北平外围及白沟河一线反复交战，燕军守住核心基地并逐步获得机动优势，战事未能速决。",
+        "narrative": "战争初期，建文朝军队试图以较大兵力压制北平，燕军则依托熟悉的北方军政与骑兵资源实施防守和反击。白沟河等战役常被视为战局节点，但应将其放在连续补给、指挥和地方归附变化中理解。",
+        "places": [
+          "北平",
+          "白沟河",
+          "河北"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-di",
+            "personName": "朱棣",
+            "role": "燕军统帅",
+            "action": "在北平外围组织防守并伺机实施反击。",
+            "target": "中央北伐军",
+            "result": "燕军未被迅速消灭，保住了北方基地。"
+          },
+          {
+            "personId": "zhu-yunwen",
+            "personName": "朱允炆",
+            "role": "明建文帝",
+            "action": "持续调遣中央与地方兵力向北方战场集中。",
+            "target": "北方战区",
+            "result": "南京朝廷的兵力与财政消耗开始上升。"
+          }
+        ],
+        "consequence": "双方都未能立即结束战争，长期内战的条件形成。",
+        "transition": "北方无法速胜后，战线转向山东、运河和南北交通节点的争夺。",
+        "evidence": [
+          {
+            "title": "《明史》卷4 · 恭闵帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74"
+          },
+          {
+            "title": "《明史纪事本末》卷16 · 燕王起兵",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "个别战役日期、将领临阵决策和兵力数字在不同记载中有出入。"
+        ]
+      },
+      {
+        "id": "ming-jingnan-04",
+        "parentEventId": "ming-1399-jingnan",
+        "sequence": 4,
+        "phase": "多线拉锯",
+        "date": "1400年—1401年",
+        "title": "山东与运河方向的归附和运输成为胜负关键",
+        "summary": "战争从北平附近扩展到山东和南北水陆交通线，各地军队与官员的归附变化使补给、渡河和信息传递同样成为战局因素。",
+        "narrative": "靖难战争并非单线推进。燕军需要把北方军事能力接到南下的粮运和渡河通道，建文朝则必须维持山东、运河与南京之间的调度。地方城池的抵抗或归附，往往比单次会战更直接地影响下一阶段行动。",
+        "places": [
+          "山东",
+          "运河",
+          "河北"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-di",
+            "personName": "朱棣",
+            "role": "燕军统帅",
+            "action": "推动军队向山东和南北交通节点机动。",
+            "target": "运河沿线城镇",
+            "result": "燕军获得继续南下所需的通道条件。"
+          },
+          {
+            "personId": "zhu-yunwen",
+            "personName": "朱允炆",
+            "role": "明建文帝",
+            "action": "通过中央命令维持地方守御与军粮调度。",
+            "target": "山东与运河防线",
+            "result": "中央对多线战场的协调压力持续加重。"
+          }
+        ],
+        "consequence": "战事由局部叛乱转化为对全国交通与行政动员能力的竞争。",
+        "transition": "长期消耗后，燕军开始寻求绕开正面防线、直接威胁长江下游的路径。",
+        "evidence": [
+          {
+            "title": "《明史》卷4 · 恭闵帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74"
+          },
+          {
+            "title": "《明史纪事本末》卷16 · 燕王起兵",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": []
+      },
+      {
+        "id": "ming-jingnan-05",
+        "parentEventId": "ming-1399-jingnan",
+        "sequence": 5,
+        "phase": "南下突破",
+        "date": "1402年春—六月",
+        "title": "燕军突破南方防线并逼近南京",
+        "summary": "燕军在1402年取得南下突破，建文朝无法稳定长江下游防线，南京周边的军政体系迅速出现瓦解和观望。",
+        "narrative": "经过数年拉锯，燕军在1402年取得能够直指南京的行动空间。中央军队的抵抗、江防部署和地方官员的选择并不完全一致；当战线逼近都城时，战场失利与政治信心流失相互放大。",
+        "places": [
+          "长江",
+          "镇江",
+          "南京"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-di",
+            "personName": "朱棣",
+            "role": "燕军统帅",
+            "action": "率部利用南下通道向长江下游推进。",
+            "target": "南京外围防线",
+            "result": "南京面临直接军事威胁。"
+          },
+          {
+            "personId": "zhu-yunwen",
+            "personName": "朱允炆",
+            "role": "明建文帝",
+            "action": "继续调度守军并试图维持都城防御。",
+            "target": "南京守军",
+            "result": "中央防线未能恢复统一有效的抵抗。"
+          }
+        ],
+        "consequence": "战争的重心移至明初都城与皇位归属本身。",
+        "transition": "燕军进入南京后，内战即以宫城失火和政权转换收束。",
+        "evidence": [
+          {
+            "title": "《明史》卷4 · 恭闵帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74"
+          },
+          {
+            "title": "《明史纪事本末》卷16 · 燕王起兵",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "渡江与各部队行动次序的叙述存在版本差异，不宜拼接成单一戏剧场景。"
+        ]
+      },
+      {
+        "id": "ming-jingnan-06",
+        "parentEventId": "ming-1399-jingnan",
+        "sequence": 6,
+        "phase": "政权转换",
+        "date": "1402年六月",
+        "title": "燕军入南京，建文帝下落成为未决问题",
+        "summary": "燕军进入南京后宫城失火，建文帝此后下落不明；朱棣随后即位，建文政权的官僚与军队进入重组。",
+        "narrative": "1402年六月，燕军进入南京，宫城火起，建文帝此后下落不明。朱棣以承继高皇帝法统的形式即位并改元永乐，政治转换同时伴随官僚任用、军队归附和对前朝遗臣的处置。",
+        "places": [
+          "南京",
+          "皇城"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-di",
+            "personName": "朱棣",
+            "role": "新即位皇帝",
+            "action": "进入南京并组织新政权的即位与官僚重组。",
+            "target": "南京中央机构",
+            "result": "永乐政权取得都城和法统主张。"
+          }
+        ],
+        "consequence": "建文政权终结，明朝统治中心由永乐政权重新整合。",
+        "transition": "靖难的军事阶段结束，新的朝廷转入对北方、都城与行政制度的重构。",
+        "evidence": [
+          {
+            "title": "《明史》卷4 · 恭闵帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B74"
+          },
+          {
+            "title": "《明史纪事本末》卷16 · 燕王起兵",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "僧装出亡、海外逃亡等说法属于后出传说。"
+        ]
+      }
+    ]
+  },
+  "ming-1449-tumu": {
+    "eventId": "ming-1449-tumu",
+    "title": "土木之变：亲征、撤退失序与英宗被俘",
+    "span": "正统十四年夏—八月（1449）",
+    "granularity": "standard",
+    "overview": "北方危机中的皇帝亲征，经过出京、前线受挫、撤军路线争议、土木堡补给失序和战场溃败，转化为皇帝被俘与京师继承危机。",
+    "subevents": [
+      {
+        "id": "ming-tumu-01",
+        "parentEventId": "ming-1449-tumu",
+        "sequence": 1,
+        "phase": "亲征决策",
+        "date": "1449年夏",
+        "title": "瓦剌威胁下朝廷决定由英宗亲征",
+        "summary": "北部边境告急后，英宗决定亲自率军出征，原本应由边镇承担的风险被直接带入皇权和中央指挥体系。",
+        "narrative": "瓦剌方向的军事压力上升时，朝廷没有仅以边镇守御和将领出战回应，而是形成由英宗亲征的决策。皇帝亲临前线具有动员与威望含义，但也使行军、补给和撤退的任何失误都会演变为国家最高权力危机。",
+        "places": [
+          "北京",
+          "大同"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "批准以皇帝亲征方式应对北部危机。",
+            "target": "北部边防",
+            "result": "最高统帅随大军离开北京。"
+          },
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "命令京营与随行机构集结出京。",
+            "target": "京营",
+            "result": "中央军政资源被集中投入战场。"
+          }
+        ],
+        "consequence": "战役风险与皇位安全从一开始即被绑定。",
+        "transition": "大军离京后，远距离补给和指挥问题成为行动的现实约束。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      },
+      {
+        "id": "ming-tumu-02",
+        "parentEventId": "ming-1449-tumu",
+        "sequence": 2,
+        "phase": "亲征决策",
+        "date": "1449年七月",
+        "title": "大军北上，行军规模与补给压力显现",
+        "summary": "英宗率军北上后，部队规模庞大且随行人员复杂，边地道路、粮草和指挥节奏使军队难以保持稳定的作战秩序。",
+        "narrative": "亲征军自北京方向北上，既有京营部队，也有大量随行人员与辎重。天气、道路、马匹与粮草持续影响行军速度，长距离运动中的补给和指挥问题使队列秩序逐步恶化。",
+        "places": [
+          "北京",
+          "宣府",
+          "大同"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "随军北上并维持亲征名义下的最高指挥。",
+            "target": "北路行军队列",
+            "result": "军队行动围绕皇帝行营组织。"
+          },
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "批准随行军政机构与辎重依既定路线推进。",
+            "target": "行军补给线",
+            "result": "补给和道路压力持续累积。"
+          }
+        ],
+        "consequence": "前线尚未形成稳定优势，军队的机动与后勤问题已被放大。",
+        "transition": "在前线形势不利时，军队被迫改变目标并转入撤退。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "出征人数与随行规模的不同记载差异很大。"
+        ]
+      },
+      {
+        "id": "ming-tumu-03",
+        "parentEventId": "ming-1449-tumu",
+        "sequence": 3,
+        "phase": "撤退失序",
+        "date": "1449年八月上旬",
+        "title": "前线不利后撤军，路线选择加重风险",
+        "summary": "亲征军在前线未能建立稳定优势后转为返京，行军路线、警戒与补给安排不断受压，部队的完整性随之下降。",
+        "narrative": "大军改变方向撤回北京后，必须重新保障水源、粮草、侦察与后卫，瓦剌骑兵则利用机动性持续施压。北方地形、部队组织和信息不畅使撤军队列逐步失去原有节奏。",
+        "places": [
+          "大同",
+          "宣府",
+          "怀来"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "同意由前线转向返京的军事行动。",
+            "target": "返京路线",
+            "result": "战役目标从进攻改为保障大军撤回。"
+          },
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "随行营在撤军中继续调整停驻和行进安排。",
+            "target": "行营与辎重",
+            "result": "部队面对水源与警戒的双重压力。"
+          }
+        ],
+        "consequence": "撤军队列在敌方压力下失去原有的节奏和安全纵深。",
+        "transition": "部队在土木堡附近停驻后，补给困境直接转化为战场危机。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "撤退路线的每一次改动及其责任归属，在官修叙事中存在明显简化。"
+        ]
+      },
+      {
+        "id": "ming-tumu-04",
+        "parentEventId": "ming-1449-tumu",
+        "sequence": 4,
+        "phase": "土木危机",
+        "date": "1449年八月中旬",
+        "title": "土木堡停驻，水源和队形问题同时恶化",
+        "summary": "明军在土木堡一带停驻时，水源、辎重和队形难以妥善维持，敌军逼近使补给问题迅速转变为作战困境。",
+        "narrative": "土木堡位于由大同、宣府返京的关键路线附近。部队停驻并非孤立的战术选择，而发生在连续撤退与补给失衡之中；当取水、辎重保护和阵形维持不能同时满足时，大军的战斗力会在接战前被显著削弱。",
+        "places": [
+          "土木堡",
+          "怀来"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "随大军停驻土木堡，并在水源不足、辎重拥塞的情况下留在行营。",
+            "target": "土木堡行营",
+            "result": "皇帝与主力军暴露在补给不足的营地。"
+          },
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "在水源与军阵问题未解决时仍须处理行营安全。",
+            "target": "明军主力",
+            "result": "指挥链无法恢复完整的撤退秩序。"
+          }
+        ],
+        "consequence": "明军失去主动机动空间，战场风险集中到狭窄营地。",
+        "transition": "敌军利用明军困境发动攻击，危机最终以主力溃败爆发。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "水源距离、营地细部和交战时刻各书记述不同。"
+        ]
+      },
+      {
+        "id": "ming-tumu-05",
+        "parentEventId": "ming-1449-tumu",
+        "sequence": 5,
+        "phase": "战场崩溃",
+        "date": "1449年八月十五日前后",
+        "title": "土木堡战败，英宗为瓦剌所获",
+        "summary": "土木堡一役中明军主力溃败，英宗被俘；军队损失和最高统帅失陷使边防危机立即上升为全国性政治危机。",
+        "narrative": "在土木堡附近的交战中，明军未能保持有效阵形，主力遭受严重损失，英宗被瓦剌控制。皇帝被俘使战败超出边防范围，京师同时面临守城和继承问题。",
+        "places": [
+          "土木堡",
+          "大同"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "在战场溃败中失去对随军主力的有效控制。",
+            "target": "明军主力",
+            "result": "明军无法组织完整撤退。"
+          },
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "被俘皇帝",
+            "action": "被瓦剌军控制，成为对方交涉中的重要对象。",
+            "target": "瓦剌军",
+            "result": "北京朝廷失去在位皇帝。"
+          }
+        ],
+        "consequence": "军队损失、皇帝被俘与边防空虚同时出现。",
+        "transition": "战败消息传至北京后，朝廷转入建立新皇帝和组织守城的应急阶段。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      },
+      {
+        "id": "ming-tumu-06",
+        "parentEventId": "ming-1449-tumu",
+        "sequence": 6,
+        "phase": "危机外溢",
+        "date": "1449年八月后",
+        "title": "英宗被俘的消息迫使北京重建战时决策链",
+        "summary": "英宗被俘后，北方军情与京师继承必须并行处理，战败不再只是边镇问题，而成为北京保卫战的直接前提。",
+        "narrative": "土木之变的后果不是在战场结束。北京必须决定是否另立皇帝、如何调动勤王军、如何维持粮饷和城防；瓦剌则拥有被俘英宗这个政治筹码。后续北京保卫能够展开，正是因为朝廷没有把“迎回皇帝”当成唯一决策目标。",
+        "places": [
+          "北京",
+          "土木堡"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "被俘皇帝",
+            "action": "处于瓦剌控制之下，成为战争与交涉的政治变量。",
+            "target": "北京朝廷",
+            "result": "京师无法以其亲自主持军政。"
+          },
+          {
+            "personId": "zhu-qizhen",
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "其被俘事实触发朝廷重估继承与守御优先顺序。",
+            "target": "明朝中央",
+            "result": "北京战时决策链被迫重建。"
+          }
+        ],
+        "consequence": "京师危机由此进入以守城和新政权合法性为中心的新阶段。",
+        "transition": "于谦等组织北京守御，构成与土木战败相衔接的下一过程。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      }
+    ]
+  },
+  "ming-1449-beijing-defense": {
+    "eventId": "ming-1449-beijing-defense",
+    "title": "北京保卫战：继承应急与京师守御",
+    "span": "正统十四年八月—景泰元年（1449—1450）",
+    "granularity": "standard",
+    "overview": "土木战败后，北京通过建立景帝政权、调兵筹饷、固守城门和应对瓦剌压力避免陷落；英宗归还后，双重皇权问题仍未消失。",
+    "subevents": [
+      {
+        "id": "ming-defense-01",
+        "parentEventId": "ming-1449-beijing-defense",
+        "sequence": 1,
+        "phase": "应急建制",
+        "date": "1449年八月",
+        "title": "土木败讯抵京，守御与继承问题同时出现",
+        "summary": "英宗被俘的消息传入北京后，城内既要防备敌军南下，又要处理皇帝不能主政的继承危机，常规行政秩序受到冲击。",
+        "narrative": "土木之变使北京失去在位皇帝和大量机动兵力。此时任何守城方案都必须依赖新的名义权威、兵部调度和京畿物资；于谦在危机讨论中主张以京师防御为优先，反对将中央完全南撤。",
+        "places": [
+          "北京",
+          "京畿"
+        ],
+        "actorActions": [
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "兵部尚书",
+            "action": "参与战时决策并主张以北京为守御中心。",
+            "target": "北京城防",
+            "result": "朝廷没有立即放弃京师。"
+          },
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "战时行政组织者",
+            "action": "着手评估可调用军队、粮饷和城门防务。",
+            "target": "京营与勤王军",
+            "result": "守城计划开始具备执行条件。"
+          }
+        ],
+        "consequence": "北京守御从一般边防问题变为政权能否延续的问题。",
+        "transition": "朝廷随后拥立郕王，给守城调度提供新的决策中心。",
+        "evidence": [
+          {
+            "title": "《明史》卷11 · 景帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711"
+          },
+          {
+            "title": "《明史纪事本末》卷33 · 景帝登极守御",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B733"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      },
+      {
+        "id": "ming-defense-02",
+        "parentEventId": "ming-1449-beijing-defense",
+        "sequence": 2,
+        "phase": "应急建制",
+        "date": "1449年八月",
+        "title": "景帝即位使京师防御获得新的名义中心",
+        "summary": "郕王即位为景帝后，北京拥有可以发令、任官和调兵的在位皇帝，于谦所主持的防御得以嵌入正式战时行政。",
+        "narrative": "英宗被俘并不自动终止明朝的中央权力，但必须迅速建立能够发布命令的皇帝。郕王即位为景帝后，城防、军粮和勤王军的调度取得名义与程序上的依托；这也为后来英宗归还后的双重合法性埋下伏笔。",
+        "places": [
+          "北京",
+          "皇城"
+        ],
+        "actorActions": [
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "兵部尚书",
+            "action": "在新皇帝建立后继续把军政资源集中到京师防御。",
+            "target": "兵部与京营",
+            "result": "守城措施获得稳定的命令来源。"
+          },
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "防御策划者",
+            "action": "协调战时行政与城内军民动员安排。",
+            "target": "京师行政机构",
+            "result": "防御不再仅是临时的地方自救。"
+          }
+        ],
+        "consequence": "北京形成可持续运作的战时决策链。",
+        "transition": "新的决策链随即把重点放到调集勤王兵和固守城门。",
+        "evidence": [
+          {
+            "title": "《明史》卷11 · 景帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711"
+          },
+          {
+            "title": "《明史纪事本末》卷33 · 景帝登极守御",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B733"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      },
+      {
+        "id": "ming-defense-03",
+        "parentEventId": "ming-1449-beijing-defense",
+        "sequence": 3,
+        "phase": "城防组织",
+        "date": "1449年八月—九月",
+        "title": "调集勤王军并分配京师九门防务",
+        "summary": "于谦等将可用兵力、城门守备、粮草和民夫纳入统一调度。",
+        "narrative": "北京的防御并不只在城墙上完成。守军须按城门、营垒和接近道路分配，城内还要维持粮食、器械、秩序和信息传递。于谦主持兵部工作，将赶来的勤王兵与京营残部编入守御体系，降低了战败后指挥断裂的风险。",
+        "places": [
+          "北京",
+          "德胜门",
+          "西直门"
+        ],
+        "actorActions": [
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "兵部尚书",
+            "action": "调集勤王军并安排其进入京师防御部署。",
+            "target": "勤王军",
+            "result": "城防获得持续补充的兵力。"
+          },
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "京师防务主持者",
+            "action": "组织城门、粮草和器械的分配与巡守。",
+            "target": "北京九门",
+            "result": "守城从临时应对转为分区执行。"
+          }
+        ],
+        "consequence": "北京虽兵力受损，仍形成有层次的城市防御。",
+        "transition": "瓦剌军抵近后，城防组织进入实际对峙和野战掩护阶段。",
+        "evidence": [
+          {
+            "title": "《明史》卷11 · 景帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711"
+          },
+          {
+            "title": "《明史纪事本末》卷33 · 景帝登极守御",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B733"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "各城门兵力与临时部队数量不宜根据后世概述作精确化断言。"
+        ]
+      },
+      {
+        "id": "ming-defense-04",
+        "parentEventId": "ming-1449-beijing-defense",
+        "sequence": 4,
+        "phase": "城防组织",
+        "date": "1449年九月—十月",
+        "title": "瓦剌抵近北京，守军依托城防与营垒对峙",
+        "summary": "瓦剌军逼近京畿时，北京守军依城门、营垒和外郭道路布置防线，使敌方无法把土木战场的胜利直接转换为攻城突破。",
+        "narrative": "敌军抵近北京后，守军的目标不是追求一次决定性会战，而是守住城门和交通要点，避免对方获得可持续的攻城条件。城外的接触、城内的戒严和后方的粮饷调度相互依存，瓦剌也受到补给、季节和战略选择限制。",
+        "places": [
+          "北京",
+          "德胜门",
+          "京畿"
+        ],
+        "actorActions": [
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "京师防务主持者",
+            "action": "督促守军依城门和营垒保持防线。",
+            "target": "北京城门",
+            "result": "敌军未能立即突破北京城防。"
+          },
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "兵部尚书",
+            "action": "维持城内军粮、器械和兵员补充的战时协调。",
+            "target": "北京军民",
+            "result": "守军能够持续应对外部压力。"
+          }
+        ],
+        "consequence": "瓦剌取得的野战优势未能直接变成对北京的占领。",
+        "transition": "对峙持续后，敌军撤退，北京政权得以巩固其守城成果。",
+        "evidence": [
+          {
+            "title": "《明史》卷11 · 景帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711"
+          },
+          {
+            "title": "《明史纪事本末》卷33 · 景帝登极守御",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B733"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "具体攻城次数与个别战斗细节在叙事史料中带有较强的英雄化倾向。"
+        ]
+      },
+      {
+        "id": "ming-defense-05",
+        "parentEventId": "ming-1449-beijing-defense",
+        "sequence": 5,
+        "phase": "危机缓解",
+        "date": "1449年秋",
+        "title": "瓦剌未能攻下北京并最终撤离近畿",
+        "summary": "在京师守御、敌军补给约束和政治目标变化共同作用下，瓦剌未能攻下北京，近畿的即时军事危机逐渐缓解。",
+        "narrative": "北京得以保住。守城组织避免了迅速崩溃，瓦剌军同样面对远距离补给、季节、被俘英宗的政治价值与继续攻城成本等问题；这些因素共同限制了敌军的战略选择。",
+        "places": [
+          "北京",
+          "京畿"
+        ],
+        "actorActions": [
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "京师防务主持者",
+            "action": "维持守军不因敌军压力而放弃关键城防。",
+            "target": "北京守军",
+            "result": "北京城防保持完整。"
+          },
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "兵部尚书",
+            "action": "继续保障退敌后的军政恢复与边防调度。",
+            "target": "京畿防线",
+            "result": "危机没有演变为都城陷落。"
+          }
+        ],
+        "consequence": "景帝政权获得实际统治基础，北京避免重演土木战败。",
+        "transition": "英宗归还后，守城成功并未消除宫廷内的继承与权力冲突。",
+        "evidence": [
+          {
+            "title": "《明史》卷11 · 景帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711"
+          },
+          {
+            "title": "《明史纪事本末》卷33 · 景帝登极守御",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B733"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "瓦剌撤军动机涉及多重因素。"
+        ]
+      },
+      {
+        "id": "ming-defense-06",
+        "parentEventId": "ming-1449-beijing-defense",
+        "sequence": 6,
+        "phase": "后续张力",
+        "date": "1450年",
+        "title": "英宗归还，景帝继续在位",
+        "summary": "英宗于1450年归还北京后被安置于南宫，景帝仍在位，于谦继续任兵部尚书。",
+        "narrative": "1450年，瓦剌送还英宗。明廷将英宗安置于南宫，景帝继续以皇帝身份处理军政，于谦等官员仍在景泰朝任职。",
+        "places": [
+          "北京",
+          "南宫"
+        ],
+        "actorActions": [
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "兵部尚书",
+            "action": "在英宗归还后继续服务景帝政权的军政体系。",
+            "target": "北京中央机构",
+            "result": "战时形成的新秩序没有立即解体。"
+          },
+          {
+            "personId": "yu-qian",
+            "personName": "于谦",
+            "role": "景泰朝重臣",
+            "action": "处理守御后军队与边防的常规化事务。",
+            "target": "京畿边防",
+            "result": "北京防御经验转入后续制度和政治争议。"
+          }
+        ],
+        "consequence": "英宗被安置于南宫，景帝继续在位并主持军政。",
+        "transition": "英宗归还后，景帝在位与英宗名位并存的矛盾继续发展为皇位和储位冲突。",
+        "evidence": [
+          {
+            "title": "《明史》卷11 · 景帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B711"
+          },
+          {
+            "title": "《明史纪事本末》卷33 · 景帝登极守御",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B733"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      }
+    ]
+  },
+  "ming-1555-wokou": {
+    "eventId": "ming-1555-wokou",
+    "title": "嘉靖倭患：沿海危机、练兵与浙闽战场",
+    "span": "嘉靖三十四年—四十二年（1555—1563）",
+    "granularity": "standard",
+    "overview": "嘉靖中期东南沿海劫掠与走私武装达到高峰；戚继光、俞大猷在浙江福建的训练、协同和清剿逐步压低战事。",
+    "subevents": [
+      {
+        "id": "ming-wokou-01",
+        "parentEventId": "ming-1555-wokou",
+        "sequence": 1,
+        "phase": "危机高峰",
+        "date": "1555年",
+        "title": "浙闽沿海劫掠与武装走私网络扩张",
+        "summary": "嘉靖三十四年前后，浙江、福建多地遭遇持续袭扰，海禁约束、走私网络和地方军备空虚使沿海治理迅速失衡。",
+        "narrative": "明廷文书以“倭寇”统称大量沿海武装，其中既有来自日本的人员，也有中国海商、走私者和地方依附者；各部在浙江、福建沿海活动，明军、卫所和地方官府分别组织守城、巡海与追剿。",
+        "places": [
+          "浙江",
+          "福建",
+          "台州"
+        ],
+        "actorActions": [
+          {
+            "personId": "qi-jiguang",
+            "personName": "戚继光",
+            "role": "浙江抗倭将领",
+            "action": "进入浙江战区并考察守军训练与沿海防御问题。",
+            "target": "浙江沿海",
+            "result": "后续练兵和战法调整获得现场基础。"
+          },
+          {
+            "personId": "yu-dayou",
+            "personName": "俞大猷",
+            "role": "抗倭将领",
+            "action": "在东南水陆战场持续统率官军搜剿武装集团。",
+            "target": "福建与浙江海域",
+            "result": "朝廷保有经验丰富的机动作战力量。"
+          }
+        ],
+        "consequence": "常规卫所难以单独处理跨海、跨省的流动武装。",
+        "transition": "朝廷将重点转向整训士兵、改进器械和跨区协同。",
+        "evidence": [
+          {
+            "title": "《明史》卷18 · 世宗二",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718"
+          },
+          {
+            "title": "《明史纪事本末》卷54 · 倭寇",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B754"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "参与者的国籍与身份随时间和地点而异。"
+        ]
+      },
+      {
+        "id": "ming-wokou-02",
+        "parentEventId": "ming-1555-wokou",
+        "sequence": 2,
+        "phase": "危机高峰",
+        "date": "1556年—1557年",
+        "title": "戚继光整顿浙军，俞大猷持续水陆协防",
+        "summary": "面对旧有兵员战力不足的问题，戚继光开始以募练和纪律为重点整顿部队；俞大猷则在水陆战场提供作战经验与支援。",
+        "narrative": "沿海战事要求士兵能够在滩涂、村落、山地和舟船之间行动，单靠名册上的卫所兵难以奏效。戚继光在浙江着手整顿兵源与训练，俞大猷继续参与东南军事行动，两人的作用应放在地方官、军饷和民夫配合之中理解。",
+        "places": [
+          "浙江",
+          "宁波",
+          "福建"
+        ],
+        "actorActions": [
+          {
+            "personId": "qi-jiguang",
+            "personName": "戚继光",
+            "role": "浙江抗倭将领",
+            "action": "以募练、纪律和队伍协作为重点整顿部队。",
+            "target": "浙江驻军",
+            "result": "浙军逐步形成可重复训练的作战单位。"
+          },
+          {
+            "personId": "yu-dayou",
+            "personName": "俞大猷",
+            "role": "抗倭将领",
+            "action": "以既有水陆作战经验协助应对流动武装。",
+            "target": "东南官军",
+            "result": "不同战区间的军事经验得以流通。"
+          }
+        ],
+        "consequence": "抗倭从临时征发转向更有组织的训练和协同。",
+        "transition": "新训练的队伍开始在台州等战场接受实际检验。",
+        "evidence": [
+          {
+            "title": "《明史》卷18 · 世宗二",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718"
+          },
+          {
+            "title": "《明史纪事本末》卷54 · 倭寇",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B754"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "具体训练法的形成时间与相互影响。"
+        ]
+      },
+      {
+        "id": "ming-wokou-03",
+        "parentEventId": "ming-1555-wokou",
+        "sequence": 3,
+        "phase": "练兵成形",
+        "date": "1558年—1560年",
+        "title": "以小队协同和器械训练提高沿海应战能力",
+        "summary": "浙军训练强调队伍协同、兵器配合和行军纪律，使官军在复杂地形中较能维持队形并追击流动武装。",
+        "narrative": "抗倭训练的意义并不在于某一种兵器的神奇效果，而在于把兵员、编组、号令、器械与地形适应结合起来。戚继光和其他将领依赖地方资源将训练转化为行动能力，俞大猷所代表的水陆作战经验也为协同提供参考。",
+        "places": [
+          "浙江",
+          "台州",
+          "金华"
+        ],
+        "actorActions": [
+          {
+            "personId": "qi-jiguang",
+            "personName": "戚继光",
+            "role": "练兵主将",
+            "action": "把兵员编组、器械配合和纪律要求纳入日常操练。",
+            "target": "浙军",
+            "result": "部队在复杂地形中更能保持协同。"
+          },
+          {
+            "personId": "yu-dayou",
+            "personName": "俞大猷",
+            "role": "水陆作战将领",
+            "action": "推动将水陆机动经验用于沿海清剿与会战。",
+            "target": "沿海战区",
+            "result": "官军能够更灵活地应对流动目标。"
+          }
+        ],
+        "consequence": "官军逐渐具备主动寻歼而非被动守点的能力。",
+        "transition": "训练成效在1561年前后的台州战场得到集中检验。",
+        "evidence": [
+          {
+            "title": "《明史》卷18 · 世宗二",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718"
+          },
+          {
+            "title": "《明史纪事本末》卷54 · 倭寇",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B754"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "训练成果不能脱离地方供应和其他将领配合而完全归功于一人。"
+        ]
+      },
+      {
+        "id": "ming-wokou-04",
+        "parentEventId": "ming-1555-wokou",
+        "sequence": 4,
+        "phase": "浙东反攻",
+        "date": "1561年",
+        "title": "台州等地连续作战压低浙江沿海压力",
+        "summary": "1561年，戚继光率军在台州、临海等地连续作战，追击沿海武装并清理其登陆、补给和转移通道。",
+        "narrative": "1561年，戚继光率军在台州、临海等地连续作战，官军依靠驻防、追击和地方情报阻断沿海武装的登陆、补给与转移；俞大猷等部同时在邻近水陆方向实施协防。",
+        "places": [
+          "台州",
+          "临海",
+          "浙江"
+        ],
+        "actorActions": [
+          {
+            "personId": "qi-jiguang",
+            "personName": "戚继光",
+            "role": "浙江抗倭主将",
+            "action": "统率练兵后的部队在台州等地实施连续清剿。",
+            "target": "沿海武装集团",
+            "result": "浙江战区的袭扰强度下降。"
+          },
+          {
+            "personId": "yu-dayou",
+            "personName": "俞大猷",
+            "role": "抗倭将领",
+            "action": "维持邻近水陆方向的机动与协防。",
+            "target": "东南海域",
+            "result": "敌方难以轻易转移到未设防海域。"
+          }
+        ],
+        "consequence": "浙江战场的主动权开始更多掌握在官军一侧。",
+        "transition": "战事重心逐步向福建沿海及跨省流动作战延伸。",
+        "evidence": [
+          {
+            "title": "《明史》卷18 · 世宗二",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718"
+          },
+          {
+            "title": "《明史纪事本末》卷54 · 倭寇",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B754"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "各次战斗的斩获与参战人数在后世叙述中往往被放大。"
+        ]
+      },
+      {
+        "id": "ming-wokou-05",
+        "parentEventId": "ming-1555-wokou",
+        "sequence": 5,
+        "phase": "浙闽清剿",
+        "date": "1562年",
+        "title": "福建战场的水陆协同继续追击残余集团",
+        "summary": "浙江压力下降后，福建成为重要清剿方向；官军需要协调港口、山地和沿海村落的行动，防止武装集团跨省重组。",
+        "narrative": "福建海岸曲折、港湾和山地相连，武装集团能够借舟船和地方关系转移。戚继光部与俞大猷等参与的水陆行动，需要同时封锁转移路线、保障补给并与地方官协作，因而不能理解为单纯追击战。",
+        "places": [
+          "福建",
+          "福宁",
+          "兴化"
+        ],
+        "actorActions": [
+          {
+            "personId": "qi-jiguang",
+            "personName": "戚继光",
+            "role": "抗倭主将",
+            "action": "率训练部队向福建战区推进并参与清剿。",
+            "target": "福建沿海",
+            "result": "浙军经验被用于跨省战场。"
+          },
+          {
+            "personId": "yu-dayou",
+            "personName": "俞大猷",
+            "role": "水师与陆战将领",
+            "action": "组织水陆力量牵制和搜剿可转移的武装集团。",
+            "target": "福建港湾",
+            "result": "武装集团的海上转移空间受到压缩。"
+          }
+        ],
+        "consequence": "沿海防务从单点守御逐渐转为跨省网络治理。",
+        "transition": "持续清剿削弱大型集团，1563年前后危机开始转入缓和。",
+        "evidence": [
+          {
+            "title": "《明史》卷18 · 世宗二",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718"
+          },
+          {
+            "title": "《明史纪事本末》卷54 · 倭寇",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B754"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "不同将领在福建各地战役的指挥隶属须按具体战事核验。"
+        ]
+      },
+      {
+        "id": "ming-wokou-06",
+        "parentEventId": "ming-1555-wokou",
+        "sequence": 6,
+        "phase": "危机缓和",
+        "date": "1563年",
+        "title": "大型倭患战事缓和但海防与贸易矛盾仍存",
+        "summary": "到1563年前后，浙闽大规模袭扰趋于缓和，但海禁、走私、地方军费和海防治理的长期矛盾并未随战事结束而消失。",
+        "narrative": "1563年前后，戚继光、俞大猷等部在福建继续清剿大型武装集团，浙闽沿海的集中战事逐渐减少。官军随后分驻沿海要地，继续修筑营堡、训练步兵和水师，并巡查港口与海道。",
+        "places": [
+          "浙江",
+          "福建",
+          "东南沿海"
+        ],
+        "actorActions": [
+          {
+            "personId": "qi-jiguang",
+            "personName": "戚继光",
+            "role": "抗倭主将",
+            "action": "继续训练戚家军、修筑营堡并部署沿海守备。",
+            "target": "东南海防",
+            "result": "浙闽沿海形成可持续轮驻的部分防务力量。"
+          },
+          {
+            "personId": "yu-dayou",
+            "personName": "俞大猷",
+            "role": "抗倭将领",
+            "action": "继续参与东南水陆防务和军队整训。",
+            "target": "官军水师",
+            "result": "沿海军事经验得以延续。"
+          }
+        ],
+        "consequence": "嘉靖倭患高峰下降，东南军政进入常态化防务阶段。",
+        "transition": "大型武装集团被击破后，明军继续在浙闽沿海驻防并整训水陆部队。",
+        "evidence": [
+          {
+            "title": "《明史》卷18 · 世宗二",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B718"
+          },
+          {
+            "title": "《明史纪事本末》卷54 · 倭寇",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B754"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "“完全平倭”的说法掩盖了后续仍存的海上治安和贸易治理问题。"
+        ]
+      }
+    ]
+  },
+  "ming-1572-zhangjuzheng": {
+    "eventId": "ming-1572-zhangjuzheng",
+    "title": "张居正改革：辅政、考成与财政整饬",
+    "span": "隆庆六年—万历十年（1572—1582）",
+    "granularity": "standard",
+    "overview": "张居正在万历初年以首辅身份整顿行政考核、赋役和财政；改革提高了中央动员能力，也积累了对高压考成和权力集中的反弹。",
+    "subevents": [
+      {
+        "id": "ming-zhang-01",
+        "parentEventId": "ming-1572-zhangjuzheng",
+        "sequence": 1,
+        "phase": "辅政起点",
+        "date": "1572年",
+        "title": "万历即位，张居正进入辅政核心",
+        "summary": "隆庆帝去世后，幼年万历帝即位，张居正以首辅身份与辅政体系相连，改革得以在皇权支持下启动。",
+        "narrative": "1572年皇位交接使中央需要稳定幼主时期的决策链。张居正作为首辅取得持续影响力，但其政治空间也依赖皇帝、太后、内廷与官僚体系之间的合作；将改革单写成个人意志会忽略这种制度条件。",
+        "places": [
+          "北京",
+          "内阁"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "内阁首辅",
+            "action": "参与辅政并整合内阁对政务的处理。",
+            "target": "中央官署",
+            "result": "万历初年的决策链保持连续。"
+          },
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "改革主持者",
+            "action": "提出以吏治、财政和边防为重点的整饬方向。",
+            "target": "六部与地方官",
+            "result": "后续考成与赋役整顿具备政策框架。"
+          }
+        ],
+        "consequence": "幼主时期的政治稳定为连续政策提供窗口。",
+        "transition": "张居正随后把政策重点落到官员考核和命令执行。",
+        "evidence": [
+          {
+            "title": "《明史》卷20 · 神宗一",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720"
+          },
+          {
+            "title": "《明史纪事本末》卷60 · 江陵柄政",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B760"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "辅政集团内部的权力分配不能被压缩为张居正单独控制朝廷。"
+        ]
+      },
+      {
+        "id": "ming-zhang-02",
+        "parentEventId": "ming-1572-zhangjuzheng",
+        "sequence": 2,
+        "phase": "行政整饬",
+        "date": "1573年",
+        "title": "考成法强化对中央命令和地方考核的追踪",
+        "summary": "考成法以期限、稽核和层级责任追踪政令执行，试图减少文书空转并使中央能更清楚掌握地方事务。",
+        "narrative": "考成法不是单一法条，而是一套要求官员按期呈报、上级复核和追究延误的行政实践。它提高了中央对地方执行的可见性，也可能使地方官为了完成指标而选择形式化报功。",
+        "places": [
+          "北京",
+          "各省"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "内阁首辅",
+            "action": "推动以期限和复核追踪政令执行的考成实践。",
+            "target": "六部与地方官",
+            "result": "中央命令的落实被纳入可检查的流程。"
+          },
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "考成制度主持者",
+            "action": "要求官员就积案、赋役和工程等事项按期呈报。",
+            "target": "地方行政",
+            "result": "延误与积压更容易进入上级问责范围。"
+          }
+        ],
+        "consequence": "中央行政的执行力提高，同时基层文书负担与压力上升。",
+        "transition": "行政可见性增强后，整顿重点延伸到赋役、丈量和财政收入。",
+        "evidence": [
+          {
+            "title": "《明史》卷20 · 神宗一",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720"
+          },
+          {
+            "title": "《明史纪事本末》卷60 · 江陵柄政",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B760"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "考成法的实际覆盖与地方规避方式须以各地档案和奏疏检验。"
+        ]
+      },
+      {
+        "id": "ming-zhang-03",
+        "parentEventId": "ming-1572-zhangjuzheng",
+        "sequence": 3,
+        "phase": "行政整饬",
+        "date": "1574年—1576年",
+        "title": "清丈、追征与财政稽核同步推进",
+        "summary": "在考成压力下，朝廷加强田亩、赋役和积欠的清查追征，目标是恢复中央财政的可预测性并支撑边防与日常开支。",
+        "narrative": "晚明财政并非只有国库数字，还牵涉田亩登记、地方征解、运输损耗和既有欠赋。张居正推动稽核与追征，确实提高了中央掌握资源的能力，但不同地区承受的征收压力并不相同，不能简单等同为均衡改革。",
+        "places": [
+          "北京",
+          "湖广",
+          "江南"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "内阁首辅",
+            "action": "以考成方式督促地方清查赋役与积欠。",
+            "target": "各省布政司",
+            "result": "财政征解信息更集中于中央。"
+          },
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "财政整饬主持者",
+            "action": "要求对田亩、赋税和拖欠事项实施稽核追征。",
+            "target": "地方赋役系统",
+            "result": "国家可支配收入得到阶段性改善。"
+          }
+        ],
+        "consequence": "改革开始把行政考核转化为可见的财政增收。",
+        "transition": "财政整饬进一步推动赋役折银和征收办法的调整。",
+        "evidence": [
+          {
+            "title": "《明史》卷20 · 神宗一",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720"
+          },
+          {
+            "title": "《明史纪事本末》卷60 · 江陵柄政",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B760"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": []
+      },
+      {
+        "id": "ming-zhang-04",
+        "parentEventId": "ming-1572-zhangjuzheng",
+        "sequence": 4,
+        "phase": "财政整饬",
+        "date": "1577年—1579年",
+        "title": "一条鞭法在更多地区推行，赋役折银趋势加强",
+        "summary": "赋役合并折银的实践在不同地区继续推广，试图降低项目分散的征收成本，但其实施程度和负担分配存在显著区域差异。",
+        "narrative": "一条鞭法并非由张居正突然发明，而是长期赋役改革的汇合和推广。把田赋、徭役等折合征收有助于中央财政核算，也更依赖市场、银流与基层胥役；它既可能减少名目繁杂，也可能以新的方式转嫁负担。",
+        "places": [
+          "江南",
+          "湖广",
+          "北京"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "内阁首辅",
+            "action": "支持地方将分散赋役项目向折银征收整合。",
+            "target": "地方征收制度",
+            "result": "中央较易比较和核算地区财赋。"
+          },
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "财政改革主持者",
+            "action": "以考成压力督促已定改革措施的落实。",
+            "target": "地方官员",
+            "result": "赋役调整不再停留在局部倡议。"
+          }
+        ],
+        "consequence": "赋役和财政之间的衔接更加紧密，中央收入的可预测性提高。",
+        "transition": "财政积累与边防支出控制成为改革后期的重要。",
+        "evidence": [
+          {
+            "title": "《明史》卷20 · 神宗一",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720"
+          },
+          {
+            "title": "《明史纪事本末》卷60 · 江陵柄政",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B760"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "一条鞭法在各地的起源、完成时间和实际负担不能以全国统一年份表述。"
+        ]
+      },
+      {
+        "id": "ming-zhang-05",
+        "parentEventId": "ming-1572-zhangjuzheng",
+        "sequence": 5,
+        "phase": "财政整饬",
+        "date": "1580年—1581年",
+        "title": "库存和边防经费阶段性改善，改革压力亦加深",
+        "summary": "行政稽核和赋役整顿使国库状况出现阶段性改善，朝廷能够更稳定地安排边防与常规开支，但对地方和官僚的压力持续累积。",
+        "narrative": "改革后期，官方叙事常强调库存增加和政令通行，这些变化应与征收纪律、经济条件和支出控制共同理解。边防并未因此不再需要军费，地方也并非均等受益；持续的高强度考核使部分官僚和士绅对改革产生反弹。",
+        "places": [
+          "北京",
+          "九边",
+          "各省"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "内阁首辅",
+            "action": "把财政整饬成果用于维持边防和中央常规支出。",
+            "target": "九边与中央国库",
+            "result": "中央短期内的资源调度能力提高。"
+          },
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "考成制度主持者",
+            "action": "继续以稽核方式压缩积案与拖欠。",
+            "target": "地方行政",
+            "result": "改革的执行压力延续到地方官僚层级。"
+          }
+        ],
+        "consequence": "改革同时带来财政改善与政治社会反弹两种后果。",
+        "transition": "张居正去世后，改革的政治依托消失。",
+        "evidence": [
+          {
+            "title": "《明史》卷20 · 神宗一",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720"
+          },
+          {
+            "title": "《明史纪事本末》卷60 · 江陵柄政",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B760"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": []
+      },
+      {
+        "id": "ming-zhang-06",
+        "parentEventId": "ming-1572-zhangjuzheng",
+        "sequence": 6,
+        "phase": "政治反转",
+        "date": "1582年后",
+        "title": "张居正去世，改革遗产进入清算与重估",
+        "summary": "1582年张居正去世后，其权力集中和考成做法受到反弹，部分政策与家产问题被清算，但制度遗产没有在一日内消失。",
+        "narrative": "张居正去世使改革失去最重要的政治协调者。朝廷随后出现对其用人、家产和权力方式的批评与清算；但赋役折银、行政稽核和财政问题仍继续影响后来的治理。",
+        "places": [
+          "北京",
+          "内阁"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "已故首辅",
+            "action": "其改革安排失去能够协调朝廷与地方的核心推动者。",
+            "target": "中央改革网络",
+            "result": "考成与财政整饬的政治支持明显减弱。"
+          },
+          {
+            "personId": "zhang-juzheng",
+            "personName": "张居正",
+            "role": "改革遗产的中心人物",
+            "action": "其用人和权力方式成为朝廷重新。",
+            "target": "万历朝官僚",
+            "result": "改革效果与个人政治争议被相互缠绕。"
+          }
+        ],
+        "consequence": "万历初年的高强度改革阶段结束，后续财政困难并未消散。",
+        "transition": "过程在改革政治依托消失处收束，万历后期问题应另按财政和党争过程展开。",
+        "evidence": [
+          {
+            "title": "《明史》卷20 · 神宗一",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B720"
+          },
+          {
+            "title": "《明史纪事本末》卷60 · 江陵柄政",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B760"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      }
+    ]
+  },
+  "ming-1618-liaodong": {
+    "eventId": "ming-1618-liaodong",
+    "title": "辽东危机：后金开战、萨尔浒失利与辽西收缩",
+    "span": "万历四十六年—天启六年（1618—1626）",
+    "granularity": "standard",
+    "overview": "后金对明开战后，明军四路会师在萨尔浒失败；辽东城镇相继失守，明廷转而依托辽西走廊守御，宁远战事只带来暂时稳定。",
+    "subevents": [
+      {
+        "id": "ming-liaodong-01",
+        "parentEventId": "ming-1618-liaodong",
+        "sequence": 1,
+        "phase": "开战与动员",
+        "date": "1618年",
+        "title": "努尔哈赤以“七大恨”宣布对明作战",
+        "summary": "努尔哈赤以七大恨作为政治动员文本，后金与明朝的既有边境矛盾由此公开转为持续战争。",
+        "narrative": "女真各部整合、边境贸易、明朝辽东管理和部族关系的矛盾已经长期积累。七大恨是努尔哈赤政权的动员与宣示文本；它不能被直接等同为双方关系的唯一原因。",
+        "places": [
+          "赫图阿拉",
+          "辽东"
+        ],
+        "actorActions": [
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金汗",
+            "action": "发布七大恨并以此组织对明作战的政治动员。",
+            "target": "明朝辽东",
+            "result": "后金把边境冲突提升为公开战争。"
+          },
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金军事统帅",
+            "action": "调动已整合的旗军向明朝边境施压。",
+            "target": "辽东城镇",
+            "result": "明廷必须重新配置辽东防务。"
+          }
+        ],
+        "consequence": "辽东成为明朝军事、财政与政治资源的核心压力点。",
+        "transition": "明廷决定以多路进军方式寻求快速扭转战局。",
+        "evidence": [
+          {
+            "title": "《明史》卷22 · 神宗三",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722"
+          },
+          {
+            "title": "《明史纪事本末》卷72 · 萨尔浒之战",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B772"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "七大恨是后金立场文本，不能被不加分析地当作冲突原因的中性说明。"
+        ]
+      },
+      {
+        "id": "ming-liaodong-02",
+        "parentEventId": "ming-1618-liaodong",
+        "sequence": 2,
+        "phase": "萨尔浒战役",
+        "date": "1619年春",
+        "title": "明军四路会师计划在萨尔浒方向展开",
+        "summary": "明廷以多路兵马向后金核心地区推进，企图利用数量与合围优势迅速制胜，但各路之间的通信、地形和会合节奏存在重大风险。",
+        "narrative": "四路进军的设想需要各部在复杂山地、河谷和气候条件下同步推进。只要一路提前接敌或信息传递延迟，原本的会师优势就可能转为各个被击破的弱点；后金则可以凭借较短内线和集中兵力选择攻击方向。",
+        "places": [
+          "萨尔浒",
+          "抚顺",
+          "赫图阿拉"
+        ],
+        "actorActions": [
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金军事统帅",
+            "action": "判断明军多路分进的时间差并集中兵力应对。",
+            "target": "明军各路",
+            "result": "后金获得逐路打击的行动条件。"
+          },
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金汗",
+            "action": "以中心据点为依托维持内部动员与信息传递。",
+            "target": "后金旗军",
+            "result": "后金能够在局部战场集中优势。"
+          }
+        ],
+        "consequence": "会师未成的风险逐渐高于兵力数字带来的优势。",
+        "transition": "后金依次与明军各路接战，计划迅速失去整体性。",
+        "evidence": [
+          {
+            "title": "《明史》卷22 · 神宗三",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722"
+          },
+          {
+            "title": "《明史纪事本末》卷72 · 萨尔浒之战",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B772"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      },
+      {
+        "id": "ming-liaodong-03",
+        "parentEventId": "ming-1618-liaodong",
+        "sequence": 3,
+        "phase": "萨尔浒战役",
+        "date": "1619年三月",
+        "title": "后金集中兵力击破分进明军，萨尔浒失利",
+        "summary": "后金利用内线机动集中力量攻击先到或孤立的明军部队，明朝四路会师计划失败，辽东战略主动权发生逆转。",
+        "narrative": "萨尔浒战役的关键。努尔哈赤集中旗军攻击孤立目标，使明军各路难以相互支援；这一结果迫使明廷重新评估辽东的进攻战略和军费投入。",
+        "places": [
+          "萨尔浒",
+          "浑河",
+          "抚顺"
+        ],
+        "actorActions": [
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金军事统帅",
+            "action": "集中旗军对孤立推进的明军实施连续攻击。",
+            "target": "明军各路",
+            "result": "明军多路计划被逐步击破。"
+          },
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金汗",
+            "action": "利用战果巩固后金对辽东战场的主动权。",
+            "target": "辽东防线",
+            "result": "后金能够继续向明朝城镇施压。"
+          }
+        ],
+        "consequence": "明廷失去速决条件，辽东战争转入长期消耗。",
+        "transition": "萨尔浒后的城镇防御和军政调度承受更大压力。",
+        "evidence": [
+          {
+            "title": "《明史》卷22 · 神宗三",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722"
+          },
+          {
+            "title": "《明史纪事本末》卷72 · 萨尔浒之战",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B772"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "伤亡和战果统计差异明显，本节点只确认会师失败与战略主动权转移。"
+        ]
+      },
+      {
+        "id": "ming-liaodong-04",
+        "parentEventId": "ming-1618-liaodong",
+        "sequence": 4,
+        "phase": "辽东收缩",
+        "date": "1621年",
+        "title": "沈阳、辽阳失守，明廷被迫收缩辽东经营",
+        "summary": "后金继续进攻并夺取沈阳、辽阳等重要城镇，明廷在辽东的行政、粮运和兵力部署受到连锁破坏。",
+        "narrative": "萨尔浒失利并未是战争终点。后金推进到沈阳、辽阳一带后，城镇的丧失会同时影响仓储、交通、军民安置和地方行政；明廷不得不面对无法维持原有辽东纵深的现实，逐步将防线收缩到辽西走廊。",
+        "places": [
+          "沈阳",
+          "辽阳",
+          "辽东"
+        ],
+        "actorActions": [
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金军事统帅",
+            "action": "继续向辽东重要城镇施加军事压力并组织进攻。",
+            "target": "沈阳与辽阳",
+            "result": "明朝辽东纵深防线遭到破坏。"
+          },
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金汗",
+            "action": "把战场控制转化为后金的驻守与资源动员。",
+            "target": "辽东城镇",
+            "result": "后金获得更接近辽西的行动基础。"
+          }
+        ],
+        "consequence": "明廷的辽东经营由进攻转为守住辽西交通走廊。",
+        "transition": "防御重心西移后，山海关至宁远的布防成为新的战略核心。",
+        "evidence": [
+          {
+            "title": "《明史》卷22 · 神宗三",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722"
+          },
+          {
+            "title": "《明史纪事本末》卷72 · 萨尔浒之战",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B772"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "城镇失守中的居民流动和损失需要避免采用未经验证的概括数字。"
+        ]
+      },
+      {
+        "id": "ming-liaodong-05",
+        "parentEventId": "ming-1618-liaodong",
+        "sequence": 5,
+        "phase": "辽东收缩",
+        "date": "1622年—1625年",
+        "title": "后金继续推进，明军依辽西走廊重组防线",
+        "summary": "辽东局势持续恶化后，明廷把有限兵力、粮饷和火器资源更多投向辽西走廊，战争消耗开始反向加重中央财政与党争。",
+        "narrative": "辽西走廊连接山海关与宁远，是北京东北方向的重要屏障。防线重组需要运输、军饷、将领任用和城堡建设同时运转，而明廷内部对用兵与财政的争论随之加剧；后金则利用辽东占领区扩大其资源基础。",
+        "places": [
+          "辽西",
+          "山海关",
+          "宁远"
+        ],
+        "actorActions": [
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金汗",
+            "action": "利用辽东占领区补充兵员、粮食和对明作战资源。",
+            "target": "辽东占领区",
+            "result": "后金具备继续向辽西施压的基础。"
+          },
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金军事统帅",
+            "action": "调整行动方向以威胁辽西城镇与交通节点。",
+            "target": "辽西走廊",
+            "result": "明廷不得不集中资源固守关宁线。"
+          }
+        ],
+        "consequence": "辽东战争成为晚明财政和中央政治的持续负担。",
+        "transition": "1626年宁远守御暂时阻止后金继续西进，但无法终止战争。",
+        "evidence": [
+          {
+            "title": "《明史》卷22 · 神宗三",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722"
+          },
+          {
+            "title": "《明史纪事本末》卷72 · 萨尔浒之战",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B772"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "关宁防线形成是渐进过程。"
+        ]
+      },
+      {
+        "id": "ming-liaodong-06",
+        "parentEventId": "ming-1618-liaodong",
+        "sequence": 6,
+        "phase": "宁远暂稳",
+        "date": "1626年",
+        "title": "宁远守御遏止后金攻势，辽西获得短暂稳定",
+        "summary": "后金攻宁远未能突破城防，明军在辽西获得阶段性喘息；这一结果并未改变后金与明朝力量消长的长期趋势。",
+        "narrative": "宁远守御表明城防、火器和兵员组织仍能在关键节点阻止后金推进。对努尔哈赤而言，未能立即取胜迫使其调整行动；对明廷而言，这只是防线暂稳而非辽东问题解决，后续的军费、补给和内部政治压力仍然存在。",
+        "places": [
+          "宁远",
+          "辽西"
+        ],
+        "actorActions": [
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金军事统帅",
+            "action": "对宁远实施进攻并在城防阻滞下调整部署。",
+            "target": "宁远城防",
+            "result": "后金未能当即突破辽西关键节点。"
+          },
+          {
+            "personId": "nurhaci",
+            "personName": "努尔哈赤",
+            "role": "后金汗",
+            "action": "评估攻城受阻后的战争资源与后续方向。",
+            "target": "后金旗军",
+            "result": "辽西战局进入短暂对峙。"
+          }
+        ],
+        "consequence": "明廷暂保辽西走廊，但辽东危机并未结束。",
+        "transition": "宁远守御使辽西短暂稳定，关宁军政整备与后金继续进攻随之展开。",
+        "evidence": [
+          {
+            "title": "《明史》卷22 · 神宗三",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B722"
+          },
+          {
+            "title": "《明史纪事本末》卷72 · 萨尔浒之战",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B772"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "努尔哈赤死因与宁远战事关联存在争议。"
+        ]
+      }
+    ]
+  },
+  "ming-1628-peasant-war": {
+    "eventId": "ming-1628-peasant-war",
+    "title": "农民战争扩展：灾荒、军饷危机与大顺壮大",
+    "span": "崇祯元年—十六年（1628—1643）",
+    "granularity": "standard",
+    "overview": "陕西等地的灾荒、赋役、欠饷与裁驿问题叠加，流动武装跨省扩展；李自成从众多首领之一成长为最强集团，明廷内战能力不断被消耗。",
+    "subevents": [
+      {
+        "id": "ming-peasant-01",
+        "parentEventId": "ming-1628-peasant-war",
+        "sequence": 1,
+        "phase": "危机起点",
+        "date": "1628年",
+        "title": "陕西等地灾荒与赋役压力促成多处起事",
+        "summary": "崇祯初年陕西、山西等地旱灾、粮价、赋役和欠饷问题交织，多支武装陆续出现，尚未形成单一统一的起事集团。",
+        "narrative": "起事的背景并非一项政策或一次灾害。辽东军费向内地传导，地方财政紧张，粮食供应又受灾害影响，士兵欠饷、流民失业和基层治理失灵相互叠加；“流贼”是官书用语，不能遮蔽参与者的复杂处境。",
+        "places": [
+          "陕西",
+          "延安",
+          "山西"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "早期流动作战集团首领",
+            "action": "在陕北社会危机中加入并组织流动作战力量。",
+            "target": "陕北地区",
+            "result": "他成为多个起事首领中的一员。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "要求地方与中央官员处置灾情、治安和军饷问题。",
+            "target": "陕西等地",
+            "result": "朝廷开始以军事与行政手段应对扩散风险。"
+          }
+        ],
+        "consequence": "地方生计危机被迅速武装化，常规治安体系承压。",
+        "transition": "不同集团开始跨省流动，明廷难以以单一省份的兵力封堵。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷75 · 流贼",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "各地区起事的社会构成和直接诱因不同，不能简化为单一“农民”身份。"
+        ]
+      },
+      {
+        "id": "ming-peasant-02",
+        "parentEventId": "ming-1628-peasant-war",
+        "sequence": 2,
+        "phase": "跨省流动",
+        "date": "1629年—1631年",
+        "title": "武装集团跨越陕晋豫边界，李自成仍在竞争中",
+        "summary": "早期武装为求粮食、马匹和避兵而跨省转移，明军追剿受地形、欠饷和指挥分割影响，李自成尚未取得绝对主导地位。",
+        "narrative": "流动作战集团并不稳定占据一城一地，而是在陕西、山西、河南等地寻找补给和生存空间。对明军而言，追剿需要跨省协调和持续军饷，但地方之间的责任边界与资源不足常使合围难以完成，李自成在此过程中累积经验和人力。",
+        "places": [
+          "陕西",
+          "山西",
+          "河南"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "流动作战集团首领",
+            "action": "率部在西北与中原边缘地区转移并吸纳人员。",
+            "target": "跨省行军路线",
+            "result": "集团在竞争中维持生存与机动能力。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "下令各地官军追剿并要求地方协同防堵。",
+            "target": "地方官军",
+            "result": "中央对跨省战争的财政与指挥负担增加。"
+          }
+        ],
+        "consequence": "危机不再局限于灾区，而成为广泛的治安和军政问题。",
+        "transition": "多支集团会合和分化后，战场范围继续向中原扩展。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷75 · 流贼",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "各首领的联合、隶属和行动路线有多种版本。"
+        ]
+      },
+      {
+        "id": "ming-peasant-03",
+        "parentEventId": "ming-1628-peasant-war",
+        "sequence": 3,
+        "phase": "跨省流动",
+        "date": "1633年—1635年",
+        "title": "起事集团反复会合分散，明军合围难以持久",
+        "summary": "1630年代中期，多支流动武装在中原西部反复会合、分散和转移，地方军政资源被拖入持续消耗，中央难以形成稳定合围。",
+        "narrative": "明廷并非没有组织围剿，但合围要求多省军队在相近时间抵达并持续供给。战区地形复杂、地方守备各有优先目标，武装集团则可通过分散行动绕开强敌；李自成在这种反复中逐渐形成更稳定的指挥和动员能力。",
+        "places": [
+          "河南",
+          "湖广",
+          "陕西"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "流动作战集团首领",
+            "action": "在多支武装的会合与分散中维持自身部队的机动。",
+            "target": "中原西部",
+            "result": "其集团逐步获得独立的组织能力。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "持续任命将领并要求各省联合围剿。",
+            "target": "各省官军",
+            "result": "军事调度高度依赖难以持续的地方协同。"
+          }
+        ],
+        "consequence": "战争由阶段性叛乱转为消耗中央财政和军队的长期冲突。",
+        "transition": "若干集团受挫后，李自成部开始在新的区域恢复实力。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷75 · 流贼",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": []
+      },
+      {
+        "id": "ming-peasant-04",
+        "parentEventId": "ming-1628-peasant-war",
+        "sequence": 4,
+        "phase": "战略重组",
+        "date": "1636年—1639年",
+        "title": "李自成部在受挫后转移并重建组织基础",
+        "summary": "在明军追剿和内部竞争下，李自成部一度受挫并转移，但其通过新的补给、招募和地区活动逐步恢复力量。",
+        "narrative": "长期战争中，任何集团都可能因缺粮、疫病、将领离散或强军追击而暂时瓦解。李自成部没有在早期受挫后永久消失；明廷则必须在辽东、内地灾荒和多条战线之间反复分配有限资源。",
+        "places": [
+          "陕西",
+          "湖广",
+          "四川"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "流动作战集团首领",
+            "action": "在受挫后调整活动区域并重新组织部众。",
+            "target": "西北与湖广边缘",
+            "result": "集团避免被一次性消灭。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "持续向内地战场投入将领、军饷和诏令。",
+            "target": "内地防务",
+            "result": "中央对内战的资源投入不断扩大。"
+          }
+        ],
+        "consequence": "军事受挫未能根除流动作战，反而延长了明廷的消耗。",
+        "transition": "1640年前后的灾害和财政危机。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷75 · 流贼",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "李自成早期经历的具体细节多经后人加工。"
+        ]
+      },
+      {
+        "id": "ming-peasant-05",
+        "parentEventId": "ming-1628-peasant-war",
+        "sequence": 5,
+        "phase": "战略重组",
+        "date": "1640年—1642年",
+        "title": "灾荒与军费危机加剧，李自成集团迅速壮大",
+        "summary": "1640年前后中原和西北的灾荒、征收与军饷危机加深，李自成集团扩大控制和动员范围，明廷越来越难同时守住城池与交通线。",
+        "narrative": "晚明财政已经同时承受辽东防务、地方军队和灾后赈济压力。粮食不足、运输受阻和军饷拖欠会削弱守军意愿，也为流动作战集团提供招募机会；李自成的壮大因此既是军事结果，也与明廷难以维持基层供给有关。",
+        "places": [
+          "河南",
+          "陕西",
+          "湖广"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "农民军首领",
+            "action": "利用战区供给与人力危机扩充部众并夺取要点。",
+            "target": "中原与西北",
+            "result": "其集团从流动队伍转向更大规模的政治军事力量。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "试图在辽东和内地战争之间调配有限财力与兵力。",
+            "target": "明朝中央",
+            "result": "多线资源竞争进一步削弱地方防御。"
+          }
+        ],
+        "consequence": "李自成集团取得更大行动纵深，明朝内地防线持续被拉薄。",
+        "transition": "到1643年，李自成已可将军事扩张与政权建构结合。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷75 · 流贼",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "气候、税负、军饷和政治因素的相对比重因地区不同，不能给出单一原因排序。"
+        ]
+      },
+      {
+        "id": "ming-peasant-06",
+        "parentEventId": "ming-1628-peasant-war",
+        "sequence": 6,
+        "phase": "政权建构",
+        "date": "1643年",
+        "title": "李自成夺取西安并建立大顺政权框架",
+        "summary": "李自成取得西安后以大顺名义建立政权框架，军事集团开始同时处理官职、征粮和统治合法性的组织问题。",
+        "narrative": "李自成建立大顺名义后，需要把流动军队转化为能够征粮、任官和发布命令的政权；崇祯朝则面临内地核心区域继续丧失的直接威胁。",
+        "places": [
+          "西安",
+          "陕西"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺政权建立者",
+            "action": "控制西安并以大顺名义组织官职和军事动员。",
+            "target": "西安",
+            "result": "集团具备向北京推进的政治与补给基础。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "面对西北核心城市失守继续筹划守京与调兵。",
+            "target": "明朝中央",
+            "result": "北京防务与地方援军问题更加紧迫。"
+          }
+        ],
+        "consequence": "农民战争进入以政权竞争而非单纯流动作战为主的阶段。",
+        "transition": "大顺军在次年东进，直接进入北京陷落的过程。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷75 · 流贼",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B775"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": []
+      }
+    ]
+  },
+  "ming-1644-beijing": {
+    "eventId": "ming-1644-beijing",
+    "title": "李自成入京：大顺东进与北京中央政权崩解",
+    "span": "崇祯十七年正月—三月（1644）",
+    "granularity": "standard",
+    "overview": "大顺以西安为基地东进，经关隘与京畿防线向北京推进；城内守军、补给和政治信任难以维持，李自成入城、崇祯自尽后，北京中央政权终结。",
+    "subevents": [
+      {
+        "id": "ming-beijing-01",
+        "parentEventId": "ming-1644-beijing",
+        "sequence": 1,
+        "phase": "东进准备",
+        "date": "1644年正月",
+        "title": "大顺政权在西安整合东进所需的兵粮与名义",
+        "summary": "大顺以西安为中心继续整合军队、征粮和官职安排，李自成的目标由区域控制转向夺取北京这一明朝中央枢纽。",
+        "narrative": "1643年建立大顺名义后，李自成不再只是跨省流动的武装首领。东进需要把士兵、粮食、运输和对地方官绅的处置结合起来；北京方面则已受到内战、辽东危机和财政枯竭的共同挤压，难以重新建立外线防御。",
+        "places": [
+          "西安",
+          "陕西",
+          "北京"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺政权建立者",
+            "action": "整合西安周边军粮和部队，准备向东推进。",
+            "target": "大顺军",
+            "result": "大顺具备进攻北京的行动基础。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "继续试图筹集守京军饷并调动可用兵力。",
+            "target": "北京守军",
+            "result": "中央防务仍受资源匮乏限制。"
+          }
+        ],
+        "consequence": "北京从遥远都城变成大顺可直接威胁的战略目标。",
+        "transition": "大顺军离开西安向山西、京畿方向推进，外线防御承受连续压力。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷80 · 李自成陷京师",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B780"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "大顺军总兵力与具体征粮规模在不同材料中差异很大。"
+        ]
+      },
+      {
+        "id": "ming-beijing-02",
+        "parentEventId": "ming-1644-beijing",
+        "sequence": 2,
+        "phase": "东进推进",
+        "date": "1644年二月",
+        "title": "大顺军经山西方向推进，明朝外线防御连续失守",
+        "summary": "大顺军向京师方向推进时，山西和近畿的城镇、关隘相继受到压力，明廷难以依赖单一外线阻止其接近北京。",
+        "narrative": "东进不是一条没有阻力的道路，但明军在各处的守备、补给和援军之间缺少稳定协调。地方城池的失守会影响后续道路、粮运和守军信心；李自成则利用连续推进把分散防线压缩到北京周边。",
+        "places": [
+          "山西",
+          "太原",
+          "北京"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺军统帅",
+            "action": "率军沿东进路线连续压迫城镇和交通节点。",
+            "target": "山西与京畿道路",
+            "result": "北京外围的缓冲空间被压缩。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "命地方守军与援军设法阻滞大顺军推进。",
+            "target": "外线守军",
+            "result": "防务命令难以弥补兵员与补给不足。"
+          }
+        ],
+        "consequence": "明朝外线难以形成稳定纵深，北京开始直接面临军事威胁。",
+        "transition": "大顺军接近关隘和京畿后，守城与城门控制成为关键。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷80 · 李自成陷京师",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B780"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "具体城镇的投降、攻取与时间先后。"
+        ]
+      },
+      {
+        "id": "ming-beijing-03",
+        "parentEventId": "ming-1644-beijing",
+        "sequence": 3,
+        "phase": "京畿突破",
+        "date": "1644年三月中旬",
+        "title": "关隘与京畿防线无法阻挡大顺军接近北京",
+        "summary": "大顺军接近北京时，关隘、近畿道路与守军的防线未能形成有效阻击，城内外关于援军和守城的预期迅速下降。",
+        "narrative": "北京防御依赖城外关隘、道路控制和城内守军相互支撑。当外线节点先后失去作用，城内必须在缺粮、欠饷和军心动摇条件下独自承受压力。李自成的推进扩大了心理与信息冲击，朱由检的命令却越来越难传化为有效兵力。",
+        "places": [
+          "居庸关",
+          "昌平",
+          "北京"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺军统帅",
+            "action": "推进至京畿关隘和北京外围，压缩守军行动空间。",
+            "target": "北京外线",
+            "result": "大顺军获得直接围逼北京的条件。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "催促守军、官员和可能援军加强京师防御。",
+            "target": "北京守军",
+            "result": "城内对援军及时到达的信心继续下降。"
+          }
+        ],
+        "consequence": "北京由战略后方变成孤立的前线城市。",
+        "transition": "城内防御意志和城门控制开始决定京师能否继续抵抗。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷80 · 李自成陷京师",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B780"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "部分关隘的开闭责任与个人行为在后世叙事中高度戏剧化，宜保留争议。"
+        ]
+      },
+      {
+        "id": "ming-beijing-04",
+        "parentEventId": "ming-1644-beijing",
+        "sequence": 4,
+        "phase": "京畿突破",
+        "date": "1644年三月十八日",
+        "title": "北京城内守备与指挥链难以维持",
+        "summary": "大顺军临近之际，北京守军缺乏足额军饷与稳定指挥，城内官员、军队和居民面对守城、逃散与谈判的多重不确定性。",
+        "narrative": "首都陷落前的失序不是单一城门事件可以解释。多年财政紧张、军队欠饷、外援断绝和政治信任崩解，使守城命令难以转化为一致行动；朱由检仍试图维持皇城与城门防务，但可调动资源已经非常有限。",
+        "places": [
+          "北京",
+          "皇城",
+          "九门"
+        ],
+        "actorActions": [
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "在大顺军逼近时继续督促守军和官员维持京师防御。",
+            "target": "北京九门",
+            "result": "守城命令未能恢复完整的指挥链。"
+          },
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺军统帅",
+            "action": "令部队在城外保持压力并准备进入北京。",
+            "target": "北京城外",
+            "result": "北京守军的防御选择空间进一步缩小。"
+          }
+        ],
+        "consequence": "城市的军事防线与行政秩序同时接近崩溃。",
+        "transition": "三月十九日城门失守或开启后，大顺军进入北京。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷80 · 李自成陷京师",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B780"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "哪些城门以何种方式开启、守将个人责任为何，史料异文较多，不能选择传奇版本定论。"
+        ]
+      },
+      {
+        "id": "ming-beijing-05",
+        "parentEventId": "ming-1644-beijing",
+        "sequence": 5,
+        "phase": "中央崩解",
+        "date": "1644年三月十九日",
+        "title": "大顺军进入北京，崇祯帝自尽",
+        "summary": "大顺军进入北京后，崇祯帝在煤山自尽，明朝以北京为中心的皇帝、中央军政与财政中枢至此同时崩解。",
+        "narrative": "三月十九日，大顺军进入北京并控制城门、宫城和主要官署；朱由检在皇城北侧煤山自尽，明朝北京朝廷失去在位皇帝；李自成部随后接收城中官署，南方宗室与官员另行建立南明朝廷。",
+        "places": [
+          "北京",
+          "煤山",
+          "皇城"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺军统帅",
+            "action": "率大顺军进入北京并接管都城主要空间。",
+            "target": "北京城",
+            "result": "大顺取得北京中央城市控制权。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "明崇祯帝",
+            "action": "在北京失守后于煤山自尽。",
+            "target": "煤山",
+            "result": "北京中央政权失去在位皇帝。"
+          }
+        ],
+        "consequence": "明朝在北京的中央政权结束，华北进入新的多方竞争。",
+        "transition": "大顺需要把入城战果转为统治，南方和关外的政治军事力量则迅速重组。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷80 · 李自成陷京师",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B780"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "北京陷落的具体时刻、城内暴力规模与各方责任须依据具体材料分层处理。"
+        ]
+      },
+      {
+        "id": "ming-beijing-06",
+        "parentEventId": "ming-1644-beijing",
+        "sequence": 6,
+        "phase": "中央崩解",
+        "date": "1644年三月下旬",
+        "title": "大顺接管北京但全国权力格局未定",
+        "summary": "大顺接管北京官署和秩序时，北方仍有清军与明朝边将，南方则有宗室与旧官僚，明亡后的权力竞争并未因入京而结束。",
+        "narrative": "进入北京给予李自成。朱由检死后，明朝在北京的中央名义结束，但南京及其他地区仍有可动员的宗室和官僚网络，因此1644年应理解为明清鼎革的转折而非单线终点。",
+        "places": [
+          "北京",
+          "南京",
+          "山海关"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺政权首领",
+            "action": "尝试接管北京官署、军纪与城市秩序。",
+            "target": "北京中央机构",
+            "result": "大顺面临把军事胜利转化为常态治理的压力。"
+          },
+          {
+            "personId": "zhu-youjian",
+            "personName": "朱由检",
+            "role": "已故明崇祯帝",
+            "action": "其死亡使北京中央政权无法再以其名义发出统一命令。",
+            "target": "明朝遗臣",
+            "result": "明遗臣与宗室转向其他地区重建政治中心。"
+          }
+        ],
+        "consequence": "北京失守成为多政权竞争的新起点，而非全部明朝力量即时消失。",
+        "transition": "北京中央崩解后，南京宗室与旧官僚另建南明政权，清军则由山海关进入京畿。",
+        "evidence": [
+          {
+            "title": "《明史》卷23 · 庄烈帝本纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B723"
+          },
+          {
+            "title": "《明史纪事本末》卷80 · 李自成陷京师",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B780"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "大顺接管北京的秩序与政策不能由后来的失败结果倒推为毫无治理能力。"
+        ]
+      }
+    ]
+  },
+  "ming-1644-shanhaiguan": {
+    "eventId": "ming-1644-shanhaiguan",
+    "title": "山海关之战：北京失守后的谈判、结盟与清军入关",
+    "span": "崇祯十七年三月—五月（1644）",
+    "overview": "山海关之战不是吴三桂“冲冠一怒”的单一选择，而是北京失守、李自成接管京师、吴军处境变化、双方谈判破裂、吴三桂向多尔衮求援、关前会战和清军进入北京连续作用的政权转换。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "ming-shanhai-01",
+        "phase": "北京失守与关外选择",
+        "date": "1644年三月十九日前后",
+        "title": "大顺军进入北京，吴三桂失去原有中央",
+        "summary": "李自成军进入北京、崇祯帝死亡后，驻守山海关方向的吴三桂不再有可以直接接受命令和补给的明朝中央。",
+        "narrative": "北京失守改变了山海关军队的政治位置。吴三桂此前受命处理京师与关外防务，现在必须在大顺、关外清军和残余明朝力量之间选择；李自成则需要迅速接收官署、军队和地方将领，避免北京胜利停留在一座城市。",
+        "places": [
+          "北京",
+          "山海关",
+          "宁远"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺皇帝、北京接收者",
+            "action": "进入北京并接管明朝中央官署，派人争取北方将领归附。",
+            "result": "大顺取得首都。",
+            "target": "明朝官员与地方军"
+          },
+          {
+            "personId": "wu-sangui",
+            "personName": "吴三桂",
+            "role": "山海关方向明军将领",
+            "action": "在原中央覆亡后暂停既定调动，评估向大顺归附或另寻支持。",
+            "result": "山海关主力成为多方争夺的独立军事资源。",
+            "target": "大顺与清军"
+          },
+          {
+            "personId": "dorgon",
+            "personName": "多尔衮",
+            "role": "清摄政王、关外清军统帅",
+            "action": "关注北京和山海关局势，准备利用明朝中央崩溃形成的机会。",
+            "result": "清军获得通过谈判或战争进入关内的战略窗口。",
+            "target": "山海关防线"
+          }
+        ],
+        "consequence": "三方力量在山海关—北京轴线上重新定位，吴三桂的军队成为决定入关通道的关键。",
+        "transition": "大顺派人争取吴三桂，吴军一度向北京方向移动，归附谈判随即进入不稳定阶段。",
+        "disputes": [
+          "吴三桂收到北京消息的具体日次和最初意图有不同记载，不以传奇动机定论。"
+        ],
+        "parentEventId": "ming-1644-shanhaiguan",
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《明史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/明史"
+          },
+          {
+            "title": "《明史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "ming-shanhai-02",
+        "phase": "北京失守与关外选择",
+        "date": "1644年三月下旬—四月初",
+        "title": "吴三桂与大顺接触，归附条件未能稳定",
+        "summary": "吴三桂一度与大顺方面接触并向北京方向行动，李自成也试图接收其军队；家属、军权和处置旧官员等问题使互信迅速恶化。",
+        "narrative": "大顺需要吴军打开关外军政网络，吴三桂则希望保全军队、家属和既有地位。双方接触并非一开始就注定破裂，但北京接收中的拘押、追赃和不同信息不断传到前线，使吴三桂怀疑归附后的安全；私人家事只是众多因素之一。",
+        "places": [
+          "山海关",
+          "永平",
+          "北京"
+        ],
+        "actorActions": [
+          {
+            "personId": "wu-sangui",
+            "personName": "吴三桂",
+            "role": "山海关守将",
+            "action": "与大顺使者接触并一度率军向北京方向移动，同时保留部队控制。",
+            "result": "归附尚未完成，吴军仍可返回山海关改变选择。",
+            "target": "大顺政权"
+          },
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺皇帝",
+            "action": "派人招降吴三桂并接管其在京关系网络。",
+            "result": "大顺试图不经大战取得山海关，但处置方式削弱双方互信。",
+            "target": "吴三桂及其家属"
+          },
+          {
+            "personId": "dorgon",
+            "personName": "多尔衮",
+            "role": "清摄政王",
+            "action": "继续在关外集结并观察大顺与吴军关系。",
+            "result": "清军避免过早投入，等待可利用的联盟裂口。",
+            "target": "关内局势"
+          }
+        ],
+        "consequence": "吴三桂没有被大顺稳定接收，双方由谈判转向军事敌对。",
+        "transition": "吴军返回并控制山海关，李自成率军东进，吴三桂开始向多尔衮求援。",
+        "disputes": [
+          "陈圆圆故事不足以解释军事和政治选择，家属安全、追赃、军权与长期敌我关系都应并列。"
+        ],
+        "parentEventId": "ming-1644-shanhaiguan",
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《明史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/明史"
+          },
+          {
+            "title": "《明史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "ming-shanhai-03",
+        "phase": "求援与结盟",
+        "date": "1644年四月中旬",
+        "title": "李自成东进山海关，吴三桂向清军求援",
+        "summary": "大顺军向山海关推进以解决吴军，大顺与吴军在关前形成直接军事对峙；吴三桂派使者向多尔衮请求军事援助。",
+        "narrative": "李自成不能容忍一支掌握关门和关外通道的敌对军队长期存在，因此亲自或集中主力东进。吴三桂独自面对大顺军缺少兵力优势，只能把与清军多年敌对的关系转成临时合作；求援的代价和政治名义尚未完全谈妥。",
+        "places": [
+          "山海关",
+          "一片石",
+          "关外清军营地"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺皇帝、东征统帅",
+            "action": "率大顺军向山海关推进，试图在清军介入前解决吴三桂。",
+            "result": "关前形成迫近的主力会战，大顺离开北京中枢投入东线。",
+            "target": "吴三桂军"
+          },
+          {
+            "personId": "wu-sangui",
+            "personName": "吴三桂",
+            "role": "山海关守将",
+            "action": "固守关门并派使者向多尔衮请求援军。",
+            "result": "吴军获得可能的外部支援，但必须接受清方条件。",
+            "target": "多尔衮"
+          },
+          {
+            "personId": "dorgon",
+            "personName": "多尔衮",
+            "role": "清摄政王",
+            "action": "接收吴三桂求援并加速向山海关推进。",
+            "result": "清军由观察者转成即将进入关内战争的参与者。",
+            "target": "吴三桂使者"
+          }
+        ],
+        "consequence": "山海关危机从大顺与吴军冲突转成三方军事政治博弈。",
+        "transition": "多尔衮要求吴三桂明确归附和合作关系，援军条件在战斗前最后确定。",
+        "disputes": [
+          "求援书信、称臣程序和双方具体承诺存在文本差异。"
+        ],
+        "parentEventId": "ming-1644-shanhaiguan",
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《明史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/明史"
+          },
+          {
+            "title": "《明史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "ming-shanhai-04",
+        "phase": "求援与结盟",
+        "date": "1644年四月二十一日前后",
+        "title": "吴三桂接受清方条件，清吴形成临时联军",
+        "summary": "多尔衮在出兵前要求明确政治归属，吴三桂接受合作并让清军通过关门；双方把共同打击大顺置于原有敌对关系之上。",
+        "narrative": "清军援助不是无条件借兵。多尔衮需要确保入关后不被吴军重新封锁，也要把行动解释为新的政治归附；吴三桂则在大顺军已到关前的压力下接受。军队标识、入关顺序和战场分工由此成为下一日会战的重要条件。",
+        "places": [
+          "山海关",
+          "关外",
+          "一片石"
+        ],
+        "actorActions": [
+          {
+            "personId": "dorgon",
+            "personName": "多尔衮",
+            "role": "清摄政王、清军统帅",
+            "action": "要求吴三桂接受清方政治条件，并安排清军通过山海关参战。",
+            "result": "清军取得合法化入关的盟友与通道。",
+            "target": "吴三桂军"
+          },
+          {
+            "personId": "wu-sangui",
+            "personName": "吴三桂",
+            "role": "山海关守将",
+            "action": "接受清方条件并开放关门，与清军协调对大顺作战。",
+            "result": "吴军暂时避免孤军作战，同时失去完全独立的战略位置。",
+            "target": "清军"
+          },
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺皇帝",
+            "action": "在关前部署主力，准备击败吴军。",
+            "result": "大顺军即将面对人数和战术构成发生变化的联军。",
+            "target": "山海关守军"
+          }
+        ],
+        "consequence": "清军正式进入关内战场，吴军与清军的合作关系在战斗前成立。",
+        "transition": "吴军先与大顺军交战，多尔衮选择在双方消耗后投入清军主力。",
+        "disputes": [],
+        "parentEventId": "ming-1644-shanhaiguan",
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《明史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/明史"
+          },
+          {
+            "title": "《明史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "ming-shanhai-05",
+        "phase": "会战与追击",
+        "date": "1644年四月二十二日",
+        "title": "关前会战爆发，清军投入后大顺军败退",
+        "summary": "吴军与大顺军在山海关外激战，多尔衮选择时机投入清军骑兵，三方会战由相持转为大顺军撤退。",
+        "narrative": "吴三桂军先承受正面压力并出现消耗，多尔衮观察战场后投入机动部队攻击大顺侧翼；天气、地形、阵形和军队疲劳共同影响结果。李自成军未被当场全歼，而是向北京方向有组织或分散撤退。",
+        "places": [
+          "山海关",
+          "一片石",
+          "石河"
+        ],
+        "actorActions": [
+          {
+            "personId": "wu-sangui",
+            "personName": "吴三桂",
+            "role": "联军前线将领",
+            "action": "率吴军与大顺主力正面交战并维持关门控制。",
+            "result": "吴军承受重大压力。",
+            "target": "大顺军"
+          },
+          {
+            "personId": "dorgon",
+            "personName": "多尔衮",
+            "role": "清军统帅",
+            "action": "在战斗进行中投入清军机动兵力攻击大顺军侧翼。",
+            "result": "联军取得战场主动，大顺阵线开始后撤。",
+            "target": "大顺军侧翼"
+          },
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺皇帝、军队统帅",
+            "action": "组织关前进攻并在联军合击后撤向北京。",
+            "result": "大顺未能夺取山海关，首都防守和政权接收成果受到直接威胁。",
+            "target": "吴清联军"
+          }
+        ],
+        "consequence": "山海关通道被清吴联军掌握，清军可以沿京畿道路继续西进。",
+        "transition": "李自成退回北京并准备撤离，多尔衮则把“援吴”迅速转为接收首都的王朝行动。",
+        "disputes": [
+          "双方兵力、伤亡和沙尘天气作用有不同叙述。"
+        ],
+        "parentEventId": "ming-1644-shanhaiguan",
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《明史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/明史"
+          },
+          {
+            "title": "《明史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "ming-shanhai-06",
+        "phase": "会战与追击",
+        "date": "1644年四月末—五月",
+        "title": "李自成撤离北京，清军进入京师并建立新中枢",
+        "summary": "李自成回到北京后短暂停留并西撤，多尔衮率清军进入北京；吴三桂继续追击，大顺、清与南明等多政权竞争由此展开。",
+        "narrative": "关前失败使大顺难以同时守北京、维持西撤路线和重组军队。李自成在北京完成短暂政治安排后向西撤，多尔衮没有把首都交还吴三桂，而是代表清朝接收官署、安抚城内并准备迎顺治帝入关。山海关合作因此转成清朝建立全国性中枢的起点。",
+        "places": [
+          "北京",
+          "通州",
+          "京畿"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-zicheng",
+            "personName": "李自成",
+            "role": "大顺皇帝",
+            "action": "撤回北京并在清吴军逼近前向西转移主力。",
+            "result": "大顺失去首都，但继续在山西、陕西方向作战。",
+            "target": "北京与西撤路线"
+          },
+          {
+            "personId": "dorgon",
+            "personName": "多尔衮",
+            "role": "清摄政王",
+            "action": "率清军进入北京、接管明朝旧官署并筹备清廷迁入。",
+            "result": "清朝获得全国政治中心，入关目标超出原先援吴。",
+            "target": "北京官署与军民"
+          },
+          {
+            "personId": "wu-sangui",
+            "personName": "吴三桂",
+            "role": "清方盟军将领",
+            "action": "随联军入关并继续追击大顺军。",
+            "result": "吴军被纳入清朝军事体系，个人选择转化为长期政治归属。",
+            "target": "李自成军"
+          }
+        ],
+        "consequence": "北京由大顺转入清朝控制，1644年的政权竞争进入清、大顺、南明及地方武装并存阶段。",
+        "transition": "下一阶段不再只是山海关战役，而是清廷迁都、追击大顺和南明建立各自中枢。",
+        "disputes": [],
+        "parentEventId": "ming-1644-shanhaiguan",
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《明史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/明史"
+          },
+          {
+            "title": "《明史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
+          }
+        ],
+        "certainty": "confirmed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="按朝代、时期与年份阅读中国历史事件及人物资料。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.88em' font-size='88'%3E史%3C/text%3E%3C/svg%3E">
+  <title>历史史料库</title>
+  <style>
+    :root{--paper:#f4efe4;--panel:#ebe2d3;--ink:#22231f;--muted:#6f6b61;--line:#cec3b0;--red:#9e3026;--red-ink:#fff8ed;--shadow:#261d1118;color-scheme:light}
+    html[data-theme="dark"]{--paper:#171713;--panel:#211f1a;--ink:#eee8db;--muted:#aaa396;--line:#4b473e;--red:#c96958;--red-ink:#1a1310;--shadow:#0006;color-scheme:dark}
+    *{box-sizing:border-box}html,body{height:100%;margin:0}body{overflow:hidden;background:var(--paper);color:var(--ink);font:16px/1.65 "Songti SC","STSong","Noto Serif CJK SC",Georgia,serif}button,input{font:inherit}button{color:inherit}a{color:inherit}.hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+    .topbar{position:fixed;z-index:20;inset:0 0 auto;height:58px;padding:0 22px;display:grid;grid-template-columns:286px minmax(0,1fr) auto;align-items:center;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(12px)}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em}.brand i{width:31px;height:31px;display:grid;place-items:center;border-radius:3px;background:var(--red);color:var(--red-ink);font-size:18px;font-style:normal}.view-tabs{height:100%;display:flex;align-items:stretch;gap:4px}.view-tabs button{padding:0 18px;border:0;border-bottom:3px solid transparent;background:transparent;cursor:pointer;font-size:14px}.view-tabs button.active{border-color:var(--red);color:var(--red)}.archive-summary{color:var(--muted);font-size:12px;white-space:nowrap}.menu-button{display:none;border:1px solid var(--line);background:transparent;cursor:pointer}
+    .shell{height:100%;padding-top:58px;display:grid;grid-template-columns:286px minmax(0,1fr)}
+    .sidebar{min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;border-right:1px solid var(--line);background:var(--panel)}.sidebar-head{padding:18px 18px 14px;border-bottom:1px solid var(--line)}.sidebar-head b,.sidebar-head small{display:block}.sidebar-head b{font-size:18px}.sidebar-head small{margin-top:2px;color:var(--muted);font-size:11px}.dynasty-menu{min-height:0;padding:8px;overflow-y:auto;overscroll-behavior:contain}.dynasty-item{margin:0 0 4px}.dynasty-button,.period-button{width:100%;border:0;background:transparent;cursor:pointer;text-align:left}.dynasty-button{min-height:48px;padding:8px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-radius:4px}.dynasty-button:hover,.period-button:hover{background:color-mix(in srgb,var(--paper) 62%,transparent)}.dynasty-button.active{background:var(--red);color:var(--red-ink)}.dynasty-button b{font-size:15px}.dynasty-button span{font-size:10px;opacity:.78}.period-list{margin:4px 0 8px 13px;padding:2px 0 2px 10px;border-left:2px solid var(--red)}.period-button{padding:8px;border-radius:3px}.period-button b,.period-button span{display:block}.period-button b{font-size:12px}.period-button span{color:var(--muted);font-size:9px}.period-button.active{background:var(--paper);color:var(--red)}
+    .sidebar-footer{min-height:0;padding:7px 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid var(--line)}.theme-toggle{min-height:34px;padding:4px 6px 4px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:999px;background:var(--paper);cursor:pointer}.theme-copy b,.theme-copy small{display:block}.theme-copy b{font-size:11px;letter-spacing:.12em}.theme-copy small{color:var(--muted);font-size:8px}.switch-track{position:relative;width:36px;height:20px;flex:0 0 auto;border:1px solid var(--line);border-radius:999px;background:#d4cab9}.switch-thumb{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fffaf0;box-shadow:0 1px 3px #0003;transition:transform .2s ease}.theme-toggle[aria-checked="true"] .switch-track{border-color:var(--red);background:var(--red)}.theme-toggle[aria-checked="true"] .switch-thumb{transform:translateX(16px)}.version{color:var(--red);font:700 11px/1.2 ui-monospace,SFMono-Regular,monospace;white-space:nowrap}
+    main{min-width:0;height:100%;overflow-y:auto;scroll-behavior:smooth}.view{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:26px 0 72px}.toolbar{position:sticky;z-index:8;top:0;margin:0 0 20px;padding:13px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,380px);align-items:end;gap:20px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px)}.eyebrow{color:var(--red);font-size:10px;font-weight:700;letter-spacing:.14em}.toolbar h1{margin:2px 0 0;font-size:clamp(24px,3vw,38px);line-height:1.25}.toolbar p{margin:5px 0 0;color:var(--muted);font-size:12px}.search{height:42px;padding:0 13px;border:1px solid var(--line);border-radius:3px;background:var(--panel);color:var(--ink);font-size:16px}
+    .year-nav{margin:0 0 12px;padding:8px;display:flex;gap:5px;overflow-x:auto;border:1px solid var(--line);background:var(--panel)}.year-nav button{min-width:58px;padding:6px 8px;border:1px solid transparent;background:transparent;cursor:pointer;font-size:11px;white-space:nowrap}.year-nav button:hover,.year-nav button.active{border-color:var(--red);color:var(--red)}.status{padding:48px 20px;text-align:center;color:var(--muted)}.year-section{scroll-margin-top:92px}.year-head{padding:23px 0 9px;display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink)}.year-head h2{margin:0;font-size:28px}.year-head span{color:var(--muted);font-size:11px}
+    .event-card{border-bottom:1px solid var(--line)}.event-summary{padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:24px}.event-date{margin:0 0 3px;color:var(--red);font-size:11px;font-weight:700}.event-card h3{margin:0;font-size:21px;line-height:1.35}.event-lede{margin:8px 0 0;color:var(--ink);font-size:15px;line-height:1.8}.event-side{min-width:0;display:flex;flex-direction:column;gap:9px}.event-score{padding:9px 10px 8px;border:1px solid var(--line);border-radius:3px;background:var(--panel)}.score-head,.score-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}.score-head span{font-size:11px;font-weight:700;letter-spacing:.08em}.score-head strong{color:var(--red);font:700 19px/1 ui-monospace,SFMono-Regular,monospace}.score-head strong small{font-size:9px}.score-grid{margin-top:8px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-block:1px solid var(--line)}.score-metric{padding:6px 2px;text-align:center;border-right:1px solid var(--line)}.score-metric:last-child{border-right:0}.score-metric b,.score-metric small{display:block}.score-metric b{font:700 15px/1.1 ui-monospace,SFMono-Regular,monospace}.score-metric small{margin-top:3px;color:var(--muted);font-size:8px}.score-meta{margin-top:6px;color:var(--muted);font-size:9px}.chips{display:flex;flex-wrap:wrap;gap:5px}.chip{padding:3px 6px;border:1px solid var(--line);color:var(--muted);font-size:9px}.expand{width:100%;min-height:42px;padding:8px 11px;display:flex;align-items:center;justify-content:space-between;border:1px solid var(--red);border-radius:2px;background:var(--red);color:var(--red-ink);cursor:pointer;font-weight:700}.expand:hover{filter:brightness(.96)}.event-detail{padding:24px 0 30px;border-top:1px dashed var(--line)}.detail-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:30px}.timeline{display:grid;gap:16px}.step{padding-left:16px;border-left:2px solid var(--red)}.step small{color:var(--red);font-weight:700}.step h4{margin:3px 0;font-size:17px}.step p{margin:0;line-height:1.9}.quote{margin:22px 0 0;padding:15px 18px;border-left:3px solid var(--line);background:var(--panel)}.sources h4,.related h4{margin:0 0 8px;color:var(--red);font-size:11px;letter-spacing:.1em}.sources a{padding:8px 0;display:block;border-bottom:1px solid var(--line);font-size:12px}.related{margin-top:24px}.related .chip{display:inline-block;margin:0 4px 4px 0}.detail-error{color:var(--red)}
+    .people-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.person-card{border:1px solid var(--line);background:var(--panel)}.person-card summary{padding:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none}.person-card summary::-webkit-details-marker{display:none}.person-card summary b{font-size:18px}.person-card summary span{color:var(--muted);font-size:11px;text-align:right}.person-content{padding:0 16px 18px;border-top:1px solid var(--line)}.person-content>p{line-height:1.8}.life-stage{margin-top:12px;padding-left:12px;border-left:2px solid var(--red)}.life-stage small{color:var(--red)}.life-stage h3{margin:2px 0;font-size:15px}.life-stage p{margin:0;color:var(--muted);font-size:13px}.person-note{color:var(--muted);font-size:12px}
+    .overlay{display:none}.fatal{margin:40px auto;width:min(700px,calc(100% - 40px));padding:24px;border:1px solid var(--red);background:var(--panel)}
+    @media(max-width:900px){.topbar{grid-template-columns:auto minmax(0,1fr) auto;padding:0 14px}.menu-button{width:36px;height:36px;display:grid;place-items:center;margin-right:10px}.brand i{display:none}.brand{font-size:14px}.archive-summary{display:none}.view-tabs{justify-self:end}.view-tabs button{padding:0 10px}.shell{grid-template-columns:1fr}.sidebar{position:fixed;z-index:30;top:58px;bottom:0;left:0;width:min(86vw,320px);transform:translateX(-105%);transition:transform .22s ease;box-shadow:18px 0 50px var(--shadow)}body.menu-open .sidebar{transform:translateX(0)}.overlay{position:fixed;z-index:25;inset:58px 0 0;display:none;border:0;background:#0007}body.menu-open .overlay{display:block}.view{width:min(100% - 28px,1180px);padding-top:12px}.toolbar{grid-template-columns:1fr;gap:10px}.event-summary,.detail-grid{grid-template-columns:1fr}.event-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,220px);align-items:end}.event-score{grid-column:1/-1}.people-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.topbar{height:54px}.shell{padding-top:54px}.sidebar{top:54px}.overlay{inset:54px 0 0}.brand{letter-spacing:.04em}.view-tabs button{padding:0 8px;font-size:12px}.toolbar{position:static}.event-card h3{font-size:19px}.event-lede{font-size:14px}.event-side{grid-template-columns:1fr}.event-score{grid-column:auto}.year-head{padding-top:18px}.detail-grid{gap:22px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-button" id="menu-button" type="button" aria-label="打开朝代目录" aria-expanded="false">☰</button>
+    <div class="brand"><i aria-hidden="true">史</i><span>历史史料库</span></div>
+    <nav class="view-tabs" role="tablist" aria-label="内容视图">
+      <button class="active" type="button" role="tab" aria-selected="true" data-view="events">编年</button>
+      <button type="button" role="tab" aria-selected="false" data-view="people">人物</button>
+    </nav>
+    <div class="archive-summary" id="archive-summary">读取目录中</div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="朝代与时期目录">
+      <div class="sidebar-head"><b>朝代目录</b><small id="sidebar-summary">按朝代展开时期</small></div>
+      <nav class="dynasty-menu" id="dynasty-menu" aria-live="polite"><div class="status">读取目录中……</div></nav>
+      <footer class="sidebar-footer">
+        <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="夜览模式，已关闭">
+          <span class="theme-copy"><b>夜览</b><small>已关闭</small></span>
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        </button>
+        <span class="version" id="version">0.55.0</span>
+      </footer>
+    </aside>
+    <button class="overlay" id="overlay" type="button" aria-label="关闭朝代目录"></button>
+
+    <main id="main">
+      <section class="view" id="events-view" role="tabpanel">
+        <header class="toolbar">
+          <div><span class="eyebrow">编年阅读</span><h1 id="event-title">读取史料中</h1><p id="event-subtitle"></p></div>
+          <label><span class="sr-only">搜索当前时期事件</span><input class="search" id="event-search" type="search" placeholder="搜索事件、人物、地点……"></label>
+        </header>
+        <nav class="year-nav" id="year-nav" aria-label="年份目录"></nav>
+        <div id="event-list" aria-live="polite"><div class="status">正在读取事件摘要……</div></div>
+      </section>
+
+      <section class="view hidden" id="people-view" role="tabpanel">
+        <header class="toolbar">
+          <div><span class="eyebrow">人物故事线</span><h1 id="people-title">人物</h1><p id="people-subtitle"></p></div>
+          <label><span class="sr-only">搜索当前朝代人物</span><input class="search" id="people-search" type="search" placeholder="搜索人物或身份……"></label>
+        </header>
+        <div class="people-grid" id="people-list" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const DATA_ROOT='data/dynasties';
+    const state={manifest:null,dynastyId:'tang',periodId:null,year:null,view:'events',eventQuery:'',peopleQuery:'',cache:new Map(),sharedPeople:null};
+    const el=(id)=>document.getElementById(id);
+    const escapeHtml=(value)=>String(value??'').replace(/[&<>"']/g,(char)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    const formatYear=(year)=>year<0?`前${Math.abs(year)}年`:`${year}年`;
+    const scoreDimensions=[['causalReach','因果','因果范围'],['structuralChange','结构','结构改变'],['temporalReach','时长','时间跨度'],['spatialReach','地域','地域范围'],['narrativeCentrality','中心','叙事中心度']];
+    const relationLabels={'direct-causation':'直接因果','structural-incubation':'结构孕育','missed-opportunity':'错失机会','path-dependency':'路径依赖','convergent-causation':'复合原因'};
+    const evidenceLabels={adequate:'证据充足',strong:'证据较强'};
+    const dynastyMeta=()=>state.manifest.dynasties.find((item)=>item.id===state.dynastyId)||state.manifest.dynasties[0];
+    const activePeriod=()=>dynastyMeta().periods.find((item)=>item.id===state.periodId)||dynastyMeta().periods[0];
+    const dataPath=(id,file)=>`${DATA_ROOT}/${encodeURIComponent(id)}/${file}`;
+
+    async function fetchJson(path){
+      if(location.protocol==='file:')throw new Error('请在站点目录运行 npm start，再通过终端显示的 http:// 地址访问。');
+      const response=await fetch(path,{cache:'force-cache'});
+      if(!response.ok)throw new Error(`${path}（HTTP ${response.status}）`);
+      return response.json();
+    }
+
+    async function loadDynasty(id){
+      if(!state.cache.has(id))state.cache.set(id,{events:await fetchJson(dataPath(id,'events.json'))});
+      return state.cache.get(id);
+    }
+
+    async function loadDetails(data,id){
+      if(!data.details||!data.processes){
+        [data.details,data.processes]=await Promise.all([fetchJson(dataPath(id,'details.json')),fetchJson(dataPath(id,'processes.json'))]);
+      }
+      return data;
+    }
+
+    async function loadPeople(data,id){
+      if(!data.people)data.people=await fetchJson(dataPath(id,'people.json'));
+      if(!state.sharedPeople)state.sharedPeople=await fetchJson(`${DATA_ROOT}/shared/people.json`);
+      return data;
+    }
+
+    function setUrl(mode='replace'){
+      const url=new URL(location.href);
+      url.searchParams.set('dynasty',state.dynastyId);
+      url.searchParams.set('period',state.periodId);
+      url.searchParams.set('view',state.view);
+      if(state.year===null)url.searchParams.delete('year');else url.searchParams.set('year',String(state.year));
+      history[`${mode}State`](null,'',url);
+    }
+
+    function readUrl(){
+      const query=new URLSearchParams(location.search);
+      const requestedDynasty=query.get('dynasty');
+      const dynasty=state.manifest.dynasties.find((item)=>item.id===requestedDynasty)||state.manifest.dynasties.find((item)=>item.id==='tang')||state.manifest.dynasties[0];
+      state.dynastyId=dynasty.id;
+      state.periodId=dynasty.periods.some((item)=>item.id===query.get('period'))?query.get('period'):dynasty.periods[0].id;
+      state.view=query.get('view')==='people'?'people':'events';
+      const year=Number(query.get('year'));
+      state.year=query.has('year')&&Number.isFinite(year)?year:null;
+    }
+
+    function closeMenu(){document.body.classList.remove('menu-open');el('menu-button').setAttribute('aria-expanded','false')}
+
+    function renderMenu(){
+      const current=dynastyMeta();
+      el('dynasty-menu').innerHTML=state.manifest.dynasties.map((dynasty)=>{
+        const active=dynasty.id===current.id;
+        const periods=active?`<div class="period-list" role="group" aria-label="${escapeHtml(dynasty.name)}时期">${dynasty.periods.map((period)=>`<button class="period-button ${period.id===state.periodId?'active':''}" type="button" data-period="${escapeHtml(period.id)}"><b>${escapeHtml(period.name)}</b><span>${escapeHtml(period.years)}</span></button>`).join('')}</div>`:'';
+        return `<div class="dynasty-item"><button class="dynasty-button ${active?'active':''}" type="button" data-dynasty="${escapeHtml(dynasty.id)}" aria-expanded="${active}"><b>${escapeHtml(dynasty.name)}</b><span>${escapeHtml(dynasty.years)}</span></button>${periods}</div>`;
+      }).join('');
+      el('sidebar-summary').textContent=`${state.manifest.dynasties.length}个朝代 · ${state.manifest.eventCount}件史事`;
+    }
+
+    function eventMatches(event,query){
+      if(!query)return true;
+      const text=[event.title,event.summary,event.date,...(event.people||[]),...(event.places||[]),...(event.topics||[])].join(' ').toLowerCase();
+      return text.includes(query.toLowerCase());
+    }
+
+    function periodEvents(events,period){return events.filter((event)=>event.year>=period.start&&event.year<=period.end)}
+
+    function eventScoreHtml(score){
+      if(!score)return '';
+      const metrics=scoreDimensions.map(([key,label,title])=>({label,title,value:Number(score[key])}));
+      if(!metrics.every((metric)=>Number.isInteger(metric.value)&&metric.value>=1&&metric.value<=5))return '';
+      const total=metrics.reduce((sum,metric)=>sum+metric.value,0);
+      const relation=relationLabels[score.primaryRelation]||'关系未标注';
+      const evidence=evidenceLabels[score.evidence]||'证据未标注';
+      return `<section class="event-score" aria-label="事件评分 ${total} 分，满分 25 分。评分用于因果与叙事检索，不是史实或道德评价" title="五项因果与叙事检索分值之和，不是史实或道德评价"><div class="score-head"><span>事件评分</span><strong>${total}<small>/25</small></strong></div><div class="score-grid">${metrics.map((metric)=>`<span class="score-metric" title="${metric.title}"><b>${metric.value}</b><small>${metric.label}</small></span>`).join('')}</div><div class="score-meta"><span>${relation}</span><span>${evidence}</span></div></section>`;
+    }
+
+    function eventCard(event){
+      const chips=[`${event.sourceCount||0}种史料`,`${(event.people||[]).length}位人物`,`${(event.places||[]).length}处地点`,...(event.topics||[]).slice(0,2)];
+      return `<article class="event-card" id="event-${escapeHtml(event.id)}"><div class="event-summary"><div><p class="event-date">${escapeHtml(event.date||formatYear(event.year))}</p><h3>${escapeHtml(event.title)}</h3><p class="event-lede">${escapeHtml(event.summary)}</p></div><aside class="event-side" aria-label="事件数据与操作">${eventScoreHtml(event.impactScore)}<div class="chips">${chips.map((chip)=>`<span class="chip">${escapeHtml(chip)}</span>`).join('')}</div><button class="expand" type="button" data-event="${escapeHtml(event.id)}" aria-expanded="false" aria-controls="detail-${escapeHtml(event.id)}"><span>展开阅读</span><span aria-hidden="true">＋</span></button></aside></div><div class="event-detail hidden" id="detail-${escapeHtml(event.id)}"></div></article>`;
+    }
+
+    async function renderEvents(scrollToYear=false){
+      const dynasty=dynastyMeta();
+      const period=activePeriod();
+      const data=await loadDynasty(dynasty.id);
+      const all=periodEvents(data.events,period);
+      const events=all.filter((event)=>eventMatches(event,state.eventQuery));
+      const years=[...new Set(all.map((event)=>event.year))].sort((a,b)=>a-b);
+      el('event-title').textContent=`${dynasty.name} · ${period.name}`;
+      el('event-subtitle').textContent=`${period.years} · ${all.length}件史事 · 详情按需读取`;
+      el('year-nav').innerHTML=years.map((year)=>`<button class="${year===state.year?'active':''}" type="button" data-year="${year}">${formatYear(year)}</button>`).join('');
+      if(!events.length){el('event-list').innerHTML='<div class="status">当前时期没有匹配的史事。</div>';return}
+      const groups=new Map();
+      for(const event of events){if(!groups.has(event.year))groups.set(event.year,[]);groups.get(event.year).push(event)}
+      el('event-list').innerHTML=[...groups.entries()].sort(([left],[right])=>left-right).map(([year,items])=>`<section class="year-section" id="year-${year}"><header class="year-head"><h2>${formatYear(year)}</h2><span>${items.length}件史事</span></header>${items.map(eventCard).join('')}</section>`).join('');
+      if(scrollToYear&&state.year!==null)requestAnimationFrame(()=>el(`year-${state.year}`)?.scrollIntoView({block:'start'}));
+    }
+
+    function detailHtml(event,detail,process){
+      if(!detail&&!process)return '<p class="detail-error">当前事件尚无扩展资料。</p>';
+      const steps=process?.subevents?.map((step)=>({marker:step.date||step.phase,title:step.title,text:step.narrative||step.summary}))||detail?.chronology||[];
+      const evidence=detail?.evidence||process?.subevents?.flatMap((step)=>step.evidence||[])||[];
+      const timeline=steps.map((step)=>`<article class="step"><small>${escapeHtml(step.marker||'')}</small><h4>${escapeHtml(step.title||'')}</h4><p>${escapeHtml(step.text||'')}</p></article>`).join('');
+      const sources=evidence.slice(0,8).map((source)=>{const url=/^https?:\/\//.test(source.url||'')?source.url:'#';return `<a href="${escapeHtml(url)}" ${url==='#'?'':'target="_blank" rel="noreferrer"'}>${escapeHtml(source.title||'史料')}</a>`}).join('');
+      return `<div class="detail-grid"><div><div class="timeline">${timeline||`<article class="step"><p>${escapeHtml(detail?.narrative||event.summary)}</p></article>`}</div>${detail?.originalQuote?`<blockquote class="quote">${escapeHtml(detail.originalQuote)}</blockquote>`:''}</div><aside><section class="sources"><h4>史料互证</h4>${sources||'<span class="person-note">暂无链接</span>'}</section>${event.people?.length?`<section class="related"><h4>相关人物</h4>${event.people.map((name)=>`<span class="chip">${escapeHtml(name)}</span>`).join('')}</section>`:''}</aside></div>`;
+    }
+
+    async function toggleEvent(button){
+      const id=button.dataset.event;
+      const panel=el(`detail-${id}`);
+      const opening=panel.classList.contains('hidden');
+      document.querySelectorAll('.event-detail:not(.hidden)').forEach((item)=>{if(item!==panel){item.classList.add('hidden');const prior=document.querySelector(`[data-event="${item.id.slice(7)}"]`);prior?.setAttribute('aria-expanded','false')}});
+      if(!opening){panel.classList.add('hidden');button.setAttribute('aria-expanded','false');button.firstElementChild.textContent='展开阅读';return}
+      button.setAttribute('aria-expanded','true');button.firstElementChild.textContent='收起';panel.classList.remove('hidden');panel.innerHTML='<div class="status">读取详细史料中……</div>';
+      try{const data=await loadDetails(await loadDynasty(state.dynastyId),state.dynastyId);const event=data.events.find((item)=>item.id===id);panel.innerHTML=detailHtml(event,data.details[id],data.processes[id])}catch(error){panel.innerHTML=`<p class="detail-error">加载失败：${escapeHtml(error.message)}</p>`}
+    }
+
+    function personMatches(record,query){const profile=record.profile||{};return !query||[profile.name,profile.identity,profile.bio,profile.arc].join(' ').toLowerCase().includes(query.toLowerCase())}
+
+    function personCard(record){
+      const profile=record.profile||{};const detail=record.detail||{};const stages=detail.lifeStages||[];
+      return `<details class="person-card"><summary><b>${escapeHtml(profile.name||'未名')}</b><span>${escapeHtml(profile.identity||profile.period||'')}</span></summary><div class="person-content"><p>${escapeHtml(profile.bio||'')}</p>${stages.map((stage)=>`<article class="life-stage"><small>${escapeHtml(stage.years||'')}</small><h3>${escapeHtml(stage.title||'')}</h3><p>${escapeHtml(stage.text||'')}</p></article>`).join('')}${detail.sourceNote?`<p class="person-note">${escapeHtml(detail.sourceNote)}</p>`:''}</div></details>`;
+    }
+
+    async function renderPeople(){
+      const dynasty=dynastyMeta();el('people-title').textContent=`${dynasty.name}人物`;el('people-subtitle').textContent='人物生平与事件故事线均来自静态 JSON';el('people-list').innerHTML='<div class="status">读取人物资料中……</div>';
+      try{const data=await loadPeople(await loadDynasty(dynasty.id),dynasty.id);const shared=Object.values(state.sharedPeople).filter((record)=>dynasty.name.includes(record.profile?.period||''));const people=[...Object.values(data.people),...shared].filter((record)=>personMatches(record,state.peopleQuery)).sort((left,right)=>(left.profile?.name||'').localeCompare(right.profile?.name||'','zh-CN'));el('people-list').innerHTML=people.length?people.map(personCard).join(''):'<div class="status">没有匹配的人物。</div>'}catch(error){el('people-list').innerHTML=`<div class="fatal">人物资料加载失败：${escapeHtml(error.message)}</div>`}
+    }
+
+    async function selectDynasty(id,push=true){
+      const dynasty=state.manifest.dynasties.find((item)=>item.id===id);if(!dynasty)return;state.dynastyId=id;state.periodId=dynasty.periods[0].id;state.year=null;renderMenu();if(push)setUrl('push');closeMenu();if(state.view==='events')await renderEvents();else await renderPeople()
+    }
+
+    async function selectPeriod(id,push=true){state.periodId=id;state.year=null;renderMenu();if(push)setUrl('push');closeMenu();await renderEvents()}
+
+    async function setView(view,push=true){
+      state.view=view;document.querySelectorAll('[data-view]').forEach((button)=>{const active=button.dataset.view===view;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active))});el('events-view').classList.toggle('hidden',view!=='events');el('people-view').classList.toggle('hidden',view!=='people');if(push)setUrl('push');if(view==='people')await renderPeople();else await renderEvents()
+    }
+
+    function readStoredTheme(){try{return localStorage.getItem('hsa-theme')}catch{return null}}
+    function writeStoredTheme(dark){try{localStorage.setItem('hsa-theme',dark?'dark':'light')}catch{}}
+
+    function setTheme(dark,persist=true){
+      document.documentElement.dataset.theme=dark?'dark':'light';const button=el('theme-toggle');button.setAttribute('aria-checked',String(dark));button.setAttribute('aria-label',`夜览模式，${dark?'已开启':'已关闭'}`);button.querySelector('small').textContent=dark?'已开启':'已关闭';if(persist)writeStoredTheme(dark)
+    }
+
+    async function init(){
+      const savedTheme=readStoredTheme();setTheme(savedTheme?savedTheme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,false);
+      state.manifest=await fetchJson('data/dynasties/manifest.json');readUrl();el('version').textContent=state.manifest.version;el('archive-summary').textContent=`${state.manifest.eventCount}件史事 · ${state.manifest.personCount}人物`;renderMenu();await setView(state.view,false);setUrl('replace');if(state.view==='events'&&state.year!==null)await renderEvents(true)
+    }
+
+    el('dynasty-menu').addEventListener('click',(event)=>{const dynasty=event.target.closest('[data-dynasty]');const period=event.target.closest('[data-period]');if(dynasty)void selectDynasty(dynasty.dataset.dynasty);if(period)void selectPeriod(period.dataset.period)});
+    el('year-nav').addEventListener('click',(event)=>{const button=event.target.closest('[data-year]');if(!button)return;state.year=Number(button.dataset.year);setUrl('push');el(`year-${state.year}`)?.scrollIntoView({block:'start'});el('year-nav').querySelectorAll('button').forEach((item)=>item.classList.toggle('active',item===button))});
+    el('event-list').addEventListener('click',(event)=>{const button=event.target.closest('[data-event]');if(button)void toggleEvent(button)});
+    el('event-search').addEventListener('input',(event)=>{state.eventQuery=event.target.value.trim();void renderEvents()});
+    el('people-search').addEventListener('input',(event)=>{state.peopleQuery=event.target.value.trim();void renderPeople()});
+    document.querySelector('.view-tabs').addEventListener('click',(event)=>{const button=event.target.closest('[data-view]');if(button)void setView(button.dataset.view)});
+    el('theme-toggle').addEventListener('click',(event)=>setTheme(event.currentTarget.getAttribute('aria-checked')!=='true'));
+    el('menu-button').addEventListener('click',()=>{const open=document.body.classList.toggle('menu-open');el('menu-button').setAttribute('aria-expanded',String(open))});
+    el('overlay').addEventListener('click',closeMenu);
+    addEventListener('popstate',()=>{readUrl();renderMenu();void setView(state.view,false)});
+    init().catch((error)=>{el('main').innerHTML=`<div class="fatal"><b>静态资料加载失败</b><p>${escapeHtml(error.message)}</p><p>请确认入口文件和 data/dynasties 资料目录完整。</p></div>`});
+  </script>
+</body>
+</html>

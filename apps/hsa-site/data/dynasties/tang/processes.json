@@ -1,0 +1,2784 @@
+{
+  "tang-0619-baibi": {
+    "eventId": "tang-0619-baibi",
+    "title": "柏壁对峙：唐军切断宋金刚粮道",
+    "span": "武德二年十一月—三年春（619—620）",
+    "overview": "柏壁战事的核心不是一场即时决战，而是李世民选择渡河驻军、依托营垒消耗宋金刚，随后吸收尉迟敬德等降将并等待刘武周集团因粮道受阻而北撤。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-0619-baibi-process-01",
+        "phase": "河东防线重组",
+        "date": "武德二年十一月",
+        "title": "李世民渡河，选择柏壁作为支点",
+        "summary": "唐军不急于正面追击宋金刚，而是渡过黄河在柏壁驻军，控制渡口和南北交通。",
+        "narrative": "刘武周、宋金刚已经深入河东，唐军如果只在平原追击，容易被对方利用机动和补给优势。李世民把军队推进到柏壁，利用黄河、汾河和山谷道路形成防线；宋金刚需要继续维持南下部队的粮食与兵员，却无法轻易把唐军从营垒中引出。",
+        "places": [
+          "黄河",
+          "柏壁",
+          "汾河"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "渡过黄河并在柏壁驻军，控制渡口和进入河东的交通节点。",
+            "target": "柏壁",
+            "result": "把战场从追逐战变成围绕粮道和营垒的消耗战。"
+          },
+          {
+            "personId": "song-jingang",
+            "personName": "宋金刚",
+            "role": "刘武周部主将",
+            "action": "维持河东南下军队并寻找迫使唐军出营的办法。",
+            "target": "河东、汾河",
+            "result": "南下军队的兵力优势受到固定粮道的限制。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "宋金刚部将",
+            "action": "在河东战线继续担任骑兵将领，观察唐军驻军与宋军补给变化。",
+            "target": "河东",
+            "result": "其部成为双方争取和战场转换的重要力量。"
+          }
+        ],
+        "consequence": "唐军建立阻断南下粮运的支点，宋金刚无法轻易绕过柏壁继续推进。",
+        "transition": "双方进入营垒对峙，唐军以等待和截粮替代仓促决战。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "柏壁具体营址和驻军规模在不同版本中有异文；"
+        ],
+        "parentEventId": "tang-0619-baibi",
+        "sequence": 1,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0619-baibi-process-02",
+        "phase": "营垒对峙",
+        "date": "武德二年冬",
+        "title": "唐军坚壁，宋军多次试探未能破局",
+        "summary": "李世民把主力置于营垒内，宋金刚试图以进攻或诱战改变局面，双方战事转为局部交锋。",
+        "narrative": "李世民克制追击冲动，宋金刚不断寻找唐军薄弱处；尉迟敬德等前线将领参与侦察、突击与护粮，战局的关键逐步从单次冲锋转向谁能维持更长补给线。",
+        "places": [
+          "柏壁",
+          "汾河东岸",
+          "河东军道"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "命军队坚壁待机，限制无准备的出营决战。",
+            "target": "柏壁营",
+            "result": "唐军保持完整战力并继续威胁宋军粮运。"
+          },
+          {
+            "personId": "song-jingang",
+            "personName": "宋金刚",
+            "role": "刘武周部主将",
+            "action": "以局部进攻和机动试探唐军营垒，试图迫使李世民改变部署。",
+            "target": "柏壁外围",
+            "result": "没有快速击破柏壁，宋军补给压力继续累积。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "宋金刚部将",
+            "action": "参与河东前线的侦察与战斗，维持宋军局部机动。",
+            "target": "汾河、河东军道",
+            "result": "宋军仍能保持局部主动，但无法解除唐军对粮道的威胁。"
+          }
+        ],
+        "consequence": "唐军以时间换空间，宋军的南下战果无法转化为稳定占领。",
+        "transition": "唐军开始寻找切断粮道和分化宋军将领的机会。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "局部交锋名称、次数与参战部将有异文；"
+        ],
+        "parentEventId": "tang-0619-baibi",
+        "sequence": 2
+      },
+      {
+        "id": "tang-0619-baibi-process-03",
+        "phase": "粮道争夺",
+        "date": "武德二年冬—三年初",
+        "title": "柏壁位置压迫宋军南北粮运",
+        "summary": "唐军控制河渡和谷口，宋金刚军必须在前线作战与后方运粮之间反复调动。",
+        "narrative": "宋军的优势来自连续南下和对河东州县的控制，但这些州县需要粮食、马匹和兵员补充。李世民把柏壁作为阻断点，不急于收复每一座州县，而是让宋军的前锋与后方之间拉长距离；宋金刚不得不把兵力用于护粮、守渡和维持占领区。",
+        "places": [
+          "柏壁",
+          "黄河渡口",
+          "河东州县"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "控制柏壁及相邻渡口，反复袭扰宋军运输和前沿据点。",
+            "target": "柏壁、黄河",
+            "result": "宋军继续南下的粮运成本上升。"
+          },
+          {
+            "personId": "song-jingang",
+            "personName": "宋金刚",
+            "role": "刘武周部主将",
+            "action": "分配兵力保护粮道并维持河东占领区，不能把全部力量用于攻营。",
+            "target": "河东州县",
+            "result": "宋军的战场主动性被补给任务分割。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "宋军前线将领",
+            "action": "承担护粮、侦察和前线机动作战任务。",
+            "target": "黄河、汾河",
+            "result": "局部行动延缓唐军推进，但无法从根本上解除粮道压力。"
+          }
+        ],
+        "consequence": "补给成为柏壁战局的主变量，宋金刚的军队规模越大，维持成本越高。",
+        "transition": "唐军等待宋军粮尽和内部转向，再把局部优势转为追击。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [],
+        "parentEventId": "tang-0619-baibi",
+        "sequence": 3,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0619-baibi-process-04",
+        "phase": "粮道争夺",
+        "date": "武德三年春",
+        "title": "宋军粮运受阻，前线开始后撤",
+        "summary": "随着粮道被持续压迫，宋金刚军难以维持南线，刘武周集团的河东扩张进入逆转。",
+        "narrative": "柏壁对峙并未以一夜间的全军溃败结束，而是先表现为宋军补给困难、攻势减弱和据点逐步放弃。李世民判断对手已不能保持原有阵形后，开始准备从营垒出击；宋金刚则需要在保存主力和守住占领区之间取舍。",
+        "places": [
+          "柏壁",
+          "河东",
+          "汾河谷地"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "根据宋军粮运变化调整部署，准备由坚壁转为主动追击。",
+            "target": "柏壁",
+            "result": "唐军掌握从防守转攻势的时机。"
+          },
+          {
+            "personId": "song-jingang",
+            "personName": "宋金刚",
+            "role": "刘武周部主将",
+            "action": "在粮道受压后收缩前线、寻找向晋阳方向撤退的路线。",
+            "target": "河东—晋阳",
+            "result": "南下战果开始丢失，军队进入被动转移。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "宋军将领",
+            "action": "负责部分撤退和前锋掩护，维持军队不至于立即崩散。",
+            "target": "河东谷地",
+            "result": "宋军仍能组织后撤，但无法恢复南进攻势。"
+          }
+        ],
+        "consequence": "宋金刚从进攻方变成需要保存主力的撤退方，唐军获得追击窗口。",
+        "transition": "李世民出营追击，战事连接到雀鼠谷和河东收复。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "撤退开始的具体日期和各部先后有异文；把“粮尽”理解为单一瞬间会掩盖过程。"
+        ],
+        "parentEventId": "tang-0619-baibi",
+        "sequence": 4
+      },
+      {
+        "id": "tang-0619-baibi-process-05",
+        "phase": "反攻与阵营转向",
+        "date": "武德三年春",
+        "title": "尉迟敬德等河东将领转归唐军",
+        "summary": "宋军阵营在持续后撤和粮运危机下出现转向，尉迟敬德等将领的归唐改变了秦王府的作战资源。",
+        "narrative": "宋金刚军北撤时，尉迟敬德、寻相等率所部转归唐军；李世民接纳其部众，并把尉迟敬德编入秦王府军队。尉迟敬德随后随唐军继续追击刘武周、宋金刚残部。",
+        "places": [
+          "河东",
+          "柏壁",
+          "晋南"
+        ],
+        "actorActions": [
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "原刘武周部将、后归唐",
+            "action": "在河东战线转归唐军，带来对宋军道路、营垒和将领关系的了解。",
+            "target": "河东",
+            "result": "唐军增加熟悉河东战场的骑兵将领。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "接纳尉迟敬德并把降将纳入秦王府军事网络。",
+            "target": "柏壁、晋南",
+            "result": "阵营转换转为唐军可直接使用的作战资源。"
+          },
+          {
+            "personId": "song-jingang",
+            "personName": "宋金刚",
+            "role": "刘武周部主将",
+            "action": "在部将转向和粮运断裂后继续率主力北撤。",
+            "target": "河东—晋阳",
+            "result": "宋军指挥与信任基础受到削弱。"
+          }
+        ],
+        "consequence": "唐军获得将领与情报优势，刘武周集团的河东防线进一步松动。",
+        "transition": "宋金刚向晋阳、雀鼠谷方向撤退，唐军进入连续追击。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "尉迟敬德归唐的具体时间点和归附过程有不同叙述；此处只确认其由刘武周部转入唐军。"
+        ],
+        "parentEventId": "tang-0619-baibi",
+        "sequence": 5,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0619-baibi-process-06",
+        "phase": "反攻与阵营转向",
+        "date": "武德三年春—夏",
+        "title": "唐军出柏壁追击，河东战线转入收复",
+        "summary": "宋金刚北撤后，李世民由柏壁出击并沿谷地追击，柏壁对峙连接到唐军收复晋阳和河东。",
+        "narrative": "当宋军无法继续维持南线，柏壁的防守价值转化为唐军反攻的出发点。李世民沿雀鼠谷等通道追击，宋金刚军队在撤退中失去部分据点；刘武周后来北逃突厥，河东州县逐步回到唐朝控制，柏壁因此是一次战役链条中的转折，而非孤立的营地名称。",
+        "places": [
+          "柏壁",
+          "雀鼠谷",
+          "晋阳",
+          "河东"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "由柏壁转入追击，沿山谷和交通线打击北撤宋军。",
+            "target": "柏壁—雀鼠谷—晋阳",
+            "result": "唐军重新取得河东战场主动并收复失地。"
+          },
+          {
+            "personId": "song-jingang",
+            "personName": "宋金刚",
+            "role": "刘武周部主将",
+            "action": "率残部向北撤退，试图保存军队并回到刘武周控制区。",
+            "target": "雀鼠谷、晋阳",
+            "result": "河东南部防线崩解，南下扩张结束。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "归唐将领",
+            "action": "在唐军反攻阶段参与河东追击和后续军事行动。",
+            "target": "河东",
+            "result": "其阵营转变成为唐军收复河东的一部分。"
+          }
+        ],
+        "consequence": "柏壁对峙以唐军反攻、河东收复和刘武周北逃为阶段性结局。",
+        "transition": "唐朝的统一战争转向洛阳与河北等更大政治中心。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "柏壁战事与雀鼠谷追击常被后世合并叙述；"
+        ],
+        "parentEventId": "tang-0619-baibi",
+        "sequence": 6,
+        "certainty": "confirmed"
+      }
+    ]
+  },
+  "tang-0621-hulao": {
+    "eventId": "tang-0621-hulao",
+    "title": "虎牢之战：阻援、列阵与窦建德被俘",
+    "span": "武德四年二月—五月（621）",
+    "overview": "虎牢之战发生在唐军围洛阳与夏军西援的交叉处：李世民分兵继续围城、亲率精锐据虎牢，以等待疲敝、抢占渡口和突然出击击破窦建德，随后迫使王世充失去外援。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-0621-hulao-process-01",
+        "phase": "援军进入战场",
+        "date": "武德四年二月—三月",
+        "title": "窦建德西援洛阳，李世民分兵据虎牢",
+        "summary": "王世充求援后，窦建德率夏军从河北南下；李世民留下部分兵力围洛阳，亲自率精锐控制虎牢。",
+        "narrative": "唐军此前已经把洛阳围困在外围道路和粮区之间，王世充若单独守城，失守风险不断上升。窦建德从河北出兵西援，迫使李世民在“继续围城”和“阻止援军”之间分配兵力；虎牢扼守汜水和通往洛阳的道路，成为决定援军能否与郑军会合的关口。",
+        "places": [
+          "洛阳",
+          "虎牢",
+          "洺州",
+          "汜水"
+        ],
+        "actorActions": [
+          {
+            "personId": "dou-jiande",
+            "personName": "窦建德",
+            "role": "夏王",
+            "action": "率夏军离开河北，向洛阳方向推进以解王世充之围。",
+            "target": "河北—虎牢",
+            "result": "战场从洛阳城外扩展到虎牢、汜水一线。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "留下围洛阳军队，亲率精锐东据虎牢，准备切断夏军西进。",
+            "target": "洛阳、虎牢",
+            "result": "唐军同时维持围城和阻援两条作战线。"
+          },
+          {
+            "personId": "wang-shichong",
+            "personName": "王世充",
+            "role": "郑王",
+            "action": "向窦建德求援并继续依托洛阳城防坚持。",
+            "target": "洛阳",
+            "result": "郑政权暂时获得外部援军希望，但无法解除唐军围城。"
+          }
+        ],
+        "consequence": "虎牢成为夏军与郑军能否会合的瓶颈，李世民掌握选择战场的机会。",
+        "transition": "夏军抵达虎牢外围，双方进入隔汜水对峙。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "夏军兵力和行军路线数字有异文；"
+        ],
+        "parentEventId": "tang-0621-hulao",
+        "sequence": 1,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0621-hulao-process-02",
+        "phase": "虎牢对峙",
+        "date": "武德四年三—四月",
+        "title": "唐军守关，夏军无法迫使其离开虎牢",
+        "summary": "窦建德军在虎牢以东布阵，李世民依关隘和水道防守，双方暂时避免仓促决战。",
+        "narrative": "李世民的战术。窦建德必须向西展示援救洛阳的决心，却不能直接越过唐军据守的关口；王世充在洛阳等待援军，无法把城内压力转化为外线主动。",
+        "places": [
+          "虎牢",
+          "汜水",
+          "洛阳东郊"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "依托虎牢关、汜水和山地保持防守，不以少量兵力冒险出战。",
+            "target": "虎牢",
+            "result": "夏军被迫在关外消耗，无法迅速与洛阳郑军会合。"
+          },
+          {
+            "personId": "dou-jiande",
+            "personName": "窦建德",
+            "role": "夏王",
+            "action": "在关外列阵并多次展示进攻意图，试图引出唐军。",
+            "target": "汜水东岸",
+            "result": "唐军不离关，夏军的粮秣和士气压力增加。"
+          },
+          {
+            "personId": "wang-shichong",
+            "personName": "王世充",
+            "role": "郑王",
+            "action": "在洛阳坚持城防并等待夏军突破虎牢。",
+            "target": "洛阳",
+            "result": "郑军继续被围，外援仍停留在关外。"
+          }
+        ],
+        "consequence": "对峙把主动权交给守关方，夏军的援救时间越长，战斗条件越不利。",
+        "transition": "唐军侦察到夏军疲敝和阵形变化后，准备在汜水选择出击时机。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "对峙持续天数、夏军每日列阵与粮运状况的叙述不完全一致。"
+        ],
+        "parentEventId": "tang-0621-hulao",
+        "sequence": 2
+      },
+      {
+        "id": "tang-0621-hulao-process-03",
+        "phase": "虎牢对峙",
+        "date": "武德四年五月前",
+        "title": "唐军侦察夏军疲敝，准备抢占渡口",
+        "summary": "李世民判断窦建德军队远来疲惫且列阵松动，计划以少量部队牵制，再集中兵力渡汜水突击。",
+        "narrative": "李世民观察夏军出营、列阵和到汜水取水的活动，判断其久列疲惫，遂安排少量骑兵先行挑战，并令秦叔宝、程知节等随主力准备渡河。夏军阵列松动后，唐军由守关转为抢渡突击。",
+        "places": [
+          "虎牢",
+          "汜水",
+          "夏军营地"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "侦察夏军疲态，制定从汜水渡河、侧击夏军阵列的方案。",
+            "target": "虎牢、汜水",
+            "result": "唐军获得以小部牵制、大部突击的战术窗口。"
+          },
+          {
+            "personId": "qin-shubao",
+            "personName": "秦叔宝",
+            "role": "秦王府将领",
+            "action": "随李世民部署突击与追击部队，准备在渡河后冲击夏军。",
+            "target": "汜水",
+            "result": "唐军的突击力量能够在短时间内集中。"
+          },
+          {
+            "personId": "cheng-zhijie",
+            "personName": "程知节",
+            "role": "秦王府将领",
+            "action": "参与秦王府精锐的战场编组和冲击。",
+            "target": "虎牢—汜水",
+            "result": "程知节被编入渡河后实施突击的秦王府精锐。"
+          },
+          {
+            "personId": "dou-jiande",
+            "personName": "窦建德",
+            "role": "夏王",
+            "action": "继续在关外维持大军阵列并准备向虎牢施压。",
+            "target": "夏军营地",
+            "result": "夏军阵列在疲敝状态下暴露出被突然渡击的风险。"
+          }
+        ],
+        "consequence": "唐军把战术主动权从关口防守转到渡河突击，夏军仍未完成有效反制。",
+        "transition": "五月决战中，唐军渡汜水并从侧翼冲击夏军阵列。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "具体侦察方式和秦王府将领的站位有异文；保留“待疲出击”的共同叙事。"
+        ],
+        "parentEventId": "tang-0621-hulao",
+        "sequence": 3,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0621-hulao-process-04",
+        "phase": "虎牢决战",
+        "date": "武德四年五月",
+        "title": "唐军渡汜水，夏军阵列被突破",
+        "summary": "李世民选择夏军疲敝时出击，唐军渡汜水后冲击夏军前部，夏军阵形迅速松动。",
+        "narrative": "决战开始时，唐军并非从正面硬攻虎牢外的完整夏军，而是利用夏军列阵、取水和移动间隙突然渡汜水。李世民率军冲击，秦叔宝、程知节等随军突入；窦建德试图重新组织部众，但夏军在狭窄通道和突击压力下无法保持原有阵形。",
+        "places": [
+          "汜水",
+          "虎牢",
+          "夏军阵地"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "率军抢渡汜水并向夏军前部发起突然攻击。",
+            "target": "汜水",
+            "result": "夏军阵形被切开，唐军从关口防守转为战场追击。"
+          },
+          {
+            "personId": "qin-shubao",
+            "personName": "秦叔宝",
+            "role": "秦王府将领",
+            "action": "带领精锐冲击夏军阵列并追击溃退部众。",
+            "target": "夏军阵地",
+            "result": "夏军无法在前线重新结阵。"
+          },
+          {
+            "personId": "cheng-zhijie",
+            "personName": "程知节",
+            "role": "秦王府将领",
+            "action": "随主力完成渡河和侧翼冲击，扩大战果。",
+            "target": "汜水—虎牢",
+            "result": "唐军突击从局部突破变成整体溃散压力。"
+          },
+          {
+            "personId": "dou-jiande",
+            "personName": "窦建德",
+            "role": "夏王",
+            "action": "试图在战场上召集部众、恢复阵列并阻止唐军推进。",
+            "target": "虎牢东部",
+            "result": "未能阻止夏军溃败，个人指挥中心被唐军逼近。"
+          }
+        ],
+        "consequence": "夏军主力崩溃，窦建德被唐军俘获，洛阳郑政权失去外援。",
+        "transition": "唐军把俘获窦建德和战场胜利转化为对洛阳的最后施压。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "夏军伤亡和俘获人数有夸张异文；"
+        ],
+        "parentEventId": "tang-0621-hulao",
+        "sequence": 4
+      },
+      {
+        "id": "tang-0621-hulao-process-05",
+        "phase": "虎牢决战",
+        "date": "武德四年五月",
+        "title": "窦建德被俘，王世充的援军路线断绝",
+        "summary": "窦建德被押往长安，王世充在洛阳无法再等待外部援军，只能面对唐军继续围城。",
+        "narrative": "虎牢战败的直接军事后果是夏军不能继续向洛阳推进，窦建德本人被俘成为唐廷处置和宣传的政治资源。王世充仍控制洛阳城，但他原本希望通过夏军从东面打开通道的计划已经失败；李世民可把虎牢精锐重新用于围城和劝降。",
+        "places": [
+          "虎牢",
+          "洛阳",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "dou-jiande",
+            "personName": "窦建德",
+            "role": "夏王、被俘者",
+            "action": "在虎牢败阵后被唐军俘获并押送离开战场。",
+            "target": "虎牢—长安",
+            "result": "夏政权失去最高统帅和援洛阳的军队。"
+          },
+          {
+            "personId": "wang-shichong",
+            "personName": "王世充",
+            "role": "郑王",
+            "action": "在洛阳继续守城，无法再依靠窦建德打通外线。",
+            "target": "洛阳",
+            "result": "郑政权的粮道、援军和谈判空间同步缩小。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "控制虎牢和夏军俘虏，转回对洛阳的围困与招降。",
+            "target": "虎牢、洛阳",
+            "result": "唐军把野战胜利转成攻城政治压力。"
+          }
+        ],
+        "consequence": "洛阳成为孤城，郑政权的生存从外援问题转为城内粮秣与投降条件问题。",
+        "transition": "王世充向唐军出降，郑、夏政权在后续数月结束。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [],
+        "parentEventId": "tang-0621-hulao",
+        "sequence": 5,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0621-hulao-process-06",
+        "phase": "洛阳降服",
+        "date": "武德四年五月—七月",
+        "title": "王世充降唐，洛阳并入唐的统一战争",
+        "summary": "虎牢胜利后，王世充失去窦建德援助并向唐军出降，洛阳宫城与州县转入唐朝管理。",
+        "narrative": "唐军没有在虎牢战后立即把所有河北旧部视为已经消失，而是先利用窦建德被俘和洛阳孤立迫使王世充谈判。王世充出降后，唐军接管洛阳宫城、粮仓和官署；窦建德旧部仍在河北保有组织能力。",
+        "places": [
+          "洛阳",
+          "虎牢",
+          "长安",
+          "河北"
+        ],
+        "actorActions": [
+          {
+            "personId": "wang-shichong",
+            "personName": "王世充",
+            "role": "郑王",
+            "action": "在外援断绝、洛阳围困持续后向唐军出降。",
+            "target": "洛阳",
+            "result": "郑政权中央结束，洛阳转入唐军控制。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、唐军主将",
+            "action": "接受王世充投降并接管洛阳城防、宫城和粮运节点。",
+            "target": "洛阳",
+            "result": "唐朝获得中原政治中心与继续统一河北的出发点。"
+          },
+          {
+            "personId": "dou-jiande",
+            "personName": "窦建德",
+            "role": "夏王、被俘者",
+            "action": "其被俘状态使夏军不能再以政权名义救援洛阳。",
+            "target": "长安",
+            "result": "郑、夏两个中央政权相继失去独立运作能力。"
+          }
+        ],
+        "consequence": "唐朝取得洛阳和中原核心区。",
+        "transition": "下一阶段的冲突从郑夏中央转向河北旧部与唐朝之间的秩序重建。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "parentEventId": "tang-0621-hulao",
+        "sequence": 6
+      }
+    ]
+  },
+  "tang-0626-xuanwumen": {
+    "eventId": "tang-0626-xuanwumen",
+    "title": "玄武门之变：东宫、秦王府与宫门控制",
+    "span": "武德九年六月初四（626）及其前后",
+    "overview": "玄武门之变由东宫与秦王府长期竞争、突厥压力和宫门设伏相接，经历入宫、射杀、控制太极宫与迫使李渊重排继承几个阶段；“一日政变”不能抹平此前的政治积累。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-0626-xuanwumen-process-01",
+        "phase": "储位冲突升级",
+        "date": "武德七—九年（624—626）",
+        "title": "东宫与秦王府围绕储位和军功持续竞争",
+        "summary": "李建成拥有太子名位，李世民凭统一战争军功和秦王府网络扩大影响，李元吉逐渐靠向东宫。",
+        "narrative": "唐建立后，李建成负责东宫与部分朝廷事务，李世民则在河东、洛阳、河北战争中形成独立军事威望。李元吉的军事位置和对东宫的支持，使秦王府感到宫廷与战场资源正在合流。",
+        "places": [
+          "长安",
+          "东宫",
+          "秦王府"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-jiancheng",
+            "personName": "李建成",
+            "role": "皇太子",
+            "action": "依托东宫名位和朝廷官署维持继承人地位，争取宗室与官员支持。",
+            "target": "东宫、长安",
+            "result": "东宫形成与秦王府相对的政治中心。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王",
+            "action": "凭统一战争军功和秦王府属官网络扩大在朝廷、军队中的影响。",
+            "target": "秦王府、长安",
+            "result": "秦王府具备独立行动和快速集结的能力。"
+          },
+          {
+            "personId": "li-yuanji",
+            "personName": "李元吉",
+            "role": "齐王",
+            "action": "在东宫与秦王府竞争中逐步支持李建成一方，并承担军事与宫廷角色。",
+            "target": "长安、太原方向",
+            "result": "东宫一方获得额外宗室与军队资源。"
+          }
+        ],
+        "consequence": "储位争夺从个人争宠转为两套军政网络的安全冲突。",
+        "transition": "突厥逼近和宫廷人事变化使双方认为必须先控制皇帝与宫门。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "东宫与秦王府具体谋害计划的先后、参与者和证据在史籍中有不同叙述。"
+        ],
+        "parentEventId": "tang-0626-xuanwumen",
+        "sequence": 1,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0626-xuanwumen-process-02",
+        "phase": "储位冲突升级",
+        "date": "武德九年六月初前",
+        "title": "突厥压力与宫廷控诉加速决断",
+        "summary": "北方边患、将领归属和宫廷互相指控叠加，李世民向李渊申诉东宫威胁，东宫也试图削弱秦王府。",
+        "narrative": "武德九年突厥南下使唐廷必须迅速处理军事指挥和宗室关系，但边患同时增加了谁掌兵、谁能调动禁军的危险。李世民向李渊陈述东宫与齐王的威胁，李建成一方则在宫廷中争取先发制人的处置；长孙无忌、尉迟敬德等秦王府核心人物开始讨论直接控制宫门的方案。",
+        "places": [
+          "长安",
+          "太极宫",
+          "玄武门"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王",
+            "action": "向李渊申诉东宫和齐王对秦王府的压迫，并组织亲信应对。",
+            "target": "太极宫、秦王府",
+            "result": "秦王府把宫廷争端转化为需要先发制人的安全行动。"
+          },
+          {
+            "personId": "li-jiancheng",
+            "personName": "李建成",
+            "role": "皇太子",
+            "action": "利用太子身份处理朝廷和禁军关系，试图限制秦王府的独立军力。",
+            "target": "东宫、太极宫",
+            "result": "东宫与秦王府的相互猜疑进一步公开化。"
+          },
+          {
+            "personId": "li-yuanji",
+            "personName": "李元吉",
+            "role": "齐王",
+            "action": "支持东宫一方并参与对秦王府的政治、军事压力。",
+            "target": "长安",
+            "result": "李元吉与李建成共同对秦王府施加政治和军事压力。"
+          },
+          {
+            "personId": "zhangsun-wuji",
+            "personName": "长孙无忌",
+            "role": "秦王府核心属官",
+            "action": "参与秦王府内部谋划，推动李世民采取可控制宫门的行动。",
+            "target": "秦王府、玄武门",
+            "result": "玄武门出现由秦王府主动设伏的组织准备。"
+          }
+        ],
+        "consequence": "双方从争取皇帝裁决转向争夺宫城入口和禁军控制。",
+        "transition": "秦王府决定在玄武门内设伏，等待东宫与齐王进入宫城路线。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [],
+        "parentEventId": "tang-0626-xuanwumen",
+        "sequence": 2,
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-0626-xuanwumen-process-03",
+        "phase": "宫门设伏",
+        "date": "武德九年六月初四清晨",
+        "title": "秦王府人员进入玄武门设伏",
+        "summary": "李世民、长孙无忌等把亲信和弓弩手布置在玄武门内，等待李建成、李元吉入朝。",
+        "narrative": "玄武门行动的决定性前提是位置：秦王府人员提前进入宫门，利用门内空间和守卫制度获得近距离优势。李世民亲自到场，长孙无忌参与组织，尉迟敬德等武将携带兵力；李建成和李元吉按照入宫路线前来，尚未意识到交战地点已经由宫廷议事转为设伏现场。",
+        "places": [
+          "玄武门",
+          "太极宫北门",
+          "长安宫城"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、设伏主导者",
+            "action": "率亲信先进入玄武门并选择近距离控制东宫、齐王的路线。",
+            "target": "玄武门",
+            "result": "秦王府掌握先手和门内地形优势。"
+          },
+          {
+            "personId": "zhangsun-wuji",
+            "personName": "长孙无忌",
+            "role": "秦王府谋划者",
+            "action": "参与安排伏兵、联络秦王府人员并维持行动纪律。",
+            "target": "玄武门",
+            "result": "设伏不是临时冲突，而是有组织的宫门行动。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "秦王府武将",
+            "action": "带领武装人员进入宫门，准备在冲突后控制宫内局势。",
+            "target": "玄武门",
+            "result": "秦王府拥有可以迅速扩大局面的武力。"
+          },
+          {
+            "personId": "li-jiancheng",
+            "personName": "李建成",
+            "role": "皇太子",
+            "action": "按入朝路线接近玄武门，准备进入宫城处理政务。",
+            "target": "玄武门",
+            "result": "在不利地形和信息条件下进入秦王府伏击范围。"
+          }
+        ],
+        "consequence": "玄武门内形成秦王府先手、东宫和齐王后到的局面，冲突不可逆转。",
+        "transition": "李建成、李元吉进入门内后，双方由对峙转为近距离交战。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "伏兵人数、进入宫门的先后和具体站位有异文；"
+        ],
+        "parentEventId": "tang-0626-xuanwumen",
+        "sequence": 3
+      },
+      {
+        "id": "tang-0626-xuanwumen-process-04",
+        "phase": "宫门决战",
+        "date": "武德九年六月初四",
+        "title": "李建成、李元吉在玄武门交战中被杀",
+        "summary": "李世民先后与李建成、李元吉发生交战，李建成和李元吉死亡，东宫核心失去首领。",
+        "narrative": "双方在玄武门内发生近战。李世民射杀李建成，尉迟敬德在追击中杀死李元吉；东宫和齐王府同时失去首领，秦王府夺得宫门战场的决定性优势。",
+        "places": [
+          "玄武门",
+          "临湖殿附近",
+          "太极宫"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王",
+            "action": "在玄武门伏击中与李建成、李元吉交战并击杀李建成。",
+            "target": "玄武门",
+            "result": "东宫首领死亡，秦王府取得宫门战场优势。"
+          },
+          {
+            "personId": "li-jiancheng",
+            "personName": "李建成",
+            "role": "皇太子",
+            "action": "进入玄武门后与秦王府发生武装冲突，最终被杀。",
+            "target": "玄武门",
+            "result": "东宫失去皇太子和直接继承人。"
+          },
+          {
+            "personId": "li-yuanji",
+            "personName": "李元吉",
+            "role": "齐王",
+            "action": "在冲突中试图反击、逃离或转向李世民，最终被秦王府武将杀死。",
+            "target": "玄武门",
+            "result": "支持东宫的宗室军事力量被一并解除。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "秦王府武将",
+            "action": "率武装人员追击并杀死李元吉，随后控制宫内关键地点。",
+            "target": "玄武门、太极宫",
+            "result": "秦王府迅速消除东宫一方的反击可能。"
+          }
+        ],
+        "consequence": "东宫与齐王府的最高层同时瓦解。",
+        "transition": "秦王府把兵力从宫门冲突转向控制太极宫、皇帝和东宫旧部。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "具体杀人顺序、箭射细节和参与者名单有异文；"
+        ],
+        "parentEventId": "tang-0626-xuanwumen",
+        "sequence": 4
+      },
+      {
+        "id": "tang-0626-xuanwumen-process-05",
+        "phase": "宫门决战",
+        "date": "武德九年六月初四当日",
+        "title": "尉迟敬德入宫，李渊被迫面对既成事实",
+        "summary": "尉迟敬德携甲入见李渊并报告东宫、齐王已死，李世民的军事实控转化为皇帝必须处理的政治事实。",
+        "narrative": "玄武门冲突后。尉迟敬德以武装身份进入太极宫；李渊面对宫门已被秦王府掌握、两名儿子死亡的事实，只能把继承和军政安排交给新的权力中心。",
+        "places": [
+          "太极宫",
+          "玄武门",
+          "长安宫城"
+        ],
+        "actorActions": [
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "秦王府武将",
+            "action": "持兵器入宫向李渊报告事变，并要求皇帝下令稳定宫城。",
+            "target": "太极宫",
+            "result": "秦王府把宫门胜利转成对皇帝中枢的直接控制。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王",
+            "action": "留在宫城掌握兵力，等待李渊承认新的继承安排。",
+            "target": "玄武门、太极宫",
+            "result": "东宫旧部失去组织反击的时间。"
+          },
+          {
+            "personId": "li-yuan",
+            "personName": "李渊",
+            "role": "唐高祖",
+            "action": "在得知李建成、李元吉死亡后召集大臣，确认必须重新安排太子和朝政。",
+            "target": "太极宫",
+            "result": "皇帝名义仍在，但实际权力平衡已被秦王府改写。"
+          },
+          {
+            "personId": "zhangsun-wuji",
+            "personName": "长孙无忌",
+            "role": "秦王府核心属官",
+            "action": "协助秦王府维持宫门、东宫和军队之间的联系。",
+            "target": "长安宫城",
+            "result": "政变没有因门内战斗结束而失去控制。"
+          }
+        ],
+        "consequence": "政变由武装冲突进入继承程序，李渊必须在短时间内确认新太子。",
+        "transition": "三日后李世民被立为太子，玄武门事变进入制度化收束。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "李渊在宫内的具体言辞和是否主动退让存在不同叙述；"
+        ],
+        "parentEventId": "tang-0626-xuanwumen",
+        "sequence": 5
+      },
+      {
+        "id": "tang-0626-xuanwumen-process-06",
+        "phase": "继承程序重组",
+        "date": "武德九年六月—八月",
+        "title": "李世民立为太子并受禅即位",
+        "summary": "李渊先立李世民为太子，随后把帝位禅让给他；玄武门的军事胜利完成为唐太宗即位。",
+        "narrative": "李建成、李元吉死后，李渊需要通过太子册立、东宫人事和禅让程序把宫门既成事实转为朝廷可执行的秩序。李世民接收太子名位并处理东宫旧属，八月受禅即皇帝位；魏征后来被重新任用。",
+        "places": [
+          "长安",
+          "显德殿",
+          "东宫"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-yuan",
+            "personName": "李渊",
+            "role": "唐高祖",
+            "action": "立李世民为太子，随后以禅让方式退出皇帝位。",
+            "target": "长安、显德殿",
+            "result": "唐朝最高名义权力转入李世民。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "秦王、皇太子、唐太宗",
+            "action": "接受太子与皇帝名位，重组东宫和中央官僚。",
+            "target": "长安",
+            "result": "玄武门的胜负转化为新的皇帝统治。"
+          },
+          {
+            "personId": "zhangsun-wuji",
+            "personName": "长孙无忌",
+            "role": "秦王府核心属官",
+            "action": "继续参与秦王府转为东宫、皇帝班底的人事组织。",
+            "target": "东宫、长安",
+            "result": "政变集团转为新朝廷的核心执行网络。"
+          },
+          {
+            "personId": "yuchi-jingde",
+            "personName": "尉迟敬德",
+            "role": "秦王府武将",
+            "action": "以玄武门功劳进入新朝廷的功臣秩序。",
+            "target": "长安",
+            "result": "军事支持被纳入皇帝的正式奖赏和统治体系。"
+          }
+        ],
+        "consequence": "唐朝完成一次由宗室竞争引发的皇位重组，李世民开始以皇帝身份处理边患和官僚整合。",
+        "transition": "玄武门之后的政治任务转为吸收旧东宫、稳定禁军与应对突厥压力。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "disputes": [
+          "受禅礼仪、李渊退位意愿和功臣封赏细节存在不同记载；"
+        ],
+        "parentEventId": "tang-0626-xuanwumen",
+        "sequence": 6,
+        "certainty": "confirmed"
+      }
+    ]
+  },
+  "tang-0630-eastern-tujue": {
+    "eventId": "tang-0630-eastern-tujue",
+    "title": "东突厥败亡：渭水会盟后的边疆反攻",
+    "span": "武德九年—贞观四年（626—630）",
+    "overview": "东突厥败亡经历渭水会盟后的暂时缓和、边境防御、突厥内部关系变化、唐军北进和颉利可汗被擒，之后还要处理突厥部众安置；它不是单次突袭即可概括的过程。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-0630-eastern-tujue-process-01",
+        "phase": "渭水危机后的重组",
+        "date": "武德九年八月—九月（626）",
+        "title": "颉利进抵渭水，唐廷以会盟换取撤军",
+        "summary": "李世民即位初，颉利可汗与突利可汗率军逼近长安，唐廷在便桥与其交涉并暂时撤军。",
+        "narrative": "玄武门事变和皇位更替使唐廷短期处在防务脆弱期，颉利、突利可汗趁机南下至渭水。李世民亲自出城或在便桥附近与突厥交涉，双方没有展开长安城下的全面会战，而是通过盟誓、财物和撤军安排争取时间；这场会盟缓解了当年的危机，却没有消除东突厥对唐北方边州的压力。",
+        "places": [
+          "渭水",
+          "便桥",
+          "长安北郊"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "唐太宗",
+            "action": "在长安北面组织防御并与突厥可汗谈判，接受暂时性的和盟安排。",
+            "target": "渭水、便桥",
+            "result": "唐廷避免在政权更替后立即进行高风险会战。"
+          },
+          {
+            "personId": "jieli-qaghan",
+            "personName": "颉利可汗",
+            "role": "东突厥大可汗",
+            "action": "率军推进至渭水附近，以军事压力要求唐廷承诺财物和关系安排。",
+            "target": "渭水",
+            "result": "突厥军队获得撤退条件，但未能攻入长安。"
+          },
+          {
+            "personId": "tuli-qaghan",
+            "personName": "突利可汗",
+            "role": "东突厥小可汗",
+            "action": "随颉利南下并参与突厥方面的军事与外交行动。",
+            "target": "长安北郊",
+            "result": "突厥内部不同首领共同施压唐廷。"
+          }
+        ],
+        "consequence": "唐朝获得重整边防的时间，东突厥则保持对北方边州的威慑。",
+        "transition": "和盟后，李世民把重点放在边军、粮运和突厥内部关系的长期改变。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "便桥位置、盟誓细节和突厥兵力数字有异文；"
+        ],
+        "parentEventId": "tang-0630-eastern-tujue",
+        "sequence": 1
+      },
+      {
+        "id": "tang-0630-eastern-tujue-process-02",
+        "phase": "唐廷重整边防",
+        "date": "626—628",
+        "title": "唐廷修整北边，突厥内部关系出现裂缝",
+        "summary": "渭水会盟后的几年中，唐廷加强边州防御并观察突厥内部的首领冲突，东突厥南下能力开始下降。",
+        "narrative": "和盟并没有让唐朝立即转入北征，李世民先要修复武德末年的边防、粮道和州县秩序。颉利对突利及其他部众的控制并不稳定，突厥内部的继承与分配矛盾给唐廷提供了外交空间；唐朝通过安抚、接纳降众和边境军事行动逐步削弱东突厥的统一动员。",
+        "places": [
+          "并州",
+          "定襄",
+          "漠南"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "唐太宗",
+            "action": "整顿北边军镇、粮运和使者体系，并利用突厥内部矛盾进行分化。",
+            "target": "并州、定襄",
+            "result": "唐军不再只依赖长安临时防守，逐步取得主动。"
+          },
+          {
+            "personId": "jieli-qaghan",
+            "personName": "颉利可汗",
+            "role": "东突厥大可汗",
+            "action": "继续要求唐廷履行会盟关系并维持对部众、属部的控制。",
+            "target": "漠南",
+            "result": "突厥南下压力仍在，但内部调度成本上升。"
+          },
+          {
+            "personId": "tuli-qaghan",
+            "personName": "突利可汗",
+            "role": "东突厥小可汗",
+            "action": "在与颉利的关系紧张时寻求自身部众和地位的安全。",
+            "target": "漠南、唐边",
+            "result": "东突厥内部出现可被唐廷利用的政治分歧。"
+          }
+        ],
+        "consequence": "唐朝从被动求和转向准备北方主动行动，东突厥内部的统一性被削弱。",
+        "transition": "唐军将把边境防御转为对定襄、漠南核心的连续进攻。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "parentEventId": "tang-0630-eastern-tujue",
+        "sequence": 2
+      },
+      {
+        "id": "tang-0630-eastern-tujue-process-03",
+        "phase": "唐军北进",
+        "date": "贞观三年—四年（629—630）初",
+        "title": "李世民命李靖等分道北进",
+        "summary": "唐廷在边防准备完成后发动多路北征，李靖等将领从不同方向接近东突厥核心区域。",
+        "narrative": "李世民在长安统筹出兵和粮运，李靖等将领承担前线机动作战；颉利则必须在保护核心部众、应对唐军和维持属部服从之间来回调度。",
+        "places": [
+          "定襄",
+          "漠南",
+          "阴山南北"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "唐太宗",
+            "action": "决定在东突厥内部矛盾和边防准备成熟后发动多路北征。",
+            "target": "长安、定襄",
+            "result": "唐军由边境防守转为主动寻找东突厥核心。"
+          },
+          {
+            "personId": "li-jing",
+            "personName": "李靖",
+            "role": "唐军将领",
+            "action": "率一路唐军快速进入漠南方向，寻找颉利部众和可乘的退路。",
+            "target": "漠南",
+            "result": "东突厥无法只依靠一条防线阻挡唐军。"
+          },
+          {
+            "personId": "jieli-qaghan",
+            "personName": "颉利可汗",
+            "role": "东突厥大可汗",
+            "action": "调集部众应对多路唐军，并尝试向北撤退保存核心力量。",
+            "target": "漠南、定襄",
+            "result": "东突厥开始失去选择战场和稳定集结的能力。"
+          }
+        ],
+        "consequence": "唐军形成多方向压力，东突厥核心防线被迫不断后移。",
+        "transition": "李靖等部深入后将直接攻击东突厥牙帐和颉利的撤退路线。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "各路唐军出发次序、具体路线和兵力有不同记载；此处只呈现多路北进的结构。"
+        ],
+        "parentEventId": "tang-0630-eastern-tujue",
+        "sequence": 3
+      },
+      {
+        "id": "tang-0630-eastern-tujue-process-04",
+        "phase": "唐军北进",
+        "date": "贞观四年（630）春",
+        "title": "唐军突袭定襄，东突厥核心部众溃散",
+        "summary": "唐军接近定襄和阴山一带，连续打击东突厥据点与部众，颉利被迫放弃原有核心区域。",
+        "narrative": "定襄、阴山一带是东突厥控制漠南和与唐边州联系的关键区域。李靖等部利用快速进军和多路协同，打击颉利的牙帐、粮运与部众；颉利不能像渭水会盟时那样以完整大军南压，只能向北寻找突利或其他部众支援。",
+        "places": [
+          "定襄",
+          "阴山",
+          "漠南"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-jing",
+            "personName": "李靖",
+            "role": "唐军将领",
+            "action": "率军突进定襄方向，攻击东突厥核心据点并追击撤退部众。",
+            "target": "定襄、阴山",
+            "result": "东突厥在漠南的统治节点被连续击破。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "唐太宗",
+            "action": "在后方协调多路军行动、粮运和对降附部众的处置。",
+            "target": "长安、漠南",
+            "result": "唐军能够把局部袭击连续成战略崩解。"
+          },
+          {
+            "personId": "jieli-qaghan",
+            "personName": "颉利可汗",
+            "role": "东突厥大可汗",
+            "action": "放弃部分定襄据点并率核心部众北撤，试图保住汗国领导权。",
+            "target": "定襄—阴山",
+            "result": "东突厥南部控制区迅速瓦解。"
+          }
+        ],
+        "consequence": "东突厥失去漠南核心，颉利从主动出击者变为被追击的流动首领。",
+        "transition": "唐军继续追踪颉利，突利与其他部众的选择将决定汗国是否还能恢复。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "定襄陷落与各部投降的时间先后有异文；"
+        ],
+        "parentEventId": "tang-0630-eastern-tujue",
+        "sequence": 4
+      },
+      {
+        "id": "tang-0630-eastern-tujue-process-05",
+        "phase": "汗国瓦解",
+        "date": "贞观四年（630）春",
+        "title": "颉利被擒，东突厥汗国中央结束",
+        "summary": "颉利在北撤途中被唐军追上并擒获，东突厥作为统一汗国的核心指挥终止。",
+        "narrative": "颉利北撤后仍试图召集部众，但定襄、阴山和漠南的连续失守使其缺乏稳定粮源与骑兵集结地。唐军追击并擒获颉利，李世民随后把汗国中央瓦解与部众安置分开处理；颉利个人被俘。",
+        "places": [
+          "漠南",
+          "定襄",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "jieli-qaghan",
+            "personName": "颉利可汗",
+            "role": "东突厥大可汗",
+            "action": "在核心据点失守后率残部北撤并试图重新集结。",
+            "target": "漠南",
+            "result": "失去稳定根据地后被唐军追上并擒获。"
+          },
+          {
+            "personId": "li-jing",
+            "personName": "李靖",
+            "role": "唐军将领",
+            "action": "持续追击颉利残部并完成对其核心行踪的截断。",
+            "target": "漠南",
+            "result": "唐军取得结束汗国中央指挥的决定性俘获。"
+          },
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "唐太宗",
+            "action": "接收颉利被擒的战果并安排其入唐后的身份与部众处置。",
+            "target": "长安",
+            "result": "军事俘获被转化为唐廷的边疆政治安排。"
+          }
+        ],
+        "consequence": "东突厥汗国中央失去可汗和主力，唐朝取得北方战略主动。",
+        "transition": "唐廷需要处理突厥部众的迁徙、编制、首领任用与边防关系。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "颉利被擒的具体地点、追击路线与部众人数存在异文。"
+        ],
+        "parentEventId": "tang-0630-eastern-tujue",
+        "sequence": 5
+      },
+      {
+        "id": "tang-0630-eastern-tujue-process-06",
+        "phase": "汗国瓦解",
+        "date": "贞观四年以后",
+        "title": "唐廷安置突厥部众，北方秩序进入新阶段",
+        "summary": "李世民把东突厥旧部纳入唐廷的州、府与边防安排，颉利旧政权的崩溃转化为新的边疆治理问题。",
+        "narrative": "东突厥汗国败亡后，唐廷面对的是大批部众、旧首领和边地牧地如何安置的问题。李世民既利用突厥首领管理部众，也把部分人迁入唐境或编入军政体系；这种安排减轻了短期边患，却使唐朝承担新的粮饷、驻防和跨族群治理成本。",
+        "places": [
+          "长安",
+          "漠南",
+          "唐北边州"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-shimin",
+            "personName": "李世民",
+            "role": "唐太宗",
+            "action": "制定颉利旧部的封授、迁置与边防安置方案。",
+            "target": "长安、北边州",
+            "result": "唐廷把军事胜利转为可执行的边疆统治。"
+          },
+          {
+            "personId": "jieli-qaghan",
+            "personName": "颉利可汗",
+            "role": "被俘的旧可汗",
+            "action": "在唐廷控制下退出东突厥政治中心，其旧部成为唐廷处置对象。",
+            "target": "长安",
+            "result": "东突厥旧王庭不再作为独立中央运转。"
+          },
+          {
+            "personId": "tuli-qaghan",
+            "personName": "突利可汗",
+            "role": "东突厥旧部首领",
+            "action": "在东突厥瓦解后接受唐廷安排并参与旧部关系重组。",
+            "target": "长安、漠南",
+            "result": "唐廷通过分封、安置和首领关系管理北方部众。"
+          }
+        ],
+        "consequence": "唐朝获得北方战略缓冲，但新的突厥部众安置与边镇结构成为长期治理任务。",
+        "transition": "唐太宗时期的北方秩序由直接战争转入羁縻、军镇与人口安置并行。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "parentEventId": "tang-0630-eastern-tujue",
+        "sequence": 6
+      }
+    ]
+  },
+  "tang-0755-anshi-start": {
+    "eventId": "tang-0755-anshi-start",
+    "title": "安禄山起兵：范阳起事到潼关危机",
+    "span": "天宝十四载十一月—至德元载（755—756）",
+    "overview": "安史之乱的开端经历边镇资源积累、范阳起兵、河北州县失守、洛阳陷落、潼关防御和玄宗西幸等连续阶段。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-0755-anshi-start-process-01",
+        "phase": "边镇资源集中",
+        "date": "天宝十载—十四载（751—755）",
+        "title": "安禄山兼领多镇，边军资源集中于范阳体系",
+        "summary": "安禄山相继兼领范阳、平卢、河东等节度区域，形成能够独立动员边军和粮饷的军事基础。",
+        "narrative": "安禄山的起兵能力并非在755年突然产生。此前他在东北边镇累积兵员、马匹、军械和地方财政，并通过宫廷关系保持高位；李隆基在玄宗后期继续使用多镇节度安排，以处理边疆战争，却也使一名将领能够把多个军镇的资源连接起来。",
+        "places": [
+          "范阳",
+          "平卢",
+          "河东",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "an-lushan",
+            "personName": "安禄山",
+            "role": "范阳、平卢、河东节度使",
+            "action": "兼领多个边镇，掌握边军、军粮、马匹和地方军政关系。",
+            "target": "范阳、平卢、河东",
+            "result": "形成脱离中央即时调度仍能发动大规模行动的资源基础。"
+          },
+          {
+            "personId": "li-longji",
+            "personName": "李隆基",
+            "role": "唐玄宗",
+            "action": "在边疆与宫廷人事安排中继续重用安禄山，并维持多镇节度的制度框架。",
+            "target": "长安、范阳",
+            "result": "中央与边镇之间的权力距离进一步扩大。"
+          },
+          {
+            "personId": "li-heng",
+            "personName": "李亨",
+            "role": "皇太子",
+            "action": "在玄宗后期朝廷中处理太子事务，观察边军、宰相与皇帝之间的紧张关系。",
+            "target": "长安",
+            "result": "太子与玄宗的政治位置被置于即将爆发的边镇危机中。"
+          }
+        ],
+        "consequence": "安禄山具备起兵的物质条件，中央却仍依赖宫廷关系判断其忠诚。",
+        "transition": "宫廷冲突和讨伐口号被安禄山用作公开起兵理由。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "安禄山族属、起兵动机及其与杨国忠关系的叙述有争议；"
+        ],
+        "parentEventId": "tang-0755-anshi-start",
+        "sequence": 1
+      },
+      {
+        "id": "tang-0755-anshi-start-process-02",
+        "phase": "起兵与河北推进",
+        "date": "天宝十四载十一月",
+        "title": "范阳起兵，安禄山以讨伐朝臣为名南下",
+        "summary": "安禄山在范阳发动军队，以讨杨国忠、清君侧等名义向南推进，唐廷最初未能及时形成统一应对。",
+        "narrative": "安禄山把边镇军队从防御体系转为进攻纵队，公开宣称行动目标是清除朝廷中的奸臣。此类口号为军队行动提供政治包装；李隆基在长安接到奏报后需要判断边军规模、将领忠诚和京师防御，而李亨所处的太子位置使其成为战时继承问题的潜在中心。",
+        "places": [
+          "范阳",
+          "幽州",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "an-lushan",
+            "personName": "安禄山",
+            "role": "叛军首领",
+            "action": "在范阳起兵并率边军向南推进，使用“讨杨国忠”等政治口号。",
+            "target": "范阳—河北",
+            "result": "叛乱从边镇军事行动转为对唐中央的公开挑战。"
+          },
+          {
+            "personId": "li-longji",
+            "personName": "李隆基",
+            "role": "唐玄宗",
+            "action": "接收边镇叛乱奏报并组织朝廷调兵、任将和京畿防务。",
+            "target": "长安",
+            "result": "唐廷进入紧急动员，但各战区协调尚未稳定。"
+          },
+          {
+            "personId": "li-heng",
+            "personName": "李亨",
+            "role": "皇太子",
+            "action": "在长安参与战时朝廷的继承与防务讨论，成为皇权危机中的关键宗室。",
+            "target": "长安",
+            "result": "战事同时牵动军事指挥和皇位安全。"
+          }
+        ],
+        "consequence": "唐朝从边疆冲突进入全国性内战，河北成为叛军快速扩张的首个战区。",
+        "transition": "安禄山沿河北南下，唐军地方防线逐段失守。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "起兵日期按十一月记载，但具体日次和诏令往返存在异文。"
+        ],
+        "parentEventId": "tang-0755-anshi-start",
+        "sequence": 2
+      },
+      {
+        "id": "tang-0755-anshi-start-process-03",
+        "phase": "起兵与河北推进",
+        "date": "天宝十四载十二月—至德元载初（755—756）",
+        "title": "河北州县失守，叛军取得东进通道",
+        "summary": "安禄山军沿河北推进，地方州县在军事压力、守将选择和交通失控下相继易手。",
+        "narrative": "河北的失守不是所有州县同时投降，而是叛军主力推进、地方守备薄弱、消息与援军迟滞共同造成的连续崩解。安禄山依托范阳军队和既有边镇道路向南，李隆基不断调集关中、河南和边军应对；李亨在朝廷中面对的是防线失守与皇帝是否亲征之间的两重危机。",
+        "places": [
+          "河北",
+          "河间",
+          "常山",
+          "黄河以北"
+        ],
+        "actorActions": [
+          {
+            "personId": "an-lushan",
+            "personName": "安禄山",
+            "role": "叛军首领",
+            "action": "分兵推进河北州县，利用边军机动和地方政治压力打开南下通道。",
+            "target": "河北州县",
+            "result": "叛军控制区从范阳扩展，唐廷难以在河北建立连续防线。"
+          },
+          {
+            "personId": "li-longji",
+            "personName": "李隆基",
+            "role": "唐玄宗",
+            "action": "调集唐军、任命将领并尝试通过中央诏令维持河北州县的抵抗。",
+            "target": "长安、河北",
+            "result": "援军尚未形成连续战线，叛军继续取得交通节点。"
+          },
+          {
+            "personId": "li-heng",
+            "personName": "李亨",
+            "role": "皇太子",
+            "action": "在京师参与战时政务，面对地方守将、朝廷军令与皇帝决策之间的信息断裂。",
+            "target": "长安",
+            "result": "太子与玄宗的政治分工变得更加紧张。"
+          }
+        ],
+        "consequence": "叛军获得通往洛阳的道路，唐军被迫把东都作为下一道防线。",
+        "transition": "安禄山军继续西进并把洛阳作为政治、粮运和称号扩张的目标。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "不概括为整省同时投降。"
+        ],
+        "parentEventId": "tang-0755-anshi-start",
+        "sequence": 3
+      },
+      {
+        "id": "tang-0755-anshi-start-process-04",
+        "phase": "洛阳陷落",
+        "date": "至德元载正月—二月（756）",
+        "title": "叛军攻取洛阳，安禄山建立燕政权中心",
+        "summary": "安禄山军进入洛阳，唐朝失去东都和中原重要粮运节点，叛军获得皇帝名号竞争的政治空间。",
+        "narrative": "安禄山攻取洛阳后，叛军可以利用东都的宫城与财政资源扩大号令；李隆基在长安必须重新安排潼关和关中防线，李亨则逐渐成为战时中央如何延续的关键人物。",
+        "places": [
+          "洛阳",
+          "东都宫城",
+          "黄河流域"
+        ],
+        "actorActions": [
+          {
+            "personId": "an-lushan",
+            "personName": "安禄山",
+            "role": "叛军首领",
+            "action": "率军攻占洛阳并以东都作为叛军政权的政治与军事中心。",
+            "target": "洛阳",
+            "result": "叛军取得中原核心城市，唐朝东部防线断裂。"
+          },
+          {
+            "personId": "li-longji",
+            "personName": "李隆基",
+            "role": "唐玄宗",
+            "action": "在长安组织关中防御，面对洛阳失守重新部署潼关和京畿军队。",
+            "target": "长安、潼关",
+            "result": "唐廷把主要防线收缩到潼关—长安方向。"
+          },
+          {
+            "personId": "li-heng",
+            "personName": "李亨",
+            "role": "皇太子",
+            "action": "参与战时中央的军事和继承安排，承受洛阳失守带来的政治压力。",
+            "target": "长安",
+            "result": "太子在后续灵武继统中的位置明显上升。"
+          }
+        ],
+        "consequence": "叛军控制东都，潼关成为阻止其进入关中的决定性屏障。",
+        "transition": "唐军将在潼关集结，战局从中原机动作战转向关中门户防守。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "不同史籍叙述有先后差异。"
+        ],
+        "parentEventId": "tang-0755-anshi-start",
+        "sequence": 4
+      },
+      {
+        "id": "tang-0755-anshi-start-process-05",
+        "phase": "潼关危机",
+        "date": "至德元载春—六月（756）",
+        "title": "高仙芝、哥舒翰防守潼关，朝廷争论出击",
+        "summary": "唐军在潼关依险防守，朝廷对坚守还是主动出击存在分歧；高仙芝先后被处置，哥舒翰接掌防线。",
+        "narrative": "潼关是进入关中的山口，守军只要维持粮道和关隘，叛军就不能轻易西进。高仙芝等将领倾向利用险要保存战力，但玄宗朝廷受到洛阳失守、军情奏报和政治压力影响，要求前线改变策略；高仙芝被处死、哥舒翰接防等人事变化削弱了防线的稳定性。",
+        "places": [
+          "潼关",
+          "华阴",
+          "长安东部"
+        ],
+        "actorActions": [
+          {
+            "personId": "gao-xianzhi",
+            "personName": "高仙芝",
+            "role": "唐军将领、潼关防务参与者",
+            "action": "依托潼关险要组织防守，并主张避免在条件不利时贸然出战。",
+            "target": "潼关",
+            "result": "唐军一度保持关隘屏障，但其个人最终因朝廷处置离开防线。"
+          },
+          {
+            "personId": "li-longji",
+            "personName": "李隆基",
+            "role": "唐玄宗",
+            "action": "受朝廷军情和洛阳失守影响，推动潼关军队采取更积极的行动。",
+            "target": "长安、潼关",
+            "result": "前线坚守策略受到宫廷决策变化冲击。"
+          },
+          {
+            "personId": "li-heng",
+            "personName": "李亨",
+            "role": "皇太子",
+            "action": "在京师危机中继续承担战时继承与政务角色，面对潼关决策的后果。",
+            "target": "长安",
+            "result": "皇帝、太子与前线将领之间的信任进一步下降。"
+          }
+        ],
+        "consequence": "潼关防线仍在，但指挥链和出击策略出现裂缝，叛军获得诱发关隘失守的机会。",
+        "transition": "朝廷压力导致潼关军队离开最有利的防御节奏，关中危机迅速升级。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "高仙芝被杀的具体责任、朝廷命令和前线军情有不同叙述；"
+        ],
+        "parentEventId": "tang-0755-anshi-start",
+        "sequence": 5
+      },
+      {
+        "id": "tang-0755-anshi-start-process-06",
+        "phase": "潼关危机",
+        "date": "至德元载六月—七月（756）",
+        "title": "潼关失守，玄宗西幸，李亨在灵武继统",
+        "summary": "潼关失守后，长安失去东部屏障；李隆基西行入蜀，李亨北上灵武即位，安史战争由叛军攻城转入唐朝战时中枢重建。",
+        "narrative": "潼关失守并非洛阳陷落的简单重复，而是关中门户和皇帝安全同时崩溃。李隆基带宫廷西向，长安防御和百官秩序随之解体；李亨没有随玄宗入蜀，而是转向朔方、灵武一带组织新的军事政治中心，并以即位重建战时皇权。",
+        "places": [
+          "潼关",
+          "长安",
+          "灵武",
+          "蜀地"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-longji",
+            "personName": "李隆基",
+            "role": "唐玄宗",
+            "action": "在潼关失守后离开长安，向蜀地转移宫廷与皇室。",
+            "target": "长安—蜀地",
+            "result": "唐朝原有首都中枢失去皇帝和部分官僚，战争指挥出现断裂。"
+          },
+          {
+            "personId": "li-heng",
+            "personName": "李亨",
+            "role": "皇太子、后为唐肃宗",
+            "action": "没有随玄宗西行，而是北上灵武并即皇帝位，组织朔方等军力量。",
+            "target": "长安—灵武",
+            "result": "唐朝形成新的战时中央，继续号召各地反攻。"
+          },
+          {
+            "personId": "an-lushan",
+            "personName": "安禄山",
+            "role": "叛军首领",
+            "action": "利用潼关失守和长安空虚继续向关中推进。",
+            "target": "潼关、长安",
+            "result": "叛军取得长安及其政治。"
+          }
+        ],
+        "consequence": "安史之乱进入玄宗西幸、肃宗灵武继统和唐军重新集结的新阶段。",
+        "transition": "后续主线是肃宗战时中枢、朔方军与回纥等力量组织长安、洛阳反攻。",
+        "evidence": [
+          {
+            "title": "《旧唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《新唐书》本纪与相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8"
+          },
+          {
+            "title": "《资治通鉴》唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "灵武即位的具体程序、玄宗与肃宗关系及潼关失守责任有异文；区分行动事实与后世合法性叙事。"
+        ],
+        "parentEventId": "tang-0755-anshi-start",
+        "sequence": 6
+      }
+    ]
+  },
+  "tang-0875-huangchao-uprising": {
+    "eventId": "tang-0875-huangchao-uprising",
+    "title": "王仙芝、黄巢起事：并列首领、招抚分化与南下重组",
+    "span": "乾符二年—六年（875—879）",
+    "overview": "晚唐起事最初不是黄巢一人统领的单一军队，而是王仙芝、黄巢等多支流动武装分合行动，经招抚失败、王仙芝败亡和南下转战后才逐渐形成黄巢主导的力量。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-hc-rise-01",
+        "phase": "起事与合流",
+        "date": "875年",
+        "title": "王仙芝在濮州起兵，地方危机军事化",
+        "summary": "王仙芝在山东、河南交界聚众起事，唐廷开始调动地方军和州县防守，原本分散的不满转成持续武装行动。",
+        "narrative": "灾荒、盐业和地方治理压力为流动武装提供人员，但起事并非由单一原因自动爆发。王仙芝率部攻击州县并寻找粮食、武器和行动空间，唐廷最初仍把它作为地方治安问题处理，跨州协同和稳定兵力都不足。",
+        "places": [
+          "濮州",
+          "曹州",
+          "山东"
+        ],
+        "actorActions": [
+          {
+            "personId": "wang-xianzhi",
+            "personName": "王仙芝",
+            "role": "起事首领",
+            "action": "在濮州一带组织武装并攻击州县，吸纳流动人口和地方失序中的参与者。",
+            "result": "起事由秘密或零散活动转成公开跨州军事行动。",
+            "target": "地方州县"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "地方武装首领",
+            "action": "在山东地区组织自身部众并观察王仙芝势力扩张。",
+            "result": "黄巢部成为可与王仙芝合流或分兵的另一支力量。",
+            "target": "山东地方网络"
+          }
+        ],
+        "consequence": "山东—河南交界出现持续战争，唐廷必须从州县处置转向多地围剿。",
+        "transition": "黄巢率部加入后，两支队伍形成分合不定的并列领导结构。",
+        "disputes": [
+          "起事人数、经济身份和早期路线在后世材料中被整齐化，不能当作固定组织名册。"
+        ],
+        "parentEventId": "tang-0875-huangchao-uprising",
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-rise-02",
+        "phase": "起事与合流",
+        "date": "875—876年",
+        "title": "黄巢加入，王、黄形成分合并行的领导关系",
+        "summary": "黄巢率部与王仙芝势力会合，又根据战场和补给多次分兵；两名首领并存使招抚和军令都难以一次覆盖全部队伍。",
+        "narrative": "王仙芝与黄巢共享反唐行动和生存压力，却不是上下级关系始终明确的统一军团。队伍可以在进攻州县时会合，也会因路线、粮食和招抚选择而分开。唐廷若只争取一名首领，无法自动解除其他部队的军事行动。",
+        "places": [
+          "山东",
+          "河南",
+          "淮北"
+        ],
+        "actorActions": [
+          {
+            "personId": "wang-xianzhi",
+            "personName": "王仙芝",
+            "role": "起事军主要首领",
+            "action": "与黄巢等部联合转战，并保留自身部众和谈判空间。",
+            "result": "起事规模扩大，但内部决策仍由多支队伍共同影响。",
+            "target": "唐地方军"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "并列起事首领",
+            "action": "率部参加联合行动，同时维持独立行军和补给能力。",
+            "result": "黄巢逐步积累跨区域作战经验和个人号召力。",
+            "target": "州县与其他起事军"
+          }
+        ],
+        "consequence": "起事军扩大为多支流动集团，唐军难以通过一场会战或一次招安结束。",
+        "transition": "各部开始跨越山东、河南和江淮边界，利用不同地方防区之间的空隙机动作战。",
+        "disputes": [
+          "王仙芝与黄巢谁在何时居于首位，材料叙述受后续黄巢崛起影响。"
+        ],
+        "parentEventId": "tang-0875-huangchao-uprising",
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-rise-03",
+        "phase": "流动作战与分化",
+        "date": "876年",
+        "title": "跨山东、河南、江淮转战，唐军防区被反复牵动",
+        "summary": "起事军不长期固守一地，而是在州县和交通线之间寻找粮食、兵员与退路，使各地唐军难以形成持续合围。",
+        "narrative": "流动作战可以避开单一节度使的优势兵力。王仙芝、黄巢时而合兵攻击重要州县，时而分路寻找生存空间；唐廷的跨区命令常在部队转移后才到达。",
+        "places": [
+          "河南",
+          "淮南",
+          "江北"
+        ],
+        "actorActions": [
+          {
+            "personId": "wang-xianzhi",
+            "personName": "王仙芝",
+            "role": "起事军首领",
+            "action": "率部跨州转移并选择防守薄弱的州县进攻。",
+            "result": "唐军被迫分散守备，难以在固定战场完成围堵。",
+            "target": "地方军镇"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军首领",
+            "action": "带领自身部众在联合和分兵之间调整路线。",
+            "result": "黄巢部保持机动与独立补给，未因局部失利解体。",
+            "target": "州县和粮道"
+          }
+        ],
+        "consequence": "战争范围扩大，唐廷开始把招抚与军事围剿并用。",
+        "transition": "官爵招抚针对不同首领提出条件，起事军内部对接受与否产生公开分歧。",
+        "disputes": [
+          "具体行军路线和攻城日次在不同本纪、列传中难以完全拼合。"
+        ],
+        "parentEventId": "tang-0875-huangchao-uprising",
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-rise-04",
+        "phase": "流动作战与分化",
+        "date": "876—877年",
+        "title": "招抚与围剿并行，王、黄路线出现分歧",
+        "summary": "唐廷尝试用官爵分化首领，同时继续组织围剿；王仙芝与黄巢对招抚条件和行动方向反应不同，合作关系开始松动。",
+        "narrative": "招抚不是独立于战争的和平程序，而是与官军进攻、首领安全和部众利益同时发生。王仙芝一度考虑接受官职，黄巢及其他部众并未获得同等安排，双方围绕是否接受和如何分配结果产生冲突，起事军由此进一步分化。",
+        "places": [
+          "蕲州",
+          "湖北",
+          "淮南"
+        ],
+        "actorActions": [
+          {
+            "personId": "wang-xianzhi",
+            "personName": "王仙芝",
+            "role": "起事首领、招抚对象",
+            "action": "与唐方接触并评估接受官职换取安全的可能。",
+            "result": "其与黄巢等部的共同决策出现裂缝，招抚未能覆盖全军。",
+            "target": "唐廷使者"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事首领",
+            "action": "反对只安置少数首领的招抚结果，并带部保持武装行动。",
+            "result": "黄巢与王仙芝分路，个人领导地位进一步上升。",
+            "target": "王仙芝及唐方条件"
+          }
+        ],
+        "consequence": "招抚未能终止起事，反而加速多支队伍重新组合。",
+        "transition": "分路后王仙芝继续在中部战场作战并最终败亡，余部面临新的归属选择。",
+        "disputes": [
+          "招抚谈判的具体承诺和王、黄冲突细节有不同版本。"
+        ],
+        "parentEventId": "tang-0875-huangchao-uprising",
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-rise-05",
+        "phase": "领导权重组",
+        "date": "878年",
+        "title": "王仙芝败亡，黄巢吸纳部分余部",
+        "summary": "王仙芝所部在官军追击中遭到重创，王仙芝死亡；部分残部转入黄巢体系，起事的领导结构由并列转向黄巢主导。",
+        "narrative": "王仙芝败亡结束了一支主要队伍的独立行动，却没有消除其参与者和战争网络。幸存部众可能解散、投降或加入其他集团，黄巢借此扩大人力和号召力。唐廷赢得局部战果，但未能恢复受影响地区的稳定控制。",
+        "places": [
+          "黄梅",
+          "江北",
+          "河南"
+        ],
+        "actorActions": [
+          {
+            "personId": "wang-xianzhi",
+            "personName": "王仙芝",
+            "role": "起事军首领",
+            "action": "在官军持续追击中组织残部作战，最终败亡。",
+            "result": "其独立指挥体系瓦解，部众被迫重新选择归属。",
+            "target": "唐军"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "另一支起事军首领",
+            "action": "接收部分王仙芝余部并重新编组自己的军队。",
+            "result": "黄巢成为最具连续号召力的主要首领。",
+            "target": "王仙芝余部"
+          }
+        ],
+        "consequence": "起事没有因王仙芝死亡结束，而是进入黄巢主导的新阶段。",
+        "transition": "中原围堵压力仍在，黄巢选择向长江以南和岭南方向转移以重建兵源与路线。",
+        "disputes": [
+          "王仙芝死亡地点、具体方式和余部数量在记载中不一。"
+        ],
+        "parentEventId": "tang-0875-huangchao-uprising",
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-rise-06",
+        "phase": "领导权重组",
+        "date": "878—879年",
+        "title": "黄巢大举南下，在岭南方向重组战略",
+        "summary": "黄巢军突破中原围堵后转向江南、福建和岭南，沿途获取补给并承受疾病与长距离行军损耗，为后续北返重新组织力量。",
+        "narrative": "南下不是稳定占领南方的单向扩张，而是摆脱北方官军合围的一次高风险机动。黄巢军穿越多个地方防区，既扩大活动范围，也因气候、疾病、粮食和地方抵抗遭受损耗；当南方无法提供长期政治中心时，北返成为下一阶段选择。",
+        "places": [
+          "江南",
+          "福建",
+          "广州"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军主要首领",
+            "action": "率军沿江南、福建向岭南长距离转移，并在沿途重编部众。",
+            "result": "黄巢部摆脱中原即时围堵，却未能在岭南建立稳定统治。",
+            "target": "南方州县"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "流动军政组织者",
+            "action": "吸收王仙芝余部并重新分配行军、补给和前锋部队。",
+            "result": "原先并列的领导结构转为黄巢主导，军队得以继续北返。",
+            "target": "起事军内部"
+          }
+        ],
+        "consequence": "黄巢军完成领导权重组，但南方困境迫使其寻找返回江淮、中原的新路线。",
+        "transition": "879年末以后黄巢军北返，战争从流动起事转向夺取洛阳、潼关和长安。",
+        "disputes": [],
+        "parentEventId": "tang-0875-huangchao-uprising",
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      }
+    ]
+  },
+  "tang-0880-changan": {
+    "eventId": "tang-0880-changan",
+    "title": "黄巢北返与进入长安：从江淮突破到大齐建政",
+    "span": "广明元年—中和元年（879末—881初）",
+    "overview": "黄巢进入长安不是突然出现的首都陷落，而是南下受挫后的北返、江淮防线失衡、洛阳与潼关相继失守、僖宗出奔以及大齐尝试建政的连续过程。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-hc-capital-01",
+        "phase": "北返与两京通道",
+        "date": "879年末—880年初",
+        "title": "黄巢军自岭南方向北返，重新进入江淮",
+        "summary": "岭南无法成为稳定根据地后，黄巢率军北返，沿交通和粮食条件较好的江淮方向推进，战争重新逼近唐朝财赋核心。",
+        "narrative": "黄巢军在南方长距离行动后需要补充粮食、人员和武器，北返路线因此紧贴江河与州县交通。唐军各防区仍以本地守备为主，难以在黄巢军到达前形成统一封锁；李儇所在的长安朝廷开始收到越来越直接的两京警报。",
+        "places": [
+          "岭南",
+          "江淮",
+          "长江"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军统帅",
+            "action": "结束岭南方向行动并率部沿江淮北返，选择可持续取得补给的路线。",
+            "result": "战争重新进入唐朝财赋和中原交通区域。",
+            "target": "沿线州县"
+          },
+          {
+            "personId": "li-xuan",
+            "personName": "李儇",
+            "role": "唐僖宗",
+            "action": "命各地军镇组织拦截并持续接收北返军情。",
+            "result": "中央开始扩大调兵，但不同防区仍缺少稳定协同。",
+            "target": "地方军镇"
+          }
+        ],
+        "consequence": "黄巢军重新获得向中原推进的空间，唐廷外围防线承压。",
+        "transition": "江淮和河南州县未能形成连续阻击，洛阳方向很快暴露。",
+        "disputes": [
+          "北返路线和各州县失守次序存在异文，按战略走廊而非逐日拼接。"
+        ],
+        "parentEventId": "tang-0880-changan",
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-capital-02",
+        "phase": "北返与两京通道",
+        "date": "880年",
+        "title": "江淮—河南防线连续失衡，唐军无法形成合围",
+        "summary": "黄巢军保持机动穿越多处防区，唐军各路在兵力、粮运和指挥上无法持续配合，北上通道逐步打开。",
+        "narrative": "地方军镇可以在个别城池和渡口组织抵抗，却难以控制黄巢军所有可能路线。黄巢利用进军速度和唐廷命令传递的迟滞绕开重兵，李儇朝廷则在增援、守两京和地方责任之间反复调度，未能恢复统一战线。",
+        "places": [
+          "淮南",
+          "河南",
+          "汴州"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军统帅",
+            "action": "利用各军防区之间的空隙快速北进，并保持主力不被固定围困。",
+            "result": "黄巢军接近洛阳，具备威胁两京的现实能力。",
+            "target": "唐地方军"
+          },
+          {
+            "personId": "li-xuan",
+            "personName": "李儇",
+            "role": "唐僖宗",
+            "action": "连续下诏调集军镇守河南与关中通道。",
+            "result": "中央动员扩大，但军队到达和协同仍落后于战局。",
+            "target": "各节度使"
+          }
+        ],
+        "consequence": "东都洛阳失去足够外围纵深，首都安全问题由远方警报转为直接危机。",
+        "transition": "黄巢军进入洛阳后，关中东门潼关成为长安最后的主要屏障。",
+        "disputes": [
+          "局部战果和将领责任在不同传记中评价不一。"
+        ],
+        "parentEventId": "tang-0880-changan",
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-capital-03",
+        "phase": "两京失守",
+        "date": "880年末",
+        "title": "洛阳失守，黄巢军直逼潼关",
+        "summary": "黄巢军进入洛阳，唐廷失去东都及其交通枢纽；起事军沿西进道路逼近潼关，长安外围可供周旋的空间显著缩小。",
+        "narrative": "黄巢军可以利用东都仓储和关中道路继续西进，李儇必须把守洛阳的失利转化为潼关紧急防御；但仓促集结的守军缺少足够训练和后援。",
+        "places": [
+          "洛阳",
+          "陕州",
+          "潼关"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军统帅",
+            "action": "率军进入洛阳并沿关中通道继续西进。",
+            "result": "黄巢军取得东都与西进走廊，长安受到直接威胁。",
+            "target": "洛阳守军与潼关"
+          },
+          {
+            "personId": "li-xuan",
+            "personName": "李儇",
+            "role": "唐僖宗",
+            "action": "命关中和潼关守军加强防御，并准备都城应急安排。",
+            "result": "唐廷开始在守关、召援和出奔之间作紧急选择。",
+            "target": "关中军政系统"
+          }
+        ],
+        "consequence": "两京之间的防御重心集中到潼关，一旦失守长安难以依靠外围持久抵抗。",
+        "transition": "黄巢军快速压向潼关，临时守军在连续压力下崩溃。",
+        "disputes": [
+          "洛阳接收过程和地方官员行动有异文。"
+        ],
+        "parentEventId": "tang-0880-changan",
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-capital-04",
+        "phase": "两京失守",
+        "date": "880年十二月前后",
+        "title": "潼关防线崩溃，长安失去东部屏障",
+        "summary": "仓促集结的唐军未能守住潼关，黄巢军进入关中；长安朝廷已无法等待外镇援军到达，只能决定撤离。",
+        "narrative": "潼关的失败来自前线兵力质量、补给和指挥混乱的共同作用。黄巢军突破关口后，关中门户不再具备成体系防御，李儇若继续留在长安将面临被围或俘获风险；外镇援军尚未形成足以反攻的联盟。",
+        "places": [
+          "潼关",
+          "关中",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军统帅",
+            "action": "集中主力突破潼关并迅速进入关中。",
+            "result": "长安外围防御瓦解，黄巢军取得进入首都的通道。",
+            "target": "潼关守军"
+          },
+          {
+            "personId": "li-xuan",
+            "personName": "李儇",
+            "role": "唐僖宗",
+            "action": "在潼关失守后决定撤离长安并转向蜀地。",
+            "result": "皇帝避免被俘，但中央官署和城市秩序在仓促撤离中断裂。",
+            "target": "长安朝廷"
+          }
+        ],
+        "consequence": "唐廷失去在首都组织持久守城的条件，皇帝出奔成为下一步。",
+        "transition": "李儇离开后，黄巢军进入长安并尝试把军事占领转成新的政权。",
+        "disputes": [
+          "潼关具体战斗、守军构成和责任存在多种说法。"
+        ],
+        "parentEventId": "tang-0880-changan",
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-capital-05",
+        "phase": "入城与建政",
+        "date": "880年十二月",
+        "title": "僖宗出奔成都，黄巢军进入长安",
+        "summary": "李儇率近侍和部分官员西南出奔，黄巢军进入长安；唐朝中央转移到蜀地，首都军政资源被新的占领者接收。",
+        "narrative": "皇帝出奔保证了唐朝仍可在其他地区发布诏令和调动军镇，却使留在长安的官员、居民和仓储立即面对权力真空。黄巢军进入城市后需要约束部众、接管宫城和组织官署。",
+        "places": [
+          "长安",
+          "骆谷道",
+          "成都"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-xuan",
+            "personName": "李儇",
+            "role": "唐僖宗",
+            "action": "离开长安向蜀地转移，并在途中维持皇帝名义和诏令系统。",
+            "result": "唐朝没有因首都失守立即灭亡，开始依赖地方军镇反攻。",
+            "target": "随驾官员与军镇"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军统帅",
+            "action": "率军进入长安并接管宫城、仓储和部分官署。",
+            "result": "黄巢获得首都。",
+            "target": "长安军民"
+          }
+        ],
+        "consequence": "长安易手，但全国出现蜀中唐廷与长安新政权并存的局面。",
+        "transition": "黄巢建立大齐并任命官员，能否控制关中粮道和获得地方承认成为存亡关键。",
+        "disputes": [
+          "出奔路线、入城秩序和城市暴力细节的记载立场不同。"
+        ],
+        "parentEventId": "tang-0880-changan",
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-capital-06",
+        "phase": "入城与建政",
+        "date": "881年初",
+        "title": "黄巢建立大齐，首都占领未转成稳定关中控制",
+        "summary": "黄巢称帝并设置官署，试图以大齐政权统治长安；但外围州县、粮道和多数军镇没有随首都同时归附。",
+        "narrative": "建立年号和官署使黄巢军从流动武装转为需要持续征粮、任官和维持城市秩序的政权。李儇仍在蜀地拥有唐朝名义，各节度使可以借勤王获得官爵和地盘；长安大齐因此从成立之初就处在补给不足与外部反攻压力中。",
+        "places": [
+          "长安",
+          "关中",
+          "成都"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "大齐皇帝",
+            "action": "在长安称帝、设置官署并试图接收唐朝中央资源。",
+            "result": "大齐获得政权形式，却没有同步控制关中外围和全国军镇。",
+            "target": "长安官署与州县"
+          },
+          {
+            "personId": "li-xuan",
+            "personName": "李儇",
+            "role": "唐僖宗",
+            "action": "在成都继续任命将领、发布勤王诏令并争取外镇支持。",
+            "result": "唐廷以地方军事联盟维持法统和反攻能力。",
+            "target": "各地节度使"
+          }
+        ],
+        "consequence": "首都占领没有结束战争，关中粮食和外镇军队成为下一阶段反攻的决定因素。",
+        "transition": "唐廷将联合节度使与沙陀军压缩长安外围，黄巢军从建政转入守城与撤退。",
+        "disputes": [],
+        "parentEventId": "tang-0880-changan",
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      }
+    ]
+  },
+  "tang-0883-huangchao-defeat": {
+    "eventId": "tang-0883-huangchao-defeat",
+    "title": "唐军反攻与黄巢败亡：收复长安不是战争当天结束",
+    "span": "中和元年—四年（881—884）",
+    "overview": "大齐据长安后因粮道和地方控制不足陷入守势，唐廷依靠节度使、沙陀军和利益交换重组反攻；黄巢退出长安后仍在中原、山东转战一年多才最终败亡。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": "tang-hc-defeat-01",
+        "phase": "反攻形成",
+        "date": "881—882年",
+        "title": "大齐关中补给恶化，外围控制持续收缩",
+        "summary": "黄巢虽占长安，但无法稳定控制关中粮区、运输线和周边州县；守城军队与居民都承受越来越大的供应压力。",
+        "narrative": "首都消耗巨大，需要长期粮运和外围行政支持。黄巢军过去依靠流动取给，如今被固定在长安，部队不得不出城争夺粮道；李克用等地方力量尚未全部到场，但唐军和各镇已经能从多个方向压迫关中外围。",
+        "places": [
+          "长安",
+          "关中",
+          "同州"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "大齐皇帝",
+            "action": "维持长安政权并派军争夺外围粮道。",
+            "result": "大齐仍控制首都，却越来越难把占领转为稳定供给。",
+            "target": "关中州县"
+          },
+          {
+            "personId": "li-keyong",
+            "personName": "李克用",
+            "role": "沙陀军首领",
+            "action": "在唐廷招募和官爵安排下准备率军参与关中反攻。",
+            "result": "唐廷即将获得一支机动性较强的外来援军。",
+            "target": "唐廷与关中战场"
+          }
+        ],
+        "consequence": "长安大齐由扩张转为防守，唐廷重建反攻联盟的时间窗口形成。",
+        "transition": "唐廷以官爵和战后利益动员各镇，李克用等军进入关中战场。",
+        "disputes": [
+          "关中饥荒和城市损失数字差异很大，避免把所有灾害归于单一一方。"
+        ],
+        "parentEventId": "tang-0883-huangchao-defeat",
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-defeat-02",
+        "phase": "反攻形成",
+        "date": "882年",
+        "title": "唐廷以节度使和沙陀援军重组多路反攻",
+        "summary": "李儇朝廷授予官爵并协调各镇军队，李克用率沙陀军加入；反攻依赖军事联盟，而不是中央禁军自行恢复。",
+        "narrative": "蜀中唐廷拥有名义和任命权，却缺少能独立收复长安的中央军。各节度使评估战果、地盘和封赏后参与，李克用的沙陀骑兵成为重要机动力量。多军联合提高了反攻能力，也让战后权力进一步向军镇倾斜。",
+        "places": [
+          "河东",
+          "关中",
+          "成都"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-keyong",
+            "personName": "李克用",
+            "role": "沙陀军首领、唐方援军",
+            "action": "接受唐廷任命并率骑兵进入关中，与其他军镇协同进攻。",
+            "result": "唐方获得能够快速打击黄巢外线的机动力量。",
+            "target": "大齐外围军"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "大齐皇帝",
+            "action": "调兵守卫长安和关中通道，应对不断增加的外镇军。",
+            "result": "大齐兵力被分散到多条防线，难以保持主动出击。",
+            "target": "唐方联军"
+          }
+        ],
+        "consequence": "唐方从零散围堵转成多路进关，大齐的外围活动空间被压缩。",
+        "transition": "联军逐步夺取关中通道并逼近长安，黄巢必须在守城与保存主力之间选择。",
+        "disputes": [
+          "各军贡献比例在本军传记中有自我强调，不能据单一记载排定功劳。"
+        ],
+        "parentEventId": "tang-0883-huangchao-defeat",
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-defeat-03",
+        "phase": "长安易手",
+        "date": "883年初",
+        "title": "唐方联军压缩长安外围，黄巢军失去守城空间",
+        "summary": "多路唐军进入关中并控制重要通道，黄巢军无法同时维持城内供应和外围防御，撤离准备逐渐成为现实选择。",
+        "narrative": "李克用率军参与外线战斗，黄巢则必须保护主力避免被困死在城内；当守城不再能换取外部增援时，撤向中原成为延续战争的唯一方案。",
+        "places": [
+          "华州",
+          "同州",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-keyong",
+            "personName": "李克用",
+            "role": "唐方主力将领",
+            "action": "率沙陀军参与夺取关中外围并压迫长安防线。",
+            "result": "黄巢军的外出取粮和机动通道显著减少。",
+            "target": "大齐外线"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "大齐皇帝",
+            "action": "收缩外围部队并评估撤出长安的路线。",
+            "result": "大齐从首都政权重新转向保存流动作战主力。",
+            "target": "长安守军"
+          }
+        ],
+        "consequence": "长安进入即将再次易手的阶段，但黄巢主力仍具备向东撤退的能力。",
+        "transition": "黄巢撤出长安，唐军收复首都；战争随即转到河南、山东，而非当日结束。",
+        "disputes": [
+          "长安最后攻守的具体日次和各军先入城次序存在争议。"
+        ],
+        "parentEventId": "tang-0883-huangchao-defeat",
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-defeat-04",
+        "phase": "长安易手",
+        "date": "883年",
+        "title": "唐军收复长安，黄巢主力向东撤退",
+        "summary": "唐方联军重新进入长安，李儇仍在返回途中；黄巢保存部分主力离开关中，沿河南方向继续作战。",
+        "narrative": "收复首都恢复了唐朝政治。黄巢军没有在长安被全部消灭，而是转回更熟悉的流动作战模式；唐军必须在接收首都和继续追击之间分配力量。",
+        "places": [
+          "长安",
+          "潼关",
+          "河南"
+        ],
+        "actorActions": [
+          {
+            "personId": "li-keyong",
+            "personName": "李克用",
+            "role": "唐方将领",
+            "action": "随联军进入长安并继续组织对东撤黄巢军的追击。",
+            "result": "唐廷重新取得首都，反攻主力向关外延伸。",
+            "target": "黄巢撤军"
+          },
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "大齐首领",
+            "action": "放弃长安并率残余主力向河南、山东方向转移。",
+            "result": "大齐失去首都政权形态，但战争仍然延续。",
+            "target": "唐军追兵"
+          }
+        ],
+        "consequence": "唐朝收复长安，黄巢起事转入最后一年多的中原和山东战事。",
+        "transition": "撤离后的黄巢军继续攻取补给、寻找盟军，唐方则依靠军镇追击和地方封锁。",
+        "disputes": [
+          "首都收复与僖宗正式返回不是同一天。"
+        ],
+        "parentEventId": "tang-0883-huangchao-defeat",
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-defeat-05",
+        "phase": "追击与败亡",
+        "date": "883—884年",
+        "title": "黄巢在河南、山东继续转战，主力持续缩小",
+        "summary": "退出关中后黄巢军仍在中原、山东行动，试图获得粮食和新据点；唐方军镇追击、地方守备和部众离散共同压缩其力量。",
+        "narrative": "黄巢军重新流动后可以暂时避开围城，却已经失去长安时期的政治资源和规模。李克用等军队追击，地方城池也更清楚其撤退方向；战斗、饥饿、投降和内部离散同时发生，主力不能再恢复到北进两京时的状态。",
+        "places": [
+          "河南",
+          "陈州",
+          "山东"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军首领",
+            "action": "率残部跨河南、山东寻找补给和可守据点。",
+            "result": "部队延续抵抗，但人数、粮食和地方支持不断下降。",
+            "target": "沿线州县"
+          },
+          {
+            "personId": "li-keyong",
+            "personName": "李克用",
+            "role": "唐方追击将领",
+            "action": "率军追击黄巢主力并与地方唐军形成夹击。",
+            "result": "黄巢军难以获得稳定休整和重新扩编的时间。",
+            "target": "黄巢残部"
+          }
+        ],
+        "consequence": "起事军由仍可机动作战的主力退化为不断分散的残部。",
+        "transition": "到884年前后，黄巢失去统一指挥和安全退路，个人败亡成为过程收束。",
+        "disputes": [
+          "各地战斗先后和残部规模不宜用后世概略数字强行统一。"
+        ],
+        "parentEventId": "tang-0883-huangchao-defeat",
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      },
+      {
+        "id": "tang-hc-defeat-06",
+        "phase": "追击与败亡",
+        "date": "884年前后",
+        "title": "黄巢败亡，起事主力瓦解但军镇权力上升",
+        "summary": "黄巢在追击和部众离散中死亡，主要指挥体系终结；李克用、朱温等参与镇压的军镇成为晚唐新的权力中心。",
+        "narrative": "黄巢死亡结束了以其为核心的统一行动，残部则可能投降、散入地方或转入其他武装。唐廷依靠军镇收复首都和结束主力起事，也因此必须承认这些将领的地盘与军权；战争结束没有恢复到起事前的中央控制。",
+        "places": [
+          "山东",
+          "泰山地区",
+          "长安"
+        ],
+        "actorActions": [
+          {
+            "personId": "huang-chao",
+            "personName": "黄巢",
+            "role": "起事军首领",
+            "action": "在残部失去补给和统一指挥后败亡。",
+            "result": "以黄巢为核心的大规模起事主线结束。",
+            "target": "唐方追兵与内部离散"
+          },
+          {
+            "personId": "li-keyong",
+            "personName": "李克用",
+            "role": "唐方军镇将领",
+            "action": "完成追击并凭反攻战功扩大河东军镇影响。",
+            "result": "军镇成为唐廷不可替代的军事支柱，也获得更强政治筹码。",
+            "target": "唐廷与其他军镇"
+          }
+        ],
+        "consequence": "黄巢主力瓦解，晚唐却进入军镇竞争、宫廷弱化和朱温崛起的新阶段。",
+        "transition": "参与镇压的李克用、朱温等军镇随后转向争夺唐廷和中原。",
+        "disputes": [
+          "黄巢死亡地点和方式有自杀、被杀等不同记载。"
+        ],
+        "parentEventId": "tang-0883-huangchao-defeat",
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《旧唐书》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+          },
+          {
+            "title": "《资治通鉴》 · 唐纪",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+          }
+        ],
+        "certainty": "confirmed"
+      }
+    ]
+  }
+}

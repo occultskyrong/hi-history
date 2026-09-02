@@ -1,0 +1,82 @@
+{
+  "wang-shenzhi": {
+    "profile": {
+      "id": "wang-shenzhi",
+      "name": "王审知",
+      "period": "五代十国",
+      "identity": "闽王",
+      "bio": "随兄弟入福建，后控制福州并受封闽王。",
+      "arc": "移民军队、地方安定与海上交通共同奠定闽国基础。"
+    },
+    "detail": {
+      "id": "wang-shenzhi",
+      "lifespan": "862—925",
+      "origin": "光州固始人。",
+      "roles": [
+        "闽王"
+      ],
+      "lifeStages": [
+        {
+          "years": "862—885",
+          "title": "固始出身",
+          "text": "随王绪军南下。"
+        },
+        {
+          "years": "885—909",
+          "title": "经营福建",
+          "text": "逐步控制福州。"
+        },
+        {
+          "years": "909—925",
+          "title": "闽王",
+          "text": "维持地方秩序与对外交通。"
+        }
+      ],
+      "legacy": "移民军队、地方安定与海上交通共同奠定闽国基础。",
+      "sourceNote": "《新五代史》卷68《闽世家》；《十国春秋》闽卷。"
+    },
+    "story": [],
+    "processActions": [],
+    "connections": []
+  },
+  "ma-yin": {
+    "profile": {
+      "id": "ma-yin",
+      "name": "马殷",
+      "period": "五代十国",
+      "identity": "楚武穆王",
+      "bio": "唐末随军进入湖南，后控制长沙并建立楚国。",
+      "arc": "军人入湘、经营茶盐商贸与宗室继承问题构成马楚兴衰前半段。"
+    },
+    "detail": {
+      "id": "ma-yin",
+      "lifespan": "852—930",
+      "origin": "许州鄢陵人。",
+      "roles": [
+        "楚武穆王"
+      ],
+      "lifeStages": [
+        {
+          "years": "852—896",
+          "title": "军旅与入湘",
+          "text": "随孙儒余部进入湖南。"
+        },
+        {
+          "years": "896—907",
+          "title": "控制湖南",
+          "text": "以长沙为中心扩张。"
+        },
+        {
+          "years": "907—930",
+          "title": "楚王",
+          "text": "经营商贸并安排继承。"
+        }
+      ],
+      "legacy": "军人入湘、经营茶盐商贸与宗室继承问题构成马楚兴衰前半段。",
+      "sourceNote": "《新五代史》卷66《楚世家》；《十国春秋》楚卷。"
+    },
+    "story": [],
+    "processActions": [],
+    "connections": []
+  }
+}
