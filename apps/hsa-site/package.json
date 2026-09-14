@@ -1,6 +1,6 @@
 {
   "name": "hsa-history-archive",
-  "version": "0.68.0",
+  "version": "0.69.0",
   "private": true,
   "type": "module",
   "description": "HSA 静态史料站；在本目录执行 npm start 启动。",
@@ -12,7 +12,7 @@
     "repair:banned-content": "node scripts/repair-banned-content.mjs --write",
     "repair:jin-content": "node scripts/repair-jin-content.mjs --write",
     "repair:identity": "node scripts/reconcile-event-identity-current.mjs",
-    "validate:data": "node scripts/validate-schema-v4.mjs && node scripts/dynasty-attribution.test.mjs && node scripts/event-identity.test.mjs && node scripts/audit-content.test.mjs",
+    "validate:data": "node scripts/validate-schema-v4.mjs && node scripts/validate-identity.mjs && node scripts/dynasty-attribution.test.mjs && node scripts/event-identity.test.mjs && node scripts/audit-content.test.mjs",
     "test": "node scripts/temporal-utils.test.mjs && node scripts/data-loading-policy.test.mjs && node scripts/contract-regression.test.mjs && npm run validate:data"
   },
   "engines": {

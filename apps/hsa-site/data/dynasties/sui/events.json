@@ -57,6 +57,13 @@
     "regimeIds": [
       "sui",
       "southern-northern-dynasties"
+    ],
+    "eventId": 3000711,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001008
     ]
   },
   {
@@ -112,7 +119,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000712,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001040
+    ]
   },
   {
     "id": "sui-0583-kaihuang-law",
@@ -166,7 +180,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000713,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001009
+    ]
   },
   {
     "id": "sui-0584-guangtong-canal",
@@ -223,7 +244,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000714,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001012
+    ]
   },
   {
     "id": "sui-0585-yicang-system",
@@ -280,7 +308,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000715,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001030,
+      7001031
+    ]
   },
   {
     "id": "sui-0585-yulin-tuyuhun",
@@ -334,7 +369,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000716,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001009
+    ]
   },
   {
     "id": "sui-0586-palace-huizu",
@@ -389,7 +431,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000717,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001012
+    ]
   },
   {
     "id": "sui-0587-western-liang",
@@ -449,6 +498,13 @@
     "regimeIds": [
       "sui",
       "southern-northern-dynasties"
+    ],
+    "eventId": 3000718,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7000911
     ]
   },
   {
@@ -491,7 +547,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000719,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001020,
+      7001022
+    ]
   },
   {
     "id": "sui-0588-chen-di-captured-detail",
@@ -558,6 +622,16 @@
     "regimeIds": [
       "sui",
       "southern-northern-dynasties"
+    ],
+    "eventId": 3000720,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001039,
+      7001017,
+      7001009,
+      7001011
     ]
   },
   {
@@ -621,7 +695,16 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000721,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001039,
+      7001009,
+      7001011
+    ]
   },
   {
     "id": "sui-0589-chen-di-captured",
@@ -677,7 +760,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000722,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001011,
+      7001038,
+      7001039
+    ]
   },
   {
     "id": "sui-0590-jiangnan-rebellions",
@@ -736,7 +827,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000723,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001017,
+      7001018,
+      7001019
+    ]
   },
   {
     "id": "sui-0590-jiangnan-settlement",
@@ -792,7 +892,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000724,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001017
+    ]
   },
   {
     "id": "sui-0591-yitong-china",
@@ -846,7 +953,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000725,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038
+    ]
   },
   {
     "id": "sui-0592-census-increase",
@@ -899,7 +1012,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000726,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038
+    ]
   },
   {
     "id": "sui-0593-jiangnan-culture",
@@ -955,7 +1074,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000727,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038
+    ]
   },
   {
     "id": "sui-0594-supply-register",
@@ -1010,7 +1135,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000728,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001009
+    ]
   },
   {
     "id": "sui-0595-renshou-palace-completion",
@@ -1067,7 +1199,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000729,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001017,
+      7001023
+    ]
   },
   {
     "id": "sui-0596-feng-di-dies",
@@ -1120,7 +1260,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000730,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038
+    ]
   },
   {
     "id": "sui-0597-wendi-paranoia",
@@ -1178,6 +1324,14 @@
     "kind": "point",
     "regimeIds": [
       "sui"
+    ],
+    "eventId": 3000731,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001041,
+      7001042
     ]
   },
   {
@@ -1233,7 +1387,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000732,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001014
+    ]
   },
   {
     "id": "sui-0599-qimin-tujue",
@@ -1293,7 +1454,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000733,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001007,
+      7001020,
+      7001021,
+      7001022
+    ]
   },
   {
     "id": "sui-0600-yangyong-deposed",
@@ -1352,7 +1523,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000734,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001010,
+      7001039,
+      7001023,
+      7001017
+    ]
   },
   {
     "id": "sui-0601-gaoli-tension",
@@ -1409,6 +1590,13 @@
     "kind": "point",
     "regimeIds": [
       "sui"
+    ],
+    "eventId": 3000735,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001043,
+      7001038
     ]
   },
   {
@@ -1464,7 +1652,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000736,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001038,
+      7001023,
+      7001039
+    ]
   },
   {
     "id": "sui-0603-yang-yong-death",
@@ -1520,7 +1716,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000737,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001010,
+      7001039,
+      7001038
+    ]
   },
   {
     "id": "sui-0604-yangdi-succession",
@@ -1575,7 +1779,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000738,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001038,
+      7001010
+    ]
   },
   {
     "id": "sui-0605-grand-canal",
@@ -1638,7 +1850,14 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000739,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001012
+    ]
   },
   {
     "id": "sui-0605-dongdu",
@@ -1693,7 +1912,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000740,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001012
+    ]
   },
   {
     "id": "sui-0606-yangdi-expedition-tuyuhun-second",
@@ -1747,7 +1973,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000741,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001034
+    ]
   },
   {
     "id": "sui-0607-jun-county-reform",
@@ -1802,7 +2035,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000742,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039
+    ]
   },
   {
     "id": "sui-0607-yulin-qimin-audience",
@@ -1861,7 +2100,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000743,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001036,
+      7001020,
+      7001037
+    ]
   },
   {
     "id": "sui-0608-tuyuhun",
@@ -1916,7 +2163,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000744,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001013
+    ]
   },
   {
     "id": "sui-0609-liuqiu-contact",
@@ -1971,7 +2225,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000745,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039
+    ]
   },
   {
     "id": "sui-0609-yangdi-hexi-tour",
@@ -2031,7 +2291,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000746,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001032,
+      7001033,
+      7001034,
+      7001035
+    ]
   },
   {
     "id": "sui-0610-dongdu-grand-canal",
@@ -2087,7 +2356,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000747,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001012
+    ]
   },
   {
     "id": "sui-0610-liuqiu-expedition",
@@ -2145,7 +2421,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000748,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001024,
+      7001025
+    ]
   },
   {
     "id": "sui-0611-wangbo-uprising",
@@ -2202,7 +2486,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000749,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001026
+    ]
   },
   {
     "id": "sui-0612-gaoli-first",
@@ -2263,7 +2554,14 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000750,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001014
+    ]
   },
   {
     "id": "sui-0612-yang-xuangan-second",
@@ -2319,7 +2617,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000751,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001044
+    ]
   },
   {
     "id": "sui-0613-yangxuangan",
@@ -2376,7 +2681,14 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000752,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001015,
+      7001039
+    ]
   },
   {
     "id": "sui-0614-gaoli-third-peace",
@@ -2437,6 +2749,13 @@
     "kind": "point",
     "regimeIds": [
       "sui"
+    ],
+    "eventId": 3000753,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001014
     ]
   },
   {
@@ -2495,7 +2814,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000754,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001027,
+      7001028,
+      7001029
+    ]
   },
   {
     "id": "sui-0616-wagang",
@@ -2551,7 +2879,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000755,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001005,
+      7001039
+    ]
   },
   {
     "id": "sui-0618-jiangdu-coup",
@@ -2611,7 +2946,14 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000756,
+    "dynastyId": 1000009,
+    "periodId": 2000032,
+    "peopleIds": [
+      7001039,
+      7001016
+    ]
   },
   {
     "id": "sui-0617-changan",
@@ -2666,7 +3008,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000757,
+    "dynastyId": 1000009,
+    "periodId": 2000033,
+    "peopleIds": [
+      7001002,
+      7001003
+    ]
   },
   {
     "id": "sui-0617-liyuan-jinyang",
@@ -2728,7 +3077,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000758,
+    "dynastyId": 1000009,
+    "periodId": 2000033,
+    "peopleIds": [
+      7001002,
+      7001005,
+      7001046,
+      7001061,
+      7001050
+    ]
   },
   {
     "id": "sui-0617-wagang-luokou",
@@ -2787,7 +3146,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000759,
+    "dynastyId": 1000009,
+    "periodId": 2000033,
+    "peopleIds": [
+      7001005,
+      7001039
+    ]
   },
   {
     "id": "sui-0618-luoyang-court",
@@ -2841,7 +3207,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000760,
+    "dynastyId": 1000009,
+    "periodId": 2000033,
+    "peopleIds": [
+      7001004,
+      7001006
+    ]
   },
   {
     "id": "sui-0618-yuwen-north",
@@ -2896,7 +3269,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000761,
+    "dynastyId": 1000009,
+    "periodId": 2000033,
+    "peopleIds": [
+      7001016,
+      7001039
+    ]
   },
   {
     "id": "sui-0581-lihou-lichu",
@@ -2951,7 +3331,14 @@
       "score": 104,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3000762,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001023,
+      7001010
+    ]
   },
   {
     "id": "sui-0601-qimin-kehan-ru-sui",
@@ -3006,6 +3393,13 @@
       "score": 66,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3000763,
+    "dynastyId": 1000009,
+    "periodId": 2000031,
+    "peopleIds": [
+      7001020,
+      7001022
+    ]
   }
 ]

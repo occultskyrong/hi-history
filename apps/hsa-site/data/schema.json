@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 4,
-  "version": "0.68.0",
+  "schemaVersion": 5,
+  "version": "0.69.0",
   "tabs": [
     {
       "id": "manifest",
@@ -71,6 +71,12 @@
           "purpose": "定义一个独立加载的朝代或并立政权分组。",
           "fields": [
             {
+              "name": "dynastyId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "整型主键，号段 1000001+；朝代关联一律使用本值。"
+            },
+            {
               "name": "id",
               "type": "kebab-case string",
               "required": "是",
@@ -128,6 +134,12 @@
           "storage": "Dynasty.periods[]",
           "purpose": "朝代内的导航和事件年份归属区间。",
           "fields": [
+            {
+              "name": "periodId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "整型主键，号段 2000001+，全库连续编号。"
+            },
             {
               "name": "id",
               "type": "string",
@@ -244,6 +256,30 @@
           "purpose": "首页事件卡片、检索、年份归属与评分的权威摘要。",
           "fields": [
             {
+              "name": "eventId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "整型主键，号段 3000001+；事件关联一律使用本值。"
+            },
+            {
+              "name": "dynastyId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "所属朝代整型主键，取代按分片目录推断。"
+            },
+            {
+              "name": "periodId",
+              "type": "integer | null",
+              "required": "是",
+              "purpose": "所属时期整型主键，由锚点年命中时期区间得出；未命中为 null。"
+            },
+            {
+              "name": "peopleIds",
+              "type": "integer[]",
+              "required": "是",
+              "purpose": "关联人物整型主键数组；people 姓名数组仅供展示，两者由校验器强制一致。"
+            },
+            {
               "name": "id",
               "type": "string",
               "required": "是",
@@ -269,9 +305,9 @@
             },
             {
               "name": "afterEventIds",
-              "type": "string[]",
+              "type": "integer[]",
               "required": "是",
-              "purpose": "同分片内有史料支撑的相对先后边。"
+              "purpose": "同分片内有史料支撑的相对先后边，元素为事件整型主键。"
             },
             {
               "name": "title",
@@ -435,6 +471,18 @@
           "purpose": "普通事件的时间顺序详情、证据与争议。",
           "fields": [
             {
+              "name": "detailId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "整型主键，号段 5000001+。"
+            },
+            {
+              "name": "eventId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "所属事件整型主键，取代对象键隐式绑定。"
+            },
+            {
               "name": "id",
               "type": "string",
               "required": "是",
@@ -535,10 +583,16 @@
           "purpose": "跨年、多阶段或多行动主体的大型事件过程。",
           "fields": [
             {
-              "name": "eventId",
-              "type": "string",
+              "name": "processId",
+              "type": "integer",
               "required": "是",
-              "purpose": "父事件 ID，必须与对象键一致。"
+              "purpose": "整型主键，号段 6000001+。"
+            },
+            {
+              "name": "eventId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "父事件整型主键，必须与对象键对应事件的 eventId 一致。"
             },
             {
               "name": "title",
@@ -587,6 +641,12 @@
           "purpose": "大型过程中的一个可定位阶段。",
           "fields": [
             {
+              "name": "subEventId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "整型主键，号段 4000001+；子事件关联一律使用本值。"
+            },
+            {
               "name": "id",
               "type": "string",
               "required": "是",
@@ -594,9 +654,9 @@
             },
             {
               "name": "parentEventId",
-              "type": "string",
+              "type": "integer",
               "required": "是",
-              "purpose": "指向父事件。"
+              "purpose": "指向父事件的整型主键。"
             },
             {
               "name": "sequence",
@@ -624,9 +684,9 @@
             },
             {
               "name": "afterEventIds",
-              "type": "string[]",
+              "type": "integer[]",
               "required": "是",
-              "purpose": "同一父过程内的相对先后边。"
+              "purpose": "同一父过程内的相对先后边，元素为子事件整型主键。"
             },
             {
               "name": "title",
@@ -700,10 +760,16 @@
           "purpose": "人物在某一子事件中的可核对行动。",
           "fields": [
             {
-              "name": "personId",
+              "name": "personSlug",
               "type": "string",
+              "required": "否",
+              "purpose": "兼容保留的旧字符串人物标识，仅供审计与回退，不参与关联。"
+            },
+            {
+              "name": "personId",
+              "type": "integer",
               "required": "是",
-              "purpose": "指向人物记录。"
+              "purpose": "指向人物的整型主键。"
             },
             {
               "name": "personName",
@@ -1173,6 +1239,12 @@
           "purpose": "人物权威资料与事件派生索引的根对象。",
           "fields": [
             {
+              "name": "storyEventIds",
+              "type": "integer[]",
+              "required": "是",
+              "purpose": "故事线关联的事件整型主键数组；story 为事件投影副本，关联以本字段为准。"
+            },
+            {
               "name": "profile",
               "type": "PersonProfile",
               "required": "是",
@@ -1194,7 +1266,7 @@
               "name": "processActions",
               "type": "PersonProcessAction[]",
               "required": "是",
-              "purpose": "由子事件人物行动生成的反向索引。"
+              "purpose": "派生的人物行动；processId 与 subEventId 均为整型主键。"
             },
             {
               "name": "connections",
@@ -1212,6 +1284,18 @@
           "storage": "PersonRecord.profile",
           "purpose": "人物身份和短生平。",
           "fields": [
+            {
+              "name": "personId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "整型主键，号段 7000001+；人物关联一律使用本值。"
+            },
+            {
+              "name": "dynastyId",
+              "type": "integer",
+              "required": "否",
+              "purpose": "所属朝代整型主键；跨朝代共享人物为空。"
+            },
             {
               "name": "id",
               "type": "string",
@@ -1261,6 +1345,12 @@
           "storage": "PersonRecord.detail",
           "purpose": "人物专属的详细生平与来源范围。",
           "fields": [
+            {
+              "name": "personId",
+              "type": "integer",
+              "required": "是",
+              "purpose": "与 profile.personId 一致的整型主键。"
+            },
             {
               "name": "id",
               "type": "string",

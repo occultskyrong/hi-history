@@ -51,7 +51,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000001,
+    "dynastyId": 1000001,
+    "periodId": 2000001,
+    "peopleIds": [
+      7000001
+    ]
   },
   {
     "id": "xia--2070-yu-founding",
@@ -104,7 +110,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000002,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000001
+    ]
   },
   {
     "id": "xia--2060-qi-succession",
@@ -156,7 +168,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000003,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000002
+    ]
   },
   {
     "id": "xia--2050-battle-gan",
@@ -208,7 +226,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000004,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000002
+    ]
   },
   {
     "id": "xia--1970-taikang-loss",
@@ -261,7 +285,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000005,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000003,
+      7000004
+    ]
   },
   {
     "id": "xia--1960-zhongkang-xihe",
@@ -315,7 +346,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000006,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000011,
+      7000012
+    ]
   },
   {
     "id": "xia--1950-houyi-regency",
@@ -366,7 +404,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000007,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000004
+    ]
   },
   {
     "id": "xia--1930-xiang-exile",
@@ -421,7 +465,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000008,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000013,
+      7000014
+    ]
   },
   {
     "id": "xia--1900-hanzhuo-usurpation",
@@ -474,7 +525,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000009,
+    "dynastyId": 1000001,
+    "periodId": 2000002,
+    "peopleIds": [
+      7000005,
+      7000006
+    ]
   },
   {
     "id": "xia--1890-shaokang-exile-before",
@@ -528,7 +586,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000010,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000006,
+      7000015
+    ]
   },
   {
     "id": "xia--1880-shaokang-restoration",
@@ -581,7 +646,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000011,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000006
+    ]
   },
   {
     "id": "xia--1850-zhu-succession",
@@ -633,7 +704,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000012,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000007
+    ]
   },
   {
     "id": "xia--1680-kongjia-rule",
@@ -671,7 +748,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000013,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000008
+    ]
   },
   {
     "id": "xia--1620-jie-crisis",
@@ -725,7 +808,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000014,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000009,
+      7000010
+    ]
   },
   {
     "id": "xia--1610-tang-wei-gu-kunwu",
@@ -781,7 +871,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000015,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000010,
+      7000016,
+      7000009
+    ]
   },
   {
     "id": "xia--1600-mingtiao",
@@ -834,7 +932,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000016,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000009,
+      7000010
+    ]
   },
   {
     "id": "xia--1840-zhu-east-sea-campaign",
@@ -888,7 +993,13 @@
       "precision": "year",
       "certainty": "probable"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000017,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000007
+    ]
   },
   {
     "id": "xia--1630-jie-attacks-youshi",
@@ -942,6 +1053,12 @@
       "precision": "year",
       "certainty": "probable"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000018,
+    "dynastyId": 1000001,
+    "periodId": 2000003,
+    "peopleIds": [
+      7000009
+    ]
   }
 ]

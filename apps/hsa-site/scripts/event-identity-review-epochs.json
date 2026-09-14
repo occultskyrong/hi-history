@@ -3,10 +3,10 @@
   "epochs": [
     {
       "id": "2026-09-08-round7",
-      "reviewedAtVersion": "0.68.0",
+      "reviewedAtVersion": "0.69.0",
       "relationCount": 95,
       "relationDigest": "694b3a00a037454bb1d98f9fdc247ea99beae00bc66119732cd6fe3c7d056395",
-      "trigger": "round7-reaudit: stale-policy-proof and five-factor evidence binding",
+      "trigger": "round7-reaudit: stale-policy-proof and five-factor evidence binding；0.69.0 rebind：ADR-0002 整型主键改造，事件五要素与 distinctRelations 集合未变，仅重新绑定数据版本",
       "scope": "all distinctRelations"
     }
   ]

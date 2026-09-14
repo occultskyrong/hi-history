@@ -50,7 +50,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000191,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000275,
+      7000276
+    ]
   },
   {
     "id": "zhou--240-qin-zheng-ascends",
@@ -104,7 +111,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000192,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000234,
+      7000276,
+      7000277
+    ]
   },
   {
     "id": "zhou--230-lao-ai-rebellion",
@@ -158,7 +173,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000193,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000234,
+      7000277,
+      7000276
+    ]
   },
   {
     "id": "zhou--220-lu-wei-exiled",
@@ -211,7 +234,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000194,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000234,
+      7000276
+    ]
   },
   {
     "id": "qin--230-han-destroyed",
@@ -266,7 +296,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000195,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000258,
+      7000257
+    ]
   },
   {
     "id": "qin--228-zhao-destroyed",
@@ -322,7 +359,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000196,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000260,
+      7000261,
+      7000259
+    ]
   },
   {
     "id": "qin--225-wei-destroyed",
@@ -375,7 +420,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000197,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000263,
+      7000262
+    ]
   },
   {
     "id": "qin--223-chu-destroyed",
@@ -432,7 +484,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000198,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000266,
+      7000236,
+      7000260,
+      7000265,
+      7000264
+    ]
   },
   {
     "id": "qin--222-yan-destroyed",
@@ -486,7 +548,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000199,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000263,
+      7000268
+    ]
   },
   {
     "id": "qin--221-collect-weapons",
@@ -538,7 +607,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000200,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--221-commandery",
@@ -592,7 +667,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000201,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000273,
+      7000235
+    ]
   },
   {
     "id": "qin--221-measures-weights",
@@ -642,7 +725,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000202,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--221-move-wealthy",
@@ -694,7 +783,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000203,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--221-qi-surrender",
@@ -748,7 +843,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000204,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000263,
+      7000270
+    ]
   },
   {
     "id": "qin--221-unification",
@@ -803,7 +905,16 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000205,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000273,
+      7000235,
+      7000270
+    ]
   },
   {
     "id": "qin--221-writing",
@@ -856,7 +967,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000206,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000235,
+      7000237
+    ]
   },
   {
     "id": "qin--220-shihuangdi-longxi-tour",
@@ -913,7 +1032,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000207,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--219-taishan-fengshan",
@@ -967,7 +1092,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000208,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--219-xufu-sea-expedition",
@@ -1023,7 +1154,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000209,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin-0219-langye-inscription",
@@ -1076,7 +1213,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000210,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin-0218-bolangsha-assassination-attempt",
@@ -1131,7 +1274,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000211,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000248
+    ]
   },
   {
     "id": "qin--216-self-report-fields",
@@ -1181,7 +1331,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000212,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--215-jieshi-inscription",
@@ -1237,7 +1393,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000213,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000253,
+      7000236
+    ]
   },
   {
     "id": "qin--215-meng-tian-north",
@@ -1291,7 +1455,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000214,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000236
+    ]
   },
   {
     "id": "qin--214-great-wall",
@@ -1346,7 +1517,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000215,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000236
+    ]
   },
   {
     "id": "qin--214-lingqu-lingnan",
@@ -1403,7 +1581,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000216,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--214-south-expansion",
@@ -1458,7 +1642,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000217,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--213-park-land-restriction",
@@ -1512,7 +1702,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000218,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000271,
+      7000235
+    ]
   },
   {
     "id": "qin--212-fangshi-investigation",
@@ -1568,7 +1766,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000219,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000252,
+      7000253,
+      7000256
+    ]
   },
   {
     "id": "qin-0212-meng-tian-zhidao",
@@ -1622,7 +1829,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000220,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000236
+    ]
   },
   {
     "id": "qin-0212-xianyang-palace-expansion",
@@ -1678,7 +1892,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000221,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--211-dongjun-meteor-stone",
@@ -1732,7 +1952,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000222,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234
+    ]
   },
   {
     "id": "qin--210-first-emperor-death",
@@ -1789,7 +2015,18 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000223,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000237,
+      7000235,
+      7000246,
+      7000256,
+      7000236
+    ]
   },
   {
     "id": "qin--210-shiqui-road",
@@ -1846,7 +2083,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000224,
+    "dynastyId": 1000004,
+    "periodId": 2000012,
+    "peopleIds": [
+      7000234,
+      7000236
+    ]
   },
   {
     "id": "qin--209-chen-sheng",
@@ -1900,7 +2144,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000225,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000238,
+      7000239
+    ]
   },
   {
     "id": "qin--208-zhanghan-counter",
@@ -1955,7 +2206,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000226,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000240,
+      7000238
+    ]
   },
   {
     "id": "qin-0208-zhao-gao-executes-li-si",
@@ -2010,7 +2268,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000227,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000237,
+      7000235,
+      7000245,
+      7000246
+    ]
   },
   {
     "id": "qin--207-julu",
@@ -2064,7 +2331,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000228,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000240,
+      7000243
+    ]
   },
   {
     "id": "qin--207-ziying",
@@ -2118,7 +2392,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000229,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000237,
+      7000246,
+      7000241
+    ]
   },
   {
     "id": "qin-0207-zhao-gao-kills-er-shi",
@@ -2174,7 +2456,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000230,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000237,
+      7000247,
+      7000246,
+      7000241
+    ]
   },
   {
     "id": "qin--206-liubang-guanzhong",
@@ -2230,7 +2521,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": true
+    "major": true,
+    "eventId": 3000231,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000242,
+      7000241
+    ]
   },
   {
     "id": "qin--206-xiangyu-enfeoffment",
@@ -2286,7 +2584,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000232,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000243,
+      7000241,
+      7000226
+    ]
   },
   {
     "id": "qin--237-li-si-jian-zhu-ke-shu",
@@ -2340,7 +2646,14 @@
       "score": 130,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3000233,
+    "dynastyId": 1000004,
+    "periodId": 2000011,
+    "peopleIds": [
+      7000235,
+      7000234
+    ]
   },
   {
     "id": "qin--209-xiang-yu-ju-bing",
@@ -2394,7 +2707,13 @@
       "score": 219,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3000234,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000243
+    ]
   },
   {
     "id": "qin--209-liu-bang-qi-bing",
@@ -2448,7 +2767,13 @@
       "score": 226,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3000235,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000242
+    ]
   },
   {
     "id": "qin--208-wu-guang-killed",
@@ -2502,6 +2827,12 @@
       "score": 42,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3000236,
+    "dynastyId": 1000004,
+    "periodId": 2000013,
+    "peopleIds": [
+      7000239
+    ]
   }
 ]

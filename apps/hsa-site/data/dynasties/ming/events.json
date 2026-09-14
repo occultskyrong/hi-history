@@ -51,7 +51,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001352,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1369-明军取陕西山西",
@@ -113,9 +119,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1368-founding"
+      3001352
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001353,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085,
+      7002086
+    ]
   },
   {
     "id": "ming-1370-institutions",
@@ -170,9 +183,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1368-founding"
+      3001352
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001354,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1370-liaobei",
@@ -226,9 +245,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1369-明军取陕西山西"
+      3001353
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001355,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085,
+      7002086
+    ]
   },
   {
     "id": "ming-1371-明军入川",
@@ -287,9 +313,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1370-liaobei"
+      3001355
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001356,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002087,
+      7001958,
+      7002088
+    ]
   },
   {
     "id": "ming-1372-chuxiong",
@@ -344,9 +378,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1370-liaobei"
+      3001355
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001357,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085,
+      7002086
+    ]
   },
   {
     "id": "ming-1375-明廷遣使日本",
@@ -402,7 +443,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001358,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1380-chancellery",
@@ -457,7 +504,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001359,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1380-kongyin",
@@ -510,7 +563,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001360,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1381-yunnan",
@@ -569,7 +628,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001361,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085,
+      7001958,
+      7002030,
+      7001959
+    ]
   },
   {
     "id": "ming-1382-buyr-lake",
@@ -622,9 +690,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1387-冯胜征纳哈出"
+      3001364
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001362,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002030
+    ]
   },
   {
     "id": "ming-1385-郭桓案株连扩大",
@@ -678,7 +752,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001363,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1387-冯胜征纳哈出",
@@ -735,7 +815,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001364,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7001958,
+      7002030
+    ]
   },
   {
     "id": "ming-eastern-chagatai-1391-beshbali-tribute",
@@ -796,7 +883,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001365,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002001,
+      7002002,
+      7002003
+    ]
   },
   {
     "id": "ming-1392-朱标去世",
@@ -849,7 +944,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001366,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1393-blue-jade-case",
@@ -912,7 +1013,21 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001367,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085,
+      7002030,
+      7002031,
+      7002032,
+      7002033,
+      7002034,
+      7002035,
+      7002036,
+      7002037
+    ]
   },
   {
     "id": "ming-1395-hongwu-death",
@@ -965,11 +1080,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1392-朱标去世"
+      3001366
     ],
     "kind": "point",
     "regimeIds": [
       "ming"
+    ],
+    "eventId": 3001368,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
     ]
   },
   {
@@ -1023,7 +1144,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001369,
+    "dynastyId": 1000017,
+    "periodId": 2000067,
+    "peopleIds": [
+      7002085
+    ]
   },
   {
     "id": "ming-1399-jingnan",
@@ -1082,7 +1209,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1395-hongwu-death"
+      3001368
+    ],
+    "eventId": 3001370,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001935,
+      7001936
     ]
   },
   {
@@ -1137,9 +1271,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1399-jingnan"
+      3001370
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001371,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1401-燕军劫大宁",
@@ -1195,9 +1335,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1399-jingnan"
+      3001370
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001372,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1402-jingnan-end",
@@ -1254,9 +1400,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1399-jingnan"
+      3001370
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001373,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001935,
+      7001936
+    ]
   },
   {
     "id": "ming-1406-jiaozhi-conquest",
@@ -1318,9 +1471,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1402-jingnan-end"
+      3001373
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001374,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936,
+      7002020,
+      7001973
+    ]
   },
   {
     "id": "ming-1405-zhenghe",
@@ -1381,9 +1542,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1402-jingnan-end"
+      3001373
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001375,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001937
+    ]
   },
   {
     "id": "ming-1407-jiaozhi-buzhengsi",
@@ -1441,7 +1608,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001376,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7002019,
+      7002020,
+      7002021,
+      7002022
+    ]
   },
   {
     "id": "ming-1408-《永乐大典》成书",
@@ -1495,9 +1671,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1402-jingnan-end"
+      3001373
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001377,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1410-yongle-first-north",
@@ -1551,9 +1733,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1402-jingnan-end"
+      3001373
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001378,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1412-朱棣营建北京宫殿",
@@ -1614,9 +1802,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1402-jingnan-end"
+      3001373
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001379,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1414-kalgan-oirat-campaign",
@@ -1676,7 +1870,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001380,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936,
+      7002038,
+      7002039,
+      7002040,
+      7002041
+    ]
   },
   {
     "id": "ming-1415-陈诚出使西域",
@@ -1737,7 +1941,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001381,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7002116
+    ]
   },
   {
     "id": "ming-1417-郑和第五次下西洋",
@@ -1797,9 +2007,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1405-zhenghe"
+      3001375
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001382,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001937
+    ]
   },
   {
     "id": "ming-1420-tang-saier-rebellion",
@@ -1862,7 +2078,19 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001383,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7002042,
+      7002043,
+      7002044,
+      7002045,
+      7001972,
+      7002046,
+      7002047
+    ]
   },
   {
     "id": "ming-1421-capital",
@@ -1918,9 +2146,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1412-朱棣营建北京宫殿"
+      3001379
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001384,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1422-yongle-last-north",
@@ -1975,9 +2209,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1421-capital"
+      3001384
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001385,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936,
+      7002089
+    ]
   },
   {
     "id": "ming-1423-朱棣第四次北征",
@@ -2034,9 +2275,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1422-yongle-last-north"
+      3001385
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001386,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936,
+      7002089
+    ]
   },
   {
     "id": "ming-1424-yongle-death",
@@ -2089,9 +2337,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1423-朱棣第四次北征"
+      3001386
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001387,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001936
+    ]
   },
   {
     "id": "ming-1425-renxuan",
@@ -2152,9 +2406,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1424-yongle-death"
+      3001387
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001388,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7002090,
+      7001938
+    ]
   },
   {
     "id": "ming-1426-gaoxu",
@@ -2210,9 +2471,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1425-renxuan"
+      3001388
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001389,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001938,
+      7002117
+    ]
   },
   {
     "id": "ming-1427-withdrawal-jiaozhi",
@@ -2280,7 +2548,21 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001390,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001969,
+      7001970,
+      7001971,
+      7001972,
+      7001973,
+      7001974,
+      7001975,
+      7001976,
+      7001977
+    ]
   },
   {
     "id": "ming-1428-明宣宗平定兀良哈",
@@ -2336,9 +2618,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1426-gaoxu"
+      3001389
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001391,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001938
+    ]
   },
   {
     "id": "ming-1430-周忱巡抚江南",
@@ -2394,9 +2682,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1428-明宣宗平定兀良哈"
+      3001391
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001392,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7002118
+    ]
   },
   {
     "id": "ming-1435-xuanzong-death",
@@ -2449,9 +2743,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1430-周忱巡抚江南"
+      3001392
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001393,
+    "dynastyId": 1000017,
+    "periodId": 2000068,
+    "peopleIds": [
+      7001938,
+      7001939
+    ]
   },
   {
     "id": "ming-1436-明廷开放银矿",
@@ -2505,9 +2806,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1439-邓茂七起义前福建矿乱"
+      3001395
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001394,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001939
+    ]
   },
   {
     "id": "ming-1439-邓茂七起义前福建矿乱",
@@ -2562,9 +2869,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1435-xuanzong-death"
+      3001393
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001395,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002119
+    ]
   },
   {
     "id": "ming-1441-luchuan",
@@ -2619,9 +2932,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1435-xuanzong-death"
+      3001393
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001396,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002092,
+      7002093
+    ]
   },
   {
     "id": "ming-1442-王骥三征麓川",
@@ -2683,9 +3003,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1441-luchuan"
+      3001396
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001397,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002092,
+      7002120
+    ]
   },
   {
     "id": "ming-1445-明朝与瓦剌贸易",
@@ -2738,9 +3065,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1436-明廷开放银矿"
+      3001394
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001398,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001939
+    ]
   },
   {
     "id": "ming-1447-叶宗留起义",
@@ -2802,9 +3135,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1439-邓茂七起义前福建矿乱"
+      3001395
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001399,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002119
+    ]
   },
   {
     "id": "ming-1448-deng-maoqi",
@@ -2863,9 +3202,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1447-叶宗留起义"
+      3001399
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001400,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002094
+    ]
   },
   {
     "id": "ming-1449-beijing-defense",
@@ -2923,7 +3268,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1449-tumu"
+      3001402
+    ],
+    "eventId": 3001401,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002095,
+      7001940
     ]
   },
   {
@@ -2987,7 +3339,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1445-明朝与瓦剌贸易"
+      3001398
+    ],
+    "eventId": 3001402,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001939,
+      7002091
     ]
   },
   {
@@ -3046,9 +3405,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1449-beijing-defense"
+      3001401
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001403,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001939,
+      7002095
+    ]
   },
   {
     "id": "ming-1452-景帝易储",
@@ -3101,9 +3467,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1450-beijing-defense-aftermath"
+      3001403
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001404,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002095
+    ]
   },
   {
     "id": "ming-1455-苗民起义",
@@ -3159,9 +3531,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1452-景帝易储"
+      3001404
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001405,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": []
   },
   {
     "id": "ming-1457-duomen",
@@ -3217,9 +3593,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [
-      "ming-1452-景帝易储"
+      3001404
     ],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001406,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001939,
+      7001940
+    ]
   },
   {
     "id": "ming-1460-曹吉祥谋反前奏",
@@ -3273,7 +3656,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001407,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002049,
+      7002048
+    ]
   },
   {
     "id": "ming-1461-cao-qin-mutiny",
@@ -3335,7 +3725,19 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001408,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002048,
+      7002049,
+      7002050,
+      7002051,
+      7002052,
+      7002053,
+      7002054
+    ]
   },
   {
     "id": "ming-1466-荆襄流民问题加剧",
@@ -3387,7 +3789,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001409,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": []
   },
   {
     "id": "ming-1470-毛里孩侵扰河套",
@@ -3441,7 +3847,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001410,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": []
   },
   {
     "id": "ming-1471-jingxiang",
@@ -3495,7 +3905,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001411,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001941
+    ]
   },
   {
     "id": "ming-1473-王越红盐池大捷",
@@ -3549,7 +3965,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001412,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": []
   },
   {
     "id": "ming-1476-yunyang-prefecture-registration",
@@ -3606,7 +4026,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001413,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002027,
+      7002028,
+      7002029
+    ]
   },
   {
     "id": "ming-1465-west-factory",
@@ -3663,7 +4091,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001414,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001941,
+      7002096
+    ]
   },
   {
     "id": "ming-1479-汪直巡边",
@@ -3717,7 +4152,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001415,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7002096
+    ]
   },
   {
     "id": "ming-1482-成化朝罢西厂",
@@ -3771,7 +4212,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001416,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001941,
+      7002096
+    ]
   },
   {
     "id": "ming-1487-弘治朝整顿盐法",
@@ -3825,7 +4273,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001417,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001942
+    ]
   },
   {
     "id": "ming-1488-hongzhi",
@@ -3877,7 +4331,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001418,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001942
+    ]
   },
   {
     "id": "ming-1490-吐鲁番侵哈密",
@@ -3931,7 +4391,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001419,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001942
+    ]
   },
   {
     "id": "ming-1497-弘治朝编《大明会典》",
@@ -3984,7 +4450,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001420,
+    "dynastyId": 1000017,
+    "periodId": 2000069,
+    "peopleIds": [
+      7001942
+    ]
   },
   {
     "id": "ming-1506-liu-jin",
@@ -4037,7 +4509,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001421,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002097,
+      7002098
+    ]
   },
   {
     "id": "ming-1508-刘瑾遣使巡边",
@@ -4090,7 +4569,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001422,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002098
+    ]
   },
   {
     "id": "ming-1510-an-hua-prince-rebellion",
@@ -4153,7 +4638,20 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001423,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002055,
+      7002056,
+      7002057,
+      7002058,
+      7002059,
+      7002060,
+      7002061,
+      7002062
+    ]
   },
   {
     "id": "ming-1510-liu-jin-death",
@@ -4207,7 +4705,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001424,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002097,
+      7002098
+    ]
   },
   {
     "id": "ming-yarkand-1514-said-khan-founding",
@@ -4271,7 +4776,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001425,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002004,
+      7002005,
+      7002006,
+      7002007
+    ]
   },
   {
     "id": "ming-1516-王守仁巡抚南赣",
@@ -4325,7 +4839,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001426,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": []
   },
   {
     "id": "ming-1519-ningwang",
@@ -4379,7 +4897,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001427,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001943
+    ]
   },
   {
     "id": "ming-1521-dali",
@@ -4433,7 +4957,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001428,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944
+    ]
   },
   {
     "id": "ming-1522-jiajing-accession",
@@ -4485,7 +5015,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001429,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944
+    ]
   },
   {
     "id": "ming-1524-大礼议廷杖",
@@ -4544,6 +5080,13 @@
     "kind": "point",
     "regimeIds": [
       "ming"
+    ],
+    "eventId": 3001430,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944,
+      7002099
     ]
   },
   {
@@ -4598,7 +5141,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001431,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944
+    ]
   },
   {
     "id": "ming-1533-唐龙之乱",
@@ -4649,7 +5198,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001432,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": []
   },
   {
     "id": "ming-1538-嘉靖帝南巡",
@@ -4703,7 +5256,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001433,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944
+    ]
   },
   {
     "id": "ming-1542-壬寅宫变",
@@ -4757,7 +5316,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001434,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944
+    ]
   },
   {
     "id": "ming-1547-朱纨巡视海道",
@@ -4811,7 +5376,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001435,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002100
+    ]
   },
   {
     "id": "ming-1548-zhu-wan",
@@ -4864,7 +5435,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001436,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002100
+    ]
   },
   {
     "id": "ming-1550-gengxu",
@@ -4919,7 +5496,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001437,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001945
+    ]
   },
   {
     "id": "ming-1552-wokou-peak",
@@ -4982,6 +5565,15 @@
     "kind": "point",
     "regimeIds": [
       "ming"
+    ],
+    "eventId": 3001438,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002101,
+      7002102,
+      7002103,
+      7001946
     ]
   },
   {
@@ -5044,7 +5636,14 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3001439,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001946,
+      7001947
+    ]
   },
   {
     "id": "ming-1556-胡宗宪诱降王直",
@@ -5099,7 +5698,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001440,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7002103
+    ]
   },
   {
     "id": "ming-1561-qi-jiguang-taizhou-campaign",
@@ -5160,7 +5765,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001441,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001946,
+      7002063,
+      7002032,
+      7002064
+    ]
   },
   {
     "id": "ming-1562-yan-song-dismissal",
@@ -5221,7 +5835,19 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001442,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001978,
+      7001979,
+      7001980,
+      7001981,
+      7001982,
+      7001983,
+      7001984
+    ]
   },
   {
     "id": "ming-1563-wokou-end",
@@ -5275,7 +5901,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001443,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001946,
+      7001947
+    ]
   },
   {
     "id": "ming-1563-戚继光平定福建倭患",
@@ -5330,7 +5963,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001444,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001946
+    ]
   },
   {
     "id": "ming-1566-jiajing-death",
@@ -5382,7 +6021,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001445,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944,
+      7001948
+    ]
   },
   {
     "id": "ming-1566-海瑞上《治安疏》",
@@ -5436,7 +6082,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001446,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001944
+    ]
   },
   {
     "id": "ming-1567-longqing-opening",
@@ -5491,7 +6143,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001447,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001948
+    ]
   },
   {
     "id": "ming-1570-把汉那吉降明",
@@ -5546,7 +6204,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001448,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001987,
+      7001945
+    ]
   },
   {
     "id": "ming-1571-altan-tribute-trade",
@@ -5612,7 +6277,20 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001449,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001985,
+      7001986,
+      7001987,
+      7001988,
+      7001989,
+      7001990,
+      7001991,
+      7001992
+    ]
   },
   {
     "id": "ming-1572-zhangjuzheng",
@@ -5672,7 +6350,13 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3001450,
+    "dynastyId": 1000017,
+    "periodId": 2000070,
+    "peopleIds": [
+      7001949
+    ]
   },
   {
     "id": "ming-1573-wanli-accession",
@@ -5724,7 +6408,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001451,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7002104,
+      7001949
+    ]
   },
   {
     "id": "ming-1575-俺答封贡后的边境贸易",
@@ -5778,7 +6469,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001452,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001945
+    ]
   },
   {
     "id": "ming-1578-张居正夺情",
@@ -5831,7 +6528,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001453,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001949
+    ]
   },
   {
     "id": "ming-1581-single-whip",
@@ -5884,7 +6587,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001454,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001949
+    ]
   },
   {
     "id": "ming-1582-zhang-death",
@@ -5936,7 +6645,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001455,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001949,
+      7002104
+    ]
   },
   {
     "id": "ming-1583-zhang-purge",
@@ -5990,7 +6706,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001456,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7002104,
+      7001949
+    ]
   },
   {
     "id": "ming-1587-努尔哈赤统一建州",
@@ -6044,7 +6767,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001457,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001953
+    ]
   },
   {
     "id": "ming-1592-korea",
@@ -6099,7 +6828,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001458,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001950
+    ]
   },
   {
     "id": "ming-1592-ningxia",
@@ -6153,7 +6888,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001459,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001950
+    ]
   },
   {
     "id": "ming-1596-bozhou-start",
@@ -6205,7 +6946,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001460,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001951
+    ]
   },
   {
     "id": "ming-1596-万历帝派矿监税使",
@@ -6259,7 +7006,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001461,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7002104
+    ]
   },
   {
     "id": "ming-1599-bozhou",
@@ -6313,7 +7066,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001462,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001951
+    ]
   },
   {
     "id": "ming-1601-苏州织工抗税",
@@ -6365,7 +7124,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001463,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": []
   },
   {
     "id": "ming-1604-donglin",
@@ -6419,7 +7182,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001464,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001952
+    ]
   },
   {
     "id": "ming-1609-徐光启译《几何原本》",
@@ -6472,7 +7241,11 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001465,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": []
   },
   {
     "id": "ming-1615-梃击案",
@@ -6526,7 +7299,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001466,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7002106
+    ]
   },
   {
     "id": "ming-1618-liaodong",
@@ -6587,7 +7366,13 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3001467,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7001953
+    ]
   },
   {
     "id": "ming-1619-saerhu",
@@ -6651,6 +7436,13 @@
     "regimeIds": [
       "ming",
       "qing"
+    ],
+    "eventId": 3001468,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7002105,
+      7001953
     ]
   },
   {
@@ -6706,7 +7498,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001469,
+    "dynastyId": 1000017,
+    "periodId": 2000071,
+    "peopleIds": [
+      7002106,
+      7002107
+    ]
   },
   {
     "id": "ming-1621-shenyang-liaoyang-fall",
@@ -6775,6 +7574,18 @@
     "regimeIds": [
       "ming",
       "qing"
+    ],
+    "eventId": 3001470,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001953,
+      7002065,
+      7002066,
+      7002067,
+      7002068,
+      7002069,
+      7002070
     ]
   },
   {
@@ -6839,6 +7650,14 @@
     "regimeIds": [
       "ming",
       "qing"
+    ],
+    "eventId": 3001471,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002108,
+      7002065,
+      7001953
     ]
   },
   {
@@ -6892,7 +7711,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001472,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001954
+    ]
   },
   {
     "id": "ming-1625-donglin-persecution",
@@ -6949,7 +7774,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001473,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001954,
+      7002109,
+      7002110
+    ]
   },
   {
     "id": "ming-1626-ningyuan-defense",
@@ -7014,7 +7847,20 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001474,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001993,
+      7001994,
+      7001995,
+      7001996,
+      7001997,
+      7001998,
+      7001999,
+      7002000
+    ]
   },
   {
     "id": "ming-1627-chongzhen",
@@ -7068,7 +7914,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001475,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001954,
+      7001956
+    ]
   },
   {
     "id": "ming-1628-peasant-war",
@@ -7130,7 +7983,14 @@
       "precision": "year",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3001476,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955,
+      7001956
+    ]
   },
   {
     "id": "ming-1629-yuan-chonghuan-arrested",
@@ -7190,7 +8050,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001477,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002023,
+      7001993,
+      7001994,
+      7001995,
+      7002024
+    ]
   },
   {
     "id": "ming-1630-yuan-death",
@@ -7244,7 +8114,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001478,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001993,
+      7001956
+    ]
   },
   {
     "id": "ming-1635-li-zicheng",
@@ -7298,7 +8175,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001479,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955,
+      7002111
+    ]
   },
   {
     "id": "ming-1640-yang-sichang",
@@ -7360,7 +8244,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001480,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002112,
+      7001955,
+      7001968
+    ]
   },
   {
     "id": "ming-1640-李自成入河南",
@@ -7414,7 +8306,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001481,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955
+    ]
   },
   {
     "id": "ming-1641-fuwang",
@@ -7469,7 +8367,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001482,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955,
+      7002113
+    ]
   },
   {
     "id": "ming-1642-songjin",
@@ -7537,6 +8442,14 @@
     "regimeIds": [
       "ming",
       "qing"
+    ],
+    "eventId": 3001483,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002114,
+      7001960,
+      7001995
     ]
   },
   {
@@ -7598,7 +8511,18 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001484,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955,
+      7002071,
+      7002072,
+      7002073,
+      7002074,
+      7002075
+    ]
   },
   {
     "id": "ming-1644-beijing",
@@ -7654,7 +8578,14 @@
       "precision": "month",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3001485,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955,
+      7001956
+    ]
   },
   {
     "id": "ming-1644-hongguang",
@@ -7708,7 +8639,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001486,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001957
+    ]
   },
   {
     "id": "ming-1644-shanhaiguan",
@@ -7765,7 +8702,15 @@
       "precision": "month",
       "certainty": "confirmed"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3001487,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001955,
+      7001961,
+      7001962
+    ]
   },
   {
     "id": "ming-1644-zhang-xianzhong-great-xi",
@@ -7820,7 +8765,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001488,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001968
+    ]
   },
   {
     "id": "ming-1645-jiangsu-qianzang",
@@ -7874,7 +8825,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001489,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002115,
+      7001933
+    ]
   },
   {
     "id": "ming-1645-southern-ming-longwu",
@@ -7930,7 +8888,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001490,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001963,
+      7001964
+    ]
   },
   {
     "id": "ming-1645-yangzhou-fall-shi-kefa",
@@ -7991,7 +8956,18 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001491,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001933,
+      7002076,
+      7002077,
+      7002078,
+      7002079,
+      7002080
+    ]
   },
   {
     "id": "ming-lu-regency-1645-shaoxing-regency",
@@ -8057,7 +9033,18 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001492,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002008,
+      7002009,
+      7002010,
+      7002011,
+      7002012,
+      7002013
+    ]
   },
   {
     "id": "ming-1646-隆武帝被俘杀",
@@ -8111,7 +9098,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001493,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001963
+    ]
   },
   {
     "id": "ming-shaowu-1646-guangzhou-enthronement",
@@ -8174,7 +9167,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001494,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002014,
+      7002015,
+      7002016,
+      7002017,
+      7002018
+    ]
   },
   {
     "id": "ming-1648-李成栋叛清复明",
@@ -8239,6 +9242,12 @@
     "regimeIds": [
       "ming",
       "qing"
+    ],
+    "eventId": 3001495,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001934
     ]
   },
   {
@@ -8294,7 +9303,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001496,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001934
+    ]
   },
   {
     "id": "ming-1652-southern-ming-li-dingguo",
@@ -8352,7 +9367,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001497,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001965,
+      7001934,
+      7001966,
+      7001967
+    ]
   },
   {
     "id": "ming-1654-孙可望与李定国矛盾",
@@ -8407,7 +9431,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001498,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002272,
+      7001965,
+      7001934
+    ]
   },
   {
     "id": "ming-1659-永历帝入缅甸",
@@ -8462,7 +9494,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001499,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7001934,
+      7001965
+    ]
   },
   {
     "id": "ming-1661-zheng-chenggong-taiwan-siege",
@@ -8523,6 +9562,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3001500,
+    "dynastyId": 1000017,
+    "periodId": 2000072,
+    "peopleIds": [
+      7002081,
+      7002082,
+      7002083,
+      7002084
+    ]
   }
 ]

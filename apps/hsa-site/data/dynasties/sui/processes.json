@@ -1,6 +1,6 @@
 {
   "sui-0589-unification-chen": {
-    "eventId": "sui-0589-unification-chen",
+    "eventId": 3000721,
     "title": "隋灭陈：渡江、攻城与江南州郡接收",
     "span": "开皇八年—十年（588—590）",
     "overview": "隋灭陈由北方集结、长江多路渡江、建康防线崩溃、陈后主被俘和地方州郡重新置官组成；建康陷落结束陈的中央政权。",
@@ -23,25 +23,28 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-jian",
+            "personId": 7000913,
             "personName": "杨坚",
             "role": "隋文帝",
             "action": "命杨广、杨俊、杨素等分路伐陈，诸军受杨广节制。",
-            "result": "隋军在长江上、下游各路集结。"
+            "result": "隋军在长江上、下游各路集结。",
+            "personSlug": "yang-jian"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "晋王、行军元帅",
             "action": "任行军元帅，驻六合，节制各路军队。",
-            "result": "渡江作战由各军按计划准备。"
+            "result": "渡江作战由各军按计划准备。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "gao-jiong",
+            "personId": 7001009,
             "personName": "高颎",
             "role": "元帅长史",
             "action": "随杨广军任元帅长史，参与诸军调度。",
-            "result": "隋军分路集结准备渡江。"
+            "result": "隋军分路集结准备渡江。",
+            "personSlug": "gao-jiong"
           }
         ],
         "consequence": "隋军从北方攻防转入跨长江进攻，陈朝必须在短期内同时面对多路压力。",
@@ -65,7 +68,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0589-unification-chen",
+        "parentEventId": 3000721,
         "sequence": 1,
         "certainty": "confirmed",
         "temporal": {
@@ -80,7 +83,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000023
       },
       {
         "id": "sui-0589-unification-chen-process-02",
@@ -100,18 +104,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "晋王、行军元帅",
             "action": "驻六合桃叶山，派杜彦前往与韩擒虎会合。",
-            "result": "隋军在新林会军。"
+            "result": "隋军在新林会军。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "chen-shubao",
+            "personId": 7001011,
             "personName": "陈叔宝",
             "role": "陈朝皇帝",
             "action": "召集将臣戒严，命诸将分领军队、樊猛领舟师守白下。",
-            "result": "陈军分别布防建康及长江沿岸。"
+            "result": "陈军分别布防建康及长江沿岸。",
+            "personSlug": "chen-shubao"
           }
         ],
         "consequence": "隋军取得进入江南核心区的通道，陈朝由江防作战转为建康保卫。",
@@ -127,7 +133,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0589-unification-chen",
+        "parentEventId": 3000721,
         "sequence": 2,
         "certainty": "confirmed",
         "temporal": {
@@ -142,7 +148,8 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000024
       },
       {
         "id": "sui-0589-unification-chen-process-03",
@@ -160,11 +167,12 @@
         ],
         "actorActions": [
           {
-            "personId": "chen-shubao",
+            "personId": 7001011,
             "personName": "陈叔宝",
             "role": "陈朝皇帝",
             "action": "未采萧摩诃早战及任忠固守之议，后来命各军出战。",
-            "result": "陈军在建康外围战败，任忠转降隋军。"
+            "result": "陈军在建康外围战败，任忠转降隋军。",
+            "personSlug": "chen-shubao"
           }
         ],
         "consequence": "建康成为唯一关键目标，陈朝地方势力开始评估继续抵抗或转向隋廷。",
@@ -181,7 +189,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0589-unification-chen",
+        "parentEventId": 3000721,
         "sequence": 3,
         "temporal": {
           "start": {
@@ -195,7 +203,8 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000025
       },
       {
         "id": "sui-0589-unification-chen-process-04",
@@ -211,32 +220,36 @@
         ],
         "actorActions": [
           {
-            "personId": "chen-shubao",
+            "personId": 7001011,
             "personName": "陈叔宝",
             "role": "陈朝皇帝",
             "action": "与张丽华、孔贵嫔藏入景阳井，被隋兵搜获。",
-            "result": "被押解北迁，四月获杨坚赦免死罪。"
+            "result": "被押解北迁，四月获杨坚赦免死罪。",
+            "personSlug": "chen-shubao"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "晋王、行军元帅",
             "action": "进入建康，处死施文庆等，命收取图籍、封存府库。",
-            "result": "灭陈后进位太尉。"
+            "result": "灭陈后进位太尉。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "gao-jiong",
+            "personId": 7001009,
             "personName": "高颎",
             "role": "元帅长史",
             "action": "与裴矩收取陈朝图籍并封存府库。",
-            "result": "陈朝文书和府库转由隋军接收。"
+            "result": "陈朝文书和府库转由隋军接收。",
+            "personSlug": "gao-jiong"
           },
           {
-            "personId": "yang-jian",
+            "personId": 7000913,
             "personName": "杨坚",
             "role": "隋文帝",
             "action": "在长安接受献俘，赦免陈叔宝等。",
-            "result": "陈叔宝没有被处死。"
+            "result": "陈叔宝没有被处死。",
+            "personSlug": "yang-jian"
           }
         ],
         "consequence": "陈朝中央政权灭亡，隋取得江南核心都城与政治资源。",
@@ -256,7 +269,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0589-unification-chen",
+        "parentEventId": 3000721,
         "sequence": 4,
         "certainty": "confirmed",
         "temporal": {
@@ -271,7 +284,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000026
       },
       {
         "id": "sui-0589-unification-chen-process-05",
@@ -292,25 +306,28 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "晋王、行军元帅",
             "action": "命陈叔宝分别写信招降上游陈军与冼夫人。",
-            "result": "上游诸军和岭南州郡陆续归隋。"
+            "result": "上游诸军和岭南州郡陆续归隋。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "chen-shubao",
+            "personId": 7001011,
             "personName": "陈叔宝",
             "role": "陈朝降主",
             "action": "按隋方要求写信给陈军将领和冼夫人。",
-            "result": "手书被送到各处，陈军相继停止抵抗。"
+            "result": "手书被送到各处，陈军相继停止抵抗。",
+            "personSlug": "chen-shubao"
           },
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "隋军将领",
             "action": "与燕荣水陆进攻吴会，突破晋陵、太湖一带防线。",
-            "result": "萧岩等在会稽投降。"
+            "result": "萧岩等在会稽投降。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           }
         ],
         "consequence": "江南主要政治中心纳入隋朝。",
@@ -326,7 +343,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0589-unification-chen",
+        "parentEventId": 3000721,
         "sequence": 5,
         "certainty": "confirmed",
         "temporal": {
@@ -341,7 +358,8 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000027
       },
       {
         "id": "sui-0589-unification-chen-process-06",
@@ -362,25 +380,28 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-jian",
+            "personId": 7000913,
             "personName": "杨坚",
             "role": "隋文帝",
             "action": "推行乡里编制并巡抚陈境，后派杨素讨江南起兵者。",
-            "result": "隋军平定高智慧等部。"
+            "result": "隋军平定高智慧等部。",
+            "personSlug": "yang-jian"
           },
           {
-            "personId": "corpus-6768-7d20",
+            "personId": 7001017,
             "personName": "杨素",
             "role": "隋军行军元帅",
             "action": "率军由京口、晋陵、无锡南进，追高智慧入闽。",
-            "result": "王国庆交出高智慧，余部归降。"
+            "result": "王国庆交出高智慧，余部归降。",
+            "personSlug": "corpus-6768-7d20"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "晋王、扬州总管",
             "action": "改任扬州总管，从并州到江都驻守。",
-            "result": "移镇江都。"
+            "result": "移镇江都。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "隋完成南北统一的政治框架，但南北财政、文化与地方治理差异延续到隋唐时期。",
@@ -401,7 +422,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0589-unification-chen",
+        "parentEventId": 3000721,
         "sequence": 6,
         "temporal": {
           "start": {
@@ -420,12 +441,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000028
       }
-    ]
+    ],
+    "processId": 6000004
   },
   "sui-0613-yangxuangan": {
-    "eventId": "sui-0613-yangxuangan",
+    "eventId": 3000752,
     "title": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
     "span": "大业九年（613）",
     "overview": "613年第二次征高句丽期间，杨玄感自黎阳起兵，沿运河与洛阳方向推进；隋廷调回远征军后，其部在弘农方向败退。",
@@ -446,25 +469,28 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "拖延粮运，以讨来护儿为名封闭黎阳、征集男丁，设置官属并誓师。",
-            "result": "据黎阳起兵，唐祎逃回报告东都。"
+            "result": "据黎阳起兵，唐祎逃回报告东都。",
+            "personSlug": "yang-xuangan"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "出征高句丽，命杨玄感在黎阳督运，并派使者催粮。",
-            "result": "粮运由杨玄感掌管，后被其延迟。"
+            "result": "粮运由杨玄感掌管，后被其延迟。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "yang-tong",
+            "personId": 7001004,
             "personName": "杨侗",
             "role": "越王",
             "action": "收到唐祎报告后，与樊子盖准备城防。",
-            "result": "东都开始戒备。"
+            "result": "东都开始戒备。",
+            "personSlug": "yang-tong"
           }
         ],
         "consequence": "黎阳控制使叛军能够沿运河向洛阳施压，隋廷被迫把内乱置于远征目标之前。",
@@ -481,7 +507,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0613-yangxuangan",
+        "parentEventId": 3000752,
         "sequence": 1,
         "temporal": {
           "start": {
@@ -495,7 +521,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000029
       },
       {
         "id": "sui-0613-yangxuangan-process-02",
@@ -515,18 +542,20 @@
         ],
         "actorActions": [
           {
-            "personId": "li-mi",
+            "personId": 7001005,
             "personName": "李密",
             "role": "杨玄感谋士",
             "action": "提出北截归路、西取长安、袭取东都三条路线。",
-            "result": "杨玄感选定洛阳方向。"
+            "result": "杨玄感选定洛阳方向。",
+            "personSlug": "li-mi"
           },
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "改从汲郡渡河，分兵从洛水、邙山进攻洛阳。",
-            "result": "前军击败东都出战部队，主力驻上春门。"
+            "result": "前军击败东都出战部队，主力驻上春门。",
+            "personSlug": "yang-xuangan"
           }
         ],
         "consequence": "洛阳成为叛军与隋廷争夺的决定性节点，隋军远征计划被迫中断。",
@@ -542,7 +571,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0613-yangxuangan",
+        "parentEventId": 3000752,
         "sequence": 2,
         "certainty": "confirmed",
         "temporal": {
@@ -557,7 +586,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000030
       },
       {
         "id": "sui-0613-yangxuangan-process-03",
@@ -576,18 +606,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "命韦福嗣写信招樊子盖，集中兵力攻城并迎击卫文升援军。",
-            "result": "未攻下洛阳，弟杨玄挺中箭身亡。"
+            "result": "未攻下洛阳，弟杨玄挺中箭身亡。",
+            "personSlug": "yang-xuangan"
           },
           {
-            "personId": "yang-you",
+            "personId": 7001003,
             "personName": "杨侑",
             "role": "代王",
             "action": "命卫文升从关中领兵救东都。",
-            "result": "援军进至洛阳城北，转战邙山。"
+            "result": "援军进至洛阳城北，转战邙山。",
+            "personSlug": "yang-you"
           }
         ],
         "consequence": "叛军没有在远征军回师前夺取东都，战略主动逐渐转向隋廷。",
@@ -604,7 +636,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0613-yangxuangan",
+        "parentEventId": 3000752,
         "sequence": 3,
         "temporal": {
           "start": {
@@ -618,7 +650,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000031
       },
       {
         "id": "sui-0613-yangxuangan-process-04",
@@ -637,32 +670,36 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "得知杨玄感起兵后连夜撤军，遣陈棱、宇文述、屈突通等讨伐。",
-            "result": "辽东攻城军撤回，各路援军趋洛阳。"
+            "result": "辽东攻城军撤回，各路援军趋洛阳。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "隋军将领",
             "action": "驰驿征集各郡兵马，前往救援东都。",
-            "result": "与其他援军合力攻击杨军。"
+            "result": "与其他援军合力攻击杨军。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           },
           {
-            "personId": "qu-tutong",
+            "personId": 7001063,
             "personName": "屈突通",
             "role": "隋军将领",
             "action": "由河阳渡河，与城内外隋军分路进击。",
-            "result": "杨玄感连续受挫，准备西撤。"
+            "result": "杨玄感连续受挫，准备西撤。",
+            "personSlug": "qu-tutong"
           },
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "计划阻止屈突通渡河，却受樊子盖出兵牵制。",
-            "result": "未能阻渡，后转议入关。"
+            "result": "未能阻渡，后转议入关。",
+            "personSlug": "yang-xuangan"
           }
         ],
         "consequence": "隋廷重新取得兵力优势，杨玄感的攻洛阳计划失败。",
@@ -682,7 +719,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0613-yangxuangan",
+        "parentEventId": 3000752,
         "sequence": 4,
         "certainty": "confirmed",
         "temporal": {
@@ -697,7 +734,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000032
       },
       {
         "id": "sui-0613-yangxuangan-process-05",
@@ -716,25 +754,28 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "解除洛阳之围，向潼关西撤，途中停攻弘农宫。",
-            "result": "三日未克，被追兵赶上，董杜原再败。"
+            "result": "三日未克，被追兵赶上，董杜原再败。",
+            "personSlug": "yang-xuangan"
           },
           {
-            "personId": "li-mi",
+            "personId": 7001005,
             "personName": "李密",
             "role": "杨玄感谋士",
             "action": "劝杨玄感快速入关，不要停攻弘农。",
-            "result": "建议未被采纳，军队被隋军追及。"
+            "result": "建议未被采纳，军队被隋军追及。",
+            "personSlug": "li-mi"
           },
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "隋军将领",
             "action": "与卫文升、来护儿、屈突通跟进杨军。",
-            "result": "追及皇天原，并在董杜原击溃杨军。"
+            "result": "追及皇天原，并在董杜原击溃杨军。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           }
         ],
         "consequence": "杨玄感失去主动进攻能力，起兵集团进入失败倒计时。",
@@ -755,7 +796,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0613-yangxuangan",
+        "parentEventId": 3000752,
         "sequence": 5,
         "temporal": {
           "start": {
@@ -769,7 +810,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000033
       },
       {
         "id": "sui-0613-yangxuangan-process-06",
@@ -787,25 +829,28 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "败走葭芦戍，命杨积善杀死自己。",
-            "result": "首级被送往行在，尸体在东都被陈示焚毁。"
+            "result": "首级被送往行在，尸体在东都被陈示焚毁。",
+            "personSlug": "yang-xuangan"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "命官员审理杨玄感党与。",
-            "result": "涉案者被处刑，家属被抄没、流徙。"
+            "result": "涉案者被处刑，家属被抄没、流徙。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "li-mi",
+            "personId": 7001005,
             "personName": "李密",
             "role": "杨玄感谋士",
             "action": "在押送途中以财物、酒食松懈守卒，夜间穿墙逃走。",
-            "result": "离开押解队伍。"
+            "result": "离开押解队伍。",
+            "personSlug": "li-mi"
           }
         ],
         "consequence": "叛乱被平定，隋廷短期恢复核心交通线，但远征与国内危机并未结束。",
@@ -827,7 +872,7 @@
         "disputes": [
           "李密押送途中逃脱，《隋书·李密传》记夜宿邯郸村中，《资治通鉴》记魏郡石梁驿。"
         ],
-        "parentEventId": "sui-0613-yangxuangan",
+        "parentEventId": 3000752,
         "sequence": 6,
         "certainty": "probable",
         "temporal": {
@@ -842,12 +887,14 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000034
       }
-    ]
+    ],
+    "processId": 6000005
   },
   "sui-0618-jiangdu-coup": {
-    "eventId": "sui-0618-jiangdu-coup",
+    "eventId": 3000756,
     "title": "江都政变：禁军离心与隋炀帝之死",
     "span": "大业十二年—十四年九月（616—618）",
     "overview": "江都政变经历皇帝长期滞留、军队归返诉求累积、禁军将领密谋、宫城控制和杨广被杀几个相连节点；政变后隋的合法性并未立即归于一方，而是进入长安、洛阳、江都多中心竞争。",
@@ -868,11 +915,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "驻江都，追杀逃归的窦贤，仍命修治丹阳宫。",
-            "result": "骁果逃亡未止，司马德戡等开始结谋。"
+            "result": "骁果逃亡未止，司马德戡等开始结谋。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "江都行在与北方政局分离，禁军从皇帝护卫逐渐变成拥有集体谈判能力的政治力量。",
@@ -892,7 +940,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0618-jiangdu-coup",
+        "parentEventId": 3000756,
         "sequence": 1,
         "certainty": "confirmed",
         "temporal": {
@@ -912,7 +960,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000035
       },
       {
         "id": "sui-0618-jiangdu-coup-process-02",
@@ -928,11 +977,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yuwen-huaji",
+            "personId": 7001016,
             "personName": "宇文化及",
             "role": "右屯卫将军",
             "action": "在宇文智及等人推举后接受领头夺权的安排。",
-            "result": "司马德戡等约定起事，宫门人员准备内应。"
+            "result": "司马德戡等约定起事，宫门人员准备内应。",
+            "personSlug": "yuwen-huaji"
           }
         ],
         "consequence": "政变不再只是军队拒绝南留，而是直接指向隋炀帝本人和江都宫权力中心。",
@@ -948,7 +998,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0618-jiangdu-coup",
+        "parentEventId": 3000756,
         "sequence": 2,
         "certainty": "confirmed",
         "temporal": {
@@ -963,7 +1013,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000036
       },
       {
         "id": "sui-0618-jiangdu-coup-process-03",
@@ -981,11 +1032,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "听裴虔通报火而未察兵变，叛军入宫后换衣逃到西阁。",
-            "result": "被令狐行达带下楼阁拘押。"
+            "result": "被令狐行达带下楼阁拘押。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "隋炀帝被禁军控制，江都行在的皇帝中心事实上终止运转。",
@@ -1002,7 +1054,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0618-jiangdu-coup",
+        "parentEventId": 3000756,
         "sequence": 3,
         "temporal": {
           "start": {
@@ -1016,7 +1068,8 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000037
       },
       {
         "id": "sui-0618-jiangdu-coup-process-04",
@@ -1032,18 +1085,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yuwen-huaji",
+            "personId": 7001016,
             "personName": "宇文化及",
             "role": "兵变首领",
             "action": "入朝堂受称丞相，命将杨广押回寝殿，随后拥立杨浩并安排官属。",
-            "result": "杨广被杀，军政号令由宇文化及掌握。"
+            "result": "杨广被杀，军政号令由宇文化及掌握。",
+            "personSlug": "yuwen-huaji"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "被押出宫门后又送回寝殿，请求饮毒酒未获准。",
-            "result": "被令狐行达缢杀，暂殡流珠堂。"
+            "result": "被令狐行达缢杀，暂殡流珠堂。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "杨广死亡，江都集团掌握一支流动军队，但没有获得全隋各地的共同承认。",
@@ -1060,7 +1115,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0618-jiangdu-coup",
+        "parentEventId": 3000756,
         "sequence": 4,
         "temporal": {
           "start": {
@@ -1074,7 +1129,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000038
       },
       {
         "id": "sui-0618-jiangdu-coup-process-05",
@@ -1091,11 +1147,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yuwen-huaji",
+            "personId": 7001016,
             "personName": "宇文化及",
             "role": "大丞相",
             "action": "留陈棱守江都，夺舟北行；平定麦孟才等袭营及司马德戡谋变。",
-            "result": "掌握北行军队，进入归降的东郡。"
+            "result": "掌握北行军队，进入归降的东郡。",
+            "personSlug": "yuwen-huaji"
           }
         ],
         "consequence": "江都军队成为隋末北上竞争者，隋的政治中心进一步多元化。",
@@ -1112,7 +1169,7 @@
         ],
         "certainty": "confirmed",
         "disputes": [],
-        "parentEventId": "sui-0618-jiangdu-coup",
+        "parentEventId": 3000756,
         "sequence": 5,
         "temporal": {
           "start": {
@@ -1126,7 +1183,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000039
       },
       {
         "id": "sui-0618-jiangdu-coup-process-06",
@@ -1144,32 +1202,36 @@
         ],
         "actorActions": [
           {
-            "personId": "li-yuan",
+            "personId": 7001002,
             "personName": "李渊",
             "role": "唐王",
             "action": "接受杨侑禅位，在太极殿即位，改元武德。",
-            "result": "封杨侑为酅国公。"
+            "result": "封杨侑为酅国公。",
+            "personSlug": "li-yuan"
           },
           {
-            "personId": "yang-you",
+            "personId": 7001003,
             "personName": "杨侑",
             "role": "隋恭帝",
             "action": "禅位于唐，迁居代王府。",
-            "result": "随后被封酅国公。"
+            "result": "随后被封酅国公。",
+            "personSlug": "yang-you"
           },
           {
-            "personId": "yang-tong",
+            "personId": 7001004,
             "personName": "杨侗",
             "role": "越王，后称皇泰帝",
             "action": "在洛阳被奉为帝，授李密官职，命其讨宇文化及。",
-            "result": "李密以皇泰朝廷所授名义继续作战。"
+            "result": "李密以皇泰朝廷所授名义继续作战。",
+            "personSlug": "yang-tong"
           },
           {
-            "personId": "yuwen-huaji",
+            "personId": 7001016,
             "personName": "宇文化及",
             "role": "大丞相，后为许帝",
             "action": "与李密交战后退魏县，毒死杨浩，自立为帝。",
-            "result": "以许为国号，改元天寿。"
+            "result": "以许为国号，改元天寿。",
+            "personSlug": "yuwen-huaji"
           }
         ],
         "consequence": "江都政变使隋的实际统治核心死亡，随后各政权围绕隋号和皇位展开竞争。",
@@ -1185,7 +1247,7 @@
           }
         ],
         "disputes": [],
-        "parentEventId": "sui-0618-jiangdu-coup",
+        "parentEventId": 3000756,
         "sequence": 6,
         "certainty": "confirmed",
         "temporal": {
@@ -1200,12 +1262,14 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000040
       }
-    ]
+    ],
+    "processId": 6000006
   },
   "sui-0605-grand-canal": {
-    "eventId": "sui-0605-grand-canal",
+    "eventId": 3000739,
     "title": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
     "span": "仁寿四年—大业九年（604—613）",
     "overview": "604年至613年，隋廷以洛阳为调运枢纽，先后推进通济渠、永济渠和江南河，并把既有河道、仓储、舟楫和劳役组织接入国家运输。",
@@ -1227,24 +1291,26 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "下诏营建东京，迁居民、商人入城，并开通济渠。",
-            "result": "东京在大业二年建成，杨广由伊阙入城。"
+            "result": "东京在大业二年建成，杨广由伊阙入城。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "yuwen-kai",
+            "personId": 7001012,
             "personName": "宇文恺",
             "role": "将作大匠",
             "action": "奉命与杨素、杨达营建东京。",
-            "result": "工程完成后获进位开府仪同三司。"
+            "result": "工程完成后获进位开府仪同三司。",
+            "personSlug": "yuwen-kai"
           }
         ],
         "consequence": "洛阳被确立为水陆调运中心，下一步必须打通通往淮河的主要河段。",
         "transition": "枢纽确定后，隋廷立即征发工程力量开凿通济渠，并整治与淮河相接的水路。",
         "disputes": [],
-        "parentEventId": "sui-0605-grand-canal",
+        "parentEventId": 3000739,
         "sequence": 1,
         "evidence": [
           {
@@ -1274,7 +1340,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000041
       },
       {
         "id": "sui-canal-02",
@@ -1294,17 +1361,18 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "命皇甫议征发民众开通济渠，并遣王弘等赴江南造船。",
-            "result": "八月从洛口登龙舟，沿水路赴江都。"
+            "result": "八月从洛口登龙舟，沿水路赴江都。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "洛阳至淮河方向可以水运衔接，江都成为更容易到达的南方节点。",
         "transition": "通济渠投入使用后，隋廷通过巡幸和物资运输检验通道，同时发现黄河以北仍缺少连续水路。",
         "disputes": [],
-        "parentEventId": "sui-0605-grand-canal",
+        "parentEventId": 3000739,
         "sequence": 2,
         "evidence": [
           {
@@ -1329,7 +1397,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000042
       },
       {
         "id": "sui-canal-03",
@@ -1347,17 +1416,18 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "从洛口登龙舟南下，带宫廷、卫军与官署人员赴江都。",
-            "result": "次年三月离开江都，四月入东京。"
+            "result": "次年三月离开江都，四月入东京。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "通济渠的国家用途得到验证。",
         "transition": "为把河北军粮和人员直接接入东都体系，隋廷在608年继续开凿永济渠。",
         "disputes": [],
-        "parentEventId": "sui-0605-grand-canal",
+        "parentEventId": 3000739,
         "sequence": 3,
         "evidence": [
           {
@@ -1387,7 +1457,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000043
       },
       {
         "id": "sui-canal-04",
@@ -1405,11 +1476,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "下诏开永济渠，后来乘龙舟经黄河进入该渠北行。",
-            "result": "大业七年四月到达涿郡临朔宫。"
+            "result": "大业七年四月到达涿郡临朔宫。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "河北进入运河交通轴，后来东北远征可利用同一征发和运输网络。",
@@ -1417,7 +1489,7 @@
         "disputes": [
           "永济渠征发人数，《隋书·炀帝纪》作河北诸郡男女百余万，《资治通鉴》作五百余万。"
         ],
-        "parentEventId": "sui-0605-grand-canal",
+        "parentEventId": 3000739,
         "sequence": 4,
         "evidence": [
           {
@@ -1447,7 +1519,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000044
       },
       {
         "id": "sui-canal-05",
@@ -1465,24 +1538,26 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "命开江南河并置驿宫、草顿，安排江都宫施工，处置督役张衡。",
-            "result": "张衡免为平民，王世充领江都宫监；次年杨广从江都北行。"
+            "result": "张衡免为平民，王世充领江都宫监；次年杨广从江都北行。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "wang-shichong",
+            "personId": 7001006,
             "personName": "王世充",
             "role": "江都郡丞",
             "action": "上奏张衡缩减江都供奉物品。",
-            "result": "张衡被免后，受命领江都宫监。"
+            "result": "张衡被免后，受命领江都宫监。",
+            "personSlug": "wang-shichong"
           }
         ],
         "consequence": "分段工程基本接续，隋朝获得跨区域调运能力，同时承担更长河道的维护成本。",
         "transition": "工程建设转入长期运行，劳役、堤防、粮运和军事调用的实际代价开始持续显现。",
         "disputes": [],
-        "parentEventId": "sui-0605-grand-canal",
+        "parentEventId": 3000739,
         "sequence": 5,
         "evidence": [
           {
@@ -1512,7 +1587,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000045
       },
       {
         "id": "sui-canal-06",
@@ -1531,24 +1607,26 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "征集车辆、船只和民夫，把仓粮运到涿郡及望海顿。",
-            "result": "粮运延续至次年再征，黎阳督运由杨玄感负责。"
+            "result": "粮运延续至次年再征，黎阳督运由杨玄感负责。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "yang-xuangan",
+            "personId": 7001015,
             "personName": "杨玄感",
             "role": "礼部尚书",
             "action": "在黎阳延迟漕船，借督运征集官吏和劳力。",
-            "result": "随后据黎阳起兵。"
+            "result": "随后据黎阳起兵。",
+            "personSlug": "yang-xuangan"
           }
         ],
         "consequence": "运河成为隋唐以后交通骨架之一，也成为理解隋朝财政、劳役和军事动员的具体制度条件。",
         "transition": "下一条因果链将转向东北远征如何依赖这套运输能力，并进一步放大国家征发压力。",
         "disputes": [],
-        "parentEventId": "sui-0605-grand-canal",
+        "parentEventId": 3000739,
         "sequence": 6,
         "evidence": [
           {
@@ -1582,12 +1660,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000046
       }
-    ]
+    ],
+    "processId": 6000007
   },
   "sui-0612-gaoli-first": {
-    "eventId": "sui-0612-gaoli-first",
+    "eventId": 3000750,
     "title": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
     "span": "大业七年—九年三月（611—613）",
     "overview": "这次远征由涿郡长期集结、渡辽、辽东城围攻、水陆别路趋近平壤、萨水方向受挫和全线撤军组成；失败来自补给、指挥和战场抵抗的共同作用。",
@@ -1610,17 +1690,18 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "征集水陆军与粮械至涿郡，编定左右各十二军，规定进退先奏。",
-            "result": "大业八年正月起，各军依次出发。"
+            "result": "大业八年正月起，各军依次出发。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "远征进入跨辽作战阶段，能否迅速攻破辽东城成为后续计划的关键。",
         "transition": "隋军渡辽后未能立刻解决边城，主力被迫在围城与继续深进之间分配。",
         "disputes": [],
-        "parentEventId": "sui-0612-gaoli-first",
+        "parentEventId": 3000750,
         "sequence": 1,
         "evidence": [
           {
@@ -1650,7 +1731,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000047
       },
       {
         "id": "sui-gaoli-02",
@@ -1666,24 +1748,26 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "命宇文恺造桥，初渡受挫后令何稠接长浮桥。",
-            "result": "大军渡河，围攻辽东城。"
+            "result": "大军渡河，围攻辽东城。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "yuwen-kai",
+            "personId": 7001012,
             "personName": "宇文恺",
             "role": "工部尚书",
             "action": "在辽水西岸架设三道浮桥。",
-            "result": "桥体未及东岸，初次渡河受阻。"
+            "result": "桥体未及东岸，初次渡河受阻。",
+            "personSlug": "yuwen-kai"
           }
         ],
         "consequence": "主力被辽东诸城牵制，隋廷必须分出水陆别路寻找直接威胁平壤的办法。",
         "transition": "辽东围攻未决时，水军与九军别路被命令继续向平壤方向推进。",
         "disputes": [],
-        "parentEventId": "sui-0612-gaoli-first",
+        "parentEventId": 3000750,
         "sequence": 2,
         "evidence": [
           {
@@ -1708,7 +1792,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000048
       },
       {
         "id": "sui-gaoli-03",
@@ -1724,24 +1809,26 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "要求受降、进退都须先奏报，后到辽东城责将并驻六合城。",
-            "result": "守军利用请降间隙修复防御，诸城仍未攻下。"
+            "result": "守军利用请降间隙修复防御，诸城仍未攻下。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "扶余道将领",
             "action": "领一路陆军向鸭绿水推进，部众携带长期口粮和军械。",
-            "result": "因负担过重，有士卒埋弃粮食，沿途出现缺粮。"
+            "result": "因负担过重，有士卒埋弃粮食，沿途出现缺粮。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           }
         ],
         "consequence": "正面主力无法及时到达平壤，别路军将承担脱离主力和补给深入的高风险。",
         "transition": "隋廷仍命水军和陆上九军向平壤推进，希望绕过迟迟未下的辽东城防。",
         "disputes": [],
-        "parentEventId": "sui-0612-gaoli-first",
+        "parentEventId": 3000750,
         "sequence": 3,
         "evidence": [
           {
@@ -1770,7 +1857,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000049
       },
       {
         "id": "sui-gaoli-04",
@@ -1788,17 +1876,18 @@
         ],
         "actorActions": [
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "隋军将领",
             "action": "与诸将会于鸭绿水西岸，后随于仲文继续进军。",
-            "result": "九军渡萨水，在距平壤三十里的山地驻营，未与水军会合。"
+            "result": "九军渡萨水，在距平壤三十里的山地驻营，未与水军会合。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           }
         ],
         "consequence": "别路军无法依赖稳定后方，继续前进的军事收益开始低于粮食和撤退风险。",
         "transition": "当陆军粮食和队形恶化后，平壤方向行动转为后撤，高句丽军队随即加大追击。",
         "disputes": [],
-        "parentEventId": "sui-0612-gaoli-first",
+        "parentEventId": 3000750,
         "sequence": 4,
         "evidence": [
           {
@@ -1823,7 +1912,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000050
       },
       {
         "id": "sui-gaoli-05",
@@ -1840,24 +1930,26 @@
         ],
         "actorActions": [
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "隋军将领",
             "action": "接受乙支文德提出的退兵朝见条件，领九军撤回。",
-            "result": "萨水渡河时遭袭，各军溃散，回到辽东后被拘。"
+            "result": "萨水渡河时遭袭，各军溃散，回到辽东后被拘。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           },
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "得知九军战败后拘押宇文述等，下令班师。",
-            "result": "各路隋军撤出辽东。"
+            "result": "各路隋军撤出辽东。",
+            "personSlug": "yang-guang"
           }
         ],
         "consequence": "水陆别路失去进攻能力，隋军未能形成平壤围攻，整个远征目标落空。",
         "transition": "别路重创后，杨广只能结束辽东围攻并令各军撤回，但并未放弃再次出兵。",
         "disputes": [],
-        "parentEventId": "sui-0612-gaoli-first",
+        "parentEventId": 3000750,
         "sequence": 5,
         "evidence": [
           {
@@ -1886,7 +1978,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000051
       },
       {
         "id": "sui-gaoli-06",
@@ -1903,24 +1996,26 @@
         ],
         "actorActions": [
           {
-            "personId": "yang-guang",
+            "personId": 7000914,
             "personName": "杨广",
             "role": "隋炀帝",
             "action": "撤军后处置败将，仍令转运仓粮；次年再次征军，恢复宇文述官爵。",
-            "result": "大业九年三月又赴辽东。"
+            "result": "大业九年三月又赴辽东。",
+            "personSlug": "yang-guang"
           },
           {
-            "personId": "corpus-5b87-6587-8ff0",
+            "personId": 7001035,
             "personName": "宇文述",
             "role": "隋军将领",
             "action": "败回后被拘，免为平民，次年获复官爵。",
-            "result": "重新参与第二次亲征的军队部署。"
+            "result": "重新参与第二次亲征的军队部署。",
+            "personSlug": "corpus-5b87-6587-8ff0"
           }
         ],
         "consequence": "第一次大规模远征失败，战争成本与国内兵力空虚成为613年危机的直接背景。",
         "transition": "下一阶段是隋廷再次集结时杨玄感起兵，远征和内乱开始互相放大。",
         "disputes": [],
-        "parentEventId": "sui-0612-gaoli-first",
+        "parentEventId": 3000750,
         "sequence": 6,
         "evidence": [
           {
@@ -1954,8 +2049,10 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000052
       }
-    ]
+    ],
+    "processId": 6000008
   }
 }

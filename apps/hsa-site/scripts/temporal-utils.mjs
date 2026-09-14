@@ -123,7 +123,8 @@ export function compareReadyEvents(left, right) {
       if (leftDayKnown && leftDay !== rightDay) return leftDay - rightDay;
     }
   }
-  return left.id.localeCompare(right.id, 'en');
+  // ADR-0002：稳定排序键可能是整型主键，统一按字符串比较；同号段内字典序与数值序一致
+  return String(left.id).localeCompare(String(right.id), 'en');
 }
 
 export function compareComparableDates(left, right) {

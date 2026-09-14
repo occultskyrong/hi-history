@@ -6,7 +6,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "萧道成在本库南北朝时间线中参与萧道成代宋建齐等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“萧道成代宋建齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“萧道成代宋建齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000894,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0479-nanqi-8427-9053-6210",
@@ -35,7 +37,8 @@
         }
       ],
       "legacy": "萧道成在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000894
     },
     "story": [
       {
@@ -73,7 +76,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000623
+    ]
   },
   "completion-southern-northern-dynasties-0493-luoyang-62d3-8dcb-5b8f": {
     "profile": {
@@ -82,7 +88,9 @@
       "period": "南北朝",
       "identity": "北魏孝文帝与改革者",
       "bio": "拓跋宏在本库南北朝时间线中参与北魏孝文帝迁都洛阳等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“北魏孝文帝迁都洛阳”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“北魏孝文帝迁都洛阳”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000895,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0493-luoyang-62d3-8dcb-5b8f",
@@ -111,7 +119,8 @@
         }
       ],
       "legacy": "拓跋宏在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000895
     },
     "story": [
       {
@@ -280,6 +289,12 @@
         "personId": "corpus-674e-51b2",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000618,
+      3000626,
+      3000627,
+      3000631
     ]
   },
   "completion-southern-northern-dynasties-0502-liang-8427-884d": {
@@ -289,7 +304,9 @@
       "period": "南北朝",
       "identity": "梁朝建立者",
       "bio": "萧衍在本库南北朝时间线中参与萧衍建立梁朝等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“萧衍建立梁朝”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“萧衍建立梁朝”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000896,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0502-liang-8427-884d",
@@ -318,7 +335,8 @@
         }
       ],
       "legacy": "萧衍在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000896
     },
     "story": [
       {
@@ -357,7 +375,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000640
+    ]
   },
   "completion-southern-northern-dynasties-0523-six-garrisons-7834-516d-97e9-62d4-9675": {
     "profile": {
@@ -366,7 +387,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "破六韩拔陵在本库南北朝时间线中参与六镇起义等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“六镇起义”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“六镇起义”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000897,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0523-six-garrisons-7834-516d-97e9-62d4-9675",
@@ -395,7 +418,8 @@
         }
       ],
       "legacy": "破六韩拔陵在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000897
     },
     "story": [
       {
@@ -434,7 +458,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000653
+    ]
   },
   "completion-southern-northern-dynasties-0528-heyin-5c14-6731-8363": {
     "profile": {
@@ -443,7 +470,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "尔朱荣在本库南北朝时间线中参与河阴之变等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“河阴之变”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“河阴之变”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000898,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0528-heyin-5c14-6731-8363",
@@ -472,7 +501,8 @@
         }
       ],
       "legacy": "尔朱荣在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000898
     },
     "story": [
       {
@@ -570,6 +600,10 @@
         "personId": "corpus-5b59-817e",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000659,
+      3000662
     ]
   },
   "completion-southern-northern-dynasties-0528-heyin-80e1-592a-540e": {
@@ -579,7 +613,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "胡太后在本库南北朝时间线中参与河阴之变等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“河阴之变”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“河阴之变”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000899,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0528-heyin-80e1-592a-540e",
@@ -608,7 +644,8 @@
         }
       ],
       "legacy": "胡太后在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000899
     },
     "story": [
       {
@@ -698,6 +735,10 @@
         "personId": "completion-southern-northern-dynasties-0528-heyin-5c14-6731-8363",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000649,
+      3000659
     ]
   },
   "completion-southern-northern-dynasties-0534-wei-split-9ad8-6b22": {
@@ -707,7 +748,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "高欢在本库南北朝时间线中参与北魏分裂为东西魏等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“北魏分裂为东西魏”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“北魏分裂为东西魏”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000900,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0534-wei-split-9ad8-6b22",
@@ -736,7 +779,8 @@
         }
       ],
       "legacy": "高欢在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000900
     },
     "story": [
       {
@@ -834,6 +878,10 @@
         "personId": "completion-southern-northern-dynasties-0534-wei-split-5b87-6587-6cf0",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000662,
+      3000665
     ]
   },
   "completion-southern-northern-dynasties-0534-wei-split-5b87-6587-6cf0": {
@@ -843,7 +891,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "宇文泰在本库南北朝时间线中参与北魏分裂为东西魏、西魏攻陷江陵等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "故事线从“北魏分裂为东西魏”延伸到“西魏攻陷江陵”，可沿事件年份查看其权力、联盟或处境怎样变化。"
+      "arc": "故事线从“北魏分裂为东西魏”延伸到“西魏攻陷江陵”，可沿事件年份查看其权力、联盟或处境怎样变化。",
+      "personId": 7000901,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0534-wei-split-5b87-6587-6cf0",
@@ -873,7 +923,8 @@
         }
       ],
       "legacy": "宇文泰在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000901
     },
     "story": [
       {
@@ -956,6 +1007,10 @@
         "personId": "completion-southern-northern-dynasties-0554-jiangling-6881-5143-5e1d",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000665,
+      3000680
     ]
   },
   "completion-southern-northern-dynasties-0550-northern-qi-9ad8-6d0b": {
@@ -965,7 +1020,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "高洋在本库南北朝时间线中参与高洋建立北齐等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“高洋建立北齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“高洋建立北齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000902,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0550-northern-qi-9ad8-6d0b",
@@ -994,7 +1051,8 @@
         }
       ],
       "legacy": "高洋在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000902
     },
     "story": [
       {
@@ -1032,7 +1090,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000677
+    ]
   },
   "completion-southern-northern-dynasties-0554-jiangling-6881-5143-5e1d": {
     "profile": {
@@ -1041,7 +1102,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "梁元帝在本库南北朝时间线中参与西魏攻陷江陵等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“西魏攻陷江陵”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“西魏攻陷江陵”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000903,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0554-jiangling-6881-5143-5e1d",
@@ -1070,7 +1133,8 @@
         }
       ],
       "legacy": "梁元帝在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000903
     },
     "story": [
       {
@@ -1114,6 +1178,9 @@
         "personId": "completion-southern-northern-dynasties-0534-wei-split-5b87-6587-6cf0",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000680
     ]
   },
   "completion-southern-northern-dynasties-0557-chen-9648-9738-5148": {
@@ -1123,7 +1190,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "陈霸先在本库南北朝时间线中参与陈霸先建立陈朝等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“陈霸先建立陈朝”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“陈霸先建立陈朝”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000904,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0557-chen-9648-9738-5148",
@@ -1152,7 +1221,8 @@
         }
       ],
       "legacy": "陈霸先在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000904
     },
     "story": [
       {
@@ -1190,7 +1260,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000683
+    ]
   },
   "completion-southern-northern-dynasties-0557-northern-zhou-5b87-6587-89c9": {
     "profile": {
@@ -1199,7 +1272,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "宇文觉在本库南北朝时间线中参与宇文觉建立北周等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“宇文觉建立北周”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“宇文觉建立北周”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000905,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0557-northern-zhou-5b87-6587-89c9",
@@ -1228,7 +1303,8 @@
         }
       ],
       "legacy": "宇文觉在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000905
     },
     "story": [
       {
@@ -1318,6 +1394,10 @@
         "personId": "corpus-8d75-8d35",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000684,
+      3000685
     ]
   },
   "completion-southern-northern-dynasties-0557-northern-zhou-5b87-6587-62a4": {
@@ -1327,7 +1407,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "宇文护在本库南北朝时间线中参与宇文觉建立北周等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“宇文觉建立北周”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“宇文觉建立北周”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000906,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0557-northern-zhou-5b87-6587-62a4",
@@ -1356,7 +1438,8 @@
         }
       ],
       "legacy": "宇文护在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000906
     },
     "story": [
       {
@@ -1446,6 +1529,10 @@
         "personId": "corpus-8d75-8d35",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000684,
+      3000685
     ]
   },
   "completion-southern-northern-dynasties-0573-huainan-9648-5ba3-5e1d": {
@@ -1455,7 +1542,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "陈宣帝在本库南北朝时间线中参与陈朝北伐收复淮南等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“陈朝北伐收复淮南”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“陈朝北伐收复淮南”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000907,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0573-huainan-9648-5ba3-5e1d",
@@ -1484,7 +1573,8 @@
         }
       ],
       "legacy": "陈宣帝在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000907
     },
     "story": [
       {
@@ -1529,6 +1619,9 @@
         "personId": "completion-southern-northern-dynasties-0573-huainan-5434-660e-5f7b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000696
     ]
   },
   "completion-southern-northern-dynasties-0573-huainan-5434-660e-5f7b": {
@@ -1538,7 +1631,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "吴明彻在本库南北朝时间线中参与陈朝北伐收复淮南等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“陈朝北伐收复淮南”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“陈朝北伐收复淮南”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000908,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0573-huainan-5434-660e-5f7b",
@@ -1567,7 +1662,8 @@
         }
       ],
       "legacy": "吴明彻在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000908
     },
     "story": [
       {
@@ -1612,6 +1708,9 @@
         "personId": "completion-southern-northern-dynasties-0573-huainan-9648-5ba3-5e1d",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000696
     ]
   },
   "completion-southern-northern-dynasties-0577-zhou-qi-5b87-6587-9095": {
@@ -1621,7 +1720,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "宇文邕在本库南北朝时间线中参与北周灭北齐等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“北周灭北齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“北周灭北齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000909,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0577-zhou-qi-5b87-6587-9095",
@@ -1650,7 +1751,8 @@
         }
       ],
       "legacy": "宇文邕在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000909
     },
     "story": [
       {
@@ -1695,6 +1797,9 @@
         "personId": "completion-southern-northern-dynasties-0577-zhou-qi-9ad8-7eac",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000700
     ]
   },
   "completion-southern-northern-dynasties-0577-zhou-qi-9ad8-7eac": {
@@ -1704,7 +1809,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "高纬在本库南北朝时间线中参与北周灭北齐等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“北周灭北齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“北周灭北齐”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000910,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0577-zhou-qi-9ad8-7eac",
@@ -1733,7 +1840,8 @@
         }
       ],
       "legacy": "高纬在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000910
     },
     "story": [
       {
@@ -1778,6 +1886,9 @@
         "personId": "completion-southern-northern-dynasties-0577-zhou-qi-5b87-6587-9095",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000700
     ]
   },
   "completion-southern-northern-dynasties-0587-western-liang-8427-742e": {
@@ -1787,7 +1898,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "萧琮在本库南北朝时间线中参与隋并西梁等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“隋并西梁”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“隋并西梁”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000911,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0587-western-liang-8427-742e",
@@ -1816,7 +1929,8 @@
         }
       ],
       "legacy": "萧琮在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000911
     },
     "story": [],
     "processActions": [],
@@ -1825,7 +1939,8 @@
         "personId": "yang-jian",
         "count": 1
       }
-    ]
+    ],
+    "storyEventIds": []
   },
   "completion-southern-northern-dynasties-0589-chen-fall-9648-540e-4e3b": {
     "profile": {
@@ -1834,7 +1949,9 @@
       "period": "南北朝",
       "identity": "南北朝时期政治、军事或社会事件参与者",
       "bio": "陈后主在本库南北朝时间线中参与隋灭陈与南北统一等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“隋灭陈与南北统一”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“隋灭陈与南北统一”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7000912,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-0589-chen-fall-9648-540e-4e3b",
@@ -1863,7 +1980,8 @@
         }
       ],
       "legacy": "陈后主在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《南史》《北史》、《资治通鉴·南北朝纪》；人物页与事件页使用同一证据边界。",
+      "personId": 7000912
     },
     "story": [
       {
@@ -1907,6 +2025,9 @@
         "personId": "yang-guang",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000710
     ]
   },
   "yang-jian": {
@@ -1916,7 +2037,9 @@
       "period": "北周—隋",
       "identity": "隋文帝 · 隋朝建立者",
       "bio": "北周末年掌握军政，581 年受禅建立隋，589 年灭陈完成南北统一。",
-      "arc": "从北周辅政到隋文帝，他的故事线连接受禅、制度整顿与灭陈统一。"
+      "arc": "从北周辅政到隋文帝，他的故事线连接受禅、制度整顿与灭陈统一。",
+      "personId": 7000913,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "yang-jian",
@@ -1951,7 +2074,8 @@
         }
       ],
       "legacy": "隋朝建立与统一的核心政治人物；评价需区分制度成就和后世正统叙事。",
-      "sourceNote": "《隋书》卷一、卷二，《资治通鉴》卷175—180；受禅程序和文帝死因叙述有异文。"
+      "sourceNote": "《隋书》卷一、卷二，《资治通鉴》卷175—180；受禅程序和文帝死因叙述有异文。",
+      "personId": 7000913
     },
     "story": [
       {
@@ -2033,9 +2157,9 @@
     ],
     "processActions": [
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-01",
+        "subEventId": 4000023,
         "date": "开皇八年（588）",
         "title": "隋廷集结多路军队，确定灭陈方向",
         "role": "隋文帝",
@@ -2043,9 +2167,9 @@
         "result": "隋军在长江上、下游各路集结。"
       },
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-04",
+        "subEventId": 4000026,
         "date": "开皇九年正月—四月（589）",
         "title": "韩擒虎进入建康，陈叔宝被俘北迁",
         "role": "隋文帝",
@@ -2053,9 +2177,9 @@
         "result": "陈叔宝没有被处死。"
       },
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-06",
+        "subEventId": 4000028,
         "date": "开皇九—十年（589—590）",
         "title": "隋廷接收陈境，平定江南起兵",
         "role": "隋文帝",
@@ -2096,6 +2220,10 @@
         "personId": "corpus-97e6-5b5d-5bbd",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000704,
+      3000709
     ]
   },
   "yang-guang": {
@@ -2105,7 +2233,9 @@
       "period": "隋",
       "identity": "隋炀帝 · 隋第二代皇帝",
       "bio": "隋文帝次子，589 年参与灭陈，604 年即位，推进东都、运河和对外战争，618 年死于江都政变。",
-      "arc": "他的故事线横跨继统、工程、远征与江都政变，不能只用暴君或工程者单一标签概括。"
+      "arc": "他的故事线横跨继统、工程、远征与江都政变，不能只用暴君或工程者单一标签概括。",
+      "personId": 7000914,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "yang-guang",
@@ -2140,7 +2270,8 @@
         }
       ],
       "legacy": "隋代国家工程与远征政策的主导者；其政策效果需同时呈现国家能力和社会成本。",
-      "sourceNote": "《隋书》卷三、卷四，《资治通鉴》卷180—185；工程役夫与战争数字有夸张异文。"
+      "sourceNote": "《隋书》卷三、卷四，《资治通鉴》卷180—185；工程役夫与战争数字有夸张异文。",
+      "personId": 7000914
     },
     "story": [
       {
@@ -2215,9 +2346,9 @@
     ],
     "processActions": [
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-01",
+        "subEventId": 4000023,
         "date": "开皇八年（588）",
         "title": "隋廷集结多路军队，确定灭陈方向",
         "role": "晋王、行军元帅",
@@ -2225,9 +2356,9 @@
         "result": "渡江作战由各军按计划准备。"
       },
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-02",
+        "subEventId": 4000024,
         "date": "开皇九年正月",
         "title": "隋军多路渡江，陈朝外线被分割",
         "role": "晋王、行军元帅",
@@ -2235,9 +2366,9 @@
         "result": "隋军在新林会军。"
       },
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-04",
+        "subEventId": 4000026,
         "date": "开皇九年正月—四月（589）",
         "title": "韩擒虎进入建康，陈叔宝被俘北迁",
         "role": "晋王、行军元帅",
@@ -2245,9 +2376,9 @@
         "result": "灭陈后进位太尉。"
       },
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-05",
+        "subEventId": 4000027,
         "date": "589年春—其后数月",
         "title": "江南州郡改受隋廷号令",
         "role": "晋王、行军元帅",
@@ -2255,9 +2386,9 @@
         "result": "上游诸军和岭南州郡陆续归隋。"
       },
       {
-        "processId": "sui-0589-unification-chen",
+        "processId": 3000721,
         "processTitle": "隋灭陈：渡江、攻城与江南州郡接收",
-        "subEventId": "sui-0589-unification-chen-process-06",
+        "subEventId": 4000028,
         "date": "开皇九—十年（589—590）",
         "title": "隋廷接收陈境，平定江南起兵",
         "role": "晋王、扬州总管",
@@ -2265,9 +2396,9 @@
         "result": "移镇江都。"
       },
       {
-        "processId": "sui-0613-yangxuangan",
+        "processId": 3000752,
         "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
-        "subEventId": "sui-0613-yangxuangan-process-01",
+        "subEventId": 4000029,
         "date": "大业九年六月（613）",
         "title": "杨玄感延迟漕运，在黎阳起兵",
         "role": "隋炀帝",
@@ -2275,9 +2406,9 @@
         "result": "粮运由杨玄感掌管，后被其延迟。"
       },
       {
-        "processId": "sui-0613-yangxuangan",
+        "processId": 3000752,
         "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
-        "subEventId": "sui-0613-yangxuangan-process-04",
+        "subEventId": 4000032,
         "date": "大业九年六月—七月（613）",
         "title": "杨广撤回辽东诸军，调兵援洛阳",
         "role": "隋炀帝",
@@ -2285,9 +2416,9 @@
         "result": "辽东攻城军撤回，各路援军趋洛阳。"
       },
       {
-        "processId": "sui-0613-yangxuangan",
+        "processId": 3000752,
         "processTitle": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
-        "subEventId": "sui-0613-yangxuangan-process-06",
+        "subEventId": 4000034,
         "date": "大业九年八月—十二月（613）",
         "title": "杨玄感命弟杀己，隋廷追捕与处决党与",
         "role": "隋炀帝",
@@ -2295,9 +2426,9 @@
         "result": "涉案者被处刑，家属被抄没、流徙。"
       },
       {
-        "processId": "sui-0618-jiangdu-coup",
+        "processId": 3000756,
         "processTitle": "江都政变：禁军离心与隋炀帝之死",
-        "subEventId": "sui-0618-jiangdu-coup-process-01",
+        "subEventId": 4000035,
         "date": "大业十二—十四年（616—618）初",
         "title": "杨广留江都，骁果逃亡与将领结谋",
         "role": "隋炀帝",
@@ -2305,9 +2436,9 @@
         "result": "骁果逃亡未止，司马德戡等开始结谋。"
       },
       {
-        "processId": "sui-0618-jiangdu-coup",
+        "processId": 3000756,
         "processTitle": "江都政变：禁军离心与隋炀帝之死",
-        "subEventId": "sui-0618-jiangdu-coup-process-03",
+        "subEventId": 4000037,
         "date": "大业十四年三月",
         "title": "叛军替换宫门守卫，杨广被拘西阁",
         "role": "隋炀帝",
@@ -2315,9 +2446,9 @@
         "result": "被令狐行达带下楼阁拘押。"
       },
       {
-        "processId": "sui-0618-jiangdu-coup",
+        "processId": 3000756,
         "processTitle": "江都政变：禁军离心与隋炀帝之死",
-        "subEventId": "sui-0618-jiangdu-coup-process-04",
+        "subEventId": 4000038,
         "date": "618年三月",
         "title": "杨广被缢杀，叛军拥立杨浩",
         "role": "隋炀帝",
@@ -2325,9 +2456,9 @@
         "result": "被令狐行达缢杀，暂殡流珠堂。"
       },
       {
-        "processId": "sui-0605-grand-canal",
+        "processId": 3000739,
         "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-        "subEventId": "sui-canal-01",
+        "subEventId": 4000041,
         "date": "仁寿四年—大业二年（604—606）",
         "title": "洛阳营建东京，同时开通济渠",
         "role": "隋炀帝",
@@ -2335,9 +2466,9 @@
         "result": "东京在大业二年建成，杨广由伊阙入城。"
       },
       {
-        "processId": "sui-0605-grand-canal",
+        "processId": 3000739,
         "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-        "subEventId": "sui-canal-02",
+        "subEventId": 4000042,
         "date": "605年春夏",
         "title": "通济渠与邗沟开凿，船队由洛口南行",
         "role": "隋炀帝",
@@ -2345,9 +2476,9 @@
         "result": "八月从洛口登龙舟，沿水路赴江都。"
       },
       {
-        "processId": "sui-0605-grand-canal",
+        "processId": 3000739,
         "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-        "subEventId": "sui-canal-03",
+        "subEventId": 4000043,
         "date": "605—606年",
         "title": "杨广率船队赴江都，次年返东京",
         "role": "隋炀帝",
@@ -2355,9 +2486,9 @@
         "result": "次年三月离开江都，四月入东京。"
       },
       {
-        "processId": "sui-0605-grand-canal",
+        "processId": 3000739,
         "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-        "subEventId": "sui-canal-04",
+        "subEventId": 4000044,
         "date": "大业四—七年（608—611）",
         "title": "永济渠通河北，杨广乘舟北赴涿郡",
         "role": "隋炀帝",
@@ -2365,9 +2496,9 @@
         "result": "大业七年四月到达涿郡临朔宫。"
       },
       {
-        "processId": "sui-0605-grand-canal",
+        "processId": 3000739,
         "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-        "subEventId": "sui-canal-05",
+        "subEventId": 4000045,
         "date": "大业六—七年（610—611）",
         "title": "江南河与巡幸设施营建，杨广转赴河北",
         "role": "隋炀帝",
@@ -2375,9 +2506,9 @@
         "result": "张衡免为平民，王世充领江都宫监；次年杨广从江都北行。"
       },
       {
-        "processId": "sui-0605-grand-canal",
+        "processId": 3000739,
         "processTitle": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-        "subEventId": "sui-canal-06",
+        "subEventId": 4000046,
         "date": "大业七—九年（611—613）",
         "title": "运河转输北征军粮，黎阳督运者起兵",
         "role": "隋炀帝",
@@ -2385,9 +2516,9 @@
         "result": "粮运延续至次年再征，黎阳督运由杨玄感负责。"
       },
       {
-        "processId": "sui-0612-gaoli-first",
+        "processId": 3000750,
         "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
-        "subEventId": "sui-gaoli-01",
+        "subEventId": 4000047,
         "date": "大业七年—八年正月（611—612）",
         "title": "涿郡集结陆水军与远程粮运",
         "role": "隋炀帝",
@@ -2395,9 +2526,9 @@
         "result": "大业八年正月起，各军依次出发。"
       },
       {
-        "processId": "sui-0612-gaoli-first",
+        "processId": 3000750,
         "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
-        "subEventId": "sui-gaoli-02",
+        "subEventId": 4000048,
         "date": "大业八年三月（612）",
         "title": "初渡辽水受挫，接长浮桥后进围辽东城",
         "role": "隋炀帝",
@@ -2405,9 +2536,9 @@
         "result": "大军渡河，围攻辽东城。"
       },
       {
-        "processId": "sui-0612-gaoli-first",
+        "processId": 3000750,
         "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
-        "subEventId": "sui-gaoli-03",
+        "subEventId": 4000049,
         "date": "大业八年春—六月（612）",
         "title": "辽东守军反复请降，九军进至鸭绿水缺粮",
         "role": "隋炀帝",
@@ -2415,9 +2546,9 @@
         "result": "守军利用请降间隙修复防御，诸城仍未攻下。"
       },
       {
-        "processId": "sui-0612-gaoli-first",
+        "processId": 3000750,
         "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
-        "subEventId": "sui-gaoli-05",
+        "subEventId": 4000051,
         "date": "大业八年七月（612）",
         "title": "隋军撤退至萨水遭袭，各军溃回辽东",
         "role": "隋炀帝",
@@ -2425,9 +2556,9 @@
         "result": "各路隋军撤出辽东。"
       },
       {
-        "processId": "sui-0612-gaoli-first",
+        "processId": 3000750,
         "processTitle": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
-        "subEventId": "sui-gaoli-06",
+        "subEventId": 4000052,
         "date": "大业八年七月—九年三月（612—613）",
         "title": "隋廷处置败将，次年重新征军出辽东",
         "role": "隋炀帝",
@@ -2468,6 +2599,10 @@
         "personId": "gao-jiong",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000709,
+      3000710
     ]
   },
   "corpus-5b8b-6587-5e1d": {
@@ -2477,7 +2612,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "宋文帝参与“到彦之率水军北伐争夺河南”、“王玄谟攻滑台与北魏南征”、“刘劭弑宋文帝并自立”等事件。",
-      "arc": "从430年的“到彦之率水军北伐争夺河南”延伸到453年的“刘劭弑宋文帝并自立”。"
+      "arc": "从430年的“到彦之率水军北伐争夺河南”延伸到453年的“刘劭弑宋文帝并自立”。",
+      "personId": 7000915,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5b8b-6587-5e1d",
@@ -2507,7 +2644,8 @@
         }
       ],
       "legacy": "宋文帝在本站的故事由3个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7000915
     },
     "story": [
       {
@@ -2672,6 +2810,11 @@
         "personId": "corpus-675c-9053-5101",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000598,
+      3000605,
+      3000607
     ]
   },
   "corpus-5230-5f66-4e4b": {
@@ -2681,7 +2824,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "到彦之参与“到彦之率水军北伐争夺河南”等事件。",
-      "arc": "430年参与“到彦之率水军北伐争夺河南”。"
+      "arc": "430年参与“到彦之率水军北伐争夺河南”。",
+      "personId": 7000916,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5230-5f66-4e4b",
@@ -2701,7 +2846,8 @@
         }
       ],
       "legacy": "到彦之在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000916
     },
     "story": [
       {
@@ -2761,6 +2907,9 @@
         "personId": "corpus-6a80-9053-6d4e",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000598
     ]
   },
   "corpus-5c39-51b2": {
@@ -2770,7 +2919,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "尹冲参与“到彦之率水军北伐争夺河南”等事件。",
-      "arc": "430年参与“到彦之率水军北伐争夺河南”。"
+      "arc": "430年参与“到彦之率水军北伐争夺河南”。",
+      "personId": 7000917,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5c39-51b2",
@@ -2790,7 +2941,8 @@
         }
       ],
       "legacy": "尹冲在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000917
     },
     "story": [
       {
@@ -2850,6 +3002,9 @@
         "personId": "corpus-6a80-9053-6d4e",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000598
     ]
   },
   "corpus-6a80-9053-6d4e": {
@@ -2859,7 +3014,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "檀道济参与“到彦之率水军北伐争夺河南”等事件。",
-      "arc": "430年参与“到彦之率水军北伐争夺河南”。"
+      "arc": "430年参与“到彦之率水军北伐争夺河南”。",
+      "personId": 7000918,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-6a80-9053-6d4e",
@@ -2879,7 +3036,8 @@
         }
       ],
       "legacy": "檀道济在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000918
     },
     "story": [
       {
@@ -2939,6 +3097,9 @@
         "personId": "corpus-5c39-51b2",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000598
     ]
   },
   "corpus-5218-4e49-606d": {
@@ -2948,7 +3109,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "刘义恭参与“王玄谟攻滑台与北魏南征”等事件。",
-      "arc": "450年参与“王玄谟攻滑台与北魏南征”。"
+      "arc": "450年参与“王玄谟攻滑台与北魏南征”。",
+      "personId": 7000919,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-4e49-606d",
@@ -2968,7 +3131,8 @@
         }
       ],
       "legacy": "刘义恭在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000919
     },
     "story": [
       {
@@ -3038,6 +3202,9 @@
         "personId": "corpus-675c-9053-5101",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000605
     ]
   },
   "corpus-738b-7384-8c1f": {
@@ -3047,7 +3214,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "王玄谟参与“王玄谟攻滑台与北魏南征”等事件。",
-      "arc": "450年参与“王玄谟攻滑台与北魏南征”。"
+      "arc": "450年参与“王玄谟攻滑台与北魏南征”。",
+      "personId": 7000920,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-738b-7384-8c1f",
@@ -3067,7 +3236,8 @@
         }
       ],
       "legacy": "王玄谟在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000920
     },
     "story": [
       {
@@ -3137,6 +3307,9 @@
         "personId": "corpus-675c-9053-5101",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000605
     ]
   },
   "corpus-8427-658c": {
@@ -3146,7 +3319,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "萧斌参与“王玄谟攻滑台与北魏南征”等事件。",
-      "arc": "450年参与“王玄谟攻滑台与北魏南征”。"
+      "arc": "450年参与“王玄谟攻滑台与北魏南征”。",
+      "personId": 7000921,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-8427-658c",
@@ -3166,7 +3341,8 @@
         }
       ],
       "legacy": "萧斌在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000921
     },
     "story": [
       {
@@ -3236,6 +3412,9 @@
         "personId": "corpus-675c-9053-5101",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000605
     ]
   },
   "corpus-675c-9053-5101": {
@@ -3245,7 +3424,9 @@
       "period": "南北朝",
       "identity": "刘宋、北魏、元嘉北伐相关人物",
       "bio": "杜道儁参与“王玄谟攻滑台与北魏南征”等事件。",
-      "arc": "450年参与“王玄谟攻滑台与北魏南征”。"
+      "arc": "450年参与“王玄谟攻滑台与北魏南征”。",
+      "personId": 7000922,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-675c-9053-5101",
@@ -3265,7 +3446,8 @@
         }
       ],
       "legacy": "杜道儁在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000922
     },
     "story": [
       {
@@ -3335,6 +3517,9 @@
         "personId": "completion-southern-northern-dynasties-0439-north-unified-62d3-8dcb-7118",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000605
     ]
   },
   "corpus-5218-52ad": {
@@ -3344,7 +3529,9 @@
       "period": "南北朝",
       "identity": "刘宋、皇位继承、宫廷政变相关人物",
       "bio": "刘劭参与“刘劭弑宋文帝并自立”等事件。",
-      "arc": "453年参与“刘劭弑宋文帝并自立”。"
+      "arc": "453年参与“刘劭弑宋文帝并自立”。",
+      "personId": 7000923,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-52ad",
@@ -3364,7 +3551,8 @@
         }
       ],
       "legacy": "刘劭在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000923
     },
     "story": [
       {
@@ -3431,6 +3619,9 @@
         "personId": "corpus-5218-9a8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000607
     ]
   },
   "corpus-5218-6fec": {
@@ -3440,7 +3631,9 @@
       "period": "南北朝",
       "identity": "刘宋、皇位继承、宫廷政变相关人物",
       "bio": "刘濬参与“刘劭弑宋文帝并自立”等事件。",
-      "arc": "453年参与“刘劭弑宋文帝并自立”。"
+      "arc": "453年参与“刘劭弑宋文帝并自立”。",
+      "personId": 7000924,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-6fec",
@@ -3460,7 +3653,8 @@
         }
       ],
       "legacy": "刘濬在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000924
     },
     "story": [
       {
@@ -3527,6 +3721,9 @@
         "personId": "corpus-5218-9a8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000607
     ]
   },
   "corpus-5f20-8d85-4e4b": {
@@ -3536,7 +3733,9 @@
       "period": "南北朝",
       "identity": "刘宋、皇位继承、宫廷政变相关人物",
       "bio": "张超之参与“刘劭弑宋文帝并自立”等事件。",
-      "arc": "453年参与“刘劭弑宋文帝并自立”。"
+      "arc": "453年参与“刘劭弑宋文帝并自立”。",
+      "personId": 7000925,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5f20-8d85-4e4b",
@@ -3556,7 +3755,8 @@
         }
       ],
       "legacy": "张超之在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000925
     },
     "story": [
       {
@@ -3623,6 +3823,9 @@
         "personId": "corpus-5218-9a8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000607
     ]
   },
   "corpus-738b-50e7-7ef0": {
@@ -3632,7 +3835,9 @@
       "period": "南北朝",
       "identity": "刘宋、皇位继承、宫廷政变相关人物",
       "bio": "王僧绰参与“刘劭弑宋文帝并自立”等事件。",
-      "arc": "453年参与“刘劭弑宋文帝并自立”。"
+      "arc": "453年参与“刘劭弑宋文帝并自立”。",
+      "personId": 7000926,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-738b-50e7-7ef0",
@@ -3652,7 +3857,8 @@
         }
       ],
       "legacy": "王僧绰在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000926
     },
     "story": [
       {
@@ -3719,6 +3925,9 @@
         "personId": "corpus-5218-9a8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000607
     ]
   },
   "corpus-5218-9a8f": {
@@ -3728,7 +3937,9 @@
       "period": "南北朝",
       "identity": "刘宋、皇位继承、宫廷政变相关人物",
       "bio": "刘骏参与“刘劭弑宋文帝并自立”等事件。",
-      "arc": "453年参与“刘劭弑宋文帝并自立”。"
+      "arc": "453年参与“刘劭弑宋文帝并自立”。",
+      "personId": 7000927,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-9a8f",
@@ -3748,7 +3959,8 @@
         }
       ],
       "legacy": "刘骏在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000927
     },
     "story": [
       {
@@ -3815,6 +4027,9 @@
         "personId": "corpus-738b-50e7-7ef0",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000607
     ]
   },
   "corpus-6881-6b66-5e1d": {
@@ -3824,7 +4039,9 @@
       "period": "南北朝",
       "identity": "梁朝、北魏、钟离之战相关人物",
       "bio": "梁武帝参与“北魏围钟离与梁遣曹景宗救援”、“侯景以寿阳为基地起兵反梁”、“侯景围困建康与台城失守”等事件。",
-      "arc": "从506年的“北魏围钟离与梁遣曹景宗救援”延伸到549年的“侯景围困建康与台城失守”。"
+      "arc": "从506年的“北魏围钟离与梁遣曹景宗救援”延伸到549年的“侯景围困建康与台城失守”。",
+      "personId": 7000928,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-6881-6b66-5e1d",
@@ -3854,7 +4071,8 @@
         }
       ],
       "legacy": "梁武帝在本站的故事由3个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及6个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及6个可复核来源。",
+      "personId": 7000928
     },
     "story": [
       {
@@ -4010,6 +4228,11 @@
         "personId": "corpus-67f3-4ef2-793c",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000644,
+      3000675,
+      3000676
     ]
   },
   "corpus-66f9-666f-5b97": {
@@ -4019,7 +4242,9 @@
       "period": "南北朝",
       "identity": "梁朝、北魏、钟离之战相关人物",
       "bio": "曹景宗参与“北魏围钟离与梁遣曹景宗救援”等事件。",
-      "arc": "506年参与“北魏围钟离与梁遣曹景宗救援”。"
+      "arc": "506年参与“北魏围钟离与梁遣曹景宗救援”。",
+      "personId": 7000929,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-66f9-666f-5b97",
@@ -4039,7 +4264,8 @@
         }
       ],
       "legacy": "曹景宗在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000929
     },
     "story": [
       {
@@ -4099,6 +4325,9 @@
         "personId": "corpus-5143-9065",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000644
     ]
   },
   "corpus-97e6-53e1": {
@@ -4108,7 +4337,9 @@
       "period": "南北朝",
       "identity": "梁朝、北魏、钟离之战相关人物",
       "bio": "韦叡参与“北魏围钟离与梁遣曹景宗救援”等事件。",
-      "arc": "506年参与“北魏围钟离与梁遣曹景宗救援”。"
+      "arc": "506年参与“北魏围钟离与梁遣曹景宗救援”。",
+      "personId": 7000930,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-97e6-53e1",
@@ -4128,7 +4359,8 @@
         }
       ],
       "legacy": "韦叡在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000930
     },
     "story": [
       {
@@ -4188,6 +4420,9 @@
         "personId": "corpus-5143-9065",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000644
     ]
   },
   "corpus-5143-9065": {
@@ -4197,7 +4432,9 @@
       "period": "南北朝",
       "identity": "梁朝、北魏、钟离之战相关人物",
       "bio": "元遥参与“北魏围钟离与梁遣曹景宗救援”等事件。",
-      "arc": "506年参与“北魏围钟离与梁遣曹景宗救援”。"
+      "arc": "506年参与“北魏围钟离与梁遣曹景宗救援”。",
+      "personId": 7000931,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5143-9065",
@@ -4217,7 +4454,8 @@
         }
       ],
       "legacy": "元遥在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000931
     },
     "story": [
       {
@@ -4277,6 +4515,9 @@
         "personId": "corpus-97e6-53e1",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000644
     ]
   },
   "corpus-5c14-6731-5146": {
@@ -4286,7 +4527,9 @@
       "period": "南北朝",
       "identity": "北魏、高欢、尔朱氏相关人物",
       "bio": "尔朱兆参与“高欢在信都起兵反尔朱氏”等事件。",
-      "arc": "531年参与“高欢在信都起兵反尔朱氏”。"
+      "arc": "531年参与“高欢在信都起兵反尔朱氏”。",
+      "personId": 7000932,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5c14-6731-5146",
@@ -4306,7 +4549,8 @@
         }
       ],
       "legacy": "尔朱兆在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000932
     },
     "story": [
       {
@@ -4365,6 +4609,9 @@
         "personId": "completion-southern-northern-dynasties-0528-heyin-5c14-6731-8363",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000662
     ]
   },
   "corpus-5b59-817e": {
@@ -4374,7 +4621,9 @@
       "period": "南北朝",
       "identity": "北魏、高欢、尔朱氏相关人物",
       "bio": "孙腾参与“高欢在信都起兵反尔朱氏”等事件。",
-      "arc": "531年参与“高欢在信都起兵反尔朱氏”。"
+      "arc": "531年参与“高欢在信都起兵反尔朱氏”。",
+      "personId": 7000933,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5b59-817e",
@@ -4394,7 +4643,8 @@
         }
       ],
       "legacy": "孙腾在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000933
     },
     "story": [
       {
@@ -4453,6 +4703,9 @@
         "personId": "completion-southern-northern-dynasties-0528-heyin-5c14-6731-8363",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000662
     ]
   },
   "corpus-4faf-666f": {
@@ -4462,7 +4715,9 @@
       "period": "南北朝",
       "identity": "梁朝、侯景之乱、寿阳相关人物",
       "bio": "侯景参与“侯景以寿阳为基地起兵反梁”、“侯景围困建康与台城失守”等事件。",
-      "arc": "从548年的“侯景以寿阳为基地起兵反梁”延伸到549年的“侯景围困建康与台城失守”。"
+      "arc": "从548年的“侯景以寿阳为基地起兵反梁”延伸到549年的“侯景围困建康与台城失守”。",
+      "personId": 7000934,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-4faf-666f",
@@ -4487,7 +4742,8 @@
         }
       ],
       "legacy": "侯景在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7000934
     },
     "story": [
       {
@@ -4589,6 +4845,10 @@
         "personId": "corpus-67f3-4ef2-793c",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000675,
+      3000676
     ]
   },
   "corpus-738b-4f1f": {
@@ -4598,7 +4858,9 @@
       "period": "南北朝",
       "identity": "梁朝、侯景之乱、寿阳相关人物",
       "bio": "王伟参与“侯景以寿阳为基地起兵反梁”等事件。",
-      "arc": "548年参与“侯景以寿阳为基地起兵反梁”。"
+      "arc": "548年参与“侯景以寿阳为基地起兵反梁”。",
+      "personId": 7000935,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-738b-4f1f",
@@ -4618,7 +4880,8 @@
         }
       ],
       "legacy": "王伟在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000935
     },
     "story": [
       {
@@ -4671,6 +4934,9 @@
         "personId": "corpus-6881-6b66-5e1d",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000675
     ]
   },
   "corpus-5c09-8fdf-8fe5": {
@@ -4680,7 +4946,9 @@
       "period": "南北朝",
       "identity": "北周、杨坚辅政、尉迟迥之乱相关人物",
       "bio": "尉迟迥参与“尉迟迥据相州反对杨坚辅政”等事件。",
-      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。"
+      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。",
+      "personId": 7000936,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5c09-8fdf-8fe5",
@@ -4700,7 +4968,8 @@
         }
       ],
       "legacy": "尉迟迥在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000936
     },
     "story": [
       {
@@ -4763,6 +5032,9 @@
         "personId": "corpus-5317-5468-5ba3-5e1d",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000704
     ]
   },
   "corpus-5c09-8fdf-60c7": {
@@ -4772,7 +5044,9 @@
       "period": "南北朝",
       "identity": "北周、杨坚辅政、尉迟迥之乱相关人物",
       "bio": "尉迟惇参与“尉迟迥据相州反对杨坚辅政”等事件。",
-      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。"
+      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。",
+      "personId": 7000937,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5c09-8fdf-60c7",
@@ -4792,7 +5066,8 @@
         }
       ],
       "legacy": "尉迟惇在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000937
     },
     "story": [
       {
@@ -4855,6 +5130,9 @@
         "personId": "corpus-5317-5468-5ba3-5e1d",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000704
     ]
   },
   "corpus-97e6-5b5d-5bbd": {
@@ -4864,7 +5142,9 @@
       "period": "南北朝",
       "identity": "北周、杨坚辅政、尉迟迥之乱相关人物",
       "bio": "韦孝宽参与“尉迟迥据相州反对杨坚辅政”等事件。",
-      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。"
+      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。",
+      "personId": 7000938,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-97e6-5b5d-5bbd",
@@ -4884,7 +5164,8 @@
         }
       ],
       "legacy": "韦孝宽在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000938
     },
     "story": [
       {
@@ -4947,6 +5228,9 @@
         "personId": "corpus-5317-5468-5ba3-5e1d",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000704
     ]
   },
   "corpus-5317-5468-5ba3-5e1d": {
@@ -4956,7 +5240,9 @@
       "period": "南北朝",
       "identity": "北周、杨坚辅政、尉迟迥之乱相关人物",
       "bio": "北周宣帝参与“尉迟迥据相州反对杨坚辅政”等事件。",
-      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。"
+      "arc": "580年参与“尉迟迥据相州反对杨坚辅政”。",
+      "personId": 7000939,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5317-5468-5ba3-5e1d",
@@ -4976,7 +5262,8 @@
         }
       ],
       "legacy": "北周宣帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000939
     },
     "story": [
       {
@@ -5039,6 +5326,9 @@
         "personId": "corpus-97e6-5b5d-5bbd",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000704
     ]
   },
   "corpus-5317-9b4f-592a-6b66-5e1d": {
@@ -5048,7 +5338,9 @@
       "period": "南北朝",
       "identity": "北魏、柔然、漠北战争相关人物",
       "bio": "北魏太武帝参与“北魏北伐柔然，大檀焚庐北遁”等事件。",
-      "arc": "429年参与“北魏北伐柔然，大檀焚庐北遁”。"
+      "arc": "429年参与“北魏北伐柔然，大檀焚庐北遁”。",
+      "personId": 7000940,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5317-9b4f-592a-6b66-5e1d",
@@ -5068,7 +5360,8 @@
         }
       ],
       "legacy": "北魏太武帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000940
     },
     "story": [
       {
@@ -5127,6 +5420,9 @@
         "personId": "corpus-957f-5b59-7ff0",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000597
     ]
   },
   "corpus-5927-6a80": {
@@ -5136,7 +5432,9 @@
       "period": "南北朝",
       "identity": "北魏、柔然、漠北战争相关人物",
       "bio": "大檀参与“北魏北伐柔然，大檀焚庐北遁”等事件。",
-      "arc": "429年参与“北魏北伐柔然，大檀焚庐北遁”。"
+      "arc": "429年参与“北魏北伐柔然，大檀焚庐北遁”。",
+      "personId": 7000941,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5927-6a80",
@@ -5156,7 +5454,8 @@
         }
       ],
       "legacy": "大檀在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000941
     },
     "story": [
       {
@@ -5215,6 +5514,9 @@
         "personId": "corpus-957f-5b59-7ff0",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000597
     ]
   },
   "corpus-957f-5b59-7ff0": {
@@ -5224,7 +5526,9 @@
       "period": "南北朝",
       "identity": "北魏、柔然、漠北战争相关人物",
       "bio": "长孙翰参与“北魏北伐柔然，大檀焚庐北遁”等事件。",
-      "arc": "429年参与“北魏北伐柔然，大檀焚庐北遁”。"
+      "arc": "429年参与“北魏北伐柔然，大檀焚庐北遁”。",
+      "personId": 7000942,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-957f-5b59-7ff0",
@@ -5244,7 +5548,8 @@
         }
       ],
       "legacy": "长孙翰在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000942
     },
     "story": [
       {
@@ -5303,6 +5608,9 @@
         "personId": "corpus-5927-6a80",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000597
     ]
   },
   "corpus-5218-5b50-4e1a": {
@@ -5312,7 +5620,9 @@
       "period": "南北朝",
       "identity": "刘宋、宫廷政变、宋明帝相关人物",
       "bio": "刘子业参与“刘子业被杀与刘彧即位”等事件。",
-      "arc": "465年参与“刘子业被杀与刘彧即位”。"
+      "arc": "465年参与“刘子业被杀与刘彧即位”。",
+      "personId": 7000943,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-5b50-4e1a",
@@ -5332,7 +5642,8 @@
         }
       ],
       "legacy": "刘子业在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000943
     },
     "story": [
       {
@@ -5390,6 +5701,9 @@
         "personId": "corpus-5218-5b50-52cb",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000613
     ]
   },
   "corpus-5218-5f67": {
@@ -5399,7 +5713,9 @@
       "period": "南北朝",
       "identity": "刘宋、宫廷政变、宋明帝相关人物",
       "bio": "刘彧参与“刘子业被杀与刘彧即位”、“刘彧平定刘子勋与江州叛乱”等事件。",
-      "arc": "从465年的“刘子业被杀与刘彧即位”延伸到466年的“刘彧平定刘子勋与江州叛乱”。"
+      "arc": "从465年的“刘子业被杀与刘彧即位”延伸到466年的“刘彧平定刘子勋与江州叛乱”。",
+      "personId": 7000944,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-5f67",
@@ -5424,7 +5740,8 @@
         }
       ],
       "legacy": "刘彧在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7000944
     },
     "story": [
       {
@@ -5530,6 +5847,10 @@
         "personId": "corpus-6c88-6538-4e4b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000613,
+      3000614
     ]
   },
   "corpus-5bff-5bc2-4e4b": {
@@ -5539,7 +5860,9 @@
       "period": "南北朝",
       "identity": "刘宋、宫廷政变、宋明帝相关人物",
       "bio": "寿寂之参与“刘子业被杀与刘彧即位”等事件。",
-      "arc": "465年参与“刘子业被杀与刘彧即位”。"
+      "arc": "465年参与“刘子业被杀与刘彧即位”。",
+      "personId": 7000945,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5bff-5bc2-4e4b",
@@ -5559,7 +5882,8 @@
         }
       ],
       "legacy": "寿寂之在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000945
     },
     "story": [
       {
@@ -5617,6 +5941,9 @@
         "personId": "corpus-5218-5b50-52cb",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000613
     ]
   },
   "corpus-5218-5b50-52cb": {
@@ -5626,7 +5953,9 @@
       "period": "南北朝",
       "identity": "刘宋、宫廷政变、宋明帝相关人物",
       "bio": "刘子勋参与“刘子业被杀与刘彧即位”、“刘彧平定刘子勋与江州叛乱”等事件。",
-      "arc": "从465年的“刘子业被杀与刘彧即位”延伸到466年的“刘彧平定刘子勋与江州叛乱”。"
+      "arc": "从465年的“刘子业被杀与刘彧即位”延伸到466年的“刘彧平定刘子勋与江州叛乱”。",
+      "personId": 7000946,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5218-5b50-52cb",
@@ -5651,7 +5980,8 @@
         }
       ],
       "legacy": "刘子勋在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7000946
     },
     "story": [
       {
@@ -5757,6 +6087,10 @@
         "personId": "corpus-6c88-6538-4e4b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000613,
+      3000614
     ]
   },
   "corpus-5317-9b4f-5b5d-6587-5e1d": {
@@ -5766,7 +6100,9 @@
       "period": "南北朝",
       "identity": "北魏孝文帝、改姓、汉化改革相关人物",
       "bio": "北魏孝文帝参与“北魏孝文帝推行改姓与服制改革”等事件。",
-      "arc": "494年参与“北魏孝文帝推行改姓与服制改革”。"
+      "arc": "494年参与“北魏孝文帝推行改姓与服制改革”。",
+      "personId": 7000947,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5317-9b4f-5b5d-6587-5e1d",
@@ -5786,7 +6122,8 @@
         }
       ],
       "legacy": "北魏孝文帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000947
     },
     "story": [
       {
@@ -5844,6 +6181,9 @@
         "personId": "corpus-62d3-8dcb-6f84",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000632
     ]
   },
   "corpus-51af-592a-540e": {
@@ -5853,7 +6193,9 @@
       "period": "南北朝",
       "identity": "北魏、献文帝、孝文帝相关人物",
       "bio": "冯太后参与“北魏献文帝传位太子拓跋宏”、“北魏颁行均田令”、“北魏实行三长制以整编基层户籍”、“北魏孝文帝推行改姓与服制改革”等事件。",
-      "arc": "从471年的“北魏献文帝传位太子拓跋宏”延伸到494年的“北魏孝文帝推行改姓与服制改革”。"
+      "arc": "从471年的“北魏献文帝传位太子拓跋宏”延伸到494年的“北魏孝文帝推行改姓与服制改革”。",
+      "personId": 7000948,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-51af-592a-540e",
@@ -5888,7 +6230,8 @@
         }
       ],
       "legacy": "冯太后在本站的故事由4个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及7个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及7个可复核来源。",
+      "personId": 7000948
     },
     "story": [
       {
@@ -6075,6 +6418,12 @@
         "personId": "corpus-62d3-8dcb-6f84",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000618,
+      3000626,
+      3000627,
+      3000632
     ]
   },
   "corpus-5143-5b8f": {
@@ -6084,7 +6433,9 @@
       "period": "南北朝",
       "identity": "北魏孝文帝、改姓、汉化改革相关人物",
       "bio": "元宏参与“北魏孝文帝推行改姓与服制改革”等事件。",
-      "arc": "494年参与“北魏孝文帝推行改姓与服制改革”。"
+      "arc": "494年参与“北魏孝文帝推行改姓与服制改革”。",
+      "personId": 7000949,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5143-5b8f",
@@ -6104,7 +6455,8 @@
         }
       ],
       "legacy": "元宏在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000949
     },
     "story": [
       {
@@ -6162,6 +6514,9 @@
         "personId": "corpus-62d3-8dcb-6f84",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000632
     ]
   },
   "corpus-62d3-8dcb-6f84": {
@@ -6171,7 +6526,9 @@
       "period": "南北朝",
       "identity": "北魏孝文帝、改姓、汉化改革相关人物",
       "bio": "拓跋澄参与“北魏孝文帝推行改姓与服制改革”等事件。",
-      "arc": "494年参与“北魏孝文帝推行改姓与服制改革”。"
+      "arc": "494年参与“北魏孝文帝推行改姓与服制改革”。",
+      "personId": 7000950,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-62d3-8dcb-6f84",
@@ -6191,7 +6548,8 @@
         }
       ],
       "legacy": "拓跋澄在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000950
     },
     "story": [
       {
@@ -6249,6 +6607,9 @@
         "personId": "corpus-5143-5b8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000632
     ]
   },
   "corpus-8427-6b63-5fb7": {
@@ -6258,7 +6619,9 @@
       "period": "南北朝",
       "identity": "侯景之乱、梁朝、台城之围相关人物",
       "bio": "萧正德参与“侯景围困建康与台城失守”等事件。",
-      "arc": "549年参与“侯景围困建康与台城失守”。"
+      "arc": "549年参与“侯景围困建康与台城失守”。",
+      "personId": 7000951,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-8427-6b63-5fb7",
@@ -6278,7 +6641,8 @@
         }
       ],
       "legacy": "萧正德在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000951
     },
     "story": [
       {
@@ -6337,6 +6701,9 @@
         "personId": "corpus-67f3-4ef2-793c",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000676
     ]
   },
   "corpus-67f3-4ef2-793c": {
@@ -6346,7 +6713,9 @@
       "period": "南北朝",
       "identity": "侯景之乱、梁朝、台城之围相关人物",
       "bio": "柳仲礼参与“侯景围困建康与台城失守”等事件。",
-      "arc": "549年参与“侯景围困建康与台城失守”。"
+      "arc": "549年参与“侯景围困建康与台城失守”。",
+      "personId": 7000952,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-67f3-4ef2-793c",
@@ -6366,7 +6735,8 @@
         }
       ],
       "legacy": "柳仲礼在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000952
     },
     "story": [
       {
@@ -6425,6 +6795,9 @@
         "personId": "corpus-8427-6b63-5fb7",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000676
     ]
   },
   "corpus-9093-742c": {
@@ -6434,7 +6807,9 @@
       "period": "南北朝",
       "identity": "刘宋、内战、刘子勋相关人物",
       "bio": "邓琬参与“刘彧平定刘子勋与江州叛乱”等事件。",
-      "arc": "466年参与“刘彧平定刘子勋与江州叛乱”。"
+      "arc": "466年参与“刘彧平定刘子勋与江州叛乱”。",
+      "personId": 7000953,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-9093-742c",
@@ -6454,7 +6829,8 @@
         }
       ],
       "legacy": "邓琬在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000953
     },
     "story": [
       {
@@ -6512,6 +6888,9 @@
         "personId": "corpus-6c88-6538-4e4b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000614
     ]
   },
   "corpus-6c88-6538-4e4b": {
@@ -6521,7 +6900,9 @@
       "period": "南北朝",
       "identity": "刘宋、内战、刘子勋相关人物",
       "bio": "沈攸之参与“刘彧平定刘子勋与江州叛乱”等事件。",
-      "arc": "466年参与“刘彧平定刘子勋与江州叛乱”。"
+      "arc": "466年参与“刘彧平定刘子勋与江州叛乱”。",
+      "personId": 7000954,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-6c88-6538-4e4b",
@@ -6541,7 +6922,8 @@
         }
       ],
       "legacy": "沈攸之在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000954
     },
     "story": [
       {
@@ -6599,6 +6981,9 @@
         "personId": "corpus-9093-742c",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000614
     ]
   },
   "corpus-62d3-8dcb-5f18": {
@@ -6608,7 +6993,9 @@
       "period": "南北朝",
       "identity": "北魏、献文帝、孝文帝相关人物",
       "bio": "拓跋弘参与“北魏献文帝传位太子拓跋宏”等事件。",
-      "arc": "471年参与“北魏献文帝传位太子拓跋宏”。"
+      "arc": "471年参与“北魏献文帝传位太子拓跋宏”。",
+      "personId": 7000955,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-62d3-8dcb-5f18",
@@ -6628,7 +7015,8 @@
         }
       ],
       "legacy": "拓跋弘在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000955
     },
     "story": [
       {
@@ -6679,6 +7067,9 @@
         "personId": "corpus-51af-592a-540e",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000618
     ]
   },
   "corpus-674e-5b89-4e16": {
@@ -6688,7 +7079,9 @@
       "period": "南北朝",
       "identity": "北魏、均田制、土地相关人物",
       "bio": "李安世参与“北魏颁行均田令”等事件。",
-      "arc": "485年参与“北魏颁行均田令”。"
+      "arc": "485年参与“北魏颁行均田令”。",
+      "personId": 7000956,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-674e-5b89-4e16",
@@ -6708,7 +7101,8 @@
         }
       ],
       "legacy": "李安世在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000956
     },
     "story": [
       {
@@ -6760,6 +7154,9 @@
         "personId": "completion-southern-northern-dynasties-0493-luoyang-62d3-8dcb-5b8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000626
     ]
   },
   "corpus-674e-51b2": {
@@ -6769,7 +7166,9 @@
       "period": "南北朝",
       "identity": "北魏、三长制、户籍相关人物",
       "bio": "李冲参与“北魏实行三长制以整编基层户籍”等事件。",
-      "arc": "486年参与“北魏实行三长制以整编基层户籍”。"
+      "arc": "486年参与“北魏实行三长制以整编基层户籍”。",
+      "personId": 7000957,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-674e-51b2",
@@ -6789,7 +7188,8 @@
         }
       ],
       "legacy": "李冲在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000957
     },
     "story": [
       {
@@ -6841,6 +7241,9 @@
         "personId": "completion-southern-northern-dynasties-0493-luoyang-62d3-8dcb-5b8f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000627
     ]
   },
   "corpus-5143-8be9": {
@@ -6850,7 +7253,9 @@
       "period": "南北朝",
       "identity": "北魏、孝明帝、胡太后相关人物",
       "bio": "元诩参与“北魏孝明帝即位与胡太后临朝”等事件。",
-      "arc": "515年参与“北魏孝明帝即位与胡太后临朝”。"
+      "arc": "515年参与“北魏孝明帝即位与胡太后临朝”。",
+      "personId": 7000958,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5143-8be9",
@@ -6870,7 +7275,8 @@
         }
       ],
       "legacy": "元诩在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000958
     },
     "story": [
       {
@@ -6921,6 +7327,9 @@
         "personId": "corpus-9ad8-9633-738b-5143-96cd",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000649
     ]
   },
   "corpus-9ad8-9633-738b-5143-96cd": {
@@ -6930,7 +7339,9 @@
       "period": "南北朝",
       "identity": "北魏、孝明帝、胡太后相关人物",
       "bio": "高阳王元雍参与“北魏孝明帝即位与胡太后临朝”等事件。",
-      "arc": "515年参与“北魏孝明帝即位与胡太后临朝”。"
+      "arc": "515年参与“北魏孝明帝即位与胡太后临朝”。",
+      "personId": 7000959,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-9ad8-9633-738b-5143-96cd",
@@ -6950,7 +7361,8 @@
         }
       ],
       "legacy": "高阳王元雍在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000959
     },
     "story": [
       {
@@ -7001,6 +7413,9 @@
         "personId": "completion-southern-northern-dynasties-0528-heyin-80e1-592a-540e",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000649
     ]
   },
   "corpus-5b87-6587-6bd3": {
@@ -7010,7 +7425,9 @@
       "period": "南北朝",
       "identity": "北周、宇文护、宇文觉相关人物",
       "bio": "宇文毓参与“宇文护废杀宇文觉并立宇文毓”等事件。",
-      "arc": "557年参与“宇文护废杀宇文觉并立宇文毓”。"
+      "arc": "557年参与“宇文护废杀宇文觉并立宇文毓”。",
+      "personId": 7000960,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-5b87-6587-6bd3",
@@ -7030,7 +7447,8 @@
         }
       ],
       "legacy": "宇文毓在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000960
     },
     "story": [
       {
@@ -7086,6 +7504,9 @@
         "personId": "corpus-8d75-8d35",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000685
     ]
   },
   "corpus-8d75-8d35": {
@@ -7095,7 +7516,9 @@
       "period": "南北朝",
       "identity": "北周、宇文护、宇文觉相关人物",
       "bio": "赵贵参与“宇文护废杀宇文觉并立宇文毓”等事件。",
-      "arc": "557年参与“宇文护废杀宇文觉并立宇文毓”。"
+      "arc": "557年参与“宇文护废杀宇文觉并立宇文毓”。",
+      "personId": 7000961,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "corpus-8d75-8d35",
@@ -7115,7 +7538,8 @@
         }
       ],
       "legacy": "赵贵在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7000961
     },
     "story": [
       {
@@ -7171,6 +7595,9 @@
         "personId": "corpus-5b87-6587-6bd3",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000685
     ]
   },
   "completion-southern-northern-dynasties-420-d8dc41d65e9b": {
@@ -7180,7 +7607,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘裕在本库Southern Northern Dynasties时间线中参与刘裕建立刘宋等节点。",
-      "arc": "故事线从\"刘裕建立刘宋\"延伸到\"北魏攻宋河南，宋魏对峙形成\"。"
+      "arc": "故事线从\"刘裕建立刘宋\"延伸到\"北魏攻宋河南，宋魏对峙形成\"。",
+      "personId": 7000962,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-420-d8dc41d65e9b",
@@ -7209,7 +7638,8 @@
         }
       ],
       "legacy": "刘裕在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000962
     },
     "story": [
       {
@@ -7289,7 +7719,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000590,
+      3000591
+    ]
   },
   "completion-southern-northern-dynasties-439-073c131c702f": {
     "profile": {
@@ -7298,7 +7732,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "拓跋焘在本库Southern Northern Dynasties时间线中参与北魏统一北方等节点。",
-      "arc": "故事线从\"北魏灭胡夏，取统万\"延伸到\"北魏南征至瓜步，宋境震动\"。"
+      "arc": "故事线从\"北魏灭胡夏，取统万\"延伸到\"北魏南征至瓜步，宋境震动\"。",
+      "personId": 7000963,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-439-073c131c702f",
@@ -7328,7 +7764,8 @@
         }
       ],
       "legacy": "拓跋焘在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000963
     },
     "story": [
       {
@@ -7638,7 +8075,17 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000594,
+      3000595,
+      3000599,
+      3000601,
+      3000603,
+      3000604,
+      3000605,
+      3000606
+    ]
   },
   "completion-southern-northern-dynasties-422-2b5d849be775": {
     "profile": {
@@ -7647,7 +8094,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "拓跋嗣在本库Southern Northern Dynasties时间线中参与北魏攻宋河南，宋魏对峙形成等节点。",
-      "arc": "故事线从\"北魏攻宋河南，宋魏对峙形成\"延伸到\"北魏攻宋河南，宋魏对峙形成\"。"
+      "arc": "故事线从\"北魏攻宋河南，宋魏对峙形成\"延伸到\"北魏攻宋河南，宋魏对峙形成\"。",
+      "personId": 7000964,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-422-2b5d849be775",
@@ -7677,7 +8126,8 @@
         }
       ],
       "legacy": "拓跋嗣在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000964
     },
     "story": [
       {
@@ -7719,7 +8169,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000591
+    ]
   },
   "completion-southern-northern-dynasties-424-7ce6242add85": {
     "profile": {
@@ -7728,7 +8181,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘义隆在本库Southern Northern Dynasties时间线中参与宋文帝即位与徐羡之废立等节点。",
-      "arc": "故事线从\"宋文帝即位与徐羡之废立\"延伸到\"北魏南征至瓜步，宋境震动\"。"
+      "arc": "故事线从\"宋文帝即位与徐羡之废立\"延伸到\"北魏南征至瓜步，宋境震动\"。",
+      "personId": 7000965,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-424-7ce6242add85",
@@ -7758,7 +8213,8 @@
         }
       ],
       "legacy": "刘义隆在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000965
     },
     "story": [
       {
@@ -7909,7 +8365,13 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000593,
+      3000595,
+      3000599,
+      3000606
+    ]
   },
   "completion-southern-northern-dynasties-424-4b20658d0052": {
     "profile": {
@@ -7918,7 +8380,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "徐羡之在本库Southern Northern Dynasties时间线中参与宋文帝即位与徐羡之废立等节点。",
-      "arc": "故事线从\"宋文帝即位与徐羡之废立\"延伸到\"宋文帝即位与徐羡之废立\"。"
+      "arc": "故事线从\"宋文帝即位与徐羡之废立\"延伸到\"宋文帝即位与徐羡之废立\"。",
+      "personId": 7000966,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-424-4b20658d0052",
@@ -7948,7 +8412,8 @@
         }
       ],
       "legacy": "徐羡之在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000966
     },
     "story": [
       {
@@ -7989,7 +8454,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000593
+    ]
   },
   "completion-southern-northern-dynasties-424-07eea5026584": {
     "profile": {
@@ -7998,7 +8466,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "傅亮在本库Southern Northern Dynasties时间线中参与宋文帝即位与徐羡之废立等节点。",
-      "arc": "故事线从\"宋文帝即位与徐羡之废立\"延伸到\"宋文帝即位与徐羡之废立\"。"
+      "arc": "故事线从\"宋文帝即位与徐羡之废立\"延伸到\"宋文帝即位与徐羡之废立\"。",
+      "personId": 7000967,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-424-07eea5026584",
@@ -8028,7 +8498,8 @@
         }
       ],
       "legacy": "傅亮在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000967
     },
     "story": [
       {
@@ -8069,7 +8540,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000593
+    ]
   },
   "completion-southern-northern-dynasties-426-e97812fb0cb0": {
     "profile": {
@@ -8078,7 +8552,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "赫连昌在本库Southern Northern Dynasties时间线中参与北魏灭胡夏，取统万等节点。",
-      "arc": "故事线从\"北魏灭胡夏，取统万\"延伸到\"北魏灭胡夏，取统万\"。"
+      "arc": "故事线从\"北魏灭胡夏，取统万\"延伸到\"北魏灭胡夏，取统万\"。",
+      "personId": 7000968,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-426-e97812fb0cb0",
@@ -8108,7 +8584,8 @@
         }
       ],
       "legacy": "赫连昌在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000968
     },
     "story": [
       {
@@ -8149,7 +8626,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000594
+    ]
   },
   "completion-southern-northern-dynasties-446-79c13febc081": {
     "profile": {
@@ -8158,7 +8638,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "崔浩在本库Southern Northern Dynasties时间线中参与北魏太武帝灭佛等节点。",
-      "arc": "故事线从\"北魏太武帝灭佛\"延伸到\"北魏太武帝灭佛\"。"
+      "arc": "故事线从\"北魏太武帝灭佛\"延伸到\"北魏太武帝灭佛\"。",
+      "personId": 7000969,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-446-79c13febc081",
@@ -8188,7 +8670,8 @@
         }
       ],
       "legacy": "崔浩在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000969
     },
     "story": [
       {
@@ -8230,7 +8713,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000604
+    ]
   },
   "completion-southern-northern-dynasties-446-4caeafd3788a": {
     "profile": {
@@ -8239,7 +8725,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "寇谦之在本库Southern Northern Dynasties时间线中参与北魏太武帝灭佛等节点。",
-      "arc": "故事线从\"北魏太武帝灭佛\"延伸到\"北魏太武帝灭佛\"。"
+      "arc": "故事线从\"北魏太武帝灭佛\"延伸到\"北魏太武帝灭佛\"。",
+      "personId": 7000970,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-446-4caeafd3788a",
@@ -8269,7 +8757,8 @@
         }
       ],
       "legacy": "寇谦之在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000970
     },
     "story": [
       {
@@ -8311,7 +8800,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000604
+    ]
   },
   "completion-southern-northern-dynasties-455-f1a341ea0ee1": {
     "profile": {
@@ -8320,7 +8812,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘诞在本库Southern Northern Dynasties时间线中参与刘宋竟陵王刘诞据广陵反等节点。",
-      "arc": "故事线从\"刘宋竟陵王刘诞据广陵反\"延伸到\"刘宋竟陵王刘诞据广陵反\"。"
+      "arc": "故事线从\"刘宋竟陵王刘诞据广陵反\"延伸到\"刘宋竟陵王刘诞据广陵反\"。",
+      "personId": 7000971,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-455-f1a341ea0ee1",
@@ -8350,7 +8844,8 @@
         }
       ],
       "legacy": "刘诞在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000971
     },
     "story": [
       {
@@ -8392,7 +8887,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000609
+    ]
   },
   "completion-southern-northern-dynasties-455-d10940aa152c": {
     "profile": {
@@ -8401,7 +8899,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "沈庆之在本库Southern Northern Dynasties时间线中参与刘宋竟陵王刘诞据广陵反等节点。",
-      "arc": "故事线从\"刘宋竟陵王刘诞据广陵反\"延伸到\"刘宋竟陵王刘诞据广陵反\"。"
+      "arc": "故事线从\"刘宋竟陵王刘诞据广陵反\"延伸到\"刘宋竟陵王刘诞据广陵反\"。",
+      "personId": 7000972,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-455-d10940aa152c",
@@ -8431,7 +8931,8 @@
         }
       ],
       "legacy": "沈庆之在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000972
     },
     "story": [
       {
@@ -8473,7 +8974,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000609
+    ]
   },
   "completion-southern-northern-dynasties-470-ed8cfe36a1b7": {
     "profile": {
@@ -8482,7 +8986,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘昱在本库Southern Northern Dynasties时间线中参与宋明帝刘彧去世与刘昱即位等节点。",
-      "arc": "故事线从\"宋明帝刘彧去世与刘昱即位\"延伸到\"萧道成废刘昱并立刘准\"。"
+      "arc": "故事线从\"宋明帝刘彧去世与刘昱即位\"延伸到\"萧道成废刘昱并立刘准\"。",
+      "personId": 7000973,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-470-ed8cfe36a1b7",
@@ -8512,7 +9018,8 @@
         }
       ],
       "legacy": "刘昱在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000973
     },
     "story": [
       {
@@ -8589,7 +9096,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000617,
+      3000622
+    ]
   },
   "completion-southern-northern-dynasties-477-87b654e5c92b": {
     "profile": {
@@ -8598,7 +9109,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘准在本库Southern Northern Dynasties时间线中参与萧道成废刘昱并立刘准等节点。",
-      "arc": "故事线从\"萧道成废刘昱并立刘准\"延伸到\"萧道成废刘昱并立刘准\"。"
+      "arc": "故事线从\"萧道成废刘昱并立刘准\"延伸到\"萧道成废刘昱并立刘准\"。",
+      "personId": 7000974,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-477-87b654e5c92b",
@@ -8628,7 +9141,8 @@
         }
       ],
       "legacy": "刘准在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000974
     },
     "story": [
       {
@@ -8669,7 +9183,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000622
+    ]
   },
   "completion-southern-northern-dynasties-497-f99a76dccc6f": {
     "profile": {
@@ -8678,7 +9195,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元恂在本库Southern Northern Dynasties时间线中参与太子元恂谋反被废等节点。",
-      "arc": "故事线从\"太子元恂谋反被废\"延伸到\"太子元恂谋反被废\"。"
+      "arc": "故事线从\"太子元恂谋反被废\"延伸到\"太子元恂谋反被废\"。",
+      "personId": 7000975,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-497-f99a76dccc6f",
@@ -8708,7 +9227,8 @@
         }
       ],
       "legacy": "元恂在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000975
     },
     "story": [
       {
@@ -8749,7 +9269,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000635
+    ]
   },
   "completion-southern-northern-dynasties-499-48319ba26e85": {
     "profile": {
@@ -8758,7 +9281,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元恪在本库Southern Northern Dynasties时间线中参与孝文帝崩，宣武帝即位等节点。",
-      "arc": "故事线从\"孝文帝崩，宣武帝即位\"延伸到\"张仲瑀上疏引发羽林军暴动\"。"
+      "arc": "故事线从\"孝文帝崩，宣武帝即位\"延伸到\"张仲瑀上疏引发羽林军暴动\"。",
+      "personId": 7000976,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-499-48319ba26e85",
@@ -8788,7 +9313,8 @@
         }
       ],
       "legacy": "元恪在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000976
     },
     "story": [
       {
@@ -8971,7 +9497,14 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000637,
+      3000638,
+      3000641,
+      3000650,
+      3000651
+    ]
   },
   "completion-southern-northern-dynasties-500-fda74792f642": {
     "profile": {
@@ -8980,7 +9513,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "高肇在本库Southern Northern Dynasties时间线中参与北魏宣武帝即位与朝政保守化等节点。",
-      "arc": "故事线从\"北魏宣武帝即位与朝政保守化\"延伸到\"北魏宣武帝即位与朝政保守化\"。"
+      "arc": "故事线从\"北魏宣武帝即位与朝政保守化\"延伸到\"北魏宣武帝即位与朝政保守化\"。",
+      "personId": 7000977,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-500-fda74792f642",
@@ -9010,7 +9545,8 @@
         }
       ],
       "legacy": "高肇在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000977
     },
     "story": [
       {
@@ -9050,7 +9586,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000638
+    ]
   },
   "completion-southern-northern-dynasties-505-a6a04bd27ad2": {
     "profile": {
@@ -9059,7 +9598,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "萧宏在本库Southern Northern Dynasties时间线中参与梁武帝北伐等节点。",
-      "arc": "故事线从\"梁武帝北伐\"延伸到\"梁武帝北伐\"。"
+      "arc": "故事线从\"梁武帝北伐\"延伸到\"梁武帝北伐\"。",
+      "personId": 7000978,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-505-a6a04bd27ad2",
@@ -9089,7 +9630,8 @@
         }
       ],
       "legacy": "萧宏在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000978
     },
     "story": [
       {
@@ -9130,7 +9672,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000643
+    ]
   },
   "completion-southern-northern-dynasties-513-0602de14c874": {
     "profile": {
@@ -9139,7 +9684,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "韦睿在本库Southern Northern Dynasties时间线中参与韦睿救钟离等节点。",
-      "arc": "故事线从\"韦睿救钟离\"延伸到\"韦睿救钟离\"。"
+      "arc": "故事线从\"韦睿救钟离\"延伸到\"韦睿救钟离\"。",
+      "personId": 7000979,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-513-0602de14c874",
@@ -9169,7 +9716,8 @@
         }
       ],
       "legacy": "韦睿在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000979
     },
     "story": [
       {
@@ -9211,7 +9759,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000647
+    ]
   },
   "completion-southern-northern-dynasties-513-ffe7993aff69": {
     "profile": {
@@ -9220,7 +9771,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元英在本库Southern Northern Dynasties时间线中参与韦睿救钟离等节点。",
-      "arc": "故事线从\"韦睿救钟离\"延伸到\"韦睿救钟离\"。"
+      "arc": "故事线从\"韦睿救钟离\"延伸到\"韦睿救钟离\"。",
+      "personId": 7000980,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-513-ffe7993aff69",
@@ -9250,7 +9803,8 @@
         }
       ],
       "legacy": "元英在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000980
     },
     "story": [
       {
@@ -9292,7 +9846,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000647
+    ]
   },
   "completion-southern-northern-dynasties-516-8025719881b4": {
     "profile": {
@@ -9301,7 +9858,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元怿在本库Southern Northern Dynasties时间线中参与北魏朝政腐败，元怿被诛等节点。",
-      "arc": "故事线从\"北魏朝政腐败，元怿被诛\"延伸到\"元叉发动政变囚禁胡太后\"。"
+      "arc": "故事线从\"北魏朝政腐败，元怿被诛\"延伸到\"元叉发动政变囚禁胡太后\"。",
+      "personId": 7000981,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-516-8025719881b4",
@@ -9331,7 +9890,8 @@
         }
       ],
       "legacy": "元怿在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000981
     },
     "story": [
       {
@@ -9409,7 +9969,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000650,
+      3000652
+    ]
   },
   "completion-southern-northern-dynasties-516-70405787ef10": {
     "profile": {
@@ -9418,7 +9982,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘腾在本库Southern Northern Dynasties时间线中参与北魏朝政腐败，元怿被诛等节点。",
-      "arc": "故事线从\"北魏朝政腐败，元怿被诛\"延伸到\"元叉发动政变囚禁胡太后\"。"
+      "arc": "故事线从\"北魏朝政腐败，元怿被诛\"延伸到\"元叉发动政变囚禁胡太后\"。",
+      "personId": 7000982,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-516-70405787ef10",
@@ -9448,7 +10014,8 @@
         }
       ],
       "legacy": "刘腾在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000982
     },
     "story": [
       {
@@ -9526,7 +10093,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000650,
+      3000652
+    ]
   },
   "completion-southern-northern-dynasties-518-8f60413f2edf": {
     "profile": {
@@ -9535,7 +10106,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "张仲瑀在本库Southern Northern Dynasties时间线中参与张仲瑀上疏引发羽林军暴动等节点。",
-      "arc": "故事线从\"张仲瑀上疏引发羽林军暴动\"延伸到\"张仲瑀上疏引发羽林军暴动\"。"
+      "arc": "故事线从\"张仲瑀上疏引发羽林军暴动\"延伸到\"张仲瑀上疏引发羽林军暴动\"。",
+      "personId": 7000983,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-518-8f60413f2edf",
@@ -9565,7 +10138,8 @@
         }
       ],
       "legacy": "张仲瑀在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000983
     },
     "story": [
       {
@@ -9605,7 +10179,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000651
+    ]
   },
   "completion-southern-northern-dynasties-520-c922873e57f5": {
     "profile": {
@@ -9614,7 +10191,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元叉在本库Southern Northern Dynasties时间线中参与元叉发动政变囚禁胡太后等节点。",
-      "arc": "故事线从\"元叉发动政变囚禁胡太后\"延伸到\"胡太后复辟，元叉被诛\"。"
+      "arc": "故事线从\"元叉发动政变囚禁胡太后\"延伸到\"胡太后复辟，元叉被诛\"。",
+      "personId": 7000984,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-520-c922873e57f5",
@@ -9644,7 +10223,8 @@
         }
       ],
       "legacy": "元叉在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000984
     },
     "story": [
       {
@@ -9722,7 +10302,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000652,
+      3000654
+    ]
   },
   "completion-southern-northern-dynasties-524-e4e7a73214e4": {
     "profile": {
@@ -9731,7 +10315,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元雍在本库Southern Northern Dynasties时间线中参与胡太后复辟，元叉被诛等节点。",
-      "arc": "故事线从\"胡太后复辟，元叉被诛\"延伸到\"胡太后复辟，元叉被诛\"。"
+      "arc": "故事线从\"胡太后复辟，元叉被诛\"延伸到\"胡太后复辟，元叉被诛\"。",
+      "personId": 7000985,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-524-e4e7a73214e4",
@@ -9761,7 +10347,8 @@
         }
       ],
       "legacy": "元雍在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000985
     },
     "story": [
       {
@@ -9802,7 +10389,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000654
+    ]
   },
   "completion-southern-northern-dynasties-525-737114b47eee": {
     "profile": {
@@ -9811,7 +10401,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "杜洛周在本库Southern Northern Dynasties时间线中参与杜洛周在上谷起兵等节点。",
-      "arc": "故事线从\"杜洛周在上谷起兵\"延伸到\"杜洛周在上谷起兵\"。"
+      "arc": "故事线从\"杜洛周在上谷起兵\"延伸到\"杜洛周在上谷起兵\"。",
+      "personId": 7000986,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-525-737114b47eee",
@@ -9841,7 +10433,8 @@
         }
       ],
       "legacy": "杜洛周在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000986
     },
     "story": [
       {
@@ -9882,7 +10475,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000655
+    ]
   },
   "completion-southern-northern-dynasties-525-09a86fd78f2f": {
     "profile": {
@@ -9891,7 +10487,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "鲜于修礼在本库Southern Northern Dynasties时间线中参与杜洛周在上谷起兵等节点。",
-      "arc": "故事线从\"杜洛周在上谷起兵\"延伸到\"杜洛周在上谷起兵\"。"
+      "arc": "故事线从\"杜洛周在上谷起兵\"延伸到\"杜洛周在上谷起兵\"。",
+      "personId": 7000987,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-525-09a86fd78f2f",
@@ -9921,7 +10519,8 @@
         }
       ],
       "legacy": "鲜于修礼在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000987
     },
     "story": [
       {
@@ -9962,7 +10561,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000655
+    ]
   },
   "completion-southern-northern-dynasties-530-eb96e79cbdf5": {
     "profile": {
@@ -9971,7 +10573,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元子攸在本库Southern Northern Dynasties时间线中参与孝庄帝诛杀尔朱荣等节点。",
-      "arc": "故事线从\"孝庄帝诛杀尔朱荣\"延伸到\"孝庄帝诛杀尔朱荣\"。"
+      "arc": "故事线从\"孝庄帝诛杀尔朱荣\"延伸到\"孝庄帝诛杀尔朱荣\"。",
+      "personId": 7000988,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-530-eb96e79cbdf5",
@@ -10001,7 +10605,8 @@
         }
       ],
       "legacy": "元子攸在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000988
     },
     "story": [
       {
@@ -10042,7 +10647,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000661
+    ]
   },
   "completion-southern-northern-dynasties-532-a29d0da14e02": {
     "profile": {
@@ -10051,7 +10659,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元修在本库Southern Northern Dynasties时间线中参与高欢入洛阳立孝武帝等节点。",
-      "arc": "故事线从\"高欢入洛阳立孝武帝\"延伸到\"高欢入洛阳立孝武帝\"。"
+      "arc": "故事线从\"高欢入洛阳立孝武帝\"延伸到\"高欢入洛阳立孝武帝\"。",
+      "personId": 7000989,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-532-a29d0da14e02",
@@ -10081,7 +10691,8 @@
         }
       ],
       "legacy": "元修在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000989
     },
     "story": [
       {
@@ -10122,7 +10733,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000663
+    ]
   },
   "completion-southern-northern-dynasties-535-c48226b40366": {
     "profile": {
@@ -10131,7 +10745,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "元宝炬在本库Southern Northern Dynasties时间线中参与宇文泰立文帝，西魏建立等节点。",
-      "arc": "故事线从\"宇文泰立文帝，西魏建立\"延伸到\"宇文泰立文帝，西魏建立\"。"
+      "arc": "故事线从\"宇文泰立文帝，西魏建立\"延伸到\"宇文泰立文帝，西魏建立\"。",
+      "personId": 7000990,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-535-c48226b40366",
@@ -10161,7 +10777,8 @@
         }
       ],
       "legacy": "元宝炬在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000990
     },
     "story": [
       {
@@ -10201,7 +10818,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000667
+    ]
   },
   "completion-southern-northern-dynasties-538-83f893e259d5": {
     "profile": {
@@ -10210,7 +10830,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "高敖曹在本库Southern Northern Dynasties时间线中参与河桥之战东魏攻西魏等节点。",
-      "arc": "故事线从\"河桥之战东魏攻西魏\"延伸到\"河桥之战东魏攻西魏\"。"
+      "arc": "故事线从\"河桥之战东魏攻西魏\"延伸到\"河桥之战东魏攻西魏\"。",
+      "personId": 7000991,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-538-83f893e259d5",
@@ -10240,7 +10862,8 @@
         }
       ],
       "legacy": "高敖曹在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000991
     },
     "story": [
       {
@@ -10284,7 +10907,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000670
+    ]
   },
   "completion-southern-northern-dynasties-546-6c884d8fc4cf": {
     "profile": {
@@ -10293,7 +10919,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "高澄在本库Southern Northern Dynasties时间线中参与高澄掌东魏朝政等节点。",
-      "arc": "故事线从\"高澄掌东魏朝政\"延伸到\"高澄掌东魏朝政\"。"
+      "arc": "故事线从\"高澄掌东魏朝政\"延伸到\"高澄掌东魏朝政\"。",
+      "personId": 7000992,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-546-6c884d8fc4cf",
@@ -10323,7 +10951,8 @@
         }
       ],
       "legacy": "高澄在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000992
     },
     "story": [
       {
@@ -10363,7 +10992,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000673
+    ]
   },
   "completion-southern-northern-dynasties-559-b83abeb65112": {
     "profile": {
@@ -10372,7 +11004,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "陈蒨在本库Southern Northern Dynasties时间线中参与陈文帝即位与北周灭佛等节点。",
-      "arc": "故事线从\"陈文帝即位与北周灭佛\"延伸到\"陈朝与北周通好\"。"
+      "arc": "故事线从\"陈文帝即位与北周灭佛\"延伸到\"陈朝与北周通好\"。",
+      "personId": 7000993,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-559-b83abeb65112",
@@ -10402,7 +11036,8 @@
         }
       ],
       "legacy": "陈蒨在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000993
     },
     "story": [
       {
@@ -10480,7 +11115,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000687,
+      3000688
+    ]
   },
   "completion-southern-northern-dynasties-574-92e0d1d6528a": {
     "profile": {
@@ -10489,7 +11128,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "陆令萱在本库Southern Northern Dynasties时间线中参与北齐后主高纬荒政等节点。",
-      "arc": "故事线从\"北齐后主高纬荒政\"延伸到\"北齐后主高纬荒政\"。"
+      "arc": "故事线从\"北齐后主高纬荒政\"延伸到\"北齐后主高纬荒政\"。",
+      "personId": 7000994,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-574-92e0d1d6528a",
@@ -10519,7 +11160,8 @@
         }
       ],
       "legacy": "陆令萱在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000994
     },
     "story": [
       {
@@ -10560,7 +11202,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000697
+    ]
   },
   "completion-southern-northern-dynasties-574-45a55b086e1e": {
     "profile": {
@@ -10569,7 +11214,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "和士开在本库Southern Northern Dynasties时间线中参与北齐后主高纬荒政等节点。",
-      "arc": "故事线从\"北齐后主高纬荒政\"延伸到\"北齐后主高纬荒政\"。"
+      "arc": "故事线从\"北齐后主高纬荒政\"延伸到\"北齐后主高纬荒政\"。",
+      "personId": 7000995,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-574-45a55b086e1e",
@@ -10599,7 +11246,8 @@
         }
       ],
       "legacy": "和士开在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000995
     },
     "story": [
       {
@@ -10640,7 +11288,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000697
+    ]
   },
   "completion-southern-northern-dynasties-578-50b67c9f1c6f": {
     "profile": {
@@ -10649,7 +11300,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "宇文赟在本库Southern Northern Dynasties时间线中参与北周武帝去世与宣帝即位等节点。",
-      "arc": "故事线从\"北周武帝去世与宣帝即位\"延伸到\"北周武帝去世与宣帝即位\"。"
+      "arc": "故事线从\"北周武帝去世与宣帝即位\"延伸到\"北周武帝去世与宣帝即位\"。",
+      "personId": 7000996,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-578-50b67c9f1c6f",
@@ -10679,7 +11332,8 @@
         }
       ],
       "legacy": "宇文赟在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000996
     },
     "story": [
       {
@@ -10719,7 +11373,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000701
+    ]
   },
   "completion-southern-northern-dynasties-579-34b7f8681533": {
     "profile": {
@@ -10728,7 +11385,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "宇文阐在本库Southern Northern Dynasties时间线中参与杨坚辅政北周等节点。",
-      "arc": "故事线从\"杨坚辅政北周\"延伸到\"杨坚辅政北周\"。"
+      "arc": "故事线从\"杨坚辅政北周\"延伸到\"杨坚辅政北周\"。",
+      "personId": 7000997,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-579-34b7f8681533",
@@ -10758,7 +11417,8 @@
         }
       ],
       "legacy": "宇文阐在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000997
     },
     "story": [
       {
@@ -10800,7 +11460,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000702
+    ]
   },
   "completion-southern-northern-dynasties-579-b6faaef51819": {
     "profile": {
@@ -10809,7 +11472,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "刘昉在本库Southern Northern Dynasties时间线中参与杨坚辅政北周等节点。",
-      "arc": "故事线从\"杨坚辅政北周\"延伸到\"杨坚辅政北周\"。"
+      "arc": "故事线从\"杨坚辅政北周\"延伸到\"杨坚辅政北周\"。",
+      "personId": 7000998,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-579-b6faaef51819",
@@ -10839,7 +11504,8 @@
         }
       ],
       "legacy": "刘昉在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000998
     },
     "story": [
       {
@@ -10881,7 +11547,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000702
+    ]
   },
   "completion-southern-northern-dynasties-579-92f60566c6e8": {
     "profile": {
@@ -10890,7 +11559,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "郑译在本库Southern Northern Dynasties时间线中参与杨坚辅政北周等节点。",
-      "arc": "故事线从\"杨坚辅政北周\"延伸到\"杨坚辅政北周\"。"
+      "arc": "故事线从\"杨坚辅政北周\"延伸到\"杨坚辅政北周\"。",
+      "personId": 7000999,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-579-92f60566c6e8",
@@ -10920,7 +11591,8 @@
         }
       ],
       "legacy": "郑译在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7000999
     },
     "story": [
       {
@@ -10962,7 +11634,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000702
+    ]
   },
   "completion-southern-northern-dynasties-582-713a90e4c76e": {
     "profile": {
@@ -10971,7 +11646,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "陈叔宝在本库Southern Northern Dynasties时间线中参与陈朝后主即位与隋文帝登基次年等节点。",
-      "arc": "故事线从\"陈朝后主即位与隋文帝登基次年\"延伸到\"陈朝后主即位与隋文帝登基次年\"。"
+      "arc": "故事线从\"陈朝后主即位与隋文帝登基次年\"延伸到\"陈朝后主即位与隋文帝登基次年\"。",
+      "personId": 7001000,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-582-713a90e4c76e",
@@ -11001,7 +11678,8 @@
         }
       ],
       "legacy": "陈叔宝在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7001000
     },
     "story": [
       {
@@ -11043,7 +11721,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000705
+    ]
   },
   "completion-southern-northern-dynasties-582-32efb34dd7cb": {
     "profile": {
@@ -11052,7 +11733,9 @@
       "period": "Southern Northern Dynasties",
       "identity": "Southern Northern Dynasties时期政治、军事或社会事件参与者",
       "bio": "陈顼在本库Southern Northern Dynasties时间线中参与陈朝后主即位与隋文帝登基次年等节点。",
-      "arc": "故事线从\"陈朝后主即位与隋文帝登基次年\"延伸到\"陈朝后主即位与隋文帝登基次年\"。"
+      "arc": "故事线从\"陈朝后主即位与隋文帝登基次年\"延伸到\"陈朝后主即位与隋文帝登基次年\"。",
+      "personId": 7001001,
+      "dynastyId": 1000008
     },
     "detail": {
       "id": "completion-southern-northern-dynasties-582-32efb34dd7cb",
@@ -11082,7 +11765,8 @@
         }
       ],
       "legacy": "陈顼在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。",
+      "personId": 7001001
     },
     "story": [
       {
@@ -11124,6 +11808,9 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000705
+    ]
   }
 }

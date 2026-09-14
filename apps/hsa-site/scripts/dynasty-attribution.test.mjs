@@ -8,7 +8,7 @@ const DATA_ROOT = path.join(SITE_ROOT, 'data', 'dynasties');
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
 const manifest = await readJson(path.join(DATA_ROOT, 'manifest.json'));
 
-assert.equal(manifest.schemaVersion, 4);
+assert.equal(manifest.schemaVersion, 5);
 for (const dynasty of manifest.dynasties) {
   const { officialRange, coverageRange, periods } = dynasty;
   assert.ok(officialRange && Number.isInteger(officialRange.start) && Number.isInteger(officialRange.end), `${dynasty.id}: 缺少正式朝代区间`);
@@ -135,10 +135,12 @@ assert.ok(
 
 const fiveDynasties = manifest.dynasties.find((dynasty) => dynasty.id === 'five-dynasties');
 assert.deepEqual(fiveDynasties.officialRange, { start: 907, end: 979 }, '五代十国正式区间应从907年起');
+// ADR-0002：时期新增整型主键 periodId，期望值同步登记
 assert.deepEqual(fiveDynasties.periods[0], {
-  id: 'five-dynasties-prehistory', name: '唐末诸镇建国前史', years: '902年—906年', start: 902, end: 906,
+  id: 'five-dynasties-prehistory', periodId: fiveDynasties.periods[0].periodId, name: '唐末诸镇建国前史', years: '902年—906年', start: 902, end: 906,
   relation: 'prelude', status: 'published', relationLabel: '建国前史'
 });
+assert.ok(Number.isInteger(fiveDynasties.periods[0].periodId), '时期必须持有整型主键');
 
 const tang = await readJson(path.join(DATA_ROOT, 'tang', 'events.json'));
 assert.ok(!tang.some((event) => event.id === 'tang-0617-liyuan-jinyang'), '李渊晋阳起兵不得在隋、唐重复存储');

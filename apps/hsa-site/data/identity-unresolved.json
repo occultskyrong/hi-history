@@ -1,0 +1,1288 @@
+{
+  "generatedBy": "scripts/migrate-integer-identity.mjs",
+  "adr": "ADR-0002",
+  "note": "未建立整型关联的项目。eventPeople 为缺少人物卡、无法绑定的姓名，需补建人物记录后再迁移。",
+  "conflicts": [],
+  "duplicatePersons": [
+    {
+      "slug": "corpus-5f20-90c3",
+      "name": "张郃",
+      "keep": 7000526,
+      "also": 7000565,
+      "dynasty": "three-kingdoms"
+    },
+    {
+      "slug": "corpus-8bf8-845b-747e",
+      "name": "诸葛瑾",
+      "keep": 7000509,
+      "also": 7000637,
+      "dynasty": "three-kingdoms"
+    },
+    {
+      "slug": "completion-three-kingdoms-0207-cao-cao-bei-fa-612f4f1d",
+      "name": "张辽",
+      "keep": 7000512,
+      "also": 7000639,
+      "dynasty": "three-kingdoms"
+    }
+  ],
+  "periodHitUnresolved": [],
+  "afterEventUnresolved": [],
+  "subEventAfterUnresolved": [],
+  "actorPersonUnresolved": [],
+  "storyEventUnresolved": [],
+  "eventPeopleUnresolved": [
+    {
+      "name": "高湛",
+      "count": 3
+    },
+    {
+      "name": "尚让",
+      "count": 3
+    },
+    {
+      "name": "拔都",
+      "count": 3
+    },
+    {
+      "name": "秦王政",
+      "count": 2
+    },
+    {
+      "name": "耿弇",
+      "count": 2
+    },
+    {
+      "name": "隗嚣",
+      "count": 2
+    },
+    {
+      "name": "张华",
+      "count": 2
+    },
+    {
+      "name": "石弘",
+      "count": 2
+    },
+    {
+      "name": "邓羌",
+      "count": 2
+    },
+    {
+      "name": "苻融",
+      "count": 2
+    },
+    {
+      "name": "刘牢之",
+      "count": 2
+    },
+    {
+      "name": "谢琰",
+      "count": 2
+    },
+    {
+      "name": "萧昭业",
+      "count": 2
+    },
+    {
+      "name": "萧鸾",
+      "count": 2
+    },
+    {
+      "name": "萧子良",
+      "count": 2
+    },
+    {
+      "name": "萧宝卷",
+      "count": 2
+    },
+    {
+      "name": "苏绰",
+      "count": 2
+    },
+    {
+      "name": "萧摩诃",
+      "count": 2
+    },
+    {
+      "name": "裴炎",
+      "count": 2
+    },
+    {
+      "name": "L显",
+      "count": 2
+    },
+    {
+      "name": "唐宣宗",
+      "count": 2
+    },
+    {
+      "name": "白敏中",
+      "count": 2
+    },
+    {
+      "name": "李存审",
+      "count": 2
+    },
+    {
+      "name": "郭从谦",
+      "count": 2
+    },
+    {
+      "name": "塔察儿",
+      "count": 2
+    },
+    {
+      "name": "完颜仲德",
+      "count": 2
+    },
+    {
+      "name": "葛伯",
+      "count": 1
+    },
+    {
+      "name": "太丁",
+      "count": 1
+    },
+    {
+      "name": "咎单",
+      "count": 1
+    },
+    {
+      "name": "伊陟",
+      "count": 1
+    },
+    {
+      "name": "臣扈",
+      "count": 1
+    },
+    {
+      "name": "南庚",
+      "count": 1
+    },
+    {
+      "name": "傅说",
+      "count": 1
+    },
+    {
+      "name": "商王",
+      "count": 1
+    },
+    {
+      "name": "崇侯虎",
+      "count": 1
+    },
+    {
+      "name": "郑桓公",
+      "count": 1
+    },
+    {
+      "name": "重耳",
+      "count": 1
+    },
+    {
+      "name": "晋荀林父",
+      "count": 1
+    },
+    {
+      "name": "季孙氏",
+      "count": 1
+    },
+    {
+      "name": "韩宣子",
+      "count": 1
+    },
+    {
+      "name": "赵文子",
+      "count": 1
+    },
+    {
+      "name": "魏献子",
+      "count": 1
+    },
+    {
+      "name": "韩康子",
+      "count": 1
+    },
+    {
+      "name": "魏桓子",
+      "count": 1
+    },
+    {
+      "name": "廉颇",
+      "count": 1
+    },
+    {
+      "name": "公子嘉",
+      "count": 1
+    },
+    {
+      "name": "胡毋敬",
+      "count": 1
+    },
+    {
+      "name": "徐巿",
+      "count": 1
+    },
+    {
+      "name": "史禄",
+      "count": 1
+    },
+    {
+      "name": "秦二世",
+      "count": 1
+    },
+    {
+      "name": "周文",
+      "count": 1
+    },
+    {
+      "name": "王离",
+      "count": 1
+    },
+    {
+      "name": "韩王信",
+      "count": 1
+    },
+    {
+      "name": "灌婴",
+      "count": 1
+    },
+    {
+      "name": "匈奴右贤王",
+      "count": 1
+    },
+    {
+      "name": "淳于意",
+      "count": 1
+    },
+    {
+      "name": "缇萦",
+      "count": 1
+    },
+    {
+      "name": "汉景帝",
+      "count": 1
+    },
+    {
+      "name": "吴王刘濞",
+      "count": 1
+    },
+    {
+      "name": "王恢",
+      "count": 1
+    },
+    {
+      "name": "韩安国",
+      "count": 1
+    },
+    {
+      "name": "闽越郢",
+      "count": 1
+    },
+    {
+      "name": "郭解",
+      "count": 1
+    },
+    {
+      "name": "颜异",
+      "count": 1
+    },
+    {
+      "name": "儿宽",
+      "count": 1
+    },
+    {
+      "name": "邓平",
+      "count": 1
+    },
+    {
+      "name": "落下闳",
+      "count": 1
+    },
+    {
+      "name": "壶遂",
+      "count": 1
+    },
+    {
+      "name": "毋寡",
+      "count": 1
+    },
+    {
+      "name": "江充",
+      "count": 1
+    },
+    {
+      "name": "刘据",
+      "count": 1
+    },
+    {
+      "name": "金日磾",
+      "count": 1
+    },
+    {
+      "name": "郑吉",
+      "count": 1
+    },
+    {
+      "name": "先贤掸",
+      "count": 1
+    },
+    {
+      "name": "王嫱",
+      "count": 1
+    },
+    {
+      "name": "王匡",
+      "count": 1
+    },
+    {
+      "name": "王凤",
+      "count": 1
+    },
+    {
+      "name": "逄安",
+      "count": 1
+    },
+    {
+      "name": "徐宣",
+      "count": 1
+    },
+    {
+      "name": "谢禄",
+      "count": 1
+    },
+    {
+      "name": "杨音",
+      "count": 1
+    },
+    {
+      "name": "王郎",
+      "count": 1
+    },
+    {
+      "name": "隗纯",
+      "count": 1
+    },
+    {
+      "name": "王元",
+      "count": 1
+    },
+    {
+      "name": "周宗",
+      "count": 1
+    },
+    {
+      "name": "耿舒",
+      "count": 1
+    },
+    {
+      "name": "刘彊",
+      "count": 1
+    },
+    {
+      "name": "刘英",
+      "count": 1
+    },
+    {
+      "name": "郭恂",
+      "count": 1
+    },
+    {
+      "name": "鄯善王广",
+      "count": 1
+    },
+    {
+      "name": "北匈奴单于",
+      "count": 1
+    },
+    {
+      "name": "徐干",
+      "count": 1
+    },
+    {
+      "name": "班昭",
+      "count": 1
+    },
+    {
+      "name": "刘祜",
+      "count": 1
+    },
+    {
+      "name": "蔡邕",
+      "count": 1
+    },
+    {
+      "name": "堂谿典",
+      "count": 1
+    },
+    {
+      "name": "杨赐",
+      "count": 1
+    },
+    {
+      "name": "皇甫嵩",
+      "count": 1
+    },
+    {
+      "name": "朱儁",
+      "count": 1
+    },
+    {
+      "name": "刘辩",
+      "count": 1
+    },
+    {
+      "name": "刘协",
+      "count": 1
+    },
+    {
+      "name": "颜良",
+      "count": 1
+    },
+    {
+      "name": "张松",
+      "count": 1
+    },
+    {
+      "name": "荀勖",
+      "count": 1
+    },
+    {
+      "name": "何龛",
+      "count": 1
+    },
+    {
+      "name": "何攀",
+      "count": 1
+    },
+    {
+      "name": "吾彦",
+      "count": 1
+    },
+    {
+      "name": "潘岳",
+      "count": 1
+    },
+    {
+      "name": "裴𬱟",
+      "count": 1
+    },
+    {
+      "name": "何勖",
+      "count": 1
+    },
+    {
+      "name": "董艾",
+      "count": 1
+    },
+    {
+      "name": "卢志",
+      "count": 1
+    },
+    {
+      "name": "司马楙",
+      "count": 1
+    },
+    {
+      "name": "司马虓",
+      "count": 1
+    },
+    {
+      "name": "刘乔",
+      "count": 1
+    },
+    {
+      "name": "刘暾",
+      "count": 1
+    },
+    {
+      "name": "张嵩",
+      "count": 1
+    },
+    {
+      "name": "刘瑞",
+      "count": 1
+    },
+    {
+      "name": "王昌",
+      "count": 1
+    },
+    {
+      "name": "段末柸",
+      "count": 1
+    },
+    {
+      "name": "孔苌",
+      "count": 1
+    },
+    {
+      "name": "刘元海",
+      "count": 1
+    },
+    {
+      "name": "司马邺",
+      "count": 1
+    },
+    {
+      "name": "贾匹",
+      "count": 1
+    },
+    {
+      "name": "梁芬",
+      "count": 1
+    },
+    {
+      "name": "梁综",
+      "count": 1
+    },
+    {
+      "name": "阎鼎",
+      "count": 1
+    },
+    {
+      "name": "司马保",
+      "count": 1
+    },
+    {
+      "name": "靳准",
+      "count": 1
+    },
+    {
+      "name": "呼延晏",
+      "count": 1
+    },
+    {
+      "name": "朱纪",
+      "count": 1
+    },
+    {
+      "name": "刘熙",
+      "count": 1
+    },
+    {
+      "name": "羊氏",
+      "count": 1
+    },
+    {
+      "name": "戴渊",
+      "count": 1
+    },
+    {
+      "name": "刘隗",
+      "count": 1
+    },
+    {
+      "name": "卞壶",
+      "count": 1
+    },
+    {
+      "name": "纥那",
+      "count": 1
+    },
+    {
+      "name": "翳槐",
+      "count": 1
+    },
+    {
+      "name": "刘氏",
+      "count": 1
+    },
+    {
+      "name": "郭敖",
+      "count": 1
+    },
+    {
+      "name": "程遐",
+      "count": 1
+    },
+    {
+      "name": "夔安",
+      "count": 1
+    },
+    {
+      "name": "郭殷",
+      "count": 1
+    },
+    {
+      "name": "张豺",
+      "count": 1
+    },
+    {
+      "name": "张琚",
+      "count": 1
+    },
+    {
+      "name": "苻菁",
+      "count": 1
+    },
+    {
+      "name": "谢尚",
+      "count": 1
+    },
+    {
+      "name": "谢万",
+      "count": 1
+    },
+    {
+      "name": "杨亮",
+      "count": 1
+    },
+    {
+      "name": "周仲孙",
+      "count": 1
+    },
+    {
+      "name": "苻洛",
+      "count": 1
+    },
+    {
+      "name": "谢石",
+      "count": 1
+    },
+    {
+      "name": "桓伊",
+      "count": 1
+    },
+    {
+      "name": "慕容绍",
+      "count": 1
+    },
+    {
+      "name": "拓跋虔",
+      "count": 1
+    },
+    {
+      "name": "司马道子",
+      "count": 1
+    },
+    {
+      "name": "王凝之",
+      "count": 1
+    },
+    {
+      "name": "卞范之",
+      "count": 1
+    },
+    {
+      "name": "司马宝",
+      "count": 1
+    },
+    {
+      "name": "王谧",
+      "count": 1
+    },
+    {
+      "name": "桓修",
+      "count": 1
+    },
+    {
+      "name": "桓弘",
+      "count": 1
+    },
+    {
+      "name": "冯迁",
+      "count": 1
+    },
+    {
+      "name": "臧熹",
+      "count": 1
+    },
+    {
+      "name": "刘钟",
+      "count": 1
+    },
+    {
+      "name": "司马德文",
+      "count": 1
+    },
+    {
+      "name": "姚光",
+      "count": 1
+    },
+    {
+      "name": "姚绍",
+      "count": 1
+    },
+    {
+      "name": "姚丕",
+      "count": 1
+    },
+    {
+      "name": "拓跋素",
+      "count": 1
+    },
+    {
+      "name": "桓贷",
+      "count": 1
+    },
+    {
+      "name": "刘义符",
+      "count": 1
+    },
+    {
+      "name": "谢晦",
+      "count": 1
+    },
+    {
+      "name": "谢灵运",
+      "count": 1
+    },
+    {
+      "name": "何尚之",
+      "count": 1
+    },
+    {
+      "name": "何承天",
+      "count": 1
+    },
+    {
+      "name": "谢元",
+      "count": 1
+    },
+    {
+      "name": "雷次宗",
+      "count": 1
+    },
+    {
+      "name": "盖吴",
+      "count": 1
+    },
+    {
+      "name": "柳元景",
+      "count": 1
+    },
+    {
+      "name": "王微",
+      "count": 1
+    },
+    {
+      "name": "薛安都",
+      "count": 1
+    },
+    {
+      "name": "刘休范",
+      "count": 1
+    },
+    {
+      "name": "萧赜",
+      "count": 1
+    },
+    {
+      "name": "萧昭文",
+      "count": 1
+    },
+    {
+      "name": "元勰",
+      "count": 1
+    },
+    {
+      "name": "王茂",
+      "count": 1
+    },
+    {
+      "name": "萧统",
+      "count": 1
+    },
+    {
+      "name": "沈约",
+      "count": 1
+    },
+    {
+      "name": "刘勰",
+      "count": 1
+    },
+    {
+      "name": "何胤",
+      "count": 1
+    },
+    {
+      "name": "贺瑒",
+      "count": 1
+    },
+    {
+      "name": "昙曜",
+      "count": 1
+    },
+    {
+      "name": "法庆",
+      "count": 1
+    },
+    {
+      "name": "萧纲",
+      "count": 1
+    },
+    {
+      "name": "陈庆之",
+      "count": 1
+    },
+    {
+      "name": "元颢",
+      "count": 1
+    },
+    {
+      "name": "李虎",
+      "count": 1
+    },
+    {
+      "name": "慕容绍宗",
+      "count": 1
+    },
+    {
+      "name": "杨忠",
+      "count": 1
+    },
+    {
+      "name": "萧詧",
+      "count": 1
+    },
+    {
+      "name": "王僧辩",
+      "count": 1
+    },
+    {
+      "name": "萧方智",
+      "count": 1
+    },
+    {
+      "name": "侯安都",
+      "count": 1
+    },
+    {
+      "name": "独孤伽罗",
+      "count": 1
+    },
+    {
+      "name": "杨丽华",
+      "count": 1
+    },
+    {
+      "name": "苏威",
+      "count": 1
+    },
+    {
+      "name": "任忠",
+      "count": 1
+    },
+    {
+      "name": "江总",
+      "count": 1
+    },
+    {
+      "name": "孔范",
+      "count": 1
+    },
+    {
+      "name": "徐陵",
+      "count": 1
+    },
+    {
+      "name": "杨俊",
+      "count": 1
+    },
+    {
+      "name": "牛弘",
+      "count": 1
+    },
+    {
+      "name": "何妥",
+      "count": 1
+    },
+    {
+      "name": "朱宽",
+      "count": 1
+    },
+    {
+      "name": "王威",
+      "count": 1
+    },
+    {
+      "name": "高君雅",
+      "count": 1
+    },
+    {
+      "name": "翟让",
+      "count": 1
+    },
+    {
+      "name": "突厥",
+      "count": 1
+    },
+    {
+      "name": "王圭",
+      "count": 1
+    },
+    {
+      "name": "衡阳公主",
+      "count": 1
+    },
+    {
+      "name": "周兴",
+      "count": 1
+    },
+    {
+      "name": "来俊臣",
+      "count": 1
+    },
+    {
+      "name": "索元礼",
+      "count": 1
+    },
+    {
+      "name": "丘神勣",
+      "count": 1
+    },
+    {
+      "name": "岑长倩",
+      "count": 1
+    },
+    {
+      "name": "傅游艺",
+      "count": 1
+    },
+    {
+      "name": "刘承庆",
+      "count": 1
+    },
+    {
+      "name": "宗楚客",
+      "count": 1
+    },
+    {
+      "name": "牛仙客",
+      "count": 1
+    },
+    {
+      "name": "杨铦",
+      "count": 1
+    },
+    {
+      "name": "杨锜",
+      "count": 1
+    },
+    {
+      "name": "高力士",
+      "count": 1
+    },
+    {
+      "name": "杜鸿渐",
+      "count": 1
+    },
+    {
+      "name": "安守忠",
+      "count": 1
+    },
+    {
+      "name": "L归仁",
+      "count": 1
+    },
+    {
+      "name": "李归仁",
+      "count": 1
+    },
+    {
+      "name": "雷万春",
+      "count": 1
+    },
+    {
+      "name": "尹子奇",
+      "count": 1
+    },
+    {
+      "name": "史朝清",
+      "count": 1
+    },
+    {
+      "name": "骆悦",
+      "count": 1
+    },
+    {
+      "name": "蔡希德",
+      "count": 1
+    },
+    {
+      "name": "L怀仙",
+      "count": 1
+    },
+    {
+      "name": "李宝臣",
+      "count": 1
+    },
+    {
+      "name": "薛嵩",
+      "count": 1
+    },
+    {
+      "name": "李怀仙",
+      "count": 1
+    },
+    {
+      "name": "L怀光",
+      "count": 1
+    },
+    {
+      "name": "杜黄裳",
+      "count": 1
+    },
+    {
+      "name": "李逢吉",
+      "count": 1
+    },
+    {
+      "name": "李佑",
+      "count": 1
+    },
+    {
+      "name": "陈弘志",
+      "count": 1
+    },
+    {
+      "name": "王守澄",
+      "count": 1
+    },
+    {
+      "name": "柳泌",
+      "count": 1
+    },
+    {
+      "name": "田布",
+      "count": 1
+    },
+    {
+      "name": "王庭凑",
+      "count": 1
+    },
+    {
+      "name": "王涯",
+      "count": 1
+    },
+    {
+      "name": "赵归真",
+      "count": 1
+    },
+    {
+      "name": "令狐绹",
+      "count": 1
+    },
+    {
+      "name": "毕諴",
+      "count": 1
+    },
+    {
+      "name": "李国昌",
+      "count": 1
+    },
+    {
+      "name": "马举",
+      "count": 1
+    },
+    {
+      "name": "柴存",
+      "count": 1
+    },
+    {
+      "name": "李迢",
+      "count": 1
+    },
+    {
+      "name": "豆卢革",
+      "count": 1
+    },
+    {
+      "name": "朱守殷",
+      "count": 1
+    },
+    {
+      "name": "李从荣",
+      "count": 1
+    },
+    {
+      "name": "桑维翰",
+      "count": 1
+    },
+    {
+      "name": "刘承祐",
+      "count": 1
+    },
+    {
+      "name": "杨邠",
+      "count": 1
+    },
+    {
+      "name": "史弘肇",
+      "count": 1
+    },
+    {
+      "name": "萧菩萨哥",
+      "count": 1
+    },
+    {
+      "name": "萧奉先",
+      "count": 1
+    },
+    {
+      "name": "金军",
+      "count": 1
+    },
+    {
+      "name": "李继勋",
+      "count": 1
+    },
+    {
+      "name": "党进",
+      "count": 1
+    },
+    {
+      "name": "宋徽宗",
+      "count": 1
+    },
+    {
+      "name": "宋宁宗",
+      "count": 1
+    },
+    {
+      "name": "术虎高琪",
+      "count": 1
+    },
+    {
+      "name": "乌古论庆寿",
+      "count": 1
+    },
+    {
+      "name": "完颜赛不",
+      "count": 1
+    },
+    {
+      "name": "贵由",
+      "count": 1
+    },
+    {
+      "name": "旭烈兀",
+      "count": 1
+    },
+    {
+      "name": "李璮",
+      "count": 1
+    },
+    {
+      "name": "海山",
+      "count": 1
+    },
+    {
+      "name": "孙铁木儿",
+      "count": 1
+    },
+    {
+      "name": "图帖睦尔",
+      "count": 1
+    },
+    {
+      "name": "毛里孩",
+      "count": 1
+    },
+    {
+      "name": "王越",
+      "count": 1
+    },
+    {
+      "name": "王守仁",
+      "count": 1
+    },
+    {
+      "name": "张璁",
+      "count": 1
+    },
+    {
+      "name": "王直",
+      "count": 1
+    },
+    {
+      "name": "海瑞",
+      "count": 1
+    },
+    {
+      "name": "徐光启",
+      "count": 1
+    },
+    {
+      "name": "杜松",
+      "count": 1
+    },
+    {
+      "name": "马林",
+      "count": 1
+    },
+    {
+      "name": "刘綎",
+      "count": 1
+    },
+    {
+      "name": "李如柏",
+      "count": 1
+    },
+    {
+      "name": "孙得功",
+      "count": 1
+    },
+    {
+      "name": "刘渠",
+      "count": 1
+    },
+    {
+      "name": "祁秉忠",
+      "count": 1
+    },
+    {
+      "name": "朱常洵",
+      "count": 1
+    },
+    {
+      "name": "夏承德",
+      "count": 1
+    },
+    {
+      "name": "曹变蛟",
+      "count": 1
+    },
+    {
+      "name": "邱民仰",
+      "count": 1
+    },
+    {
+      "name": "李成栋",
+      "count": 1
+    },
+    {
+      "name": "李元胤",
+      "count": 1
+    },
+    {
+      "name": "袁彭年",
+      "count": 1
+    },
+    {
+      "name": "佟养甲",
+      "count": 1
+    },
+    {
+      "name": "洪天擢",
+      "count": 1
+    },
+    {
+      "name": "瞿式耜",
+      "count": 1
+    },
+    {
+      "name": "姜瓖",
+      "count": 1
+    },
+    {
+      "name": "曾静",
+      "count": 1
+    },
+    {
+      "name": "傅恒",
+      "count": 1
+    }
+  ]
+}

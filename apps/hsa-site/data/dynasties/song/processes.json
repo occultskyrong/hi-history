@@ -1,6 +1,6 @@
 {
   "song-1127-jingkang": {
-    "eventId": "song-1127-jingkang",
+    "eventId": 3001095,
     "title": "靖康危机：两次围城与北宋覆亡",
     "span": "宣和七年十二月—靖康二年北迁途中（1125—1127）",
     "overview": "1125年至1127年，金军两路南下，先后经历第一次围攻开封与议和、太原失守、第二次围城、开封失守、徽钦二帝被拘及宋廷人员与府库物资北迁。",
@@ -8,7 +8,7 @@
     "subevents": [
       {
         "id": "jingkang-01-invasion-abdication",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 1,
         "phase": "第一次南下与京师应对",
         "date": "宣和七年十二月",
@@ -23,39 +23,44 @@
         ],
         "actorActions": [
           {
-            "personId": "wanyan-zongwang",
+            "personId": 7001573,
             "personName": "完颜宗望",
             "role": "金军东路主将",
             "action": "在白河击败郭药师，接受其降附，继向真定、信德府进军。",
-            "result": "燕山所属州县相继被金军接收。"
+            "result": "燕山所属州县相继被金军接收。",
+            "personSlug": "wanyan-zongwang"
           },
           {
-            "personId": "wanyan-zonghan",
+            "personId": 7001574,
             "personName": "完颜宗翰",
             "role": "金左副元帅",
             "action": "率军进入河东，攻下朔州、代州并围太原。",
-            "result": "太原被围。"
+            "result": "太原被围。",
+            "personSlug": "wanyan-zonghan"
           },
           {
-            "personId": "li-gang",
+            "personId": 7001565,
             "personName": "李纲",
             "role": "太常少卿",
             "action": "通过吴敏建议传位，并奉召上疏请求直接授太子帝位。",
-            "result": "赵佶下诏传位赵桓。"
+            "result": "赵佶下诏传位赵桓。",
+            "personSlug": "li-gang"
           },
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "下诏传位，令赵桓入宫受御服。",
-            "result": "退居龙德宫，自称道君皇帝。"
+            "result": "退居龙德宫，自称道君皇帝。",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "皇太子，继位为宋钦宗",
             "action": "受诏在垂拱殿即位，命各地募兵入卫。",
-            "result": "朝廷向京东、淮西、两浙下达募兵命令。"
+            "result": "朝廷向京东、淮西、两浙下达募兵命令。",
+            "personSlug": "zhao-huan"
           }
         ],
         "consequence": "边境战争与皇位交接同时发生，开封朝廷必须在极短时间内重建指挥链。",
@@ -88,11 +93,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000152
       },
       {
         "id": "jingkang-02-first-siege",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 2,
         "phase": "第一次南下与京师应对",
         "date": "靖康元年正月",
@@ -109,32 +115,36 @@
         ],
         "actorActions": [
           {
-            "personId": "li-gang",
+            "personId": 7001565,
             "personName": "李纲",
             "role": "尚书右丞、亲征行营使",
             "action": "谏止赵桓离京，修整守具并临城督率守军。",
-            "result": "金军宣泽门夜攻被击退。"
+            "result": "金军宣泽门夜攻被击退。",
+            "personSlug": "li-gang"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "宋钦宗",
             "action": "停止离京，任李纲督战，遣使与金军交涉。",
-            "result": "赵构、张邦昌出城为质，朝廷征括金银。"
+            "result": "赵构、张邦昌出城为质，朝廷征括金银。",
+            "personSlug": "zhao-huan"
           },
           {
-            "personId": "zhong-shidao",
+            "personId": 7001566,
             "personName": "种师道",
             "role": "京畿河北河东宣抚使",
             "action": "率泾原、秦凤军进入京师战区。",
-            "result": "受命统领各路勤王军。"
+            "result": "受命统领各路勤王军。",
+            "personSlug": "zhong-shidao"
           },
           {
-            "personId": "wanyan-zongwang",
+            "personId": 7001573,
             "personName": "完颜宗望",
             "role": "金军东路主将",
             "action": "率部围攻开封，遣使提出割三镇、纳人质及金帛要求。",
-            "result": "宋廷遣亲王与宰相入金营。"
+            "result": "宋廷遣亲王与宰相入金营。",
+            "personSlug": "wanyan-zongwang"
           }
         ],
         "consequence": "开封暂时守住，但宋廷接受了以三镇、财物和人质为核心的议和框架。",
@@ -167,11 +177,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000153
       },
       {
         "id": "jingkang-03-night-raid-withdrawal",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 3,
         "phase": "第一次南下与京师应对",
         "date": "靖康元年二月",
@@ -187,32 +198,36 @@
         ],
         "actorActions": [
           {
-            "personId": "yao-pingzhong",
+            "personId": 7001567,
             "personName": "姚平仲",
             "role": "都统制",
             "action": "率军夜袭金营，试图夺回赵构。",
-            "result": "未能攻入，离军逃走。"
+            "result": "未能攻入，离军逃走。",
+            "personSlug": "yao-pingzhong"
           },
           {
-            "personId": "li-gang",
+            "personId": 7001565,
             "personName": "李纲",
             "role": "尚书右丞，复任京城防御使",
             "action": "奉命出援，在幕天坡射退金军；罢免后获复职，并在金军撤围后遣兵追送。",
-            "result": "追军到邢州、赵州一带，又被朝廷召回。"
+            "result": "追军到邢州、赵州一带，又被朝廷召回。",
+            "personSlug": "li-gang"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "宋钦宗",
             "action": "罢李纲后应军民请愿召其复职，另送肃王替换赵构。",
-            "result": "赵构离开金营，金军撤围。"
+            "result": "赵构离开金营，金军撤围。",
+            "personSlug": "zhao-huan"
           },
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "康王",
             "action": "在宋廷以肃王更换人质后返回开封。",
-            "result": "结束此次在金营的人质生活。"
+            "result": "结束此次在金营的人质生活。",
+            "personSlug": "zhao-gou"
           }
         ],
         "consequence": "围城解除带来短暂喘息，但三镇归属、太原战事和双方互信均未解决。",
@@ -247,11 +262,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000154
       },
       {
         "id": "jingkang-04-taiyuan-fall",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 4,
         "phase": "河东防线瓦解",
         "date": "靖康元年春—九月",
@@ -270,32 +286,36 @@
         ],
         "actorActions": [
           {
-            "personId": "wanyan-zonghan",
+            "personId": 7001574,
             "personName": "完颜宗翰",
             "role": "金左副元帅",
             "action": "离开太原时留银术可续围，所部持续与宋援军作战。",
-            "result": "九月金军攻下太原。"
+            "result": "九月金军攻下太原。",
+            "personSlug": "wanyan-zonghan"
           },
           {
-            "personId": "li-gang",
+            "personId": 7001565,
             "personName": "李纲",
             "role": "河北河东宣抚使",
             "action": "受命援太原，因削减集兵及诸将直接受御前命令，上疏请求统一节制。",
-            "result": "议和期间被令停止进兵，随后召回。"
+            "result": "议和期间被令停止进兵，随后召回。",
+            "personSlug": "li-gang"
           },
           {
-            "personId": "zhang-xiaochun",
+            "personId": 7001568,
             "personName": "张孝纯",
             "role": "太原守臣",
             "action": "守太原至城陷。",
-            "result": "九月被金军俘获。"
+            "result": "九月被金军俘获。",
+            "personSlug": "zhang-xiaochun"
           },
           {
-            "personId": "wang-bing",
+            "personId": 7001569,
             "personName": "王禀",
             "role": "太原守将",
             "action": "持续拒守太原，受授建武军节度使。",
-            "result": "城破时死亡。"
+            "result": "城破时死亡。",
+            "personSlug": "wang-bing"
           }
         ],
         "consequence": "宋朝失去河东重要军事中心，金军两路再次合击开封的条件趋于成熟。",
@@ -328,11 +348,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000155
       },
       {
         "id": "jingkang-05-second-invasion",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 5,
         "phase": "第二次南下与开封失守",
         "date": "靖康元年秋—闰十一月",
@@ -351,32 +372,36 @@
         ],
         "actorActions": [
           {
-            "personId": "wanyan-zongwang",
+            "personId": 7001573,
             "personName": "完颜宗望",
             "role": "金右副元帅",
             "action": "由河北南下，率军渡河抵开封。",
-            "result": "东路军先抵城下。"
+            "result": "东路军先抵城下。",
+            "personSlug": "wanyan-zongwang"
           },
           {
-            "personId": "wanyan-zonghan",
+            "personId": 7001574,
             "personName": "完颜宗翰",
             "role": "金左副元帅",
             "action": "率军沿河东南进，闰十一月抵开封。",
-            "result": "与宗望军合围。"
+            "result": "与宗望军合围。",
+            "personSlug": "wanyan-zonghan"
           },
           {
-            "personId": "zhang-shuye",
+            "personId": 7001570,
             "personName": "张叔夜",
             "role": "南道都总管",
             "action": "与二子分统三军入援，在尉氏与金军游骑交战。",
-            "result": "到玉津园驻扎。"
+            "result": "到玉津园驻扎。",
+            "personSlug": "zhang-shuye"
           },
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "康王",
             "action": "奉命赴金营，在磁州被州人阻止。",
-            "result": "转回相州，未进入金营。"
+            "result": "转回相州，未进入金营。",
+            "personSlug": "zhao-gou"
           }
         ],
         "consequence": "开封与主要勤王军之间的联系被切断，第二次围城转为持久封锁。",
@@ -411,11 +436,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000156
       },
       {
         "id": "jingkang-06-capital-breached",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 6,
         "phase": "第二次南下与开封失守",
         "date": "靖康元年闰十一月",
@@ -430,32 +456,36 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "宋钦宗",
             "action": "披甲登城，将御膳及热饭送给士卒。",
-            "result": "继续留在开封督促守城。"
+            "result": "继续留在开封督促守城。",
+            "personSlug": "zhao-huan"
           },
           {
-            "personId": "zhang-shuye",
+            "personId": 7001570,
             "personName": "张叔夜",
             "role": "签书枢密院事",
             "action": "与范琼遣军出城袭敌，郭京出战时与其同在城楼。",
-            "result": "袭敌部队退败；郭京遁走后金军登城。"
+            "result": "袭敌部队退败；郭京遁走后金军登城。",
+            "personSlug": "zhang-shuye"
           },
           {
-            "personId": "wanyan-zongwang",
+            "personId": 7001573,
             "personName": "完颜宗望",
             "role": "金右副元帅",
             "action": "与宗翰所部持续攻城。",
-            "result": "闰十一月丙辰金军登城。"
+            "result": "闰十一月丙辰金军登城。",
+            "personSlug": "wanyan-zongwang"
           },
           {
-            "personId": "wanyan-zonghan",
+            "personId": 7001574,
             "personName": "完颜宗翰",
             "role": "金左副元帅",
             "action": "与宗望所部合围开封，持续攻城。",
-            "result": "宋军出战败退后，金军攻破外城。"
+            "result": "宋军出战败退后，金军攻破外城。",
+            "personSlug": "wanyan-zonghan"
           }
         ],
         "consequence": "开封的军事防御结束，北宋中央进入被金军逐项接管和拆解的阶段。",
@@ -490,11 +520,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000157
       },
       {
         "id": "jingkang-07-emperor-detained",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 7,
         "phase": "北宋中央被拆解",
         "date": "靖康元年闰十一月—二年正月",
@@ -508,25 +539,28 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "宋钦宗",
             "action": "首次赴青城后返回开封；次年正月命太子监国，再赴金营。",
-            "result": "第二次入营后被长期扣留。"
+            "result": "第二次入营后被长期扣留。",
+            "personSlug": "zhao-huan"
           },
           {
-            "personId": "zhang-shuye",
+            "personId": 7001570,
             "personName": "张叔夜",
             "role": "签书枢密院事",
             "action": "在赵桓再赴金营途中叩马劝阻。",
-            "result": "赵桓仍继续前往。"
+            "result": "赵桓仍继续前往。",
+            "personSlug": "zhang-shuye"
           },
           {
-            "personId": "li-ruoshui",
+            "personId": 7001571,
             "personName": "李若水",
             "role": "吏部侍郎",
             "action": "与何㮚劝赵桓亲至金军交涉，并随行。",
-            "result": "赵桓再度出城。"
+            "result": "赵桓再度出城。",
+            "personSlug": "li-ruoshui"
           }
         ],
         "consequence": "皇帝、府库和官署都受到金军直接控制，北宋中央仅保留有限名义。",
@@ -563,11 +597,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000158
       },
       {
         "id": "jingkang-08-deposition-dachu",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 8,
         "phase": "北宋中央被拆解",
         "date": "靖康二年二月—三月",
@@ -583,39 +618,44 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋太上皇，被金朝废黜",
             "action": "被要求到青城，并召皇后、皇太子入营。",
-            "result": "被金朝降为庶人，家属被拘。"
+            "result": "被金朝降为庶人，家属被拘。",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "宋帝，被金朝废黜",
             "action": "在金营被废帝号，被迫换下帝服。",
-            "result": "继续遭拘押。"
+            "result": "继续遭拘押。",
+            "personSlug": "zhao-huan"
           },
           {
-            "personId": "li-ruoshui",
+            "personId": 7001571,
             "personName": "李若水",
             "role": "吏部侍郎",
             "action": "抱持赵桓抗拒更服，在拘押中绝食，并当面反对宗翰另立异姓。",
-            "result": "被金方杀害。"
+            "result": "被金方杀害。",
+            "personSlug": "li-ruoshui"
           },
           {
-            "personId": "zhang-shuye",
+            "personId": 7001570,
             "personName": "张叔夜",
             "role": "签书枢密院事",
             "action": "与孙傅请求保留赵氏，拒绝签署拥立异姓文书。",
-            "result": "被押入金营。"
+            "result": "被押入金营。",
+            "personSlug": "zhang-shuye"
           },
           {
-            "personId": "zhang-bangchang",
+            "personId": 7001572,
             "personName": "张邦昌",
             "role": "宋前宰相，被立为楚帝",
             "action": "接受金方册书、宝印，在文德殿受百官朝贺。",
-            "result": "三月丁酉称大楚皇帝。"
+            "result": "三月丁酉称大楚皇帝。",
+            "personSlug": "zhang-bangchang"
           }
         ],
         "consequence": "北宋皇权被正式废除，开封官僚体系被迫转入异姓政权框架。",
@@ -658,11 +698,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000159
       },
       {
         "id": "jingkang-09-deportation",
-        "parentEventId": "song-1127-jingkang",
+        "parentEventId": 3001095,
         "sequence": 9,
         "phase": "北宋中央被拆解",
         "date": "靖康二年四月起",
@@ -676,32 +717,36 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "被废宋帝",
             "action": "三月被金军押离开封北行。",
-            "result": "离开开封。"
+            "result": "离开开封。",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "被废宋帝",
             "action": "四月与皇后、皇太子被押北迁。",
-            "result": "离开开封。"
+            "result": "离开开封。",
+            "personSlug": "zhao-huan"
           },
           {
-            "personId": "zhang-bangchang",
+            "personId": 7001572,
             "personName": "张邦昌",
             "role": "金方所立楚帝",
             "action": "率百官到南薰门，遥向北迁二帝辞行。",
-            "result": "送别队伍留在开封。"
+            "result": "送别队伍留在开封。",
+            "personSlug": "zhang-bangchang"
           },
           {
-            "personId": "zhang-shuye",
+            "personId": 7001570,
             "personName": "张叔夜",
             "role": "被拘宋臣",
             "action": "随押送队伍北行，途中不食粮，至白沟听闻已过界河后呼喊。",
-            "result": "次日死亡。"
+            "result": "次日死亡。",
+            "personSlug": "zhang-shuye"
           }
         ],
         "consequence": "北宋中央机构被整体拆解；赵构随后在外地另建朝廷。",
@@ -740,12 +785,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000160
       }
-    ]
+    ],
+    "processId": 6000025
   },
   "song-0961-military-command": {
-    "eventId": "song-0961-military-command",
+    "eventId": 3001050,
     "title": "禁军统帅外调与中央收兵权",
     "span": "建隆二年（961）",
     "overview": "宋太祖通过外调高级统帅、解除宿将典禁兵职务和继续分掌军令统兵，逐步改变开国禁军与皇权的关系；后世“杯酒释兵权”只覆盖其中的叙事层。",
@@ -753,7 +800,7 @@
     "subevents": [
       {
         "id": "song-0961-military-command-01",
-        "parentEventId": "song-0961-military-command",
+        "parentEventId": 3001050,
         "sequence": 1,
         "phase": "开国军权问题",
         "date": "960—961年初",
@@ -766,11 +813,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-kuangyin",
+            "personId": 7001352,
             "personName": "赵匡胤",
             "role": "宋太祖",
             "action": "保留宿将官爵，同时重新设计禁军统帅与皇帝的关系。",
-            "result": "军权调整从人事和制度两端展开。"
+            "result": "军权调整从人事和制度两端展开。",
+            "personSlug": "zhao-kuangyin"
           }
         ],
         "consequence": "赵匡胤开始调整开国将领与京师禁军的隶属关系。",
@@ -803,11 +851,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000161
       },
       {
         "id": "song-0961-military-command-02",
-        "parentEventId": "song-0961-military-command",
+        "parentEventId": 3001050,
         "sequence": 2,
         "phase": "开国军权问题",
         "date": "建隆二年闰三月",
@@ -821,11 +870,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-kuangyin",
+            "personId": 7001352,
             "personName": "赵匡胤",
             "role": "宋太祖",
             "action": "先后调慕容延钊、韩令坤出任地方节度使。",
-            "result": "高级统帅不再直接掌握开封禁军。"
+            "result": "高级统帅不再直接掌握开封禁军。",
+            "personSlug": "zhao-kuangyin"
           }
         ],
         "consequence": "外调是收兵权的第一层动作，兼顾了军队稳定与皇权控制。",
@@ -853,11 +903,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000162
       },
       {
         "id": "song-0961-military-command-03",
-        "parentEventId": "song-0961-military-command",
+        "parentEventId": 3001050,
         "sequence": 3,
         "phase": "将领外调与分掌",
         "date": "建隆二年七月",
@@ -870,11 +921,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-kuangyin",
+            "personId": 7001352,
             "personName": "赵匡胤",
             "role": "宋太祖",
             "action": "解除石守信等宿将典领禁兵的职务。",
-            "result": "京师禁军的直接指挥权进一步回到皇帝和中枢机构。"
+            "result": "京师禁军的直接指挥权进一步回到皇帝和中枢机构。",
+            "personSlug": "zhao-kuangyin"
           }
         ],
         "consequence": "开国宿将与实际兵权开始分离，中央收兵权进入可观察的人事阶段。",
@@ -902,11 +954,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000163
       },
       {
         "id": "song-0961-military-command-04",
-        "parentEventId": "song-0961-military-command",
+        "parentEventId": 3001050,
         "sequence": 4,
         "phase": "将领外调与分掌",
         "date": "961年后",
@@ -920,11 +973,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-kuangyin",
+            "personId": 7001352,
             "personName": "赵匡胤",
             "role": "宋太祖",
             "action": "通过机构分掌控制调兵和禁军任命。",
-            "result": "高级将领难以凭单一职位独占军令与部队。"
+            "result": "高级将领难以凭单一职位独占军令与部队。",
+            "personSlug": "zhao-kuangyin"
           }
         ],
         "consequence": "军制变化由多次任免和机构安排构成，不能压缩成一个政治传说。",
@@ -954,11 +1008,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000164
       },
       {
         "id": "song-0961-military-command-05",
-        "parentEventId": "song-0961-military-command",
+        "parentEventId": 3001050,
         "sequence": 5,
         "phase": "长期军制后果",
         "date": "961年后数年",
@@ -971,11 +1026,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-kuangyin",
+            "personId": 7001352,
             "personName": "赵匡胤",
             "role": "宋太祖",
             "action": "用封赏和外任安置开国将领。",
-            "result": "军队没有因大规模清洗而立即失序，皇权逐步获得直接控制。"
+            "result": "军队没有因大规模清洗而立即失序，皇权逐步获得直接控制。",
+            "personSlug": "zhao-kuangyin"
           }
         ],
         "consequence": "这一安排兼有安全与妥协。",
@@ -1003,11 +1059,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000165
       },
       {
         "id": "song-0961-military-command-06",
-        "parentEventId": "song-0961-military-command",
+        "parentEventId": 3001050,
         "sequence": 6,
         "phase": "长期军制后果",
         "date": "宋初至后续朝代",
@@ -1021,11 +1078,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-kuangyin",
+            "personId": 7001352,
             "personName": "赵匡胤",
             "role": "宋太祖",
             "action": "在军制重组后继续组织统一战争。",
-            "result": "新军政框架进入实际战争检验。"
+            "result": "新军政框架进入实际战争检验。",
+            "personSlug": "zhao-kuangyin"
           }
         ],
         "consequence": "殿前司、侍卫司将领继续负责作战，皇帝和枢密院掌握调兵、任免，地方主帅不再长期控制同一支禁军。",
@@ -1055,12 +1113,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000166
       }
-    ]
+    ],
+    "processId": 6000026
   },
   "song-0979-northern-han": {
-    "eventId": "song-0979-northern-han",
+    "eventId": 3001058,
     "title": "北汉降宋：太原围城与河东接收",
     "span": "太平兴国四年（979）",
     "overview": "宋太宗集中兵力围攻太原，并在外围阻断辽援；刘继元出降后，宋廷接收河东，随后另行进攻幽州。",
@@ -1068,7 +1128,7 @@
     "subevents": [
       {
         "id": "song-0979-northern-han-01",
-        "parentEventId": "song-0979-northern-han",
+        "parentEventId": 3001058,
         "sequence": 1,
         "phase": "北汉孤立",
         "date": "976—978年",
@@ -1082,18 +1142,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "把统一战略重心转向北汉。",
-            "result": "宋廷形成集中围攻太原的政治和军事条件。"
+            "result": "宋廷形成集中围攻太原的政治和军事条件。",
+            "personSlug": "zhao-guangyi"
           },
           {
-            "personId": "liu-jiyuan",
+            "personId": 7001351,
             "personName": "刘继元",
             "role": "北汉末帝",
             "action": "依托太原和辽援维持政权。",
-            "result": "北汉继续存在但战略纵深缩小。"
+            "result": "北汉继续存在但战略纵深缩小。",
+            "personSlug": "liu-jiyuan"
           }
         ],
         "consequence": "北汉的孤立是围城前提。",
@@ -1126,11 +1188,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000167
       },
       {
         "id": "song-0979-northern-han-02",
-        "parentEventId": "song-0979-northern-han",
+        "parentEventId": 3001058,
         "sequence": 2,
         "phase": "北汉孤立",
         "date": "979年正月—春",
@@ -1144,11 +1207,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗、围城决策者",
             "action": "调集诸军并安排太原外围阻援。",
-            "result": "北汉难以通过外部援军打破围城。"
+            "result": "北汉难以通过外部援军打破围城。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "宋军的集中和阻援构成北汉最终出降的直接军事条件。",
@@ -1176,11 +1240,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000168
       },
       {
         "id": "song-0979-northern-han-03",
-        "parentEventId": "song-0979-northern-han",
+        "parentEventId": 3001058,
         "sequence": 3,
         "phase": "围城与阻援",
         "date": "979年春",
@@ -1194,18 +1259,20 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-jiyuan",
+            "personId": 7001351,
             "personName": "刘继元",
             "role": "北汉末帝",
             "action": "在太原城中维持守城和政权运作。",
-            "result": "城内补给和继续抵抗的条件逐步下降。"
+            "result": "城内补给和继续抵抗的条件逐步下降。",
+            "personSlug": "liu-jiyuan"
           },
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "持续推进围城而未立即转向其他战场。",
-            "result": "太原被置于宋军主攻范围内。"
+            "result": "太原被置于宋军主攻范围内。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "围城持续消耗北汉守军和城内物资，辽军援救未能解除太原之围。",
@@ -1235,11 +1302,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000169
       },
       {
         "id": "song-0979-northern-han-04",
-        "parentEventId": "song-0979-northern-han",
+        "parentEventId": 3001058,
         "sequence": 4,
         "phase": "围城与阻援",
         "date": "979年春夏",
@@ -1253,18 +1321,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "部署外围军队牵制或阻断辽援。",
-            "result": "北汉依赖外援的战略选择失效。"
+            "result": "北汉依赖外援的战略选择失效。",
+            "personSlug": "zhao-guangyi"
           },
           {
-            "personId": "liu-jiyuan",
+            "personId": 7001351,
             "personName": "刘继元",
             "role": "北汉末帝",
             "action": "在辽援未能解除围城的情况下继续守城。",
-            "result": "出降成为现实政治选项。"
+            "result": "出降成为现实政治选项。",
+            "personSlug": "liu-jiyuan"
           }
         ],
         "consequence": "北汉出降前的关键变化是外部支持不能转化为解围行动。",
@@ -1292,11 +1362,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000170
       },
       {
         "id": "song-0979-northern-han-05",
-        "parentEventId": "song-0979-northern-han",
+        "parentEventId": 3001058,
         "sequence": 5,
         "phase": "出降与河东接收",
         "date": "太平兴国四年五月",
@@ -1308,18 +1379,20 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-jiyuan",
+            "personId": 7001351,
             "personName": "刘继元",
             "role": "北汉末帝",
             "action": "向宋军出降。",
-            "result": "北汉皇统和太原独立政权终止。"
+            "result": "北汉皇统和太原独立政权终止。",
+            "personSlug": "liu-jiyuan"
           },
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "接受刘继元出降并接收太原。",
-            "result": "宋廷取得河东中枢和北汉官署。"
+            "result": "宋廷取得河东中枢和北汉官署。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "五代十国主要割据政权收束，但宋辽边界问题仍然存在。",
@@ -1349,11 +1422,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000171
       },
       {
         "id": "song-0979-northern-han-06",
-        "parentEventId": "song-0979-northern-han",
+        "parentEventId": 3001058,
         "sequence": 6,
         "phase": "出降与河东接收",
         "date": "979年五月以后",
@@ -1366,18 +1440,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "安排河东州县和军政系统接收。",
-            "result": "北汉领地进入宋朝行政体系。"
+            "result": "北汉领地进入宋朝行政体系。",
+            "personSlug": "zhao-guangyi"
           },
           {
-            "personId": "liu-jiyuan",
+            "personId": 7001351,
             "personName": "刘继元",
             "role": "降宋旧主",
             "action": "接受宋廷安置。",
-            "result": "北汉宗室不再拥有独立政治权力。"
+            "result": "北汉宗室不再拥有独立政治权力。",
+            "personSlug": "liu-jiyuan"
           }
         ],
         "consequence": "宋廷接管太原及河东州县、军队和城防，安置刘继元与北汉旧臣；随后宋军转向幽州。",
@@ -1405,12 +1481,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000172
       }
-    ]
+    ],
+    "processId": 6000027
   },
   "song-1004-chanyuan": {
-    "eventId": "song-1004-chanyuan",
+    "eventId": 3001064,
     "title": "澶渊议和：南下军事压力转为盟誓关系",
     "span": "景德元年十二月—景德二年正月（1004—1005）",
     "overview": "辽军南下至澶州附近，宋真宗亲临前线，双方经过使者往返形成包含岁币与撤军安排的盟誓；其后宋辽进入长期交往，但边界争议并未消失。",
@@ -1418,7 +1496,7 @@
     "subevents": [
       {
         "id": "song-1004-chanyuan-01",
-        "parentEventId": "song-1004-chanyuan",
+        "parentEventId": 3001064,
         "sequence": 1,
         "phase": "辽军南下",
         "date": "1004年秋",
@@ -1456,11 +1534,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000173
       },
       {
         "id": "song-1004-chanyuan-02",
-        "parentEventId": "song-1004-chanyuan",
+        "parentEventId": 3001064,
         "sequence": 2,
         "phase": "辽军南下",
         "date": "1004年冬",
@@ -1473,11 +1552,12 @@
         ],
         "actorActions": [
           {
-            "personId": "kou-zhun",
+            "personId": 7001451,
             "personName": "寇准",
             "role": "枢密与宰相、主战决策参与者",
             "action": "反对仓促南迁并推动真宗到澶州。",
-            "result": "宋廷保留在黄河防线迎战和谈判的政治姿态。"
+            "result": "宋廷保留在黄河防线迎战和谈判的政治姿态。",
+            "personSlug": "kou-zhun"
           }
         ],
         "consequence": "宋真宗决定前往澶州后，宿卫、粮运和前线接应随车驾北上。",
@@ -1511,11 +1591,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000174
       },
       {
         "id": "song-1004-chanyuan-03",
-        "parentEventId": "song-1004-chanyuan",
+        "parentEventId": 3001064,
         "sequence": 3,
         "phase": "亲征与议和",
         "date": "景德元年十二月",
@@ -1528,11 +1609,12 @@
         ],
         "actorActions": [
           {
-            "personId": "kou-zhun",
+            "personId": 7001451,
             "personName": "寇准",
             "role": "前线决策参与者",
             "action": "协助维持皇帝亲征与守御方案。",
-            "result": "宋廷在谈判中避免立即接受单方面退让。"
+            "result": "宋廷在谈判中避免立即接受单方面退让。",
+            "personSlug": "kou-zhun"
           }
         ],
         "consequence": "亲征是谈判条件的一部分。",
@@ -1564,11 +1646,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000175
       },
       {
         "id": "song-1004-chanyuan-04",
-        "parentEventId": "song-1004-chanyuan",
+        "parentEventId": 3001064,
         "sequence": 4,
         "phase": "亲征与议和",
         "date": "景德元年十二月",
@@ -1612,11 +1695,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000176
       },
       {
         "id": "song-1004-chanyuan-05",
-        "parentEventId": "song-1004-chanyuan",
+        "parentEventId": 3001064,
         "sequence": 5,
         "phase": "盟誓执行",
         "date": "景德元年末",
@@ -1659,11 +1743,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000177
       },
       {
         "id": "song-1004-chanyuan-06",
-        "parentEventId": "song-1004-chanyuan",
+        "parentEventId": 3001064,
         "sequence": 6,
         "phase": "盟誓执行",
         "date": "景德二年正月以后",
@@ -1705,12 +1790,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000178
       }
-    ]
+    ],
+    "processId": 6000028
   },
   "song-1069-reforms": {
-    "eventId": "song-1069-reforms",
+    "eventId": 3001076,
     "title": "王安石变法：制度设计、地方执行与政策反复",
     "span": "熙宁二年—元丰八年（1069—1085）",
     "overview": "宋神宗支持王安石设制置三司条例司，青苗、免役、均输、保甲等新法陆续实施；改革改变国家介入财政、役法和基层组织的方式，也引发持续的官僚争论与政策反复。",
@@ -1718,7 +1805,7 @@
     "subevents": [
       {
         "id": "song-1069-reforms-01",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 1,
         "phase": "改革议程",
         "date": "1060年代",
@@ -1732,11 +1819,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "参知政事、改革主持者",
             "action": "提出通过制度重整解决国家调度问题的方向。",
-            "result": "具体新法设计进入中枢议程。"
+            "result": "具体新法设计进入中枢议程。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "背景是多个行政问题的叠加，不能用“富国强兵”四字替代具体政策。",
@@ -1764,11 +1852,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000179
       },
       {
         "id": "song-1069-reforms-02",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 2,
         "phase": "改革议程",
         "date": "熙宁二年（1069）",
@@ -1781,11 +1870,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "参知政事、改革主持者",
             "action": "在条例司组织政策设计和官员配置。",
-            "result": "改革从政治主张转为可执行法令。"
+            "result": "改革从政治主张转为可执行法令。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "机构设置是改革过程节点。",
@@ -1817,11 +1907,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000180
       },
       {
         "id": "song-1069-reforms-03",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 3,
         "phase": "新法推行",
         "date": "1069—1071年",
@@ -1835,11 +1926,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "变法主持者",
             "action": "推动青苗、均输、市易等法令进入州县执行。",
-            "result": "国家对信贷、采购和市场的直接介入增加。"
+            "result": "国家对信贷、采购和市场的直接介入增加。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "政策目标和地方执行不能混为一谈，数据应记录执行差异而非只写中央意图。",
@@ -1878,11 +1970,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000181
       },
       {
         "id": "song-1069-reforms-04",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 4,
         "phase": "新法推行",
         "date": "1070—1073年",
@@ -1895,11 +1988,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "变法主持者",
             "action": "推动免役、保甲等法令进入地方治理。",
-            "result": "役法和基层组织不再完全沿用旧有安排。"
+            "result": "役法和基层组织不再完全沿用旧有安排。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "基层法令的结果。",
@@ -1934,11 +2028,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000182
       },
       {
         "id": "song-1069-reforms-05",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 5,
         "phase": "政策反复与争论",
         "date": "1070年代前期",
@@ -1951,11 +2046,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "变法主持者",
             "action": "为新法辩护并调整反对官员的任用。",
-            "result": "改革与人事安排进一步绑定。"
+            "result": "改革与人事安排进一步绑定。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "党争并非单独的后世标签，而是政策、程序和人事冲突的叠加结果。",
@@ -1989,11 +2085,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000183
       },
       {
         "id": "song-1069-reforms-06",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 6,
         "phase": "政策反复与争论",
         "date": "熙宁七年—九年（1074—1076）",
@@ -2006,11 +2103,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "宰相、改革主持者",
             "action": "两度离开中枢并退居江宁。",
-            "result": "新法继续存在，但失去原有主持者的直接推动。"
+            "result": "新法继续存在，但失去原有主持者的直接推动。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "王安石罢相后，宋神宗继续保留并调整部分新法。",
@@ -2047,11 +2145,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000184
       },
       {
         "id": "song-1069-reforms-07",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 7,
         "phase": "政策反复与争论",
         "date": "1085年",
@@ -2088,11 +2187,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000185
       },
       {
         "id": "song-1069-reforms-08",
-        "parentEventId": "song-1069-reforms",
+        "parentEventId": 3001076,
         "sequence": 8,
         "phase": "政策反复与争论",
         "date": "1069年后数十年",
@@ -2105,11 +2205,12 @@
         ],
         "actorActions": [
           {
-            "personId": "wang-anshi",
+            "personId": 7001550,
             "personName": "王安石",
             "role": "变法主持者",
             "action": "以制度改革方案重塑国家治理议程。",
-            "result": "其身后新旧法继续影响官僚人事和政策选择。"
+            "result": "其身后新旧法继续影响官僚人事和政策选择。",
+            "personSlug": "wang-anshi"
           }
         ],
         "consequence": "高太后临朝和哲宗亲政期间，新法多次废改或恢复，官员任免也随之变动。",
@@ -2141,12 +2242,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000186
       }
-    ]
+    ],
+    "processId": 6000029
   },
   "song-1163-longxing": {
-    "eventId": "song-1163-longxing",
+    "eventId": 3001113,
     "title": "隆兴北伐与和议转向",
     "span": "隆兴元年—二年（1163—1164）",
     "overview": "宋孝宗即位后任张浚整军北伐，宋军在符离受挫后转入谈判，隆兴二年形成新的宋金和议；恢复意图、军政约束和外交降阶必须分开记录。",
@@ -2154,7 +2257,7 @@
     "subevents": [
       {
         "id": "song-1163-longxing-01",
-        "parentEventId": "song-1163-longxing",
+        "parentEventId": 3001113,
         "sequence": 1,
         "phase": "传位与整军",
         "date": "1162年",
@@ -2167,11 +2270,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-shen",
+            "personId": 7001579,
             "personName": "赵昚",
             "role": "宋孝宗",
             "action": "即位并把恢复问题重新放入朝廷议程。",
-            "result": "张浚等恢复派重新获得进入军政中枢的机会。"
+            "result": "张浚等恢复派重新获得进入军政中枢的机会。",
+            "personSlug": "zhao-shen"
           }
         ],
         "consequence": "皇帝更替提供政治窗口。",
@@ -2199,11 +2303,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000187
       },
       {
         "id": "song-1163-longxing-02",
-        "parentEventId": "song-1163-longxing",
+        "parentEventId": 3001113,
         "sequence": 2,
         "phase": "传位与整军",
         "date": "1162—1163年",
@@ -2217,18 +2322,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-jun",
+            "personId": 7001580,
             "personName": "张浚",
             "role": "都督江淮军马",
             "action": "在建康部署两淮军队和粮运。",
-            "result": "北伐计划获得战区指挥中心，但协同问题尚未解决。"
+            "result": "北伐计划获得战区指挥中心，但协同问题尚未解决。",
+            "personSlug": "zhang-jun"
           },
           {
-            "personId": "zhao-shen",
+            "personId": 7001579,
             "personName": "赵昚",
             "role": "宋孝宗",
             "action": "授权张浚整军并推动进取。",
-            "result": "恢复政策进入军事准备阶段。"
+            "result": "恢复政策进入军事准备阶段。",
+            "personSlug": "zhao-shen"
           }
         ],
         "consequence": "整军是战前过程，不能用后来符离结果倒推当时所有准备都无效。",
@@ -2261,11 +2368,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000188
       },
       {
         "id": "song-1163-longxing-03",
-        "parentEventId": "song-1163-longxing",
+        "parentEventId": 3001113,
         "sequence": 3,
         "phase": "北伐推进与失利",
         "date": "隆兴元年（1163）春夏",
@@ -2279,18 +2387,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-jun",
+            "personId": 7001580,
             "personName": "张浚",
             "role": "宋军政统帅",
             "action": "组织两淮军队向北推进。",
-            "result": "战场从江淮防线前移，宋金再次进入公开战争。"
+            "result": "战场从江淮防线前移，宋金再次进入公开战争。",
+            "personSlug": "zhang-jun"
           },
           {
-            "personId": "zhao-shen",
+            "personId": 7001579,
             "personName": "赵昚",
             "role": "宋孝宗",
             "action": "支持北进并承担最高决策责任。",
-            "result": "恢复议题获得军事实践。"
+            "result": "恢复议题获得军事实践。",
+            "personSlug": "zhao-shen"
           }
         ],
         "consequence": "北进带来局部推进，但没有自动形成全面突破。",
@@ -2318,11 +2428,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000189
       },
       {
         "id": "song-1163-longxing-04",
-        "parentEventId": "song-1163-longxing",
+        "parentEventId": 3001113,
         "sequence": 4,
         "phase": "北伐推进与失利",
         "date": "隆兴元年夏秋",
@@ -2336,18 +2447,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-jun",
+            "personId": 7001580,
             "personName": "张浚",
             "role": "都督江淮军马",
             "action": "承担北伐指挥并在失利后退守。",
-            "result": "北伐计划受挫，张浚政治地位下降。"
+            "result": "北伐计划受挫，张浚政治地位下降。",
+            "personSlug": "zhang-jun"
           },
           {
-            "personId": "zhao-shen",
+            "personId": 7001579,
             "personName": "赵昚",
             "role": "宋孝宗",
             "action": "面对前线失利重新评估继续进攻的成本。",
-            "result": "朝廷从军事推进转向停战与谈判。"
+            "result": "朝廷从军事推进转向停战与谈判。",
+            "personSlug": "zhao-shen"
           }
         ],
         "consequence": "符离使和议成为现实选项，但不能抹去前期局部战斗和军队行动。",
@@ -2377,11 +2490,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000190
       },
       {
         "id": "song-1163-longxing-05",
-        "parentEventId": "song-1163-longxing",
+        "parentEventId": 3001113,
         "sequence": 5,
         "phase": "和议转向",
         "date": "隆兴元年末",
@@ -2395,18 +2509,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-jun",
+            "personId": 7001580,
             "personName": "张浚",
             "role": "前都督江淮军马",
             "action": "在北伐失利后退居。",
-            "result": "恢复派的直接军政影响下降。"
+            "result": "恢复派的直接军政影响下降。",
+            "personSlug": "zhang-jun"
           },
           {
-            "personId": "zhao-shen",
+            "personId": 7001579,
             "personName": "赵昚",
             "role": "宋孝宗",
             "action": "把朝廷重心转向议和和边防重整。",
-            "result": "宋金战争进入外交收束阶段。"
+            "result": "宋金战争进入外交收束阶段。",
+            "personSlug": "zhao-shen"
           }
         ],
         "consequence": "议和是战场和政治双重结果。",
@@ -2434,11 +2550,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000191
       },
       {
         "id": "song-1163-longxing-06",
-        "parentEventId": "song-1163-longxing",
+        "parentEventId": 3001113,
         "sequence": 6,
         "phase": "和议转向",
         "date": "隆兴二年（1164）",
@@ -2452,18 +2569,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-shen",
+            "personId": 7001579,
             "personName": "赵昚",
             "role": "宋孝宗",
             "action": "批准重新议和并接受新的宋金关系安排。",
-            "result": "南宋停止大规模北伐，边防重心回到两淮和长江。"
+            "result": "南宋停止大规模北伐，边防重心回到两淮和长江。",
+            "personSlug": "zhao-shen"
           },
           {
-            "personId": "zhang-jun",
+            "personId": 7001580,
             "personName": "张浚",
             "role": "恢复派旧任统帅",
             "action": "在和议形成前后退出主要决策位置。",
-            "result": "军政路线由进取转为长期对峙。"
+            "result": "军政路线由进取转为长期对峙。",
+            "personSlug": "zhang-jun"
           }
         ],
         "consequence": "隆兴和议重定宋金称谓、岁币与边界关系，南宋停止大规模北进，边境转入长期对峙。",
@@ -2493,12 +2612,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000192
       }
-    ]
+    ],
+    "processId": 6000030
   },
   "song-1120-haishang": {
-    "eventId": "song-1120-haishang",
+    "eventId": 3001091,
     "title": "海上之盟：联金攻辽、燕京接收与联盟破裂",
     "span": "政和五年—宣和七年（1115—1125）",
     "overview": "宋金关系从共同敌人出现、海路议盟、两线攻辽、燕京交接争议，逐步转为辽亡后的边界和财物冲突。",
@@ -2518,20 +2639,22 @@
         ],
         "actorActions": [
           {
-            "personId": "wanyan-aguda",
+            "personId": 7001453,
             "personName": "完颜阿骨打",
             "role": "金太祖",
             "action": "整合女真诸部、建立金政权并向辽朝腹地推进。",
             "result": "金从地方力量转为宋辽都必须重新评估的国家。",
-            "target": "辽朝"
+            "target": "辽朝",
+            "personSlug": "wanyan-aguda"
           },
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "命朝廷了解金的实力和攻辽进展，评估联合行动。",
             "result": "宋廷开始把收复燕云与联金外交联系起来。",
-            "target": "宋朝决策集团"
+            "target": "宋朝决策集团",
+            "personSlug": "zhao-ji"
           }
         ],
         "consequence": "共同攻辽成为可能，但双方对战后边界、实力和义务尚无共同理解。",
@@ -2539,7 +2662,7 @@
         "disputes": [
           "金建国初期的战果与宋廷获知信息存在时间差。"
         ],
-        "parentEventId": "song-1120-haishang",
+        "parentEventId": 3001091,
         "sequence": 1,
         "evidence": [
           {
@@ -2569,7 +2692,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000193
       },
       {
         "id": "song-sea-02",
@@ -2585,20 +2709,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "授权使者经海路与金交涉，提出共同攻辽和燕云安排。",
             "result": "宋朝正式进入联金制辽的政策路径。",
-            "target": "金廷"
+            "target": "金廷",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "wanyan-aguda",
+            "personId": 7001453,
             "personName": "完颜阿骨打",
             "role": "金太祖",
             "action": "接受与宋合作的框架并继续要求双方分别承担军事义务。",
             "result": "金获得南面外交缓冲，也保留对战果和地盘的主导权。",
-            "target": "宋使"
+            "target": "宋使",
+            "personSlug": "wanyan-aguda"
           }
         ],
         "consequence": "宋金从情报接触进入军事合作，但条款能否兑现取决于两军各自战果。",
@@ -2606,7 +2732,7 @@
         "disputes": [
           "成约时间、具体条款和使者身份在不同材料中有差异，按多轮交涉表述。"
         ],
-        "parentEventId": "song-1120-haishang",
+        "parentEventId": 3001091,
         "sequence": 2,
         "evidence": [
           {
@@ -2636,7 +2762,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000194
       },
       {
         "id": "song-sea-03",
@@ -2652,26 +2779,28 @@
         ],
         "actorActions": [
           {
-            "personId": "wanyan-aguda",
+            "personId": 7001453,
             "personName": "完颜阿骨打",
             "role": "金军最高统帅",
             "action": "持续进攻辽朝核心地区并掌握北方战场主动。",
             "result": "金方取得大部分实际战果，谈判地位显著提高。",
-            "target": "辽军"
+            "target": "辽军",
+            "personSlug": "wanyan-aguda"
           },
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "命宋军从南面向燕京进攻，并要求实现盟约中的燕云目标。",
             "result": "宋军未能独立取得稳定控制，宋廷转而依赖交涉接收。",
-            "target": "宋军与燕京方向"
+            "target": "宋军与燕京方向",
+            "personSlug": "zhao-ji"
           }
         ],
         "consequence": "共同敌人仍在，但宋金的军事实力和战后预期已明显不对称。",
         "transition": "辽朝进一步崩溃后，双方围绕燕京由谁攻取、谁驻守和如何移交展开冲突。",
         "disputes": [],
-        "parentEventId": "song-1120-haishang",
+        "parentEventId": 3001091,
         "sequence": 3,
         "evidence": [
           {
@@ -2701,7 +2830,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000195
       },
       {
         "id": "song-sea-04",
@@ -2717,20 +2847,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "要求按联盟预期接收燕京和燕云州县，并安排官员、军队进入。",
             "result": "宋朝取得部分名义和短期控制，却承担高额交涉与防守成本。",
-            "target": "燕京地区"
+            "target": "燕京地区",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "wanyan-aguda",
+            "personId": 7001453,
             "personName": "完颜阿骨打",
             "role": "金太祖",
             "action": "依据金军实际战果决定移交范围，并提出财物和边界条件。",
             "result": "金方保留关键筹码，联盟关系由合作转向相互防范。",
-            "target": "宋廷"
+            "target": "宋廷",
+            "personSlug": "wanyan-aguda"
           }
         ],
         "consequence": "燕京问题未形成双方都认可的稳定边界，联盟内部矛盾公开化。",
@@ -2738,7 +2870,7 @@
         "disputes": [
           "人口迁移、财物数额和州县交接先后在材料中差异显著。"
         ],
-        "parentEventId": "song-1120-haishang",
+        "parentEventId": 3001091,
         "sequence": 4,
         "evidence": [
           {
@@ -2768,7 +2900,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000196
       },
       {
         "id": "song-sea-05",
@@ -2784,20 +2917,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "继续通过使者争取燕云控制并处理降将、边防。",
             "result": "宋朝被迫在薄弱的新边界上承担防守，外交成本继续上升。",
-            "target": "金廷与燕云官员"
+            "target": "金廷与燕云官员",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "皇太子",
             "action": "在1125年末战争警报迫近时进入储位与边防决策，准备接手危机中的朝廷。",
             "result": "宋廷的外交争端与皇位交接合并为同一场紧急政治危机。",
-            "target": "宋朝中枢"
+            "target": "宋朝中枢",
+            "personSlug": "zhao-huan"
           }
         ],
         "consequence": "宋金关系失去共同目标，边境军事侦察和政治不信任持续积累。",
@@ -2806,7 +2941,7 @@
           "完颜阿骨打卒于1123年，后续金廷决策不得继续记作其本人行动。",
           "金方南侵原因包括边界、降将、战略判断等多重因素。"
         ],
-        "parentEventId": "song-1120-haishang",
+        "parentEventId": 3001091,
         "sequence": 5,
         "evidence": [
           {
@@ -2836,7 +2971,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000197
       },
       {
         "id": "song-sea-06",
@@ -2852,20 +2988,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-ji",
+            "personId": 7001551,
             "personName": "赵佶",
             "role": "宋徽宗",
             "action": "在金军南下时调兵、议和并最终把皇位传给赵桓。",
             "result": "宋廷进入皇位与边防同时紧急调整的状态。",
-            "target": "北部防线与太子"
+            "target": "北部防线与太子",
+            "personSlug": "zhao-ji"
           },
           {
-            "personId": "zhao-huan",
+            "personId": 7001552,
             "personName": "赵桓",
             "role": "皇太子、后为宋钦宗",
             "action": "在战争警报中接受帝位并接管守城、调兵和议和决策。",
             "result": "新朝廷未完成权力整合就直接进入开封防御危机。",
-            "target": "宋朝中枢"
+            "target": "宋朝中枢",
+            "personSlug": "zhao-huan"
           }
         ],
         "consequence": "宋金合作关系破裂，金军两路南下并开始进攻开封。",
@@ -2873,7 +3011,7 @@
         "disputes": [
           "金军南下是边界、降将、战略判断等复合因素作用。"
         ],
-        "parentEventId": "song-1120-haishang",
+        "parentEventId": 3001091,
         "sequence": 6,
         "evidence": [
           {
@@ -2898,12 +3036,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000198
       }
-    ]
+    ],
+    "processId": 6000031
   },
   "song-1141-shaoxing": {
-    "eventId": "song-1141-shaoxing",
+    "eventId": 3001109,
     "title": "绍兴和议、收兵权与岳飞案：战争转入长期对峙",
     "span": "绍兴十年—十二年（1140—1142）",
     "overview": "1140年至1142年，宋金前线作战、宋高宗收回诸将兵权、双方议约、岳飞等将领失去军权、相关案件处置与边界执行相继发生。",
@@ -2923,28 +3063,31 @@
         ],
         "actorActions": [
           {
-            "personId": "yue-fei",
+            "personId": 7001554,
             "personName": "岳飞",
             "role": "南宋前线统帅",
             "action": "在河南方向组织作战并继续主张扩大战果。",
             "result": "宋军取得局部主动，为谈判提供军事筹码。",
-            "target": "金军"
+            "target": "金军",
+            "personSlug": "yue-fei"
           },
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "宋高宗",
             "action": "接收战报并权衡继续北进、召回诸军和议和。",
             "result": "战场决策逐步回到皇帝对军权和外交的整体安排。",
-            "target": "岳飞等诸将"
+            "target": "岳飞等诸将",
+            "personSlug": "zhao-gou"
           },
           {
-            "personId": "han-shizhong",
+            "personId": 7001555,
             "personName": "韩世忠",
             "role": "南宋将领",
             "action": "维持本部防区并接受中央对各军协同和撤回的命令。",
             "result": "前线多军的行动空间开始被中枢统一收束。",
-            "target": "本部军队"
+            "target": "本部军队",
+            "personSlug": "han-shizhong"
           }
         ],
         "consequence": "战场没有出现足以单方面结束战争的结果，军权与和议成为同一决策。",
@@ -2952,7 +3095,7 @@
         "disputes": [
           "郾城、颍昌及朱仙镇战果规模存在异文，不用“即将直捣黄龙”替代补给现实。"
         ],
-        "parentEventId": "song-1141-shaoxing",
+        "parentEventId": 3001109,
         "sequence": 1,
         "evidence": [
           {
@@ -2977,7 +3120,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000199
       },
       {
         "id": "song-shaoxing-02",
@@ -2993,34 +3137,37 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "宋高宗",
             "action": "召回主要将领并调整军职，把调兵权集中到中枢。",
             "result": "皇帝对战争与和议拥有更直接的执行控制。",
-            "target": "岳飞、韩世忠等诸将"
+            "target": "岳飞、韩世忠等诸将",
+            "personSlug": "zhao-gou"
           },
           {
-            "personId": "yue-fei",
+            "personId": 7001554,
             "personName": "岳飞",
             "role": "前线统帅",
             "action": "奉诏离开原战区并失去原有独立统兵位置。",
             "result": "岳家军的行动由前线自主转为中央军令安排。",
-            "target": "原属军队"
+            "target": "原属军队",
+            "personSlug": "yue-fei"
           },
           {
-            "personId": "han-shizhong",
+            "personId": 7001555,
             "personName": "韩世忠",
             "role": "前线统帅",
             "action": "接受军职调整并退出原有长期独立指挥。",
             "result": "淮东等战区被纳入统一军政重组。",
-            "target": "本部军队"
+            "target": "本部军队",
+            "personSlug": "han-shizhong"
           }
         ],
         "consequence": "议和不再容易被前线自主行动打断，但南宋军事权力结构也发生深刻调整。",
         "transition": "军权重组后，宋金使者完成边界、岁币和政治名分条款。",
         "disputes": [],
-        "parentEventId": "song-1141-shaoxing",
+        "parentEventId": 3001109,
         "sequence": 2,
         "evidence": [
           {
@@ -3045,7 +3192,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000200
       },
       {
         "id": "song-shaoxing-03",
@@ -3061,28 +3209,31 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "宋高宗",
             "action": "批准和议条款并命中枢、边防执行。",
             "result": "南宋获得相对稳定的统治空间，同时承担岁币与政治名分代价。",
-            "target": "金廷与南宋官署"
+            "target": "金廷与南宋官署",
+            "personSlug": "zhao-gou"
           },
           {
-            "personId": "yue-fei",
+            "personId": 7001554,
             "personName": "岳飞",
             "role": "已失兵权的前线将领",
             "action": "在和议形成时已不能继续按原计划北进。",
             "result": "其政治处境从军事争议转向中枢审查。",
-            "target": "南宋中枢"
+            "target": "南宋中枢",
+            "personSlug": "yue-fei"
           },
           {
-            "personId": "han-shizhong",
+            "personId": 7001555,
             "personName": "韩世忠",
             "role": "已调整军职的将领",
             "action": "退出独立前线指挥并关注同僚案件与军队安排。",
             "result": "和议能够在主要将领失去自主出兵能力后执行。",
-            "target": "中枢军政"
+            "target": "中枢军政",
+            "personSlug": "han-shizhong"
           }
         ],
         "consequence": "宋金进入制度化停战，岳飞案则从军权处置进一步转向司法和政治清算。",
@@ -3090,7 +3241,7 @@
         "disputes": [
           "和议文本的称谓、条款交换日和执行先后在不同材料中有差异。"
         ],
-        "parentEventId": "song-1141-shaoxing",
+        "parentEventId": 3001109,
         "sequence": 3,
         "evidence": [
           {
@@ -3115,7 +3266,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000201
       },
       {
         "id": "song-shaoxing-04",
@@ -3130,28 +3282,31 @@
         ],
         "actorActions": [
           {
-            "personId": "yue-fei",
+            "personId": 7001554,
             "personName": "岳飞",
             "role": "前南宋统帅、被审讯者",
             "action": "在失去军权后被拘押并面对谋反等指控。",
             "result": "其军事生涯被切断，案件进入生死处置。",
-            "target": "审讯机构"
+            "target": "审讯机构",
+            "personSlug": "yue-fei"
           },
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "宋高宗",
             "action": "允许并最终决定案件继续推进。",
             "result": "皇权为案件和和议执行承担最终制度责任。",
-            "target": "司法与军政官员"
+            "target": "司法与军政官员",
+            "personSlug": "zhao-gou"
           },
           {
-            "personId": "han-shizhong",
+            "personId": 7001555,
             "personName": "韩世忠",
             "role": "退居将领",
             "action": "向中枢质疑岳飞罪名和证据。",
             "result": "案件争议被明确记录，但未能改变最终结局。",
-            "target": "主政官员"
+            "target": "主政官员",
+            "personSlug": "han-shizhong"
           }
         ],
         "consequence": "岳飞集团被从军政体系中清除，案件的事实和责任成为长期历史争议。",
@@ -3160,7 +3315,7 @@
         "disputes": [
           "“莫须有”语句、具体审讯程序和赵构、秦桧责任比例应分层讨论。"
         ],
-        "parentEventId": "song-1141-shaoxing",
+        "parentEventId": 3001109,
         "sequence": 4,
         "evidence": [
           {
@@ -3184,7 +3339,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000202
       },
       {
         "id": "song-shaoxing-05",
@@ -3199,28 +3355,31 @@
         ],
         "actorActions": [
           {
-            "personId": "yue-fei",
+            "personId": 7001554,
             "personName": "岳飞",
             "role": "被审讯的前统帅",
             "action": "在案件最终裁决后死亡，其亲属和部属受到不同处置。",
             "result": "岳飞集团不再可能以原组织恢复前线指挥。",
-            "target": "南宋司法与中枢"
+            "target": "南宋司法与中枢",
+            "personSlug": "yue-fei"
           },
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "宋高宗",
             "action": "接受案件最终结果并继续推行军权集中。",
             "result": "皇帝对军队和和议的控制进一步稳固。",
-            "target": "南宋军政系统"
+            "target": "南宋军政系统",
+            "personSlug": "zhao-gou"
           },
           {
-            "personId": "han-shizhong",
+            "personId": 7001555,
             "personName": "韩世忠",
             "role": "退居将领",
             "action": "在质疑案件后退出主要军政决策。",
             "result": "其他前线将领难以形成公开反对和议的集团。",
-            "target": "中枢与旧部"
+            "target": "中枢与旧部",
+            "personSlug": "han-shizhong"
           }
         ],
         "consequence": "军事停战与内部权力重组相互完成，南宋进入以临安为中心的长期防守体系。",
@@ -3229,7 +3388,7 @@
         "disputes": [
           "岳飞死亡的公历换算和直接执行程序有不同考订，页面保留绍兴十一年岁末这一稳妥口径。"
         ],
-        "parentEventId": "song-1141-shaoxing",
+        "parentEventId": 3001109,
         "sequence": 5,
         "evidence": [
           {
@@ -3253,7 +3412,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000203
       },
       {
         "id": "song-shaoxing-06",
@@ -3269,26 +3429,28 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-gou",
+            "personId": 7001553,
             "personName": "赵构",
             "role": "宋高宗",
             "action": "命官署执行岁币、边界和驻军安排，并维持对金外交。",
             "result": "南宋获得较长稳定期，皇权集中于临安中枢。",
-            "target": "边防与外交官员"
+            "target": "边防与外交官员",
+            "personSlug": "zhao-gou"
           },
           {
-            "personId": "han-shizhong",
+            "personId": 7001555,
             "personName": "韩世忠",
             "role": "退居将领",
             "action": "退出前线指挥并保留对和议与岳飞案的政治记忆。",
             "result": "旧将不再主导国家战争政策。",
-            "target": "南宋军政系统"
+            "target": "南宋军政系统",
+            "personSlug": "han-shizhong"
           }
         ],
         "consequence": "宋金进入长期对峙，南宋国家结构围绕有限领土、集中军权和边防财政重新定型。",
         "transition": "1160年代宋金再度开战，并在隆兴和议后形成新的边界与岁币安排。",
         "disputes": [],
-        "parentEventId": "song-1141-shaoxing",
+        "parentEventId": 3001109,
         "sequence": 6,
         "evidence": [
           {
@@ -3313,8 +3475,10 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000204
       }
-    ]
+    ],
+    "processId": 6000032
   }
 }

@@ -6,7 +6,9 @@
       "period": "西夏",
       "identity": "西夏时期政治、军事或社会事件参与者",
       "bio": "任福在本库西夏时间线中参与好水川之战等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“好水川之战”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“好水川之战”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7001771,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1041-haoshuichuan-4efb-798f",
@@ -35,7 +37,8 @@
         }
       ],
       "legacy": "任福在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001771
     },
     "story": [
       {
@@ -88,6 +91,9 @@
         "personId": "li-yuanhao",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001141
     ]
   },
   "completion-western-xia-1081-five-routes-674e-79c9-5e38": {
@@ -97,7 +103,9 @@
       "period": "西夏",
       "identity": "西夏时期政治、军事或社会事件参与者",
       "bio": "李秉常在本库西夏时间线中参与宋五路伐夏等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“宋五路伐夏”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“宋五路伐夏”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7001772,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1081-five-routes-674e-79c9-5e38",
@@ -126,7 +134,8 @@
         }
       ],
       "legacy": "李秉常在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001772
     },
     "story": [
       {
@@ -265,6 +274,11 @@
         "personId": "corpus-5b8b-54f2-5b97-8d75-7166",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001151,
+      3001152,
+      3001154
     ]
   },
   "completion-western-xia-1086-qianshun-674e-4e7e-987a": {
@@ -274,7 +288,9 @@
       "period": "西夏",
       "identity": "西夏崇宗",
       "bio": "李乾顺在本库西夏时间线中参与李乾顺亲政前的权力重组等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“李乾顺亲政前的权力重组”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“李乾顺亲政前的权力重组”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7001773,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1086-qianshun-674e-4e7e-987a",
@@ -303,7 +319,8 @@
         }
       ],
       "legacy": "李乾顺在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001773
     },
     "story": [
       {
@@ -444,6 +461,11 @@
         "personId": "corpus-91d1-7199-5b97-5b8c-989c-4eb6",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001154,
+      3001155,
+      3001163
     ]
   },
   "completion-western-xia-1139-renxiao-674e-4ec1-5b5d": {
@@ -453,7 +475,9 @@
       "period": "西夏",
       "identity": "西夏仁宗",
       "bio": "李仁孝在本库西夏时间线中参与李仁孝即位等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“李仁孝即位”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“李仁孝即位”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7001774,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1139-renxiao-674e-4ec1-5b5d",
@@ -482,7 +506,8 @@
         }
       ],
       "legacy": "李仁孝在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001774
     },
     "story": [
       {
@@ -539,6 +564,9 @@
         "personId": "corpus-91d1-7199-5b97-5b8c-989c-4eb6",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001163
     ]
   },
   "completion-western-xia-1193-chunyou-674e-7eaf-4f51": {
@@ -548,7 +576,9 @@
       "period": "西夏",
       "identity": "西夏时期政治、军事或社会事件参与者",
       "bio": "李纯佑在本库西夏时间线中参与李纯佑即位、李安全政变夺位等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "故事线从“李纯佑即位”延伸到“李安全政变夺位”，可沿事件年份查看其权力、联盟或处境怎样变化。"
+      "arc": "故事线从“李纯佑即位”延伸到“李安全政变夺位”，可沿事件年份查看其权力、联盟或处境怎样变化。",
+      "personId": 7001775,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1193-chunyou-674e-7eaf-4f51",
@@ -578,7 +608,8 @@
         }
       ],
       "legacy": "李纯佑在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001775
     },
     "story": [
       {
@@ -655,6 +686,10 @@
         "personId": "completion-western-xia-1206-anquan-674e-5b89-5168",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001168,
+      3001170
     ]
   },
   "completion-western-xia-1206-anquan-674e-5b89-5168": {
@@ -664,7 +699,9 @@
       "period": "西夏",
       "identity": "西夏时期政治、军事或社会事件参与者",
       "bio": "李安全在本库西夏时间线中参与李安全政变夺位、蒙古围中兴府等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "故事线从“李安全政变夺位”延伸到“蒙古围中兴府”，可沿事件年份查看其权力、联盟或处境怎样变化。"
+      "arc": "故事线从“李安全政变夺位”延伸到“蒙古围中兴府”，可沿事件年份查看其权力、联盟或处境怎样变化。",
+      "personId": 7001776,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1206-anquan-674e-5b89-5168",
@@ -694,7 +731,8 @@
         }
       ],
       "legacy": "李安全在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001776
     },
     "story": [
       {
@@ -873,6 +911,12 @@
         "personId": "completion-jin-1211-mongol-war-91d1-536b-7ecd-738b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001170,
+      3001177,
+      3001171,
+      3001172
     ]
   },
   "completion-western-xia-1227-fall-590f-672b-5e1d": {
@@ -882,7 +926,9 @@
       "period": "西夏",
       "identity": "西夏时期政治、军事或社会事件参与者",
       "bio": "夏末帝在本库西夏时间线中参与蒙古灭西夏等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“蒙古灭西夏”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“蒙古灭西夏”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7001777,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-western-xia-1227-fall-590f-672b-5e1d",
@@ -911,7 +957,8 @@
         }
       ],
       "legacy": "夏末帝在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《宋史·夏国传》、《西夏纪事本末》；人物页与事件页使用同一证据边界。",
+      "personId": 7001777
     },
     "story": [
       {
@@ -960,6 +1007,9 @@
         "personId": "genghis-khan",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001176
     ]
   },
   "completion-jin-1211-mongol-war-91d1-536b-7ecd-738b": {
@@ -969,7 +1019,9 @@
       "period": "金",
       "identity": "金时期政治、军事或社会事件参与者",
       "bio": "金卫绍王在本库金时间线中参与蒙古全面攻金等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在“蒙古全面攻金”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+      "arc": "当前故事线集中在“蒙古全面攻金”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
+      "personId": 7001778,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "completion-jin-1211-mongol-war-91d1-536b-7ecd-738b",
@@ -998,7 +1050,8 @@
         }
       ],
       "legacy": "金卫绍王在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《金史》、《三朝北盟会编》；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据《金史》、《三朝北盟会编》；人物页与事件页使用同一证据边界。",
+      "personId": 7001778
     },
     "story": [
       {
@@ -1066,6 +1119,9 @@
         "personId": "genghis-khan",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001172
     ]
   },
   "corpus-5b81-4ee4-54e5": {
@@ -1075,7 +1131,9 @@
       "period": "西夏",
       "identity": "宫廷政变、皇位继承、西夏景宗相关人物",
       "bio": "宁令哥参与“元昊遇弑与李谅祚继位”、“兴庆府刺元昊与幼主承位”等事件。",
-      "arc": "从1048年的“元昊遇弑与李谅祚继位”延伸到1048年的“兴庆府刺元昊与幼主承位”。"
+      "arc": "从1048年的“元昊遇弑与李谅祚继位”延伸到1048年的“兴庆府刺元昊与幼主承位”。",
+      "personId": 7001779,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-5b81-4ee4-54e5",
@@ -1100,7 +1158,8 @@
         }
       ],
       "legacy": "宁令哥在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001779
     },
     "story": [
       {
@@ -1166,6 +1225,9 @@
         "personId": "corpus-6ca1-85cf-6c0f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001145
     ]
   },
   "corpus-6ca1-85cf-8bb9-5e9e": {
@@ -1175,7 +1237,9 @@
       "period": "西夏",
       "identity": "宫廷政变、皇位继承、西夏景宗相关人物",
       "bio": "没藏讹庞参与“元昊遇弑与李谅祚继位”、“兴庆府刺元昊与幼主承位”等事件。",
-      "arc": "从1048年的“元昊遇弑与李谅祚继位”延伸到1048年的“兴庆府刺元昊与幼主承位”。"
+      "arc": "从1048年的“元昊遇弑与李谅祚继位”延伸到1048年的“兴庆府刺元昊与幼主承位”。",
+      "personId": 7001780,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-6ca1-85cf-8bb9-5e9e",
@@ -1200,7 +1264,8 @@
         }
       ],
       "legacy": "没藏讹庞在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001780
     },
     "story": [
       {
@@ -1266,6 +1331,9 @@
         "personId": "corpus-6ca1-85cf-6c0f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001145
     ]
   },
   "corpus-674e-8c05-795a": {
@@ -1275,7 +1343,9 @@
       "period": "西夏",
       "identity": "宫廷政变、皇位继承、西夏景宗相关人物",
       "bio": "李谅祚参与“元昊遇弑与李谅祚继位”、“兴庆府刺元昊与幼主承位”等事件。",
-      "arc": "从1048年的“元昊遇弑与李谅祚继位”延伸到1048年的“兴庆府刺元昊与幼主承位”。"
+      "arc": "从1048年的“元昊遇弑与李谅祚继位”延伸到1048年的“兴庆府刺元昊与幼主承位”。",
+      "personId": 7001781,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-674e-8c05-795a",
@@ -1300,7 +1370,8 @@
         }
       ],
       "legacy": "李谅祚在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001781
     },
     "story": [
       {
@@ -1366,6 +1437,9 @@
         "personId": "corpus-6ca1-85cf-6c0f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001145
     ]
   },
   "corpus-6ca1-85cf-6c0f": {
@@ -1375,7 +1449,9 @@
       "period": "西夏",
       "identity": "宫廷政变、皇位继承、西夏景宗相关人物",
       "bio": "没藏氏参与“元昊遇弑与李谅祚继位”等事件。",
-      "arc": "1048年参与“元昊遇弑与李谅祚继位”。"
+      "arc": "1048年参与“元昊遇弑与李谅祚继位”。",
+      "personId": 7001782,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-6ca1-85cf-6c0f",
@@ -1395,7 +1471,8 @@
         }
       ],
       "legacy": "没藏氏在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001782
     },
     "story": [
       {
@@ -1461,6 +1538,9 @@
         "personId": "corpus-674e-8c05-795a",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001145
     ]
   },
   "corpus-5b8b-795e-5b97": {
@@ -1470,7 +1550,9 @@
       "period": "西夏",
       "identity": "永乐城之战、宋夏战争、筑城相关人物",
       "bio": "宋神宗参与“永乐城之战”等事件。",
-      "arc": "1082年参与“永乐城之战”。"
+      "arc": "1082年参与“永乐城之战”。",
+      "personId": 7001783,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-5b8b-795e-5b97",
@@ -1490,7 +1572,8 @@
         }
       ],
       "legacy": "宋神宗在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001783
     },
     "story": [
       {
@@ -1563,6 +1646,9 @@
         "personId": "corpus-53f6-6096-9ebb",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001153
     ]
   },
   "corpus-5f90-79a7": {
@@ -1572,7 +1658,9 @@
       "period": "西夏",
       "identity": "永乐城之战、宋夏战争、筑城相关人物",
       "bio": "徐禧参与“永乐城之战”等事件。",
-      "arc": "1082年参与“永乐城之战”。"
+      "arc": "1082年参与“永乐城之战”。",
+      "personId": 7001784,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-5f90-79a7",
@@ -1592,7 +1680,8 @@
         }
       ],
       "legacy": "徐禧在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001784
     },
     "story": [
       {
@@ -1665,6 +1754,9 @@
         "personId": "corpus-53f6-6096-9ebb",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001153
     ]
   },
   "corpus-674e-821c-4e3e": {
@@ -1674,7 +1766,9 @@
       "period": "西夏",
       "identity": "永乐城之战、宋夏战争、筑城相关人物",
       "bio": "李舜举参与“永乐城之战”等事件。",
-      "arc": "1082年参与“永乐城之战”。"
+      "arc": "1082年参与“永乐城之战”。",
+      "personId": 7001785,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-674e-821c-4e3e",
@@ -1694,7 +1788,8 @@
         }
       ],
       "legacy": "李舜举在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001785
     },
     "story": [
       {
@@ -1767,6 +1862,9 @@
         "personId": "corpus-53f6-6096-9ebb",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001153
     ]
   },
   "corpus-79cd-8c14": {
@@ -1776,7 +1874,9 @@
       "period": "西夏",
       "identity": "宋夏战争、五路伐夏、西北边防相关人物",
       "bio": "种谔参与“宋军分路入夏与灵州受阻”、“永乐城之战”等事件。",
-      "arc": "从1081年的“宋军分路入夏与灵州受阻”延伸到1082年的“永乐城之战”。"
+      "arc": "从1081年的“宋军分路入夏与灵州受阻”延伸到1082年的“永乐城之战”。",
+      "personId": 7001786,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-79cd-8c14",
@@ -1801,7 +1901,8 @@
         }
       ],
       "legacy": "种谔在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001786
     },
     "story": [
       {
@@ -1926,6 +2027,10 @@
         "personId": "corpus-53f6-6096-9ebb",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001152,
+      3001153
     ]
   },
   "corpus-53f6-6096-9ebb": {
@@ -1935,7 +2040,9 @@
       "period": "西夏",
       "identity": "永乐城之战、宋夏战争、筑城相关人物",
       "bio": "叶悖麻参与“永乐城之战”等事件。",
-      "arc": "1082年参与“永乐城之战”。"
+      "arc": "1082年参与“永乐城之战”。",
+      "personId": 7001787,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-53f6-6096-9ebb",
@@ -1955,7 +2062,8 @@
         }
       ],
       "legacy": "叶悖麻在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001787
     },
     "story": [
       {
@@ -2028,6 +2136,9 @@
         "personId": "liang-shi",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001153
     ]
   },
   "corpus-674e-9075-987c": {
@@ -2037,7 +2148,9 @@
       "period": "西夏",
       "identity": "皇位继承、西夏神宗、蒙古压力相关人物",
       "bio": "李遵顼参与“李遵顼即位为西夏神宗”等事件。",
-      "arc": "1211年参与“李遵顼即位为西夏神宗”。"
+      "arc": "1211年参与“李遵顼即位为西夏神宗”。",
+      "personId": 7001788,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-674e-9075-987c",
@@ -2057,7 +2170,8 @@
         }
       ],
       "legacy": "李遵顼在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001788
     },
     "story": [
       {
@@ -2121,6 +2235,9 @@
         "personId": "completion-jin-1211-mongol-war-91d1-536b-7ecd-738b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001172
     ]
   },
   "corpus-674e-627f-796f": {
@@ -2130,7 +2247,9 @@
       "period": "西夏",
       "identity": "皇位继承、西夏神宗、蒙古压力相关人物",
       "bio": "李承祯参与“李遵顼即位为西夏神宗”等事件。",
-      "arc": "1211年参与“李遵顼即位为西夏神宗”。"
+      "arc": "1211年参与“李遵顼即位为西夏神宗”。",
+      "personId": 7001789,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-674e-627f-796f",
@@ -2150,7 +2269,8 @@
         }
       ],
       "legacy": "李承祯在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001789
     },
     "story": [
       {
@@ -2214,6 +2334,9 @@
         "personId": "completion-jin-1211-mongol-war-91d1-536b-7ecd-738b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001172
     ]
   },
   "corpus-8499-53e4-592a-7956": {
@@ -2223,7 +2346,9 @@
       "period": "西夏",
       "identity": "皇位继承、西夏神宗、蒙古压力相关人物",
       "bio": "蒙古太祖参与“李遵顼即位为西夏神宗”等事件。",
-      "arc": "1211年参与“李遵顼即位为西夏神宗”。"
+      "arc": "1211年参与“李遵顼即位为西夏神宗”。",
+      "personId": 7001790,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-8499-53e4-592a-7956",
@@ -2243,7 +2368,8 @@
         }
       ],
       "legacy": "蒙古太祖在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001790
     },
     "story": [
       {
@@ -2307,6 +2433,9 @@
         "personId": "completion-jin-1211-mongol-war-91d1-536b-7ecd-738b",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001172
     ]
   },
   "corpus-897f-590f-4ec1-5b97-674e-4ec1-5b5d": {
@@ -2316,7 +2445,9 @@
       "period": "西夏",
       "identity": "西夏内政、权臣政治、金夏关系相关人物",
       "bio": "西夏仁宗李仁孝参与“西夏仁宗诛任得敬，收回分国危机”等事件。",
-      "arc": "1170年参与“西夏仁宗诛任得敬，收回分国危机”。"
+      "arc": "1170年参与“西夏仁宗诛任得敬，收回分国危机”。",
+      "personId": 7001791,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-897f-590f-4ec1-5b97-674e-4ec1-5b5d",
@@ -2335,7 +2466,8 @@
         }
       ],
       "legacy": "西夏仁宗李仁孝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001791
     },
     "story": [
       {
@@ -2436,6 +2568,10 @@
         "personId": "corpus-674e-77f3",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001178,
+      3001167
     ]
   },
   "corpus-4efb-5f97-656c": {
@@ -2445,7 +2581,9 @@
       "period": "西夏",
       "identity": "西夏内政、权臣政治、金夏关系相关人物",
       "bio": "任得敬参与“西夏仁宗诛任得敬，收回分国危机”等事件。",
-      "arc": "1170年参与“西夏仁宗诛任得敬，收回分国危机”。"
+      "arc": "1170年参与“西夏仁宗诛任得敬，收回分国危机”。",
+      "personId": 7001792,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-4efb-5f97-656c",
@@ -2464,7 +2602,8 @@
         }
       ],
       "legacy": "任得敬在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001792
     },
     "story": [
       {
@@ -2565,6 +2704,10 @@
         "personId": "corpus-674e-77f3",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001178,
+      3001167
     ]
   },
   "corpus-674e-77f3": {
@@ -2574,7 +2717,9 @@
       "period": "西夏",
       "identity": "西夏内政、权臣政治、金夏关系相关人物",
       "bio": "李石参与“西夏仁宗诛任得敬，收回分国危机”等事件。",
-      "arc": "1170年参与“西夏仁宗诛任得敬，收回分国危机”。"
+      "arc": "1170年参与“西夏仁宗诛任得敬，收回分国危机”。",
+      "personId": 7001793,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-674e-77f3",
@@ -2593,7 +2738,8 @@
         }
       ],
       "legacy": "李石在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001793
     },
     "story": [
       {
@@ -2657,6 +2803,9 @@
         "personId": "corpus-91d1-4e16-5b97-5b8c-989c-96cd",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001167
     ]
   },
   "corpus-91d1-7199-5b97-5b8c-989c-4eb6": {
@@ -2666,7 +2815,9 @@
       "period": "西夏",
       "identity": "西夏仁宗、王位继承、宋金夏关系相关人物",
       "bio": "金熙宗完颜亶参与“兴庆府拥立李仁孝”、“完颜亮弑金熙宗，改元天德”等事件。",
-      "arc": "从1139年的“兴庆府拥立李仁孝”延伸到1150年的“完颜亮弑金熙宗，改元天德”。"
+      "arc": "从1139年的“兴庆府拥立李仁孝”延伸到1150年的“完颜亮弑金熙宗，改元天德”。",
+      "personId": 7001794,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-91d1-7199-5b97-5b8c-989c-4eb6",
@@ -2691,7 +2842,8 @@
         }
       ],
       "legacy": "金熙宗完颜亶在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001794
     },
     "story": [
       {
@@ -2764,6 +2916,9 @@
         "personId": "corpus-5174-56fd",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001163
     ]
   },
   "corpus-5b8b-795e-5b97-8d75-987c": {
@@ -2773,7 +2928,9 @@
       "period": "西夏",
       "identity": "宋夏战争、五路伐夏、西北边防相关人物",
       "bio": "宋神宗赵顼参与“宋军分路入夏与灵州受阻”等事件。",
-      "arc": "1081年参与“宋军分路入夏与灵州受阻”。"
+      "arc": "1081年参与“宋军分路入夏与灵州受阻”。",
+      "personId": 7001795,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-5b8b-795e-5b97-8d75-987c",
@@ -2792,7 +2949,8 @@
         }
       ],
       "legacy": "宋神宗赵顼在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001795
     },
     "story": [
       {
@@ -2850,6 +3008,9 @@
         "personId": "corpus-79cd-8c14",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001152
     ]
   },
   "corpus-6881-592a-540e": {
@@ -2859,7 +3020,9 @@
       "period": "西夏",
       "identity": "宋夏战争、五路伐夏、西北边防相关人物",
       "bio": "梁太后参与“宋军分路入夏与灵州受阻”、“永乐城之战”、“梁太后摄政与乾顺幼年承统”等事件。",
-      "arc": "从1081年宋军分路入夏、1082年永乐城之战延伸到1086年摄政结构重组。"
+      "arc": "从1081年宋军分路入夏、1082年永乐城之战延伸到1086年摄政结构重组。",
+      "personId": 7001796,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "corpus-6881-592a-540e",
@@ -2890,7 +3053,8 @@
         }
       ],
       "legacy": "梁太后在本站的故事由3个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及6个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及6个可复核来源。",
+      "personId": 7001796
     },
     "story": [
       {
@@ -3042,6 +3206,11 @@
         "personId": "corpus-5b8b-54f2-5b97-8d75-7166",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001152,
+      3001153,
+      3001154
     ]
   },
   "western-xia-person-558c": {
@@ -3051,7 +3220,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李继迁在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001797,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-558c",
@@ -3062,7 +3233,8 @@
       ],
       "lifeStages": [],
       "legacy": "李继迁在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001797
     },
     "story": [
       {
@@ -3105,7 +3277,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001135
+    ]
   },
   "western-xia-person-c4f3": {
     "profile": {
@@ -3114,7 +3289,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李德明在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001798,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-c4f3",
@@ -3125,7 +3302,8 @@
       ],
       "lifeStages": [],
       "legacy": "李德明在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001798
     },
     "story": [
       {
@@ -3205,7 +3383,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001135,
+      3001138
+    ]
   },
   "western-xia-person-b1d8": {
     "profile": {
@@ -3214,7 +3396,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "潘罗支在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001799,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-b1d8",
@@ -3225,7 +3409,8 @@
       ],
       "lifeStages": [],
       "legacy": "潘罗支在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001799
     },
     "story": [
       {
@@ -3268,7 +3453,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001135
+    ]
   },
   "western-xia-person-ee6e": {
     "profile": {
@@ -3277,7 +3465,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "宋仁宗在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001800,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-ee6e",
@@ -3288,7 +3478,8 @@
       ],
       "lifeStages": [],
       "legacy": "宋仁宗在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001800
     },
     "story": [
       {
@@ -3330,7 +3521,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001138
+    ]
   },
   "western-xia-person-fa30": {
     "profile": {
@@ -3339,7 +3533,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "没藏讹庞在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001801,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-fa30",
@@ -3350,7 +3546,8 @@
       ],
       "lifeStages": [],
       "legacy": "没藏讹庞在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001801
     },
     "story": [
       {
@@ -3427,7 +3624,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001144,
+      3001147
+    ]
   },
   "western-xia-person-33e6": {
     "profile": {
@@ -3436,7 +3637,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "没藏氏在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001802,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-33e6",
@@ -3447,7 +3650,8 @@
       ],
       "lifeStages": [],
       "legacy": "没藏氏在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001802
     },
     "story": [
       {
@@ -3489,7 +3693,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001144
+    ]
   },
   "western-xia-person-2202": {
     "profile": {
@@ -3498,7 +3705,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李谅祚在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001803,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-2202",
@@ -3509,7 +3718,8 @@
       ],
       "lifeStages": [],
       "legacy": "李谅祚在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001803
     },
     "story": [
       {
@@ -3586,7 +3796,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001144,
+      3001147
+    ]
   },
   "western-xia-person-58cf": {
     "profile": {
@@ -3595,7 +3809,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "梁太后在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001804,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-58cf",
@@ -3606,7 +3822,8 @@
       ],
       "lifeStages": [],
       "legacy": "梁太后在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001804
     },
     "story": [
       {
@@ -3688,7 +3905,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001148,
+      3001157
+    ]
   },
   "western-xia-person-4196": {
     "profile": {
@@ -3697,7 +3918,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李秉常在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001805,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-4196",
@@ -3708,7 +3931,8 @@
       ],
       "lifeStages": [],
       "legacy": "李秉常在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001805
     },
     "story": [
       {
@@ -3754,7 +3978,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001148
+    ]
   },
   "western-xia-person-bbe9": {
     "profile": {
@@ -3763,7 +3990,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "梁乙埋在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001806,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-bbe9",
@@ -3774,7 +4003,8 @@
       ],
       "lifeStages": [],
       "legacy": "梁乙埋在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001806
     },
     "story": [
       {
@@ -3820,7 +4050,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001148
+    ]
   },
   "western-xia-person-1803": {
     "profile": {
@@ -3829,7 +4062,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李乾顺在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001807,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-1803",
@@ -3840,7 +4075,8 @@
       ],
       "lifeStages": [],
       "legacy": "李乾顺在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001807
     },
     "story": [
       {
@@ -3915,7 +4151,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001157,
+      3001159
+    ]
   },
   "western-xia-person-e046": {
     "profile": {
@@ -3924,7 +4164,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "辽道宗在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001808,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-e046",
@@ -3935,7 +4177,8 @@
       ],
       "lifeStages": [],
       "legacy": "辽道宗在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001808
     },
     "story": [
       {
@@ -3976,7 +4219,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001157
+    ]
   },
   "western-xia-person-7e4a": {
     "profile": {
@@ -3985,7 +4231,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李仁孝在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001809,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-7e4a",
@@ -3996,7 +4244,8 @@
       ],
       "lifeStages": [],
       "legacy": "李仁孝在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001809
     },
     "story": [
       {
@@ -4082,7 +4331,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001165,
+      3001167
+    ]
   },
   "western-xia-person-2719": {
     "profile": {
@@ -4091,7 +4344,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "任得敬在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001810,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-2719",
@@ -4102,7 +4357,8 @@
       ],
       "lifeStages": [],
       "legacy": "任得敬在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001810
     },
     "story": [
       {
@@ -4153,7 +4409,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001167
+    ]
   },
   "western-xia-person-90ca": {
     "profile": {
@@ -4162,7 +4421,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "金世宗在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001811,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-90ca",
@@ -4173,7 +4434,8 @@
       ],
       "lifeStages": [],
       "legacy": "金世宗在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001811
     },
     "story": [
       {
@@ -4224,7 +4486,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001167
+    ]
   },
   "western-xia-person-f630": {
     "profile": {
@@ -4233,7 +4498,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李安全在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001812,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-f630",
@@ -4244,7 +4511,8 @@
       ],
       "lifeStages": [],
       "legacy": "李安全在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001812
     },
     "story": [
       {
@@ -4321,7 +4589,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001169,
+      3001171
+    ]
   },
   "western-xia-person-95a6": {
     "profile": {
@@ -4330,7 +4602,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "成吉思汗在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001813,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-95a6",
@@ -4341,7 +4615,8 @@
       ],
       "lifeStages": [],
       "legacy": "成吉思汗在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001813
     },
     "story": [
       {
@@ -4603,7 +4878,16 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001169,
+      3001177,
+      3001171,
+      3001173,
+      3001174,
+      3001175,
+      3001176
+    ]
   },
   "western-xia-person-0c9e": {
     "profile": {
@@ -4612,7 +4896,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李遵顼在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001814,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-0c9e",
@@ -4623,7 +4909,8 @@
       ],
       "lifeStages": [],
       "legacy": "李遵顼在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001814
     },
     "story": [
       {
@@ -4664,7 +4951,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001173
+    ]
   },
   "western-xia-person-6674": {
     "profile": {
@@ -4673,7 +4963,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "李德旺在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001815,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-6674",
@@ -4684,7 +4976,8 @@
       ],
       "lifeStages": [],
       "legacy": "李德旺在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001815
     },
     "story": [
       {
@@ -4762,7 +5055,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001174,
+      3001175
+    ]
   },
   "western-xia-person-efa7": {
     "profile": {
@@ -4771,7 +5068,9 @@
       "period": "western-xia",
       "identity": "western-xia时期政治、军事或社会事件参与者",
       "bio": "夏末帝李睍在本库western-xia时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
-      "arc": "当前故事线集中在与western-xia相关的事件。"
+      "arc": "当前故事线集中在与western-xia相关的事件。",
+      "personId": 7001816,
+      "dynastyId": 1000014
     },
     "detail": {
       "id": "western-xia-person-efa7",
@@ -4782,7 +5081,8 @@
       ],
       "lifeStages": [],
       "legacy": "夏末帝李睍在本站的意义由其参与的具体事件链呈现。",
-      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。",
+      "personId": 7001816
     },
     "story": [
       {
@@ -4826,6 +5126,9 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001176
+    ]
   }
 }

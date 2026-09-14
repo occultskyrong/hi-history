@@ -1,6 +1,6 @@
 {
-  "version": "0.68.0",
-  "schemaVersion": 4,
+  "version": "0.69.0",
+  "schemaVersion": 5,
   "eventCount": 1669,
   "personCount": 2301,
   "subEventCount": 264,
@@ -26,7 +26,8 @@
           "end": -2071,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000001
         },
         {
           "id": "xia-traditional-foundation",
@@ -36,7 +37,8 @@
           "end": -1900,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000002
         },
         {
           "id": "xia-late-traditional",
@@ -46,7 +48,8 @@
           "end": -1600,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000003
         }
       ],
       "officialRange": {
@@ -56,7 +59,8 @@
       "coverageRange": {
         "start": -2080,
         "end": -1600
-      }
+      },
+      "dynastyId": 1000001
     },
     {
       "id": "shang",
@@ -78,7 +82,8 @@
           "end": -1601,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000004
         },
         {
           "id": "shang-early",
@@ -88,7 +93,8 @@
           "end": -1301,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000005
         },
         {
           "id": "shang-yin",
@@ -98,7 +104,8 @@
           "end": -1046,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000006
         }
       ],
       "officialRange": {
@@ -108,7 +115,8 @@
       "coverageRange": {
         "start": -1620,
         "end": -1046
-      }
+      },
+      "dynastyId": 1000002
     },
     {
       "id": "zhou",
@@ -130,7 +138,8 @@
           "end": -1047,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000007
         },
         {
           "id": "zhou-western",
@@ -140,7 +149,8 @@
           "end": -771,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000008
         },
         {
           "id": "zhou-spring-autumn",
@@ -150,7 +160,8 @@
           "end": -476,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000009
         },
         {
           "id": "zhou-warring-states",
@@ -160,7 +171,8 @@
           "end": -256,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000010
         }
       ],
       "officialRange": {
@@ -170,7 +182,8 @@
       "coverageRange": {
         "start": -1050,
         "end": -256
-      }
+      },
+      "dynastyId": 1000003
     },
     {
       "id": "qin",
@@ -192,7 +205,8 @@
           "end": -222,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000011
         },
         {
           "id": "qin-unification",
@@ -202,7 +216,8 @@
           "end": -210,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000012
         },
         {
           "id": "qin-collapse",
@@ -212,7 +227,8 @@
           "end": -206,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000013
         }
       ],
       "officialRange": {
@@ -222,7 +238,8 @@
       "coverageRange": {
         "start": -250,
         "end": -206
-      }
+      },
+      "dynastyId": 1000004
     },
     {
       "id": "han",
@@ -244,7 +261,8 @@
           "end": -180,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000014
         },
         {
           "id": "han-wenjing",
@@ -254,7 +272,8 @@
           "end": -141,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000015
         },
         {
           "id": "han-wudi",
@@ -264,7 +283,8 @@
           "end": -87,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000016
         },
         {
           "id": "han-zhaoxuan",
@@ -274,7 +294,8 @@
           "end": -49,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000017
         },
         {
           "id": "han-late-western",
@@ -284,7 +305,8 @@
           "end": 24,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000018
         },
         {
           "id": "han-eastern-restoration",
@@ -294,7 +316,8 @@
           "end": 88,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000019
         },
         {
           "id": "han-mid-eastern",
@@ -304,7 +327,8 @@
           "end": 159,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000020
         },
         {
           "id": "han-collapse",
@@ -314,7 +338,8 @@
           "end": 220,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000021
         }
       ],
       "officialRange": {
@@ -324,7 +349,8 @@
       "coverageRange": {
         "start": -206,
         "end": 220
-      }
+      },
+      "dynastyId": 1000005
     },
     {
       "id": "three-kingdoms",
@@ -346,7 +372,8 @@
           "end": 229,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000022
         },
         {
           "id": "three-kingdoms-power-shift",
@@ -356,7 +383,8 @@
           "end": 263,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000023
         },
         {
           "id": "three-kingdoms-ending",
@@ -366,7 +394,8 @@
           "end": 280,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000024
         }
       ],
       "officialRange": {
@@ -376,7 +405,8 @@
       "coverageRange": {
         "start": 220,
         "end": 280
-      }
+      },
+      "dynastyId": 1000006
     },
     {
       "id": "jin-sixteen-kingdoms",
@@ -398,7 +428,8 @@
           "end": 304,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000025
         },
         {
           "id": "jin-eastern-formation",
@@ -408,7 +439,8 @@
           "end": 383,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000026
         },
         {
           "id": "jin-sixteen-kingdoms-rise",
@@ -418,7 +450,8 @@
           "end": 439,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000027
         }
       ],
       "officialRange": {
@@ -428,7 +461,8 @@
       "coverageRange": {
         "start": 265,
         "end": 439
-      }
+      },
+      "dynastyId": 1000007
     },
     {
       "id": "southern-northern-dynasties",
@@ -450,7 +484,8 @@
           "end": 523,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000028
         },
         {
           "id": "southern-northern-division",
@@ -460,7 +495,8 @@
           "end": 557,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000029
         },
         {
           "id": "southern-northern-unification",
@@ -470,7 +506,8 @@
           "end": 589,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000030
         }
       ],
       "officialRange": {
@@ -480,7 +517,8 @@
       "coverageRange": {
         "start": 420,
         "end": 589
-      }
+      },
+      "dynastyId": 1000008
     },
     {
       "id": "sui",
@@ -502,7 +540,8 @@
           "end": 603,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000031
         },
         {
           "id": "sui-yangdi",
@@ -512,7 +551,8 @@
           "end": 616,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000032
         },
         {
           "id": "sui-collapse",
@@ -522,7 +562,8 @@
           "end": 618,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000033
         }
       ],
       "officialRange": {
@@ -532,7 +573,8 @@
       "coverageRange": {
         "start": 581,
         "end": 618
-      }
+      },
+      "dynastyId": 1000009
     },
     {
       "id": "tang",
@@ -554,7 +596,8 @@
           "end": 626,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000034
         },
         {
           "id": "tang-zhenguan-expansion",
@@ -564,7 +607,8 @@
           "end": 649,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000035
         },
         {
           "id": "tang-gaozong-wuzhou-expansion",
@@ -574,7 +618,8 @@
           "end": 705,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000036
         },
         {
           "id": "tang-kaiyuan-anshi",
@@ -584,7 +629,8 @@
           "end": 763,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000037
         },
         {
           "id": "tang-middle-late",
@@ -594,7 +640,8 @@
           "end": 907,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000038
         },
         {
           "id": "tang-contemporary-continuation",
@@ -604,7 +651,8 @@
           "end": 926,
           "relation": "continuation",
           "status": "published",
-          "relationLabel": "同期政权延续"
+          "relationLabel": "同期政权延续",
+          "periodId": 2000039
         }
       ],
       "officialRange": {
@@ -614,7 +662,8 @@
       "coverageRange": {
         "start": 618,
         "end": 926
-      }
+      },
+      "dynastyId": 1000010
     },
     {
       "id": "five-dynasties",
@@ -636,7 +685,8 @@
           "end": 906,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000040
         },
         {
           "id": "five-later-liang",
@@ -646,7 +696,8 @@
           "end": 922,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000041
         },
         {
           "id": "five-later-tang",
@@ -656,7 +707,8 @@
           "end": 935,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000042
         },
         {
           "id": "five-later-jin",
@@ -666,7 +718,8 @@
           "end": 946,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000043
         },
         {
           "id": "five-later-han",
@@ -676,7 +729,8 @@
           "end": 950,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000044
         },
         {
           "id": "five-later-zhou",
@@ -686,7 +740,8 @@
           "end": 960,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000045
         },
         {
           "id": "five-kingdoms-end",
@@ -696,7 +751,8 @@
           "end": 979,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000046
         }
       ],
       "officialRange": {
@@ -706,7 +762,8 @@
       "coverageRange": {
         "start": 902,
         "end": 979
-      }
+      },
+      "dynastyId": 1000011
     },
     {
       "id": "liao",
@@ -728,7 +785,8 @@
           "end": 915,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000047
         },
         {
           "id": "liao-foundation",
@@ -738,7 +796,8 @@
           "end": 947,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000048
         },
         {
           "id": "liao-song-fall",
@@ -748,7 +807,8 @@
           "end": 1123,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000049
         },
         {
           "id": "western-liao-continuation",
@@ -758,7 +818,8 @@
           "end": 1218,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000050
         }
       ],
       "officialRange": {
@@ -768,7 +829,8 @@
       "coverageRange": {
         "start": 901,
         "end": 1218
-      }
+      },
+      "dynastyId": 1000012
     },
     {
       "id": "song",
@@ -790,7 +852,8 @@
           "end": 1003,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000051
         },
         {
           "id": "northern-song-reform",
@@ -800,7 +863,8 @@
           "end": 1126,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000052
         },
         {
           "id": "song-south-transition",
@@ -810,7 +874,8 @@
           "end": 1141,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000053
         },
         {
           "id": "southern-song-standoff",
@@ -820,7 +885,8 @@
           "end": 1233,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000054
         },
         {
           "id": "southern-song-end",
@@ -830,7 +896,8 @@
           "end": 1279,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000055
         }
       ],
       "officialRange": {
@@ -840,7 +907,8 @@
       "coverageRange": {
         "start": 937,
         "end": 1279
-      }
+      },
+      "dynastyId": 1000013
     },
     {
       "id": "western-xia",
@@ -862,7 +930,8 @@
           "end": 1037,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000056
         },
         {
           "id": "western-xia-founding",
@@ -872,7 +941,8 @@
           "end": 1081,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000057
         },
         {
           "id": "western-xia-late",
@@ -882,7 +952,8 @@
           "end": 1227,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000058
         }
       ],
       "officialRange": {
@@ -892,7 +963,8 @@
       "coverageRange": {
         "start": 1020,
         "end": 1227
-      }
+      },
+      "dynastyId": 1000014
     },
     {
       "id": "jin",
@@ -914,7 +986,8 @@
           "end": 1114,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000059
         },
         {
           "id": "jin-rise",
@@ -924,7 +997,8 @@
           "end": 1127,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000060
         },
         {
           "id": "jin-standoff-fall",
@@ -934,7 +1008,8 @@
           "end": 1234,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000061
         }
       ],
       "officialRange": {
@@ -944,7 +1019,8 @@
       "coverageRange": {
         "start": 1113,
         "end": 1234
-      }
+      },
+      "dynastyId": 1000015
     },
     {
       "id": "yuan",
@@ -966,7 +1042,8 @@
           "end": 1270,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000062
         },
         {
           "id": "yuan-kublai",
@@ -976,7 +1053,8 @@
           "end": 1294,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000063
         },
         {
           "id": "yuan-middle",
@@ -986,7 +1064,8 @@
           "end": 1322,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000064
         },
         {
           "id": "yuan-succession",
@@ -996,7 +1075,8 @@
           "end": 1332,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000065
         },
         {
           "id": "yuan-collapse",
@@ -1006,7 +1086,8 @@
           "end": 1635,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000066
         }
       ],
       "officialRange": {
@@ -1016,7 +1097,8 @@
       "coverageRange": {
         "start": 1206,
         "end": 1635
-      }
+      },
+      "dynastyId": 1000016
     },
     {
       "id": "ming",
@@ -1038,7 +1120,8 @@
           "end": 1398,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000067
         },
         {
           "id": "ming-yongle",
@@ -1048,7 +1131,8 @@
           "end": 1435,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000068
         },
         {
           "id": "ming-mid",
@@ -1058,7 +1142,8 @@
           "end": 1505,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000069
         },
         {
           "id": "ming-jiajing",
@@ -1068,7 +1153,8 @@
           "end": 1572,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000070
         },
         {
           "id": "ming-wanli",
@@ -1078,7 +1164,8 @@
           "end": 1620,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000071
         },
         {
           "id": "ming-collapse",
@@ -1088,7 +1175,8 @@
           "end": 1662,
           "status": "published",
           "relation": "official",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000072
         }
       ],
       "officialRange": {
@@ -1098,7 +1186,8 @@
       "coverageRange": {
         "start": 1368,
         "end": 1662
-      }
+      },
+      "dynastyId": 1000017
     },
     {
       "id": "qing",
@@ -1120,7 +1209,8 @@
           "end": 1615,
           "relation": "prelude",
           "status": "published",
-          "relationLabel": "建国前史"
+          "relationLabel": "建国前史",
+          "periodId": 2000073
         },
         {
           "id": "qing-conquest",
@@ -1130,7 +1220,8 @@
           "end": 1661,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000074
         },
         {
           "id": "qing-consolidation",
@@ -1140,7 +1231,8 @@
           "end": 1799,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000075
         },
         {
           "id": "qing-crisis",
@@ -1150,7 +1242,8 @@
           "end": 1912,
           "relation": "official",
           "status": "published",
-          "relationLabel": ""
+          "relationLabel": "",
+          "periodId": 2000076
         }
       ],
       "officialRange": {
@@ -1160,7 +1253,8 @@
       "coverageRange": {
         "start": 1583,
         "end": 1912
-      }
+      },
+      "dynastyId": 1000018
     }
   ]
 }

@@ -9,7 +9,9 @@
       "period": "五代十国",
       "identity": "晋王 · 后唐庄宗",
       "bio": "继承河东晋国，923年灭后梁建后唐，926年死于兵变。",
-      "arc": "梁晋战争、灭梁灭蜀与兴教门兵变构成其迅速扩张又崩解的主线。"
+      "arc": "梁晋战争、灭梁灭蜀与兴教门兵变构成其迅速扩张又崩解的主线。",
+      "personId": 7001326,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "li-cunxu",
@@ -37,7 +39,8 @@
         }
       ],
       "legacy": "梁晋战争、灭梁灭蜀与兴教门兵变构成其迅速扩张又崩解的主线。",
-      "sourceNote": "《旧五代史》卷27—30；《新五代史》卷5。"
+      "sourceNote": "《旧五代史》卷27—30；《新五代史》卷5。",
+      "personId": 7001326
     },
     "story": [
       {
@@ -553,9 +556,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-01",
+        "subEventId": 4000107,
         "date": "同光元年二月至四月",
         "title": "魏州置百官并筑坛",
         "role": "晋王",
@@ -563,9 +566,9 @@
         "result": "晋王府转为以唐号发布政令的皇帝政权。"
       },
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-02",
+        "subEventId": 4000108,
         "date": "同光元年四月—五月",
         "title": "魏州称帝建立后唐",
         "role": "后唐庄宗",
@@ -573,9 +576,9 @@
         "result": "河东政权从地方晋王体系转为争夺中原的皇帝政权。"
       },
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-03",
+        "subEventId": 4000109,
         "date": "923年秋",
         "title": "后唐奇袭郓州",
         "role": "后唐统帅",
@@ -583,9 +586,9 @@
         "result": "后梁东线防御松动，后唐获得继续南下的通道。"
       },
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-04",
+        "subEventId": 4000110,
         "date": "923年十月",
         "title": "后唐攻入开封",
         "role": "后唐皇帝、远征统帅",
@@ -593,9 +596,9 @@
         "result": "后梁失去都城和继续组织全国抵抗的核心。"
       },
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-05",
+        "subEventId": 4000111,
         "date": "同光元年十月",
         "title": "后梁末帝自杀，后梁灭亡",
         "role": "后唐庄宗",
@@ -603,9 +606,9 @@
         "result": "后唐成为中原主导政权。"
       },
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-06",
+        "subEventId": 4000112,
         "date": "923年末—924年",
         "title": "后唐在洛阳重建中枢",
         "role": "后唐庄宗",
@@ -613,9 +616,9 @@
         "result": "后唐取得中原王朝的行政中心，但地方治理和军队安置仍待完成。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-01",
+        "subEventId": 4000146,
         "date": "同光四年二月至三月（926）",
         "title": "赵在礼起兵，李嗣源奉诏讨魏",
         "role": "后唐庄宗",
@@ -623,9 +626,9 @@
         "result": "李嗣源三月抵达邺都，赵在礼登楼谢罪。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-02",
+        "subEventId": 4000147,
         "date": "同光四年三月（926）",
         "title": "李嗣源自魏县南下至汴州",
         "role": "后唐庄宗",
@@ -633,9 +636,9 @@
         "result": "姚彦温率部归李嗣源，庄宗军队继续向汴州推进。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-03",
+        "subEventId": 4000148,
         "date": "同光四年四月（926）",
         "title": "郭从谦攻兴教门，庄宗身亡",
         "role": "后唐庄宗",
@@ -643,9 +646,9 @@
         "result": "李存勖中流矢身亡，洛阳宫城和官署失去最高统帅。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-04",
+        "subEventId": 4000149,
         "date": "926年四月",
         "title": "郭从谦发动兴教门之变，李存勖中箭身亡",
         "role": "后唐庄宗",
@@ -686,6 +689,21 @@
         "personId": "corpus-674e-4ece-66ee",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000929,
+      3000933,
+      3000936,
+      3001002,
+      3000939,
+      3000941,
+      3000942,
+      3000944,
+      3000945,
+      3000946,
+      3000947,
+      3000949,
+      3000950
     ]
   },
   "li-siyuan": {
@@ -698,7 +716,9 @@
       "period": "五代十国",
       "identity": "后唐明宗",
       "bio": "庄宗时期大将，926年兵变后即位，调整后唐治理。",
-      "arc": "军功旧将、被迫脱离和入洛即位展示五代兵变中的个人选择与军队结构。"
+      "arc": "军功旧将、被迫脱离和入洛即位展示五代兵变中的个人选择与军队结构。",
+      "personId": 7001327,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "li-siyuan",
@@ -725,7 +745,8 @@
         }
       ],
       "legacy": "军功旧将、被迫脱离和入洛即位展示五代兵变中的个人选择与军队结构。",
-      "sourceNote": "《旧五代史》卷35—44；《新五代史》卷6。"
+      "sourceNote": "《旧五代史》卷35—44；《新五代史》卷6。",
+      "personId": 7001327
     },
     "story": [
       {
@@ -1129,9 +1150,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-01",
+        "subEventId": 4000146,
         "date": "同光四年二月至三月（926）",
         "title": "赵在礼起兵，李嗣源奉诏讨魏",
         "role": "后唐大将",
@@ -1139,9 +1160,9 @@
         "result": "张破败等夜间杀都将、焚营，乱军将其拥入邺城。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-02",
+        "subEventId": 4000147,
         "date": "同光四年三月（926）",
         "title": "李嗣源自魏县南下至汴州",
         "role": "后唐大将",
@@ -1149,9 +1170,9 @@
         "result": "三月二十六日抵达汴州，姚彦温、房知温、杜晏球等来归。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-03",
+        "subEventId": 4000148,
         "date": "同光四年四月（926）",
         "title": "郭从谦攻兴教门，庄宗身亡",
         "role": "后唐大将",
@@ -1159,9 +1180,9 @@
         "result": "李存勖死后，李嗣源成为能够接收洛阳的最高军事实力。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-04",
+        "subEventId": 4000149,
         "date": "926年四月",
         "title": "郭从谦发动兴教门之变，李存勖中箭身亡",
         "role": "南下中的后唐大将",
@@ -1169,9 +1190,9 @@
         "result": "庄宗死亡使其从外部对手变成最有实力的接收者。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-05",
+        "subEventId": 4000150,
         "date": "926年四月",
         "title": "李嗣源进入洛阳，接收官署与禁军",
         "role": "后唐大将、权力接收者",
@@ -1179,9 +1200,9 @@
         "result": "后唐中央没有长期停摆，军政资源转入李嗣源控制。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-05",
+        "subEventId": 4000150,
         "date": "926年四月",
         "title": "李嗣源进入洛阳，接收官署与禁军",
         "role": "军政重组主持者",
@@ -1189,9 +1210,9 @@
         "result": "旧制度获得连续运行，新主不必另建全部中央机构。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-06",
+        "subEventId": 4000151,
         "date": "926年四月以后",
         "title": "李嗣源即位，后唐由庄宗朝转入明宗朝",
         "role": "后唐明宗",
@@ -1199,9 +1220,9 @@
         "result": "后唐中央完成权力交接，进入明宗统治。"
       },
       {
-        "processId": "five-dynasties-0926-xingjiao",
+        "processId": 3000949,
         "processTitle": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-        "subEventId": "five-xingjiao-06",
+        "subEventId": 4000151,
         "date": "926年四月以后",
         "title": "李嗣源即位，后唐由庄宗朝转入明宗朝",
         "role": "新朝最高统帅",
@@ -1218,6 +1239,18 @@
         "personId": "corpus-4ec1-88d5",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001002,
+      3000941,
+      3000949,
+      3000950,
+      3000952,
+      3000953,
+      3000954,
+      3000955,
+      3000956,
+      3000958
     ]
   },
   "zhu-you-zhen": {
@@ -1230,7 +1263,9 @@
       "period": "五代十国",
       "identity": "后梁末帝",
       "bio": "912年即位，在梁晋战争持续失利、开封失守之际自杀，后梁灭亡。",
-      "arc": "仓促继位、前线失势与都城陷落构成其统治主线，不能与早已去世的朱温混同。"
+      "arc": "仓促继位、前线失势与都城陷落构成其统治主线，不能与早已去世的朱温混同。",
+      "personId": 7001328,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "zhu-you-zhen",
@@ -1257,7 +1292,8 @@
         }
       ],
       "legacy": "仓促继位、前线失势与都城陷落构成其统治主线，不能与早已去世的朱温混同。",
-      "sourceNote": "《旧五代史》卷10《梁书末帝纪》；《资治通鉴》卷272。"
+      "sourceNote": "《旧五代史》卷10《梁书末帝纪》；《资治通鉴》卷272。",
+      "personId": 7001328
     },
     "story": [
       {
@@ -1303,9 +1339,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0923-later-tang",
+        "processId": 3000944,
         "processTitle": "李存勖称帝灭梁：后唐取得中原",
-        "subEventId": "five-dynasties-0923-later-tang-05",
+        "subEventId": 4000111,
         "date": "同光元年十月",
         "title": "后梁末帝自杀，后梁灭亡",
         "role": "后梁末帝",
@@ -1318,6 +1354,9 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000944
     ]
   },
   "liu-shouguang": {
@@ -1327,7 +1366,9 @@
       "period": "五代十国",
       "identity": "幽州节度使 · 燕帝",
       "bio": "据幽州称帝建燕，后被李存勖攻灭。",
-      "arc": "父子内斗、幽州称帝与晋军围攻构成其短暂政权线。"
+      "arc": "父子内斗、幽州称帝与晋军围攻构成其短暂政权线。",
+      "personId": 7001329,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "liu-shouguang",
@@ -1355,7 +1396,8 @@
         }
       ],
       "legacy": "父子内斗、幽州称帝与晋军围攻构成其短暂政权线。",
-      "sourceNote": "《新五代史》卷39《刘守光传》；《资治通鉴》卷268—269。"
+      "sourceNote": "《新五代史》卷39《刘守光传》；《资治通鉴》卷268—269。",
+      "personId": 7001329
     },
     "story": [
       {
@@ -1438,6 +1480,10 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000932,
+      3000936
     ]
   },
   "yang-xingmi": {
@@ -1447,7 +1493,9 @@
       "period": "五代十国",
       "identity": "吴王 · 淮南节度使",
       "bio": "唐末控制淮南，奠定杨吴政权基础。",
-      "arc": "由地方军人、争夺扬州到建立吴国秩序，其遗产由徐氏掌权后延续。"
+      "arc": "由地方军人、争夺扬州到建立吴国秩序，其遗产由徐氏掌权后延续。",
+      "personId": 7001330,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "yang-xingmi",
@@ -1475,7 +1523,8 @@
         }
       ],
       "legacy": "由地方军人、争夺扬州到建立吴国秩序，其遗产由徐氏掌权后延续。",
-      "sourceNote": "《新五代史》卷61《吴世家》；《十国春秋》吴卷。"
+      "sourceNote": "《新五代史》卷61《吴世家》；《十国春秋》吴卷。",
+      "personId": 7001330
     },
     "story": [
       {
@@ -1522,6 +1571,9 @@
         "personId": "corpus-5510-662d-5b97",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000922
     ]
   },
   "liu-yan": {
@@ -1534,7 +1586,9 @@
       "period": "五代十国",
       "identity": "南汉高祖",
       "bio": "917年在广州称帝，建立南汉。",
-      "arc": "海贸、岭南军镇和独立建国构成其政治生涯。"
+      "arc": "海贸、岭南军镇和独立建国构成其政治生涯。",
+      "personId": 7001331,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "liu-yan",
@@ -1561,7 +1615,8 @@
         }
       ],
       "legacy": "海贸、岭南军镇和独立建国构成其政治生涯。",
-      "sourceNote": "《新五代史》卷65《南汉世家》；《十国春秋》南汉卷。"
+      "sourceNote": "《新五代史》卷65《南汉世家》；《十国春秋》南汉卷。",
+      "personId": 7001331
     },
     "story": [
       {
@@ -1602,7 +1657,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000938
+    ]
   },
   "qian-liu": {
     "profile": {
@@ -1614,7 +1672,9 @@
       "period": "五代十国",
       "identity": "吴越武肃王",
       "bio": "唐末平定两浙，历受中原王朝册封，建立吴越。",
-      "arc": "地方军人、两浙统治者与跨政权称臣者三重身份共同解释吴越稳定。"
+      "arc": "地方军人、两浙统治者与跨政权称臣者三重身份共同解释吴越稳定。",
+      "personId": 7001332,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "qian-liu",
@@ -1641,7 +1701,8 @@
         }
       ],
       "legacy": "地方军人、两浙统治者与跨政权称臣者三重身份共同解释吴越稳定。",
-      "sourceNote": "《新五代史》卷67《吴越世家》；《十国春秋》吴越卷。"
+      "sourceNote": "《新五代史》卷67《吴越世家》；《十国春秋》吴越卷。",
+      "personId": 7001332
     },
     "story": [
       {
@@ -1682,7 +1743,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000940
+    ]
   },
   "wang-yan": {
     "profile": {
@@ -1691,7 +1755,9 @@
       "period": "五代十国",
       "identity": "前蜀后主",
       "bio": "继承前蜀，925年向后唐出降，次年遇害。",
-      "arc": "宫廷继承、边备松弛与快速亡国构成其生平主线。"
+      "arc": "宫廷继承、边备松弛与快速亡国构成其生平主线。",
+      "personId": 7001333,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "wang-yan",
@@ -1718,7 +1784,8 @@
         }
       ],
       "legacy": "宫廷继承、边备松弛与快速亡国构成其生平主线。",
-      "sourceNote": "《新五代史》卷63《前蜀世家》；《十国春秋》前蜀卷。"
+      "sourceNote": "《新五代史》卷63《前蜀世家》；《十国春秋》前蜀卷。",
+      "personId": 7001333
     },
     "story": [
       {
@@ -1767,6 +1834,9 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000947
     ]
   },
   "meng-zhixiang": {
@@ -1779,7 +1849,9 @@
       "period": "五代十国",
       "identity": "西川节度使 · 后蜀高祖",
       "bio": "受后唐任命镇守西川，逐步独立并建立后蜀。",
-      "arc": "中原派任、西川自主与称帝说明军镇如何转化为十国王朝。"
+      "arc": "中原派任、西川自主与称帝说明军镇如何转化为十国王朝。",
+      "personId": 7001334,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "meng-zhixiang",
@@ -1807,7 +1879,8 @@
         }
       ],
       "legacy": "中原派任、西川自主与称帝说明军镇如何转化为十国王朝。",
-      "sourceNote": "《新五代史》卷64《后蜀世家》；《十国春秋》后蜀卷。"
+      "sourceNote": "《新五代史》卷64《后蜀世家》；《十国春秋》后蜀卷。",
+      "personId": 7001334
     },
     "story": [
       {
@@ -1892,6 +1965,10 @@
         "personId": "meng-chang",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000954,
+      3000957
     ]
   },
   "meng-chang": {
@@ -1904,7 +1981,9 @@
       "period": "五代十国",
       "identity": "后蜀后主",
       "bio": "继承后蜀统治三十余年，965年降宋。",
-      "arc": "长期守成、边防失衡与降宋构成四川政权最后阶段。"
+      "arc": "长期守成、边防失衡与降宋构成四川政权最后阶段。",
+      "personId": 7001335,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "meng-chang",
@@ -1931,7 +2010,8 @@
         }
       ],
       "legacy": "长期守成、边防失衡与降宋构成四川政权最后阶段。",
-      "sourceNote": "《新五代史》卷64；《十国春秋》后蜀卷。"
+      "sourceNote": "《新五代史》卷64；《十国春秋》后蜀卷。",
+      "personId": 7001335
     },
     "story": [
       {
@@ -2019,6 +2099,10 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000957,
+      3000995
     ]
   },
   "shi-jingtang": {
@@ -2031,7 +2115,9 @@
       "period": "五代十国",
       "identity": "河东节度使 · 后晋高祖",
       "bio": "借契丹援军灭后唐，建立后晋并割让燕云十六州。",
-      "arc": "军镇自保、跨政权结盟和中原称帝使其成为辽晋关系的关键人物。"
+      "arc": "军镇自保、跨政权结盟和中原称帝使其成为辽晋关系的关键人物。",
+      "personId": 7001336,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "shi-jingtang",
@@ -2059,7 +2145,8 @@
         }
       ],
       "legacy": "军镇自保、跨政权结盟和中原称帝使其成为辽晋关系的关键人物。",
-      "sourceNote": "《旧五代史》卷75—81；《新五代史》卷8。"
+      "sourceNote": "《旧五代史》卷75—81；《新五代史》卷8。",
+      "personId": 7001336
     },
     "story": [
       {
@@ -2183,9 +2270,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-01",
+        "subEventId": 4000113,
         "date": "934—936年",
         "title": "河东与后唐中枢关系恶化",
         "role": "河东节度使",
@@ -2193,9 +2280,9 @@
         "result": "后唐必须以军事方式处理河东，而石敬瑭开始寻找外部援助。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-02",
+        "subEventId": 4000114,
         "date": "936年夏",
         "title": "石敬瑭向契丹求援",
         "role": "河东反唐首领",
@@ -2203,9 +2290,9 @@
         "result": "河东获得外部军事支持，但后晋未来的外交和边界成本被提前锁定。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-03",
+        "subEventId": 4000115,
         "date": "936年秋",
         "title": "契丹军南下援太原",
         "role": "河东节度使",
@@ -2213,9 +2300,9 @@
         "result": "后晋建立的军事条件形成。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-04",
+        "subEventId": 4000116,
         "date": "天福元年十一月",
         "title": "太原称帝，后晋建立",
         "role": "后晋高祖",
@@ -2223,9 +2310,9 @@
         "result": "河东反叛获得中原皇帝名号。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-05",
+        "subEventId": 4000117,
         "date": "936年冬—937年",
         "title": "后唐防线崩溃，后晋进入洛阳",
         "role": "后晋高祖",
@@ -2233,9 +2320,9 @@
         "result": "后晋进入洛阳，后唐末帝失去政权。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-06",
+        "subEventId": 4000118,
         "date": "936年后",
         "title": "燕云十六州与臣属关系落地",
         "role": "后晋高祖",
@@ -2252,6 +2339,11 @@
         "personId": "li-congke",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000959,
+      3000961,
+      3000965
     ]
   },
   "li-congke": {
@@ -2264,7 +2356,9 @@
       "period": "五代十国",
       "identity": "后唐末帝",
       "bio": "以军功和政变取得帝位，在石敬瑭联辽起兵后失去河东与洛阳，最终自焚。",
-      "arc": "军功继承、宫廷夺位与军镇失控说明后唐末期中央权威的脆弱。"
+      "arc": "军功继承、宫廷夺位与军镇失控说明后唐末期中央权威的脆弱。",
+      "personId": 7001337,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "li-congke",
@@ -2291,7 +2385,8 @@
         }
       ],
       "legacy": "军功继承、宫廷夺位与军镇失控说明后唐末期中央权威的脆弱。",
-      "sourceNote": "《旧五代史》卷48—50《唐书末帝纪》；《资治通鉴》卷279—280。"
+      "sourceNote": "《旧五代史》卷48—50《唐书末帝纪》；《资治通鉴》卷279—280。",
+      "personId": 7001337
     },
     "story": [
       {
@@ -2379,9 +2474,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-01",
+        "subEventId": 4000113,
         "date": "934—936年",
         "title": "河东与后唐中枢关系恶化",
         "role": "后唐末帝",
@@ -2398,6 +2493,10 @@
         "personId": "yelu-deguang",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000958,
+      3000959
     ]
   },
   "yelu-deguang": {
@@ -2410,7 +2509,9 @@
       "period": "五代十国",
       "identity": "辽太宗",
       "bio": "继承契丹政权，扶立后晋并在947年灭晋入开封。",
-      "arc": "草原继承、燕云接收与中原远征连接辽从区域政权到帝国的扩张。"
+      "arc": "草原继承、燕云接收与中原远征连接辽从区域政权到帝国的扩张。",
+      "personId": 7001338,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "yelu-deguang",
@@ -2437,7 +2538,8 @@
         }
       ],
       "legacy": "草原继承、燕云接收与中原远征连接辽从区域政权到帝国的扩张。",
-      "sourceNote": "《辽史》卷3—4《太宗本纪》；《资治通鉴》后晋纪。"
+      "sourceNote": "《辽史》卷3—4《太宗本纪》；《资治通鉴》后晋纪。",
+      "personId": 7001338
     },
     "story": [
       {
@@ -2633,9 +2735,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-02",
+        "subEventId": 4000114,
         "date": "936年夏",
         "title": "石敬瑭向契丹求援",
         "role": "辽太宗",
@@ -2643,9 +2745,9 @@
         "result": "辽军取得介入中原权力竞争的正当理由和战略机会。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-03",
+        "subEventId": 4000115,
         "date": "936年秋",
         "title": "契丹军南下援太原",
         "role": "辽军统帅",
@@ -2653,9 +2755,9 @@
         "result": "后唐军无法继续以原有部署围困太原。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-05",
+        "subEventId": 4000117,
         "date": "936年冬—937年",
         "title": "后唐防线崩溃，后晋进入洛阳",
         "role": "辽太宗",
@@ -2663,9 +2765,9 @@
         "result": "契丹获得燕云和中原政治影响力。"
       },
       {
-        "processId": "five-dynasties-0936-later-jin",
+        "processId": 3000959,
         "processTitle": "石敬瑭反唐与契丹援立后晋",
-        "subEventId": "five-dynasties-0936-later-jin-06",
+        "subEventId": 4000118,
         "date": "936年后",
         "title": "燕云十六州与臣属关系落地",
         "role": "辽太宗",
@@ -2673,9 +2775,9 @@
         "result": "辽控制南下战略通道，宋、辽关系的后续结构由此形成。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-01",
+        "subEventId": 4000119,
         "date": "942—946年",
         "title": "后晋改变对契丹的依附关系",
         "role": "辽太宗",
@@ -2683,9 +2785,9 @@
         "result": "谈判失败后准备以军事行动解决争议。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-02",
+        "subEventId": 4000120,
         "date": "开运四年正月",
         "title": "辽军南下突破后晋防线",
         "role": "辽军统帅",
@@ -2693,9 +2795,9 @@
         "result": "后晋失去在河北组织长期防御的时间。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-03",
+        "subEventId": 4000121,
         "date": "947年正月",
         "title": "契丹进入开封，后晋灭亡",
         "role": "辽太宗",
@@ -2703,9 +2805,9 @@
         "result": "辽取得中原皇帝名号和开封行政资源。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-04",
+        "subEventId": 4000122,
         "date": "947年春",
         "title": "辽改国号并试图接管中原",
         "role": "辽太宗",
@@ -2713,9 +2815,9 @@
         "result": "辽获得短暂的中原中央控制，但基层执行困难迅速暴露。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-05",
+        "subEventId": 4000123,
         "date": "947年春夏",
         "title": "中原反抗与供给压力累积",
         "role": "辽太宗",
@@ -2723,9 +2825,9 @@
         "result": "辽军的长期占领能力受到运输和地方抵抗限制。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-06",
+        "subEventId": 4000124,
         "date": "947年夏",
         "title": "辽军北撤，中原权力真空出现",
         "role": "辽太宗",
@@ -2758,6 +2860,13 @@
         "personId": "completion-liao-0916-founding-8036-5f8b-963f-4fdd-673a",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000959,
+      3000965,
+      3000966,
+      3000971,
+      3000972
     ]
   },
   "shi-chonggui": {
@@ -2770,7 +2879,9 @@
       "period": "五代十国",
       "identity": "后晋出帝",
       "bio": "942年继位后改变对契丹的臣属姿态，战争失利，于947年在开封出降。",
-      "arc": "继统、外交转向、边防瓦解与出降串联后晋最后五年的决策与后果。"
+      "arc": "继统、外交转向、边防瓦解与出降串联后晋最后五年的决策与后果。",
+      "personId": 7001339,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "shi-chonggui",
@@ -2797,7 +2908,8 @@
         }
       ],
       "legacy": "继统、外交转向、边防瓦解与出降串联后晋最后五年的决策与后果。",
-      "sourceNote": "《旧五代史》卷84—85《晋书少帝纪》；《资治通鉴》卷286。"
+      "sourceNote": "《旧五代史》卷84—85《晋书少帝纪》；《资治通鉴》卷286。",
+      "personId": 7001339
     },
     "story": [
       {
@@ -2879,9 +2991,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-01",
+        "subEventId": 4000119,
         "date": "942—946年",
         "title": "后晋改变对契丹的依附关系",
         "role": "后晋出帝",
@@ -2889,9 +3001,9 @@
         "result": "契丹把后晋政策变化视为挑战，战争风险上升。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-02",
+        "subEventId": 4000120,
         "date": "开运四年正月",
         "title": "辽军南下突破后晋防线",
         "role": "后晋出帝",
@@ -2899,9 +3011,9 @@
         "result": "中央命令难以穿透州镇离散，防线继续瓦解。"
       },
       {
-        "processId": "five-dynasties-0947-khitan-kaifeng",
+        "processId": 3000972,
         "processTitle": "契丹灭后晋并进入开封",
-        "subEventId": "five-dynasties-0947-khitan-kaifeng-03",
+        "subEventId": 4000121,
         "date": "947年正月",
         "title": "契丹进入开封，后晋灭亡",
         "role": "后晋出帝",
@@ -2914,6 +3026,10 @@
         "personId": "yelu-deguang",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000964,
+      3000972
     ]
   },
   "li-bian": {
@@ -2927,7 +3043,9 @@
       "period": "五代十国",
       "identity": "齐帝 · 南唐烈祖",
       "bio": "掌握杨吴中枢后于937年受禅建齐，939年恢复李姓并改国号唐。",
-      "arc": "养子身份、吴国权臣和唐室法统建构共同塑造其政治路线。"
+      "arc": "养子身份、吴国权臣和唐室法统建构共同塑造其政治路线。",
+      "personId": 7001340,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "li-bian",
@@ -2955,7 +3073,8 @@
         }
       ],
       "legacy": "养子身份、吴国权臣和唐室法统建构共同塑造其政治路线。",
-      "sourceNote": "《新五代史》卷62《南唐世家》；《十国春秋》南唐卷。"
+      "sourceNote": "《新五代史》卷62《南唐世家》；《十国春秋》南唐卷。",
+      "personId": 7001340
     },
     "story": [
       {
@@ -2996,7 +3115,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000960
+    ]
   },
   "li-jing-southern-tang": {
     "profile": {
@@ -3008,7 +3130,9 @@
       "period": "五代十国",
       "identity": "南唐元宗",
       "bio": "继承南唐，先扩张闽楚，后在后周进攻下失去淮南。",
-      "arc": "扩张、接收失败和对后周称臣构成南唐由盛转守的主线。"
+      "arc": "扩张、接收失败和对后周称臣构成南唐由盛转守的主线。",
+      "personId": 7001341,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "li-jing-southern-tang",
@@ -3035,7 +3159,8 @@
         }
       ],
       "legacy": "扩张、接收失败和对后周称臣构成南唐由盛转守的主线。",
-      "sourceNote": "《新五代史》卷62；《十国春秋》南唐卷。"
+      "sourceNote": "《新五代史》卷62；《十国春秋》南唐卷。",
+      "personId": 7001341
     },
     "story": [
       {
@@ -3270,9 +3395,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-01",
+        "subEventId": 4000131,
         "date": "954—955年",
         "title": "高平后后周获得南征条件",
         "role": "南唐元宗",
@@ -3280,9 +3405,9 @@
         "result": "南唐与后周的边界冲突集中到江淮。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-02",
+        "subEventId": 4000132,
         "date": "显德二年（955）",
         "title": "后周第一次南征，寿州方向开战",
         "role": "南唐皇帝",
@@ -3290,9 +3415,9 @@
         "result": "南唐暂时保住主要城池，战争进入消耗阶段。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-03",
+        "subEventId": 4000133,
         "date": "显德三年（956）",
         "title": "后周扩大淮南攻势",
         "role": "南唐元宗",
@@ -3300,9 +3425,9 @@
         "result": "南唐的淮北防线和财政压力加重。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-04",
+        "subEventId": 4000134,
         "date": "显德四年（957）",
         "title": "淮南多州易手，南唐防线后撤",
         "role": "南唐元宗",
@@ -3310,9 +3435,9 @@
         "result": "南唐战略纵深缩小。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-05",
+        "subEventId": 4000135,
         "date": "显德四年末—五年",
         "title": "南唐去帝号并对后周称臣",
         "role": "南唐元宗",
@@ -3320,9 +3445,9 @@
         "result": "南唐保住江南核心，但失去与后周平等称帝的名义。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-07",
+        "subEventId": 4000137,
         "date": "958—959年",
         "title": "南唐退守长江以南",
         "role": "南唐元宗",
@@ -3335,6 +3460,14 @@
         "personId": "chai-rong",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000969,
+      3000970,
+      3000979,
+      3000983,
+      3000985,
+      3000993
     ]
   },
   "liu-zhiyuan": {
@@ -3347,7 +3480,9 @@
       "period": "五代十国",
       "identity": "河东节度使 · 后汉高祖",
       "bio": "辽灭后晋后在太原称帝，进入开封建立后汉。",
-      "arc": "河东军镇、辽军北撤和中原接收构成其短暂创业。"
+      "arc": "河东军镇、辽军北撤和中原接收构成其短暂创业。",
+      "personId": 7001342,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "liu-zhiyuan",
@@ -3375,7 +3510,8 @@
         }
       ],
       "legacy": "河东军镇、辽军北撤和中原接收构成其短暂创业。",
-      "sourceNote": "《旧五代史》卷99—101；《新五代史》卷10。"
+      "sourceNote": "《旧五代史》卷99—101；《新五代史》卷10。",
+      "personId": 7001342
     },
     "story": [
       {
@@ -3500,6 +3636,11 @@
         "personId": "guo-wei",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000961,
+      3000973,
+      3000975
     ]
   },
   "guo-wei": {
@@ -3512,7 +3653,9 @@
       "period": "五代十国",
       "identity": "枢密使 · 后周太祖",
       "bio": "后汉顾命将领，因清洗危机起兵，951年建立后周。",
-      "arc": "军旅上升、顾命冲突和建周后的政策调整构成其生平。"
+      "arc": "军旅上升、顾命冲突和建周后的政策调整构成其生平。",
+      "personId": 7001343,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "guo-wei",
@@ -3540,7 +3683,8 @@
         }
       ],
       "legacy": "军旅上升、顾命冲突和建周后的政策调整构成其生平。",
-      "sourceNote": "《旧五代史》卷110—113；《新五代史》卷11。"
+      "sourceNote": "《旧五代史》卷110—113；《新五代史》卷11。",
+      "personId": 7001343
     },
     "story": [
       {
@@ -3844,9 +3988,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-01",
+        "subEventId": 4000125,
         "date": "950年",
         "title": "后汉中央清洗计划失败",
         "role": "后汉枢密使、外镇统帅",
@@ -3854,9 +3998,9 @@
         "result": "后汉中央无法继续以原有方式控制外镇军队。"
       },
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-02",
+        "subEventId": 4000126,
         "date": "950年冬",
         "title": "郭威南下控制开封",
         "role": "后汉重臣、起兵者",
@@ -3864,9 +4008,9 @@
         "result": "后汉中央政权终止，郭威掌握中原军政中枢。"
       },
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-03",
+        "subEventId": 4000127,
         "date": "951年正月",
         "title": "郭威受禅建立后周",
         "role": "后周太祖",
@@ -3874,9 +4018,9 @@
         "result": "后周继承后汉中原官署、军队和财政框架。"
       },
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-05",
+        "subEventId": 4000129,
         "date": "951年后",
         "title": "辽援介入后周与北汉对峙",
         "role": "后周皇帝",
@@ -3884,9 +4028,9 @@
         "result": "后周获得继续北进和处理南方的资源。"
       },
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-06",
+        "subEventId": 4000130,
         "date": "951年以后",
         "title": "两套军政中心并存",
         "role": "后周皇帝",
@@ -3903,6 +4047,16 @@
         "personId": "liu-chong",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000974,
+      3000975,
+      3000976,
+      3000977,
+      3000978,
+      3000980,
+      3000982,
+      3000983
     ]
   },
   "liu-chong": {
@@ -3916,7 +4070,9 @@
       "period": "五代十国",
       "identity": "河东节度使 · 北汉世祖",
       "bio": "后汉亡后在太原称帝建立北汉，并依辽抗后周。",
-      "arc": "宗族法统、河东基地与辽援共同维持北汉政权。"
+      "arc": "宗族法统、河东基地与辽援共同维持北汉政权。",
+      "personId": 7001344,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "liu-chong",
@@ -3944,7 +4100,8 @@
         }
       ],
       "legacy": "宗族法统、河东基地与辽援共同维持北汉政权。",
-      "sourceNote": "《新五代史》卷70《东汉世家》；《十国春秋》北汉卷。"
+      "sourceNote": "《新五代史》卷70《东汉世家》；《十国春秋》北汉卷。",
+      "personId": 7001344
     },
     "story": [
       {
@@ -4025,9 +4182,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-04",
+        "subEventId": 4000128,
         "date": "951年",
         "title": "刘崇在太原建立北汉",
         "role": "河东节度使、北汉世祖",
@@ -4035,9 +4192,9 @@
         "result": "后汉法统以河东政权形式延续。"
       },
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-05",
+        "subEventId": 4000129,
         "date": "951年后",
         "title": "辽援介入后周与北汉对峙",
         "role": "北汉皇帝",
@@ -4045,9 +4202,9 @@
         "result": "北汉在后周压力下延续下来。"
       },
       {
-        "processId": "five-dynasties-0951-later-zhou",
+        "processId": 3000980,
         "processTitle": "后周与北汉同时立国：后汉覆亡后的并行政权",
-        "subEventId": "five-dynasties-0951-later-zhou-06",
+        "subEventId": 4000130,
         "date": "951年以后",
         "title": "两套军政中心并存",
         "role": "北汉皇帝",
@@ -4064,6 +4221,10 @@
         "personId": "chai-rong",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000980,
+      3000984
     ]
   },
   "chai-rong": {
@@ -4076,7 +4237,9 @@
       "period": "五代十国",
       "identity": "晋王 · 后周世宗",
       "bio": "954年即位，整军后攻北汉、南唐和辽，在北伐途中病逝。",
-      "arc": "高平立威、军政改革、淮南战争与突然去世共同连接后周和宋初。"
+      "arc": "高平立威、军政改革、淮南战争与突然去世共同连接后周和宋初。",
+      "personId": 7001345,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "chai-rong",
@@ -4104,7 +4267,8 @@
         }
       ],
       "legacy": "高平立威、军政改革、淮南战争与突然去世共同连接后周和宋初。",
-      "sourceNote": "《旧五代史》卷114—119；《新五代史》卷12。"
+      "sourceNote": "《旧五代史》卷114—119；《新五代史》卷12。",
+      "personId": 7001345
     },
     "story": [
       {
@@ -4380,9 +4544,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-01",
+        "subEventId": 4000131,
         "date": "954—955年",
         "title": "高平后后周获得南征条件",
         "role": "后周世宗",
@@ -4390,9 +4554,9 @@
         "result": "后周具备连续投入南征的组织条件。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-02",
+        "subEventId": 4000132,
         "date": "显德二年（955）",
         "title": "后周第一次南征，寿州方向开战",
         "role": "后周皇帝、南征统帅",
@@ -4400,9 +4564,9 @@
         "result": "后周取得若干前进据点，但未立即瓦解南唐防线。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-03",
+        "subEventId": 4000133,
         "date": "显德三年（956）",
         "title": "后周扩大淮南攻势",
         "role": "后周世宗",
@@ -4410,9 +4574,9 @@
         "result": "后周逐步取得淮南战略纵深。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-04",
+        "subEventId": 4000134,
         "date": "显德四年（957）",
         "title": "淮南多州易手，南唐防线后撤",
         "role": "后周世宗",
@@ -4420,9 +4584,9 @@
         "result": "后周取得长江北岸和淮南财赋。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-05",
+        "subEventId": 4000135,
         "date": "显德四年末—五年",
         "title": "南唐去帝号并对后周称臣",
         "role": "后周世宗",
@@ -4430,9 +4594,9 @@
         "result": "后周获得南下通道和对南唐的政治优势。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-06",
+        "subEventId": 4000136,
         "date": "958年前后",
         "title": "后周完成淮南接收",
         "role": "后周世宗",
@@ -4440,9 +4604,9 @@
         "result": "后周取得可持续的南方财政与军事通道。"
       },
       {
-        "processId": "five-dynasties-0955-huainan",
+        "processId": 3000985,
         "processTitle": "后周三征南唐：淮南从前线变为战略通道",
-        "subEventId": "five-dynasties-0955-huainan-07",
+        "subEventId": 4000137,
         "date": "958—959年",
         "title": "南唐退守长江以南",
         "role": "后周世宗",
@@ -4463,6 +4627,15 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000984,
+      3000985,
+      3000987,
+      3001001,
+      3000990,
+      3000991,
+      3000992
     ]
   },
   "gao-jixing": {
@@ -4475,7 +4648,9 @@
       "period": "五代十国",
       "identity": "荆南武信王",
       "bio": "朱温旧将，后据江陵形成荆南政权，在大国之间反复称臣。",
-      "arc": "从后梁将领到江陵小国之主，其生存策略体现交通枢纽与弱国外交。"
+      "arc": "从后梁将领到江陵小国之主，其生存策略体现交通枢纽与弱国外交。",
+      "personId": 7001346,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "gao-jixing",
@@ -4502,7 +4677,8 @@
         }
       ],
       "legacy": "从后梁将领到江陵小国之主，其生存策略体现交通枢纽与弱国外交。",
-      "sourceNote": "《新五代史》卷69《南平世家》；《十国春秋》荆南卷。"
+      "sourceNote": "《新五代史》卷69《南平世家》；《十国春秋》荆南卷。",
+      "personId": 7001346
     },
     "story": [
       {
@@ -4583,9 +4759,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0907-later-liang",
+        "processId": 3000925,
         "processTitle": "朱温代唐：后梁建立与多中心格局公开化",
-        "subEventId": "five-dynasties-0907-later-liang-05",
+        "subEventId": 4000105,
         "date": "907年后",
         "title": "南方军镇保留独立政权线",
         "role": "荆南地方首领",
@@ -4602,6 +4778,10 @@
         "personId": "li-keyong",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000924,
+      3000925
     ]
   },
   "gao-jichong": {
@@ -4611,7 +4791,9 @@
       "period": "五代十国",
       "identity": "荆南末主",
       "bio": "962年继位，次年面对宋军入境时出降。",
-      "arc": "短暂继位、江陵接收与入宋安置构成荆南和平终结的个人线。"
+      "arc": "短暂继位、江陵接收与入宋安置构成荆南和平终结的个人线。",
+      "personId": 7001347,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "gao-jichong",
@@ -4638,7 +4820,8 @@
         }
       ],
       "legacy": "短暂继位、江陵接收与入宋安置构成荆南和平终结的个人线。",
-      "sourceNote": "《新五代史》卷69《南平世家》；《十国春秋》荆南卷。"
+      "sourceNote": "《新五代史》卷69《南平世家》；《十国春秋》荆南卷。",
+      "personId": 7001347
     },
     "story": [
       {
@@ -4700,6 +4883,9 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3001052
     ]
   },
   "li-yu": {
@@ -4712,7 +4898,9 @@
       "period": "五代十国",
       "identity": "南唐后主 · 词人",
       "bio": "961年继位，在宋压力下去帝号，975年出降。",
-      "arc": "作为亡国君主与词人的双重记忆必须分开：政治处境不能由文学天赋简单解释。"
+      "arc": "作为亡国君主与词人的双重记忆必须分开：政治处境不能由文学天赋简单解释。",
+      "personId": 7001348,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "li-yu",
@@ -4740,7 +4928,8 @@
         }
       ],
       "legacy": "作为亡国君主与词人的双重记忆必须分开：政治处境不能由文学天赋简单解释。",
-      "sourceNote": "《新五代史》卷62《南唐世家》；《十国春秋》南唐卷。"
+      "sourceNote": "《新五代史》卷62《南唐世家》；《十国春秋》南唐卷。",
+      "personId": 7001348
     },
     "story": [
       {
@@ -4787,6 +4976,9 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000993
     ]
   },
   "liu-chang": {
@@ -4799,7 +4991,9 @@
       "period": "五代十国",
       "identity": "南汉后主",
       "bio": "958年继承南汉，971年广州失守后降宋。",
-      "arc": "宫廷用人、北方压力和出降构成南汉末期的个人故事线。"
+      "arc": "宫廷用人、北方压力和出降构成南汉末期的个人故事线。",
+      "personId": 7001349,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "liu-chang",
@@ -4826,7 +5020,8 @@
         }
       ],
       "legacy": "宫廷用人、北方压力和出降构成南汉末期的个人故事线。",
-      "sourceNote": "《新五代史》卷65《南汉世家》；《十国春秋》南汉卷。"
+      "sourceNote": "《新五代史》卷65《南汉世家》；《十国春秋》南汉卷。",
+      "personId": 7001349
     },
     "story": [
       {
@@ -4919,6 +5114,10 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000997,
+      3000998
     ]
   },
   "qian-chu": {
@@ -4931,7 +5130,9 @@
       "period": "五代十国",
       "identity": "吴越忠懿王",
       "bio": "后周、宋时期统治吴越，978年纳土入宋。",
-      "arc": "对中原称臣、协助宋战争与最终纳土构成吴越和平收束的故事线。"
+      "arc": "对中原称臣、协助宋战争与最终纳土构成吴越和平收束的故事线。",
+      "personId": 7001350,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "qian-chu",
@@ -4958,7 +5159,8 @@
         }
       ],
       "legacy": "对中原称臣、协助宋战争与最终纳土构成吴越和平收束的故事线。",
-      "sourceNote": "《新五代史》卷67《吴越世家》；《十国春秋》吴越卷。"
+      "sourceNote": "《新五代史》卷67《吴越世家》；《十国春秋》吴越卷。",
+      "personId": 7001350
     },
     "story": [
       {
@@ -5007,9 +5209,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-01",
+        "subEventId": 4000139,
         "date": "975年后",
         "title": "南唐灭亡，吴越失去缓冲",
         "role": "吴越忠懿王",
@@ -5017,9 +5219,9 @@
         "result": "吴越没有立即开战，而是进入更密集的交涉阶段。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-02",
+        "subEventId": 4000140,
         "date": "978年前",
         "title": "钱氏延续奉中原正朔的外交传统",
         "role": "吴越国王",
@@ -5027,9 +5229,9 @@
         "result": "吴越与宋之间具备通过文书和朝觐处理政权交接的基础。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-03",
+        "subEventId": 4000141,
         "date": "978年春",
         "title": "钱俶入朝开封",
         "role": "吴越国王、入朝者",
@@ -5037,9 +5239,9 @@
         "result": "吴越交接进入公开的中央谈判场景。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-04",
+        "subEventId": 4000142,
         "date": "太平兴国三年五月",
         "title": "钱俶上表献出两浙",
         "role": "吴越忠懿王",
@@ -5047,9 +5249,9 @@
         "result": "吴越作为独立政权的行政权终止。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-05",
+        "subEventId": 4000143,
         "date": "978年夏",
         "title": "宋廷接收州县与军政资源",
         "role": "原吴越国主",
@@ -5057,9 +5259,9 @@
         "result": "过渡未发展为大规模都城攻城。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-06",
+        "subEventId": 4000144,
         "date": "978年后数年",
         "title": "钱氏宗族与旧臣获安置",
         "role": "归宋后的吴越旧主",
@@ -5072,6 +5274,9 @@
         "personId": "zhao-guangyi",
         "count": 2
       }
+    ],
+    "storyEventIds": [
+      3001000
     ]
   },
   "liu-jiyuan": {
@@ -5081,7 +5286,9 @@
       "period": "五代十国",
       "identity": "北汉末帝",
       "bio": "968年即位，979年太原被围后向宋出降。",
-      "arc": "依辽守太原、长期围城和最终出降构成北汉最后阶段。"
+      "arc": "依辽守太原、长期围城和最终出降构成北汉最后阶段。",
+      "personId": 7001351,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "liu-jiyuan",
@@ -5108,7 +5315,8 @@
         }
       ],
       "legacy": "依辽守太原、长期围城和最终出降构成北汉最后阶段。",
-      "sourceNote": "《新五代史》卷70《东汉世家》；《十国春秋》北汉卷。"
+      "sourceNote": "《新五代史》卷70《东汉世家》；《十国春秋》北汉卷。",
+      "personId": 7001351
     },
     "story": [
       {
@@ -5188,9 +5396,9 @@
     ],
     "processActions": [
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-01",
+        "subEventId": 4000167,
         "date": "976—978年",
         "title": "南方统一后北汉被孤立",
         "role": "北汉末帝",
@@ -5198,9 +5406,9 @@
         "result": "北汉继续存在但战略纵深缩小。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-03",
+        "subEventId": 4000169,
         "date": "979年春",
         "title": "太原长期受围",
         "role": "北汉末帝",
@@ -5208,9 +5416,9 @@
         "result": "城内补给和继续抵抗的条件逐步下降。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-04",
+        "subEventId": 4000170,
         "date": "979年春夏",
         "title": "辽援受阻，北汉外部通道关闭",
         "role": "北汉末帝",
@@ -5218,9 +5426,9 @@
         "result": "出降成为现实政治选项。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-05",
+        "subEventId": 4000171,
         "date": "太平兴国四年五月",
         "title": "刘继元出降，北汉政权终结",
         "role": "北汉末帝",
@@ -5228,9 +5436,9 @@
         "result": "北汉皇统和太原独立政权终止。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-06",
+        "subEventId": 4000172,
         "date": "979年五月以后",
         "title": "河东州县和军政资源转入宋朝",
         "role": "降宋旧主",
@@ -5243,6 +5451,10 @@
         "personId": "zhao-guangyi",
         "count": 2
       }
+    ],
+    "storyEventIds": [
+      3000994,
+      3000999
     ]
   },
   "zhao-kuangyin": {
@@ -5255,7 +5467,9 @@
       "period": "北宋",
       "identity": "后周禁军将领 · 宋太祖",
       "bio": "后周殿前都点检，960年在陈桥被拥立，建立宋朝，随后推进统一并调整禁军与地方权力。",
-      "arc": "从后周禁军统帅到宋朝开国皇帝，他的故事线围绕政权转换、统一与中央权力重建。"
+      "arc": "从后周禁军统帅到宋朝开国皇帝，他的故事线围绕政权转换、统一与中央权力重建。",
+      "personId": 7001352,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "zhao-kuangyin",
@@ -5284,7 +5498,8 @@
         }
       ],
       "legacy": "奠定北宋中央与禁军秩序；具体“杯酒释兵权”等故事细节需与后世编纂层次区分。",
-      "sourceNote": "《宋史》卷一《太祖本纪》；《皇宋通鉴长编纪事本末》卷一《受禅》。"
+      "sourceNote": "《宋史》卷一《太祖本纪》；《皇宋通鉴长编纪事本末》卷一《受禅》。",
+      "personId": 7001352
     },
     "story": [
       {
@@ -5579,9 +5794,9 @@
     ],
     "processActions": [
       {
-        "processId": "song-0961-military-command",
+        "processId": 3001050,
         "processTitle": "禁军统帅外调与中央收兵权",
-        "subEventId": "song-0961-military-command-01",
+        "subEventId": 4000161,
         "date": "960—961年初",
         "title": "开国皇权面对禁军结构",
         "role": "宋太祖",
@@ -5589,9 +5804,9 @@
         "result": "军权调整从人事和制度两端展开。"
       },
       {
-        "processId": "song-0961-military-command",
+        "processId": 3001050,
         "processTitle": "禁军统帅外调与中央收兵权",
-        "subEventId": "song-0961-military-command-02",
+        "subEventId": 4000162,
         "date": "建隆二年闰三月",
         "title": "慕容延钊、韩令坤外调",
         "role": "宋太祖",
@@ -5599,9 +5814,9 @@
         "result": "高级统帅不再直接掌握开封禁军。"
       },
       {
-        "processId": "song-0961-military-command",
+        "processId": 3001050,
         "processTitle": "禁军统帅外调与中央收兵权",
-        "subEventId": "song-0961-military-command-03",
+        "subEventId": 4000163,
         "date": "建隆二年七月",
         "title": "石守信等宿将解除典禁兵职务",
         "role": "宋太祖",
@@ -5609,9 +5824,9 @@
         "result": "京师禁军的直接指挥权进一步回到皇帝和中枢机构。"
       },
       {
-        "processId": "song-0961-military-command",
+        "processId": 3001050,
         "processTitle": "禁军统帅外调与中央收兵权",
-        "subEventId": "song-0961-military-command-04",
+        "subEventId": 4000164,
         "date": "961年后",
         "title": "枢密与三衙形成分掌关系",
         "role": "宋太祖",
@@ -5619,9 +5834,9 @@
         "result": "高级将领难以凭单一职位独占军令与部队。"
       },
       {
-        "processId": "song-0961-military-command",
+        "processId": 3001050,
         "processTitle": "禁军统帅外调与中央收兵权",
-        "subEventId": "song-0961-military-command-05",
+        "subEventId": 4000165,
         "date": "961年后数年",
         "title": "功臣转入地方和荣养位置",
         "role": "宋太祖",
@@ -5629,9 +5844,9 @@
         "result": "军队没有因大规模清洗而立即失序，皇权逐步获得直接控制。"
       },
       {
-        "processId": "song-0961-military-command",
+        "processId": 3001050,
         "processTitle": "禁军统帅外调与中央收兵权",
-        "subEventId": "song-0961-military-command-06",
+        "subEventId": 4000166,
         "date": "宋初至后续朝代",
         "title": "新军政结构在统一战争中被使用",
         "role": "宋太祖",
@@ -5672,6 +5887,15 @@
         "personId": "li-yu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000991,
+      3000992,
+      3001052,
+      3000995,
+      3000996,
+      3000997,
+      3000998
     ]
   },
   "zhao-guangyi": {
@@ -5684,7 +5908,9 @@
       "period": "北宋",
       "identity": "晋王 · 宋太宗",
       "bio": "赵匡胤之弟，976年即位；灭北汉后继续攻辽，在高梁河失利。",
-      "arc": "他的故事连接北汉灭亡与幽州战败，显示统一中原和处理宋辽边界是两个不同层次的问题。"
+      "arc": "他的故事连接北汉灭亡与幽州战败，显示统一中原和处理宋辽边界是两个不同层次的问题。",
+      "personId": 7001353,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "zhao-guangyi",
@@ -5713,7 +5939,8 @@
         }
       ],
       "legacy": "完成对北汉的兼并并延续文官治理；即位过程与“烛影斧声”属于史料争议区。",
-      "sourceNote": "《宋史》卷四《太宗本纪》；《宋史纪事本末》卷十二《平北汉》。"
+      "sourceNote": "《宋史》卷四《太宗本纪》；《宋史纪事本末》卷十二《平北汉》。",
+      "personId": 7001353
     },
     "story": [
       {
@@ -5799,9 +6026,9 @@
     ],
     "processActions": [
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-01",
+        "subEventId": 4000139,
         "date": "975年后",
         "title": "南唐灭亡，吴越失去缓冲",
         "role": "宋太宗",
@@ -5809,9 +6036,9 @@
         "result": "宋对吴越形成地缘包围。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-03",
+        "subEventId": 4000141,
         "date": "978年春",
         "title": "钱俶入朝开封",
         "role": "宋太宗",
@@ -5819,9 +6046,9 @@
         "result": "宋廷取得以政治程序完成统一的机会。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-05",
+        "subEventId": 4000143,
         "date": "978年夏",
         "title": "宋廷接收州县与军政资源",
         "role": "宋太宗",
@@ -5829,9 +6056,9 @@
         "result": "两浙进入宋朝行政和财赋网络。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-06",
+        "subEventId": 4000144,
         "date": "978年后数年",
         "title": "钱氏宗族与旧臣获安置",
         "role": "宋太宗",
@@ -5839,9 +6066,9 @@
         "result": "宋朝完成政治吸收而非仅军事占领。"
       },
       {
-        "processId": "five-dynasties-0978-wuyue",
+        "processId": 3001000,
         "processTitle": "钱俶纳土：吴越并入宋朝",
-        "subEventId": "five-dynasties-0978-wuyue-07",
+        "subEventId": 4000145,
         "date": "978年后",
         "title": "两浙进入宋朝财赋与海运体系",
         "role": "宋太宗",
@@ -5849,9 +6076,9 @@
         "result": "宋朝东南财政基础进一步扩大。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-01",
+        "subEventId": 4000167,
         "date": "976—978年",
         "title": "南方统一后北汉被孤立",
         "role": "宋太宗",
@@ -5859,9 +6086,9 @@
         "result": "宋廷形成集中围攻太原的政治和军事条件。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-02",
+        "subEventId": 4000168,
         "date": "979年正月—春",
         "title": "宋军部署围城与阻援",
         "role": "宋太宗、围城决策者",
@@ -5869,9 +6096,9 @@
         "result": "北汉难以通过外部援军打破围城。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-03",
+        "subEventId": 4000169,
         "date": "979年春",
         "title": "太原长期受围",
         "role": "宋太宗",
@@ -5879,9 +6106,9 @@
         "result": "太原被置于宋军主攻范围内。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-04",
+        "subEventId": 4000170,
         "date": "979年春夏",
         "title": "辽援受阻，北汉外部通道关闭",
         "role": "宋太宗",
@@ -5889,9 +6116,9 @@
         "result": "北汉依赖外援的战略选择失效。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-05",
+        "subEventId": 4000171,
         "date": "太平兴国四年五月",
         "title": "刘继元出降，北汉政权终结",
         "role": "宋太宗",
@@ -5899,9 +6126,9 @@
         "result": "宋廷取得河东中枢和北汉官署。"
       },
       {
-        "processId": "song-0979-northern-han",
+        "processId": 3001058,
         "processTitle": "北汉降宋：太原围城与河东接收",
-        "subEventId": "song-0979-northern-han-06",
+        "subEventId": 4000172,
         "date": "979年五月以后",
         "title": "河东州县和军政资源转入宋朝",
         "role": "宋太宗",
@@ -5934,6 +6161,10 @@
         "personId": "li-shun",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000999,
+      3001000
     ]
   },
   "corpus-738b-5efa": {
@@ -5943,7 +6174,9 @@
       "period": "五代十国",
       "identity": "前蜀、王建、唐末禅代相关人物",
       "bio": "王建参与“王建在成都称帝建立前蜀”等事件。",
-      "arc": "907年参与“王建在成都称帝建立前蜀”。"
+      "arc": "907年参与“王建在成都称帝建立前蜀”。",
+      "personId": 7001354,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-738b-5efa",
@@ -5962,7 +6195,8 @@
         }
       ],
       "legacy": "王建在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001354
     },
     "story": [
       {
@@ -6015,6 +6249,9 @@
         "personId": "zhu-wen",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000928
     ]
   },
   "corpus-5510-54c0-5e1d": {
@@ -6024,7 +6261,9 @@
       "period": "五代十国",
       "identity": "前蜀、王建、唐末禅代相关人物",
       "bio": "唐哀帝参与“王建在成都称帝建立前蜀”等事件。",
-      "arc": "907年参与“王建在成都称帝建立前蜀”。"
+      "arc": "907年参与“王建在成都称帝建立前蜀”。",
+      "personId": 7001355,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-5510-54c0-5e1d",
@@ -6043,7 +6282,8 @@
         }
       ],
       "legacy": "唐哀帝在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001355
     },
     "story": [
       {
@@ -6096,6 +6336,9 @@
         "personId": "zhu-wen",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000928
     ]
   },
   "corpus-5f90-6e29": {
@@ -6105,7 +6348,9 @@
       "period": "五代十国",
       "identity": "杨吴、牙兵政变、徐温相关人物",
       "bio": "徐温参与“徐温诛张颢并控制杨吴军政”等事件。",
-      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。",
+      "personId": 7001356,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-5f90-6e29",
@@ -6124,7 +6369,8 @@
         }
       ],
       "legacy": "徐温在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001356
     },
     "story": [
       {
@@ -6180,6 +6426,9 @@
         "personId": "corpus-6768-9686-6f14",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000930
     ]
   },
   "corpus-5f20-98a2": {
@@ -6189,7 +6438,9 @@
       "period": "五代十国",
       "identity": "杨吴、牙兵政变、徐温相关人物",
       "bio": "张颢参与“徐温诛张颢并控制杨吴军政”等事件。",
-      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。",
+      "personId": 7001357,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-5f20-98a2",
@@ -6208,7 +6459,8 @@
         }
       ],
       "legacy": "张颢在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001357
     },
     "story": [
       {
@@ -6264,6 +6516,9 @@
         "personId": "corpus-6768-9686-6f14",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000930
     ]
   },
   "corpus-6768-6e25": {
@@ -6273,7 +6528,9 @@
       "period": "五代十国",
       "identity": "杨吴、牙兵政变、徐温相关人物",
       "bio": "杨渥参与“徐温诛张颢并控制杨吴军政”等事件。",
-      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。",
+      "personId": 7001358,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-6768-6e25",
@@ -6292,7 +6549,8 @@
         }
       ],
       "legacy": "杨渥在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001358
     },
     "story": [
       {
@@ -6348,6 +6606,9 @@
         "personId": "corpus-6768-9686-6f14",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000930
     ]
   },
   "corpus-6768-9686-6f14": {
@@ -6357,7 +6618,9 @@
       "period": "五代十国",
       "identity": "杨吴、牙兵政变、徐温相关人物",
       "bio": "杨隆演参与“徐温诛张颢并控制杨吴军政”等事件。",
-      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。"
+      "arc": "908年参与“徐温诛张颢并控制杨吴军政”。",
+      "personId": 7001359,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-6768-9686-6f14",
@@ -6376,7 +6639,8 @@
         }
       ],
       "legacy": "杨隆演在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001359
     },
     "story": [
       {
@@ -6432,6 +6696,9 @@
         "personId": "corpus-6768-6e25",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000930
     ]
   },
   "corpus-738b-5ef6-653f": {
@@ -6441,7 +6708,9 @@
       "period": "五代十国",
       "identity": "闽国、殷国、王氏内争相关人物",
       "bio": "王延政参与“王延政在建州称帝建殷”等事件。",
-      "arc": "943年参与“王延政在建州称帝建殷”。"
+      "arc": "943年参与“王延政在建州称帝建殷”。",
+      "personId": 7001360,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-738b-5ef6-653f",
@@ -6460,7 +6729,8 @@
         }
       ],
       "legacy": "王延政在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001360
     },
     "story": [
       {
@@ -6507,6 +6777,9 @@
         "personId": "corpus-738b-5ef6-7fb2",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000967
     ]
   },
   "corpus-738b-5ef6-7fb2": {
@@ -6516,7 +6789,9 @@
       "period": "五代十国",
       "identity": "闽国、殷国、王氏内争相关人物",
       "bio": "王延羲参与“王延政在建州称帝建殷”等事件。",
-      "arc": "943年参与“王延政在建州称帝建殷”。"
+      "arc": "943年参与“王延政在建州称帝建殷”。",
+      "personId": 7001361,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-738b-5ef6-7fb2",
@@ -6535,7 +6810,8 @@
         }
       ],
       "legacy": "王延羲在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001361
     },
     "story": [
       {
@@ -6582,6 +6858,9 @@
         "personId": "corpus-738b-5ef6-653f",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000967
     ]
   },
   "corpus-8036-5f8b-500d": {
@@ -6591,7 +6870,9 @@
       "period": "五代十国",
       "identity": "渤海遗地、册封建置、契丹相关人物",
       "bio": "耶律倍参与“契丹以渤海故地置东丹，耶律倍受封人皇王”、“耶律德光即位为辽太宗”等事件。",
-      "arc": "从926年的“契丹以渤海故地置东丹，耶律倍受封人皇王”延伸到927年的“耶律德光即位为辽太宗”。"
+      "arc": "从926年的“契丹以渤海故地置东丹，耶律倍受封人皇王”延伸到927年的“耶律德光即位为辽太宗”。",
+      "personId": 7001362,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-8036-5f8b-500d",
@@ -6616,7 +6897,8 @@
         }
       ],
       "legacy": "耶律倍在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001362
     },
     "story": [
       {
@@ -6674,6 +6956,9 @@
         "personId": "corpus-8ff0-5f8b-540e",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000948
     ]
   },
   "corpus-738b-9555": {
@@ -6683,7 +6968,9 @@
       "period": "五代十国",
       "identity": "牙兵政变、藩镇易主、赵国相关人物",
       "bio": "王镕参与“张文礼杀王镕夺镇州，成德赵国易主”等事件。",
-      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。"
+      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。",
+      "personId": 7001363,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-738b-9555",
@@ -6702,7 +6989,8 @@
         }
       ],
       "legacy": "王镕在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001363
     },
     "story": [
       {
@@ -6762,6 +7050,9 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000942
     ]
   },
   "corpus-5f20-6587-793c": {
@@ -6771,7 +7062,9 @@
       "period": "五代十国",
       "identity": "牙兵政变、藩镇易主、赵国相关人物",
       "bio": "张文礼参与“张文礼杀王镕夺镇州，成德赵国易主”等事件。",
-      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。"
+      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。",
+      "personId": 7001364,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-5f20-6587-793c",
@@ -6790,7 +7083,8 @@
         }
       ],
       "legacy": "张文礼在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001364
     },
     "story": [
       {
@@ -6850,6 +7144,9 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000942
     ]
   },
   "corpus-738b-662d-8bf2": {
@@ -6859,7 +7156,9 @@
       "period": "五代十国",
       "identity": "牙兵政变、藩镇易主、赵国相关人物",
       "bio": "王昭诲参与“张文礼杀王镕夺镇州，成德赵国易主”等事件。",
-      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。"
+      "arc": "921年参与“张文礼杀王镕夺镇州，成德赵国易主”。",
+      "personId": 7001365,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-738b-662d-8bf2",
@@ -6878,7 +7177,8 @@
         }
       ],
       "legacy": "王昭诲在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001365
     },
     "story": [
       {
@@ -6938,6 +7238,9 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000942
     ]
   },
   "corpus-674e-8302-8d1e": {
@@ -6947,7 +7250,9 @@
       "period": "五代十国",
       "identity": "藩镇归附、后唐册封、岐国相关人物",
       "bio": "李茂贞参与“李茂贞受后唐册封，岐国结束独立建制”等事件。",
-      "arc": "924年参与“李茂贞受后唐册封，岐国结束独立建制”。"
+      "arc": "924年参与“李茂贞受后唐册封，岐国结束独立建制”。",
+      "personId": 7001366,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-674e-8302-8d1e",
@@ -6966,7 +7271,8 @@
         }
       ],
       "legacy": "李茂贞在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001366
     },
     "story": [
       {
@@ -7021,6 +7327,9 @@
         "personId": "corpus-674e-4ece-66ee",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000946
     ]
   },
   "corpus-674e-4ece-66ee": {
@@ -7030,7 +7339,9 @@
       "period": "五代十国",
       "identity": "藩镇归附、后唐册封、岐国相关人物",
       "bio": "李从曮参与“李茂贞受后唐册封，岐国结束独立建制”等事件。",
-      "arc": "924年参与“李茂贞受后唐册封，岐国结束独立建制”。"
+      "arc": "924年参与“李茂贞受后唐册封，岐国结束独立建制”。",
+      "personId": 7001367,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-674e-4ece-66ee",
@@ -7049,7 +7360,8 @@
         }
       ],
       "legacy": "李从曮在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001367
     },
     "story": [
       {
@@ -7104,6 +7416,9 @@
         "personId": "li-cunxu",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000946
     ]
   },
   "corpus-4ec1-88d5": {
@@ -7113,7 +7428,9 @@
       "period": "五代十国",
       "identity": "朝贡、回鹘、后唐外交相关人物",
       "bio": "仁裕参与“甘州回鹘仁裕入朝，后唐以舅甥礼相待”等事件。",
-      "arc": "928年参与“甘州回鹘仁裕入朝，后唐以舅甥礼相待”。"
+      "arc": "928年参与“甘州回鹘仁裕入朝，后唐以舅甥礼相待”。",
+      "personId": 7001368,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-4ec1-88d5",
@@ -7132,7 +7449,8 @@
         }
       ],
       "legacy": "仁裕在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001368
     },
     "story": [
       {
@@ -7182,6 +7500,9 @@
         "personId": "li-siyuan",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000952
     ]
   },
   "corpus-5468-4e16-5b97-67f4-8363": {
@@ -7191,7 +7512,9 @@
       "period": "五代十国",
       "identity": "佛教政策、僧籍管理、国家财政相关人物",
       "bio": "周世宗柴荣参与“周世宗下诏并省寺院、禁私度僧尼”、“周世宗北伐夺取瀛州、莫州”等事件。",
-      "arc": "从955年的“周世宗下诏并省寺院、禁私度僧尼”延伸到959年的“周世宗北伐夺取瀛州、莫州”。"
+      "arc": "从955年的“周世宗下诏并省寺院、禁私度僧尼”延伸到959年的“周世宗北伐夺取瀛州、莫州”。",
+      "personId": 7001369,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-5468-4e16-5b97-67f4-8363",
@@ -7216,7 +7539,8 @@
         }
       ],
       "legacy": "周世宗柴荣在本站的故事由2个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及4个可复核来源。",
+      "personId": 7001369
     },
     "story": [
       {
@@ -7319,6 +7643,10 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000986,
+      3000992
     ]
   },
   "corpus-540e-5468-5dde-53bf-5b98": {
@@ -7328,7 +7656,9 @@
       "period": "五代十国",
       "identity": "佛教政策、僧籍管理、国家财政相关人物",
       "bio": "后周州县官参与“周世宗下诏并省寺院、禁私度僧尼”等事件。",
-      "arc": "955年参与“周世宗下诏并省寺院、禁私度僧尼”。"
+      "arc": "955年参与“周世宗下诏并省寺院、禁私度僧尼”。",
+      "personId": 7001370,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-540e-5468-5dde-53bf-5b98",
@@ -7347,7 +7677,8 @@
         }
       ],
       "legacy": "后周州县官在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001370
     },
     "story": [
       {
@@ -7398,6 +7729,9 @@
         "personId": "corpus-738b-6ea5",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000986
     ]
   },
   "corpus-97e9-901a": {
@@ -7407,7 +7741,9 @@
       "period": "五代十国",
       "identity": "后周北伐、河北州镇、契丹关系相关人物",
       "bio": "韩通参与“周世宗北伐夺取瀛州、莫州”等事件。",
-      "arc": "959年参与“周世宗北伐夺取瀛州、莫州”。"
+      "arc": "959年参与“周世宗北伐夺取瀛州、莫州”。",
+      "personId": 7001371,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "corpus-97e9-901a",
@@ -7426,7 +7762,8 @@
         }
       ],
       "legacy": "韩通在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
-      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
+      "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。",
+      "personId": 7001371
     },
     "story": [
       {
@@ -7484,6 +7821,9 @@
         "personId": "zhao-kuangyin",
         "count": 1
       }
+    ],
+    "storyEventIds": [
+      3000992
     ]
   },
   "five-dynasties-person-84c9": {
@@ -7493,7 +7833,9 @@
       "period": "唐末",
       "identity": "吴王，据淮南",
       "bio": "杨行密为唐末淮南节度使，据扬州、庐州等淮南州镇，受唐封为吴王。",
-      "arc": "杨行密的故事线从'唐封杨行密为吴王'开始。"
+      "arc": "杨行密的故事线从'唐封杨行密为吴王'开始。",
+      "personId": 7001372,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-84c9",
@@ -7512,7 +7854,8 @@
         }
       ],
       "legacy": "杨行密在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001372
     },
     "story": [
       {
@@ -7554,7 +7897,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000922
+    ]
   },
   "five-dynasties-person-2de8": {
     "profile": {
@@ -7563,7 +7909,9 @@
       "period": "五代",
       "identity": "后唐庄宗，灭后梁建后唐",
       "bio": "李存勖为晋王李克用之子，继掌河东，后灭后梁建立后唐。",
-      "arc": "李存勖的故事线从'李存勖继掌河东'开始。"
+      "arc": "李存勖的故事线从'李存勖继掌河东'开始。",
+      "personId": 7001373,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-2de8",
@@ -7582,7 +7930,8 @@
         }
       ],
       "legacy": "李存勖在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001373
     },
     "story": [
       {
@@ -7625,7 +7974,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000931
+    ]
   },
   "five-dynasties-person-f6f8": {
     "profile": {
@@ -7634,7 +7986,9 @@
       "period": "五代",
       "identity": "后晋高祖，割让燕云十六州",
       "bio": "石敬瑭为后唐河东节度使，反后唐，向契丹求援，割让燕云十六州，建立后晋。",
-      "arc": "石敬瑭的故事线从'石敬瑭割让燕云十六州'开始。"
+      "arc": "石敬瑭的故事线从'石敬瑭割让燕云十六州'开始。",
+      "personId": 7001374,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-f6f8",
@@ -7653,11 +8007,13 @@
         }
       ],
       "legacy": "石敬瑭在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001374
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-75f7": {
     "profile": {
@@ -7666,7 +8022,9 @@
       "period": "五代",
       "identity": "后汉高祖，建后汉",
       "bio": "刘知远为后晋河东节度使，趁辽军北撤进入开封，建立后汉。",
-      "arc": "刘知远的故事线从'刘知远建立后汉'开始。"
+      "arc": "刘知远的故事线从'刘知远建立后汉'开始。",
+      "personId": 7001375,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-75f7",
@@ -7685,7 +8043,8 @@
         }
       ],
       "legacy": "刘知远在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001375
     },
     "story": [
       {
@@ -7731,7 +8090,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000975
+    ]
   },
   "five-dynasties-person-d38e": {
     "profile": {
@@ -7740,7 +8102,9 @@
       "period": "五代",
       "identity": "后周太祖，建后周",
       "bio": "郭威为后汉将领，起兵进入开封，建立后周。",
-      "arc": "郭威的故事线从'郭威初步改革后周'开始。"
+      "arc": "郭威的故事线从'郭威初步改革后周'开始。",
+      "personId": 7001376,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-d38e",
@@ -7759,7 +8123,8 @@
         }
       ],
       "legacy": "郭威在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001376
     },
     "story": [
       {
@@ -7799,7 +8164,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000981
+    ]
   },
   "five-dynasties-person-f7a4": {
     "profile": {
@@ -7808,7 +8176,9 @@
       "period": "五代",
       "identity": "后周世宗，改革扩张",
       "bio": "柴荣为后周世宗，推行改革，整顿军政，均定田赋，限制佛教，扩张领土。",
-      "arc": "柴荣的故事线从'周世宗改革继续'开始。"
+      "arc": "柴荣的故事线从'周世宗改革继续'开始。",
+      "personId": 7001377,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-f7a4",
@@ -7827,7 +8197,8 @@
         }
       ],
       "legacy": "柴荣在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001377
     },
     "story": [
       {
@@ -7867,7 +8238,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000988
+    ]
   },
   "five-dynasties-person-253c": {
     "profile": {
@@ -7876,7 +8250,9 @@
       "period": "五代末宋初",
       "identity": "宋太祖，建立宋朝",
       "bio": "赵匡胤为后周禁军将领，在陈桥被拥立，接受后周恭帝禅位，建立宋朝。",
-      "arc": "赵匡胤的故事线从'赵匡胤建立宋朝'开始。"
+      "arc": "赵匡胤的故事线从'赵匡胤建立宋朝'开始。",
+      "personId": 7001378,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-253c",
@@ -7895,11 +8271,13 @@
         }
       ],
       "legacy": "赵匡胤在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001378
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-1a7c": {
     "profile": {
@@ -7908,7 +8286,9 @@
       "period": "后唐",
       "identity": "后唐明宗朝枢密使",
       "bio": "安重诲为后唐明宗朝枢密使，长期掌握军政，后与藩镇、皇子冲突加深。",
-      "arc": "安重诲的故事线从'后唐明宗朝危机'开始。"
+      "arc": "安重诲的故事线从'后唐明宗朝危机'开始。",
+      "personId": 7001379,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-1a7c",
@@ -7927,11 +8307,13 @@
         }
       ],
       "legacy": "安重诲在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001379
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-0e24": {
     "profile": {
@@ -7940,7 +8322,9 @@
       "period": "后晋",
       "identity": "后晋出帝，对契丹称孙不称臣",
       "bio": "石重贵为后晋出帝，对契丹改称孙而不称臣，双方关系恶化。",
-      "arc": "石重贵的故事线从'后晋与契丹战争准备'开始。"
+      "arc": "石重贵的故事线从'后晋与契丹战争准备'开始。",
+      "personId": 7001380,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-0e24",
@@ -7959,7 +8343,8 @@
         }
       ],
       "legacy": "石重贵在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001380
     },
     "story": [
       {
@@ -8000,7 +8385,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000968
+    ]
   },
   "five-dynasties-person-f16c": {
     "profile": {
@@ -8009,7 +8397,9 @@
       "period": "南唐",
       "identity": "南唐将领，守寿州",
       "bio": "刘仁赡为南唐将领，守寿州，抵御后周军。",
-      "arc": "刘仁赡的故事线从'后周取得淮南'开始。"
+      "arc": "刘仁赡的故事线从'后周取得淮南'开始。",
+      "personId": 7001381,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-f16c",
@@ -8028,7 +8418,8 @@
         }
       ],
       "legacy": "刘仁赡在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001381
     },
     "story": [
       {
@@ -8114,7 +8505,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000985,
+      3001001
+    ]
   },
   "five-dynasties-person-0682": {
     "profile": {
@@ -8123,7 +8518,9 @@
       "period": "后周",
       "identity": "后周将领",
       "bio": "韩通为后周将领，参与周世宗北伐。",
-      "arc": "韩通的故事线从'后周北伐准备'开始。"
+      "arc": "韩通的故事线从'后周北伐准备'开始。",
+      "personId": 7001382,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-0682",
@@ -8142,7 +8539,8 @@
         }
       ],
       "legacy": "韩通在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001382
     },
     "story": [
       {
@@ -8184,7 +8582,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000989
+    ]
   },
   "five-dynasties-person-ccc9": {
     "profile": {
@@ -8193,7 +8594,9 @@
       "period": "后周宋初",
       "identity": "后周宰相，降宋",
       "bio": "范质为后周宰相，赵匡胤建立宋朝后降宋。",
-      "arc": "范质的故事线从'赵匡胤建立宋朝'开始。"
+      "arc": "范质的故事线从'赵匡胤建立宋朝'开始。",
+      "personId": 7001383,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-ccc9",
@@ -8212,11 +8615,13 @@
         }
       ],
       "legacy": "范质在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001383
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-3bc9": {
     "profile": {
@@ -8225,7 +8630,9 @@
       "period": "后周",
       "identity": "后周谋士",
       "bio": "王朴为后周谋士，为周世宗出谋划策。",
-      "arc": "王朴的故事线从'周世宗改革继续'开始。"
+      "arc": "王朴的故事线从'周世宗改革继续'开始。",
+      "personId": 7001384,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-3bc9",
@@ -8244,7 +8651,8 @@
         }
       ],
       "legacy": "王朴在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001384
     },
     "story": [
       {
@@ -8392,7 +8800,13 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000982,
+      3000987,
+      3000988,
+      3000990
+    ]
   },
   "five-dynasties-person-4e91": {
     "profile": {
@@ -8401,7 +8815,9 @@
       "period": "后周",
       "identity": "后周将领",
       "bio": "向训为后周将领，参与周世宗改革。",
-      "arc": "向训的故事线从'周世宗改革继续'开始。"
+      "arc": "向训的故事线从'周世宗改革继续'开始。",
+      "personId": 7001385,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-4e91",
@@ -8420,7 +8836,8 @@
         }
       ],
       "legacy": "向训在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001385
     },
     "story": [
       {
@@ -8460,7 +8877,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000988
+    ]
   },
   "five-dynasties-person-8446": {
     "profile": {
@@ -8469,7 +8889,9 @@
       "period": "南唐",
       "identity": "南唐中主",
       "bio": "李璟为南唐中主，对后周称臣。",
-      "arc": "李璟的故事线从'后周取得淮南'开始。"
+      "arc": "李璟的故事线从'后周取得淮南'开始。",
+      "personId": 7001386,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-8446",
@@ -8488,7 +8910,8 @@
         }
       ],
       "legacy": "李璟在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001386
     },
     "story": [
       {
@@ -8537,7 +8960,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000985
+    ]
   },
   "five-dynasties-person-7e09": {
     "profile": {
@@ -8546,7 +8972,9 @@
       "period": "五代",
       "identity": "燕政权建立者",
       "bio": "刘守光在幽州称帝建燕，后被晋军攻破。",
-      "arc": "刘守光的故事线从'燕晋梁争夺河北'开始。"
+      "arc": "刘守光的故事线从'燕晋梁争夺河北'开始。",
+      "personId": 7001387,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-7e09",
@@ -8565,7 +8993,8 @@
         }
       ],
       "legacy": "刘守光在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
-      "sourceNote": "主要依据《旧五代史》、《新五代史》"
+      "sourceNote": "主要依据《旧五代史》、《新五代史》",
+      "personId": 7001387
     },
     "story": [
       {
@@ -8608,7 +9037,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000931
+    ]
   },
   "five-dynasties-person-9030": {
     "profile": {
@@ -8617,7 +9049,9 @@
       "period": "五代十国",
       "identity": "朱温",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001388,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-9030",
@@ -8626,7 +9060,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001388
     },
     "story": [
       {
@@ -8786,7 +9221,13 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000923,
+      3000924,
+      3000926,
+      3000927
+    ]
   },
   "five-dynasties-person-a534": {
     "profile": {
@@ -8795,7 +9236,9 @@
       "period": "五代十国",
       "identity": "崔胤",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001389,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-a534",
@@ -8804,7 +9247,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001389
     },
     "story": [
       {
@@ -8854,7 +9298,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000923
+    ]
   },
   "five-dynasties-person-64c9": {
     "profile": {
@@ -8863,7 +9310,9 @@
       "period": "五代十国",
       "identity": "唐昭宗",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001390,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-64c9",
@@ -8872,7 +9321,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001390
     },
     "story": [
       {
@@ -8922,7 +9372,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000923
+    ]
   },
   "five-dynasties-person-d3c3": {
     "profile": {
@@ -8931,7 +9384,9 @@
       "period": "五代十国",
       "identity": "裴枢",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001391,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-d3c3",
@@ -8940,7 +9395,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001391
     },
     "story": [
       {
@@ -8990,7 +9446,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000923
+    ]
   },
   "five-dynasties-person-f895": {
     "profile": {
@@ -8999,7 +9458,9 @@
       "period": "五代十国",
       "identity": "柳璨",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001392,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-f895",
@@ -9008,7 +9469,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001392
     },
     "story": [
       {
@@ -9058,7 +9520,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000923
+    ]
   },
   "five-dynasties-person-e384": {
     "profile": {
@@ -9067,7 +9532,9 @@
       "period": "五代十国",
       "identity": "王审知",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001393,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-e384",
@@ -9076,7 +9543,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001393
     },
     "story": [
       {
@@ -9118,7 +9586,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000927
+    ]
   },
   "five-dynasties-person-975a": {
     "profile": {
@@ -9127,7 +9598,9 @@
       "period": "五代十国",
       "identity": "马殷",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001394,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-975a",
@@ -9136,7 +9609,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001394
     },
     "story": [
       {
@@ -9178,7 +9652,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000926
+    ]
   },
   "five-dynasties-person-90a7": {
     "profile": {
@@ -9187,7 +9664,9 @@
       "period": "五代十国",
       "identity": "高季兴",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001395,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-90a7",
@@ -9196,11 +9675,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001395
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-0def": {
     "profile": {
@@ -9209,7 +9690,9 @@
       "period": "五代十国",
       "identity": "李存勖",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001396,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-0def",
@@ -9218,11 +9701,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001396
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-e1c2": {
     "profile": {
@@ -9231,7 +9716,9 @@
       "period": "五代十国",
       "identity": "周德威",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001397,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-e1c2",
@@ -9240,7 +9727,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001397
     },
     "story": [
       {
@@ -9325,7 +9813,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000933,
+      3000939
+    ]
   },
   "five-dynasties-person-027c": {
     "profile": {
@@ -9334,7 +9826,9 @@
       "period": "五代十国",
       "identity": "王景仁",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001398,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-027c",
@@ -9343,7 +9837,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001398
     },
     "story": [
       {
@@ -9390,7 +9885,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000933
+    ]
   },
   "five-dynasties-person-ad9b": {
     "profile": {
@@ -9399,7 +9897,9 @@
       "period": "五代十国",
       "identity": "王彦章",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001399,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-ad9b",
@@ -9408,7 +9908,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001399
     },
     "story": [
       {
@@ -9489,7 +9990,11 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000939,
+      3000941
+    ]
   },
   "five-dynasties-person-a0a9": {
     "profile": {
@@ -9498,7 +10003,9 @@
       "period": "五代十国",
       "identity": "李嗣源",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001400,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-a0a9",
@@ -9507,11 +10014,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001400
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-9010": {
     "profile": {
@@ -9520,7 +10029,9 @@
       "period": "五代十国",
       "identity": "郭崇韬",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001401,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-9010",
@@ -9529,7 +10040,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001401
     },
     "story": [
       {
@@ -9572,7 +10084,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000945
+    ]
   },
   "five-dynasties-person-278f": {
     "profile": {
@@ -9581,7 +10096,9 @@
       "period": "五代十国",
       "identity": "向延嗣",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001402,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-278f",
@@ -9590,7 +10107,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001402
     },
     "story": [
       {
@@ -9633,7 +10151,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000945
+    ]
   },
   "five-dynasties-person-c2cb": {
     "profile": {
@@ -9642,7 +10163,9 @@
       "period": "五代十国",
       "identity": "康延孝",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001403,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-c2cb",
@@ -9651,7 +10174,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001403
     },
     "story": [
       {
@@ -9694,7 +10218,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000950
+    ]
   },
   "five-dynasties-person-739f": {
     "profile": {
@@ -9703,7 +10230,9 @@
       "period": "五代十国",
       "identity": "孟知祥",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001404,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-739f",
@@ -9712,11 +10241,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001404
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-90ba": {
     "profile": {
@@ -9725,7 +10256,9 @@
       "period": "五代十国",
       "identity": "董璋",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001405,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-90ba",
@@ -9734,7 +10267,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001405
     },
     "story": [
       {
@@ -9778,7 +10312,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000954
+    ]
   },
   "five-dynasties-person-c54a": {
     "profile": {
@@ -9787,7 +10324,9 @@
       "period": "五代十国",
       "identity": "赵在礼",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001406,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-c54a",
@@ -9796,7 +10335,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001406
     },
     "story": [
       {
@@ -9839,7 +10379,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000955
+    ]
   },
   "five-dynasties-person-e638": {
     "profile": {
@@ -9848,7 +10391,9 @@
       "period": "五代十国",
       "identity": "元行钦",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001407,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-e638",
@@ -9857,7 +10402,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001407
     },
     "story": [
       {
@@ -9900,7 +10446,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000955
+    ]
   },
   "five-dynasties-person-e7a8": {
     "profile": {
@@ -9909,7 +10458,9 @@
       "period": "五代十国",
       "identity": "李从珂",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001408,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-e7a8",
@@ -9918,11 +10469,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001408
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-16b6": {
     "profile": {
@@ -9931,7 +10484,9 @@
       "period": "五代十国",
       "identity": "李从厚",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001409,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-16b6",
@@ -9940,7 +10495,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001409
     },
     "story": [
       {
@@ -9983,7 +10539,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000958
+    ]
   },
   "five-dynasties-person-b0db": {
     "profile": {
@@ -9992,7 +10551,9 @@
       "period": "五代十国",
       "identity": "杨光远",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001410,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-b0db",
@@ -10001,7 +10562,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001410
     },
     "story": [
       {
@@ -10044,7 +10606,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000961
+    ]
   },
   "five-dynasties-person-de47": {
     "profile": {
@@ -10053,7 +10618,9 @@
       "period": "五代十国",
       "identity": "石敬瑭",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001411,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-de47",
@@ -10062,11 +10629,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001411
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-2a4a": {
     "profile": {
@@ -10075,7 +10644,9 @@
       "period": "五代十国",
       "identity": "刘知远",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001412,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-2a4a",
@@ -10084,11 +10655,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001412
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-9f86": {
     "profile": {
@@ -10097,7 +10670,9 @@
       "period": "五代十国",
       "identity": "安重荣",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001413,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-9f86",
@@ -10106,7 +10681,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001413
     },
     "story": [
       {
@@ -10149,7 +10725,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000964
+    ]
   },
   "five-dynasties-person-01ef": {
     "profile": {
@@ -10158,7 +10737,9 @@
       "period": "五代十国",
       "identity": "石重贵",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001414,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-01ef",
@@ -10167,11 +10748,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001414
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-9634": {
     "profile": {
@@ -10180,7 +10763,9 @@
       "period": "五代十国",
       "identity": "杜重威",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001415,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-9634",
@@ -10189,7 +10774,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001415
     },
     "story": [
       {
@@ -10232,7 +10818,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000964
+    ]
   },
   "five-dynasties-person-7568": {
     "profile": {
@@ -10241,7 +10830,9 @@
       "period": "五代十国",
       "identity": "李金全",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001416,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-7568",
@@ -10250,7 +10841,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001416
     },
     "story": [
       {
@@ -10293,7 +10885,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000969
+    ]
   },
   "five-dynasties-person-8e1c": {
     "profile": {
@@ -10302,7 +10897,9 @@
       "period": "五代十国",
       "identity": "李璟",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001417,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-8e1c",
@@ -10311,11 +10908,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001417
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-69e4": {
     "profile": {
@@ -10324,7 +10923,9 @@
       "period": "五代十国",
       "identity": "马全节",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001418,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-69e4",
@@ -10333,7 +10934,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001418
     },
     "story": [
       {
@@ -10376,7 +10978,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000969
+    ]
   },
   "five-dynasties-person-8eda": {
     "profile": {
@@ -10385,7 +10990,9 @@
       "period": "五代十国",
       "identity": "李守贞",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001419,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-8eda",
@@ -10394,7 +11001,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001419
     },
     "story": [
       {
@@ -10437,7 +11045,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000974
+    ]
   },
   "five-dynasties-person-830b": {
     "profile": {
@@ -10446,7 +11057,9 @@
       "period": "五代十国",
       "identity": "郭威",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001420,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-830b",
@@ -10455,11 +11068,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001420
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-0ab1": {
     "profile": {
@@ -10468,7 +11083,9 @@
       "period": "五代十国",
       "identity": "赵思绾",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001421,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-0ab1",
@@ -10477,7 +11094,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001421
     },
     "story": [
       {
@@ -10520,7 +11138,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000974
+    ]
   },
   "five-dynasties-person-46a1": {
     "profile": {
@@ -10529,7 +11150,9 @@
       "period": "五代十国",
       "identity": "王峻",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001422,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-46a1",
@@ -10538,7 +11161,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001422
     },
     "story": [
       {
@@ -10580,7 +11204,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000982
+    ]
   },
   "five-dynasties-person-9e8f": {
     "profile": {
@@ -10589,7 +11216,9 @@
       "period": "五代十国",
       "identity": "王朴",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001423,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-9e8f",
@@ -10598,11 +11227,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001423
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-28a6": {
     "profile": {
@@ -10611,7 +11242,9 @@
       "period": "五代十国",
       "identity": "刘言",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001424,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-28a6",
@@ -10620,7 +11253,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001424
     },
     "story": [
       {
@@ -10663,7 +11297,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000983
+    ]
   },
   "five-dynasties-person-bab3": {
     "profile": {
@@ -10672,7 +11309,9 @@
       "period": "五代十国",
       "identity": "柴荣",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001425,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-bab3",
@@ -10681,11 +11320,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001425
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-42f8": {
     "profile": {
@@ -10694,7 +11335,9 @@
       "period": "五代十国",
       "identity": "赵匡胤",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001426,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-42f8",
@@ -10703,11 +11346,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001426
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-7cd5": {
     "profile": {
@@ -10716,7 +11361,9 @@
       "period": "五代十国",
       "identity": "韩通",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001427,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-7cd5",
@@ -10725,11 +11372,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001427
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-d536": {
     "profile": {
@@ -10738,7 +11387,9 @@
       "period": "五代十国",
       "identity": "高继冲",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001428,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-d536",
@@ -10747,11 +11398,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001428
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-1079": {
     "profile": {
@@ -10760,7 +11413,9 @@
       "period": "五代十国",
       "identity": "李煜",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001429,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-1079",
@@ -10769,11 +11424,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001429
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-6bf1": {
     "profile": {
@@ -10782,7 +11439,9 @@
       "period": "五代十国",
       "identity": "刘继恩",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001430,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-6bf1",
@@ -10791,7 +11450,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001430
     },
     "story": [
       {
@@ -10833,7 +11493,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000994
+    ]
   },
   "five-dynasties-person-3308": {
     "profile": {
@@ -10842,7 +11505,9 @@
       "period": "五代十国",
       "identity": "刘继元",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001431,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-3308",
@@ -10851,11 +11516,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001431
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-76e7": {
     "profile": {
@@ -10864,7 +11531,9 @@
       "period": "五代十国",
       "identity": "刘钧",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001432,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-76e7",
@@ -10873,7 +11542,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001432
     },
     "story": [
       {
@@ -10915,7 +11585,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000994
+    ]
   },
   "five-dynasties-person-c4a7": {
     "profile": {
@@ -10924,7 +11597,9 @@
       "period": "五代十国",
       "identity": "孟昶",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001433,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-c4a7",
@@ -10933,11 +11608,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001433
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-38e3": {
     "profile": {
@@ -10946,7 +11623,9 @@
       "period": "五代十国",
       "identity": "王全斌",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001434,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-38e3",
@@ -10955,7 +11634,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001434
     },
     "story": [
       {
@@ -10998,7 +11678,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000995
+    ]
   },
   "five-dynasties-person-21b8": {
     "profile": {
@@ -11007,7 +11690,9 @@
       "period": "五代十国",
       "identity": "窦仪",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001435,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-21b8",
@@ -11016,7 +11701,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001435
     },
     "story": [
       {
@@ -11056,7 +11742,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000996
+    ]
   },
   "five-dynasties-person-9ed5": {
     "profile": {
@@ -11065,7 +11754,9 @@
       "period": "五代十国",
       "identity": "耶律沙",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001436,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-9ed5",
@@ -11074,11 +11765,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001436
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-0a66": {
     "profile": {
@@ -11087,7 +11780,9 @@
       "period": "五代十国",
       "identity": "慕容延钊",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001437,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-0a66",
@@ -11096,7 +11791,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001437
     },
     "story": [
       {
@@ -11153,7 +11849,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001052
+    ]
   },
   "five-dynasties-person-df1c": {
     "profile": {
@@ -11162,7 +11861,9 @@
       "period": "五代十国",
       "identity": "周保权",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001438,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-df1c",
@@ -11171,7 +11872,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001438
     },
     "story": [
       {
@@ -11228,7 +11930,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3001052
+    ]
   },
   "five-dynasties-person-2e7f": {
     "profile": {
@@ -11237,7 +11942,9 @@
       "period": "五代十国",
       "identity": "潘美",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001439,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-2e7f",
@@ -11246,7 +11953,8 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001439
     },
     "story": [
       {
@@ -11290,7 +11998,10 @@
       }
     ],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": [
+      3000998
+    ]
   },
   "five-dynasties-person-5ebe": {
     "profile": {
@@ -11299,7 +12010,9 @@
       "period": "五代十国",
       "identity": "刘鋹",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001440,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-5ebe",
@@ -11308,11 +12021,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001440
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-8f74": {
     "profile": {
@@ -11321,7 +12036,9 @@
       "period": "五代十国",
       "identity": "赵光义",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001441,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-8f74",
@@ -11330,11 +12047,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001441
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-23b6": {
     "profile": {
@@ -11343,7 +12062,9 @@
       "period": "五代十国",
       "identity": "赵廷美",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001442,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-23b6",
@@ -11352,11 +12073,13 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001442
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "five-dynasties-person-e02c": {
     "profile": {
@@ -11365,7 +12088,9 @@
       "period": "五代十国",
       "identity": "钱俶",
       "bio": "见载于five-dynasties相关事件。",
-      "arc": ""
+      "arc": "",
+      "personId": 7001443,
+      "dynastyId": 1000011
     },
     "detail": {
       "id": "five-dynasties-person-e02c",
@@ -11374,10 +12099,12 @@
       "roles": [],
       "lifeStages": [],
       "legacy": "",
-      "sourceNote": ""
+      "sourceNote": "",
+      "personId": 7001443
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   }
 }

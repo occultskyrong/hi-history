@@ -1,0 +1,818 @@
+[
+  {
+    "id": "gy-life-join-liubei",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "亡命涿郡，加入刘备部众",
+    "dateLabel": "时间不详",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "关羽字云长，本字长生，河东解人。他亡命来到涿郡，遇到正在乡里聚集部众的刘备，与张飞一起为刘备抵御敌人。",
+        "claimIds": [
+          8200001,
+          8200002
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100001,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-biebu",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "在平原分统部曲",
+    "dateLabel": "刘备任平原相时；具体年月不详",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100001
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备出任平原相后，关羽与张飞被任为别部司马，分别统领部曲。",
+        "claimIds": [
+          8200003
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100002,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-guard-xiapi",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "留守下邳，行太守事",
+    "dateLabel": "曹操建安五年东征之前",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘备袭杀徐州刺史车胄后，留下关羽守下邳、行太守事，自己回到小沛。",
+        "claimIds": [
+          8200004
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100003,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-captured",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "下邳被俘后任偏将军",
+    "dateLabel": "建安五年（200年）",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100003
+    ],
+    "paragraphs": [
+      {
+        "text": "建安五年，曹操东征刘备。刘备败走投奔袁绍，关羽被曹操俘获，随后被授予偏将军。曹操以厚礼相待。",
+        "claimIds": [
+          8200005,
+          8200006
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000384
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100004,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-baima",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "白马出战，斩颜良",
+    "dateLabel": "建安五年（200年）",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100004
+    ],
+    "paragraphs": [
+      {
+        "text": "袁绍部将颜良进攻白马，曹操派张辽和关羽担任先锋。关羽从远处辨认出颜良的麾盖，策马进入军阵，刺杀颜良并斩首返回。白马之围因此解除。",
+        "claimIds": [
+          8200007,
+          8200008
+        ]
+      },
+      {
+        "text": "此后，曹操上表，关羽被封为汉寿亭侯。",
+        "claimIds": [
+          8200009
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000382
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100005,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-leave-cao",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "封还赏赐，离曹归刘",
+    "dateLabel": "建安五年（200年），白马战后",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100005
+    ],
+    "paragraphs": [
+      {
+        "text": "曹操察觉关羽没有久留的意思，让张辽询问。关羽向张辽表示，自己受到刘备厚恩，不会背弃他，但要先立功报答曹操。张辽将这些话转告曹操。",
+        "claimIds": [
+          8200010
+        ]
+      },
+      {
+        "text": "斩颜良后，曹操又重加赏赐。关羽把所赐财物全部封存，上书告辞，前往袁绍军中寻找刘备。曹操左右请求追赶，曹操没有允许。",
+        "claimIds": [
+          8200011,
+          8200012
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000383
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100006,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-hanjin",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "率舟师在汉津与刘备会合",
+    "dateLabel": "刘表死后，刘备南撤期间；本样本未换算年份",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100006
+    ],
+    "paragraphs": [
+      {
+        "text": "刘表死后，刘备由樊城南撤，另派关羽带领数百艘船，约定在江陵会合。刘备在长坂被曹军追破后，改向汉津，与关羽的船队相遇，渡过沔水；随后与刘琦部会合，一同到达夏口。",
+        "claimIds": [
+          8200013,
+          8200014
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100007,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-jingzhou",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "受任统督荆州",
+    "dateLabel": "刘备西定益州时；本样本未换算年份",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100007
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备收取江南诸郡后，任关羽为襄阳太守、荡寇将军，驻江北。刘备西定益州时，又任关羽统督荆州。",
+        "claimIds": [
+          8200015,
+          8200016
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100008,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-yiyang",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "益阳与鲁肃会谈",
+    "dateLabel": "建安二十年（215年）",
+    "temporal": {
+      "start": {
+        "year": 215,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100008
+    ],
+    "paragraphs": [
+      {
+        "text": "建安二十年，孙权向已取得益州的刘备索取荆州。双方争执后，刘备到公安，命关羽进入益阳。鲁肃驻益阳与关羽相拒，并邀请关羽会面。会谈时双方兵马留在百步之外，诸将只带单刀赴会。",
+        "claimIds": [
+          8200017,
+          8200018
+        ]
+      },
+      {
+        "text": "会面中，鲁肃追问刘备一方为何不肯交还土地。座中有人以土地应归有德者回应，鲁肃大声斥责。关羽起身表示这是国家大事，示意那人离开。刘备遂以湘水为界，双方罢军。",
+        "claimIds": [
+          8200019,
+          8200020
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000402
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100009,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-appointment",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "拒受任命后，经费诗劝说领前将军",
+    "dateLabel": "建安二十四年（219年）",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100009
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备称汉中王后，派费诗授关羽前将军，并假节钺。关羽听说黄忠被任为后将军，不愿与他并列，起初拒绝接受任命。",
+        "claimIds": [
+          8200021,
+          8200022
+        ]
+      },
+      {
+        "text": "费诗以汉高祖用萧何、曹参、陈平、韩信为例，说明成就王业不能只使用一种人才；又指出黄忠是新立战功，而关羽与刘备的亲近关系不能仅按官位比较。费诗表示，若关羽仍不接受，他就回去复命。关羽随后受拜。",
+        "claimIds": [
+          8200023
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000407
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100010,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-rear-troops",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "攻樊期间调后方守兵北上",
+    "dateLabel": "建安二十四年（219年），攻樊期间",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "关羽进攻曹仁驻守的樊城。关羽起初在公安、南郡留下守兵，防备吕蒙。吕蒙称病离开后，关羽逐渐抽调这些兵力赴樊城。",
+        "claimIds": [
+          8200024,
+          8200025
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000407
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100011,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-flood",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "汉水暴涨后，乘船进攻于禁",
+    "dateLabel": "建安二十四年（219年）秋",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100011
+    ],
+    "paragraphs": [
+      {
+        "text": "建安二十四年秋，连日大雨使汉水暴涨，平地水深数丈，于禁所率七军被洪水淹没。于禁与部众登高避水，无处退避。关羽乘大船进攻，于禁投降。",
+        "claimIds": [
+          8200026,
+          8200027
+        ]
+      },
+      {
+        "text": "庞德没有投降，被关羽斩杀。",
+        "claimIds": [
+          8200028
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000407
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100012,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-sizhong",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "率五千步骑救四冢，被徐晃击退",
+    "dateLabel": "建安二十四年（219年），于禁降后",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100012
+    ],
+    "paragraphs": [
+      {
+        "text": "于禁部失利后，徐晃继续增援曹仁。关羽的围军设在围头，另有一支屯于四冢。徐晃扬言进攻围头，却暗中攻击四冢。关羽见四冢将被击破，亲率五千步骑出战。",
+        "claimIds": [
+          8200029,
+          8200030
+        ]
+      },
+      {
+        "text": "徐晃将关羽击退，并跟随退兵冲入围垒，攻破围军；关羽的一部分士卒投入沔水。樊城外围的围困被突破。",
+        "claimIds": [
+          8200031
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000407
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100013,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-jiangling-messengers",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "回军途中遣使江陵，部众离散",
+    "dateLabel": "建安二十四年（219年），樊城退军之后",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100013
+    ],
+    "paragraphs": [
+      {
+        "text": "关羽退军时，孙权一方已经占据江陵并控制军士家属。关羽在返回途中多次派使者与吕蒙联系。使者受到优待，周游城中；回军后，军中私下互相询问，得知家门无恙。",
+        "claimIds": [
+          8200032,
+          8200033
+        ]
+      },
+      {
+        "text": "军士得知家人平安、受到较旧日更好的照顾后，不再愿意继续作战。关羽退向麦城。",
+        "claimIds": [
+          8200034
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000407
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100014,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-death",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "自麦城潜走，被获后遇害",
+    "dateLabel": "建安二十四年十二月（汉历纪年，未换算公历月日）",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": 12,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100014
+    ],
+    "paragraphs": [
+      {
+        "text": "关羽退至麦城后，假意投降，立起旗帜和假人，随后潜行离开，身边仅余十余骑。孙权已派朱然、潘璋截断去路。建安二十四年十二月，潘璋部司马马忠在章乡俘获关羽、关平和赵累等人。",
+        "claimIds": [
+          8200035,
+          8200036
+        ]
+      },
+      {
+        "text": "关羽与关平在临沮被杀。",
+        "claimIds": [
+          8200037
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000407
+    ],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100015,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-health",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "health",
+    "title": "左臂箭伤复发，开臂刮骨",
+    "dateLabel": "时间不详",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "关羽曾被流矢射穿左臂。伤口愈合后，每逢阴雨，臂骨仍会疼痛。医者解释，箭毒已进入骨中，需要剖开手臂、刮去骨上的毒。关羽伸出手臂接受治疗。",
+        "claimIds": [
+          8200038,
+          8200039
+        ]
+      },
+      {
+        "text": "治疗时关羽正在与诸将饮食，手臂流出的血盛满盘器，他仍饮酒食肉，谈笑如常。",
+        "claimIds": [
+          8200040
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100016,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-marriage",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "拒绝孙权为儿子求婚",
+    "dateLabel": "时间不详；《关羽传》列于建安二十四年战事之前事",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "孙权曾派使者向关羽求亲，希望自己的儿子娶关羽的女儿。关羽辱骂使者，拒绝了婚事。",
+        "claimIds": [
+          8200041
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100017,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-reading",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "daily-life",
+    "title": "诵读《左氏传》",
+    "dateLabel": "时间不详",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "《关羽传》裴注引《江表传》称，关羽喜好《左氏传》，大体能够随口诵读。",
+        "claimIds": [
+          8200042
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100018,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-qin-wife",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "请求娶秦宜禄之妻的转引记载",
+    "dateLabel": "吕布被围于下邳时；本样本未换算年份",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "《关羽传》裴注引《蜀记》称，曹操与刘备围攻吕布于下邳时，吕布派秦宜禄求救。关羽向曹操请求娶秦宜禄的妻子，曹操起初答应。临近破城，关羽又几次提出请求，曹操先遣人迎看，随后将她留下。",
+        "claimIds": [
+          8200043,
+          8200044
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100019,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-machao-dispute",
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "social",
+    "title": "马超席会：关羽是否在场",
+    "dateLabel": "马超归附刘备之后；关羽是否参与存在异说",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "《马超传》裴注引《山阳公载记》称，马超与刘备说话时直呼其字，关羽因此请求杀马超；次日席会，关羽与张飞持刀侍立，使马超不再直呼刘备的字。",
+        "claimIds": [
+          8200045
+        ]
+      },
+      {
+        "text": "裴松之随即提出反驳：刘备入蜀时留下关羽镇守荆州，关羽未到益州；关羽听说马超归降后，还曾写信向诸葛亮询问马超的才能，因此不能同时出现在这场席会中。",
+        "claimIds": [
+          8200046
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100020,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-post-title",
+    "personId": 7000470,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "蜀汉追谥壮缪侯",
+    "dateLabel": "景耀三年（260年）秋九月",
+    "temporal": {
+      "start": {
+        "year": 260,
+        "month": 9,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100015
+    ],
+    "paragraphs": [
+      {
+        "text": "景耀三年秋九月，蜀汉追谥关羽。其谥号为壮缪侯。",
+        "claimIds": [
+          8200047,
+          8200048
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100021,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-novel-huaxiong",
+    "personId": 7000470,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "小说中的“温酒斩华雄”",
+    "dateLabel": "后世文学叙事；本轮未核定文本形成时间",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "《三国演义》第五回写关羽主动请战华雄。曹操先斟热酒，关羽请把酒放下，出营迎战；营外鼓声、喊声响起后，他提着华雄的首级返回，酒还温着。",
+        "claimIds": [
+          8200049
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100022,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": "gy-life-novel-yuquan",
+    "personId": 7000470,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "小说中的玉泉山显圣",
+    "dateLabel": "后世文学叙事；本轮未核定文本形成时间",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "《三国演义》第七十七回在关羽死后的情节中写其英魂到玉泉山，并以此展开显圣叙事，随后写当地人立庙奉祀。",
+        "claimIds": [
+          8200050
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "lifeEntryId": 8100023,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  }
+]

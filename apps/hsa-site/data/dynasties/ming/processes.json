@@ -1,6 +1,6 @@
 {
   "ming-1399-jingnan": {
-    "eventId": "ming-1399-jingnan",
+    "eventId": 3001370,
     "title": "靖难之役：削藩冲突至南京政权转换",
     "span": "建文元年—四年（1399—1402）",
     "granularity": "standard",
@@ -8,7 +8,7 @@
     "subevents": [
       {
         "id": "ming-jingnan-01",
-        "parentEventId": "ming-1399-jingnan",
+        "parentEventId": 3001370,
         "sequence": 1,
         "phase": "冲突升级",
         "date": "1398年—1399年六月",
@@ -21,20 +21,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-yunwen",
+            "personId": 7001935,
             "personName": "朱允炆",
             "role": "明建文帝",
             "action": "推动削减藩王权力并处分部分宗王。",
             "target": "诸藩王",
-            "result": "中央与北方藩王的关系急剧恶化。"
+            "result": "中央与北方藩王的关系急剧恶化。",
+            "personSlug": "zhu-yunwen"
           },
           {
-            "personId": "zhu-di",
+            "personId": 7001936,
             "personName": "朱棣",
             "role": "燕王",
             "action": "维持北平军政网络并准备应对中央处置。",
             "target": "北平卫所",
-            "result": "北平成为可持续抵抗的基地。"
+            "result": "北平成为可持续抵抗的基地。",
+            "personSlug": "zhu-di"
           }
         ],
         "consequence": "继承后的权力边界争议转为军事对抗准备。",
@@ -70,11 +72,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000211
       },
       {
         "id": "ming-jingnan-02",
-        "parentEventId": "ming-1399-jingnan",
+        "parentEventId": 3001370,
         "sequence": 2,
         "phase": "北方起兵",
         "date": "1399年七月",
@@ -87,20 +90,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-di",
+            "personId": 7001936,
             "personName": "朱棣",
             "role": "燕王、起兵者",
             "action": "发布起兵主张并调动北平守军与属地资源。",
             "target": "北平军政系统",
-            "result": "靖难之役由政治冲突进入公开内战。"
+            "result": "靖难之役由政治冲突进入公开内战。",
+            "personSlug": "zhu-di"
           },
           {
-            "personId": "zhu-yunwen",
+            "personId": 7001935,
             "personName": "朱允炆",
             "role": "明建文帝",
             "action": "命中央军与地方官员组织讨燕行动。",
             "target": "北方州县",
-            "result": "中央需在北方迅速建立新的战时指挥链。"
+            "result": "中央需在北方迅速建立新的战时指挥链。",
+            "personSlug": "zhu-yunwen"
           }
         ],
         "consequence": "内战扩大为围绕北平、河北和山东交通线的军事竞争。",
@@ -131,11 +136,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000212
       },
       {
         "id": "ming-jingnan-03",
-        "parentEventId": "ming-1399-jingnan",
+        "parentEventId": 3001370,
         "sequence": 3,
         "phase": "北方拉锯",
         "date": "1399年秋—1400年",
@@ -149,20 +155,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-di",
+            "personId": 7001936,
             "personName": "朱棣",
             "role": "燕军统帅",
             "action": "在北平外围组织防守并伺机实施反击。",
             "target": "中央北伐军",
-            "result": "燕军未被迅速消灭，保住了北方基地。"
+            "result": "燕军未被迅速消灭，保住了北方基地。",
+            "personSlug": "zhu-di"
           },
           {
-            "personId": "zhu-yunwen",
+            "personId": 7001935,
             "personName": "朱允炆",
             "role": "明建文帝",
             "action": "持续调遣中央与地方兵力向北方战场集中。",
             "target": "北方战区",
-            "result": "南京朝廷的兵力与财政消耗开始上升。"
+            "result": "南京朝廷的兵力与财政消耗开始上升。",
+            "personSlug": "zhu-yunwen"
           }
         ],
         "consequence": "双方都未能立即结束战争，长期内战的条件形成。",
@@ -193,11 +201,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000213
       },
       {
         "id": "ming-jingnan-04",
-        "parentEventId": "ming-1399-jingnan",
+        "parentEventId": 3001370,
         "sequence": 4,
         "phase": "多线拉锯",
         "date": "1400年—1401年",
@@ -211,20 +220,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-di",
+            "personId": 7001936,
             "personName": "朱棣",
             "role": "燕军统帅",
             "action": "推动军队向山东和南北交通节点机动。",
             "target": "运河沿线城镇",
-            "result": "燕军获得继续南下所需的通道条件。"
+            "result": "燕军获得继续南下所需的通道条件。",
+            "personSlug": "zhu-di"
           },
           {
-            "personId": "zhu-yunwen",
+            "personId": 7001935,
             "personName": "朱允炆",
             "role": "明建文帝",
             "action": "通过中央命令维持地方守御与军粮调度。",
             "target": "山东与运河防线",
-            "result": "中央对多线战场的协调压力持续加重。"
+            "result": "中央对多线战场的协调压力持续加重。",
+            "personSlug": "zhu-yunwen"
           }
         ],
         "consequence": "战事由局部叛乱转化为对全国交通与行政动员能力的竞争。",
@@ -258,11 +269,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000214
       },
       {
         "id": "ming-jingnan-05",
-        "parentEventId": "ming-1399-jingnan",
+        "parentEventId": 3001370,
         "sequence": 5,
         "phase": "南下突破",
         "date": "1402年春—六月",
@@ -276,20 +288,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-di",
+            "personId": 7001936,
             "personName": "朱棣",
             "role": "燕军统帅",
             "action": "率部利用南下通道向长江下游推进。",
             "target": "南京外围防线",
-            "result": "南京面临直接军事威胁。"
+            "result": "南京面临直接军事威胁。",
+            "personSlug": "zhu-di"
           },
           {
-            "personId": "zhu-yunwen",
+            "personId": 7001935,
             "personName": "朱允炆",
             "role": "明建文帝",
             "action": "继续调度守军并试图维持都城防御。",
             "target": "南京守军",
-            "result": "中央防线未能恢复统一有效的抵抗。"
+            "result": "中央防线未能恢复统一有效的抵抗。",
+            "personSlug": "zhu-yunwen"
           }
         ],
         "consequence": "战争的重心移至明初都城与皇位归属本身。",
@@ -320,11 +334,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000215
       },
       {
         "id": "ming-jingnan-06",
-        "parentEventId": "ming-1399-jingnan",
+        "parentEventId": 3001370,
         "sequence": 6,
         "phase": "政权转换",
         "date": "1402年六月",
@@ -337,12 +352,13 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-di",
+            "personId": 7001936,
             "personName": "朱棣",
             "role": "新即位皇帝",
             "action": "进入南京并组织新政权的即位与官僚重组。",
             "target": "南京中央机构",
-            "result": "永乐政权取得都城和法统主张。"
+            "result": "永乐政权取得都城和法统主张。",
+            "personSlug": "zhu-di"
           }
         ],
         "consequence": "建文政权终结，明朝统治中心由永乐政权重新整合。",
@@ -373,12 +389,14 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000216
       }
-    ]
+    ],
+    "processId": 6000034
   },
   "ming-1449-tumu": {
-    "eventId": "ming-1449-tumu",
+    "eventId": 3001402,
     "title": "土木之变：亲征、撤退失序与英宗被俘",
     "span": "正统十四年夏—八月（1449）",
     "granularity": "standard",
@@ -386,7 +404,7 @@
     "subevents": [
       {
         "id": "ming-tumu-01",
-        "parentEventId": "ming-1449-tumu",
+        "parentEventId": 3001402,
         "sequence": 1,
         "phase": "亲征决策",
         "date": "1449年夏",
@@ -399,20 +417,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "明英宗",
             "action": "批准以皇帝亲征方式应对北部危机。",
             "target": "北部边防",
-            "result": "最高统帅随大军离开北京。"
+            "result": "最高统帅随大军离开北京。",
+            "personSlug": "zhu-qizhen"
           },
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "亲征最高统帅",
             "action": "命令京营与随行机构集结出京。",
             "target": "京营",
-            "result": "中央军政资源被集中投入战场。"
+            "result": "中央军政资源被集中投入战场。",
+            "personSlug": "zhu-qizhen"
           }
         ],
         "consequence": "战役风险与皇位安全从一开始即被绑定。",
@@ -441,11 +461,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000217
       },
       {
         "id": "ming-tumu-02",
-        "parentEventId": "ming-1449-tumu",
+        "parentEventId": 3001402,
         "sequence": 2,
         "phase": "亲征决策",
         "date": "1449年七月",
@@ -459,20 +480,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "明英宗",
             "action": "随军北上并维持亲征名义下的最高指挥。",
             "target": "北路行军队列",
-            "result": "军队行动围绕皇帝行营组织。"
+            "result": "军队行动围绕皇帝行营组织。",
+            "personSlug": "zhu-qizhen"
           },
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "亲征最高统帅",
             "action": "批准随行军政机构与辎重依既定路线推进。",
             "target": "行军补给线",
-            "result": "补给和道路压力持续累积。"
+            "result": "补给和道路压力持续累积。",
+            "personSlug": "zhu-qizhen"
           }
         ],
         "consequence": "前线尚未形成稳定优势，军队的机动与后勤问题已被放大。",
@@ -503,11 +526,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000218
       },
       {
         "id": "ming-tumu-03",
-        "parentEventId": "ming-1449-tumu",
+        "parentEventId": 3001402,
         "sequence": 3,
         "phase": "撤退失序",
         "date": "1449年八月上旬",
@@ -521,20 +545,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "明英宗",
             "action": "同意由前线转向返京的军事行动。",
             "target": "返京路线",
-            "result": "战役目标从进攻改为保障大军撤回。"
+            "result": "战役目标从进攻改为保障大军撤回。",
+            "personSlug": "zhu-qizhen"
           },
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "亲征最高统帅",
             "action": "随行营在撤军中继续调整停驻和行进安排。",
             "target": "行营与辎重",
-            "result": "部队面对水源与警戒的双重压力。"
+            "result": "部队面对水源与警戒的双重压力。",
+            "personSlug": "zhu-qizhen"
           }
         ],
         "consequence": "撤军队列在敌方压力下失去原有的节奏和安全纵深。",
@@ -565,11 +591,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000219
       },
       {
         "id": "ming-tumu-04",
-        "parentEventId": "ming-1449-tumu",
+        "parentEventId": 3001402,
         "sequence": 4,
         "phase": "土木危机",
         "date": "1449年八月中旬",
@@ -582,20 +609,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "明英宗",
             "action": "随大军停驻土木堡，并在水源不足、辎重拥塞的情况下留在行营。",
             "target": "土木堡行营",
-            "result": "皇帝与主力军暴露在补给不足的营地。"
+            "result": "皇帝与主力军暴露在补给不足的营地。",
+            "personSlug": "zhu-qizhen"
           },
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "亲征最高统帅",
             "action": "在水源与军阵问题未解决时仍须处理行营安全。",
             "target": "明军主力",
-            "result": "指挥链无法恢复完整的撤退秩序。"
+            "result": "指挥链无法恢复完整的撤退秩序。",
+            "personSlug": "zhu-qizhen"
           }
         ],
         "consequence": "明军失去主动机动空间，战场风险集中到狭窄营地。",
@@ -626,11 +655,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000220
       },
       {
         "id": "ming-tumu-05",
-        "parentEventId": "ming-1449-tumu",
+        "parentEventId": 3001402,
         "sequence": 5,
         "phase": "战场崩溃",
         "date": "1449年八月十五日前后",
@@ -643,20 +673,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "明英宗",
             "action": "在战场溃败中失去对随军主力的有效控制。",
             "target": "明军主力",
-            "result": "明军无法组织完整撤退。"
+            "result": "明军无法组织完整撤退。",
+            "personSlug": "zhu-qizhen"
           },
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "被俘皇帝",
             "action": "被瓦剌军控制，成为对方交涉中的重要对象。",
             "target": "瓦剌军",
-            "result": "北京朝廷失去在位皇帝。"
+            "result": "北京朝廷失去在位皇帝。",
+            "personSlug": "zhu-qizhen"
           }
         ],
         "consequence": "军队损失、皇帝被俘与边防空虚同时出现。",
@@ -685,11 +717,12 @@
           "precision": "month",
           "certainty": "probable"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000221
       },
       {
         "id": "ming-tumu-06",
-        "parentEventId": "ming-1449-tumu",
+        "parentEventId": 3001402,
         "sequence": 6,
         "phase": "危机外溢",
         "date": "1449年八月后",
@@ -702,20 +735,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "被俘皇帝",
             "action": "处于瓦剌控制之下，成为战争与交涉的政治变量。",
             "target": "北京朝廷",
-            "result": "京师无法以其亲自主持军政。"
+            "result": "京师无法以其亲自主持军政。",
+            "personSlug": "zhu-qizhen"
           },
           {
-            "personId": "zhu-qizhen",
+            "personId": 7001939,
             "personName": "朱祁镇",
             "role": "明英宗",
             "action": "其被俘事实触发朝廷重估继承与守御优先顺序。",
             "target": "明朝中央",
-            "result": "北京战时决策链被迫重建。"
+            "result": "北京战时决策链被迫重建。",
+            "personSlug": "zhu-qizhen"
           }
         ],
         "consequence": "京师危机由此进入以守城和新政权合法性为中心的新阶段。",
@@ -744,12 +779,14 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000222
       }
-    ]
+    ],
+    "processId": 6000035
   },
   "ming-1449-beijing-defense": {
-    "eventId": "ming-1449-beijing-defense",
+    "eventId": 3001401,
     "title": "北京保卫战：继承应急与京师守御",
     "span": "正统十四年八月—景泰元年（1449—1450）",
     "granularity": "standard",
@@ -757,7 +794,7 @@
     "subevents": [
       {
         "id": "ming-defense-01",
-        "parentEventId": "ming-1449-beijing-defense",
+        "parentEventId": 3001401,
         "sequence": 1,
         "phase": "应急建制",
         "date": "1449年八月",
@@ -770,20 +807,22 @@
         ],
         "actorActions": [
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "兵部尚书",
             "action": "参与战时决策并主张以北京为守御中心。",
             "target": "北京城防",
-            "result": "朝廷没有立即放弃京师。"
+            "result": "朝廷没有立即放弃京师。",
+            "personSlug": "yu-qian"
           },
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "战时行政组织者",
             "action": "着手评估可调用军队、粮饷和城门防务。",
             "target": "京营与勤王军",
-            "result": "守城计划开始具备执行条件。"
+            "result": "守城计划开始具备执行条件。",
+            "personSlug": "yu-qian"
           }
         ],
         "consequence": "北京守御从一般边防问题变为政权能否延续的问题。",
@@ -812,11 +851,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000223
       },
       {
         "id": "ming-defense-02",
-        "parentEventId": "ming-1449-beijing-defense",
+        "parentEventId": 3001401,
         "sequence": 2,
         "phase": "应急建制",
         "date": "1449年八月",
@@ -829,20 +869,22 @@
         ],
         "actorActions": [
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "兵部尚书",
             "action": "在新皇帝建立后继续把军政资源集中到京师防御。",
             "target": "兵部与京营",
-            "result": "守城措施获得稳定的命令来源。"
+            "result": "守城措施获得稳定的命令来源。",
+            "personSlug": "yu-qian"
           },
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "防御策划者",
             "action": "协调战时行政与城内军民动员安排。",
             "target": "京师行政机构",
-            "result": "防御不再仅是临时的地方自救。"
+            "result": "防御不再仅是临时的地方自救。",
+            "personSlug": "yu-qian"
           }
         ],
         "consequence": "北京形成可持续运作的战时决策链。",
@@ -871,11 +913,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000224
       },
       {
         "id": "ming-defense-03",
-        "parentEventId": "ming-1449-beijing-defense",
+        "parentEventId": 3001401,
         "sequence": 3,
         "phase": "城防组织",
         "date": "1449年八月—九月",
@@ -889,20 +932,22 @@
         ],
         "actorActions": [
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "兵部尚书",
             "action": "调集勤王军并安排其进入京师防御部署。",
             "target": "勤王军",
-            "result": "城防获得持续补充的兵力。"
+            "result": "城防获得持续补充的兵力。",
+            "personSlug": "yu-qian"
           },
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "京师防务主持者",
             "action": "组织城门、粮草和器械的分配与巡守。",
             "target": "北京九门",
-            "result": "守城从临时应对转为分区执行。"
+            "result": "守城从临时应对转为分区执行。",
+            "personSlug": "yu-qian"
           }
         ],
         "consequence": "北京虽兵力受损，仍形成有层次的城市防御。",
@@ -933,11 +978,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000225
       },
       {
         "id": "ming-defense-04",
-        "parentEventId": "ming-1449-beijing-defense",
+        "parentEventId": 3001401,
         "sequence": 4,
         "phase": "城防组织",
         "date": "1449年九月—十月",
@@ -951,20 +997,22 @@
         ],
         "actorActions": [
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "京师防务主持者",
             "action": "督促守军依城门和营垒保持防线。",
             "target": "北京城门",
-            "result": "敌军未能立即突破北京城防。"
+            "result": "敌军未能立即突破北京城防。",
+            "personSlug": "yu-qian"
           },
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "兵部尚书",
             "action": "维持城内军粮、器械和兵员补充的战时协调。",
             "target": "北京军民",
-            "result": "守军能够持续应对外部压力。"
+            "result": "守军能够持续应对外部压力。",
+            "personSlug": "yu-qian"
           }
         ],
         "consequence": "瓦剌取得的野战优势未能直接变成对北京的占领。",
@@ -995,11 +1043,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000226
       },
       {
         "id": "ming-defense-05",
-        "parentEventId": "ming-1449-beijing-defense",
+        "parentEventId": 3001401,
         "sequence": 5,
         "phase": "危机缓解",
         "date": "1449年秋",
@@ -1012,20 +1061,22 @@
         ],
         "actorActions": [
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "京师防务主持者",
             "action": "维持守军不因敌军压力而放弃关键城防。",
             "target": "北京守军",
-            "result": "北京城防保持完整。"
+            "result": "北京城防保持完整。",
+            "personSlug": "yu-qian"
           },
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "兵部尚书",
             "action": "继续保障退敌后的军政恢复与边防调度。",
             "target": "京畿防线",
-            "result": "危机没有演变为都城陷落。"
+            "result": "危机没有演变为都城陷落。",
+            "personSlug": "yu-qian"
           }
         ],
         "consequence": "景帝政权获得实际统治基础，北京避免重演土木战败。",
@@ -1056,11 +1107,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000227
       },
       {
         "id": "ming-defense-06",
-        "parentEventId": "ming-1449-beijing-defense",
+        "parentEventId": 3001401,
         "sequence": 6,
         "phase": "后续张力",
         "date": "1450年",
@@ -1073,20 +1125,22 @@
         ],
         "actorActions": [
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "兵部尚书",
             "action": "在英宗归还后继续服务景帝政权的军政体系。",
             "target": "北京中央机构",
-            "result": "战时形成的新秩序没有立即解体。"
+            "result": "战时形成的新秩序没有立即解体。",
+            "personSlug": "yu-qian"
           },
           {
-            "personId": "yu-qian",
+            "personId": 7001940,
             "personName": "于谦",
             "role": "景泰朝重臣",
             "action": "处理守御后军队与边防的常规化事务。",
             "target": "京畿边防",
-            "result": "北京防御经验转入后续制度和政治争议。"
+            "result": "北京防御经验转入后续制度和政治争议。",
+            "personSlug": "yu-qian"
           }
         ],
         "consequence": "英宗被安置于南宫，景帝继续在位并主持军政。",
@@ -1115,12 +1169,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000228
       }
-    ]
+    ],
+    "processId": 6000036
   },
   "ming-1555-wokou": {
-    "eventId": "ming-1555-wokou",
+    "eventId": 3001439,
     "title": "嘉靖倭患：沿海危机、练兵与浙闽战场",
     "span": "嘉靖三十四年—四十二年（1555—1563）",
     "granularity": "standard",
@@ -1128,7 +1184,7 @@
     "subevents": [
       {
         "id": "ming-wokou-01",
-        "parentEventId": "ming-1555-wokou",
+        "parentEventId": 3001439,
         "sequence": 1,
         "phase": "危机高峰",
         "date": "1555年",
@@ -1142,20 +1198,22 @@
         ],
         "actorActions": [
           {
-            "personId": "qi-jiguang",
+            "personId": 7001946,
             "personName": "戚继光",
             "role": "浙江抗倭将领",
             "action": "进入浙江战区并考察守军训练与沿海防御问题。",
             "target": "浙江沿海",
-            "result": "后续练兵和战法调整获得现场基础。"
+            "result": "后续练兵和战法调整获得现场基础。",
+            "personSlug": "qi-jiguang"
           },
           {
-            "personId": "yu-dayou",
+            "personId": 7001947,
             "personName": "俞大猷",
             "role": "抗倭将领",
             "action": "在东南水陆战场持续统率官军搜剿武装集团。",
             "target": "福建与浙江海域",
-            "result": "朝廷保有经验丰富的机动作战力量。"
+            "result": "朝廷保有经验丰富的机动作战力量。",
+            "personSlug": "yu-dayou"
           }
         ],
         "consequence": "常规卫所难以单独处理跨海、跨省的流动武装。",
@@ -1186,11 +1244,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000229
       },
       {
         "id": "ming-wokou-02",
-        "parentEventId": "ming-1555-wokou",
+        "parentEventId": 3001439,
         "sequence": 2,
         "phase": "危机高峰",
         "date": "1556年—1557年",
@@ -1204,20 +1263,22 @@
         ],
         "actorActions": [
           {
-            "personId": "qi-jiguang",
+            "personId": 7001946,
             "personName": "戚继光",
             "role": "浙江抗倭将领",
             "action": "以募练、纪律和队伍协作为重点整顿部队。",
             "target": "浙江驻军",
-            "result": "浙军逐步形成可重复训练的作战单位。"
+            "result": "浙军逐步形成可重复训练的作战单位。",
+            "personSlug": "qi-jiguang"
           },
           {
-            "personId": "yu-dayou",
+            "personId": 7001947,
             "personName": "俞大猷",
             "role": "抗倭将领",
             "action": "以既有水陆作战经验协助应对流动武装。",
             "target": "东南官军",
-            "result": "不同战区间的军事经验得以流通。"
+            "result": "不同战区间的军事经验得以流通。",
+            "personSlug": "yu-dayou"
           }
         ],
         "consequence": "抗倭从临时征发转向更有组织的训练和协同。",
@@ -1253,11 +1314,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000230
       },
       {
         "id": "ming-wokou-03",
-        "parentEventId": "ming-1555-wokou",
+        "parentEventId": 3001439,
         "sequence": 3,
         "phase": "练兵成形",
         "date": "1558年—1560年",
@@ -1271,20 +1333,22 @@
         ],
         "actorActions": [
           {
-            "personId": "qi-jiguang",
+            "personId": 7001946,
             "personName": "戚继光",
             "role": "练兵主将",
             "action": "把兵员编组、器械配合和纪律要求纳入日常操练。",
             "target": "浙军",
-            "result": "部队在复杂地形中更能保持协同。"
+            "result": "部队在复杂地形中更能保持协同。",
+            "personSlug": "qi-jiguang"
           },
           {
-            "personId": "yu-dayou",
+            "personId": 7001947,
             "personName": "俞大猷",
             "role": "水陆作战将领",
             "action": "推动将水陆机动经验用于沿海清剿与会战。",
             "target": "沿海战区",
-            "result": "官军能够更灵活地应对流动目标。"
+            "result": "官军能够更灵活地应对流动目标。",
+            "personSlug": "yu-dayou"
           }
         ],
         "consequence": "官军逐渐具备主动寻歼而非被动守点的能力。",
@@ -1320,11 +1384,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000231
       },
       {
         "id": "ming-wokou-04",
-        "parentEventId": "ming-1555-wokou",
+        "parentEventId": 3001439,
         "sequence": 4,
         "phase": "浙东反攻",
         "date": "1561年",
@@ -1338,20 +1403,22 @@
         ],
         "actorActions": [
           {
-            "personId": "qi-jiguang",
+            "personId": 7001946,
             "personName": "戚继光",
             "role": "浙江抗倭主将",
             "action": "统率练兵后的部队在台州等地实施连续清剿。",
             "target": "沿海武装集团",
-            "result": "浙江战区的袭扰强度下降。"
+            "result": "浙江战区的袭扰强度下降。",
+            "personSlug": "qi-jiguang"
           },
           {
-            "personId": "yu-dayou",
+            "personId": 7001947,
             "personName": "俞大猷",
             "role": "抗倭将领",
             "action": "维持邻近水陆方向的机动与协防。",
             "target": "东南海域",
-            "result": "敌方难以轻易转移到未设防海域。"
+            "result": "敌方难以轻易转移到未设防海域。",
+            "personSlug": "yu-dayou"
           }
         ],
         "consequence": "浙江战场的主动权开始更多掌握在官军一侧。",
@@ -1382,11 +1449,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000232
       },
       {
         "id": "ming-wokou-05",
-        "parentEventId": "ming-1555-wokou",
+        "parentEventId": 3001439,
         "sequence": 5,
         "phase": "浙闽清剿",
         "date": "1562年",
@@ -1400,20 +1468,22 @@
         ],
         "actorActions": [
           {
-            "personId": "qi-jiguang",
+            "personId": 7001946,
             "personName": "戚继光",
             "role": "抗倭主将",
             "action": "率训练部队向福建战区推进并参与清剿。",
             "target": "福建沿海",
-            "result": "浙军经验被用于跨省战场。"
+            "result": "浙军经验被用于跨省战场。",
+            "personSlug": "qi-jiguang"
           },
           {
-            "personId": "yu-dayou",
+            "personId": 7001947,
             "personName": "俞大猷",
             "role": "水师与陆战将领",
             "action": "组织水陆力量牵制和搜剿可转移的武装集团。",
             "target": "福建港湾",
-            "result": "武装集团的海上转移空间受到压缩。"
+            "result": "武装集团的海上转移空间受到压缩。",
+            "personSlug": "yu-dayou"
           }
         ],
         "consequence": "沿海防务从单点守御逐渐转为跨省网络治理。",
@@ -1444,11 +1514,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000233
       },
       {
         "id": "ming-wokou-06",
-        "parentEventId": "ming-1555-wokou",
+        "parentEventId": 3001439,
         "sequence": 6,
         "phase": "危机缓和",
         "date": "1563年",
@@ -1462,20 +1533,22 @@
         ],
         "actorActions": [
           {
-            "personId": "qi-jiguang",
+            "personId": 7001946,
             "personName": "戚继光",
             "role": "抗倭主将",
             "action": "继续训练戚家军、修筑营堡并部署沿海守备。",
             "target": "东南海防",
-            "result": "浙闽沿海形成可持续轮驻的部分防务力量。"
+            "result": "浙闽沿海形成可持续轮驻的部分防务力量。",
+            "personSlug": "qi-jiguang"
           },
           {
-            "personId": "yu-dayou",
+            "personId": 7001947,
             "personName": "俞大猷",
             "role": "抗倭将领",
             "action": "继续参与东南水陆防务和军队整训。",
             "target": "官军水师",
-            "result": "沿海军事经验得以延续。"
+            "result": "沿海军事经验得以延续。",
+            "personSlug": "yu-dayou"
           }
         ],
         "consequence": "嘉靖倭患高峰下降，东南军政进入常态化防务阶段。",
@@ -1506,12 +1579,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000234
       }
-    ]
+    ],
+    "processId": 6000037
   },
   "ming-1572-zhangjuzheng": {
-    "eventId": "ming-1572-zhangjuzheng",
+    "eventId": 3001450,
     "title": "张居正改革：辅政、考成与财政整饬",
     "span": "隆庆六年—万历十年（1572—1582）",
     "granularity": "standard",
@@ -1519,7 +1594,7 @@
     "subevents": [
       {
         "id": "ming-zhang-01",
-        "parentEventId": "ming-1572-zhangjuzheng",
+        "parentEventId": 3001450,
         "sequence": 1,
         "phase": "辅政起点",
         "date": "1572年",
@@ -1532,20 +1607,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "内阁首辅",
             "action": "参与辅政并整合内阁对政务的处理。",
             "target": "中央官署",
-            "result": "万历初年的决策链保持连续。"
+            "result": "万历初年的决策链保持连续。",
+            "personSlug": "zhang-juzheng"
           },
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "改革主持者",
             "action": "提出以吏治、财政和边防为重点的整饬方向。",
             "target": "六部与地方官",
-            "result": "后续考成与赋役整顿具备政策框架。"
+            "result": "后续考成与赋役整顿具备政策框架。",
+            "personSlug": "zhang-juzheng"
           }
         ],
         "consequence": "幼主时期的政治稳定为连续政策提供窗口。",
@@ -1576,11 +1653,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000235
       },
       {
         "id": "ming-zhang-02",
-        "parentEventId": "ming-1572-zhangjuzheng",
+        "parentEventId": 3001450,
         "sequence": 2,
         "phase": "行政整饬",
         "date": "1573年",
@@ -1593,20 +1671,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "内阁首辅",
             "action": "推动以期限和复核追踪政令执行的考成实践。",
             "target": "六部与地方官",
-            "result": "中央命令的落实被纳入可检查的流程。"
+            "result": "中央命令的落实被纳入可检查的流程。",
+            "personSlug": "zhang-juzheng"
           },
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "考成制度主持者",
             "action": "要求官员就积案、赋役和工程等事项按期呈报。",
             "target": "地方行政",
-            "result": "延误与积压更容易进入上级问责范围。"
+            "result": "延误与积压更容易进入上级问责范围。",
+            "personSlug": "zhang-juzheng"
           }
         ],
         "consequence": "中央行政的执行力提高，同时基层文书负担与压力上升。",
@@ -1637,11 +1717,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000236
       },
       {
         "id": "ming-zhang-03",
-        "parentEventId": "ming-1572-zhangjuzheng",
+        "parentEventId": 3001450,
         "sequence": 3,
         "phase": "行政整饬",
         "date": "1574年—1576年",
@@ -1655,20 +1736,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "内阁首辅",
             "action": "以考成方式督促地方清查赋役与积欠。",
             "target": "各省布政司",
-            "result": "财政征解信息更集中于中央。"
+            "result": "财政征解信息更集中于中央。",
+            "personSlug": "zhang-juzheng"
           },
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "财政整饬主持者",
             "action": "要求对田亩、赋税和拖欠事项实施稽核追征。",
             "target": "地方赋役系统",
-            "result": "国家可支配收入得到阶段性改善。"
+            "result": "国家可支配收入得到阶段性改善。",
+            "personSlug": "zhang-juzheng"
           }
         ],
         "consequence": "改革开始把行政考核转化为可见的财政增收。",
@@ -1702,11 +1785,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000237
       },
       {
         "id": "ming-zhang-04",
-        "parentEventId": "ming-1572-zhangjuzheng",
+        "parentEventId": 3001450,
         "sequence": 4,
         "phase": "财政整饬",
         "date": "1577年—1579年",
@@ -1720,20 +1804,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "内阁首辅",
             "action": "支持地方将分散赋役项目向折银征收整合。",
             "target": "地方征收制度",
-            "result": "中央较易比较和核算地区财赋。"
+            "result": "中央较易比较和核算地区财赋。",
+            "personSlug": "zhang-juzheng"
           },
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "财政改革主持者",
             "action": "以考成压力督促已定改革措施的落实。",
             "target": "地方官员",
-            "result": "赋役调整不再停留在局部倡议。"
+            "result": "赋役调整不再停留在局部倡议。",
+            "personSlug": "zhang-juzheng"
           }
         ],
         "consequence": "赋役和财政之间的衔接更加紧密，中央收入的可预测性提高。",
@@ -1769,11 +1855,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000238
       },
       {
         "id": "ming-zhang-05",
-        "parentEventId": "ming-1572-zhangjuzheng",
+        "parentEventId": 3001450,
         "sequence": 5,
         "phase": "财政整饬",
         "date": "1580年—1581年",
@@ -1787,20 +1874,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "内阁首辅",
             "action": "把财政整饬成果用于维持边防和中央常规支出。",
             "target": "九边与中央国库",
-            "result": "中央短期内的资源调度能力提高。"
+            "result": "中央短期内的资源调度能力提高。",
+            "personSlug": "zhang-juzheng"
           },
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "考成制度主持者",
             "action": "继续以稽核方式压缩积案与拖欠。",
             "target": "地方行政",
-            "result": "改革的执行压力延续到地方官僚层级。"
+            "result": "改革的执行压力延续到地方官僚层级。",
+            "personSlug": "zhang-juzheng"
           }
         ],
         "consequence": "改革同时带来财政改善与政治社会反弹两种后果。",
@@ -1834,11 +1923,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000239
       },
       {
         "id": "ming-zhang-06",
-        "parentEventId": "ming-1572-zhangjuzheng",
+        "parentEventId": 3001450,
         "sequence": 6,
         "phase": "政治反转",
         "date": "1582年后",
@@ -1851,20 +1941,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "已故首辅",
             "action": "其改革安排失去能够协调朝廷与地方的核心推动者。",
             "target": "中央改革网络",
-            "result": "考成与财政整饬的政治支持明显减弱。"
+            "result": "考成与财政整饬的政治支持明显减弱。",
+            "personSlug": "zhang-juzheng"
           },
           {
-            "personId": "zhang-juzheng",
+            "personId": 7001949,
             "personName": "张居正",
             "role": "改革遗产的中心人物",
             "action": "其用人和权力方式成为朝廷重新。",
             "target": "万历朝官僚",
-            "result": "改革效果与个人政治争议被相互缠绕。"
+            "result": "改革效果与个人政治争议被相互缠绕。",
+            "personSlug": "zhang-juzheng"
           }
         ],
         "consequence": "万历初年的高强度改革阶段结束，后续财政困难并未消散。",
@@ -1893,12 +1985,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000240
       }
-    ]
+    ],
+    "processId": 6000038
   },
   "ming-1618-liaodong": {
-    "eventId": "ming-1618-liaodong",
+    "eventId": 3001467,
     "title": "辽东危机：后金开战、萨尔浒失利与辽西收缩",
     "span": "万历四十六年—天启六年（1618—1626）",
     "granularity": "standard",
@@ -1906,7 +2000,7 @@
     "subevents": [
       {
         "id": "ming-liaodong-01",
-        "parentEventId": "ming-1618-liaodong",
+        "parentEventId": 3001467,
         "sequence": 1,
         "phase": "开战与动员",
         "date": "1618年",
@@ -1919,20 +2013,22 @@
         ],
         "actorActions": [
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金汗",
             "action": "发布七大恨并以此组织对明作战的政治动员。",
             "target": "明朝辽东",
-            "result": "后金把边境冲突提升为公开战争。"
+            "result": "后金把边境冲突提升为公开战争。",
+            "personSlug": "nurhaci"
           },
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金军事统帅",
             "action": "调动已整合的旗军向明朝边境施压。",
             "target": "辽东城镇",
-            "result": "明廷必须重新配置辽东防务。"
+            "result": "明廷必须重新配置辽东防务。",
+            "personSlug": "nurhaci"
           }
         ],
         "consequence": "辽东成为明朝军事、财政与政治资源的核心压力点。",
@@ -1963,11 +2059,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000241
       },
       {
         "id": "ming-liaodong-02",
-        "parentEventId": "ming-1618-liaodong",
+        "parentEventId": 3001467,
         "sequence": 2,
         "phase": "萨尔浒战役",
         "date": "1619年春",
@@ -1981,20 +2078,22 @@
         ],
         "actorActions": [
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金军事统帅",
             "action": "判断明军多路分进的时间差并集中兵力应对。",
             "target": "明军各路",
-            "result": "后金获得逐路打击的行动条件。"
+            "result": "后金获得逐路打击的行动条件。",
+            "personSlug": "nurhaci"
           },
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金汗",
             "action": "以中心据点为依托维持内部动员与信息传递。",
             "target": "后金旗军",
-            "result": "后金能够在局部战场集中优势。"
+            "result": "后金能够在局部战场集中优势。",
+            "personSlug": "nurhaci"
           }
         ],
         "consequence": "会师未成的风险逐渐高于兵力数字带来的优势。",
@@ -2023,11 +2122,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000242
       },
       {
         "id": "ming-liaodong-03",
-        "parentEventId": "ming-1618-liaodong",
+        "parentEventId": 3001467,
         "sequence": 3,
         "phase": "萨尔浒战役",
         "date": "1619年三月",
@@ -2041,20 +2141,22 @@
         ],
         "actorActions": [
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金军事统帅",
             "action": "集中旗军对孤立推进的明军实施连续攻击。",
             "target": "明军各路",
-            "result": "明军多路计划被逐步击破。"
+            "result": "明军多路计划被逐步击破。",
+            "personSlug": "nurhaci"
           },
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金汗",
             "action": "利用战果巩固后金对辽东战场的主动权。",
             "target": "辽东防线",
-            "result": "后金能够继续向明朝城镇施压。"
+            "result": "后金能够继续向明朝城镇施压。",
+            "personSlug": "nurhaci"
           }
         ],
         "consequence": "明廷失去速决条件，辽东战争转入长期消耗。",
@@ -2085,11 +2187,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000243
       },
       {
         "id": "ming-liaodong-04",
-        "parentEventId": "ming-1618-liaodong",
+        "parentEventId": 3001467,
         "sequence": 4,
         "phase": "辽东收缩",
         "date": "1621年",
@@ -2103,20 +2206,22 @@
         ],
         "actorActions": [
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金军事统帅",
             "action": "继续向辽东重要城镇施加军事压力并组织进攻。",
             "target": "沈阳与辽阳",
-            "result": "明朝辽东纵深防线遭到破坏。"
+            "result": "明朝辽东纵深防线遭到破坏。",
+            "personSlug": "nurhaci"
           },
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金汗",
             "action": "把战场控制转化为后金的驻守与资源动员。",
             "target": "辽东城镇",
-            "result": "后金获得更接近辽西的行动基础。"
+            "result": "后金获得更接近辽西的行动基础。",
+            "personSlug": "nurhaci"
           }
         ],
         "consequence": "明廷的辽东经营由进攻转为守住辽西交通走廊。",
@@ -2147,11 +2252,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000244
       },
       {
         "id": "ming-liaodong-05",
-        "parentEventId": "ming-1618-liaodong",
+        "parentEventId": 3001467,
         "sequence": 5,
         "phase": "辽东收缩",
         "date": "1622年—1625年",
@@ -2165,20 +2271,22 @@
         ],
         "actorActions": [
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金汗",
             "action": "利用辽东占领区补充兵员、粮食和对明作战资源。",
             "target": "辽东占领区",
-            "result": "后金具备继续向辽西施压的基础。"
+            "result": "后金具备继续向辽西施压的基础。",
+            "personSlug": "nurhaci"
           },
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金军事统帅",
             "action": "调整行动方向以威胁辽西城镇与交通节点。",
             "target": "辽西走廊",
-            "result": "明廷不得不集中资源固守关宁线。"
+            "result": "明廷不得不集中资源固守关宁线。",
+            "personSlug": "nurhaci"
           }
         ],
         "consequence": "辽东战争成为晚明财政和中央政治的持续负担。",
@@ -2214,11 +2322,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000245
       },
       {
         "id": "ming-liaodong-06",
-        "parentEventId": "ming-1618-liaodong",
+        "parentEventId": 3001467,
         "sequence": 6,
         "phase": "宁远暂稳",
         "date": "1626年",
@@ -2231,20 +2340,22 @@
         ],
         "actorActions": [
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金军事统帅",
             "action": "对宁远实施进攻并在城防阻滞下调整部署。",
             "target": "宁远城防",
-            "result": "后金未能当即突破辽西关键节点。"
+            "result": "后金未能当即突破辽西关键节点。",
+            "personSlug": "nurhaci"
           },
           {
-            "personId": "nurhaci",
+            "personId": 7001953,
             "personName": "努尔哈赤",
             "role": "后金汗",
             "action": "评估攻城受阻后的战争资源与后续方向。",
             "target": "后金旗军",
-            "result": "辽西战局进入短暂对峙。"
+            "result": "辽西战局进入短暂对峙。",
+            "personSlug": "nurhaci"
           }
         ],
         "consequence": "明廷暂保辽西走廊，但辽东危机并未结束。",
@@ -2275,12 +2386,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000246
       }
-    ]
+    ],
+    "processId": 6000039
   },
   "ming-1628-peasant-war": {
-    "eventId": "ming-1628-peasant-war",
+    "eventId": 3001476,
     "title": "农民战争扩展：灾荒、军饷危机与大顺壮大",
     "span": "崇祯元年—十六年（1628—1643）",
     "granularity": "standard",
@@ -2288,7 +2401,7 @@
     "subevents": [
       {
         "id": "ming-peasant-01",
-        "parentEventId": "ming-1628-peasant-war",
+        "parentEventId": 3001476,
         "sequence": 1,
         "phase": "危机起点",
         "date": "1628年",
@@ -2302,20 +2415,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "早期流动作战集团首领",
             "action": "在陕北社会危机中加入并组织流动作战力量。",
             "target": "陕北地区",
-            "result": "他成为多个起事首领中的一员。"
+            "result": "他成为多个起事首领中的一员。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "要求地方与中央官员处置灾情、治安和军饷问题。",
             "target": "陕西等地",
-            "result": "朝廷开始以军事与行政手段应对扩散风险。"
+            "result": "朝廷开始以军事与行政手段应对扩散风险。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "地方生计危机被迅速武装化，常规治安体系承压。",
@@ -2346,11 +2461,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000247
       },
       {
         "id": "ming-peasant-02",
-        "parentEventId": "ming-1628-peasant-war",
+        "parentEventId": 3001476,
         "sequence": 2,
         "phase": "跨省流动",
         "date": "1629年—1631年",
@@ -2364,20 +2480,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "流动作战集团首领",
             "action": "率部在西北与中原边缘地区转移并吸纳人员。",
             "target": "跨省行军路线",
-            "result": "集团在竞争中维持生存与机动能力。"
+            "result": "集团在竞争中维持生存与机动能力。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "下令各地官军追剿并要求地方协同防堵。",
             "target": "地方官军",
-            "result": "中央对跨省战争的财政与指挥负担增加。"
+            "result": "中央对跨省战争的财政与指挥负担增加。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "危机不再局限于灾区，而成为广泛的治安和军政问题。",
@@ -2413,11 +2531,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000248
       },
       {
         "id": "ming-peasant-03",
-        "parentEventId": "ming-1628-peasant-war",
+        "parentEventId": 3001476,
         "sequence": 3,
         "phase": "跨省流动",
         "date": "1633年—1635年",
@@ -2431,20 +2550,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "流动作战集团首领",
             "action": "在多支武装的会合与分散中维持自身部队的机动。",
             "target": "中原西部",
-            "result": "其集团逐步获得独立的组织能力。"
+            "result": "其集团逐步获得独立的组织能力。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "持续任命将领并要求各省联合围剿。",
             "target": "各省官军",
-            "result": "军事调度高度依赖难以持续的地方协同。"
+            "result": "军事调度高度依赖难以持续的地方协同。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "战争由阶段性叛乱转为消耗中央财政和军队的长期冲突。",
@@ -2478,11 +2599,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000249
       },
       {
         "id": "ming-peasant-04",
-        "parentEventId": "ming-1628-peasant-war",
+        "parentEventId": 3001476,
         "sequence": 4,
         "phase": "战略重组",
         "date": "1636年—1639年",
@@ -2496,20 +2618,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "流动作战集团首领",
             "action": "在受挫后调整活动区域并重新组织部众。",
             "target": "西北与湖广边缘",
-            "result": "集团避免被一次性消灭。"
+            "result": "集团避免被一次性消灭。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "持续向内地战场投入将领、军饷和诏令。",
             "target": "内地防务",
-            "result": "中央对内战的资源投入不断扩大。"
+            "result": "中央对内战的资源投入不断扩大。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "军事受挫未能根除流动作战，反而延长了明廷的消耗。",
@@ -2545,11 +2669,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000250
       },
       {
         "id": "ming-peasant-05",
-        "parentEventId": "ming-1628-peasant-war",
+        "parentEventId": 3001476,
         "sequence": 5,
         "phase": "战略重组",
         "date": "1640年—1642年",
@@ -2563,20 +2688,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "农民军首领",
             "action": "利用战区供给与人力危机扩充部众并夺取要点。",
             "target": "中原与西北",
-            "result": "其集团从流动队伍转向更大规模的政治军事力量。"
+            "result": "其集团从流动队伍转向更大规模的政治军事力量。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "试图在辽东和内地战争之间调配有限财力与兵力。",
             "target": "明朝中央",
-            "result": "多线资源竞争进一步削弱地方防御。"
+            "result": "多线资源竞争进一步削弱地方防御。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "李自成集团取得更大行动纵深，明朝内地防线持续被拉薄。",
@@ -2612,11 +2739,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000251
       },
       {
         "id": "ming-peasant-06",
-        "parentEventId": "ming-1628-peasant-war",
+        "parentEventId": 3001476,
         "sequence": 6,
         "phase": "政权建构",
         "date": "1643年",
@@ -2629,20 +2757,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺政权建立者",
             "action": "控制西安并以大顺名义组织官职和军事动员。",
             "target": "西安",
-            "result": "集团具备向北京推进的政治与补给基础。"
+            "result": "集团具备向北京推进的政治与补给基础。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "面对西北核心城市失守继续筹划守京与调兵。",
             "target": "明朝中央",
-            "result": "北京防务与地方援军问题更加紧迫。"
+            "result": "北京防务与地方援军问题更加紧迫。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "农民战争进入以政权竞争而非单纯流动作战为主的阶段。",
@@ -2671,12 +2801,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000252
       }
-    ]
+    ],
+    "processId": 6000040
   },
   "ming-1644-beijing": {
-    "eventId": "ming-1644-beijing",
+    "eventId": 3001485,
     "title": "李自成入京：大顺东进与北京中央政权崩解",
     "span": "崇祯十七年正月—三月（1644）",
     "granularity": "standard",
@@ -2684,7 +2816,7 @@
     "subevents": [
       {
         "id": "ming-beijing-01",
-        "parentEventId": "ming-1644-beijing",
+        "parentEventId": 3001485,
         "sequence": 1,
         "phase": "东进准备",
         "date": "1644年正月",
@@ -2698,20 +2830,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺政权建立者",
             "action": "整合西安周边军粮和部队，准备向东推进。",
             "target": "大顺军",
-            "result": "大顺具备进攻北京的行动基础。"
+            "result": "大顺具备进攻北京的行动基础。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "继续试图筹集守京军饷并调动可用兵力。",
             "target": "北京守军",
-            "result": "中央防务仍受资源匮乏限制。"
+            "result": "中央防务仍受资源匮乏限制。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "北京从遥远都城变成大顺可直接威胁的战略目标。",
@@ -2742,11 +2876,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000253
       },
       {
         "id": "ming-beijing-02",
-        "parentEventId": "ming-1644-beijing",
+        "parentEventId": 3001485,
         "sequence": 2,
         "phase": "东进推进",
         "date": "1644年二月",
@@ -2760,20 +2895,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺军统帅",
             "action": "率军沿东进路线连续压迫城镇和交通节点。",
             "target": "山西与京畿道路",
-            "result": "北京外围的缓冲空间被压缩。"
+            "result": "北京外围的缓冲空间被压缩。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "命地方守军与援军设法阻滞大顺军推进。",
             "target": "外线守军",
-            "result": "防务命令难以弥补兵员与补给不足。"
+            "result": "防务命令难以弥补兵员与补给不足。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "明朝外线难以形成稳定纵深，北京开始直接面临军事威胁。",
@@ -2804,11 +2941,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000254
       },
       {
         "id": "ming-beijing-03",
-        "parentEventId": "ming-1644-beijing",
+        "parentEventId": 3001485,
         "sequence": 3,
         "phase": "京畿突破",
         "date": "1644年三月中旬",
@@ -2822,20 +2960,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺军统帅",
             "action": "推进至京畿关隘和北京外围，压缩守军行动空间。",
             "target": "北京外线",
-            "result": "大顺军获得直接围逼北京的条件。"
+            "result": "大顺军获得直接围逼北京的条件。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "催促守军、官员和可能援军加强京师防御。",
             "target": "北京守军",
-            "result": "城内对援军及时到达的信心继续下降。"
+            "result": "城内对援军及时到达的信心继续下降。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "北京由战略后方变成孤立的前线城市。",
@@ -2866,11 +3006,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000255
       },
       {
         "id": "ming-beijing-04",
-        "parentEventId": "ming-1644-beijing",
+        "parentEventId": 3001485,
         "sequence": 4,
         "phase": "京畿突破",
         "date": "1644年三月十八日",
@@ -2884,20 +3025,22 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "在大顺军逼近时继续督促守军和官员维持京师防御。",
             "target": "北京九门",
-            "result": "守城命令未能恢复完整的指挥链。"
+            "result": "守城命令未能恢复完整的指挥链。",
+            "personSlug": "zhu-youjian"
           },
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺军统帅",
             "action": "令部队在城外保持压力并准备进入北京。",
             "target": "北京城外",
-            "result": "北京守军的防御选择空间进一步缩小。"
+            "result": "北京守军的防御选择空间进一步缩小。",
+            "personSlug": "li-zicheng"
           }
         ],
         "consequence": "城市的军事防线与行政秩序同时接近崩溃。",
@@ -2928,11 +3071,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000256
       },
       {
         "id": "ming-beijing-05",
-        "parentEventId": "ming-1644-beijing",
+        "parentEventId": 3001485,
         "sequence": 5,
         "phase": "中央崩解",
         "date": "1644年三月十九日",
@@ -2946,20 +3090,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺军统帅",
             "action": "率大顺军进入北京并接管都城主要空间。",
             "target": "北京城",
-            "result": "大顺取得北京中央城市控制权。"
+            "result": "大顺取得北京中央城市控制权。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "明崇祯帝",
             "action": "在北京失守后于煤山自尽。",
             "target": "煤山",
-            "result": "北京中央政权失去在位皇帝。"
+            "result": "北京中央政权失去在位皇帝。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "明朝在北京的中央政权结束，华北进入新的多方竞争。",
@@ -2990,11 +3136,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000257
       },
       {
         "id": "ming-beijing-06",
-        "parentEventId": "ming-1644-beijing",
+        "parentEventId": 3001485,
         "sequence": 6,
         "phase": "中央崩解",
         "date": "1644年三月下旬",
@@ -3008,20 +3155,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺政权首领",
             "action": "尝试接管北京官署、军纪与城市秩序。",
             "target": "北京中央机构",
-            "result": "大顺面临把军事胜利转化为常态治理的压力。"
+            "result": "大顺面临把军事胜利转化为常态治理的压力。",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "zhu-youjian",
+            "personId": 7001956,
             "personName": "朱由检",
             "role": "已故明崇祯帝",
             "action": "其死亡使北京中央政权无法再以其名义发出统一命令。",
             "target": "明朝遗臣",
-            "result": "明遗臣与宗室转向其他地区重建政治中心。"
+            "result": "明遗臣与宗室转向其他地区重建政治中心。",
+            "personSlug": "zhu-youjian"
           }
         ],
         "consequence": "北京失守成为多政权竞争的新起点，而非全部明朝力量即时消失。",
@@ -3052,12 +3201,14 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000258
       }
-    ]
+    ],
+    "processId": 6000041
   },
   "ming-1644-shanhaiguan": {
-    "eventId": "ming-1644-shanhaiguan",
+    "eventId": 3001487,
     "title": "山海关之战：北京失守后的谈判、结盟与清军入关",
     "span": "崇祯十七年三月—五月（1644）",
     "overview": "1644年三月至五月，北京失守、李自成接管京师、吴军处境变化、双方接触破裂、吴三桂向多尔衮求援、关前会战与清军进入北京先后发生。",
@@ -3077,28 +3228,31 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺皇帝、北京接收者",
             "action": "进入北京并接管明朝中央官署，派人争取北方将领归附。",
             "result": "大顺取得首都。",
-            "target": "明朝官员与地方军"
+            "target": "明朝官员与地方军",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "wu-sangui",
+            "personId": 7001961,
             "personName": "吴三桂",
             "role": "山海关方向明军将领",
             "action": "在原中央覆亡后暂停既定调动，评估向大顺归附或另寻支持。",
             "result": "山海关主力成为多方争夺的独立军事资源。",
-            "target": "大顺与清军"
+            "target": "大顺与清军",
+            "personSlug": "wu-sangui"
           },
           {
-            "personId": "dorgon",
+            "personId": 7001962,
             "personName": "多尔衮",
             "role": "清摄政王、关外清军统帅",
             "action": "关注北京和山海关局势，准备利用明朝中央崩溃形成的机会。",
             "result": "清军获得通过谈判或战争进入关内的战略窗口。",
-            "target": "山海关防线"
+            "target": "山海关防线",
+            "personSlug": "dorgon"
           }
         ],
         "consequence": "三方力量在山海关—北京轴线上重新定位，吴三桂的军队成为决定入关通道的关键。",
@@ -3106,7 +3260,7 @@
         "disputes": [
           "吴三桂收到北京消息的具体日次和最初意图有不同记载，不以传奇动机定论。"
         ],
-        "parentEventId": "ming-1644-shanhaiguan",
+        "parentEventId": 3001487,
         "sequence": 1,
         "evidence": [
           {
@@ -3131,7 +3285,8 @@
           "precision": "month",
           "certainty": "probable"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000259
       },
       {
         "id": "ming-shanhai-02",
@@ -3147,28 +3302,31 @@
         ],
         "actorActions": [
           {
-            "personId": "wu-sangui",
+            "personId": 7001961,
             "personName": "吴三桂",
             "role": "山海关守将",
             "action": "与大顺使者接触并一度率军向北京方向移动，同时保留部队控制。",
             "result": "归附尚未完成，吴军仍可返回山海关改变选择。",
-            "target": "大顺政权"
+            "target": "大顺政权",
+            "personSlug": "wu-sangui"
           },
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺皇帝",
             "action": "派人招降吴三桂并接管其在京关系网络。",
             "result": "大顺试图不经大战取得山海关，但处置方式削弱双方互信。",
-            "target": "吴三桂及其家属"
+            "target": "吴三桂及其家属",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "dorgon",
+            "personId": 7001962,
             "personName": "多尔衮",
             "role": "清摄政王",
             "action": "继续在关外集结并观察大顺与吴军关系。",
             "result": "清军避免过早投入，等待可利用的联盟裂口。",
-            "target": "关内局势"
+            "target": "关内局势",
+            "personSlug": "dorgon"
           }
         ],
         "consequence": "吴三桂没有被大顺稳定接收，双方由谈判转向军事敌对。",
@@ -3176,7 +3334,7 @@
         "disputes": [
           "陈圆圆故事不足以解释军事和政治选择，家属安全、追赃、军权与长期敌我关系都应并列。"
         ],
-        "parentEventId": "ming-1644-shanhaiguan",
+        "parentEventId": 3001487,
         "sequence": 2,
         "evidence": [
           {
@@ -3201,7 +3359,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000260
       },
       {
         "id": "ming-shanhai-03",
@@ -3217,28 +3376,31 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺皇帝、东征统帅",
             "action": "率大顺军向山海关推进，试图在清军介入前解决吴三桂。",
             "result": "关前形成迫近的主力会战，大顺离开北京中枢投入东线。",
-            "target": "吴三桂军"
+            "target": "吴三桂军",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "wu-sangui",
+            "personId": 7001961,
             "personName": "吴三桂",
             "role": "山海关守将",
             "action": "固守关门并派使者向多尔衮请求援军。",
             "result": "吴军获得可能的外部支援，但必须接受清方条件。",
-            "target": "多尔衮"
+            "target": "多尔衮",
+            "personSlug": "wu-sangui"
           },
           {
-            "personId": "dorgon",
+            "personId": 7001962,
             "personName": "多尔衮",
             "role": "清摄政王",
             "action": "接收吴三桂求援并加速向山海关推进。",
             "result": "清军由观察者转成即将进入关内战争的参与者。",
-            "target": "吴三桂使者"
+            "target": "吴三桂使者",
+            "personSlug": "dorgon"
           }
         ],
         "consequence": "山海关危机从大顺与吴军冲突转成三方军事政治博弈。",
@@ -3246,7 +3408,7 @@
         "disputes": [
           "求援书信、称臣程序和双方具体承诺存在文本差异。"
         ],
-        "parentEventId": "ming-1644-shanhaiguan",
+        "parentEventId": 3001487,
         "sequence": 3,
         "evidence": [
           {
@@ -3271,7 +3433,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000261
       },
       {
         "id": "ming-shanhai-04",
@@ -3287,34 +3450,37 @@
         ],
         "actorActions": [
           {
-            "personId": "dorgon",
+            "personId": 7001962,
             "personName": "多尔衮",
             "role": "清摄政王、清军统帅",
             "action": "要求吴三桂接受清方政治条件，并安排清军通过山海关参战。",
             "result": "清军取得合法化入关的盟友与通道。",
-            "target": "吴三桂军"
+            "target": "吴三桂军",
+            "personSlug": "dorgon"
           },
           {
-            "personId": "wu-sangui",
+            "personId": 7001961,
             "personName": "吴三桂",
             "role": "山海关守将",
             "action": "接受清方条件并开放关门，与清军协调对大顺作战。",
             "result": "吴军暂时避免孤军作战，同时失去完全独立的战略位置。",
-            "target": "清军"
+            "target": "清军",
+            "personSlug": "wu-sangui"
           },
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺皇帝",
             "action": "在关前部署主力，准备击败吴军。",
             "result": "大顺军即将面对人数和战术构成发生变化的联军。",
-            "target": "山海关守军"
+            "target": "山海关守军",
+            "personSlug": "li-zicheng"
           }
         ],
         "consequence": "清军正式进入关内战场，吴军与清军的合作关系在战斗前成立。",
         "transition": "吴军先与大顺军交战，多尔衮选择在双方消耗后投入清军主力。",
         "disputes": [],
-        "parentEventId": "ming-1644-shanhaiguan",
+        "parentEventId": 3001487,
         "sequence": 4,
         "evidence": [
           {
@@ -3339,7 +3505,8 @@
           "precision": "month",
           "certainty": "probable"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000262
       },
       {
         "id": "ming-shanhai-05",
@@ -3355,28 +3522,31 @@
         ],
         "actorActions": [
           {
-            "personId": "wu-sangui",
+            "personId": 7001961,
             "personName": "吴三桂",
             "role": "联军前线将领",
             "action": "率吴军与大顺主力正面交战并维持关门控制。",
             "result": "吴军承受重大压力。",
-            "target": "大顺军"
+            "target": "大顺军",
+            "personSlug": "wu-sangui"
           },
           {
-            "personId": "dorgon",
+            "personId": 7001962,
             "personName": "多尔衮",
             "role": "清军统帅",
             "action": "在战斗进行中投入清军机动兵力攻击大顺军侧翼。",
             "result": "联军取得战场主动，大顺阵线开始后撤。",
-            "target": "大顺军侧翼"
+            "target": "大顺军侧翼",
+            "personSlug": "dorgon"
           },
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺皇帝、军队统帅",
             "action": "组织关前进攻并在联军合击后撤向北京。",
             "result": "大顺未能夺取山海关，首都防守和政权接收成果受到直接威胁。",
-            "target": "吴清联军"
+            "target": "吴清联军",
+            "personSlug": "li-zicheng"
           }
         ],
         "consequence": "山海关通道被清吴联军掌握，清军可以沿京畿道路继续西进。",
@@ -3384,7 +3554,7 @@
         "disputes": [
           "双方兵力、伤亡和沙尘天气作用有不同叙述。"
         ],
-        "parentEventId": "ming-1644-shanhaiguan",
+        "parentEventId": 3001487,
         "sequence": 5,
         "evidence": [
           {
@@ -3409,7 +3579,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000263
       },
       {
         "id": "ming-shanhai-06",
@@ -3425,34 +3596,37 @@
         ],
         "actorActions": [
           {
-            "personId": "li-zicheng",
+            "personId": 7001955,
             "personName": "李自成",
             "role": "大顺皇帝",
             "action": "撤回北京并在清吴军逼近前向西转移主力。",
             "result": "大顺失去首都，但继续在山西、陕西方向作战。",
-            "target": "北京与西撤路线"
+            "target": "北京与西撤路线",
+            "personSlug": "li-zicheng"
           },
           {
-            "personId": "dorgon",
+            "personId": 7001962,
             "personName": "多尔衮",
             "role": "清摄政王",
             "action": "率清军进入北京、接管明朝旧官署并筹备清廷迁入。",
             "result": "清朝获得全国政治中心，入关目标超出原先援吴。",
-            "target": "北京官署与军民"
+            "target": "北京官署与军民",
+            "personSlug": "dorgon"
           },
           {
-            "personId": "wu-sangui",
+            "personId": 7001961,
             "personName": "吴三桂",
             "role": "清方盟军将领",
             "action": "随联军入关并继续追击大顺军。",
             "result": "吴军被纳入清朝军事体系，个人选择转化为长期政治归属。",
-            "target": "李自成军"
+            "target": "李自成军",
+            "personSlug": "wu-sangui"
           }
         ],
         "consequence": "北京由大顺转入清朝控制，1644年的政权竞争进入清、大顺、南明及地方武装并存阶段。",
         "transition": "下一阶段不再只是山海关战役，而是清廷迁都、追击大顺和南明建立各自中枢。",
         "disputes": [],
-        "parentEventId": "ming-1644-shanhaiguan",
+        "parentEventId": 3001487,
         "sequence": 6,
         "evidence": [
           {
@@ -3477,8 +3651,10 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000264
       }
-    ]
+    ],
+    "processId": 6000042
   }
 }

@@ -117,14 +117,26 @@ const shardData = new Map(await Promise.all(dynastyDirs.map(async (dynastyId) =>
 })));
 const sharedPeople = await readJson(path.join(DATA_ROOT, 'shared', 'people.json'));
 const globalPeopleById = new Map();
+// ADR-0002：actorActions.personId 已改为整型主键，另建整型索引供引用解析
+const globalPeopleByIntId = new Map();
 const globalProcesses = new Map();
 const globalEvents = new Map();
 for (const [dynastyId, data] of shardData) {
   for (const event of data.events) globalEvents.set(event.id, { ...event, dynastyId });
-  for (const [eventId, process] of Object.entries(data.processes)) globalProcesses.set(eventId, { ...process, dynastyId });
+  // ADR-0002：过程同时按事件 slug 与整型 eventId 登记，便于整型外键解析
+  for (const [eventId, process] of Object.entries(data.processes)) {
+    const record = { ...process, dynastyId };
+    globalProcesses.set(eventId, record);
+    if (Number.isInteger(process.eventId)) globalProcesses.set(process.eventId, record);
+  }
   for (const [personId, person] of Object.entries(data.people)) {
     if (!globalPeopleById.has(personId)) globalPeopleById.set(personId, []);
     globalPeopleById.get(personId).push({ person, dynastyId });
+    const intId = person?.profile?.personId;
+    if (Number.isInteger(intId)) {
+      if (!globalPeopleByIntId.has(intId)) globalPeopleByIntId.set(intId, []);
+      globalPeopleByIntId.get(intId).push({ person, dynastyId });
+    }
   }
 }
 for (const [personId, person] of Object.entries(sharedPeople)) {
@@ -215,7 +227,7 @@ for (const dynastyId of dynastyDirs) {
     }
     for (const subevent of process?.subevents || []) {
       for (const [actionIndex, action] of (subevent.actorActions || []).entries()) {
-        const personCandidates = globalPeopleById.get(action.personId) || [];
+        const personCandidates = (Number.isInteger(action.personId) ? globalPeopleByIntId.get(action.personId) : globalPeopleById.get(action.personId)) || [];
         if (!personCandidates.length) {
           counts.actorPersonMissing += 1;
           byDynasty[dynastyId].actorPersonMissing += 1;
@@ -227,7 +239,7 @@ for (const dynastyId of dynastyDirs) {
         }
         const projected = personCandidates.some(({ person }) => person?.processActions?.some((item) => item.processId === process.eventId
           && item.processTitle === process.title
-          && item.subEventId === subevent.id
+          && (item.subEventId === subevent.id || item.subEventId === subevent.subEventId)
           && item.date === subevent.date
           && item.title === subevent.title
           && item.role === action.role
@@ -247,11 +259,11 @@ for (const [personId, candidates] of globalPeopleById) {
   for (const { person, dynastyId } of candidates) {
     for (const [actionIndex, action] of (person.processActions || []).entries()) {
       const process = globalProcesses.get(action.processId);
-      const subevent = process?.subevents?.find((item) => item.id === action.subEventId);
+      const subevent = process?.subevents?.find((item) => item.id === action.subEventId || item.subEventId === action.subEventId);
       const exactActor = action.processTitle === process?.title
         && action.date === subevent?.date
         && action.title === subevent?.title
-        && subevent?.actorActions?.some((item) => item.personId === personId
+        && subevent?.actorActions?.some((item) => (item.personId === person?.profile?.personId || item.personId === personId)
           && item.role === action.role && item.action === action.action && item.result === action.result);
       if (exactActor) continue;
       currentDynastyId = dynastyId;

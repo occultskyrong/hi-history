@@ -11,12 +11,12 @@ const DATA_ROOT = dataRootArgument >= 0
 const DIMENSIONS = ['politicalChange', 'economicImpact', 'militaryScale', 'socialStructure', 'ideologicalCultural', 'internationalRelations', 'territorialSovereignty', 'institutionalLegacy', 'historicalTurningPoint'];
 const PRIMARY_RELATIONS = ['direct-causation', 'structural-incubation', 'path-dependency', 'convergent-causation', 'missed-opportunity'];
 const SCORE_EVIDENCE_LEVELS = ['adequate', 'strong'];
-const EVENT_FIELDS = new Set(['id', 'year', 'date', 'temporal', 'afterEventIds', 'title', 'summary', 'people', 'places', 'topics', 'sourceCount', 'major', 'kind', 'processCount', 'regimeIds', 'impactScore']);
-const DETAIL_FIELDS = new Set(['id', 'chronology', 'evidence', 'disputes', 'originalQuote']);
+const EVENT_FIELDS = new Set(['id', 'eventId', 'dynastyId', 'periodId', 'year', 'date', 'temporal', 'afterEventIds', 'title', 'summary', 'people', 'peopleIds', 'places', 'topics', 'sourceCount', 'major', 'kind', 'processCount', 'regimeIds', 'impactScore']);
+const DETAIL_FIELDS = new Set(['id', 'detailId', 'eventId', 'chronology', 'evidence', 'disputes', 'originalQuote']);
 const CHRONOLOGY_FIELDS = new Set(['marker', 'title', 'text']);
-const PROCESS_FIELDS = new Set(['eventId', 'title', 'span', 'overview', 'granularity', 'subevents']);
-const SUBEVENT_FIELDS = new Set(['id', 'parentEventId', 'sequence', 'phase', 'date', 'temporal', 'afterEventIds', 'title', 'narrative', 'places', 'actorActions', 'certainty', 'evidence', 'disputes', 'summary', 'consequence', 'transition']);
-const ACTION_FIELDS = new Set(['personId', 'personName', 'role', 'action', 'result', 'target']);
+const PROCESS_FIELDS = new Set(['eventId', 'processId', 'title', 'span', 'overview', 'granularity', 'subevents']);
+const SUBEVENT_FIELDS = new Set(['id', 'subEventId', 'parentEventId', 'sequence', 'phase', 'date', 'temporal', 'afterEventIds', 'title', 'narrative', 'places', 'actorActions', 'certainty', 'evidence', 'disputes', 'summary', 'consequence', 'transition']);
+const ACTION_FIELDS = new Set(['personId', 'personSlug', 'personName', 'role', 'action', 'result', 'target']);
 const PERSON_PROCESS_ACTION_FIELDS = new Set(['processId', 'processTitle', 'subEventId', 'date', 'title', 'role', 'action', 'result']);
 const EVIDENCE_FIELDS = new Set(['title', 'url']);
 const TEMPORAL_FIELDS = new Set(['start', 'end', 'calendar', 'precision', 'certainty']);
@@ -115,8 +115,11 @@ function validateTemporal(record, label, topLevel = false, certaintyText = '', d
 }
 
 function validateGraph(records, validIds, label) {
-  const byIdForGraph = new Map(records.map((record) => [record.id, record]));
+  // ADR-0002：afterEventIds 已改为整型主键，图索引一律以整型主键为键。
+  const graphKey = (record) => record.eventId ?? record.subEventId ?? record.id;
+  const byIdForGraph = new Map(records.map((record) => [graphKey(record), record]));
   for (const record of records) {
+    const selfKey = graphKey(record);
     if (!Array.isArray(record.afterEventIds)) {
       fail(`${label}/${record.id}: afterEventIds 必须是数组`);
       continue;
@@ -124,7 +127,7 @@ function validateGraph(records, validIds, label) {
     if (new Set(record.afterEventIds || []).size !== (record.afterEventIds || []).length) fail(`${label}/${record.id}: afterEventIds 不得重复`);
     for (const predecessorId of record.afterEventIds || []) {
       if (!validIds.has(predecessorId)) fail(`${label}/${record.id}: 前置引用不存在 ${predecessorId}`);
-      if (predecessorId === record.id) fail(`${label}/${record.id}: 不得自引`);
+      if (predecessorId === selfKey) fail(`${label}/${record.id}: 不得自引`);
       const predecessor = byIdForGraph.get(predecessorId);
       const predecessorYear = predecessor?.year ?? predecessor?.temporal?.start?.year;
       const currentYear = record.year ?? record.temporal?.start?.year;
@@ -132,7 +135,7 @@ function validateGraph(records, validIds, label) {
       if (predecessor && compareComparableDates(predecessor, record) > 0) fail(`${label}/${record.id}: 精确日期与 afterEventIds 方向冲突`);
     }
   }
-  const graphRecords = records.map((record) => ({ ...record, afterEventIds: Array.isArray(record.afterEventIds) ? record.afterEventIds : [] }));
+  const graphRecords = records.map((record) => ({ ...record, id: graphKey(record), afterEventIds: Array.isArray(record.afterEventIds) ? record.afterEventIds : [] }));
   try { stableTopologicalSort(graphRecords); } catch (error) { fail(`${label}: ${error.message}`); }
 }
 
@@ -168,7 +171,8 @@ function sourceWorkCount(detail) {
 }
 
 const manifest = await readJson(path.join(DATA_ROOT, 'manifest.json'));
-if (manifest.schemaVersion !== 4) fail('manifest.schemaVersion 必须为 4');
+// ADR-0002：关联字段改为整型主键属不兼容变更，契约版本升至 5
+if (manifest.schemaVersion !== 5) fail('manifest.schemaVersion 必须为 5');
 if (!/^0\.\d+\.\d+$/.test(manifest.version)) fail('manifest.version 必须是 0.x.x');
 const globalIds = new Set();
 const globalSubeventIds = new Set();
@@ -258,13 +262,15 @@ for (const dynasty of manifest.dynasties) {
     const periodMatches = dynasty.periods.filter((period) => event.year >= period.start && event.year <= period.end);
     if (periodMatches.length !== 1) fail(`${label}: 必须且只能落入一个时期，实际 ${periodMatches.length}`);
   }
-  validateGraph(events, dynastyIds, dynasty.id);
+  validateGraph(events, new Set(events.map((event) => event.eventId)), dynasty.id);
   if (dynasty.counts?.events !== events.length || dynasty.counts?.details !== Object.keys(details).length || dynasty.counts?.processes !== Object.keys(processes).length || dynasty.counts?.people !== Object.keys(people).length) fail(`${dynasty.id}: manifest counts 与分片实数不一致`);
 
+  const eventIdBySlug = new Map(events.map((event) => [event.id, event.eventId]));
   for (const [eventId, process] of Object.entries(processes)) {
     processCount += 1;
     validateAllowedFields(process, PROCESS_FIELDS, `${dynasty.id}/${eventId}/process`);
-    if (process.eventId !== eventId) fail(`${dynasty.id}/${eventId}: process.eventId 不一致`);
+    const expectedEventId = eventIdBySlug.get(eventId);
+    if (!Number.isInteger(process.eventId) || process.eventId !== expectedEventId) fail(`${dynasty.id}/${eventId}: process.eventId 必须等于该事件的整型主键 ${expectedEventId}`);
     if (!isNonEmptyString(process.title) || !isNonEmptyString(process.span) || !isNonEmptyString(process.overview) || !['standard', 'deep'].includes(process.granularity)) fail(`${dynasty.id}/${eventId}: process 标题、跨度、概述或 granularity 非法`);
     const subevents = process.subevents;
     if (!Array.isArray(subevents) || subevents.length === 0) {
@@ -279,7 +285,7 @@ for (const dynasty of manifest.dynasties) {
       validateAllowedFields(subevent, SUBEVENT_FIELDS, `${dynasty.id}/${eventId}/${subevent.id}`);
       if (globalSubeventIds.has(subevent.id)) fail(`${dynasty.id}/${eventId}/${subevent.id}: 全站子事件 ID 重复`);
       globalSubeventIds.add(subevent.id);
-      if (subevent.parentEventId !== eventId) fail(`${dynasty.id}/${eventId}/${subevent.id}: parentEventId 不一致`);
+      if (subevent.parentEventId !== process.eventId) fail(`${dynasty.id}/${eventId}/${subevent.id}: parentEventId 必须等于所属过程的整型 eventId`);
       if (!Number.isInteger(subevent.sequence) || subevent.sequence < 1) fail(`${dynasty.id}/${eventId}/${subevent.id}: sequence 必须是正整数`);
       if (!isNonEmptyString(subevent.id) || !isNonEmptyString(subevent.phase) || !isNonEmptyString(subevent.date) || !isNonEmptyString(subevent.title) || !isNonEmptyString(subevent.narrative)) fail(`${dynasty.id}/${eventId}/${subevent.id}: 子事件必填文本字段缺失`);
       validateUniqueStringArray(subevent.places, `${dynasty.id}/${eventId}/${subevent.id}: places`);
@@ -289,7 +295,7 @@ for (const dynasty of manifest.dynasties) {
       if (!Array.isArray(subevent.actorActions)) fail(`${dynasty.id}/${eventId}/${subevent.id}: actorActions 必须是数组`);
       for (const [index, action] of (subevent.actorActions || []).entries()) {
         validateAllowedFields(action, ACTION_FIELDS, `${dynasty.id}/${eventId}/${subevent.id}/actorActions[${index}]`);
-        if (!action || typeof action !== 'object' || ['personId', 'personName', 'role', 'action', 'result'].some((key) => !isNonEmptyString(action[key]))) fail(`${dynasty.id}/${eventId}/${subevent.id}/actorActions[${index}]: 人物行动字段不完整`);
+        if (!action || typeof action !== 'object' || ['personName', 'role', 'action', 'result'].some((key) => !isNonEmptyString(action[key])) || !Number.isInteger(action.personId)) fail(`${dynasty.id}/${eventId}/${subevent.id}/actorActions[${index}]: 人物行动字段不完整或 personId 非整型`);
         if (action?.target !== undefined && !isNonEmptyString(action.target)) fail(`${dynasty.id}/${eventId}/${subevent.id}/actorActions[${index}]: target 必须是非空字符串`);
       }
       validateTemporal(subevent, `${dynasty.id}/${eventId}/${subevent.id}`, false, subevent.date || '', subevent.disputes || []);
@@ -304,7 +310,7 @@ for (const dynasty of manifest.dynasties) {
         if (comparison !== null && comparison > 0) fail(`${dynasty.id}/${eventId}: 可比日期与 sequence 冲突：${subevents[leftIndex].id} -> ${subevents[rightIndex].id}`);
       }
     }
-    validateGraph(subevents, subIds, `${dynasty.id}/${eventId}/subevents`);
+    validateGraph(subevents, new Set(subevents.map((subevent) => subevent.subEventId)), `${dynasty.id}/${eventId}/subevents`);
     subEventCount += subevents.length;
   }
   eventCount += events.length;
@@ -328,7 +334,7 @@ function validatePeopleStories(people, label) {
     for (const [index, action] of (person.processActions || []).entries()) {
       const actionLabel = `${label}/people/${personId}/processActions[${index}]`;
       validateAllowedFields(action, PERSON_PROCESS_ACTION_FIELDS, actionLabel);
-      if (!action || typeof action !== 'object' || [...PERSON_PROCESS_ACTION_FIELDS].some((key) => !isNonEmptyString(action[key]))) fail(`${actionLabel}: 字段不完整`);
+      if (!action || typeof action !== 'object' || ['processTitle', 'date', 'title', 'role', 'action', 'result'].some((key) => !isNonEmptyString(action[key])) || !Number.isInteger(action.processId) || !Number.isInteger(action.subEventId)) fail(`${actionLabel}: 字段不完整或 processId/subEventId 非整型`);
     }
   }
 }

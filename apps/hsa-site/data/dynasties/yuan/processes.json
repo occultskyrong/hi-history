@@ -1,6 +1,6 @@
 {
   "yuan-1351-red-turban": {
-    "eventId": "yuan-1351-red-turban",
+    "eventId": 3001318,
     "title": "红巾军战争展开：河工压力、颍州起兵与宋政权建立",
     "span": "至正四年—十八年（1344—1358）",
     "overview": "1344年至1358年间，黄河灾害与河工征发、秘密网络暴露、刘福通起兵、多支集团并起、元军反攻和韩林儿建政先后推动红巾军战争扩展至多个地区。",
@@ -21,28 +21,31 @@
         ],
         "actorActions": [
           {
-            "personId": "toghon-temur",
+            "personId": 7001880,
             "personName": "妥懽帖睦尔",
             "role": "元顺帝",
             "action": "批准治河与征发，要求恢复黄河故道和漕运。",
             "result": "国家试图修复交通，却把大量劳役和物资压力集中到灾区。",
-            "target": "河工与地方官府"
+            "target": "河工与地方官府",
+            "personSlug": "toghon-temur"
           },
           {
-            "personId": "liu-futong",
+            "personId": 7001882,
             "personName": "刘福通",
             "role": "民间组织者",
             "action": "利用地方网络联络河工和灾民，准备公开行动。",
             "result": "分散不满开始形成可以跨州动员的组织。",
-            "target": "河工与信众"
+            "target": "河工与信众",
+            "personSlug": "liu-futong"
           },
           {
-            "personId": "han-liner",
+            "personId": 7001883,
             "personName": "韩林儿",
             "role": "韩山童之子",
             "action": "随家族网络进入起事准备，其身份后来成为拥立资源。",
             "result": "起事集团具备建立政治名号的潜在线索。",
-            "target": "韩氏网络"
+            "target": "韩氏网络",
+            "personSlug": "han-liner"
           }
         ],
         "consequence": "治河工程成为公开起事的人员与信息汇合点，但各地集团尚未形成统一军队。",
@@ -51,7 +54,7 @@
         "disputes": [
           "“石人一只眼”等故事有后世加工，组织关系和宣传口号不能按传奇逐字复原。"
         ],
-        "parentEventId": "yuan-1351-red-turban",
+        "parentEventId": 3001318,
         "sequence": 1,
         "evidence": [
           {
@@ -80,7 +83,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000205
       },
       {
         "id": "yuan-red-02",
@@ -96,28 +100,31 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-futong",
+            "personId": 7001882,
             "personName": "刘福通",
             "role": "红巾军首领",
             "action": "在计划暴露后组织幸存者起兵，并迅速攻击颍州周边据点。",
             "result": "秘密网络转成公开军事集团，获得持续扩张的起点。",
-            "target": "元地方官军"
+            "target": "元地方官军",
+            "personSlug": "liu-futong"
           },
           {
-            "personId": "toghon-temur",
+            "personId": 7001880,
             "personName": "妥懽帖睦尔",
             "role": "元顺帝",
             "action": "命地方官军镇压并要求各省维持交通和城防。",
             "result": "中央把事件由治安问题升级为军事危机。",
-            "target": "河南江北行省"
+            "target": "河南江北行省",
+            "personSlug": "toghon-temur"
           },
           {
-            "personId": "han-liner",
+            "personId": 7001883,
             "personName": "韩林儿",
             "role": "韩山童之子",
             "action": "在父亲死亡后成为起事集团可以继续使用的血统与宗教。",
             "result": "韩氏名义得以保留。",
-            "target": "红巾军内部"
+            "target": "红巾军内部",
+            "personSlug": "han-liner"
           }
         ],
         "consequence": "颍州起兵后，刘福通部沿淮河扩大活动，元朝河南江北行省调集官军应对。",
@@ -125,7 +132,7 @@
         "disputes": [
           "韩山童被捕和死亡的具体地点、刘福通起兵日次有异文。"
         ],
-        "parentEventId": "yuan-1351-red-turban",
+        "parentEventId": 3001318,
         "sequence": 2,
         "evidence": [
           {
@@ -150,7 +157,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000206
       },
       {
         "id": "yuan-red-03",
@@ -167,28 +175,31 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-futong",
+            "personId": 7001882,
             "personName": "刘福通",
             "role": "北方红巾军首领",
             "action": "率部扩张城镇和交通线，并吸纳新兵。",
             "result": "刘福通集团成为淮北主要力量，但未统一其他红巾军。",
-            "target": "元地方军"
+            "target": "元地方军",
+            "personSlug": "liu-futong"
           },
           {
-            "personId": "toghon-temur",
+            "personId": 7001880,
             "personName": "妥懽帖睦尔",
             "role": "元顺帝",
             "action": "命各行省和将领分区镇压，筹集军费与粮饷。",
             "result": "中央面对多战区压力，地方军事自主性随之扩大。",
-            "target": "各地元军"
+            "target": "各地元军",
+            "personSlug": "toghon-temur"
           },
           {
-            "personId": "han-liner",
+            "personId": 7001883,
             "personName": "韩林儿",
             "role": "韩氏继承者",
             "action": "继续处于刘福通政治网络保护之下，尚未正式即位。",
             "result": "起事集团保留未来建立政权的名义资源。",
-            "target": "刘福通集团"
+            "target": "刘福通集团",
+            "personSlug": "han-liner"
           }
         ],
         "consequence": "元廷面对多支并行武装，无法用消灭一名首领结束全国危机。",
@@ -196,7 +207,7 @@
         "disputes": [
           "不同红巾集团之间的盟属关系变化频繁，不能绘制成固定全国组织图。"
         ],
-        "parentEventId": "yuan-1351-red-turban",
+        "parentEventId": 3001318,
         "sequence": 3,
         "evidence": [
           {
@@ -221,7 +232,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000207
       },
       {
         "id": "yuan-red-04",
@@ -237,34 +249,37 @@
         ],
         "actorActions": [
           {
-            "personId": "toghon-temur",
+            "personId": 7001880,
             "personName": "妥懽帖睦尔",
             "role": "元顺帝",
             "action": "授权将领和地方武装反攻，并持续筹措军费。",
             "result": "元军恢复部分城镇，但地方军事实力同步上升。",
-            "target": "红巾诸部"
+            "target": "红巾诸部",
+            "personSlug": "toghon-temur"
           },
           {
-            "personId": "liu-futong",
+            "personId": 7001882,
             "personName": "刘福通",
             "role": "红巾军首领",
             "action": "在元军压力下转移部队并保持核心指挥网络。",
             "result": "集团经历失地仍能继续起事和重新扩张。",
-            "target": "元军追击"
+            "target": "元军追击",
+            "personSlug": "liu-futong"
           },
           {
-            "personId": "han-liner",
+            "personId": 7001883,
             "personName": "韩林儿",
             "role": "韩山童之子",
             "action": "由刘福通集团保护并参与公开建政准备。",
             "result": "军事集团开始寻求比流动作战更稳定的政治号召。",
-            "target": "红巾军参与者"
+            "target": "红巾军参与者",
+            "personSlug": "han-liner"
           }
         ],
         "consequence": "战争没有速决，刘福通集团需要年号、官署和共同政治名义维持多支部队。",
         "transition": "1355年刘福通拥立韩林儿，地方起事转成以“宋”为号的政权战争。",
         "disputes": [],
-        "parentEventId": "yuan-1351-red-turban",
+        "parentEventId": 3001318,
         "sequence": 4,
         "evidence": [
           {
@@ -294,7 +309,8 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000208
       },
       {
         "id": "yuan-red-05",
@@ -309,28 +325,31 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-futong",
+            "personId": 7001882,
             "personName": "刘福通",
             "role": "宋政权主要军事组织者",
             "action": "拥立韩林儿并设置官署、年号，把军队纳入政权名义。",
             "result": "红巾集团获得持续发布命令和组织北伐的政治框架。",
-            "target": "红巾诸军"
+            "target": "红巾诸军",
+            "personSlug": "liu-futong"
           },
           {
-            "personId": "han-liner",
+            "personId": 7001883,
             "personName": "韩林儿",
             "role": "宋政权皇帝",
             "action": "接受拥立并成为年号、诏令和官职的名义中心。",
             "result": "韩氏身份被转化为国家合法性符号，但实权依赖刘福通。",
-            "target": "宋政权官署"
+            "target": "宋政权官署",
+            "personSlug": "han-liner"
           },
           {
-            "personId": "toghon-temur",
+            "personId": 7001880,
             "personName": "妥懽帖睦尔",
             "role": "元顺帝",
             "action": "命各地加强对新建宋政权的军事围剿。",
             "result": "元廷把战争提升为保卫王朝统治的全面冲突。",
-            "target": "元军与地方官"
+            "target": "元军与地方官",
+            "personSlug": "toghon-temur"
           }
         ],
         "consequence": "起事从流动武装转为政权竞争，北伐和占领城市可以用统一年号组织。",
@@ -338,7 +357,7 @@
         "disputes": [
           "韩林儿的自主决策能力有限。"
         ],
-        "parentEventId": "yuan-1351-red-turban",
+        "parentEventId": 3001318,
         "sequence": 5,
         "evidence": [
           {
@@ -363,7 +382,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000209
       },
       {
         "id": "yuan-red-06",
@@ -380,34 +400,37 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-futong",
+            "personId": 7001882,
             "personName": "刘福通",
             "role": "宋政权统帅",
             "action": "部署多路北伐并争夺汴梁，试图扩大政权实际控制。",
             "result": "宋军一度深入北方，却因路线分散和补给不足难以巩固。",
-            "target": "元朝北方防线"
+            "target": "元朝北方防线",
+            "personSlug": "liu-futong"
           },
           {
-            "personId": "han-liner",
+            "personId": 7001883,
             "personName": "韩林儿",
             "role": "宋政权皇帝",
             "action": "以龙凤年号和诏令为北伐提供统一名义。",
             "result": "不同军队可以共享政治旗号，但实际指挥仍分散。",
-            "target": "宋政权诸军"
+            "target": "宋政权诸军",
+            "personSlug": "han-liner"
           },
           {
-            "personId": "toghon-temur",
+            "personId": 7001880,
             "personName": "妥懽帖睦尔",
             "role": "元顺帝",
             "action": "调动各地元军反击并保护大都、河南等核心地区。",
             "result": "元朝延缓红巾军北进，但更依赖地方军将。",
-            "target": "北伐诸军"
+            "target": "北伐诸军",
+            "personSlug": "toghon-temur"
           }
         ],
         "consequence": "红巾战争进入长期分化，各地新势力在同一反元浪潮中形成独立发展路径。",
         "transition": "后续将分别进入安丰危机、朱元璋江南扩张和元廷内部军政分裂，不能继续压成一条“红巾军”直线。",
         "disputes": [],
-        "parentEventId": "yuan-1351-red-turban",
+        "parentEventId": 3001318,
         "sequence": 6,
         "evidence": [
           {
@@ -437,8 +460,10 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000210
       }
-    ]
+    ],
+    "processId": 6000033
   }
 }

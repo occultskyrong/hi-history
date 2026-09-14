@@ -51,7 +51,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000019,
+    "dynastyId": 1000002,
+    "periodId": 2000004,
+    "peopleIds": [
+      7000028
+    ]
   },
   {
     "id": "shang--1615-yiyin-joins-tang",
@@ -104,7 +110,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000020,
+    "dynastyId": 1000002,
+    "periodId": 2000004,
+    "peopleIds": [
+      7000028,
+      7000017
+    ]
   },
   {
     "id": "shang--1600-tang-conquest",
@@ -161,7 +174,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000021,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000028,
+      7000009,
+      7000017
+    ]
   },
   {
     "id": "shang--1575-waibing-zhongren",
@@ -217,7 +238,17 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000022,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000028,
+      7000029,
+      7000030,
+      7000017,
+      7000018
+    ]
   },
   {
     "id": "shang--1570-yiyin-exile-taijia",
@@ -272,7 +303,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000023,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000017,
+      7000018
+    ]
   },
   {
     "id": "shang--1550-woding-yiyin-death",
@@ -312,7 +350,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000024,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000031,
+      7000017
+    ]
   },
   {
     "id": "shang--1500-taiwu-revival",
@@ -353,7 +398,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000025,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000019,
+      7000035
+    ]
   },
   {
     "id": "shang-1500-zhongding-relocates-ao",
@@ -406,7 +458,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000026,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000026
+    ]
   },
   {
     "id": "shang-1480-hedanjia-relocates-xiang",
@@ -458,7 +516,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000027,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000027
+    ]
   },
   {
     "id": "shang--1430-zuding-yangjia",
@@ -496,7 +560,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000028,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000037,
+      7000038
+    ]
   },
   {
     "id": "shang--1350-zuyi-migration",
@@ -551,7 +622,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000029,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000020
+    ]
   },
   {
     "id": "shang--1330-zuyi-wuxian",
@@ -604,7 +681,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000030,
+    "dynastyId": 1000002,
+    "periodId": 2000005,
+    "peopleIds": [
+      7000020,
+      7000032
+    ]
   },
   {
     "id": "shang--1300-pangeng-yin",
@@ -658,7 +742,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000031,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000021
+    ]
   },
   {
     "id": "shang--1270-wuding-guifang",
@@ -709,7 +799,13 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000032,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000022
+    ]
   },
   {
     "id": "shang--1260-xiaoxin-xiaoyi",
@@ -746,7 +842,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000033,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000033,
+      7000034,
+      7000022
+    ]
   },
   {
     "id": "shang--1250-wuding-enthroned",
@@ -799,7 +903,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000034,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000022
+    ]
   },
   {
     "id": "shang--1230-fuhao-campaigns",
@@ -853,7 +963,14 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "major": false
+    "major": false,
+    "eventId": 3000035,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000023,
+      7000022
+    ]
   },
   {
     "id": "shang--1120-jizi-weizi",
@@ -905,7 +1022,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000036,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000042,
+      7000041,
+      7000040
+    ]
   },
   {
     "id": "shang--1100-renfang-campaign",
@@ -959,7 +1084,13 @@
       "certainty": "contested"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000037,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000024
+    ]
   },
   {
     "id": "shang--1046-muye",
@@ -1013,7 +1144,14 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3000038,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000025,
+      7000024
+    ]
   },
   {
     "id": "shang--1240-wuding-qiang-campaign",
@@ -1067,7 +1205,13 @@
       "precision": "year",
       "certainty": "probable"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000039,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000022
+    ]
   },
   {
     "id": "shang--1080-di-xin-wine-pool",
@@ -1121,6 +1265,12 @@
       "precision": "year",
       "certainty": "probable"
     },
-    "afterEventIds": []
+    "afterEventIds": [],
+    "eventId": 3000040,
+    "dynastyId": 1000002,
+    "periodId": 2000006,
+    "peopleIds": [
+      7000024
+    ]
   }
 ]

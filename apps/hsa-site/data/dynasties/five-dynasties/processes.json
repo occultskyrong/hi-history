@@ -1,6 +1,6 @@
 {
   "five-dynasties-0907-later-liang": {
-    "eventId": "five-dynasties-0907-later-liang",
+    "eventId": 3000925,
     "title": "朱温代唐：后梁建立与多中心格局公开化",
     "span": "天祐四年—开平元年（907）",
     "overview": "907年，朱温在开封接受唐哀帝禅位，改国号梁、年号开平；河东及南方多个军镇仍由原有军府统辖。",
@@ -8,7 +8,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0907-later-liang-01",
-        "parentEventId": "five-dynasties-0907-later-liang",
+        "parentEventId": 3000925,
         "sequence": 1,
         "phase": "中枢控制",
         "date": "唐末—907年前",
@@ -22,11 +22,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-wen",
+            "personId": 7001107,
             "personName": "朱温",
             "role": "宣武军首领",
             "action": "以关东军队和宫廷控制权介入唐廷决策。",
-            "result": "唐哀帝的诏令和退位安排逐渐脱离独立政治空间。"
+            "result": "唐哀帝的诏令和退位安排逐渐脱离独立政治空间。",
+            "personSlug": "zhu-wen"
           }
         ],
         "consequence": "唐哀帝在朱温控制下退位，朱温随后在开封即皇帝位。",
@@ -54,11 +55,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000101
       },
       {
         "id": "five-dynasties-0907-later-liang-02",
-        "parentEventId": "five-dynasties-0907-later-liang",
+        "parentEventId": 3000925,
         "sequence": 2,
         "phase": "中枢控制",
         "date": "907年春",
@@ -71,11 +73,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-wen",
+            "personId": 7001107,
             "personName": "朱温",
             "role": "梁王、唐廷实际控制者",
             "action": "推动唐哀帝让位并安排受禅礼仪。",
-            "result": "唐朝皇帝名义上的最高权力被转交给朱温。"
+            "result": "唐朝皇帝名义上的最高权力被转交给朱温。",
+            "personSlug": "zhu-wen"
           }
         ],
         "consequence": "唐哀帝禅位文书、百官奉表和朱温即位礼仪在开封完成。",
@@ -105,11 +108,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000102
       },
       {
         "id": "five-dynasties-0907-later-liang-03",
-        "parentEventId": "five-dynasties-0907-later-liang",
+        "parentEventId": 3000925,
         "sequence": 3,
         "phase": "受禅建国",
         "date": "开平元年四月",
@@ -122,11 +126,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-wen",
+            "personId": 7001107,
             "personName": "朱温",
             "role": "后梁太祖",
             "action": "接受禅位并建立后梁。",
-            "result": "开封中枢转入后梁名义下运作。"
+            "result": "开封中枢转入后梁名义下运作。",
+            "personSlug": "zhu-wen"
           }
         ],
         "consequence": "后梁官署在开封接收宫城、百官与府署，河东及南方军镇仍由本地军府统辖。",
@@ -154,11 +159,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000103
       },
       {
         "id": "five-dynasties-0907-later-liang-04",
-        "parentEventId": "five-dynasties-0907-later-liang",
+        "parentEventId": 3000925,
         "sequence": 4,
         "phase": "受禅建国",
         "date": "907年后",
@@ -172,11 +178,12 @@
         ],
         "actorActions": [
           {
-            "personId": "li-keyong",
+            "personId": 7001106,
             "personName": "李克用",
             "role": "河东晋王",
             "action": "维持太原军镇并拒绝接受后梁的统治安排。",
-            "result": "梁晋战争继续。"
+            "result": "梁晋战争继续。",
+            "personSlug": "li-keyong"
           }
         ],
         "consequence": "李克用继续以晋王名义统辖河东军府，后梁仍在黄河、河北方向用兵。",
@@ -204,11 +211,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000104
       },
       {
         "id": "five-dynasties-0907-later-liang-05",
-        "parentEventId": "five-dynasties-0907-later-liang",
+        "parentEventId": 3000925,
         "sequence": 5,
         "phase": "并行政权与战争",
         "date": "907年后",
@@ -223,11 +231,12 @@
         ],
         "actorActions": [
           {
-            "personId": "gao-jixing",
+            "personId": 7001346,
             "personName": "高季兴",
             "role": "荆南地方首领",
             "action": "依托江陵军府维持地方军政自主。",
-            "result": "荆南成为后梁与南方诸政权之间的并行力量。"
+            "result": "荆南成为后梁与南方诸政权之间的并行力量。",
+            "personSlug": "gao-jixing"
           }
         ],
         "consequence": "杨氏、钱氏、王建和高季兴继续在淮南、两浙、西川和江陵掌握本地军政。",
@@ -255,11 +264,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000105
       },
       {
         "id": "five-dynasties-0907-later-liang-06",
-        "parentEventId": "five-dynasties-0907-later-liang",
+        "parentEventId": 3000925,
         "sequence": 6,
         "phase": "并行政权与战争",
         "date": "907年以后数年",
@@ -273,11 +283,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-wen",
+            "personId": 7001107,
             "personName": "朱温",
             "role": "后梁太祖",
             "action": "把新王朝的军政资源投入梁晋竞争。",
-            "result": "后梁获得名义上的中原继承权，却没有消除北方对手。"
+            "result": "后梁获得名义上的中原继承权，却没有消除北方对手。",
+            "personSlug": "zhu-wen"
           }
         ],
         "consequence": "朱温在开封任命官员并向河东、河北调兵，梁晋战事继续。",
@@ -305,12 +316,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000106
       }
-    ]
+    ],
+    "processId": 6000017
   },
   "five-dynasties-0923-later-tang": {
-    "eventId": "five-dynasties-0923-later-tang",
+    "eventId": 3000944,
     "title": "李存勖称帝灭梁：后唐取得中原",
     "span": "同光元年（923）",
     "overview": "923年二月至十月，李存勖先在魏州即皇帝位、改国号为唐，后利用郓州防务空虚发动突袭，攻入开封，朱友贞自杀，后梁政权终止。",
@@ -318,7 +331,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0923-later-tang-01",
-        "parentEventId": "five-dynasties-0923-later-tang",
+        "parentEventId": 3000944,
         "sequence": 1,
         "phase": "称帝前的军政准备",
         "date": "同光元年二月至四月",
@@ -332,11 +345,12 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "晋王",
             "action": "在魏州设置百官、筑坛即位并改元同光。",
-            "result": "晋王府转为以唐号发布政令的皇帝政权。"
+            "result": "晋王府转为以唐号发布政令的皇帝政权。",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "魏州、太原、镇州获得新朝府号和都城名号。",
@@ -364,11 +378,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000107
       },
       {
         "id": "five-dynasties-0923-later-tang-02",
-        "parentEventId": "five-dynasties-0923-later-tang",
+        "parentEventId": 3000944,
         "sequence": 2,
         "phase": "河东积累",
         "date": "同光元年四月—五月",
@@ -381,11 +396,12 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "在魏州称帝并以唐号发布军政命令。",
-            "result": "河东政权从地方晋王体系转为争夺中原的皇帝政权。"
+            "result": "河东政权从地方晋王体系转为争夺中原的皇帝政权。",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "后唐取得名号后。",
@@ -415,11 +431,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000108
       },
       {
         "id": "five-dynasties-0923-later-tang-03",
-        "parentEventId": "five-dynasties-0923-later-tang",
+        "parentEventId": 3000944,
         "sequence": 3,
         "phase": "灭梁攻势",
         "date": "923年秋",
@@ -433,11 +450,12 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐统帅",
             "action": "集中机动兵力突袭郓州。",
-            "result": "后梁东线防御松动，后唐获得继续南下的通道。"
+            "result": "后梁东线防御松动，后唐获得继续南下的通道。",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "快速集中兵力成为后唐由河北优势转为开封攻势的关键环节。",
@@ -467,11 +485,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000109
       },
       {
         "id": "five-dynasties-0923-later-tang-04",
-        "parentEventId": "five-dynasties-0923-later-tang",
+        "parentEventId": 3000944,
         "sequence": 4,
         "phase": "灭梁攻势",
         "date": "923年十月",
@@ -484,11 +503,12 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐皇帝、远征统帅",
             "action": "率后唐军攻入开封并接管后梁中枢。",
-            "result": "后梁失去都城和继续组织全国抵抗的核心。"
+            "result": "后梁失去都城和继续组织全国抵抗的核心。",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "政权更替从边境战争转化为对中原中央机构的直接接收。",
@@ -516,11 +536,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000110
       },
       {
         "id": "five-dynasties-0923-later-tang-05",
-        "parentEventId": "five-dynasties-0923-later-tang",
+        "parentEventId": 3000944,
         "sequence": 5,
         "phase": "接收中原",
         "date": "同光元年十月",
@@ -533,18 +554,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhu-you-zhen",
+            "personId": 7001328,
             "personName": "朱友贞",
             "role": "后梁末帝",
             "action": "在后唐攻入开封后自杀。",
-            "result": "后梁皇帝系统终结。"
+            "result": "后梁皇帝系统终结。",
+            "personSlug": "zhu-you-zhen"
           },
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "接管后梁宫城和官署。",
-            "result": "后唐成为中原主导政权。"
+            "result": "后唐成为中原主导政权。",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "后梁灭亡，后唐获得中原王朝的名义与行政遗产。",
@@ -574,11 +597,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000111
       },
       {
         "id": "five-dynasties-0923-later-tang-06",
-        "parentEventId": "five-dynasties-0923-later-tang",
+        "parentEventId": 3000944,
         "sequence": 6,
         "phase": "接收中原",
         "date": "923年末—924年",
@@ -592,11 +616,12 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "在洛阳安排新朝廷并接收后梁官署。",
-            "result": "后唐取得中原王朝的行政中心，但地方治理和军队安置仍待完成。"
+            "result": "后唐取得中原王朝的行政中心，但地方治理和军队安置仍待完成。",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "后唐由军事胜利进入治理阶段，后续的赏赐、军粮和用人问题成为新的政治压力。",
@@ -624,12 +649,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000112
       }
-    ]
+    ],
+    "processId": 6000018
   },
   "five-dynasties-0936-later-jin": {
-    "eventId": "five-dynasties-0936-later-jin",
+    "eventId": 3000959,
     "title": "石敬瑭反唐与契丹援立后晋",
     "span": "清泰三年三月至天福元年十二月（936）",
     "overview": "石敬瑭拒绝后唐移镇命令，在晋阳起兵，遣使向契丹称臣求援；耶律德光率军南下，册立石敬瑭为大晋皇帝，后唐末帝兵败自焚，石敬瑭进入洛阳。",
@@ -637,7 +664,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0936-later-jin-01",
-        "parentEventId": "five-dynasties-0936-later-jin",
+        "parentEventId": 3000959,
         "sequence": 1,
         "phase": "军镇冲突",
         "date": "934—936年",
@@ -651,18 +678,20 @@
         ],
         "actorActions": [
           {
-            "personId": "shi-jingtang",
+            "personId": 7001336,
             "personName": "石敬瑭",
             "role": "河东节度使",
             "action": "在太原据守并拒绝接受后唐中枢的调动安排。",
-            "result": "后唐必须以军事方式处理河东，而石敬瑭开始寻找外部援助。"
+            "result": "后唐必须以军事方式处理河东，而石敬瑭开始寻找外部援助。",
+            "personSlug": "shi-jingtang"
           },
           {
-            "personId": "li-congke",
+            "personId": 7001337,
             "personName": "李从珂",
             "role": "后唐末帝",
             "action": "调动河东军镇并派军围攻太原。",
-            "result": "中央与河东的猜疑转化为公开军事冲突。"
+            "result": "中央与河东的猜疑转化为公开军事冲突。",
+            "personSlug": "li-congke"
           }
         ],
         "consequence": "石敬瑭留据晋阳，张敬达统军围城，后唐与河东进入交战状态。",
@@ -695,11 +724,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000113
       },
       {
         "id": "five-dynasties-0936-later-jin-02",
-        "parentEventId": "five-dynasties-0936-later-jin",
+        "parentEventId": 3000959,
         "sequence": 2,
         "phase": "军镇冲突",
         "date": "936年夏",
@@ -713,18 +743,20 @@
         ],
         "actorActions": [
           {
-            "personId": "shi-jingtang",
+            "personId": 7001336,
             "personName": "石敬瑭",
             "role": "河东反唐首领",
             "action": "向契丹提出军事援助与政治条件。",
-            "result": "河东获得外部军事支持，但后晋未来的外交和边界成本被提前锁定。"
+            "result": "河东获得外部军事支持，但后晋未来的外交和边界成本被提前锁定。",
+            "personSlug": "shi-jingtang"
           },
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "接受援助请求并准备南下。",
-            "result": "辽军取得介入中原权力竞争的正当理由和战略机会。"
+            "result": "辽军取得介入中原权力竞争的正当理由和战略机会。",
+            "personSlug": "yelu-deguang"
           }
         ],
         "consequence": "契丹取得出兵所需的请援文书和割地约定，石敬瑭获得等待援军的时间。",
@@ -752,11 +784,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000114
       },
       {
         "id": "five-dynasties-0936-later-jin-03",
-        "parentEventId": "five-dynasties-0936-later-jin",
+        "parentEventId": 3000959,
         "sequence": 3,
         "phase": "契丹援助",
         "date": "936年秋",
@@ -770,18 +803,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽军统帅",
             "action": "率军南下并与石敬瑭军会合。",
-            "result": "后唐军无法继续以原有部署围困太原。"
+            "result": "后唐军无法继续以原有部署围困太原。",
+            "personSlug": "yelu-deguang"
           },
           {
-            "personId": "shi-jingtang",
+            "personId": 7001336,
             "personName": "石敬瑭",
             "role": "河东节度使",
             "action": "依托契丹援军守住太原并继续反后唐。",
-            "result": "后晋建立的军事条件形成。"
+            "result": "后晋建立的军事条件形成。",
+            "personSlug": "shi-jingtang"
           }
         ],
         "consequence": "晋阳围城仍在，但后唐野战军先败，契丹与石敬瑭取得会师条件。",
@@ -809,11 +844,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000115
       },
       {
         "id": "five-dynasties-0936-later-jin-04",
-        "parentEventId": "five-dynasties-0936-later-jin",
+        "parentEventId": 3000959,
         "sequence": 4,
         "phase": "契丹援助",
         "date": "天福元年十一月",
@@ -826,11 +862,12 @@
         ],
         "actorActions": [
           {
-            "personId": "shi-jingtang",
+            "personId": 7001336,
             "personName": "石敬瑭",
             "role": "后晋高祖",
             "action": "在太原即帝位，建立后晋。",
-            "result": "河东反叛获得中原皇帝名号。"
+            "result": "河东反叛获得中原皇帝名号。",
+            "personSlug": "shi-jingtang"
           }
         ],
         "consequence": "石敬瑭获得大晋皇帝名号，契丹取得燕云十六州及岁输约定。",
@@ -858,11 +895,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000116
       },
       {
         "id": "five-dynasties-0936-later-jin-05",
-        "parentEventId": "five-dynasties-0936-later-jin",
+        "parentEventId": 3000959,
         "sequence": 5,
         "phase": "后晋建国与代唐",
         "date": "936年冬—937年",
@@ -876,18 +914,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "以援助后晋为名推动后唐退让。",
-            "result": "契丹获得燕云和中原政治影响力。"
+            "result": "契丹获得燕云和中原政治影响力。",
+            "personSlug": "yelu-deguang"
           },
           {
-            "personId": "shi-jingtang",
+            "personId": 7001336,
             "personName": "石敬瑭",
             "role": "后晋高祖",
             "action": "随援军向中原推进并接管后唐旧地。",
-            "result": "后晋进入洛阳，后唐末帝失去政权。"
+            "result": "后晋进入洛阳，后唐末帝失去政权。",
+            "personSlug": "shi-jingtang"
           }
         ],
         "consequence": "后唐末帝在洛阳玄武楼自焚，石敬瑭接收洛阳，后唐政权结束。",
@@ -915,11 +955,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000117
       },
       {
         "id": "five-dynasties-0936-later-jin-06",
-        "parentEventId": "five-dynasties-0936-later-jin",
+        "parentEventId": 3000959,
         "sequence": 6,
         "phase": "后晋建国与代唐",
         "date": "936年后",
@@ -933,18 +974,20 @@
         ],
         "actorActions": [
           {
-            "personId": "shi-jingtang",
+            "personId": 7001336,
             "personName": "石敬瑭",
             "role": "后晋高祖",
             "action": "履行与契丹交换援军时形成的割地、称臣和岁输安排。",
-            "result": "后晋获得皇帝名号，但北方门户与外交自主空间收缩。"
+            "result": "后晋获得皇帝名号，但北方门户与外交自主空间收缩。",
+            "personSlug": "shi-jingtang"
           },
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "接收燕云并维持对后晋的宗主关系。",
-            "result": "辽控制南下战略通道，宋、辽关系的后续结构由此形成。"
+            "result": "辽控制南下战略通道，宋、辽关系的后续结构由此形成。",
+            "personSlug": "yelu-deguang"
           }
         ],
         "consequence": "后晋的建国条款同时确定了燕云归属和对契丹的岁输义务。",
@@ -972,12 +1015,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000118
       }
-    ]
+    ],
+    "processId": 6000019
   },
   "five-dynasties-0947-khitan-kaifeng": {
-    "eventId": "five-dynasties-0947-khitan-kaifeng",
+    "eventId": 3000972,
     "title": "契丹灭后晋并进入开封",
     "span": "开运四年（947）",
     "overview": "后晋与契丹关系破裂后，辽军南下攻入开封，后晋灭亡；辽军随后因补给、反抗和内部变化北撤，中原出现权力真空。",
@@ -985,7 +1030,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0947-khitan-kaifeng-01",
-        "parentEventId": "five-dynasties-0947-khitan-kaifeng",
+        "parentEventId": 3000972,
         "sequence": 1,
         "phase": "外交破裂",
         "date": "942—946年",
@@ -999,18 +1044,20 @@
         ],
         "actorActions": [
           {
-            "personId": "shi-chonggui",
+            "personId": 7001339,
             "personName": "石重贵",
             "role": "后晋出帝",
             "action": "在继承后试图降低对契丹的臣属姿态。",
-            "result": "契丹把后晋政策变化视为挑战，战争风险上升。"
+            "result": "契丹把后晋政策变化视为挑战，战争风险上升。",
+            "personSlug": "shi-chonggui"
           },
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "要求后晋维持既有臣属和边界安排。",
-            "result": "谈判失败后准备以军事行动解决争议。"
+            "result": "谈判失败后准备以军事行动解决争议。",
+            "personSlug": "yelu-deguang"
           }
         ],
         "consequence": "后晋灭亡的直接背景是外交关系破裂，而不是单一战役突然造成。",
@@ -1045,11 +1092,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000119
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-02",
-        "parentEventId": "five-dynasties-0947-khitan-kaifeng",
+        "parentEventId": 3000972,
         "sequence": 2,
         "phase": "外交破裂",
         "date": "开运四年正月",
@@ -1063,18 +1111,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽军统帅",
             "action": "率军越过后晋北方防线向开封推进。",
-            "result": "后晋失去在河北组织长期防御的时间。"
+            "result": "后晋失去在河北组织长期防御的时间。",
+            "personSlug": "yelu-deguang"
           },
           {
-            "personId": "shi-chonggui",
+            "personId": 7001339,
             "personName": "石重贵",
             "role": "后晋出帝",
             "action": "尝试调动中原军队应对南下。",
-            "result": "中央命令难以穿透州镇离散，防线继续瓦解。"
+            "result": "中央命令难以穿透州镇离散，防线继续瓦解。",
+            "personSlug": "shi-chonggui"
           }
         ],
         "consequence": "后晋军政体系的分散，使辽军的快速推进获得了决定性优势。",
@@ -1102,11 +1152,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000120
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-03",
-        "parentEventId": "five-dynasties-0947-khitan-kaifeng",
+        "parentEventId": 3000972,
         "sequence": 3,
         "phase": "辽军南下与入汴",
         "date": "947年正月",
@@ -1119,18 +1170,20 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "进入开封并接管后晋中枢。",
-            "result": "辽取得中原皇帝名号和开封行政资源。"
+            "result": "辽取得中原皇帝名号和开封行政资源。",
+            "personSlug": "yelu-deguang"
           },
           {
-            "personId": "shi-chonggui",
+            "personId": 7001339,
             "personName": "石重贵",
             "role": "后晋出帝",
             "action": "在开封失守后出降。",
-            "result": "后晋皇统终止，后晋宗室被置于辽军控制下。"
+            "result": "后晋皇统终止，后晋宗室被置于辽军控制下。",
+            "personSlug": "shi-chonggui"
           }
         ],
         "consequence": "辽军短期直接控制开封，但长期治理成本尚未解决。",
@@ -1158,11 +1211,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000121
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-04",
-        "parentEventId": "five-dynasties-0947-khitan-kaifeng",
+        "parentEventId": 3000972,
         "sequence": 4,
         "phase": "辽军南下与入汴",
         "date": "947年春",
@@ -1175,11 +1229,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "在开封使用辽的皇帝名号并安排中原接管。",
-            "result": "辽获得短暂的中原中央控制，但基层执行困难迅速暴露。"
+            "result": "辽获得短暂的中原中央控制，但基层执行困难迅速暴露。",
+            "personSlug": "yelu-deguang"
           }
         ],
         "consequence": "辽军由攻城转入占领后，补给、运输和地方反抗成为新的约束。",
@@ -1207,11 +1262,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000122
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-05",
-        "parentEventId": "five-dynasties-0947-khitan-kaifeng",
+        "parentEventId": 3000972,
         "sequence": 5,
         "phase": "占领压力与北撤",
         "date": "947年春夏",
@@ -1225,11 +1281,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "在中原维持驻军并试图收取供给。",
-            "result": "辽军的长期占领能力受到运输和地方抵抗限制。"
+            "result": "辽军的长期占领能力受到运输和地方抵抗限制。",
+            "personSlug": "yelu-deguang"
           }
         ],
         "consequence": "辽军尚未完成制度化接管，权力真空开始孕育后汉。",
@@ -1259,11 +1316,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000123
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-06",
-        "parentEventId": "five-dynasties-0947-khitan-kaifeng",
+        "parentEventId": 3000972,
         "sequence": 6,
         "phase": "占领压力与北撤",
         "date": "947年夏",
@@ -1277,11 +1335,12 @@
         ],
         "actorActions": [
           {
-            "personId": "yelu-deguang",
+            "personId": 7001338,
             "personName": "耶律德光",
             "role": "辽太宗",
             "action": "在中原占领成本上升后北撤。",
-            "result": "辽暂时放弃直接控制开封。"
+            "result": "辽暂时放弃直接控制开封。",
+            "personSlug": "yelu-deguang"
           }
         ],
         "consequence": "耶律德光北撤后，开封与后晋旧辖区由河东刘知远等军镇继续争夺，中原出现新的权力真空。",
@@ -1311,12 +1370,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000124
       }
-    ]
+    ],
+    "processId": 6000020
   },
   "five-dynasties-0951-later-zhou": {
-    "eventId": "five-dynasties-0951-later-zhou",
+    "eventId": 3000980,
     "title": "后周与北汉同时立国：后汉覆亡后的并行政权",
     "span": "广顺元年（951）",
     "overview": "郭威控制开封后建立后周，刘崇在太原建立北汉；二者分别继承后汉中央与河东军镇资源，并在辽援介入下长期对峙。",
@@ -1324,7 +1385,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0951-later-zhou-01",
-        "parentEventId": "five-dynasties-0951-later-zhou",
+        "parentEventId": 3000980,
         "sequence": 1,
         "phase": "后汉崩解",
         "date": "950年",
@@ -1337,11 +1398,12 @@
         ],
         "actorActions": [
           {
-            "personId": "guo-wei",
+            "personId": 7001343,
             "personName": "郭威",
             "role": "后汉枢密使、外镇统帅",
             "action": "得知清洗计划后在邺都起兵。",
-            "result": "后汉中央无法继续以原有方式控制外镇军队。"
+            "result": "后汉中央无法继续以原有方式控制外镇军队。",
+            "personSlug": "guo-wei"
           }
         ],
         "consequence": "后周建立的直接起点是后汉内部的军政冲突，而不是单纯的外部征服。",
@@ -1371,11 +1433,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000125
       },
       {
         "id": "five-dynasties-0951-later-zhou-02",
-        "parentEventId": "five-dynasties-0951-later-zhou",
+        "parentEventId": 3000980,
         "sequence": 2,
         "phase": "后汉崩解",
         "date": "950年冬",
@@ -1388,11 +1451,12 @@
         ],
         "actorActions": [
           {
-            "personId": "guo-wei",
+            "personId": 7001343,
             "personName": "郭威",
             "role": "后汉重臣、起兵者",
             "action": "率军南下并控制开封。",
-            "result": "后汉中央政权终止，郭威掌握中原军政中枢。"
+            "result": "后汉中央政权终止，郭威掌握中原军政中枢。",
+            "personSlug": "guo-wei"
           }
         ],
         "consequence": "开封的官署和禁军被保留。",
@@ -1420,11 +1484,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000126
       },
       {
         "id": "five-dynasties-0951-later-zhou-03",
-        "parentEventId": "five-dynasties-0951-later-zhou",
+        "parentEventId": 3000980,
         "sequence": 3,
         "phase": "后周与北汉建国",
         "date": "951年正月",
@@ -1436,11 +1501,12 @@
         ],
         "actorActions": [
           {
-            "personId": "guo-wei",
+            "personId": 7001343,
             "personName": "郭威",
             "role": "后周太祖",
             "action": "在开封称帝并改国号为周。",
-            "result": "后周继承后汉中原官署、军队和财政框架。"
+            "result": "后周继承后汉中原官署、军队和财政框架。",
+            "personSlug": "guo-wei"
           }
         ],
         "consequence": "后周取得中原五代名号，但北方河东并未同步归附。",
@@ -1468,11 +1534,12 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000127
       },
       {
         "id": "five-dynasties-0951-later-zhou-04",
-        "parentEventId": "five-dynasties-0951-later-zhou",
+        "parentEventId": 3000980,
         "sequence": 4,
         "phase": "后周与北汉建国",
         "date": "951年",
@@ -1485,11 +1552,12 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-chong",
+            "personId": 7001344,
             "personName": "刘崇",
             "role": "河东节度使、北汉世祖",
             "action": "在太原称帝，建立北汉。",
-            "result": "后汉法统以河东政权形式延续。"
+            "result": "后汉法统以河东政权形式延续。",
+            "personSlug": "liu-chong"
           }
         ],
         "consequence": "五代中央更替与北汉的建立同时发生，960年后中原之外的割据仍未结束。",
@@ -1519,11 +1587,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000128
       },
       {
         "id": "five-dynasties-0951-later-zhou-05",
-        "parentEventId": "five-dynasties-0951-later-zhou",
+        "parentEventId": 3000980,
         "sequence": 5,
         "phase": "并行政权对峙",
         "date": "951年后",
@@ -1537,18 +1606,20 @@
         ],
         "actorActions": [
           {
-            "personId": "liu-chong",
+            "personId": 7001344,
             "personName": "刘崇",
             "role": "北汉皇帝",
             "action": "向辽寻求军事支持并经营太原防线。",
-            "result": "北汉在后周压力下延续下来。"
+            "result": "北汉在后周压力下延续下来。",
+            "personSlug": "liu-chong"
           },
           {
-            "personId": "guo-wei",
+            "personId": 7001343,
             "personName": "郭威",
             "role": "后周皇帝",
             "action": "在中原整顿禁军和财政以应对北方压力。",
-            "result": "后周获得继续北进和处理南方的资源。"
+            "result": "后周获得继续北进和处理南方的资源。",
+            "personSlug": "guo-wei"
           }
         ],
         "consequence": "北汉成为辽介入中原、后周组织军政改革的共同节点。",
@@ -1578,11 +1649,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000129
       },
       {
         "id": "five-dynasties-0951-later-zhou-06",
-        "parentEventId": "five-dynasties-0951-later-zhou",
+        "parentEventId": 3000980,
         "sequence": 6,
         "phase": "并行政权对峙",
         "date": "951年以后",
@@ -1596,18 +1668,20 @@
         ],
         "actorActions": [
           {
-            "personId": "guo-wei",
+            "personId": 7001343,
             "personName": "郭威",
             "role": "后周皇帝",
             "action": "维持开封中央并准备扩张。",
-            "result": "后周成为中原主导政权。"
+            "result": "后周成为中原主导政权。",
+            "personSlug": "guo-wei"
           },
           {
-            "personId": "liu-chong",
+            "personId": 7001344,
             "personName": "刘崇",
             "role": "北汉皇帝",
             "action": "维持太原政权并寻求外援。",
-            "result": "北汉延续到宋太宗灭北汉的阶段。"
+            "result": "北汉延续到宋太宗灭北汉的阶段。",
+            "personSlug": "liu-chong"
           }
         ],
         "consequence": "后周与北汉的并立是后续高平、淮南战争和宋初统一的直接政治背景。",
@@ -1635,12 +1709,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000130
       }
-    ]
+    ],
+    "processId": 6000021
   },
   "five-dynasties-0955-huainan": {
-    "eventId": "five-dynasties-0955-huainan",
+    "eventId": 3000985,
     "title": "后周三征南唐：淮南从前线变为战略通道",
     "span": "显德二年—显德五年（955—958）",
     "overview": "柴荣在后周整军后连续向南唐用兵，围绕寿州、淮南和长江北岸展开多阶段战争，最终取得淮南多州，南唐去帝号并对后周称臣。",
@@ -1648,7 +1724,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0955-huainan-01",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 1,
         "phase": "整军与南征",
         "date": "954—955年",
@@ -1662,18 +1738,20 @@
         ],
         "actorActions": [
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周世宗",
             "action": "在高平后整顿禁军并决定把南线作为主要战场。",
-            "result": "后周具备连续投入南征的组织条件。"
+            "result": "后周具备连续投入南征的组织条件。",
+            "personSlug": "chai-rong"
           },
           {
-            "personId": "li-jing-southern-tang",
+            "personId": 7001341,
             "personName": "李璟",
             "role": "南唐元宗",
             "action": "维持南唐对淮南的控制。",
-            "result": "南唐与后周的边界冲突集中到江淮。"
+            "result": "南唐与后周的边界冲突集中到江淮。",
+            "personSlug": "li-jing-southern-tang"
           }
         ],
         "consequence": "南征并非孤立扩张，而是后周军制、财政和战略纵深工程的一部分。",
@@ -1706,11 +1784,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000131
       },
       {
         "id": "five-dynasties-0955-huainan-02",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 2,
         "phase": "整军与南征",
         "date": "显德二年（955）",
@@ -1724,18 +1803,20 @@
         ],
         "actorActions": [
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周皇帝、南征统帅",
             "action": "调度禁军和水陆运输进入淮南。",
-            "result": "后周取得若干前进据点，但未立即瓦解南唐防线。"
+            "result": "后周取得若干前进据点，但未立即瓦解南唐防线。",
+            "personSlug": "chai-rong"
           },
           {
-            "personId": "li-jing-southern-tang",
+            "personId": 7001341,
             "personName": "李璟",
             "role": "南唐皇帝",
             "action": "命守军依城和水道阻挡后周推进。",
-            "result": "南唐暂时保住主要城池，战争进入消耗阶段。"
+            "result": "南唐暂时保住主要城池，战争进入消耗阶段。",
+            "personSlug": "li-jing-southern-tang"
           }
         ],
         "consequence": "淮南战场的城防和粮运决定了战争需要多次投入。",
@@ -1765,11 +1846,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000132
       },
       {
         "id": "five-dynasties-0955-huainan-03",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 3,
         "phase": "淮南推进",
         "date": "显德三年（956）",
@@ -1783,18 +1865,20 @@
         ],
         "actorActions": [
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周世宗",
             "action": "继续投入军队并推动沿淮推进。",
-            "result": "后周逐步取得淮南战略纵深。"
+            "result": "后周逐步取得淮南战略纵深。",
+            "personSlug": "chai-rong"
           },
           {
-            "personId": "li-jing-southern-tang",
+            "personId": 7001341,
             "personName": "李璟",
             "role": "南唐元宗",
             "action": "在前线防守与中央调度之间维持南唐军队。",
-            "result": "南唐的淮北防线和财政压力加重。"
+            "result": "南唐的淮北防线和财政压力加重。",
+            "personSlug": "li-jing-southern-tang"
           }
         ],
         "consequence": "战争焦点从“能否突破”转为“能否持续接收和供给”。",
@@ -1822,11 +1906,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000133
       },
       {
         "id": "five-dynasties-0955-huainan-04",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 4,
         "phase": "淮南推进",
         "date": "显德四年（957）",
@@ -1840,18 +1925,20 @@
         ],
         "actorActions": [
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周世宗",
             "action": "把战场推进与州县接收结合。",
-            "result": "后周取得长江北岸和淮南财赋。"
+            "result": "后周取得长江北岸和淮南财赋。",
+            "personSlug": "chai-rong"
           },
           {
-            "personId": "li-jing-southern-tang",
+            "personId": 7001341,
             "personName": "李璟",
             "role": "南唐元宗",
             "action": "从淮南北部撤守并寻求停战空间。",
-            "result": "南唐战略纵深缩小。"
+            "result": "南唐战略纵深缩小。",
+            "personSlug": "li-jing-southern-tang"
           }
         ],
         "consequence": "淮南成为后周继续向南施压的通道，南唐开始由扩张转入守成。",
@@ -1881,11 +1968,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000134
       },
       {
         "id": "five-dynasties-0955-huainan-05",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 5,
         "phase": "南唐退守与接收",
         "date": "显德四年末—五年",
@@ -1899,18 +1987,20 @@
         ],
         "actorActions": [
           {
-            "personId": "li-jing-southern-tang",
+            "personId": 7001341,
             "personName": "李璟",
             "role": "南唐元宗",
             "action": "接受对后周称臣、去帝号的安排。",
-            "result": "南唐保住江南核心，但失去与后周平等称帝的名义。"
+            "result": "南唐保住江南核心，但失去与后周平等称帝的名义。",
+            "personSlug": "li-jing-southern-tang"
           },
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周世宗",
             "action": "以军事胜利和外交安排固定淮南成果。",
-            "result": "后周获得南下通道和对南唐的政治优势。"
+            "result": "后周获得南下通道和对南唐的政治优势。",
+            "personSlug": "chai-rong"
           }
         ],
         "consequence": "和议性安排把军事胜利转成名号与边界变化，但双方关系没有从此稳定。",
@@ -1940,11 +2030,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000135
       },
       {
         "id": "five-dynasties-0955-huainan-06",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 6,
         "phase": "南唐退守与接收",
         "date": "958年前后",
@@ -1958,11 +2049,12 @@
         ],
         "actorActions": [
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周世宗",
             "action": "安排淮南州县、军队和财赋接收。",
-            "result": "后周取得可持续的南方财政与军事通道。"
+            "result": "后周取得可持续的南方财政与军事通道。",
+            "personSlug": "chai-rong"
           }
         ],
         "consequence": "后周取得淮南州县、粮运和航运资源，并在新边界设置军政机构。",
@@ -1990,11 +2082,12 @@
           "precision": "year",
           "certainty": "probable"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000136
       },
       {
         "id": "five-dynasties-0955-huainan-07",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 7,
         "phase": "南唐退守与接收",
         "date": "958—959年",
@@ -2008,18 +2101,20 @@
         ],
         "actorActions": [
           {
-            "personId": "li-jing-southern-tang",
+            "personId": 7001341,
             "personName": "李璟",
             "role": "南唐元宗",
             "action": "在江南重组防务和财政。",
-            "result": "南唐继续作为独立政权存在。"
+            "result": "南唐继续作为独立政权存在。",
+            "personSlug": "li-jing-southern-tang"
           },
           {
-            "personId": "chai-rong",
+            "personId": 7001345,
             "personName": "柴荣",
             "role": "后周世宗",
             "action": "把淮南作为后续南北战略的前沿。",
-            "result": "后周取得对南唐的持续压力位置。"
+            "result": "后周取得对南唐的持续压力位置。",
+            "personSlug": "chai-rong"
           }
         ],
         "consequence": "宋朝后来继承淮南战略成果，南方统一的条件因此发生变化。",
@@ -2052,11 +2147,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000137
       },
       {
         "id": "five-dynasties-0955-huainan-08",
-        "parentEventId": "five-dynasties-0955-huainan",
+        "parentEventId": 3000985,
         "sequence": 8,
         "phase": "南唐退守与接收",
         "date": "显德五年后",
@@ -2094,12 +2190,14 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000138
       }
-    ]
+    ],
+    "processId": 6000022
   },
   "five-dynasties-0978-wuyue": {
-    "eventId": "five-dynasties-0978-wuyue",
+    "eventId": 3001000,
     "title": "钱俶纳土：吴越并入宋朝",
     "span": "太平兴国三年（978）",
     "overview": "宋灭南唐后，钱俶赴开封入朝，于978年五月上表献出两浙州县、军队和户籍；宋廷接受纳土，随后接收地方官署并安置钱氏宗族。",
@@ -2107,7 +2205,7 @@
     "subevents": [
       {
         "id": "five-dynasties-0978-wuyue-01",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 1,
         "phase": "南唐覆亡后的包围",
         "date": "975年后",
@@ -2121,18 +2219,20 @@
         ],
         "actorActions": [
           {
-            "personId": "qian-chu",
+            "personId": 7001350,
             "personName": "钱俶",
             "role": "吴越忠懿王",
             "action": "在南唐灭亡后维持两浙行政和对宋关系。",
-            "result": "吴越没有立即开战，而是进入更密集的交涉阶段。"
+            "result": "吴越没有立即开战，而是进入更密集的交涉阶段。",
+            "personSlug": "qian-chu"
           },
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "接管江南后把吴越纳入统一议程。",
-            "result": "宋对吴越形成地缘包围。"
+            "result": "宋对吴越形成地缘包围。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "纳土的前置条件是区域格局变化，而不是单一的个人决定。",
@@ -2160,11 +2260,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000139
       },
       {
         "id": "five-dynasties-0978-wuyue-02",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 2,
         "phase": "南唐覆亡后的包围",
         "date": "978年前",
@@ -2178,11 +2279,12 @@
         ],
         "actorActions": [
           {
-            "personId": "qian-chu",
+            "personId": 7001350,
             "personName": "钱俶",
             "role": "吴越国王",
             "action": "延续对中原王朝的称臣和入贡关系。",
-            "result": "吴越与宋之间具备通过文书和朝觐处理政权交接的基础。"
+            "result": "吴越与宋之间具备通过文书和朝觐处理政权交接的基础。",
+            "personSlug": "qian-chu"
           }
         ],
         "consequence": "纳土应同时理解为外交传统的延续和现实压力下的制度转向。",
@@ -2210,11 +2312,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000140
       },
       {
         "id": "five-dynasties-0978-wuyue-03",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 3,
         "phase": "入朝与纳土",
         "date": "978年春",
@@ -2227,18 +2330,20 @@
         ],
         "actorActions": [
           {
-            "personId": "qian-chu",
+            "personId": 7001350,
             "personName": "钱俶",
             "role": "吴越国王、入朝者",
             "action": "赴开封与宋廷处理两浙政权前途。",
-            "result": "吴越交接进入公开的中央谈判场景。"
+            "result": "吴越交接进入公开的中央谈判场景。",
+            "personSlug": "qian-chu"
           },
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "接见钱俶并推进吴越纳入宋朝的安排。",
-            "result": "宋廷取得以政治程序完成统一的机会。"
+            "result": "宋廷取得以政治程序完成统一的机会。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "入朝不是纳土完成本身，但它改变了谈判的参与者和权力位置。",
@@ -2266,11 +2371,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000141
       },
       {
         "id": "five-dynasties-0978-wuyue-04",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 4,
         "phase": "入朝与纳土",
         "date": "太平兴国三年五月",
@@ -2284,11 +2390,12 @@
         ],
         "actorActions": [
           {
-            "personId": "qian-chu",
+            "personId": 7001350,
             "personName": "钱俶",
             "role": "吴越忠懿王",
             "action": "上表献出两浙州县、军队与户籍。",
-            "result": "吴越作为独立政权的行政权终止。"
+            "result": "吴越作为独立政权的行政权终止。",
+            "personSlug": "qian-chu"
           }
         ],
         "consequence": "宋廷获得接收两浙的法理和行政入口，纳土成为明确的制度节点。",
@@ -2316,11 +2423,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000142
       },
       {
         "id": "five-dynasties-0978-wuyue-05",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 5,
         "phase": "州县接收与安置",
         "date": "978年夏",
@@ -2334,18 +2442,20 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "下令接收吴越州县并重新配置官员军队。",
-            "result": "两浙进入宋朝行政和财赋网络。"
+            "result": "两浙进入宋朝行政和财赋网络。",
+            "personSlug": "zhao-guangyi"
           },
           {
-            "personId": "qian-chu",
+            "personId": 7001350,
             "personName": "钱俶",
             "role": "原吴越国主",
             "action": "配合交出地方军政控制。",
-            "result": "过渡未发展为大规模都城攻城。"
+            "result": "过渡未发展为大规模都城攻城。",
+            "personSlug": "qian-chu"
           }
         ],
         "consequence": "宋廷接收两浙州县、军队、仓储和户籍，并重新配置官员与转运关系。",
@@ -2373,11 +2483,12 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000143
       },
       {
         "id": "five-dynasties-0978-wuyue-06",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 6,
         "phase": "州县接收与安置",
         "date": "978年后数年",
@@ -2390,18 +2501,20 @@
         ],
         "actorActions": [
           {
-            "personId": "qian-chu",
+            "personId": 7001350,
             "personName": "钱俶",
             "role": "归宋后的吴越旧主",
             "action": "接受宋廷封授和居处安排。",
-            "result": "钱氏家族保留一定社会地位，吴越旧政权不再独立运作。"
+            "result": "钱氏家族保留一定社会地位，吴越旧政权不再独立运作。",
+            "personSlug": "qian-chu"
           },
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "以封赏和安置处理吴越宗族。",
-            "result": "宋朝完成政治吸收而非仅军事占领。"
+            "result": "宋朝完成政治吸收而非仅军事占领。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "宋廷通过封爵、官职和居处安置吸收钱氏宗族，降低两浙旧部重新组织抵抗的可能。",
@@ -2429,11 +2542,12 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000144
       },
       {
         "id": "five-dynasties-0978-wuyue-07",
-        "parentEventId": "five-dynasties-0978-wuyue",
+        "parentEventId": 3001000,
         "sequence": 7,
         "phase": "州县接收与安置",
         "date": "978年后",
@@ -2447,11 +2561,12 @@
         ],
         "actorActions": [
           {
-            "personId": "zhao-guangyi",
+            "personId": 7001353,
             "personName": "赵光义",
             "role": "宋太宗",
             "action": "把两浙纳入宋朝州县和财赋体系。",
-            "result": "宋朝东南财政基础进一步扩大。"
+            "result": "宋朝东南财政基础进一步扩大。",
+            "personSlug": "zhao-guangyi"
           }
         ],
         "consequence": "两浙州县、漕运和海贸资源此后逐步纳入宋朝中央财政网络。",
@@ -2481,12 +2596,14 @@
           "precision": "year",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000145
       }
-    ]
+    ],
+    "processId": 6000023
   },
   "five-dynasties-0926-xingjiao": {
-    "eventId": "five-dynasties-0926-xingjiao",
+    "eventId": 3000949,
     "title": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
     "span": "同光四年二月至四月（926）",
     "overview": "926年二月至四月，邺都赵在礼部发生兵变，李嗣源受乱军拥戴并南下；郭从谦在洛阳兴教门起兵，李存勖中流矢身亡；李嗣源入洛阳、监国并在庄宗灵柩前即位，改元天成。",
@@ -2506,26 +2623,28 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "先遣元行钦攻魏，继而命李嗣源率军讨伐赵在礼。",
             "result": "李嗣源三月抵达邺都，赵在礼登楼谢罪。",
-            "target": "邺都叛军"
+            "target": "邺都叛军",
+            "personSlug": "li-cunxu"
           },
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "后唐大将",
             "action": "率军驻邺都城西南，约定九日攻城。",
             "result": "张破败等夜间杀都将、焚营，乱军将其拥入邺城。",
-            "target": "邺都驻军"
+            "target": "邺都驻军",
+            "personSlug": "li-siyuan"
           }
         ],
         "consequence": "邺都兵变使李嗣源与乱军暂时合兵，庄宗的北伐军令中断。",
         "transition": "李嗣源从邺都出至魏县，率部南下并转向汴州。",
         "disputes": [],
-        "parentEventId": "five-dynasties-0926-xingjiao",
+        "parentEventId": 3000949,
         "sequence": 1,
         "evidence": [
           {
@@ -2550,7 +2669,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000146
       },
       {
         "id": "five-xingjiao-02",
@@ -2566,26 +2686,28 @@
         ],
         "actorActions": [
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "后唐大将",
             "action": "率部从魏县南下，经相州取官马并渡白皋河。",
             "result": "三月二十六日抵达汴州，姚彦温、房知温、杜晏球等来归。",
-            "target": "汴州"
+            "target": "汴州",
+            "personSlug": "li-siyuan"
           },
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "率军至荥泽，并遣姚彦温率八百骑为前锋。",
             "result": "姚彦温率部归李嗣源，庄宗军队继续向汴州推进。",
-            "target": "荥泽"
+            "target": "荥泽",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "李嗣源取得汴州和归附军队，庄宗军队失去前锋姚彦温。",
         "transition": "李嗣源继续向洛阳方向推进，庄宗军队在洛阳准备守御。",
         "disputes": [],
-        "parentEventId": "five-dynasties-0926-xingjiao",
+        "parentEventId": 3000949,
         "sequence": 2,
         "evidence": [
           {
@@ -2610,7 +2732,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000147
       },
       {
         "id": "five-xingjiao-03",
@@ -2626,26 +2749,28 @@
         ],
         "actorActions": [
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "后唐大将",
             "action": "率军由汴州向洛阳推进，等待都城军情。",
             "result": "李存勖死后，李嗣源成为能够接收洛阳的最高军事实力。",
-            "target": "洛阳"
+            "target": "洛阳",
+            "personSlug": "li-siyuan"
           },
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "带诸王和近卫骑兵抵抗兴教门乱兵。",
             "result": "李存勖中流矢身亡，洛阳宫城和官署失去最高统帅。",
-            "target": "兴教门"
+            "target": "兴教门",
+            "personSlug": "li-cunxu"
           }
         ],
         "consequence": "李存勖死亡，洛阳诸军焚掠，后唐中央出现皇位与官署真空。",
         "transition": "李嗣源从罂子谷赶赴洛阳，接收宫城并处理庄宗遗骸。",
         "disputes": [],
-        "parentEventId": "five-dynasties-0926-xingjiao",
+        "parentEventId": 3000949,
         "sequence": 3,
         "evidence": [
           {
@@ -2670,7 +2795,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000148
       },
       {
         "id": "five-xingjiao-04",
@@ -2686,20 +2812,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-cunxu",
+            "personId": 7001326,
             "personName": "李存勖",
             "role": "后唐庄宗",
             "action": "亲自率近卫抵抗宫门兵变，受伤后死亡。",
             "result": "庄宗政权失去最高统帅，洛阳中央迅速瓦解。",
-            "target": "兵变军"
+            "target": "兵变军",
+            "personSlug": "li-cunxu"
           },
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "南下中的后唐大将",
             "action": "继续率军逼近洛阳，并等待都城权力变化。",
             "result": "庄宗死亡使其从外部对手变成最有实力的接收者。",
-            "target": "洛阳中枢"
+            "target": "洛阳中枢",
+            "personSlug": "li-siyuan"
           }
         ],
         "consequence": "皇帝死亡切断庄宗朝指挥链，李嗣源进入洛阳几乎不再面对同等对手。",
@@ -2707,7 +2835,7 @@
         "disputes": [
           "庄宗具体死因、尸体处置和宫内细节有戏剧化叙述，保留兵变、抵抗与死亡主干。"
         ],
-        "parentEventId": "five-dynasties-0926-xingjiao",
+        "parentEventId": 3000949,
         "sequence": 4,
         "evidence": [
           {
@@ -2732,7 +2860,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000149
       },
       {
         "id": "five-xingjiao-05",
@@ -2747,26 +2876,28 @@
         ],
         "actorActions": [
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "后唐大将、权力接收者",
             "action": "进入洛阳并接管宫城、官署与禁军，安抚旧臣。",
             "result": "后唐中央没有长期停摆，军政资源转入李嗣源控制。",
-            "target": "庄宗旧臣与禁军"
+            "target": "庄宗旧臣与禁军",
+            "personSlug": "li-siyuan"
           },
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "军政重组主持者",
             "action": "保留后唐国号和主要官署，重新确认官员与军镇职权。",
             "result": "旧制度获得连续运行，新主不必另建全部中央机构。",
-            "target": "后唐官僚体系"
+            "target": "后唐官僚体系",
+            "personSlug": "li-siyuan"
           }
         ],
         "consequence": "李嗣源掌握即位所需的都城、军队和官僚资源。",
         "transition": "接收完成后，李嗣源通过正式即位确认新统治，进入明宗时期。",
         "disputes": [],
-        "parentEventId": "five-dynasties-0926-xingjiao",
+        "parentEventId": 3000949,
         "sequence": 5,
         "evidence": [
           {
@@ -2791,7 +2922,8 @@
           "precision": "month",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000150
       },
       {
         "id": "five-xingjiao-06",
@@ -2806,20 +2938,22 @@
         ],
         "actorActions": [
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "后唐明宗",
             "action": "在洛阳即皇帝位并重新任命朝臣、军镇。",
             "result": "后唐中央完成权力交接，进入明宗统治。",
-            "target": "后唐官僚与军镇"
+            "target": "后唐官僚与军镇",
+            "personSlug": "li-siyuan"
           },
           {
-            "personId": "li-siyuan",
+            "personId": 7001327,
             "personName": "李嗣源",
             "role": "新朝最高统帅",
             "action": "重新安排参与兵变的军队和地方将领，防止拥立联盟立即分裂。",
             "result": "政变被转化为可以继续运作的中央军政秩序。",
-            "target": "兵变军与地方军镇"
+            "target": "兵变军与地方军镇",
+            "personSlug": "li-siyuan"
           }
         ],
         "consequence": "李嗣源在洛阳建立明宗朝廷，参与兵变的军队和地方将领分别受到任命、赦免或调动。",
@@ -2827,7 +2961,7 @@
         "disputes": [
           "李嗣源即位程序与对庄宗法统的解释存在政治修辞。"
         ],
-        "parentEventId": "five-dynasties-0926-xingjiao",
+        "parentEventId": 3000949,
         "sequence": 6,
         "evidence": [
           {
@@ -2852,8 +2986,10 @@
           "precision": "relative",
           "certainty": "confirmed"
         },
-        "afterEventIds": []
+        "afterEventIds": [],
+        "subEventId": 4000151
       }
-    ]
+    ],
+    "processId": 6000024
   }
 }

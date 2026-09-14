@@ -12,7 +12,7 @@ const auditor = path.join(SCRIPT_ROOT, 'audit-content.mjs');
 const packageVersion = JSON.parse(await readFile(path.join(SITE_ROOT, 'package.json'), 'utf8')).version;
 const indexHtml = await readFile(path.join(SITE_ROOT, 'index.html'), 'utf8');
 const schemaCatalog = JSON.parse(await readFile(path.join(SITE_ROOT, 'data', 'schema.json'), 'utf8'));
-assert.equal(schemaCatalog.schemaVersion, 4, '页面数据结构目录必须对应 schema 4');
+assert.equal(schemaCatalog.schemaVersion, 5, '页面数据结构目录必须对应 schema 5');
 assert.equal(schemaCatalog.version, packageVersion, '页面数据结构目录必须与站点版本一致');
 assert.ok(Array.isArray(schemaCatalog.tabs) && schemaCatalog.tabs.length >= 10, '数据结构页必须按主题提供子 Tab');
 assert.equal(new Set(schemaCatalog.tabs.map((tab) => tab.id)).size, schemaCatalog.tabs.length, '数据结构子 Tab ID 不得重复');
@@ -80,7 +80,7 @@ const score = () => ({
 });
 const baseFixture = () => ({
   manifest: {
-    schemaVersion: 4, version: packageVersion, eventCount: 1, personCount: 1, subEventCount: 1, sharedPeople: 0,
+    schemaVersion: 5, version: packageVersion, eventCount: 1, personCount: 1, subEventCount: 1, sharedPeople: 0,
     dynasties: [{
       id: 'test', name: '测试', years: '100年', status: 'published', counts: { events: 1, details: 1, processes: 1, people: 1 },
       officialRange: { start: 100, end: 100 }, coverageRange: { start: 100, end: 100 },

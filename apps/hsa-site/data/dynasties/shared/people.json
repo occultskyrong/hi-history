@@ -6,7 +6,8 @@
       "period": "五代十国",
       "identity": "闽王",
       "bio": "随兄弟入福建，后控制福州并受封闽王。",
-      "arc": "移民军队、地方安定与海上交通共同奠定闽国基础。"
+      "arc": "移民军队、地方安定与海上交通共同奠定闽国基础。",
+      "personId": 7002300
     },
     "detail": {
       "id": "wang-shenzhi",
@@ -33,11 +34,13 @@
         }
       ],
       "legacy": "移民军队、地方安定与海上交通共同奠定闽国基础。",
-      "sourceNote": "《新五代史》卷68《闽世家》；《十国春秋》闽卷。"
+      "sourceNote": "《新五代史》卷68《闽世家》；《十国春秋》闽卷。",
+      "personId": 7002300
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   },
   "ma-yin": {
     "profile": {
@@ -46,7 +49,8 @@
       "period": "五代十国",
       "identity": "楚武穆王",
       "bio": "唐末随军进入湖南，后控制长沙并建立楚国。",
-      "arc": "军人入湘、经营茶盐商贸与宗室继承问题构成马楚兴衰前半段。"
+      "arc": "军人入湘、经营茶盐商贸与宗室继承问题构成马楚兴衰前半段。",
+      "personId": 7002301
     },
     "detail": {
       "id": "ma-yin",
@@ -73,10 +77,12 @@
         }
       ],
       "legacy": "军人入湘、经营茶盐商贸与宗室继承问题构成马楚兴衰前半段。",
-      "sourceNote": "《新五代史》卷66《楚世家》；《十国春秋》楚卷。"
+      "sourceNote": "《新五代史》卷66《楚世家》；《十国春秋》楚卷。",
+      "personId": 7002301
     },
     "story": [],
     "processActions": [],
-    "connections": []
+    "connections": [],
+    "storyEventIds": []
   }
 }

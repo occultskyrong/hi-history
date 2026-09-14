@@ -52,7 +52,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001003,
+    "dynastyId": 1000012,
+    "periodId": 2000047,
+    "peopleIds": [
+      7001506
+    ]
   },
   {
     "id": "liao-0907-yelu-abaoji-khan",
@@ -106,7 +112,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001004,
+    "dynastyId": 1000012,
+    "periodId": 2000047,
+    "peopleIds": [
+      7001506
+    ]
   },
   {
     "id": "liao-911-yelu-abaoji-brothers-rebellion",
@@ -167,7 +179,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001005,
+    "dynastyId": 1000012,
+    "periodId": 2000047,
+    "peopleIds": [
+      7001506,
+      7001507,
+      7001508
+    ]
   },
   {
     "id": "liao-0916-founding",
@@ -219,7 +239,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001006,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001506
+    ]
   },
   {
     "id": "liao-0918-shangjing",
@@ -271,7 +297,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001007,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001506
+    ]
   },
   {
     "id": "liao-919-yelu-abaoji-conquer-xi",
@@ -325,7 +357,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001008,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001506
+    ]
   },
   {
     "id": "liao-0920-khitan-law",
@@ -375,7 +413,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001009,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001506
+    ]
   },
   {
     "id": "liao-0926-balhae",
@@ -437,6 +481,13 @@
     "regimeIds": [
       "liao",
       "tang"
+    ],
+    "eventId": 3001010,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001506,
+      7001152
     ]
   },
   {
@@ -496,7 +547,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001011,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001513,
+      7001461,
+      7001514,
+      7001506
+    ]
   },
   {
     "id": "liao-0936-sixteen-prefectures",
@@ -550,7 +610,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001012,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001513,
+      7001515
+    ]
   },
   {
     "id": "liao-938-sixteen-prefecture",
@@ -604,7 +671,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001013,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001513,
+      7001515
+    ]
   },
   {
     "id": "liao-938-yelu-deguang-yanjing",
@@ -660,7 +734,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001014,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001513,
+      7001515
+    ]
   },
   {
     "id": "liao-947-liao-rule-china",
@@ -719,6 +800,13 @@
     "kind": "point",
     "regimeIds": [
       "liao"
+    ],
+    "eventId": 3001015,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001513,
+      7001462
     ]
   },
   {
@@ -779,7 +867,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001016,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001462,
+      7001463,
+      7001464,
+      7001461
+    ]
   },
   {
     "id": "liao-951-yelu-shizong-accession",
@@ -836,7 +933,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001017,
+    "dynastyId": 1000012,
+    "periodId": 2000048,
+    "peopleIds": [
+      7001477,
+      7001461,
+      7001494
+    ]
   },
   {
     "id": "liao-952-yelu-shizong-campaign",
@@ -892,7 +997,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001018,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001477,
+      7001520
+    ]
   },
   {
     "id": "liao-959-muzong-death",
@@ -952,7 +1064,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001019,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001479,
+      7001502,
+      7001503,
+      7001481
+    ]
   },
   {
     "id": "liao-969-jingzong-rule",
@@ -1010,7 +1131,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001020,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001481,
+      7001494,
+      7001495
+    ]
   },
   {
     "id": "liao-0979-youzhou-retreat-gaoliang",
@@ -1077,6 +1206,16 @@
     "regimeIds": [
       "liao",
       "song"
+    ],
+    "eventId": 3001021,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001480,
+      7001481,
+      7001468,
+      7001444,
+      7001353
     ]
   },
   {
@@ -1145,7 +1284,19 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001022,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001465,
+      7001466,
+      7001467,
+      7001468,
+      7001469,
+      7001482,
+      7001496
+    ]
   },
   {
     "id": "liao-0986-yongxi-northern-expedition",
@@ -1222,6 +1373,18 @@
     "regimeIds": [
       "liao",
       "song"
+    ],
+    "eventId": 3001023,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001470,
+      7001471,
+      7001472,
+      7001452,
+      7001466,
+      7001468,
+      7001353
     ]
   },
   {
@@ -1279,7 +1442,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001024,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001445,
+      7001446,
+      7001595,
+      7001451,
+      7001484
+    ]
   },
   {
     "id": "liao-1031-xingzong-rule",
@@ -1319,7 +1492,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001025,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001485,
+      7001532
+    ]
   },
   {
     "id": "liao-1042-fubi-northern-mission",
@@ -1379,7 +1559,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001026,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001485,
+      7001486,
+      7001487,
+      7001535
+    ]
   },
   {
     "id": "liao-1044-yelu-xingzong-xixia",
@@ -1435,7 +1624,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001027,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001485,
+      7001536
+    ]
   },
   {
     "id": "liao-1055-yelu-daozong-accession",
@@ -1477,7 +1673,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001028,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001473,
+      7001448
+    ]
   },
   {
     "id": "liao-1063-yelu-daozong-zhongyuan-rebellion",
@@ -1535,7 +1738,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001029,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001473,
+      7001533,
+      7001538,
+      7001539
+    ]
   },
   {
     "id": "liao-1075-yelu-daozong-empress-frame",
@@ -1592,7 +1804,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001030,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001473,
+      7001474,
+      7001541,
+      7001542
+    ]
   },
   {
     "id": "liao-1077-yixin-frames-heir",
@@ -1649,7 +1870,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001031,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001473,
+      7001474,
+      7001475,
+      7001476
+    ]
   },
   {
     "id": "liao-1112-tianzuo-rule",
@@ -1690,7 +1920,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001032,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001488,
+      7001453
+    ]
   },
   {
     "id": "liao-1112-yelu-tianzuo-accession",
@@ -1729,7 +1966,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001033,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001488
+    ]
   },
   {
     "id": "liao-1114-aguda",
@@ -1782,7 +2025,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001034,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001453
+    ]
   },
   {
     "id": "liao-1115-jin-attack",
@@ -1837,7 +2086,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001035,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001453,
+      7001488
+    ]
   },
   {
     "id": "liao-1122-nanjing-fall",
@@ -1895,7 +2151,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001036,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001454,
+      7001455,
+      7001456
+    ]
   },
   {
     "id": "liao-1122-yelu-chun-northern-liao",
@@ -1953,7 +2217,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001037,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001454,
+      7001455,
+      7001456
+    ]
   },
   {
     "id": "liao-1124-western-liao-westward",
@@ -2008,7 +2280,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001038,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001455
+    ]
   },
   {
     "id": "liao-1125-fall",
@@ -2072,6 +2350,14 @@
     "regimeIds": [
       "liao",
       "jin"
+    ],
+    "eventId": 3001039,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001449,
+      7001854,
+      7001450
     ]
   },
   {
@@ -2127,7 +2413,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001040,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001455
+    ]
   },
   {
     "id": "liao-1134-western-liao-balashagun",
@@ -2182,7 +2474,13 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001041,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001455
+    ]
   },
   {
     "id": "liao-1137-western-liao-khujand",
@@ -2238,7 +2536,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001042,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001455,
+      7001457
+    ]
   },
   {
     "id": "liao-1141-western-liao-qatwan",
@@ -2294,7 +2599,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001043,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001455,
+      7001458
+    ]
   },
   {
     "id": "liao-1211-western-liao-kuchlug",
@@ -2350,7 +2662,14 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "kind": "point"
+    "kind": "point",
+    "eventId": 3001044,
+    "dynastyId": 1000012,
+    "periodId": 2000050,
+    "peopleIds": [
+      7001459,
+      7001460
+    ]
   },
   {
     "id": "liao-1010-shengzong-goryeo",
@@ -2405,7 +2724,13 @@
       "score": 217,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3001045,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001482
+    ]
   },
   {
     "id": "liao-0999-suicheng-siege",
@@ -2461,6 +2786,13 @@
       "score": 58,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "eventId": 3001046,
+    "dynastyId": 1000012,
+    "periodId": 2000049,
+    "peopleIds": [
+      7001482,
+      7001445
+    ]
   }
 ]
