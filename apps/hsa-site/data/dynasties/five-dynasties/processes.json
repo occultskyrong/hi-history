@@ -3,7 +3,7 @@
     "eventId": "five-dynasties-0907-later-liang",
     "title": "朱温代唐：后梁建立与多中心格局公开化",
     "span": "天祐四年—开平元年（907）",
-    "overview": "朱温将对唐廷的事实控制转为皇帝名号，但受禅只改变了开封中枢的政权称号，河东及南方多个军镇并未同步归附。",
+    "overview": "907年，朱温在开封接受唐哀帝禅位，改国号梁、年号开平；河东及南方多个军镇仍由原有军府统辖。",
     "granularity": "standard",
     "subevents": [
       {
@@ -14,7 +14,7 @@
         "date": "唐末—907年前",
         "title": "宣武军控制中原中枢",
         "summary": "朱温依托宣武军和关东军政资源控制唐廷。",
-        "narrative": "唐末藩镇竞争、黄巢战争和宦官控制削弱了中央。朱温掌握宣武军后，能够把军事保护转化为对皇帝、朝臣和诏令的实际控制。",
+        "narrative": "天祐末年，朱全忠兼领宣武、宣义、天平、护国等镇，军府控制开封与洛阳之间的交通；唐昭宗被迁往洛阳后，诏令、朝会和宿卫都受朱全忠及其亲将约束。唐廷仍保留官名和仪式，州镇征发、官员任免却越来越依靠朱氏军府。地方官接到诏书时，往往还要等待朱全忠幕府的军令才能执行；宣武军的粮道、宿卫和朝廷人事均由朱氏军府调度，唐朝官号仍在使用。朝廷卫士由朱氏亲将分掌，官员往返开封、洛阳须经过军府安排，粮运和驿道也纳入宣武军的调度。",
         "places": [
           "汴州",
           "长安",
@@ -29,7 +29,7 @@
             "result": "唐哀帝的诏令和退位安排逐渐脱离独立政治空间。"
           }
         ],
-        "consequence": "受禅并非突然发生的单一仪式，而是长期军政控制的最后一步。",
+        "consequence": "唐哀帝在朱温控制下退位，朱温随后在开封即皇帝位。",
         "evidence": [
           {
             "title": "《旧五代史》卷一 · 梁书太祖纪一",
@@ -41,9 +41,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": [
-          "朱温控制唐廷的具体时间节点在本纪与编年材料中叙述详略不同。"
-        ]
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 907,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0907-later-liang-02",
@@ -53,7 +64,7 @@
         "date": "907年春",
         "title": "受禅安排进入公开程序",
         "summary": "唐廷在朱温压力下准备让位，诏令与礼仪被用于确认政权转换。",
-        "narrative": "朱温没有先以战场征服所有地方政权，而是先取得唐皇帝名义上的禅让。这个程序把事实上的军阀控制包装成可在中原官僚体系内执行的皇位转移。",
+        "narrative": "天祐四年以后，朱全忠先让唐哀帝以禅让方式交出皇位，再由百官奉表、册命和宫廷仪式完成受禅。禅让文书把皇位转移写成唐室主动传授，开封军府则负责护送、卫士和官署安排。河东、淮南及西川等地没有同时接受这套程序；后梁文书完成后，仍派军队、使者和册命与各地交涉，州镇归属未随礼仪立即改变。受禅前后的文书由中书门下和朱氏幕府共同处理，地方节度使以表章回应或保持原有军府运作。百官在开封按册命参加即位礼，梁朝随后以新年号向州镇发布文书，地方军府仍按原有兵籍和粮运系统办事。",
         "places": [
           "洛阳",
           "开封"
@@ -67,7 +78,7 @@
             "result": "唐朝皇帝名义上的最高权力被转交给朱温。"
           }
         ],
-        "consequence": "政治名分完成转换，但地方军镇的承认仍待观察。",
+        "consequence": "唐哀帝禅位文书、百官奉表和朱温即位礼仪在开封完成。",
         "evidence": [
           {
             "title": "《旧五代史》卷一 · 梁书太祖纪一",
@@ -81,7 +92,20 @@
         "certainty": "probable",
         "disputes": [
           "受禅的具体文书、礼仪和胁迫程度存在史料层次差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 907,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0907-later-liang-03",
@@ -91,7 +115,7 @@
         "date": "开平元年四月",
         "title": "朱温受禅称帝",
         "summary": "朱温接受唐哀帝禅位，国号梁，改元开平。",
-        "narrative": "开平元年四月，唐哀帝下诏禅位，朱温即皇帝位，改国号梁并改元开平；后梁接收开封、洛阳的宫廷官署和中原州县，唐哀帝退出皇位。",
+        "narrative": "开平元年四月，唐哀帝下诏禅位，朱温在开封即皇帝位，国号梁，改元开平；唐哀帝退居藩邸，后梁接收宫城、百官和开封府署。新朝仍沿用唐代官制处理诏令、贡赋和军镇；李克用据太原拒绝归附，南方各镇也按自身军府行事。受禅后，朱温依靠宣武军和亲将维持洛阳、开封及黄河沿线秩序，梁朝任命官员接收宫城和府库，以开平年号发布文书。开封府署改用梁朝年号处理公文，旧唐官员按新朝职名办理朝会和贡赋，太原、扬州、成都的军府继续自行发号施令。",
         "places": [
           "开封",
           "洛阳"
@@ -105,7 +129,7 @@
             "result": "开封中枢转入后梁名义下运作。"
           }
         ],
-        "consequence": "后梁取得中原皇帝名号和主要官僚机构，但边疆和南方仍在各自政权控制下。",
+        "consequence": "后梁官署在开封接收宫城、百官与府署，河东及南方军镇仍由本地军府统辖。",
         "evidence": [
           {
             "title": "《旧五代史》卷一 · 梁书太祖纪一",
@@ -117,7 +141,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0907-later-liang-04",
@@ -127,7 +164,7 @@
         "date": "907年后",
         "title": "河东拒绝同步归附",
         "summary": "后梁建立后，李克用继续控制太原和河东军镇，并拒绝接受朱温的统治命令。",
-        "narrative": "河东沙陀军与朱温长期交战，李克用保有太原和河东军镇。后梁建立后，梁晋竞争由唐末藩镇冲突转为两个政权之间的长期战争。",
+        "narrative": "李克用在太原保有河东军府和沙陀骑军，后梁建立后仍以晋王名义统辖河东。朱温沿黄河和河北推进，李克用依靠太原、潞州等据点阻断梁军北进；两方军队在河东、河北方向持续对峙。后梁的受禅诏书未改变河东军统属，太原继续成为晋军调兵、筹粮和接纳北方州镇的中心；河东援军沿太原与河北之间的山地通道行动，梁军渡河进攻须协调多个州镇。河东军府继续任命州镇将吏并征集军粮，后梁军队则在黄河渡口和河北州县部署兵力，双方的军令分别从太原与开封发出。",
         "places": [
           "太原",
           "河东",
@@ -142,7 +179,7 @@
             "result": "梁晋战争继续。"
           }
         ],
-        "consequence": "中原王朝更替与河东政权并立成为五代时期的基本结构。",
+        "consequence": "李克用继续以晋王名义统辖河东军府，后梁仍在黄河、河北方向用兵。",
         "evidence": [
           {
             "title": "《旧五代史》卷一 · 梁书太祖纪一",
@@ -154,7 +191,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 907,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0907-later-liang-05",
@@ -164,7 +214,7 @@
         "date": "907年后",
         "title": "南方军镇保留独立政权线",
         "summary": "淮南、吴越、荆南和蜀地等区域没有在后梁建立时同步改制。",
-        "narrative": "后梁建立后，杨氏继续控制淮南，钱镠经营吴越，王建据守西川，高季兴掌握江陵军府。各地仍由原有将领调兵、征税并任用属官，没有改由开封朝廷直接接管。",
+        "narrative": "后梁受禅后，杨氏在淮南、钱氏在两浙、王建在西川、高季兴在江陵继续掌握本地军队和赋税。开封通过册封、贡使和军事压力要求承认新朝，各地保留节度使府、州县任命和粮运渠道；吴越、荆南、蜀地与淮南分别处理对梁关系。南方各地的将领继续发兵、征收和任官，后梁与各地分别通过册封、贡使和军事往来处理关系，州县兵籍与仓储仍由当地军府掌握。淮南以扬州为军政中心，两浙以杭州为治所，西川据成都，荆南据江陵，各地向开封派遣使者的时间和方式并不相同。",
         "places": [
           "江陵",
           "杭州",
@@ -180,21 +230,32 @@
             "result": "荆南成为后梁与南方诸政权之间的并行力量。"
           }
         ],
-        "consequence": "五代十国的多政权格局由此公开化，唐代官制和名号却继续被各政权继承。",
+        "consequence": "杨氏、钱氏、王建和高季兴继续在淮南、两浙、西川和江陵掌握本地军政。",
         "evidence": [
           {
             "title": "《资治通鉴》卷二百六十六 · 后梁纪一",
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷266"
           },
           {
-            "title": "《新五代史》卷六十七 · 吴越世家",
-            "url": "https://zh.wikisource.org/zh-hans/五代史記/卷67"
+            "title": "《新五代史·吴越世家》第六十七卷",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B767"
           }
         ],
         "certainty": "probable",
-        "disputes": [
-          "南方各政权对后梁的承认方式并不一致。"
-        ]
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 907,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0907-later-liang-06",
@@ -204,7 +265,7 @@
         "date": "907年以后数年",
         "title": "梁晋战争成为新主线",
         "summary": "后梁的建立没有结束战争，新的中原竞争围绕后梁与河东展开。",
-        "narrative": "朱温需要在开封维持中央、在北方压制河东，同时处理地方节度使和南方关系。后梁的皇帝名号因此与持续的军事动员并存，政权稳定性取决于战场而非禅让程序本身。",
+        "narrative": "后梁建立后，朱温在开封安排新朝官署，并向河东和河北调兵；梁军在沧州、魏博等方向反复用兵，军粮、渡口和州镇归附成为军务。朱温沿用唐制发号施令，并依靠宣武军和亲将维持统治；梁军与河东军队围绕沧州、魏博和黄河渡口调兵，军粮、骑兵机动和使者往来随军队行动而变化。开封军府为北线运输征集粮车和船只，河东军队从太原方向向河北派出援兵，沧州和魏博成为两军反复争夺的通道。军队进出还需经过沿河城寨，州镇守将据城门和渡口安排军需与兵员。",
         "places": [
           "开封",
           "河东",
@@ -219,7 +280,7 @@
             "result": "后梁获得名义上的中原继承权，却没有消除北方对手。"
           }
         ],
-        "consequence": "后梁建立是五代主线的起点，而不是全国同步改朝换代的终点。",
+        "consequence": "朱温在开封任命官员并向河东、河北调兵，梁晋战事继续。",
         "evidence": [
           {
             "title": "《旧五代史》卷一 · 梁书太祖纪一",
@@ -231,53 +292,79 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
   "five-dynasties-0923-later-tang": {
     "eventId": "five-dynasties-0923-later-tang",
-    "title": "李存勖灭后梁：后唐取得中原主导权",
+    "title": "李存勖称帝灭梁：后唐取得中原",
     "span": "同光元年（923）",
-    "overview": "李存勖先在魏州建立后唐名号，再利用后梁防线和主力部署的漏洞快速南下，攻入开封，后梁末帝自杀，梁晋竞争以政权更替告终。",
+    "overview": "923年二月至十月，李存勖先在魏州即皇帝位、改国号为唐，后利用郓州防务空虚发动突袭，攻入开封，朱友贞自杀，后梁政权终止。",
     "granularity": "standard",
     "subevents": [
       {
         "id": "five-dynasties-0923-later-tang-01",
         "parentEventId": "five-dynasties-0923-later-tang",
         "sequence": 1,
-        "phase": "河东积累",
-        "date": "923年前",
-        "title": "河东控制河北并积累攻梁条件",
-        "summary": "河东军在长期梁晋战争中逐步取得河北若干州镇。",
-        "narrative": "后梁虽有开封中枢，但北方防线长期承压。李存勖继承河东后，利用地方军队、河北据点和梁军内部调度问题，逐渐把防御战转成主动进攻。",
+        "phase": "称帝前的军政准备",
+        "date": "同光元年二月至四月",
+        "title": "魏州置百官并筑坛",
+        "summary": "李存勖在魏州设置百官，筑坛祭告上帝并即皇帝位。",
+        "narrative": "923年二月，晋王李存勖在魏州下教设置百官，召豆卢革、卢程任行台左右丞相，并以卢质等分掌礼部和翰林。四月，他在魏州牙城南筑坛祭告上帝，即皇帝位，国号大唐，改元同光，册立皇太后、皇太妃，任郭崇韬、张居翰为枢密使。随后魏州改为兴唐府，太原建西京，镇州建北都，十三节度、五十州归入新朝名号。",
         "places": [
+          "魏州",
           "太原",
-          "河北",
-          "魏州"
+          "镇州"
         ],
         "actorActions": [
           {
             "personId": "li-cunxu",
             "personName": "李存勖",
             "role": "晋王",
-            "action": "整合河东军并向河北推进。",
-            "result": "后梁北线被压缩，晋军获得南下的出发点。"
+            "action": "在魏州设置百官、筑坛即位并改元同光。",
+            "result": "晋王府转为以唐号发布政令的皇帝政权。"
           }
         ],
-        "consequence": "河东军控制的河北州镇成为后唐南下攻梁的兵源和通道。",
+        "consequence": "魏州、太原、镇州获得新朝府号和都城名号。",
         "evidence": [
           {
             "title": "《旧五代史》卷二十九 · 唐书庄宗纪三",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史/卷29"
+            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B729"
           },
           {
             "title": "《资治通鉴》卷二百七十二 · 后唐纪一",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷272"
+            "url": "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7272"
           }
         ],
-        "certainty": "probable",
-        "disputes": []
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 923,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0923-later-tang-02",
@@ -315,7 +402,20 @@
         "certainty": "probable",
         "disputes": [
           "“复唐”是政治名号选择。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0923-later-tang-03",
@@ -325,7 +425,7 @@
         "date": "923年秋",
         "title": "后唐奇袭郓州",
         "summary": "后唐军抓住后梁主力部署空隙，快速攻击郓州方向。",
-        "narrative": "后唐的行动重点不是平均推进所有战线，而是集中兵力突破后梁关键节点。郓州失守使后梁东线和开封之间的防御联系受到冲击，梁军需要在短时间内调整。",
+        "narrative": "后唐的行动重点集中兵力突破后梁关键节点。郓州失守使后梁东线和开封之间的防御联系受到冲击，梁军需要在短时间内调整。",
         "places": [
           "郓州",
           "河北",
@@ -354,7 +454,20 @@
         "certainty": "probable",
         "disputes": [
           "突袭日期和参战将领在不同记载中详略不同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 923,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0923-later-tang-04",
@@ -390,7 +503,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 923,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0923-later-tang-05",
@@ -435,7 +561,20 @@
         "certainty": "probable",
         "disputes": [
           "末帝自杀的具体场景与责任评价受后世叙事影响。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0923-later-tang-06",
@@ -472,15 +611,28 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 923,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
   "five-dynasties-0936-later-jin": {
     "eventId": "five-dynasties-0936-later-jin",
-    "title": "石敬瑭借契丹建立后晋：援军、称帝与割地",
-    "span": "清泰三年—天福元年（936）",
-    "overview": "河东节度使石敬瑭反后唐并向契丹求援，以称臣、割地和岁输换取军事支持，在太原称帝，后唐随即陷入无法独立应对的战争。",
+    "title": "石敬瑭反唐与契丹援立后晋",
+    "span": "清泰三年三月至天福元年十二月（936）",
+    "overview": "石敬瑭拒绝后唐移镇命令，在晋阳起兵，遣使向契丹称臣求援；耶律德光率军南下，册立石敬瑭为大晋皇帝，后唐末帝兵败自焚，石敬瑭进入洛阳。",
     "granularity": "standard",
     "subevents": [
       {
@@ -491,7 +643,7 @@
         "date": "934—936年",
         "title": "河东与后唐中枢关系恶化",
         "summary": "石敬瑭在河东掌兵，后唐末帝对其军镇和继承关系疑惧加深。",
-        "narrative": "后唐内部的皇位继承和军镇控制问题，使河东节度使与中央之间缺乏信任。石敬瑭选择以太原为基地反叛，地方军政矛盾由中枢人事冲突转成公开战争。",
+        "narrative": "后唐先议将石敬瑭移镇郓州，又任宋审虔为河东节度使、张敬达为太原四面招讨使，并命张敬达催促石敬瑭赴镇。石敬瑭在晋阳与刘知远、桑维翰等商议，拒绝离开河东，向部下发檄起兵；后唐军队随即包围晋阳。",
         "places": [
           "太原",
           "河东",
@@ -513,7 +665,7 @@
             "result": "中央与河东的猜疑转化为公开军事冲突。"
           }
         ],
-        "consequence": "河东反叛的直接条件是军镇与中央的冲突，契丹介入改变了战争规模。",
+        "consequence": "石敬瑭留据晋阳，张敬达统军围城，后唐与河东进入交战状态。",
         "evidence": [
           {
             "title": "《旧五代史》卷七十五 · 晋书高祖纪一",
@@ -525,7 +677,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 934,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 936,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0936-later-jin-02",
@@ -535,7 +705,7 @@
         "date": "936年夏",
         "title": "石敬瑭向契丹求援",
         "summary": "石敬瑭以称臣、割地和岁输等条件换取辽太宗的出兵承诺。",
-        "narrative": "河东军单独对抗后唐难以解除围攻，石敬瑭把局部军镇危机转为契丹可以介入的国际政治交易。契丹获得南下和控制燕云的机会，双方利益并不对称。",
+        "narrative": "石敬瑭遣间使向契丹求援，命桑维翰起草表文，承诺称臣、以父礼事契丹主，并约定事成后割卢龙一道及雁门关以北诸州。刘知远认为称臣已过、割地不可，但石敬瑭仍送出表文；耶律德光答应在仲秋率军南下。",
         "places": [
           "太原",
           "燕云",
@@ -557,7 +727,7 @@
             "result": "辽军取得介入中原权力竞争的正当理由和战略机会。"
           }
         ],
-        "consequence": "契丹援助不是无条件救兵，而是以长期政治和领土交换为基础。",
+        "consequence": "契丹取得出兵所需的请援文书和割地约定，石敬瑭获得等待援军的时间。",
         "evidence": [
           {
             "title": "《旧五代史》卷七十五 · 晋书高祖纪一",
@@ -569,9 +739,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": [
-          "契约条款、礼仪称谓和割地交接步骤在宋辽金材料中有不同表述。"
-        ]
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 936,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0936-later-jin-03",
@@ -581,7 +762,7 @@
         "date": "936年秋",
         "title": "契丹军南下援太原",
         "summary": "辽军进入河东方向，后唐围攻力量被迫面对新的北方对手。",
-        "narrative": "耶律德光率军越过边界南下，石敬瑭的河东军与辽军形成配合。后唐原本针对太原的围攻被迫调整，军事主动权从河东局部防守转为契丹与后唐争夺中原通道。",
+        "narrative": "九月，耶律德光率五万骑自扬武谷南下，至晋阳汾北虎北口；张朗、丁审琦守代州、忻州，契丹骑兵越城而过。张敬达、杨光远、安审琦在晋阳西北列阵，契丹以轻骑诱击，伏兵截断后唐军，步兵近万人战死，张敬达收余众退保晋安寨。",
         "places": [
           "太原",
           "雁门",
@@ -603,7 +784,7 @@
             "result": "后晋建立的军事条件形成。"
           }
         ],
-        "consequence": "外援使河东政权脱离了单纯地方叛乱的范围。",
+        "consequence": "晋阳围城仍在，但后唐野战军先败，契丹与石敬瑭取得会师条件。",
         "evidence": [
           {
             "title": "《旧五代史》卷七十五 · 晋书高祖纪一",
@@ -615,7 +796,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 936,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0936-later-jin-04",
@@ -625,7 +819,7 @@
         "date": "天福元年十一月",
         "title": "太原称帝，后晋建立",
         "summary": "石敬瑭在太原称帝，国号晋，后世称后晋。",
-        "narrative": "在契丹军事实力支撑下，石敬瑭完成从河东节度使到皇帝的身份转换。称帝使其必须向中原推进并接收后唐领地，也使契丹的援助条件成为新政权的外交基础。",
+        "narrative": "十一月，耶律德光在柳林筑坛，作册书命石敬瑭为大晋皇帝，并亲自解衣冠授予石敬瑭。石敬瑭即位后，依约割幽、薊、瀛、莫、涿、檀、顺、新、媯、儒、武、云、应、寰、朔、蔚十六州给契丹，另许每年输帛三十万匹；随后改清泰七年为天福元年。",
         "places": [
           "太原",
           "河东"
@@ -639,7 +833,7 @@
             "result": "河东反叛获得中原皇帝名号。"
           }
         ],
-        "consequence": "后晋诞生于河东军镇与契丹援军结合，而非后唐内部自然禅让。",
+        "consequence": "石敬瑭获得大晋皇帝名号，契丹取得燕云十六州及岁输约定。",
         "evidence": [
           {
             "title": "《旧五代史》卷七十五 · 晋书高祖纪一",
@@ -651,7 +845,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0936-later-jin-05",
@@ -661,7 +868,7 @@
         "date": "936年冬—937年",
         "title": "后唐防线崩溃，后晋进入洛阳",
         "summary": "后唐无法同时应对契丹与后晋军，洛阳和中原军镇相继失去控制。",
-        "narrative": "契丹援军和后晋军向中原推进，后唐将领、州镇和中央之间的组织关系瓦解。后晋以外援建立的皇帝名号转化为对中原城池和官署的实际接管。",
+        "narrative": "团柏一带交战后，赵德钧、赵延寿率军北奔潞州，符彦饶、张彦琪等后唐将领相继溃退，杨光远降晋。后唐末帝退到河阳，命将断浮梁；河阳守将萇从简迎降，石敬瑭在十二月进入洛阳，后唐军解甲听命。",
         "places": [
           "太原",
           "洛阳",
@@ -683,7 +890,7 @@
             "result": "后晋进入洛阳，后唐末帝失去政权。"
           }
         ],
-        "consequence": "后唐灭亡，后晋成为中原新王朝，但其北方边界和外交依赖已经改变。",
+        "consequence": "后唐末帝在洛阳玄武楼自焚，石敬瑭接收洛阳，后唐政权结束。",
         "evidence": [
           {
             "title": "《旧五代史》卷七十五 · 晋书高祖纪一",
@@ -695,9 +902,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": [
-          "后唐末帝死亡和具体入洛日期在不同纪载中有详略差异。"
-        ]
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 936,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0936-later-jin-06",
@@ -707,7 +925,7 @@
         "date": "936年后",
         "title": "燕云十六州与臣属关系落地",
         "summary": "后晋向契丹移交燕云地区，并承担称臣、岁输等长期义务。",
-        "narrative": "后晋的建立条件在战后转化为边界和外交制度。契丹控制燕云后，后晋北方防线和中原政权与辽的关系被重新定义；这一安排并非只影响石敬瑭一朝。",
+        "narrative": "石敬瑭即位诏书确认割让幽、薊、瀛、莫、涿、檀、顺、新、媯、儒、武、云、应、寰、朔、蔚十六州，并承诺每年输帛三十万匹。契丹主驻柳林，石敬瑭任命赵莹、桑维翰等分掌中书和枢密；进入洛阳后，刘知远部署京城，契丹军驻天宫寺。",
         "places": [
           "燕云十六州",
           "幽州",
@@ -729,7 +947,7 @@
             "result": "辽控制南下战略通道，宋、辽关系的后续结构由此形成。"
           }
         ],
-        "consequence": "燕云问题成为后周、北宋与辽关系的长期结构性矛盾。",
+        "consequence": "后晋的建国条款同时确定了燕云归属和对契丹的岁输义务。",
         "evidence": [
           {
             "title": "《旧五代史》卷七十五 · 晋书高祖纪一",
@@ -741,7 +959,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 936,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -796,7 +1027,25 @@
         "certainty": "probable",
         "disputes": [
           "后晋出帝的具体表态和辽方解释存在差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 942,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 946,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-02",
@@ -840,7 +1089,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-03",
@@ -883,7 +1145,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 947,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-04",
@@ -919,7 +1194,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 947,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-05",
@@ -958,7 +1246,20 @@
         "certainty": "probable",
         "disputes": [
           "各地反抗的规模和地方动机不同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 947,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0947-khitan-kaifeng-06",
@@ -997,7 +1298,20 @@
         "certainty": "probable",
         "disputes": [
           "辽军北撤的具体原因包含供给、抵抗和君主去世等因素，各史料权重不同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 947,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1044,7 +1358,20 @@
         "certainty": "probable",
         "disputes": [
           "隐帝诛杀计划的具体参与者和动机在不同史料中有差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 950,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0951-later-zhou-02",
@@ -1080,7 +1407,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 950,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0951-later-zhou-03",
@@ -1090,7 +1430,7 @@
         "date": "951年正月",
         "title": "郭威受禅建立后周",
         "summary": "郭威以监国身份处理后汉旧制，随后在开封称帝建立后周。",
-        "narrative": "郭威没有立即废弃后汉官僚系统，而是把军队拥立转为皇帝名号和新的朝廷。后周的建立承接了后汉中原机构，同时面临河东刘氏另建政权的挑战。",
+        "narrative": "乾祐三年十二月，郭威自开封出师北征，四日到滑州，十六日抵澶州。二十日，军士拥入驿舍，请郭威为天子；有人裂黄旗披在他身上，军士山呼。郭威随后随军南行，二十五日到七里店，文武官员来谒，在皋门村驻营。二十七日，汉太后下令由郭威监国，中外事务听其处分。三十夜，御营西北隅步军将校醉后称也要“扶策”；次日，军中查出发言者，处死其人，并令该军收纳甲仗、由中使押送就粮。至广顺元年正月丁卯，太后授郭威符宝；郭威从皋门进入大内，在崇元殿即皇帝位，改乾祐四年为广顺元年，定国号为周，并颁布赦令。",
         "places": [
           "开封"
         ],
@@ -1111,11 +1451,24 @@
           },
           {
             "title": "《新五代史》卷十一 · 周本纪第十一",
-            "url": "https://zh.wikisource.org/zh-hans/五代史記/卷11"
+            "url": "https://zh.wikisource.org/zh-hans/新五代史/卷11"
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 951,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0951-later-zhou-04",
@@ -1125,7 +1478,7 @@
         "date": "951年",
         "title": "刘崇在太原建立北汉",
         "summary": "刘崇以刘氏宗族和河东基地延续后汉法统，在太原称帝。",
-        "narrative": "刘崇是刘知远之弟，原有河东军政资源。后汉覆亡后，他没有接受郭威的新朝廷，而是在太原建立北汉，形成与后周并行的中原北部政权。",
+        "narrative": "广顺元年正月，郭威即位后，原后汉北京留守刘崇遣押牙巩廷美致书，要求让刘赟返回藩镇。郭威答称刘赟当时停留宋州，已命人迎赴京师；又要求刘崇在河东安守原任，称可封王爵，使其镇守北门。郭威在答书中还说，澶州军中推戴时，已派李光美前去说明情况。《旧五代史》随后记载，周廷接到潞州奏报，石会关使王延美报告刘崇已于正月十六日在河东即帝号。《新五代史》在郭威正月丁卯即位、改元并定国号为周之后，记载正月戊寅刘崇在太原自立。",
         "places": [
           "太原",
           "河东"
@@ -1147,13 +1500,26 @@
           },
           {
             "title": "《新五代史》卷十一 · 周本纪第十一",
-            "url": "https://zh.wikisource.org/zh-hans/五代史記/卷11"
+            "url": "https://zh.wikisource.org/zh-hans/新五代史/卷11"
           }
         ],
         "certainty": "probable",
         "disputes": [
           "北汉称帝日期和国号称谓在不同世家材料中有细节差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 951,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0951-later-zhou-05",
@@ -1199,7 +1565,20 @@
         "certainty": "probable",
         "disputes": [
           "辽援的具体规模和每次出兵并不相同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 951,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0951-later-zhou-06",
@@ -1243,7 +1622,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1296,7 +1688,25 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 954,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 955,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-02",
@@ -1342,7 +1752,20 @@
         "certainty": "probable",
         "disputes": [
           "具体城池攻守日期较长。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 955,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-03",
@@ -1386,7 +1809,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 956,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-04",
@@ -1432,7 +1868,20 @@
         "certainty": "probable",
         "disputes": [
           "“取得淮南”的州县范围随不同年份和统计口径变化。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 957,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-05",
@@ -1478,7 +1927,20 @@
         "certainty": "probable",
         "disputes": [
           "称臣、去帝号和岁贡的具体条款在本纪与编年史中有不同表述。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-06",
@@ -1515,7 +1977,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 958,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-07",
@@ -1559,7 +2034,25 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 958,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 959,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0955-huainan-08",
@@ -1588,15 +2081,28 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
   "five-dynasties-0978-wuyue": {
     "eventId": "five-dynasties-0978-wuyue",
-    "title": "钱俶纳土：吴越并入宋朝的和平交接",
+    "title": "钱俶纳土：吴越并入宋朝",
     "span": "太平兴国三年（978）",
-    "overview": "南唐灭亡后吴越失去缓冲，钱俶在入朝、军事压力和既有称臣传统共同作用下献出两浙州县、军队和户籍，宋廷随后完成行政接收。",
+    "overview": "宋灭南唐后，钱俶赴开封入朝，于978年五月上表献出两浙州县、军队和户籍；宋廷接受纳土，随后接收地方官署并安置钱氏宗族。",
     "granularity": "standard",
     "subevents": [
       {
@@ -1607,7 +2113,7 @@
         "date": "975年后",
         "title": "南唐灭亡，吴越失去缓冲",
         "summary": "宋军攻灭南唐后，吴越几乎被宋控制区包围。",
-        "narrative": "吴越长期在中原王朝名义下维持地方统治，南唐存在时仍有地缘缓冲。975年南唐覆亡后，杭州与两浙直接面对宋朝的军政和财政体系，继续保持独立的空间明显缩小。",
+        "narrative": "975年宋军攻灭南唐后，吴越北、西、南三面的主要地区都由宋朝控制。钱俶此前曾出兵配合宋军攻南唐，战后仍以吴越王名义治理两浙，同时继续向宋廷奉表、入贡。宋朝取得长江下游后，可以从陆路和江海方向直接进入吴越辖区；杭州朝廷需要处理军队去留、州县户籍和钱氏宗族安排，双方往来转向有关政权归属的具体交涉。宋廷此时已接收金陵及江南州县，吴越使者往返开封时经过的主要区域也多在宋朝控制下，钱俶能够调动的外部援助和缓冲地带继续缩小。",
         "places": [
           "金陵",
           "杭州",
@@ -1641,7 +2147,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 975,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0978-wuyue-02",
@@ -1651,7 +2170,7 @@
         "date": "978年前",
         "title": "钱氏延续奉中原正朔的外交传统",
         "summary": "钱氏长期以称臣、入贡和受封方式保持吴越地方政权。",
-        "narrative": "吴越并非在978年第一次与中原王朝发生关系。钱氏通过奉正朔、接受册封和提供地方资源，换取两浙内部的相对自主；这为后来的政治交接提供了既有名义和礼仪渠道。",
+        "narrative": "钱氏自钱镠以来多次接受中原王朝册封，以奉正朔、遣使入贡换取对两浙的实际治理。宋朝建立后，钱俶继续接受宋廷封号，使用宋朝年号，并在宋灭南唐时按诏出兵。吴越官府、将领和州县仍由钱氏统属，但对外文书已把宋帝置于君主位置；这种既有君臣名分使978年的州县交接可以通过入朝、上表和诏命办理，不必另行建立外交关系。钱俶每次受封、入贡和奉诏出兵都会形成宋廷可核验的文书关系，吴越官员也熟悉中原王朝的册命程序，纳土时沿用了这些既有渠道。",
         "places": [
           "杭州",
           "开封",
@@ -1678,7 +2197,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 978,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0978-wuyue-03",
@@ -1688,7 +2220,7 @@
         "date": "978年春",
         "title": "钱俶入朝开封",
         "summary": "钱俶进入宋廷，政治交接从两浙地方关系转为开封中枢决策。",
-        "narrative": "钱俶入朝使宋廷可以在皇帝、宗室和官僚体系内处理吴越问题。钱氏是否返回杭州、原有军政边界如何安排，成为纳土前后需要解决的现实议题。",
+        "narrative": "978年春，钱俶率宗族和随从离开杭州赴开封入朝。到达后，他向宋太宗进献方物，并在宋廷停留。钱俶离开本国都城后，两浙的重大军政决定不能再由其在杭州独立作出；宋廷则可直接询问州县、军队、户籍和仓储情况。吴越群臣对钱俶能否返回杭州存有疑虑，纳土表就是在这次入朝期间递交。入朝队伍还承担传递表章、印信和地方册籍信息的职责，杭州方面则等待钱俶和宋廷的新命令，州县官员没有另立新的吴越国主，仍按钱俶入朝前的官署维持日常事务。",
         "places": [
           "开封",
           "杭州"
@@ -1721,7 +2253,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 978,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0978-wuyue-04",
@@ -1731,7 +2276,7 @@
         "date": "太平兴国三年五月",
         "title": "钱俶上表献出两浙",
         "summary": "钱俶向宋廷献出所辖州县、军队与户籍土地控制权。",
-        "narrative": "钱俶在开封向宋廷上纳土表，把吴越所辖州县、军队、户籍和土地控制权转交给宋朝；吴越国主的统治权随之终止，宋廷开始接收两浙军政事务。",
+        "narrative": "太平兴国三年五月，钱俶在开封上表，献出吴越所辖十三州、一军、八十六县，以及户籍、军队和土地。宋太宗接受纳土，撤销吴越国主独立统辖两浙的权力。表章逐项列出可由官府接收的州县、军队和版籍；钱俶本人继续留在宋境，没有返回杭州恢复原来的宫廷和官署。州县数量和军政册籍使宋廷能够逐地核对交接范围，杭州、越州等原吴越核心地区均列入接收对象，钱氏发出的旧政令不再作为独立政权命令继续施行，相关印信也随交接失去原有权限。",
         "places": [
           "开封",
           "杭州",
@@ -1758,7 +2303,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0978-wuyue-05",
@@ -1768,7 +2326,7 @@
         "date": "978年夏",
         "title": "宋廷接收州县与军政资源",
         "summary": "宋朝把两浙原有政权改入州县体系，并接收军队、仓储和户籍。",
-        "narrative": "钱俶上表献出两浙后，宋廷派员接收杭州及各州县的军队、仓储、户籍和文书；部分吴越旧官继续办理地方事务，新的宋朝官员和转运命令陆续进入两浙。",
+        "narrative": "纳土表获准后，宋廷向杭州及两浙州县派遣官员，接收文书、户籍、仓库和军队。原吴越地方机构按宋朝州县体系调整，州刺史、县令和财赋转运关系改由宋廷任命、节制。交接依赖钱俶及旧官吏提供册籍和执行命令，杭州没有发生持续围城；军政接收仍包括解除旧有统属、清点人口钱粮和重新配置官员等实际步骤。原由吴越王府节制的州县收到宋廷诏令后，需要移交印信、兵籍和仓储数目，地方官员是否留任也改由宋廷逐级决定，奏报渠道随之改接开封。",
         "places": [
           "杭州",
           "两浙",
@@ -1802,7 +2360,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 978,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0978-wuyue-06",
@@ -1812,7 +2383,7 @@
         "date": "978年后数年",
         "title": "钱氏宗族与旧臣获安置",
         "summary": "宋廷对钱氏宗族及部分旧臣进行封授和安置。",
-        "narrative": "钱俶纳土后本人和钱氏宗族没有被作为战败王室整体消灭，宋廷以封爵、居处和官职安排吸收其政治资源。这种安置既是对和平交接的回报，也服务于防止两浙旧部重新组织抵抗。",
+        "narrative": "钱俶纳土后，宋廷保留其爵位并安排居处，对钱氏宗族、子弟和部分吴越旧臣分别授官。钱俶不再拥有两浙州县的行政和军事命令权，但钱氏成员仍可在宋朝官僚和贵族体系内任职。吴越旧将、官吏的去留由宋廷重新确认，原来围绕吴越王府形成的政治关系因此被分散到中央和各州县。钱俶及随行宗族留在宋廷控制地区，受封、俸禄和居所均由宋廷安排；杭州地方军政人员则按新的州县隶属接受任免和调动，钱氏家兵也不再构成独立军队。",
         "places": [
           "开封",
           "杭州"
@@ -1845,7 +2416,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-dynasties-0978-wuyue-07",
@@ -1855,7 +2439,7 @@
         "date": "978年后",
         "title": "两浙进入宋朝财赋与海运体系",
         "summary": "吴越的州县、漕运和海贸资源逐步纳入宋朝的中央财政网络。",
-        "narrative": "吴越并入宋朝后，杭州和钱塘江流域不再是独立国的财政中心，而成为宋朝东南州县和转运体系的一部分。这个后续变化不是纳土当天。",
+        "narrative": "978年以后，杭州和两浙各州的户籍、赋税、仓储与军队编入宋朝制度。地方上缴财赋改由宋廷设置的州县和转运体系办理，原吴越控制的钱塘江口、沿海港口及相关水运线路也归宋朝官府节制。钱俶纳土当天完成的是政权和版籍交付，官员更替、军队整编、税收与运输制度接轨则在随后一段时间按州县分别执行。两浙不再以吴越国名对外遣使或单独发布军政命令，各州县的奏报、赋税和兵籍改按宋朝中央与路级管理关系传递，地方公文统一使用宋朝官署名义。",
         "places": [
           "杭州",
           "钱塘江",
@@ -1884,72 +2468,97 @@
         "certainty": "probable",
         "disputes": [
           "“和平并入”不等于社会和行政成本为零。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 978,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
   "five-dynasties-0926-xingjiao": {
     "eventId": "five-dynasties-0926-xingjiao",
     "title": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-    "span": "同光四年三月—四月（926）",
-    "overview": "后唐权力转换不是李存勖去世后自然继承，而是邺都兵变、李嗣源被迫脱离中央、洛阳军心瓦解、兴教门交战与新皇帝接收官署的连续政变。",
+    "span": "同光四年二月至四月（926）",
+    "overview": "926年二月至四月，邺都赵在礼部发生兵变，李嗣源受乱军拥戴并南下；郭从谦在洛阳兴教门起兵，李存勖中流矢身亡；李嗣源入洛阳、监国并在庄宗灵柩前即位，改元天成。",
     "granularity": "standard",
     "subevents": [
       {
         "id": "five-xingjiao-01",
         "phase": "邺都兵变",
-        "date": "926年三月",
-        "title": "邺都驻军发生兵变，庄宗派李嗣源北上处置",
-        "summary": "后唐军队在欠饷、调动和内部不安中于邺都兵变，李存勖命李嗣源前往平定，把一支重要军队交给威望较高的旧将。",
-        "narrative": "后唐灭前蜀后并未解决财政和军心问题，远征、赏赐失衡与将领猜忌使邺都驻军发生叛乱。李存勖需要迅速恢复北方秩序，选择李嗣源既因为其资历，也把他置于叛军和中央双重怀疑之间。",
+        "date": "同光四年二月至三月（926）",
+        "title": "赵在礼起兵，李嗣源奉诏讨魏",
+        "summary": "赵在礼据魏州反，李存勖命李嗣源率军讨伐，邺都军士随后发动兵变。",
+        "narrative": "同光四年二月，赵在礼据魏州反，李存勖先遣元行钦攻讨，元行钦退保卫州。三月六日，李嗣源率军抵邺都，赵在礼登楼谢罪并出牲饩劳军，李嗣源驻城西南，约定九日攻城。三月八日夜，从马直军张破败等杀都将、焚营，乱军逼近李嗣源军营，李嗣源被安重诲、霍彦威劝随乱军越濠入城。",
         "places": [
           "邺都",
-          "洛阳"
+          "卫州",
+          "魏县"
         ],
         "actorActions": [
           {
             "personId": "li-cunxu",
             "personName": "李存勖",
             "role": "后唐庄宗",
-            "action": "命李嗣源率军北上处置邺都兵变。",
-            "result": "中央暂时把平乱重任交给一名拥有独立声望的旧将。",
+            "action": "先遣元行钦攻魏，继而命李嗣源率军讨伐赵在礼。",
+            "result": "李嗣源三月抵达邺都，赵在礼登楼谢罪。",
             "target": "邺都叛军"
           },
           {
             "personId": "li-siyuan",
             "personName": "李嗣源",
             "role": "后唐大将",
-            "action": "接受命令前往邺都，试图恢复军令。",
-            "result": "本人离开洛阳中枢并进入兵变军队控制范围。",
+            "action": "率军驻邺都城西南，约定九日攻城。",
+            "result": "张破败等夜间杀都将、焚营，乱军将其拥入邺城。",
             "target": "邺都驻军"
           }
         ],
-        "consequence": "中央把危机外包给重要将领，李嗣源的个人安全与政治位置随即发生变化。",
-        "transition": "李嗣源到达后被兵变军裹挟，无法按原命令返回并逐渐与庄宗决裂。",
-        "disputes": [
-          "兵变首倡者、欠饷程度和中央命令细节在各传中记载不同。"
-        ],
+        "consequence": "邺都兵变使李嗣源与乱军暂时合兵，庄宗的北伐军令中断。",
+        "transition": "李嗣源从邺都出至魏县，率部南下并转向汴州。",
+        "disputes": [],
         "parentEventId": "five-dynasties-0926-xingjiao",
         "sequence": 1,
         "evidence": [
           {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
+            "title": "《旧五代史》卷三十五·唐明宗纪",
+            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735"
           },
           {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
+            "title": "《新五代史》卷六·唐本纪第六",
+            "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%代%E5%8F%B2/%E5%8D%B706"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-xingjiao-02",
-        "phase": "邺都兵变",
-        "date": "926年三月",
-        "title": "李嗣源被兵变军裹挟，转而脱离庄宗控制",
-        "summary": "李嗣源进入邺都后无法控制军队，被迫或顺势接受拥戴并向南行动；庄宗朝廷将其视为反叛，双方退路迅速消失。",
-        "narrative": "李嗣源进入邺都后未能把兵变军带回原有军令体系，兵变军拥戴并裹挟其向南行动；他随后以自身名义联络部众。李存勖收到消息后调军应对，驻军兵变由此升级为皇帝与大将的权力冲突。",
+        "phase": "南下汴州",
+        "date": "同光四年三月（926）",
+        "title": "李嗣源自魏县南下至汴州",
+        "summary": "李嗣源离开邺都后收集兵马和军资，三月率部到达汴州。",
+        "narrative": "李嗣源离开邺都后到魏县，部下不足百人；镇州兵五千闻其出城后归附。李嗣源行至相州取得官马二千匹，渡白皋河时取山东上供绢帛赏军，三月二十六日到汴州。庄宗率军至荥泽，前锋姚彦温率八百骑归李嗣源，房知温、杜晏球等随后来会。",
         "places": [
           "邺都",
           "相州",
@@ -1959,46 +2568,57 @@
           {
             "personId": "li-siyuan",
             "personName": "李嗣源",
-            "role": "后唐大将、兵变军拥戴对象",
-            "action": "在兵变军控制下接收部队并开始向南移动。",
-            "result": "李嗣源事实上脱离庄宗军令，成为另一权力中心。",
-            "target": "邺都兵变军"
+            "role": "后唐大将",
+            "action": "率部从魏县南下，经相州取官马并渡白皋河。",
+            "result": "三月二十六日抵达汴州，姚彦温、房知温、杜晏球等来归。",
+            "target": "汴州"
           },
           {
             "personId": "li-cunxu",
             "personName": "李存勖",
             "role": "后唐庄宗",
-            "action": "认定李嗣源无法继续受控并调集军队准备阻止其南下。",
-            "result": "平乱任务转化为中央与李嗣源集团的军事对抗。",
-            "target": "李嗣源部"
+            "action": "率军至荥泽，并遣姚彦温率八百骑为前锋。",
+            "result": "姚彦温率部归李嗣源，庄宗军队继续向汴州推进。",
+            "target": "荥泽"
           }
         ],
-        "consequence": "后唐同时出现洛阳庄宗与北方李嗣源两个军事中枢。",
-        "transition": "李嗣源南下争取汴州等要地，洛阳军心则在连续坏消息中进一步动摇。",
-        "disputes": [
-          "“被迫”与“预谋”两种叙述都受即位后的合法性书写影响，应只陈述控制关系变化。"
-        ],
+        "consequence": "李嗣源取得汴州和归附军队，庄宗军队失去前锋姚彦温。",
+        "transition": "李嗣源继续向洛阳方向推进，庄宗军队在洛阳准备守御。",
+        "disputes": [],
         "parentEventId": "five-dynasties-0926-xingjiao",
         "sequence": 2,
         "evidence": [
           {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
+            "title": "《旧五代史》卷三十五·唐明宗纪",
+            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735"
           },
           {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
+            "title": "《新五代史》卷六·唐本纪第六",
+            "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B706"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-xingjiao-03",
-        "phase": "南下与军心崩解",
-        "date": "926年三月末",
-        "title": "李嗣源向汴洛推进，庄宗调兵未能恢复军心",
-        "summary": "李嗣源争取沿途军镇和汴州，李存勖试图组织亲征与守都；将士对赏罚和前途的不安使中央军令持续失效。",
-        "narrative": "汴州连接河北与洛阳，谁控制它就更容易获得粮运和政治声势。李嗣源部南下后不断接收归附，李存勖则面对军队欠饷、近臣失信和将领观望。军事危机与宫廷内部矛盾互相放大，洛阳已经难以形成可信的反攻计划。",
+        "phase": "兴教门兵变",
+        "date": "同光四年四月（926）",
+        "title": "郭从谦攻兴教门，庄宗身亡",
+        "summary": "郭从谦率从马直军攻兴教门，李存勖率近卫抵抗，中流矢后在洛阳去世。",
+        "narrative": "四月丁亥朔，郭从谦率从马直军自营中起兵，与黄甲两军攻兴教门。李存勖带诸王和近卫骑兵出击，乱兵焚兴教门并缘城而入；朱守殷奉召不至，李彦卿、何福进、王全斌等十余人仍在力战。李存勖被流矢射中，善友扶至绛霄廊下，抽矢后去世，宫人、诸王和近臣四散，洛阳诸军开始焚掠。",
         "places": [
           "汴州",
           "洛阳",
@@ -2008,25 +2628,23 @@
           {
             "personId": "li-siyuan",
             "personName": "李嗣源",
-            "role": "北方军队统帅",
-            "action": "向汴州和洛阳方向推进，并接受沿途军队、官员归附。",
-            "result": "其集团获得粮道和进入都城的政治条件。",
-            "target": "沿途军镇"
+            "role": "后唐大将",
+            "action": "率军由汴州向洛阳推进，等待都城军情。",
+            "result": "李存勖死后，李嗣源成为能够接收洛阳的最高军事实力。",
+            "target": "洛阳"
           },
           {
             "personId": "li-cunxu",
             "personName": "李存勖",
             "role": "后唐庄宗",
-            "action": "调兵防守洛阳并试图亲自稳定军心。",
-            "result": "皇帝仍控制宫城，却无法恢复各军对命令和奖赏的信任。",
-            "target": "洛阳禁军"
+            "action": "带诸王和近卫骑兵抵抗兴教门乱兵。",
+            "result": "李存勖中流矢身亡，洛阳宫城和官署失去最高统帅。",
+            "target": "兴教门"
           }
         ],
-        "consequence": "李嗣源接近政治中心，洛阳守军的忠诚成为决定权力归属的最后因素。",
-        "transition": "都城内部随即发生郭从谦兵变，庄宗的军事危机转成宫门内战。",
-        "disputes": [
-          "沿途归附的先后和李嗣源是否明确以帝位为目标，史料并不一致。"
-        ],
+        "consequence": "李存勖死亡，洛阳诸军焚掠，后唐中央出现皇位与官署真空。",
+        "transition": "李嗣源从罂子谷赶赴洛阳，接收宫城并处理庄宗遗骸。",
+        "disputes": [],
         "parentEventId": "five-dynasties-0926-xingjiao",
         "sequence": 3,
         "evidence": [
@@ -2039,7 +2657,20 @@
             "url": "https://zh.wikisource.org/zh-hans/新五代史"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-xingjiao-04",
@@ -2088,7 +2719,20 @@
             "url": "https://zh.wikisource.org/zh-hans/新五代史"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-xingjiao-05",
@@ -2134,7 +2778,20 @@
             "url": "https://zh.wikisource.org/zh-hans/新五代史"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "five-xingjiao-06",
@@ -2182,307 +2839,20 @@
             "url": "https://zh.wikisource.org/zh-hans/新五代史"
           }
         ],
-        "certainty": "confirmed"
-      }
-    ]
-  },
-  "five-dynasties-0960-chenqiao": {
-    "eventId": "five-dynasties-0960-chenqiao",
-    "title": "陈桥兵变与禅宋：北边警报、军中拥立和都城接收",
-    "span": "显德七年正月（960）",
-    "overview": "陈桥兵变不是“黄袍一披”就完成改朝换代，而是幼主在位、北边警报、禁军出师、将领拥立、返京控制军纪和后周官署办理禅位连续相接的权力转换。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "five-chenqiao-01",
-        "phase": "出师与拥立",
-        "date": "959年六月—960年正月",
-        "title": "周世宗去世，幼主与高级禁军将领形成权力落差",
-        "summary": "柴荣去世后幼主即位，后周中央仍沿用原有官署，但赵匡胤等高级禁军将领掌握实际兵力，继承安全高度依赖军队服从。",
-        "narrative": "周世宗的突然去世使后周没有完成成熟的继承过渡。幼主无法亲自统军；赵匡胤及其亲近军官因北征和整军积累声望，皇统与军权由此落在不同主体手中。",
-        "places": [
-          "开封",
-          "禁军驻地"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-kuangyin",
-            "personName": "赵匡胤",
-            "role": "殿前都点检、禁军主将",
-            "action": "继续掌握殿前军主要指挥，并接受幼主朝廷调遣。",
-            "result": "赵匡胤成为中央面对外敌时最依赖的实兵将领。",
-            "target": "后周禁军"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
           },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "赵氏宗亲与军政参与者",
-            "action": "维持与赵匡胤集团的联系并参与军政信息协调。",
-            "result": "赵氏内部形成可以在危机中快速行动的支持网络。",
-            "target": "赵氏将领网络"
-          }
-        ],
-        "consequence": "幼主名义和禁军实权分离，任何出师都可能改变都城与军队的控制关系。",
-        "transition": "北边警报到达后，朝廷命赵匡胤率主力出城，权力平衡随军队离京而改变。",
-        "disputes": [
-          "兵变是否早有完整预谋，正史多受宋朝建国叙事影响，不能由结果倒推所有前期行动。"
-        ],
-        "parentEventId": "five-dynasties-0960-chenqiao",
-        "sequence": 1,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed"
-      },
-      {
-        "id": "five-chenqiao-02",
-        "phase": "出师与拥立",
-        "date": "960年正月初",
-        "title": "北边警报触发禁军北上，主力离开开封",
-        "summary": "后周朝廷接到契丹、北汉方向警报后命赵匡胤率禁军北上，赵光义等进入随军或支持网络，都城把主要军事资源交到前线统帅手中。",
-        "narrative": "北边警报是否夸大并不改变朝廷确实作出出师命令。禁军离开开封后，幼主朝廷失去可以立即制衡主将的同规模武力；军队则在远离宫城监督的营地内讨论国家继承和战后赏罚，拥立条件由此出现。",
-        "places": [
-          "开封",
-          "陈桥驿",
-          "北上道路"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-kuangyin",
-            "personName": "赵匡胤",
-            "role": "北征主帅",
-            "action": "奉命率禁军由开封北上，控制军队行军与营地。",
-            "result": "后周主力集中到赵匡胤个人指挥之下。",
-            "target": "北方警报"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "赵氏军政支持者",
-            "action": "参与赵氏集团的联络并随局势准备返京接管。",
-            "result": "赵匡胤之外形成协助处理军队和都城事务的亲近力量。",
-            "target": "赵氏将领与亲属"
-          }
-        ],
-        "consequence": "禁军主力与幼主朝廷空间分离，陈桥营地成为决定军队政治归属的场所。",
-        "transition": "军中将领以主少国疑和赏罚前途为理由推动拥立，军令关系即将重写。",
-        "disputes": [
-          "北边军情真伪和赵光义具体是否在陈桥现场有不同记载，此处只确认其属于赵氏接管网络。"
-        ],
-        "parentEventId": "five-dynasties-0960-chenqiao",
-        "sequence": 2,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed"
-      },
-      {
-        "id": "five-chenqiao-03",
-        "phase": "出师与拥立",
-        "date": "960年正月陈桥驻营",
-        "title": "将领集团在陈桥拥立赵匡胤",
-        "summary": "禁军将领在陈桥拥立赵匡胤，赵匡胤接受拥立，并要求军队返京后保护后周宗室、约束抢掠。",
-        "narrative": "高级军官在陈桥军营组织拥立，军士响应，赵匡胤接受新的身份。他要求军队返京后约束抢掠并保护后周宗室，随后率军返回开封。",
-        "places": [
-          "陈桥驿",
-          "军营"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-kuangyin",
-            "personName": "赵匡胤",
-            "role": "禁军主帅、被拥立者",
-            "action": "接受将领与军士拥立，并以保护宫城和约束抢掠为返京条件。",
-            "result": "军队把服从对象由后周幼主转为赵匡胤。",
-            "target": "禁军"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "赵氏支持者",
-            "action": "参与拥立后的组织与联络，协助将军中决定转成返京方案。",
-            "result": "赵氏集团获得处理都城接管和宗室安全的执行力量。",
-            "target": "军中将领"
-          }
-        ],
-        "consequence": "赵匡胤取得军队的最高指挥权，随后率军返回开封。",
-        "transition": "赵匡胤率军返回开封，必须先控制城门与宫城并避免长期巷战。",
-        "disputes": [
-          "黄袍、醉酒和对话细节高度文学化。"
-        ],
-        "parentEventId": "five-dynasties-0960-chenqiao",
-        "sequence": 3,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed"
-      },
-      {
-        "id": "five-chenqiao-04",
-        "phase": "返京与禅位",
-        "date": "兵变当日",
-        "title": "赵匡胤整束军纪并率禁军返回开封",
-        "summary": "赵匡胤取得军队服从后立即返京，要求不得掠夺和伤害后周宗室；赵光义等协助联络，兵变由营中仪式转为都城控制行动。",
-        "narrative": "如果返京军队失控，开封官员和其他军队可能组织抵抗，兵变也会变成长期内战。赵匡胤以军纪命令确保禁军按统一路线入城，并向官僚释放保留官职和秩序的信号；赵氏支持网络则处理城内外信息和接应。",
-        "places": [
-          "陈桥驿",
-          "开封城门",
-          "宫城"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-kuangyin",
-            "personName": "赵匡胤",
-            "role": "新拥立的军队统帅",
-            "action": "下令约束军队并率主力返开封，控制入城节奏。",
-            "result": "兵变军没有立即转成大规模抢掠，降低官署抵抗意愿。",
-            "target": "开封军民"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "赵氏军政支持者",
-            "action": "协助联络城内外将领与官员，准备宫城和官署交接。",
-            "result": "返京行动获得内部接应和行政信息。",
-            "target": "开封中枢"
-          }
-        ],
-        "consequence": "赵匡胤集团掌握进入开封的军事主动，后周中央缺少同等规模抵抗力量。",
-        "transition": "军队入城后，官署和宫城开始接受既成事实，权力转换转入正式程序。",
-        "disputes": [
-          "具体由谁开门、哪些官员先行表态，各书记载不完全一致。"
-        ],
-        "parentEventId": "five-dynasties-0960-chenqiao",
-        "sequence": 4,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed"
-      },
-      {
-        "id": "five-chenqiao-05",
-        "phase": "返京与禅位",
-        "date": "960年正月",
-        "title": "禁军入城，中枢官署接受既成事实",
-        "summary": "赵匡胤军进入开封并控制宫城周边，后周官员在缺乏有效反攻条件下转入交接，幼主与宗室的人身安全成为谈判核心。",
-        "narrative": "改朝换代需要印玺、诏书、官署和财政系统继续运行。赵匡胤没有解散全部后周机构，而是要求官僚办理交接，并以保护柴氏宗室降低政治阻力；赵光义等亲近人员进入新政权的军事与宫廷网络。",
-        "places": [
-          "开封",
-          "宫城",
-          "中书门下"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-kuangyin",
-            "personName": "赵匡胤",
-            "role": "权力接收者",
-            "action": "控制开封主要军事节点并要求后周官署办理政权交接。",
-            "result": "都城没有形成长期攻防，新政权获得行政资源。",
-            "target": "后周官署"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "赵氏核心成员",
-            "action": "协助接管宫城和军政网络，支持保护宗室与稳定官署。",
-            "result": "赵氏内部形成新朝初期的权力支柱。",
-            "target": "宫城与禁军"
-          }
-        ],
-        "consequence": "军事兵变被转成官僚和宫廷可以办理的皇位交接。",
-        "transition": "后周恭帝正式禅位后，赵匡胤才能以皇帝身份建立宋朝并发布全国诏令。",
-        "disputes": [
-          "“和平禅让”是胜利者制度化后的表达，仍需保留军事压力这一前提。"
-        ],
-        "parentEventId": "five-dynasties-0960-chenqiao",
-        "sequence": 5,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed"
-      },
-      {
-        "id": "five-chenqiao-06",
-        "phase": "返京与禅位",
-        "date": "960年正月",
-        "title": "后周恭帝禅位，宋朝建立但全国尚未统一",
-        "summary": "赵匡胤接受后周恭帝禅位，改国号宋并沿用开封中枢；赵光义进入新朝核心，北汉、南唐、吴越等政权仍独立存在。",
-        "narrative": "正式禅位为新皇帝提供诏令、礼制和官僚承接框架，避免重新从地方建立国家。宋朝首先继承的是后周控制的中原和军队，而不是当日统一天下；赵匡胤随后还要重组禁军、处理将领权力并逐步进攻其他政权。",
-        "places": [
-          "开封",
-          "后周辖境"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-kuangyin",
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "接受禅位、建立宋朝并继续使用后周官僚和军事资源。",
-            "result": "中原完成名义上的王朝转换，宋朝获得统一战争基础。",
-            "target": "后周官署与州县"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "宋朝宗室核心",
-            "action": "进入新朝军政中枢并协助稳定禁军和宫廷。",
-            "result": "赵氏政权获得宗室层面的连续支持。",
-            "target": "宋初军政系统"
-          }
-        ],
-        "consequence": "后周结束、宋朝建立，五代中原王朝更替收束。",
-        "transition": "下一阶段是宋朝如何收回禁军将领兵权，并依次处理荆湖、后蜀、南汉、南唐和北汉。",
-        "disputes": [
-          "宋朝实际控制范围需要随之后二十年战争逐步更新。"
-        ],
-        "parentEventId": "five-dynasties-0960-chenqiao",
-        "sequence": 6,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed"
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   }

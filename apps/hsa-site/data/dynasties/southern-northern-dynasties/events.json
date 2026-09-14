@@ -4,7 +4,7 @@
     "year": 420,
     "date": "420年",
     "title": "刘裕建立刘宋",
-    "summary": "刘裕凭北府军功控制东晋中枢；晋恭帝禅位后刘裕在建康称帝；南朝政权由此开始。",
+    "summary": "刘裕凭北府军功控制东晋中枢；晋恭帝禅位后刘裕在建康称帝；南朝政权开始。",
     "people": [
       "刘裕"
     ],
@@ -13,18 +13,382 @@
     ],
     "topics": [
       "建国",
-      "南朝"
+      "南朝",
+      "禅让"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 305.68,
+      "score": 306,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 420,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false,
+    "regimeIds": [
+      "southern-northern-dynasties",
+      "jin-sixteen-kingdoms"
+    ]
+  },
+  {
+    "id": "southern-northern-dynasties-0422-wei-invades-song",
+    "year": 422,
+    "date": "南朝宋元嘉元年（422年）",
+    "title": "北魏攻宋河南，宋魏对峙形成",
+    "summary": "宋武帝刘裕死后，北魏明元帝拓跋嗣趁机南攻，夺取河南虎牢、滑台等地；宋魏之间开始长期的军事对峙，元嘉之治面临北方压力。",
+    "people": [
+      "拓跋嗣",
+      "刘裕"
+    ],
+    "places": [
+      "虎牢",
+      "滑台",
+      "河南"
+    ],
+    "topics": [
+      "宋魏战争",
+      "边防",
+      "河南"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 173.28,
+      "score": 173,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 422,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0422-wudi-dies",
+    "year": 422,
+    "date": "南朝宋永初三年（422年）",
+    "title": "宋武帝刘裕崩，少帝刘义符即位",
+    "summary": "宋武帝刘裕崩于建康，皇太子刘义符即位为少帝；顾命大臣徐羡之、傅亮、谢晦、檀道济等辅政，刘宋进入多事之秋。",
+    "people": [
+      "刘裕",
+      "刘义符",
+      "徐羡之",
+      "傅亮",
+      "谢晦",
+      "檀道济"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "继承",
+      "顾命"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 89.2,
+      "score": 89,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 422,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0424-wen-di-accession",
+    "year": 424,
+    "date": "南朝宋元嘉元年（424年）",
+    "title": "宋文帝即位与徐羡之废立",
+    "summary": "徐羡之、傅亮等废杀少帝刘义符，迎立宜都王刘义隆为宋文帝；文帝即位后诛除徐羡之等权臣，亲掌朝政，开启元嘉之治。",
+    "people": [
+      "刘义隆",
+      "徐羡之",
+      "傅亮"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "继承",
+      "权臣"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 179.28,
+      "score": 179,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 424,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0426-taiwei-destroys-xia",
+    "year": 426,
+    "date": "南朝宋元嘉三年（426年）",
+    "title": "北魏灭胡夏，取统万",
+    "summary": "北魏太武帝拓跋焘亲征胡夏，攻破统万城，夏主赫连昌出逃后被俘；胡夏残余势力由其弟赫连定维持。",
+    "people": [
+      "拓跋焘",
+      "赫连昌"
+    ],
+    "places": [
+      "统万城",
+      "陕北"
+    ],
+    "topics": [
+      "北魏",
+      "胡夏",
+      "灭国"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 288.72,
+      "score": 289,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 426,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0428-taiwei-attacks-song",
+    "year": 428,
+    "date": "南朝宋元嘉五年（428年）",
+    "title": "北魏攻宋淮北",
+    "summary": "北魏在灭夏之后继续南进，攻掠宋淮北州郡；宋文帝遣军抵御，双方在淮北展开拉锯战。",
+    "people": [
+      "拓跋焘",
+      "刘义隆"
+    ],
+    "places": [
+      "淮北",
+      "滑台"
+    ],
+    "topics": [
+      "北魏",
+      "刘宋",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 103.28,
+      "score": 103,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 428,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0428-xie-lingyun-exile",
+    "year": 428,
+    "date": "南朝宋元嘉五年（428年）",
+    "title": "谢灵运出为永嘉太守，山水诗风始兴",
+    "summary": "谢灵运因构陷罢职，出为永嘉太守；他在永嘉期间创作大量山水诗，开中国山水诗派先河。",
+    "people": [
+      "谢灵运",
+      "刘义隆"
+    ],
+    "places": [
+      "永嘉",
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "文学",
+      "山水诗"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 428,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0429-northern-wei-strikes-rouran",
@@ -57,21 +421,45 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 202.56,
+      "score": 203,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 429,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0430-yuanchu-northern-expedition",
     "year": 430,
     "date": "430年（宋元嘉七年）",
     "title": "到彦之率水军北伐争夺河南",
-    "summary": "元嘉七年三月，宋文帝命右将军到彦之北伐，水军由淮、泗诸道进入黄河；朝廷同时任命尹冲为司州刺史，准备接管预期夺得的河南州郡；七月，北魏在碻磝的守军弃城南走，宋军一度取得渡河据点；滑台戍随后撤离，到彦之军向北推进的兵站因而拉长；北魏获悉宋军入河后调集骑兵南下，边镇不再继续放弃城堡；十月，金墉失守，宋廷不得不撤并南豫州以调整淮北军政；十一月虎牢又陷，到彦之自滑台退走；宋文帝遂遣檀道济北讨，试图以新的主将掩护撤军并收拾河南防线；到彦之退军时，先前任命的司州官员与河防守卒亦须随军南撤，宋廷在黄河以北的接收安排因而中断；檀道济接手后，宋军对河南的作战重心也由推进改为掩护部队与居民南还。",
+    "summary": "元嘉七年三月，宋文帝命右将军到彦之北伐，水军由淮、泗诸道进入黄河；朝廷同时任命尹冲为司州刺史，准备接管预期夺得的河南州郡；七月，北魏在碻磝的守军弃城南走，宋军一度取得渡河据点；滑台戍随后撤离，到彦之军向北推进的兵站因而拉长；北魏获悉宋军入河后调集骑兵南下，边镇不再继续放弃城堡；十月，金墉失守，宋廷不得不撤并南豫州以调整淮北军政；十一月虎牢又陷，到彦之自滑台退走；",
     "people": [
       "宋文帝",
       "到彦之",
@@ -94,50 +482,387 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 168.32,
+      "score": 168,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 430,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "southern-northern-dynasties-0439-north-unified",
-    "year": 439,
-    "date": "439年",
-    "title": "北魏统一北方",
-    "summary": "北魏太武帝先后击败夏、北燕等政权；魏军攻破北凉都城姑臧；河西走廊和北方大部纳入北魏，十六国格局结束。",
+    "id": "southern-northern-dynasties-0430-yuanjia-northern",
+    "year": 430,
+    "date": "南朝宋元嘉七年（430年）",
+    "title": "宋文帝元嘉北伐失败",
+    "summary": "宋文帝趁北魏与柔然交战，遣彦之等北伐争夺河南；北魏采取战略后退策略，入冬反攻，宋军大败，滑台、虎牢等要地重新失守。",
     "people": [
+      "刘义隆",
+      "到彦之",
       "拓跋焘"
     ],
     "places": [
-      "姑臧",
-      "平城"
+      "滑台",
+      "虎牢",
+      "河南"
     ],
     "topics": [
-      "统一",
+      "元嘉北伐",
+      "刘宋",
       "北魏"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 168.32,
+      "score": 168,
+      "primaryRelation": "missed-opportunity",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 430,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0438-four-academies",
+    "year": 438,
+    "date": "南朝宋元嘉十五年（438年）",
+    "title": "宋文帝立四学，玄史文学并立",
+    "summary": "宋文帝在建康设立玄学、史学、文学、儒学四学，分别由何尚之、何承天、谢元、雷次宗主持；此举推动刘宋学术文化的繁荣。",
+    "people": [
+      "刘义隆",
+      "何尚之",
+      "何承天",
+      "谢元",
+      "雷次宗"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "学术",
+      "教育"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 134.72,
+      "score": 135,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 438,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0439-north-unified",
+    "year": 439,
+    "date": "北魏太延五年（439年）",
+    "title": "北魏攻灭北凉并统一北方",
+    "summary": "439年六月，北魏太武帝拓跋焘发兵进攻北凉，八月越过贺兰山，进抵北凉都城姑臧。九月，北凉王沮渠牧犍率文武出降，魏军接收姑臧及河西诸郡；北凉政权终结，北魏控制北方主要政权和河西走廊。",
+    "people": [
+      "拓跋焘",
+      "沮渠牧犍"
+    ],
+    "places": [
+      "平城",
+      "贺兰山",
+      "姑臧",
+      "河西走廊"
+    ],
+    "topics": [
+      "北魏",
+      "北凉",
+      "统一战争",
+      "灭亡"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 448.32,
+      "score": 448,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 439,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "southern-northern-dynasties",
+      "jin-sixteen-kingdoms"
+    ]
+  },
+  {
+    "id": "southern-northern-dynasties-0445-gai-wu-rebellion",
+    "year": 445,
+    "date": "南朝宋元嘉二十二年（445年）",
+    "title": "盖吴起义于杏城，北魏关中震动",
+    "summary": "盖吴在杏城（今陕西黄陵）起兵反魏，自称天台王，连结南朝；北魏太武帝亲征平之，此事加速了太武帝灭佛决策。",
+    "people": [
+      "盖吴",
+      "拓跋焘"
+    ],
+    "places": [
+      "杏城",
+      "关中",
+      "陕北"
+    ],
+    "topics": [
+      "北魏",
+      "起义",
+      "关中"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 28.24,
+      "score": 28,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 445,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0445-taiwei-dunhuang",
+    "year": 445,
+    "date": "南朝宋元嘉二十二年（445年）",
+    "title": "北魏控制西域通道",
+    "summary": "北魏在统一河西后继续经营西域，遣使招抚西域诸国；北魏控制了从河西走廊到西域的交通通道，加强了与中亚诸国的联系。",
+    "people": [
+      "拓跋焘"
+    ],
+    "places": [
+      "河西",
+      "西域"
+    ],
+    "topics": [
+      "北魏",
+      "西域",
+      "交通"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 104.72,
+      "score": 105,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 445,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0446-taiwei-buddhist-persecution",
+    "year": 446,
+    "date": "南朝宋元嘉二十三年（446年）",
+    "title": "北魏太武帝灭佛",
+    "summary": "太武帝在长安寺院中发现兵器、酿酒具及州郡富人寄存财物，加之崔浩、寇谦之等人的影响，遂下诏诛杀沙门、毁佛像佛经；此次灭佛使佛教遭受沉重打击，至文成帝即位后才逐渐恢复。",
+    "people": [
+      "拓跋焘",
+      "崔浩",
+      "寇谦之"
+    ],
+    "places": [
+      "长安",
+      "北魏"
+    ],
+    "topics": [
+      "灭佛",
+      "宗教",
+      "崔浩"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 70,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 110,
+      "score": 110,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 446,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0450-song-wei-huatai-campaign",
     "year": 450,
     "date": "450年（宋元嘉二十七年）",
     "title": "王玄谟攻滑台与北魏南征",
-    "summary": "元嘉二十七年，宋文帝发动北伐，以江夏王刘义恭总统一路诸军，王玄谟承担西攻滑台的任务；萧斌率六万军进入济州，刺史王买得弃州而走，宋军先占其城；王玄谟围攻滑台，却未能迅速攻克，宋军粮运和攻城节奏由此受阻；北魏太武帝拓跋焘命杜道儁等协守兖州，又发州郡兵分给诸军；九月北魏皇帝亲自南伐，军令把河南、山东战场联结起来；闰十月，王玄谟在滑台受挫后退还碻磝；宋军虽然一度取得济州和若干城堡，主攻点失利使北魏得以转入规模更大的南下作战；双方在黄河两岸的城防、运输和州镇归属随之重新被军队决定；滑台围攻的失败使刘义恭对各路军队的统一指挥受到前线距离与敌军反攻的双重限制。",
+    "summary": "元嘉二十七年，宋文帝发动北伐，以江夏王刘义恭总统一路诸军，王玄谟承担西攻滑台的任务；萧斌率六万军进入济州，刺史王买得弃州而走，宋军先占其城；王玄谟围攻滑台，却未能迅速攻克，宋军粮运和攻城节奏受阻；北魏太武帝拓跋焘命杜道儁等协守兖州，又发州郡兵分给诸军；九月北魏皇帝亲自南伐，军令把河南、山东战场联结起来；闰十月，王玄谟在滑台受挫后退还碻磝",
     "people": [
       "宋文帝",
       "刘义恭",
@@ -162,21 +887,100 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 166.56,
+      "score": 167,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 450,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0451-song-wei-war",
+    "year": 451,
+    "date": "南朝宋元嘉二十八年（451年）",
+    "title": "北魏南征至瓜步，宋境震动",
+    "summary": "北魏太武帝亲率大军南侵，长驱直进至长江北岸瓜步山，建屋设籍，声言渡江；宋文帝大恐，内外戒严；魏军因缺乏水师且疫病流行，不久北撤。",
+    "people": [
+      "拓跋焘",
+      "刘义隆"
+    ],
+    "places": [
+      "瓜步山",
+      "长江"
+    ],
+    "topics": [
+      "北魏南征",
+      "刘宋",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 165.8,
+      "score": 166,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 451,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0453-liu-shao-regicide",
     "year": 453,
     "date": "453年（宋元嘉三十年）",
     "title": "刘劭弑宋文帝并自立",
-    "summary": "元嘉三十年二月，太子刘劭因巫蛊事发而惧，和始兴王刘濬等策划以武力先发制人；他命张超之率兵进入建康宫城，夜间攻入宫禁；宋文帝刘义隆在太初宫遇害，朝廷中枢的诏令与宿卫随即落入刘劭控制；刘劭随后宣布即皇帝位，以兄弟和亲信分掌宫门、禁军及要害官署；他搜取文帝巾箱和江湛家书，并以谋反罪名处置王僧绰等人，试图清除可能拥立诸王的文官网络；刘劭又诬称北第诸王侯参与阴谋，杀害多名宗室；建康的继承秩序由父子相承被宫廷兵变打断；同年五月，武陵王刘骏举兵东下，刘劭的禁军控制遂转为同宗争位的军事对抗；刘劭借宫廷卫队发出的诏令虽能短期约束建康官员。",
+    "summary": "元嘉三十年二月，太子刘劭因巫蛊事发而惧，和始兴王刘濬等策划以武力先发制人；他命张超之率兵进入建康宫城，夜间攻入宫禁；宋文帝刘义隆在太初宫遇害，朝廷中枢的诏令与宿卫随即落入刘劭控制；刘劭随后宣布即皇帝位，以兄弟和亲信分掌宫门、禁军及要害官署；他搜取文帝巾箱和江湛家书，并以谋反罪名处置王僧绰等人，试图清除可能拥立诸王的文官网络；刘劭又诬称北第诸王侯参与阴谋，杀害多名宗室；",
     "people": [
       "刘劭",
       "宋文帝",
@@ -198,21 +1002,322 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 233.6,
+      "score": 234,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 453,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0454-xiaowu-accession",
+    "year": 454,
+    "date": "南朝宋孝建元年（454年）",
+    "title": "刘劭被杀，刘骏入建康为孝武帝",
+    "summary": "武陵王刘骏举兵东下，刘劭败亡；刘骏入建康即皇帝位，是为宋孝武帝，开启孝建新政。",
+    "people": [
+      "刘骏",
+      "刘劭",
+      "刘义恭",
+      "柳元景",
+      "沈庆之"
+    ],
+    "places": [
+      "建康",
+      "寻阳",
+      "江陵"
+    ],
+    "topics": [
+      "刘宋",
+      "继承",
+      "宗室"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 7,
+      "score": 7,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 454,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0455-shenyoung-fanyin",
+    "year": 455,
+    "date": "南朝宋孝建二年（455年）",
+    "title": "刘宋竟陵王刘诞据广陵反",
+    "summary": "孝武帝刘骏猜忌竟陵王刘诞，刘诞在广陵起兵反叛；孝武帝遣沈庆之率军讨伐，广陵城破，刘诞被杀。",
+    "people": [
+      "刘骏",
+      "刘诞",
+      "沈庆之"
+    ],
+    "places": [
+      "广陵",
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "宗室",
+      "叛乱"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 99.6,
+      "score": 100,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 455,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0458-song-coinage",
+    "year": 458,
+    "date": "南朝宋孝建三年（458年）",
+    "title": "刘宋铸四铢钱，试图整顿货币",
+    "summary": "宋孝武帝下令铸造四铢钱，试图整顿因币制混乱而衰退的商品经济；然盗铸盛行，私铸薄小钱充斥市场。",
+    "people": [
+      "刘骏"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "经济",
+      "货币"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 34.32,
+      "score": 34,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 458,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0460-xue-andeng-rebellion",
+    "year": 460,
+    "date": "南朝宋大明四年（460年）",
+    "title": "徐州民变与宋内政不稳",
+    "summary": "宋孝武帝统治后期，赋役繁重、刑法严酷，徐州一带发生民变；刘宋内政动荡加剧，为后续的宗室内乱埋下隐患。",
+    "people": [
+      "刘骏"
+    ],
+    "places": [
+      "徐州",
+      "淮北"
+    ],
+    "topics": [
+      "刘宋",
+      "民变",
+      "内政"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 92.4,
+      "score": 92,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 460,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0461-shrines-destroyed",
+    "year": 461,
+    "date": "南朝宋大明五年（461年）",
+    "title": "宋孝武帝拆毁淫祠，整顿民间信仰",
+    "summary": "宋孝武帝下诏拆毁不在祀典的淫祠一百二十余所，同时保留有功于民的贤哲祠庙，试图以官方礼制规范民间信仰。",
+    "people": [
+      "刘骏",
+      "王微"
+    ],
+    "places": [
+      "建康",
+      "扬州"
+    ],
+    "topics": [
+      "刘宋",
+      "礼制",
+      "宗教"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 28.24,
+      "score": 28,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 461,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0465-liu-ziye-assassination",
     "year": 465,
     "date": "465年",
     "title": "刘子业被杀与刘彧即位",
-    "summary": "465年，刘宋前废帝刘子业在建康统治失序，屡杀宗室和大臣，使宫廷宿卫与近臣普遍不安；寿寂之等人趁其外出夜游时发动政变，将刘子业杀死；政变者随即迎立湘东王刘彧为帝，是为宋明帝；《资治通鉴》叙述宫廷近臣、宗室与禁军在短时间内完成易主；刘彧即位后虽恢复朝廷运转，却引出与晋安王刘子勋等宗室势力的内战；此事不是单一的宫闱刺杀，而是刘宋中期皇权、宗室和禁军失衡的集中爆发；前废帝的暴政使政变获得宫内支持，但政变并未化解地方军镇对继位合法性的争议；刘宋由此进入更频繁的皇族冲突，南朝政治基础进一步削弱。",
+    "summary": "465年，刘宋前废帝刘子业在建康统治失序，屡杀宗室和大臣，使宫廷宿卫与近臣普遍不安；寿寂之等人趁其外出夜游时发动政变，将刘子业杀死；政变者随即迎立湘东王刘彧为帝，是为宋明帝；《资治通鉴》叙述宫廷近臣、宗室与禁军在短时间内完成易主；刘彧即位后虽恢复朝廷运转，却引出与晋安王刘子勋等宗室势力的内战；此事刘宋中期皇权、宗室和禁军失衡的集中爆发",
     "people": [
       "刘子业",
       "刘彧",
@@ -232,21 +1337,46 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 170.96,
+      "score": 171,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 465,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "southern-northern-dynasties-0466-liu-zixun-defeat",
     "year": 466,
     "date": "466年",
     "title": "刘彧平定刘子勋与江州叛乱",
-    "summary": "泰始二年，江州刺史刘子勋以寻阳为中心起兵反宋明帝刘彧，叛军占有长江中游的州郡，并以刘子勋名义发号；宋明帝命张兴世、沈攸之等自建康西向，沿江争夺郢州、寻阳之间的渡口和粮道；叛方主将邓琬等不能统一水陆兵力，前线失利后，寻阳外围的守军逐步瓦解；张兴世军到达寻阳附近，刘子勋逃往庐山，身边的随从为自保而杀死他，将首级送交官军；刘彧一方随即处置邓琬、袁顗等叛乱骨干，江州的反朝廷政令停止运行；《资治通鉴》更详叙张兴世水军推进与刘子勋逃庐山被杀，呈现叛军崩解不是单纯诏令所致；建康朝廷重新控制寻阳及长江中游，刘子勋的拥立旗号随本人死亡而消失。",
+    "summary": "泰始二年，江州刺史刘子勋以寻阳为中心起兵反宋明帝刘彧，叛军占有长江中游的州郡，并以刘子勋名义发号；宋明帝命张兴世、沈攸之等自建康西向，沿江争夺郢州、寻阳之间的渡口和粮道；叛方主将邓琬等不能统一水陆兵力，前线失利后，寻阳外围的守军逐步瓦解；张兴世军到达寻阳附近，刘子勋逃往庐山，身边的随从为自保而杀死他，将首级送交官军；刘彧一方随即处置邓琬、袁顗等叛乱骨干，江州的反朝廷政令停止运行；",
     "people": [
       "刘彧",
       "刘子勋",
@@ -267,21 +1397,214 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 186.32,
+      "score": 186,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 466,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0467-song-yu-fanyin",
+    "year": 467,
+    "date": "南朝宋泰始三年（467年）",
+    "title": "宋明帝失淮北四州",
+    "summary": "晋安王子勋之乱后，宋廷内政混乱，北魏趁机攻取淮北四州（青、冀、徐、兖）；刘宋从此失去淮河以北全部领土，南北分界线退至淮河。",
+    "people": [
+      "刘彧",
+      "拓跋弘"
+    ],
+    "places": [
+      "青州",
+      "冀州",
+      "徐州",
+      "兖州",
+      "淮北"
+    ],
+    "topics": [
+      "刘宋",
+      "北魏",
+      "失地"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 387.84,
+      "score": 388,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 467,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0469-xiao-daocheng-uprising",
+    "year": 469,
+    "date": "南朝宋泰始五年（469年）",
+    "title": "萧道成平定薛安都之乱，威望日隆",
+    "summary": "萧道成率军平定青州刺史薛安都之乱，收抚降众，威望日增；他借此扩展势力，在禁军中安插亲信。",
+    "people": [
+      "萧道成",
+      "薛安都",
+      "刘彧"
+    ],
+    "places": [
+      "青州",
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "军事",
+      "萧道成"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 96.32,
+      "score": 96,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 469,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0470-song-yu-decline",
+    "year": 470,
+    "date": "南朝宋泰豫元年（470年）",
+    "title": "宋明帝刘彧去世与刘昱即位",
+    "summary": "宋明帝刘彧去世，长子刘昱即位为后废帝；刘昱生性暴虐，朝政更加混乱，萧道成逐步掌握禁军，为代宋建齐铺路。",
+    "people": [
+      "刘彧",
+      "刘昱",
+      "萧道成"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "继承",
+      "萧道成"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 470,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0471-xianwen-abdicates",
     "year": 471,
     "date": "471年",
     "title": "北魏献文帝传位太子拓跋宏",
-    "summary": "皇兴五年八月，北魏献文帝拓跋弘在平城将皇位传给太子拓跋宏，太子年幼，朝廷须同时安排皇帝名分和实际监护；拓跋宏即位后成为孝文帝，献文帝自称太上皇，退居重光宫而并未离开政务中心；冯太后以太皇太后身份临朝，掌握诏令与朝政裁决，成年宗室和大臣仍通过她与太上皇处理要务；献文帝传位不是因敌军攻入都城，柔然、南朝也未利用当月的权力交接发动改变平城控制的军事行动；平城宫门、官署与禁卫仍向同一皇室中枢听命，传位没有造成首都军政机构的分裂；北魏出现太上皇、太皇太后与幼帝并存的中枢结构，孝文帝的皇帝名位已立，而日常决断仍在长辈政治网络中进行。",
+    "summary": "皇兴五年八月，北魏献文帝拓跋弘在平城将皇位传给太子拓跋宏，太子年幼，朝廷须同时安排皇帝名分和实际监护；拓跋宏即位后成为孝文帝，献文帝自称太上皇，退居重光宫而并未离开政务中心；冯太后以太皇太后身份临朝，掌握诏令与朝政裁决，成年宗室和大臣仍通过她与太上皇处理要务；献文帝传位不是因敌军攻入都城，柔然、南朝也未利用当月的权力交接发动改变平城控制的军事行动；",
     "people": [
       "拓跋弘",
       "拓跋宏",
@@ -299,14 +1622,258 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 105.28,
+      "score": 105,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 471,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0472-xianwen-buddhist-patronage",
+    "year": 472,
+    "date": "南朝宋泰始八年（472年）",
+    "title": "北魏献文帝兴建佛寺，佛教在代北复兴",
+    "summary": "北魏献文帝拓跋弘在位期间，下令在平城等地兴建佛寺，佛教在太武帝灭佛后逐渐恢复；献文帝本人亦好佛理。",
+    "people": [
+      "拓跋弘"
+    ],
+    "places": [
+      "平城"
+    ],
+    "topics": [
+      "北魏",
+      "佛教",
+      "复兴"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 170.32,
+      "score": 170,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 472,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0474-guiyang-rebellion",
+    "year": 474,
+    "date": "南朝宋元徽二年（474年）",
+    "title": "桂阳王刘休范举兵反于寻阳",
+    "summary": "桂阳王刘休范在寻阳起兵，率军东下直指建康；萧道成率军拒之于新亭、朱雀航等地，最终平定叛乱。",
+    "people": [
+      "刘休范",
+      "萧道成",
+      "刘昱"
+    ],
+    "places": [
+      "寻阳",
+      "建康",
+      "新亭"
+    ],
+    "topics": [
+      "刘宋",
+      "宗室",
+      "叛乱"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 251.76,
+      "score": 252,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 474,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0476-feng-xianwen-dies",
+    "year": 476,
+    "date": "南朝宋元徽四年（476年）",
+    "title": "北魏冯太后毒死献文帝",
+    "summary": "北魏冯太后因献文帝拓跋弘有意传位皇子拓跋宏，遂将其毒杀；冯太后以太皇太后身份临朝称制，继续掌控北魏朝政。",
+    "people": [
+      "冯太后",
+      "拓跋弘",
+      "拓跋宏"
+    ],
+    "places": [
+      "平城"
+    ],
+    "topics": [
+      "北魏",
+      "冯太后",
+      "宫廷"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 105.28,
+      "score": 105,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 476,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0477-xiao-daocheng-coup",
+    "year": 477,
+    "date": "南朝宋升明元年（477年）",
+    "title": "萧道成废刘昱并立刘准",
+    "summary": "萧道成与左右谋杀后废帝刘昱，迎立安成王刘准为宋顺帝；萧道成独揽朝政，为其后篡宋建齐铺平了道路。",
+    "people": [
+      "萧道成",
+      "刘昱",
+      "刘准"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "刘宋",
+      "政变",
+      "萧道成"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 133.32,
+      "score": 133,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 477,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0479-nanqi",
@@ -326,21 +1893,155 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 258.32,
+      "score": 258,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 479,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0482-xiaowen-crown-prince",
+    "year": 482,
+    "date": "南朝齐建元四年（482年）",
+    "title": "北魏孝文帝立太子拓跋宏",
+    "summary": "北魏孝文帝立长子拓跋宏为太子，亲自选择师傅教导；冯太后参与监护，为日后孝文帝亲政做准备。",
+    "people": [
+      "拓跋宏",
+      "冯太后"
+    ],
+    "places": [
+      "平城"
+    ],
+    "topics": [
+      "北魏",
+      "继承",
+      "太子"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 482,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0484-salary-reform",
+    "year": 484,
+    "date": "南朝齐建元二年（484年）",
+    "title": "北魏实行俸禄制",
+    "summary": "北魏孝文帝颁行俸禄制，规定百官按品级领取俸禄，同时严禁官员在俸禄之外贪赃；此举整顿了北魏吏治，减少了地方官员对百姓的盘剥。",
+    "people": [
+      "拓跋宏",
+      "冯太后",
+      "李冲"
+    ],
+    "places": [
+      "平城"
+    ],
+    "topics": [
+      "北魏",
+      "俸禄",
+      "吏治"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 100.8,
+      "score": 101,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 484,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0485-equal-field-order",
     "year": 485,
     "date": "485年",
     "title": "北魏颁行均田令",
-    "summary": "太和九年，北魏孝文帝采纳李安世等人的均田议，向州郡颁下按户口、性别、牛具分配露田和桑田的条令；成年男子授露田四十亩、妇人二十亩，奴婢也按人数给田，耕牛另给田额，使土地供给同丁口和役使能力相连；露田原则上在老死或户绝后归还官府，桑田等永业性土地则准许世袭，条文以不同田种区分收回与保有；官府要求地方依三长与户籍核定受田者，隐瞒丁口或私自侵占会破坏授田和租调的计算；制度没有把全国土地平均分给每一农户，而是把国家掌握的可授田按身份、劳力和牛具配置；北魏把户籍、赋役和土地授受连成可执行的行政规则，地方官须以户等清册办理授还。",
+    "summary": "太和九年，北魏孝文帝采纳李安世等人的均田议，向州郡颁下按户口、性别、牛具分配露田和桑田的条令；成年男子授露田四十亩、妇人二十亩，奴婢也按人数给田，耕牛另给田额，使土地供给同丁口和役使能力相连；露田原则上在老死或户绝后归还官府，桑田等永业性土地则准许世袭，条文以不同田种区分收回与保有；官府要求地方依三长与户籍核定受田者，隐瞒丁口或私自侵占会破坏授田和租调的计算；",
     "people": [
       "冯太后",
       "拓跋宏",
@@ -359,21 +2060,45 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 60,
+        "militaryScale": 0,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 373.68,
+      "score": 374,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 485,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0486-three-chiefs-system",
     "year": 486,
     "date": "486年",
     "title": "北魏实行三长制以整编基层户籍",
-    "summary": "太和十年，北魏在均田令后继续整顿基层编户，李冲提出以三长制取代原先难以核实的宗主督护体系；条令规定五家设一邻长，五邻设一里长，五里设一党长，形成从二十五家、再到一百二十五家的逐级责任网；邻、里、党长负责检查户口、催办田租、调发徭役，并把逃亡、隐匿和新增人口报送州郡；旧有大姓以宗主名义统摄依附户的空间被压缩，国家通过基层长官直接取得赋役资料；李冲的建议得到孝文帝采纳，各州郡据此编定三长，地方反应虽受豪强利益牵动，朝廷仍以诏令推行；北魏基层行政由宗主控制的聚合关系转为国家任命和考核的户籍责任链，均田授受有了更可核验的执行单位。",
+    "summary": "太和十年，北魏在均田令后继续整顿基层编户，李冲提出以三长制取代原先难以核实的宗主督护体系；条令规定五家设一邻长，五邻设一里长，五里设一党长，形成从二十五家、再到一百二十五家的逐级责任网；邻、里、党长负责检查户口、催办田租、调发徭役，并把逃亡、隐匿和新增人口报送州郡；旧有大姓以宗主名义统摄依附户的空间被压缩，国家通过基层长官直接取得赋役资料；",
     "people": [
       "冯太后",
       "拓跋宏",
@@ -392,14 +2117,204 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 298.32,
+      "score": 298,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 486,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0488-qi-wudi-dies",
+    "year": 488,
+    "date": "南朝齐永明六年（488年）",
+    "title": "南齐武帝萧赜崩，孙萧昭业即位",
+    "summary": "南齐武帝萧赜崩于建康，皇太孙萧昭业即位；武帝遗诏令萧鸾、萧子良等辅政，朝政渐趋混乱。",
+    "people": [
+      "萧赜",
+      "萧昭业",
+      "萧鸾",
+      "萧子良"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "南齐",
+      "继承",
+      "皇太孙"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 488,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0490-feng-huang-death",
+    "year": 490,
+    "date": "南朝齐永明八年（490年）",
+    "title": "冯太后去世，孝文帝亲政",
+    "summary": "北魏冯太皇太后去世，孝文帝拓跋宏开始亲政；孝文帝随即开始全面推行汉化改革，迁都洛阳、改姓氏、易服制等一系列措施在此后数年间相继实施。",
+    "people": [
+      "冯太后",
+      "拓跋宏"
+    ],
+    "places": [
+      "平城"
+    ],
+    "topics": [
+      "北魏",
+      "孝文帝",
+      "亲政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 139.84,
+      "score": 140,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 490,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0493-luan-usurps",
+    "year": 493,
+    "date": "南朝齐建武元年（493年）",
+    "title": "萧鸾篡位，是为齐明帝",
+    "summary": "萧鸾先废郁林王萧昭业，旋废海陵王萧昭文，继而篡即帝位；他在位期间大肆诛杀齐高帝、武帝子孙。",
+    "people": [
+      "萧鸾",
+      "萧昭业",
+      "萧昭文",
+      "萧子良"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "南齐",
+      "篡位",
+      "宗室"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 170.32,
+      "score": 170,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 493,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0493-luoyang",
@@ -421,21 +2336,45 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 30,
+        "ideologicalCultural": 40,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 351.08,
+      "score": 351,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 493,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0494-xiaowen-surname-reform",
     "year": 494,
     "date": "494年",
     "title": "北魏孝文帝推行改姓与服制改革",
-    "summary": "494年，北魏孝文帝迁都洛阳后继续推动汉化改革，要求鲜卑贵族改用汉姓、改变服饰语言和婚姻规范；皇室拓跋氏改姓元，诸部贵族也被分授汉姓，改革与洛阳新都的官僚、礼制建设相互配合；改革目标之一是使北魏统治集团能够在中原士族社会中建立可被识别的礼法秩序；它同时触动旧都平城军人和鲜卑部众的身份、利益与生活方式；改姓并非一日完成，许多命令在随后数年才逐步执行，且不同区域落实程度不一；但494年的诏令是制度转向的明确节点；其后北魏的官制、士族联姻和都城文化都受到影响，也加深了洛阳中央与北方六镇军人的隔阂。",
+    "summary": "494年，北魏孝文帝迁都洛阳后继续推动汉化改革，要求鲜卑贵族改用汉姓、改变服饰语言和婚姻规范；皇室拓跋氏改姓元，诸部贵族也被分授汉姓，改革与洛阳新都的官僚、礼制建设相互配合；改革目标之一是使北魏统治集团能够在中原士族社会中建立可被识别的礼法秩序；它同时触动旧都平城军人和鲜卑部众的身份、利益与生活方式；改姓并非一日完成，许多命令在随后数年才逐步执行，且不同区域落实程度不一；",
     "people": [
       "北魏孝文帝",
       "冯太后",
@@ -455,14 +2394,427 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 70,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 275.12,
+      "score": 275,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 494,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0495-xiaowen-language",
+    "year": 495,
+    "date": "南朝齐建武二年（495年）",
+    "title": "孝文帝禁胡语胡服",
+    "summary": "北魏孝文帝下诏禁止在朝堂使用鲜卑语，要求改说汉话；同时禁穿鲜卑服装，改着汉式衣冠；此举在鲜卑贵族中引起强烈争议。",
+    "people": [
+      "拓跋宏"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "汉化",
+      "语言"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 60,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 196.16,
+      "score": 196,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 495,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0496-xiaowen-surnames",
+    "year": 496,
+    "date": "南朝齐建武三年（496年）",
+    "title": "孝文帝定姓族与鲜卑姓改汉姓",
+    "summary": "孝文帝将鲜卑贵族姓氏改为汉姓（如拓跋改元、独孤改刘等），并依据官品和世代确定姓族等级；此举加速了鲜卑上层与汉人士族的融合。",
+    "people": [
+      "拓跋宏",
+      "李冲"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "姓族",
+      "汉化"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 60,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 254.12,
+      "score": 254,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 496,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0497-xiaowen-crown-prince",
+    "year": 497,
+    "date": "南朝齐永泰元年（497年）",
+    "title": "太子元恂谋反被废",
+    "summary": "孝文帝太子元恂不喜洛阳炎热，私逃平城谋反，被孝文帝发现后废为庶人；元恂后被赐死，反映了汉化改革在鲜卑旧贵族中遭遇的阻力。",
+    "people": [
+      "拓跋宏",
+      "元恂"
+    ],
+    "places": [
+      "洛阳",
+      "平城"
+    ],
+    "topics": [
+      "北魏",
+      "太子",
+      "汉化阻力"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 497,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0498-xiaowen-southern-expedition",
+    "year": 498,
+    "date": "南朝齐永元元年（498年）",
+    "title": "北魏孝文帝南伐，至宛城、新野而还",
+    "summary": "北魏孝文帝以南齐萧宝卷暴虐为由，率军南伐，攻取宛城、新野等地；旋因齐帝被杀、齐和帝立，魏军北撤。",
+    "people": [
+      "拓跋宏",
+      "元勰",
+      "萧宝卷"
+    ],
+    "places": [
+      "宛城",
+      "新野",
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "南伐",
+      "南朝"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 260.32,
+      "score": 260,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 498,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0499-xiaowen-dies",
+    "year": 499,
+    "date": "南朝齐永元元年（499年）",
+    "title": "孝文帝崩，宣武帝即位",
+    "summary": "孝文帝拓跋宏在南伐途中病逝于谷塘原，太子元恪即位为宣武帝；孝文帝的汉化改革由其继承者继续推进，但政治已开始趋于保守。",
+    "people": [
+      "拓跋宏",
+      "元恪"
+    ],
+    "places": [
+      "谷塘原",
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "继承",
+      "孝文帝"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 71.28,
+      "score": 71,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 499,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0500-xuanwu-accession",
+    "year": 500,
+    "date": "南朝齐永元二年（500年）",
+    "title": "北魏宣武帝即位与朝政保守化",
+    "summary": "北魏宣武帝元恪即位后，宠信外戚高肇，排斥宗室；朝政保守化，对南朝军事由攻势转为守势，北魏政治开始走下坡路。",
+    "people": [
+      "元恪",
+      "高肇"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "宣武帝",
+      "外戚"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 28.24,
+      "score": 28,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 500,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0501-xiao-yan-siege",
+    "year": 501,
+    "date": "南朝齐中兴元年（501年）",
+    "title": "萧衍起兵襄阳，围建康",
+    "summary": "萧衍在襄阳举兵东下，攻克郢州、江州等，进围建康；城内发生政变，东昏侯萧宝卷被杀。",
+    "people": [
+      "萧衍",
+      "萧宝卷",
+      "萧宏",
+      "王茂",
+      "韦叡"
+    ],
+    "places": [
+      "襄阳",
+      "建康",
+      "郢州",
+      "江州"
+    ],
+    "topics": [
+      "梁朝",
+      "起兵",
+      "建康"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 217.48,
+      "score": 217,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 501,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0502-liang",
@@ -483,21 +2835,212 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 296.56,
+      "score": 297,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 502,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0503-peishu-yansong",
+    "year": 503,
+    "date": "南朝梁天监二年（503年）",
+    "title": "北魏攻梁汉中",
+    "summary": "北魏遣军攻取梁汉中地区，梁军败退；汉中入魏，梁州北部边防压力增大。",
+    "people": [
+      "元恪",
+      "萧衍"
+    ],
+    "places": [
+      "汉中",
+      "梁州"
+    ],
+    "topics": [
+      "北魏",
+      "梁朝",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 123.68,
+      "score": 124,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 503,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0504-liang-literature",
+    "year": 504,
+    "date": "南朝梁天监三年（504年）",
+    "title": "梁武帝倡导文学，昭明太子萧统生",
+    "summary": "梁武帝萧衍大力倡导文学，置学士，招文学之士；昭明太子萧统于是年出生，后主持编纂《文选》。",
+    "people": [
+      "萧衍",
+      "萧统",
+      "沈约",
+      "刘勰"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "梁朝",
+      "文学",
+      "教育"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 88,
+      "score": 88,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 504,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0505-liang-counterattack",
+    "year": 505,
+    "date": "南朝梁天监四年（505年）",
+    "title": "梁武帝北伐",
+    "summary": "梁武帝萧衍命临川王萧宏统兵北伐，进屯洛口；梁军因萧宏怯懦指挥无方，夜遇暴风雨，惊溃而还。",
+    "people": [
+      "萧衍",
+      "萧宏"
+    ],
+    "places": [
+      "洛口",
+      "寿阳"
+    ],
+    "topics": [
+      "梁朝",
+      "北伐",
+      "军事"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 85.52,
+      "score": 86,
+      "primaryRelation": "missed-opportunity",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 505,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0506-zhongli-siege-relief",
     "year": 506,
     "date": "506年（梁天监五年）",
     "title": "北魏围钟离与梁遣曹景宗救援",
-    "summary": "天监五年，北魏军南下围攻钟离，试图夺取淮河一线的梁朝城堡；钟离受围后，梁武帝把救援主力交给右卫将军曹景宗，并令其率军赴援；梁军在淮北布置兵船、步骑和粮运，援军的行进需同守城军保持水陆联络；韦叡此前已在合肥、羊石、霍丘等地取得战果，其军政声望成为梁廷继续经营淮南的依托；北魏朝廷也调动元遥等将南讨；两军围绕钟离和附近渡口部署，战役使淮河城防与水道交通同时成为争夺对象；梁廷以曹景宗赴援维系钟离守军，避免守城者在援兵抵达前孤立失守。",
+    "summary": "天监五年，北魏军南下围攻钟离，试图夺取淮河一线的梁朝城堡；钟离受围后，梁武帝把救援主力交给右卫将军曹景宗，并令其率军赴援；梁军在淮北布置兵船、步骑和粮运，援军的行进需同守城军保持水陆联络；韦叡此前已在合肥、羊石、霍丘等地取得战果，其军政声望成为梁廷继续经营淮南的依托；北魏朝廷也调动元遥等将南讨；两军围绕钟离和附近渡口部署，战役使淮河城防与水道交通同时成为争夺对象；",
     "people": [
       "梁武帝",
       "曹景宗",
@@ -520,21 +3063,267 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 117.68,
+      "score": 118,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 506,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0508-liang-five-classics",
+    "year": 508,
+    "date": "南朝梁天监七年（508年）",
+    "title": "梁武帝置五经博士，兴儒学",
+    "summary": "梁武帝下诏置五经博士，广开学馆，讲授儒家经典；又遣博士至州郡立学，推动梁朝儒学教育的制度化。",
+    "people": [
+      "萧衍",
+      "何胤",
+      "贺瑒"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "梁朝",
+      "儒学",
+      "教育"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 138.16,
+      "score": 138,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 508,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0510-yungang-completion",
+    "year": 510,
+    "date": "南朝梁天监九年（510年）",
+    "title": "云冈石窟主体工程告成，北魏佛教艺术极盛",
+    "summary": "北魏平城云冈石窟自文成帝开凿以来，经数十年的大规模营建，主体窟龛基本完成；昙曜五窟等造像气势恢宏，代表北魏佛教艺术最高水平。",
+    "people": [
+      "昙曜",
+      "元恪"
+    ],
+    "places": [
+      "平城",
+      "云冈石窟"
+    ],
+    "topics": [
+      "北魏",
+      "佛教",
+      "石窟艺术"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 28.24,
+      "score": 28,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 510,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0513-liang-zhongli",
+    "year": 513,
+    "date": "南朝梁天监十二年（513年）",
+    "title": "韦睿救钟离",
+    "summary": "北魏中山王元英围钟离，梁遣豫州刺史韦睿与曹景宗等率军救援；韦睿利用淮水暴涨，以火攻烧毁魏军浮桥，魏军大溃，钟围得解。",
+    "people": [
+      "韦睿",
+      "曹景宗",
+      "元英"
+    ],
+    "places": [
+      "钟离",
+      "淮水"
+    ],
+    "topics": [
+      "梁朝",
+      "钟离之战",
+      "军事"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 151.84,
+      "score": 152,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 513,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0515-faqing-rebellion",
+    "year": 515,
+    "date": "南朝梁天监十四年（515年）",
+    "title": "沙门法庆起兵于冀州，称大乘",
+    "summary": "沙门法庆在冀州起兵，号大乘，以「新佛出世，除去众魔」为号召，聚众数万；北魏遣军平之，法庆被杀。",
+    "people": [
+      "法庆",
+      "元恪",
+      "元遥"
+    ],
+    "places": [
+      "冀州",
+      "渤海"
+    ],
+    "topics": [
+      "北魏",
+      "佛教",
+      "起义"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 28.24,
+      "score": 28,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 515,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0515-xiaoming-accession",
     "year": 515,
     "date": "515年",
     "title": "北魏孝明帝即位与胡太后临朝",
-    "summary": "延昌四年正月，北魏宣武帝拓跋恪在洛阳崩逝，皇太子拓跋诩年幼，宫廷必须在丧礼期间迅速确定监国者；太子即位为孝明帝，改元熙平，皇帝名分由先帝之子承接，朝中未改推旁支宗王；胡充华以生母身份由胡太后临朝，处理诏令、百官奏事和宫禁安排，幼帝不能独自裁断政务；权臣于忠、崔光等参与中枢，围绕太后和少帝重新排定位置，但没有把继位程序变为公开内战；新帝即位后，洛阳的官署和北魏对外边防仍沿既有体系执行，最直接的变化在于诏令须经太后临朝的中枢发出；这次交接把幼年孝明帝的帝位、胡太后的监护和于忠等大臣的辅弼同时固定下来。",
+    "summary": "延昌四年正月，北魏宣武帝拓跋恪在洛阳崩逝，皇太子拓跋诩年幼，宫廷必须在丧礼期间迅速确定监国者；太子即位为孝明帝，改元熙平，皇帝名分由先帝之子承接，朝中未改推旁支宗王；胡充华以生母身份由胡太后临朝，处理诏令、百官奏事和宫禁安排，幼帝不能独自裁断政务；权臣于忠、崔光等参与中枢，围绕太后和少帝重新排定位置，但没有把继位程序变为公开内战；",
     "people": [
       "元诩",
       "胡太后",
@@ -552,14 +3341,203 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 105.28,
+      "score": 105,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 515,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0516-shizong-yuanke",
+    "year": 516,
+    "date": "南朝梁天监十五年（516年）",
+    "title": "北魏朝政腐败，元怿被诛",
+    "summary": "北魏宣武帝时期，宦官刘腾与元怿（宣武帝弟）争权，刘腾设计陷害元怿致死；朝政日益腐败，统治集团内部矛盾加深。",
+    "people": [
+      "元恪",
+      "元怿",
+      "刘腾"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "政争",
+      "宦官"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 34.32,
+      "score": 34,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 516,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0518-zhang-zhongyu",
+    "year": 518,
+    "date": "南朝梁天监十七年（518年）",
+    "title": "张仲瑀上疏引发羽林军暴动",
+    "summary": "北魏张仲瑀上疏建议改革选官、限制武人仕途，引起羽林军和虎贲军武人的强烈不满；武人烧死张仲瑀父兄，官府竟不敢深究。",
+    "people": [
+      "张仲瑀",
+      "元恪"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "选官",
+      "武人"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 26,
+      "score": 26,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 518,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0520-yuan-cha-coup",
+    "year": 520,
+    "date": "南朝梁普通元年（520年）",
+    "title": "元叉发动政变囚禁胡太后",
+    "summary": "北魏领军元叉与宦官刘腾发动政变，囚禁胡太后于北宫，杀元怿；此后元叉与刘腾共专朝政，北魏政治更加昏暗。",
+    "people": [
+      "元叉",
+      "刘腾",
+      "胡太后",
+      "元怿"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "政变",
+      "胡太后"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 170.32,
+      "score": 170,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 520,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0523-six-garrisons",
@@ -580,14 +3558,312 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 70,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 364.8,
+      "score": 365,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 523,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0524-hu-tai-returns",
+    "year": 524,
+    "date": "南朝梁普通五年（524年）",
+    "title": "胡太后复辟，元叉被诛",
+    "summary": "北魏胡太后趁刘腾已死，联合高阳王元雍等发动政变，诛杀元叉，重新临朝听政；胡太后复辟后政治更加荒淫腐败，国力日衰。",
+    "people": [
+      "胡太后",
+      "元叉",
+      "元雍"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "政变",
+      "胡太后"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 170.32,
+      "score": 170,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 524,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0525-dulu-zhou-rebellion",
+    "year": 525,
+    "date": "南朝梁普通六年（525年）",
+    "title": "杜洛周在上谷起兵",
+    "summary": "六镇起义失败后，柔玄镇民杜周率流民在上谷（今河北怀来）起兵，随后与鲜于修礼等部汇合，攻掠河北诸郡。",
+    "people": [
+      "杜洛周",
+      "鲜于修礼"
+    ],
+    "places": [
+      "上谷",
+      "河北"
+    ],
+    "topics": [
+      "六镇起义",
+      "流民",
+      "河北"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 71.28,
+      "score": 71,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 525,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0526-erzhu-rong-power",
+    "year": 526,
+    "date": "南朝梁普通七年（526年）",
+    "title": "尔朱荣崛起于秀容",
+    "summary": "契胡首领尔朱荣在秀容（山西朔州）拥有部落武装，趁六镇起义后的混乱扩张势力，成为北方重要的军事力量。",
+    "people": [
+      "尔朱荣"
+    ],
+    "places": [
+      "秀容",
+      "并州"
+    ],
+    "topics": [
+      "契胡",
+      "军阀",
+      "六镇起义"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 133.32,
+      "score": 133,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 526,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0526-xiao-yan-she-shen",
+    "year": 526,
+    "date": "南朝梁普通七年（526年）",
+    "title": "梁武帝舍身同泰寺，皇太子赎为皇帝",
+    "summary": "梁武帝萧衍至同泰寺舍身，三日还宫；此举反映武帝对佛教的虔诚，也开启了南朝帝王舍身佛寺的先例。",
+    "people": [
+      "萧衍",
+      "萧纲"
+    ],
+    "places": [
+      "建康",
+      "同泰寺"
+    ],
+    "topics": [
+      "梁朝",
+      "佛教",
+      "帝王"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 178.76,
+      "score": 179,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 526,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0527-liang-civil-conflict",
+    "year": 527,
+    "date": "南朝梁大通元年（527年）",
+    "title": "梁朝边境告急与六镇余波",
+    "summary": "杜洛周、葛荣等部在河北持续攻掠，梁朝虽未直接卷入北方战乱，但大量北方流民南徙给梁朝边防和安置带来压力。",
+    "people": [
+      "萧衍"
+    ],
+    "places": [
+      "建康",
+      "江淮"
+    ],
+    "topics": [
+      "梁朝",
+      "流民",
+      "边防"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 527,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0528-heyin",
@@ -610,21 +3886,158 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 302.52,
+      "score": 303,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 528,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0529-erzhu-zhongshan",
+    "year": 529,
+    "date": "南朝梁中大通元年（529年）",
+    "title": "陈庆之送元颢入洛阳，梁军一度克复中原",
+    "summary": "梁将陈庆之趁北魏内乱，率军护送魏北海王元颢北归，连取数十城，一度入据洛阳；后尔朱荣反攻，元颢败死，陈庆之化装南归。",
+    "people": [
+      "陈庆之",
+      "元颢",
+      "尔朱荣",
+      "萧衍"
+    ],
+    "places": [
+      "洛阳",
+      "铚县",
+      "建康"
+    ],
+    "topics": [
+      "梁朝",
+      "北伐",
+      "中原"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 34.32,
+      "score": 34,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 529,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0530-zhuangdi-kills-erzhu",
+    "year": 530,
+    "date": "南朝梁中大通二年（530年）",
+    "title": "孝庄帝诛杀尔朱荣",
+    "summary": "北魏孝庄帝元子攸诱尔朱荣、元天穆入宫，亲手将荣杀死于明光殿；尔朱荣余部尔朱世隆、尔朱兆等攻入洛阳，杀孝庄帝。",
+    "people": [
+      "元子攸",
+      "尔朱荣",
+      "尔朱兆"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "北魏",
+      "尔朱氏",
+      "宫廷政变"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 182.8,
+      "score": 183,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 530,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0531-gao-huan-xindu-uprising",
     "year": 531,
     "date": "531年（北魏普泰元年）",
     "title": "高欢在信都起兵反尔朱氏",
-    "summary": "普泰元年，北魏朝廷在尔朱氏诸将控制下反复更立君主，冀州和六镇出身军人之间的不满迅速累积；高欢先以晋州刺史身份观察尔朱兆向洛阳用兵的动向，并派孙腾辞谢征召；他判断尔朱兆专横且各部难以相容，转而在信都联结当地豪强、镇兵和流民；高欢举兵后不再接受尔朱氏的单方面调度，公开以恢复朝廷秩序为名扩充部众；信都成为其招募、发号和筹备军粮的驻地，河北各城对洛阳军令的服从开始出现分歧；尔朱氏须同时面对关陇、晋阳和河北的军事压力，难以把所有骑兵集中在一条战线；高欢的起兵使原先依附尔朱荣集团的军政关系发生裂解。",
+    "summary": "普泰元年，北魏朝廷在尔朱氏诸将控制下反复更立君主，冀州和六镇出身军人之间的不满迅速累积；高欢先以晋州刺史身份观察尔朱兆向洛阳用兵的动向，并派孙腾辞谢征召；他判断尔朱兆专横且各部难以相容，转而在信都联结当地豪强、镇兵和流民；高欢举兵后不再接受尔朱氏的单方面调度，公开以恢复朝廷秩序为名扩充部众；信都成为其招募、发号和筹备军粮的驻地，河北各城对洛阳军令的服从开始出现分歧；",
     "people": [
       "高欢",
       "尔朱兆",
@@ -646,14 +4059,148 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 220,
+      "score": 220,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 531,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0532-gao-huan-enters-luoyang",
+    "year": 532,
+    "date": "南朝梁中大通四年（532年）",
+    "title": "高欢入洛阳立孝武帝",
+    "summary": "高欢击败尔朱氏余党后进入洛阳，立元修为孝武帝，高欢自任大丞相、天柱大将军，掌握东魏实际权力；高欢以大本营晋阳遥控朝政。",
+    "people": [
+      "高欢",
+      "元修"
+    ],
+    "places": [
+      "洛阳",
+      "晋阳"
+    ],
+    "topics": [
+      "东魏",
+      "高欢",
+      "权臣"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 122.24,
+      "score": 122,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 532,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0533-ermin-sima-shouji",
+    "year": 533,
+    "date": "南朝梁中大通五年（533年）",
+    "title": "高欢灭尔朱氏势力",
+    "summary": "高欢在韩陵山之战中击败尔朱氏联军，尔朱兆自杀，尔朱世隆被杀；尔朱氏势力彻底覆灭，高欢完全掌控东魏朝政。",
+    "people": [
+      "高欢",
+      "尔朱兆"
+    ],
+    "places": [
+      "韩陵山",
+      "邺城"
+    ],
+    "topics": [
+      "东魏",
+      "尔朱氏",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 171.56,
+      "score": 172,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 533,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0534-wei-split",
@@ -675,21 +4222,548 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 310.16,
+      "score": 310,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 534,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0535-west-wei-equal-field",
+    "year": 535,
+    "date": "南朝梁大同元年（535年）",
+    "title": "西魏宇文泰行府兵制，整顿关陇军事",
+    "summary": "宇文泰在关中建立府兵系统，以八柱国、十二大将军、二十四开府为核心架构，将关陇豪强和部族武装整合为统一的军事体系；此制成为北周、隋、唐兵制的基础。",
+    "people": [
+      "宇文泰",
+      "苏绰",
+      "李虎",
+      "赵贵"
+    ],
+    "places": [
+      "长安",
+      "关中"
+    ],
+    "topics": [
+      "西魏",
+      "府兵制",
+      "军事制度"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 204.2,
+      "score": 204,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 535,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0535-yuwentai-founds-west",
+    "year": 535,
+    "date": "南朝梁大同元年（535年）",
+    "title": "宇文泰立文帝，西魏建立",
+    "summary": "宇文泰在长安拥立元宝炬为西魏文帝，自任丞相、都督中外诸军事；西魏建立，与东魏形成对峙，宇文泰在关中实行改革，奠定北周基础。",
+    "people": [
+      "宇文泰",
+      "元宝炬"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "西魏",
+      "建国",
+      "宇文泰"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 252.16,
+      "score": 252,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 535,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0536-su-chuo-six-articles",
+    "year": 536,
+    "date": "南朝梁大同二年（536年）",
+    "title": "苏绰为西魏作六条诏书，治心身敦教化",
+    "summary": "宇文泰令度支尚书苏绰作六条诏书：治心身、敦教化、尽地利、擢贤良、恤狱讼、均赋役；作为地方官员施政的准则，奠定了西魏北周治理关陇的基本方针。",
+    "people": [
+      "苏绰",
+      "宇文泰"
+    ],
+    "places": [
+      "长安",
+      "关中"
+    ],
+    "topics": [
+      "西魏",
+      "制度",
+      "吏治"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 128,
+      "score": 128,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 536,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0537-shayuan-battle",
+    "year": 537,
+    "date": "南朝梁大同三年（537年）",
+    "title": "沙苑之战西魏破东魏",
+    "summary": "东魏高欢率大军西征，西魏宇文泰在沙苑设伏，以少胜多大破东魏军；此役使西魏关中根据地得以巩固，东魏此后对西魏改为守势。",
+    "people": [
+      "宇文泰",
+      "高欢"
+    ],
+    "places": [
+      "沙苑",
+      "渭水"
+    ],
+    "topics": [
+      "西魏",
+      "东魏",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 204.2,
+      "score": 204,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 537,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0538-heqiao-battle",
+    "year": 538,
+    "date": "南朝梁大同四年（538年）",
+    "title": "河桥之战东魏攻西魏",
+    "summary": "东魏高敖曹、侯景等与西魏军大战于河桥、邙山一带，东魏军获胜；此役后双方进入相持阶段。",
+    "people": [
+      "高欢",
+      "宇文泰",
+      "侯景",
+      "高敖曹"
+    ],
+    "places": [
+      "河桥",
+      "邙山",
+      "洛阳"
+    ],
+    "topics": [
+      "东魏",
+      "西魏",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 141.92,
+      "score": 142,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 538,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0543-mangshan-battle",
+    "year": 543,
+    "date": "南朝梁大同九年（543年）",
+    "title": "邙山之战东魏重创西魏",
+    "summary": "东魏高欢与西魏宇文泰大战于邙山，东魏军先胜后败，双方伤亡惨重；西魏府兵精锐损失较大，此后数年无力大规模东进。",
+    "people": [
+      "高欢",
+      "宇文泰"
+    ],
+    "places": [
+      "邙山",
+      "洛阳"
+    ],
+    "topics": [
+      "东魏",
+      "西魏",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 169.12,
+      "score": 169,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 543,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0544-yuwen-tai-dies",
+    "year": 544,
+    "date": "南朝梁大同十年（544年）",
+    "title": "东魏高欢与宇文泰邙山大战后，东西对峙定型",
+    "summary": "沙苑、河桥、邙山诸战后，东西魏均无力吞并对方，双方在黄河、函谷关一线形成长期对峙；各自巩固内部，积蓄力量。",
+    "people": [
+      "高欢",
+      "宇文泰"
+    ],
+    "places": [
+      "邙山",
+      "函谷关",
+      "黄河"
+    ],
+    "topics": [
+      "东魏",
+      "西魏",
+      "对峙"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 62.32,
+      "score": 62,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 544,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0546-gao-cheng-seizes",
+    "year": 546,
+    "date": "南朝梁中大同元年（546年）",
+    "title": "高澄掌东魏朝政",
+    "summary": "高欢长子高澄继掌东魏朝政，加强对鲜卑贵族的控制，整肃吏治；高澄在政治上较其父更为严厉，立威揽权。",
+    "people": [
+      "高澄",
+      "高欢"
+    ],
+    "places": [
+      "邺城"
+    ],
+    "topics": [
+      "东魏",
+      "高澄",
+      "权臣"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 117.36,
+      "score": 117,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 546,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0547-hou-jing-defects",
+    "year": 547,
+    "date": "南朝梁太清元年（547年）",
+    "title": "侯景叛东魏西奔梁，梁朝接纳之",
+    "summary": "东魏侯景与高澄争权失败，以河南十三州降梁；梁武帝萧衍接纳侯景，封河南王，派军北上接应，埋下侯景之乱伏笔。",
+    "people": [
+      "侯景",
+      "萧衍",
+      "高澄",
+      "慕容绍宗"
+    ],
+    "places": [
+      "河南",
+      "建康",
+      "颍川"
+    ],
+    "topics": [
+      "梁朝",
+      "侯景",
+      "叛降"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 34.32,
+      "score": 34,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 547,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0548-hou-jing-rebellion-from-shouyang",
     "year": 548,
     "date": "548年（梁太清二年）",
     "title": "侯景以寿阳为基地起兵反梁",
-    "summary": "太清二年，已受梁朝封爵并驻守寿阳的侯景担忧梁廷同东魏议和后将自己交还高澄，遂把个人去留危机转化为公开叛乱；王伟为侯景谋划，建议利用边镇兵权和寿阳仓储先制造讨伐朝臣的政治名义；八月，侯景在寿阳起兵，伪造朝廷文书，声称要诛朱异等人，以此约束部众并迷惑沿途州县；梁武帝最初低估叛军规模，地方守将和朝廷援军之间也未能形成及时而统一的封锁；侯景随后渡淮南下，攻取谯州、历阳等节点，逐步控制通向长江的道路；叛军把寿阳积蓄的兵粮转入南进队伍，并吸收沿途兵员，使边将反叛迅速演变为威胁建康的内战；梁廷开始调集诸王与州镇军队勤王，但军令、渡江和会师均需时间。",
+    "summary": "太清二年，已受梁朝封爵并驻守寿阳的侯景担忧梁廷同东魏议和后将自己交还高澄，遂把个人去留危机转化为公开叛乱；王伟为侯景谋划，建议利用边镇兵权和寿阳仓储先制造讨伐朝臣的政治名义；八月，侯景在寿阳起兵，伪造朝廷文书，声称要诛朱异等人，以此约束部众并迷惑沿途州县；梁武帝最初低估叛军规模，地方守将和朝廷援军之间也未能形成及时而统一的封锁；",
     "people": [
       "侯景",
       "王伟",
@@ -709,21 +4783,45 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 222.8,
+      "score": 223,
       "primaryRelation": "convergent-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 548,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0549-hou-jing-siege-jiankang",
     "year": 549,
     "date": "549年",
     "title": "侯景围困建康与台城失守",
-    "summary": "549年，侯景自寿阳起兵后渡江进逼建康，梁武帝与朝廷未能形成统一有效的外援部署；侯景军包围台城，切断城内外交通并以长期围困消耗守军与粮食；萧正德等人倒向侯景，进一步削弱梁廷的防御与号令；各地勤王军虽陆续集结，却因统帅分歧、行动迟缓和侯景分化而未能及时解围；台城在549年失守，梁武帝被侯景控制，不久死亡；侯景随后另立皇帝并掌控建康，梁朝名义中央遭到根本破坏；该事件承接既有的548年侯景寿阳起兵，却应单列为从叛乱扩展到夺取首都的转折；围城造成江南政治、社会和经济重创。",
+    "summary": "549年，侯景自寿阳起兵后渡江进逼建康，梁武帝与朝廷未能形成统一有效的外援部署；侯景军包围台城，切断城内外交通并以长期围困消耗守军与粮食；萧正德等人倒向侯景，进一步削弱梁廷的防御与号令；各地勤王军虽陆续集结，却因统帅分歧、行动迟缓和侯景分化而未能及时解围；台城在549年失守，梁武帝被侯景控制，不久死亡；侯景随后另立皇帝并掌控建康，梁朝名义中央遭到根本破坏；",
     "people": [
       "侯景",
       "梁武帝",
@@ -744,14 +4842,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 20,
+        "militaryScale": 70,
+        "socialStructure": 60,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 445.76,
+      "score": 446,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 549,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "southern-northern-dynasties-0550-northern-qi",
@@ -771,14 +4894,151 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 267.28,
+      "score": 267,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 550,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0552-yuwen-jue-killed",
+    "year": 552,
+    "date": "南朝梁承圣元年（552年）",
+    "title": "宇文护弑宇文觉",
+    "summary": "北周实际掌权者宇文护因北周孝闵帝宇文觉密谋除己，遂将其废黜并杀害；宇文护另立宇文毓为北周明帝，继续专权。",
+    "people": [
+      "宇文护",
+      "宇文觉",
+      "宇文毓"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "宇文护",
+      "政变"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 105.28,
+      "score": 105,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 552,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0553-longmen-elephants",
+    "year": 553,
+    "date": "南朝梁承圣二年（553年）",
+    "title": "杨忠破江陵后，西魏尽取汉东之地",
+    "summary": "西魏攻陷江陵后，杨忠等率军扩展，汉东郡县多降于西魏；西魏疆域向东扩展，与北齐、南梁残余势力接壤。",
+    "people": [
+      "杨忠",
+      "宇文泰",
+      "萧詧"
+    ],
+    "places": [
+      "江陵",
+      "汉东",
+      "襄阳"
+    ],
+    "topics": [
+      "西魏",
+      "扩张",
+      "汉江"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 60,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 127.12,
+      "score": 127,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 553,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0554-jiangling",
@@ -799,14 +5059,151 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 285.84,
+      "score": 286,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 554,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0555-chen-baoxian-rises",
+    "year": 555,
+    "date": "南朝梁承圣四年（555年）",
+    "title": "陈霸先杀王僧辩，立梁敬帝",
+    "summary": "陈霸先因王僧辩迎北齐兵入境之事，发兵袭杀王僧辩；立萧方智为帝（梁敬帝），自为尚书令，掌握朝廷实权。",
+    "people": [
+      "陈霸先",
+      "王僧辩",
+      "萧方智",
+      "侯安都"
+    ],
+    "places": [
+      "建康",
+      "石头城"
+    ],
+    "topics": [
+      "陈朝",
+      "政变",
+      "梁末"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 34.32,
+      "score": 34,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 555,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0556-yuwenhu-zhaowudi",
+    "year": 556,
+    "date": "南朝梁太平元年（556年）",
+    "title": "宇文护废宇文毓立宇文邕",
+    "summary": "宇文护毒杀北周明帝宇文毓，立宇文邕为北周武帝；宇文邕最初隐忍不发，积蓄力量，等待时机铲除宇文护。",
+    "people": [
+      "宇文护",
+      "宇文毓",
+      "宇文邕"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "宇文护",
+      "废立"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 213.28,
+      "score": 213,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 556,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0557-chen",
@@ -826,47 +5223,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 305.68,
+      "score": 306,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju",
-    "year": 557,
-    "date": "557年",
-    "title": "宇文护废杀宇文觉并立宇文毓",
-    "summary": "北周元年九月，宇文护与周闵帝宇文觉的矛盾公开化，宇文觉联络李植、孙恒等人，试图以宫中宿卫除掉宇文护；宇文护先获知密谋，调动亲信控制宫门与禁卫，使闵帝一方来不及把计划扩展到外军；宇文护以太师身份在朝廷宣布宇文觉不堪承统，废为略阳公，旋即将其杀害，闵帝的短暂统治结束；他没有自己称帝，而是迎立宇文觉的兄长宇文毓，宇文毓即位为周明帝，朝廷由同一宗室支系继续承接；被卷入谋划的李植、孙恒等遭处置，反宇文护的宫廷集团失去组织者；《北史》更突出宇文护掌握兵权后如何选择宇文毓，呈现摄政者不自立而另立宗室的安排；宇文护保住军政主导权，宇文毓以新帝身份出现，北周没有因废闵帝而中断宇文氏国号。",
-    "people": [
-      "宇文护",
-      "宇文觉",
-      "宇文毓",
-      "赵贵"
-    ],
-    "places": [
-      "长安"
-    ],
-    "topics": [
-      "北周",
-      "宇文护",
-      "宇文觉",
-      "废立"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 557,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "southern-northern-dynasties-0557-northern-zhou",
@@ -887,14 +5276,646 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 267.28,
+      "score": 267,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 557,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju",
+    "year": 557,
+    "date": "557年",
+    "title": "宇文护废杀宇文觉并立宇文毓",
+    "summary": "北周元年九月，宇文护与周闵帝宇文觉的矛盾公开化，宇文觉联络李植、孙恒等人，试图以宫中宿卫除掉宇文护；宇文护先获知密谋，调动亲信控制宫门与禁卫，使闵帝一方来不及把计划扩展到外军；宇文护以太师身份在朝廷宣布宇文觉不堪承统，废为略阳公，旋即将其杀害，闵帝的短暂统治结束；他没有自己称帝，而是迎立宇文觉的兄长宇文毓，宇文毓即位为周明帝，朝廷由同一宗室支系继续承接；",
+    "people": [
+      "宇文护",
+      "宇文觉",
+      "宇文毓",
+      "赵贵"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "宇文护",
+      "宇文觉",
+      "废立"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 171.04,
+      "score": 171,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 557,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0558-qi-art",
+    "year": 558,
+    "date": "南朝陈天嘉元年之前（约558年）",
+    "title": "北齐文宣帝高洋开凿晋阳天龙山石窟",
+    "summary": "北齐文宣帝高洋在晋阳天龙山开凿石窟，天龙山石窟融合东西魏造像风格，成为北齐佛教艺术代表。",
+    "people": [
+      "高洋",
+      "高湛"
+    ],
+    "places": [
+      "晋阳",
+      "天龙山"
+    ],
+    "topics": [
+      "北齐",
+      "佛教",
+      "石窟"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 195.28,
+      "score": 195,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 558,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0559-chenwendi-dies",
+    "year": 559,
+    "date": "南朝陈天嘉元年（559年）",
+    "title": "陈文帝即位与北周灭佛",
+    "summary": "陈霸先去世后，其侄陈蒨即位为陈文帝；同年北周武帝宇文邕开始考虑灭佛问题，为后来的大规模灭佛作准备。",
+    "people": [
+      "陈蒨",
+      "陈霸先",
+      "宇文邕"
+    ],
+    "places": [
+      "建康",
+      "长安"
+    ],
+    "topics": [
+      "陈朝",
+      "继承",
+      "佛教"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 56.24,
+      "score": 56,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 559,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0560-yuwenhu-sends-envoy",
+    "year": 560,
+    "date": "南朝陈天嘉二年（560年）",
+    "title": "陈朝与北周通好",
+    "summary": "陈朝文帝陈蒨遣使北周通好，双方建立使节往来；陈朝借通好之势稳定北方边境，集中力量平定内部割据势力。",
+    "people": [
+      "陈蒨",
+      "宇文护"
+    ],
+    "places": [
+      "建康",
+      "长安"
+    ],
+    "topics": [
+      "陈朝",
+      "北周",
+      "外交"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 75.12,
+      "score": 75,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 560,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0562-yuyi-arts",
+    "year": 562,
+    "date": "南朝陈天嘉三年（562年）",
+    "title": "北齐武成帝高湛宠信和士开，政治昏暗",
+    "summary": "北齐武成帝高湛昏聩不理朝政，宠信和士开、陆令萱等佞臣；北齐政治日趋腐败，国力开始衰退。",
+    "people": [
+      "高湛",
+      "和士开",
+      "陆令萱"
+    ],
+    "places": [
+      "邺城"
+    ],
+    "topics": [
+      "北齐",
+      "荒政",
+      "佞臣"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 7,
+      "score": 7,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 562,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0563-wenxuan-buddhist-art",
+    "year": 563,
+    "date": "南朝陈天嘉四年（563年）",
+    "title": "北齐开凿响堂山石窟，佛教艺术鼎盛",
+    "summary": "北齐在邺城西南开凿南北响堂山石窟，融合了中原与西域的佛教造像风格，成为北朝晚期佛教艺术的重要遗存。",
+    "people": [
+      "高湛",
+      "高纬"
+    ],
+    "places": [
+      "邺城",
+      "响堂山"
+    ],
+    "topics": [
+      "北齐",
+      "佛教",
+      "石窟艺术"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 202,
+      "score": 202,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 563,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0564-yuwenhu-killed",
+    "year": 564,
+    "date": "南朝陈天嘉五年（564年）",
+    "title": "北周武帝诛杀宇文护",
+    "summary": "北周武帝宇文邕在含仁殿设伏，杀宇文护于禁中；宇文邕此后亲掌朝政，推行改革，为后来灭北齐、统一北方奠定基础。",
+    "people": [
+      "宇文邕",
+      "宇文护"
+    ],
+    "places": [
+      "长安",
+      "含仁殿"
+    ],
+    "topics": [
+      "北周",
+      "宇文护",
+      "亲政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 224.16,
+      "score": 224,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 564,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0565-yuwen-yong-reforms",
+    "year": 565,
+    "date": "南朝陈天嘉六年（565年）",
+    "title": "北周武帝即位初期推行抑佛政策准备",
+    "summary": "北周武帝宇文邕即位后，为充实国力，开始讨论释道二教利弊；虽尚未大规模行动，但已为后来的灭佛作思想和政治准备。",
+    "people": [
+      "宇文邕",
+      "宇文护"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "佛教",
+      "政策准备"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 179.28,
+      "score": 179,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 565,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0568-zhou-unification-prep",
+    "year": 568,
+    "date": "南朝陈太建元年之前（568年）",
+    "title": "北周武帝宇文邕推行均田府兵之制",
+    "summary": "北周武帝在宇文护被诛后亲政，继续推行均田制和府兵制，吸收汉人入伍，扩大兵源和财政收入，为灭北齐做准备。",
+    "people": [
+      "宇文邕",
+      "韦孝宽"
+    ],
+    "places": [
+      "长安",
+      "关中"
+    ],
+    "topics": [
+      "北周",
+      "府兵制",
+      "改革"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 60,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 108.08,
+      "score": 108,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 568,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0570-yang-jian-marriage",
+    "year": 570,
+    "date": "南朝陈太建二年（570年）",
+    "title": "杨坚女杨丽华被选为北周太子妃",
+    "summary": "杨坚之女杨丽华被选为北周太子宇文赟之妃，杨坚成为皇亲国戚；他在关陇贵族网络中的地位进一步巩固。",
+    "people": [
+      "杨坚",
+      "独孤伽罗",
+      "杨丽华",
+      "宇文赟"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "关陇贵族",
+      "联姻"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 34.32,
+      "score": 34,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 570,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0572-yuwen-buddhist-persecution",
+    "year": 572,
+    "date": "南朝陈太建四年（572年）",
+    "title": "北周武帝大规模灭佛",
+    "summary": "北周武帝宇文邕下诏禁断佛道二教，命沙门、道士还俗，没收寺院财产；此次灭佛涉及关陇、河北等地，使北周获得大量劳动力和财政收入。",
+    "people": [
+      "宇文邕"
+    ],
+    "places": [
+      "长安",
+      "关中"
+    ],
+    "topics": [
+      "北周",
+      "灭佛",
+      "宗教"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 160.56,
+      "score": 161,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 572,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0573-huainan",
@@ -916,14 +5937,204 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 70,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 267,
+      "score": 267,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 573,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "southern-northern-dynasties-0574-qi-di-zhi",
+    "year": 574,
+    "date": "南朝陈太建六年（574年）",
+    "title": "北齐后主高纬荒政",
+    "summary": "北齐后主高纬宠信陆令萱、和士开等，穷奢极欲，委政佞臣，屠戮宗室忠良；北齐政治走向极端腐败，国力迅速衰退。",
+    "people": [
+      "高纬",
+      "陆令萱",
+      "和士开"
+    ],
+    "places": [
+      "邺城"
+    ],
+    "topics": [
+      "北齐",
+      "荒政",
+      "佞臣"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 96.32,
+      "score": 96,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 574,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0574-qi-fall-prep",
+    "year": 574,
+    "date": "南朝陈太建六年（574年）",
+    "title": "北周韦孝宽献平齐三策",
+    "summary": "北周名将韦孝宽上陈平齐三策：一为乘隙袭取，二为观望待变，三为长期蚕食；周武帝采纳部分建议，为伐齐制定方略。",
+    "people": [
+      "韦孝宽",
+      "宇文邕"
+    ],
+    "places": [
+      "长安",
+      "玉壁"
+    ],
+    "topics": [
+      "北周",
+      "军事",
+      "平齐策略"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 117.76,
+      "score": 118,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 574,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0576-zhou-conquers-qi-prep",
+    "year": 576,
+    "date": "南朝陈太建八年（576年）",
+    "title": "北周伐北齐",
+    "summary": "北周武帝宇文邕率军东征，进攻平阳（临汾）；北齐后主高纬率援军至，周军小挫后反攻，大破齐军，进克晋阳。",
+    "people": [
+      "宇文邕",
+      "高纬"
+    ],
+    "places": [
+      "平阳",
+      "晋阳"
+    ],
+    "topics": [
+      "北周",
+      "北齐",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 179.28,
+      "score": 179,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 576,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0577-zhou-qi",
@@ -946,21 +6157,209 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 454.48,
+      "score": 454,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 577,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0578-zhouchandi-dies",
+    "year": 578,
+    "date": "南朝陈太建十年（578年）",
+    "title": "北周武帝去世与宣帝即位",
+    "summary": "北周武帝宇文邕在北伐突厥途中病亡，太子宇文赟即位为北周宣帝；宣帝荒淫残暴，不理朝政，北周政治急剧恶化。",
+    "people": [
+      "宇文邕",
+      "宇文赟"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "继承",
+      "武帝"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 96.32,
+      "score": 96,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 578,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0579-yong-jian-quan",
+    "year": 579,
+    "date": "南朝陈太建十一年（579年）",
+    "title": "杨坚辅政北周",
+    "summary": "北周宣帝宇文赟传位于静帝宇文阐后，宣帝不久病死；杨坚在刘昉、郑译等人帮助下被引入总知中外兵马事，开始掌握北周实权。",
+    "people": [
+      "杨坚",
+      "宇文阐",
+      "刘昉",
+      "郑译"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "北周",
+      "杨坚",
+      "辅政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 170.32,
+      "score": 170,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 579,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0580-chen-xuan-di-dies",
+    "year": 580,
+    "date": "南朝陈太建十二年（580年）",
+    "title": "陈宣帝陈顼去世，陈朝走向衰落",
+    "summary": "陈宣帝陈顼去世，太子陈叔宝即位；陈朝在内政和边防上开始走下坡路，与隋朝的实力差距日益扩大。",
+    "people": [
+      "陈顼",
+      "陈叔宝"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "陈朝",
+      "继承",
+      "转折"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 96.32,
+      "score": 96,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 580,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0580-yuchi-jiong-rebellion",
     "year": 580,
     "date": "580年（北周大象二年）",
     "title": "尉迟迥据相州反对杨坚辅政",
-    "summary": "大象二年，北周宣帝死后，杨坚以外戚和辅政大臣身份掌握朝廷；相州总管尉迟迥自恃宿将重臣，对杨坚代行国政深感不平；杨坚先令尉迟迥之子尉迟惇携诏赴会葬，又以韦孝宽代迥为相州总管，意在收回相州军权；尉迟迥扣留其子而拒绝交代，杀害杨坚派来传达命令的使者和府中长史；他集合文武士庶登城北楼，指责杨坚挟持幼主、威福自专，并在相州举兵；赵魏一带士人和军队响应，旬日之间兵众达十余万；尉迟迥又遣子入陈请求援助，使内乱可能牵动南朝；杨坚命韦孝宽出兵讨伐，同时安抚宗室诸王，北周末年的辅政危机遂成为决定皇权归属的战争；相州城防和赵魏兵源遂成为双方争夺的直接军事实体。",
+    "summary": "大象二年，北周宣帝死后，杨坚以外戚和辅政大臣身份掌握朝廷；相州总管尉迟迥自恃宿将重臣，对杨坚代行国政深感不平；杨坚先令尉迟迥之子尉迟惇携诏赴会葬，又以韦孝宽代迥为相州总管，意在收回相州军权；尉迟迥扣留其子而拒绝交代，杀害杨坚派来传达命令的使者和府中长史；他集合文武士庶登城北楼，指责杨坚挟持幼主、威福自专，并在相州举兵；赵魏一带士人和军队响应，旬日之间兵众达十余万；",
     "people": [
       "尉迟迥",
       "杨坚",
@@ -982,69 +6381,262 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 244.4,
+      "score": 244,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 580,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "southern-northern-dynasties-0581-sui",
-    "year": 581,
-    "date": "581年",
-    "title": "杨坚代周建隋",
-    "summary": "北周宣帝死后杨坚以外戚身份辅政并镇压反对力量；周静帝禅位；杨坚建立隋朝并开始重整北方官制。",
+    "id": "southern-northern-dynasties-0582-yangdi-buddhist-edict",
+    "year": 582,
+    "date": "南朝陈太建十四年（582年）",
+    "title": "陈朝后主即位与隋文帝登基次年",
+    "summary": "陈宣帝陈顼去世，后主陈叔宝即位；同年隋朝已建立，隋文帝杨坚继续巩固统治，北方统一南方的条件日趋成熟。",
     "people": [
+      "陈叔宝",
+      "陈顼",
       "杨坚"
     ],
     "places": [
+      "建康",
       "长安"
     ],
     "topics": [
-      "建国",
-      "禅让"
+      "陈朝",
+      "隋朝",
+      "对峙"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 5,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "direct-causation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 126.4,
+      "score": 126,
+      "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 582,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "southern-northern-dynasties-0587-western-liang",
-    "year": 587,
-    "date": "587年",
-    "title": "隋并西梁",
-    "summary": "西梁长期依附北朝并据守江陵；隋廷召萧琮入朝后撤销其政权；江陵直接纳入隋朝，为南征陈朝清理上游基地。",
+    "id": "southern-northern-dynasties-0583-sui-reforms",
+    "year": 583,
+    "date": "南朝陈太建十五年（583年）",
+    "title": "隋文帝继续推行新律令与州县改革",
+    "summary": "隋文帝在统一北方后继续推行开皇律令，改革地方行政，裁并州县，加强中央集权；为日后南伐陈朝奠定制度基础。",
     "people": [
       "杨坚",
-      "萧琮"
+      "高颎",
+      "苏威"
     ],
     "places": [
-      "江陵"
+      "长安",
+      "北方州县"
     ],
     "topics": [
-      "兼并",
-      "统一"
+      "隋朝",
+      "制度",
+      "律令"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 224.16,
+      "score": 224,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 583,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0585-chen-defense",
+    "year": 585,
+    "date": "南朝陈至德三年（585年）",
+    "title": "陈朝加强江防，以备隋军南下",
+    "summary": "陈后主陈叔宝在隋军压境之际，沿江部署守军，增修战船；然朝政腐败，边备松弛，难以有效抵御隋军。",
+    "people": [
+      "陈叔宝",
+      "萧摩诃",
+      "任忠"
+    ],
+    "places": [
+      "建康",
+      "长江"
+    ],
+    "topics": [
+      "陈朝",
+      "边防",
+      "江防"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 28.24,
+      "score": 28,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 585,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "southern-northern-dynasties-0586-chen-literature",
+    "year": 586,
+    "date": "南朝陈至德四年（586年）",
+    "title": "陈后主集文学之士于后宫，艳诗之风盛行",
+    "summary": "陈后主陈叔宝集江总、孔范等文学之士于后宫，饮宴赋诗，创作大量宫体诗；文学繁荣与政治腐败形成鲜明对比。",
+    "people": [
+      "陈叔宝",
+      "江总",
+      "孔范",
+      "徐陵"
+    ],
+    "places": [
+      "建康"
+    ],
+    "topics": [
+      "陈朝",
+      "文学",
+      "宫体诗"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 105.28,
+      "score": 105,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 586,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "southern-northern-dynasties-0588-sui-south",
@@ -1066,14 +6658,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 306.08,
+      "score": 306,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 588,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "southern-northern-dynasties-0589-chen-fall",
@@ -1095,13 +6712,37 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 508.4,
+      "score": 508,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 589,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   }
 ]

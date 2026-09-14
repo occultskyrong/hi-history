@@ -67,7 +67,20 @@
         "disputes": [],
         "parentEventId": "sui-0589-unification-chen",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 588,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0589-unification-chen-process-02",
@@ -116,7 +129,20 @@
         "disputes": [],
         "parentEventId": "sui-0589-unification-chen",
         "sequence": 2,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0589-unification-chen-process-03",
@@ -156,7 +182,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0589-unification-chen",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0589-unification-chen-process-04",
@@ -219,7 +258,20 @@
         "disputes": [],
         "parentEventId": "sui-0589-unification-chen",
         "sequence": 4,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 589,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0589-unification-chen-process-05",
@@ -276,7 +328,20 @@
         "disputes": [],
         "parentEventId": "sui-0589-unification-chen",
         "sequence": 5,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0589-unification-chen-process-06",
@@ -337,7 +402,25 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0589-unification-chen",
-        "sequence": 6
+        "sequence": 6,
+        "temporal": {
+          "start": {
+            "year": 589,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 590,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -345,7 +428,7 @@
     "eventId": "sui-0613-yangxuangan",
     "title": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
     "span": "大业九年（613）",
-    "overview": "杨玄感起兵不是抽象的“隋末民变”，而是发生在第二次征高句丽期间，沿黎阳、运河与洛阳推进、迫使隋廷调回远征军，最后在弘农方向败退的短促军事政治过程。",
+    "overview": "613年第二次征高句丽期间，杨玄感自黎阳起兵，沿运河与洛阳方向推进；隋廷调回远征军后，其部在弘农方向败退。",
     "granularity": "standard",
     "subevents": [
       {
@@ -399,7 +482,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0613-yangxuangan",
-        "sequence": 1
+        "sequence": 1,
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0613-yangxuangan-process-02",
@@ -448,7 +544,20 @@
         "disputes": [],
         "parentEventId": "sui-0613-yangxuangan",
         "sequence": 2,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0613-yangxuangan-process-03",
@@ -496,7 +605,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0613-yangxuangan",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0613-yangxuangan-process-04",
@@ -562,7 +684,20 @@
         "disputes": [],
         "parentEventId": "sui-0613-yangxuangan",
         "sequence": 4,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0613-yangxuangan-process-05",
@@ -621,7 +756,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0613-yangxuangan",
-        "sequence": 5
+        "sequence": 5,
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0613-yangxuangan-process-06",
@@ -681,7 +829,20 @@
         ],
         "parentEventId": "sui-0613-yangxuangan",
         "sequence": 6,
-        "certainty": "probable"
+        "certainty": "probable",
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -733,7 +894,25 @@
         "disputes": [],
         "parentEventId": "sui-0618-jiangdu-coup",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 616,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0618-jiangdu-coup-process-02",
@@ -771,7 +950,20 @@
         "disputes": [],
         "parentEventId": "sui-0618-jiangdu-coup",
         "sequence": 2,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0618-jiangdu-coup-process-03",
@@ -811,7 +1003,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0618-jiangdu-coup",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0618-jiangdu-coup-process-04",
@@ -856,7 +1061,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0618-jiangdu-coup",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0618-jiangdu-coup-process-05",
@@ -895,7 +1113,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "sui-0618-jiangdu-coup",
-        "sequence": 5
+        "sequence": 5,
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-0618-jiangdu-coup-process-06",
@@ -956,7 +1187,20 @@
         "disputes": [],
         "parentEventId": "sui-0618-jiangdu-coup",
         "sequence": 6,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -964,7 +1208,7 @@
     "eventId": "sui-0605-grand-canal",
     "title": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
     "span": "仁寿四年—大业九年（604—613）",
-    "overview": "隋代运河不是一年凿成的一条河，而是以洛阳为调运枢纽，先后推进通济渠、永济渠和江南河，并把既有河道、仓储、舟楫和劳役组织接入国家运输的连续工程。",
+    "overview": "604年至613年，隋廷以洛阳为调运枢纽，先后推进通济渠、永济渠和江南河，并把既有河道、仓储、舟楫和劳役组织接入国家运输。",
     "granularity": "standard",
     "subevents": [
       {
@@ -1012,7 +1256,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 606,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-canal-02",
@@ -1054,7 +1316,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 605,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-canal-03",
@@ -1094,7 +1369,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 605,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 606,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-canal-04",
@@ -1136,7 +1429,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "contested"
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": 608,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-canal-05",
@@ -1183,7 +1494,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-canal-06",
@@ -1235,7 +1564,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷182"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1285,7 +1632,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 612,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-gaoli-02",
@@ -1330,7 +1695,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-gaoli-03",
@@ -1379,7 +1757,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-gaoli-04",
@@ -1419,7 +1810,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-gaoli-05",
@@ -1469,7 +1873,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "sui-gaoli-06",
@@ -1519,7 +1936,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷182"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   }

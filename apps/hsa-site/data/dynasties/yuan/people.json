@@ -38,9 +38,58 @@
     },
     "story": [
       {
+        "id": "yuan-1352-zhu-yuanzhang-joins",
+        "year": 1352,
+        "date": "1352年",
+        "temporal": {
+          "start": {
+            "year": 1352,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "朱元璋加入红巾军",
+        "summary": "朱元璋在皇觉寺被乱军烧毁后，投奔濠州红巾军郭子兴部，因才能逐步升掌亲兵九夫长，娶郭子兴养女马氏，起家。",
+        "people": [
+          "朱元璋",
+          "郭子兴"
+        ],
+        "places": [
+          "濠州",
+          "皇觉寺"
+        ],
+        "topics": [
+          "红巾军",
+          "朱元璋",
+          "起家"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
         "id": "yuan-1356-jiqing",
         "year": 1356,
         "date": "至正十六年 · 三月",
+        "temporal": {
+          "start": {
+            "year": 1356,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "朱元璋攻取集庆，建立江南根据地",
         "summary": "朱元璋军渡江攻取集庆并改称应天府，以长江下游城市、粮赋和士人网络为基础扩张。",
         "people": [
@@ -58,12 +107,26 @@
           "政权"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1360-longwan",
         "year": 1360,
         "date": "元至正二十年（1360）",
+        "temporal": {
+          "start": {
+            "year": 1360,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "龙湾之战朱元璋击退陈友谅",
         "summary": "陈友谅率大型水军沿长江东下，目标是夺取应天并消灭朱元璋集团；朱元璋利用江湾、潮汐和伏兵把主力藏在龙湾两侧，先诱使陈军船队进入狭窄水面；陈军遭火攻和夹击后退回江州，朱元璋保住应天并重新掌握下游水路。",
         "people": [
@@ -82,12 +145,26 @@
           "应天保卫"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1363-hongdu-siege",
         "year": 1363,
         "date": "元至正二十三年（1363）",
+        "temporal": {
+          "start": {
+            "year": 1363,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "洪都之围与朱文正坚守",
         "summary": "陈友谅率军围攻洪都，试图先拔除朱元璋在江西的要塞再进入下游；朱文正依托城墙、炮楼和江防组织守军，多次击退水陆进攻并维持城内粮秣；朱元璋援军到达后陈友谅撤围转向鄱阳湖，洪都守城成为后续湖战能够展开的前提。",
         "people": [
@@ -106,12 +183,26 @@
           "江西"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1363-poyang",
         "year": 1363,
         "date": "至正二十三年 · 七月至八月",
+        "temporal": {
+          "start": {
+            "year": 1363,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "鄱阳湖大战，陈友谅主力覆败",
         "summary": "朱元璋回援洪都后与陈友谅舰队在鄱阳湖连续交战，陈友谅中箭身亡，长江中游力量平衡改变。",
         "people": [
@@ -127,12 +218,26 @@
           "水战"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1364-wu-king",
         "year": 1364,
         "date": "元至正二十四年（1364）",
+        "temporal": {
+          "start": {
+            "year": 1364,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "朱元璋称吴王并重组政权",
         "summary": "鄱阳湖战胜陈友谅后，朱元璋控制长江中下游并需要把军府转成稳定的区域政权；他在应天称吴王，设置中书省、六部和行枢密院等机构；吴王府以应天为中心整合江西、湖广和江东赋税，为北伐元大都和建立明朝准备行政与军粮。",
         "people": [
@@ -151,12 +256,99 @@
           "元末群雄"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1367-hubei-campaign",
+        "year": 1367,
+        "date": "1367年",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "朱元璋灭汉攻武昌",
+        "summary": "朱元璋在鄱阳湖取胜后，率军西进围攻武昌，陈友谅之子陈理出降，汉政权灭亡；朱元璋获得湖广地区，消除了长江中游的最大对手。",
+        "people": [
+          "朱元璋",
+          "陈理"
+        ],
+        "places": [
+          "武昌",
+          "湖广",
+          "长江中游"
+        ],
+        "topics": [
+          "灭汉",
+          "朱元璋",
+          "统一"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1367-northern-expedition",
+        "year": 1367,
+        "date": "至正二十七年 · 十月",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "朱元璋命徐达、常遇春北伐",
+        "summary": "消灭陈友谅、张士诚等主要对手后，朱元璋发布北伐檄文，军队由淮河、河南向大都推进。",
+        "people": [
+          "朱元璋"
+        ],
+        "places": [
+          "应天府",
+          "淮河",
+          "河南",
+          "山东"
+        ],
+        "topics": [
+          "战争",
+          "政权"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1367-pingjiang-fall",
         "year": 1367,
         "date": "元至正二十七年（1367）",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "平江陷落与张士诚败亡",
         "summary": "朱元璋命徐达、常遇春率军进攻张士诚控制的平江，吴军外围州县先后失守；明军修筑长围、截断粮道并以火器持续攻城，城内援军无法突破；平江陷落后张士诚被俘并自尽，江南最后一个与朱元璋争夺核心财赋区的政权终结。",
         "people": [
@@ -176,34 +368,26 @@
           "江南统一"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "yuan-1367-northern-expedition",
-        "year": 1367,
-        "date": "至正二十七年 · 十月",
-        "title": "朱元璋命徐达、常遇春北伐",
-        "summary": "消灭陈友谅、张士诚等主要对手后，朱元璋发布北伐檄文，军队由淮河、河南向大都推进。",
-        "people": [
-          "朱元璋"
-        ],
-        "places": [
-          "应天府",
-          "淮河",
-          "河南",
-          "山东"
-        ],
-        "topics": [
-          "战争",
-          "政权"
-        ],
-        "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1368-dadu-fall",
         "year": 1368,
         "date": "至正二十八年 · 七月至八月",
+        "temporal": {
+          "start": {
+            "year": 1368,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "明军进入大都，元廷北撤",
         "summary": "徐达军逼近大都后，元顺帝率皇室和官员北走上都；明军进入城中，元朝对中原的中央统治结束。",
         "people": [
@@ -213,145 +397,22 @@
         "places": [
           "大都",
           "居庸关",
-          "上都"
+          "上都",
+          "北平"
         ],
         "topics": [
           "战争",
-          "政权"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "ming-1368-northern-expedition",
-        "year": 1368,
-        "date": "洪武元年八月",
-        "title": "北伐军攻入大都，元廷北遁",
-        "summary": "徐达等率北伐军攻入元大都，元顺帝北遁；华北接收与北元战争仍持续。",
-        "people": [
-          "朱元璋"
-        ],
-        "places": [
-          "大都",
-          "北平"
-        ],
-        "topics": [
+          "政权",
           "北伐",
           "统一战争"
         ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "ming-1368-founding",
-        "year": 1368,
-        "date": "洪武元年正月",
-        "title": "朱元璋在应天即帝位，国号大明",
-        "summary": "朱元璋在应天即皇帝位、改元洪武；新朝随后继续北伐和州县接收。",
-        "people": [
-          "朱元璋"
-        ],
-        "places": [
-          "应天府",
-          "南京"
-        ],
-        "topics": [
-          "建国",
-          "政权转换"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "ming-1370-institutions",
-        "year": 1370,
-        "date": "洪武三年起",
-        "title": "六部与地方三司制度逐步定型",
-        "summary": "洪武初年在接收州县和多次改置中，六部、监察系统及地方布政—按察—都司分掌逐步形成。",
-        "people": [
-          "朱元璋"
-        ],
-        "places": [
-          "南京",
-          "各承宣布政使司"
-        ],
-        "topics": [
-          "制度",
-          "行政"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "ming-1380-chancellery",
-        "year": 1380,
-        "date": "洪武十三年正月",
-        "title": "胡惟庸案后废中书省与丞相",
-        "summary": "胡惟庸案后，朱元璋废中书省和丞相，六部直接对皇帝负责。",
-        "people": [
-          "朱元璋"
-        ],
-        "places": [
-          "南京"
-        ],
-        "topics": [
-          "制度",
-          "政治案件"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "ming-1381-yunnan",
-        "year": 1381,
-        "date": "洪武十四年秋—十五年春",
-        "title": "明军进入云南，元梁王政权覆亡",
-        "summary": "朱元璋命傅友德、蓝玉、沐英率军由湖广、四川进入云南，击败梁王势力并逐步设置府卫。",
-        "people": [
-          "朱元璋",
-          "傅友德",
-          "沐英"
-        ],
-        "places": [
-          "曲靖",
-          "昆明",
-          "大理"
-        ],
-        "topics": [
-          "统一战争",
-          "云南"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "ming-1393-blue-jade-case",
-        "year": 1393,
-        "date": "洪武二十六年正月乙酉至二月（1393年）",
-        "title": "蒋瓛告发蓝玉并引发大狱",
-        "summary": "洪武二十六年正月乙酉（1393年），蒋瓛向朱元璋告发蓝玉谋反，朝廷随即把北伐功臣从边镇召回审讯；蓝玉被捕后，廷臣追查其与张翼、陈桓、曹震、朱寿、何荣、詹徽等人的往来，供词成为扩展案情的依据；朱元璋以谋逆罪处置蓝玉及其亲属和党羽，南京的卫所、勋贵与文官系统都被迫重新确认对皇帝的服从；蓝玉一方没有形成公开军事反击，能够采取的回应只剩狱中申辩与供词牵连，案件因而从个人指控迅速变成政治清洗；帝纪记二月处理此案；《明史》与《明史纪事本末》对牵连人数有不同数字，却都把蒋瓛告变、蓝玉被诛和党羽受罚列为连续动作；功臣集团失去以军功和姻亲影响朝政的空间，朱元璋则把北伐旧部纳入更严密的皇权监察；蓝玉本人及主要同党被杀，朝廷借此重排南京的勋贵秩序并压低将门独立结党的可能。",
-        "people": [
-          "朱元璋",
-          "蓝玉",
-          "蒋瓛",
-          "张翼",
-          "陈桓",
-          "曹震",
-          "朱寿",
-          "何荣",
-          "詹徽"
-        ],
-        "places": [
-          "南京",
-          "大都",
-          "北平"
-        ],
-        "topics": [
-          "蓝玉案",
-          "功臣清洗",
-          "皇权监察"
-        ],
-        "sourceCount": 2
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "yuan",
+          "ming"
+        ]
       }
     ],
     "processActions": [],
@@ -433,12 +494,26 @@
         "id": "yuan-1273-xiangyang-fall",
         "year": 1273,
         "date": "元至元十年（1273）",
+        "temporal": {
+          "start": {
+            "year": 1273,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "襄阳樊城陷落打开南宋腹地",
         "summary": "元军长期围困襄阳、樊城并从北方调集回回炮手；吕文焕守城无援后向元军请降，樊城先破、襄阳继而失守；忽必烈任命伯颜统筹汉水与长江战线，南宋防线从襄阳门户转为江汉和临安保卫。",
         "people": [
           "吕文焕",
           "伯颜",
-          "忽必烈"
+          "忽必烈",
+          "阿术"
         ],
         "places": [
           "襄阳",
@@ -448,32 +523,140 @@
         "topics": [
           "宋元战争",
           "围城",
-          "军事工程"
+          "军事工程",
+          "城防",
+          "江汉"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "yuan",
+          "song"
+        ]
+      },
+      {
+        "id": "yuan-1275-bayan-yangtze",
+        "year": 1275,
+        "date": "1275年",
+        "temporal": {
+          "start": {
+            "year": 1275,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "伯颜率军渡江南下",
+        "summary": "忽必烈命伯颜统帅南征大军，在鄂州大败贾似道率领的宋军主力，沿江州郡望风而降；元军迅速推进至长江中下游。",
+        "people": [
+          "伯颜",
+          "贾似道",
+          "忽必烈"
+        ],
+        "places": [
+          "鄂州",
+          "长江",
+          "汉阳"
+        ],
+        "topics": [
+          "南征",
+          "渡江",
+          "宋元战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1276-linan-surrender",
         "year": 1276,
         "date": "至元十三年 · 正月—二月",
+        "temporal": {
+          "start": {
+            "year": 1276,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元军进入临安，南宋中央出降",
         "summary": "伯颜率军逼近临安，南宋谢太后以幼帝名义递交降表；元军接收宫城、官署和册籍，但沿海抵抗继续。",
         "people": [
           "伯颜",
-          "文天祥"
+          "文天祥",
+          "陆秀夫"
         ],
         "places": [
           "临安",
           "皋亭山",
-          "大都"
+          "大都",
+          "温州",
+          "福州"
         ],
         "topics": [
           "战争",
-          "政权"
+          "政权",
+          "宋元战争",
+          "政权转折"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "yuan",
+          "song"
+        ]
+      },
+      {
+        "id": "yuan-1335-bayan-dictatorship",
+        "year": 1335,
+        "date": "1335—1340年",
+        "temporal": {
+          "start": {
+            "year": 1335,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1340,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "伯颜专权开始",
+        "summary": "伯颜任中书右丞相，推行排汉政策，停止科举，禁止汉人、南人携带家眷，甚至提议杀尽五姓汉人；其专权加剧了社会矛盾。",
+        "people": [
+          "伯颜",
+          "妥懽帖睦尔"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "伯颜",
+          "专权",
+          "排汉"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -537,6 +720,19 @@
         "id": "yuan-1294-succession",
         "year": 1294,
         "date": "至元三十一年 · 正月—四月",
+        "temporal": {
+          "start": {
+            "year": 1294,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "忽必烈去世，铁穆耳在上都即位",
         "summary": "忽必烈去世后，宗王与大臣围绕继承人召开会议，真金之子铁穆耳获得支持并即位为元成宗。",
         "people": [
@@ -552,12 +748,26 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1301-kaidu-end",
         "year": 1301,
         "date": "大德五年",
+        "temporal": {
+          "start": {
+            "year": 1301,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "海都战争收束，西北宗王格局调整",
         "summary": "海都与元军在阿尔泰一带再战后重伤去世，其继承者与元廷议和，长期汗位战争逐步收束。",
         "people": [
@@ -572,12 +782,27 @@
           "战争",
           "诸王"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "yuan-1307-wuzong",
         "year": 1307,
         "date": "大德十一年 · 春夏",
+        "temporal": {
+          "start": {
+            "year": 1307,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "成宗去世后的大都政变与武宗即位",
         "summary": "元成宗无子去世，爱育黎拔力八达与答己控制大都，迎海山南下即位，并以皇太弟安排下一轮继承。",
         "people": [
@@ -594,7 +819,8 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -654,6 +880,19 @@
         "id": "yuan-1307-wuzong",
         "year": 1307,
         "date": "大德十一年 · 春夏",
+        "temporal": {
+          "start": {
+            "year": 1307,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "成宗去世后的大都政变与武宗即位",
         "summary": "元成宗无子去世，爱育黎拔力八达与答己控制大都，迎海山南下即位，并以皇太弟安排下一轮继承。",
         "people": [
@@ -670,12 +909,26 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1311-renzong",
         "year": 1311,
         "date": "至大四年 · 正月—三月",
+        "temporal": {
+          "start": {
+            "year": 1311,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "武宗去世，仁宗即位并调整前朝政策",
         "summary": "元武宗去世后，皇太弟爱育黎拔力八达依约即位，罢黜部分近臣并着手清理财政和官署。",
         "people": [
@@ -689,32 +942,72 @@
           "皇位",
           "制度"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
-        "id": "yuan-1313-examination",
+        "id": "yuan-1313-restores-imperial-exams",
         "year": 1313,
-        "date": "皇庆二年 · 十月",
-        "title": "元廷恢复科举取士制度",
-        "summary": "仁宗下诏实行科举，规定经学考试与分榜取士；次年开考，使停废多年的考试重新进入官僚选拔。",
+        "date": "1313年（元皇庆二年十月至十一月）",
+        "temporal": {
+          "start": {
+            "year": 1313,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元仁宗下诏恢复科举，颁行取士条制",
+        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；",
         "people": [
+          "元仁宗爱育黎拔力八达",
+          "姚燧",
+          "李孟",
+          "朱熹",
           "爱育黎拔力八达"
         ],
         "places": [
           "大都",
+          "国子监",
           "各行省"
         ],
         "topics": [
+          "元代科举",
+          "儒学教育",
+          "官员选拔",
           "制度",
           "科举"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "yuan"
+        ]
       },
       {
         "id": "yuan-1320-yingzong",
         "year": 1320,
         "date": "延祐七年 · 正月—三月",
+        "temporal": {
+          "start": {
+            "year": 1320,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "仁宗去世，英宗即位",
         "summary": "元仁宗去世后，皇太子硕德八剌即位；太皇太后答己与权臣铁木迭儿仍控制部分朝政，新君随后谋求整顿。",
         "people": [
@@ -728,7 +1021,9 @@
           "皇位",
           "政治"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -788,6 +1083,19 @@
         "id": "yuan-1320-yingzong",
         "year": 1320,
         "date": "延祐七年 · 正月—三月",
+        "temporal": {
+          "start": {
+            "year": 1320,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "仁宗去世，英宗即位",
         "summary": "元仁宗去世后，皇太子硕德八剌即位；太皇太后答己与权臣铁木迭儿仍控制部分朝政，新君随后谋求整顿。",
         "people": [
@@ -801,12 +1109,97 @@
           "皇位",
           "政治"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1321-yingzong-new-deal",
+        "year": 1321,
+        "date": "1321年",
+        "temporal": {
+          "start": {
+            "year": 1321,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "英宗新政与拜住辅政",
+        "summary": "元英宗擢拔拜住为中书右丞相，推行新政，裁汰冗官、减免赋役、重用儒臣；新政试图以儒学理念改革政务，触动保守贵族利益。",
+        "people": [
+          "硕德八剌",
+          "拜住"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "新政",
+          "儒臣",
+          "政治改革"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1322-da-yuan-tong-zhi",
+        "year": 1322,
+        "date": "1322年",
+        "temporal": {
+          "start": {
+            "year": 1322,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "颁布《大元通制》",
+        "summary": "元英宗命儒臣编纂并颁布《大元通制》，整理元代以来的条格、诏令和案例，共2539条，是元代最重要的法典汇编。",
+        "people": [
+          "硕德八剌"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "法典",
+          "制度",
+          "大元通制",
+          "法律"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1323-nanpo",
         "year": 1323,
         "date": "至治三年 · 八月初四",
+        "temporal": {
+          "start": {
+            "year": 1323,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "南坡之变，英宗与拜住遇害",
         "summary": "英宗自上都南返途中，铁失等禁卫和官员发动政变，杀死硕德八剌与丞相拜住，元廷继承秩序再度中断。",
         "people": [
@@ -822,7 +1215,8 @@
           "皇位"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -876,6 +1270,19 @@
         "id": "yuan-1328-two-capitals",
         "year": 1328,
         "date": "致和元年—天历元年 · 七月至十月",
+        "temporal": {
+          "start": {
+            "year": 1328,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "两都之战：大都与上都各立皇帝",
         "summary": "泰定帝死于上都后，燕帖木儿在大都拥立图帖睦尔，上都一方拥立阿速吉八，两套中枢随即开战。",
         "people": [
@@ -892,12 +1299,26 @@
           "皇位"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1329-mingzong",
         "year": 1329,
         "date": "天历二年 · 正月—八月",
+        "temporal": {
+          "start": {
+            "year": 1329,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "和世㻋南返即位，旋即去世",
         "summary": "图帖睦尔依约让位给兄长和世㻋；明宗在草原即位并南下，会见文宗后数日突然去世。",
         "people": [
@@ -913,12 +1334,26 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1332-succession-crisis",
         "year": 1332,
         "date": "至顺三年 · 八月至十一月",
+        "temporal": {
+          "start": {
+            "year": 1332,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "文宗、宁宗相继去世，继承再度悬空",
         "summary": "元文宗去世后，燕帖木儿等先拥立年幼的宁宗；宁宗在位不足两月去世，朝廷被迫转向迎立妥懽帖睦尔。",
         "people": [
@@ -933,12 +1368,27 @@
           "皇位",
           "政治"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "yuan-1333-shundi",
         "year": 1333,
         "date": "至顺四年 · 六月",
+        "temporal": {
+          "start": {
+            "year": 1333,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "妥懽帖睦尔即位，元末长期统治开始",
         "summary": "燕帖木儿死后，明宗长子妥懽帖睦尔被迎至上都即位；伯颜掌权，皇帝初期难以独立处理政务。",
         "people": [
@@ -955,7 +1405,8 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1012,6 +1463,19 @@
         "id": "yuan-1332-succession-crisis",
         "year": 1332,
         "date": "至顺三年 · 八月至十一月",
+        "temporal": {
+          "start": {
+            "year": 1332,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "文宗、宁宗相继去世，继承再度悬空",
         "summary": "元文宗去世后，燕帖木儿等先拥立年幼的宁宗；宁宗在位不足两月去世，朝廷被迫转向迎立妥懽帖睦尔。",
         "people": [
@@ -1026,12 +1490,27 @@
           "皇位",
           "政治"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "yuan-1333-shundi",
         "year": 1333,
         "date": "至顺四年 · 六月",
+        "temporal": {
+          "start": {
+            "year": 1333,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "妥懽帖睦尔即位，元末长期统治开始",
         "summary": "燕帖木儿死后，明宗长子妥懽帖睦尔被迎至上都即位；伯颜掌权，皇帝初期难以独立处理政务。",
         "people": [
@@ -1048,12 +1527,66 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1335-bayan-dictatorship",
+        "year": 1335,
+        "date": "1335—1340年",
+        "temporal": {
+          "start": {
+            "year": 1335,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1340,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "伯颜专权开始",
+        "summary": "伯颜任中书右丞相，推行排汉政策，停止科举，禁止汉人、南人携带家眷，甚至提议杀尽五姓汉人；其专权加剧了社会矛盾。",
+        "people": [
+          "伯颜",
+          "妥懽帖睦尔"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "伯颜",
+          "专权",
+          "排汉"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1340-tuotuo-reform",
         "year": 1340,
         "date": "至元六年",
+        "temporal": {
+          "start": {
+            "year": 1340,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "脱脱倒伯颜，更化与修三史展开",
         "summary": "脱脱参与解除伯父伯颜权力，顺帝改用新班底，恢复科举并启动辽、金、宋三史编修。",
         "people": [
@@ -1068,12 +1601,27 @@
           "文化",
           "制度"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "yuan-1344-yellow-river",
         "year": 1344,
         "date": "至正四年 · 夏",
+        "temporal": {
+          "start": {
+            "year": 1344,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "黄河决口，山东河南灾区扩大",
         "summary": "黄河在白茅堤等处决口，水灾波及山东、河南和运河区域，朝廷救济与河防能力持续受压。",
         "people": [
@@ -1091,35 +1639,31 @@
           "财政"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "yuan-1351-river-works",
-        "year": 1351,
-        "date": "至正十一年 · 春夏",
-        "title": "脱脱主持黄河复故道工程",
-        "summary": "元廷征调民夫治理黄河，工程使河道在短期内恢复，但高强度徭役、粮饷和地方组织加剧社会压力。",
-        "people": [
-          "妥懽帖睦尔",
-          "脱脱"
-        ],
-        "places": [
-          "黄陵冈",
-          "汴梁",
-          "济宁"
-        ],
-        "topics": [
-          "河工",
-          "财政",
-          "徭役"
-        ],
-        "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1351-red-turban",
-        "year": 1351,
+        "year": 1344,
         "date": "至正十一年 · 五月以后",
+        "temporal": {
+          "start": {
+            "year": 1344,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1358,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "刘福通起兵，红巾军战争扩展",
         "summary": "韩山童计划泄露被捕杀后，刘福通在颍州发动起事，红巾军迅速进入河南、安徽和淮河流域。",
         "people": [
@@ -1142,9 +1686,93 @@
         "processCount": 6
       },
       {
+        "id": "yuan-1349-tuotuo-comeback",
+        "year": 1349,
+        "date": "1349年",
+        "temporal": {
+          "start": {
+            "year": 1349,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "脱脱复相与至正更化",
+        "summary": "脱脱在伯颜被废后重新出任中书右丞相，恢复科举、减免赋税、平反冤狱，推行一系列改革措施；至正更化短暂改善了元朝的政治和社会矛盾。",
+        "people": [
+          "脱脱",
+          "妥懽帖睦尔"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "至正更化",
+          "改革"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1351-river-works",
+        "year": 1351,
+        "date": "至正十一年 · 春夏",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "脱脱主持黄河复故道工程",
+        "summary": "元廷征调民夫治理黄河，工程使河道在短期内恢复，但高强度徭役、粮饷和地方组织加剧社会压力。",
+        "people": [
+          "妥懽帖睦尔",
+          "脱脱"
+        ],
+        "places": [
+          "黄陵冈",
+          "汴梁",
+          "济宁"
+        ],
+        "topics": [
+          "河工",
+          "财政",
+          "徭役"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
         "id": "yuan-1368-dadu-fall",
         "year": 1368,
         "date": "至正二十八年 · 七月至八月",
+        "temporal": {
+          "start": {
+            "year": 1368,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "明军进入大都，元廷北撤",
         "summary": "徐达军逼近大都后，元顺帝率皇室和官员北走上都；明军进入城中，元朝对中原的中央统治结束。",
         "people": [
@@ -1154,14 +1782,22 @@
         "places": [
           "大都",
           "居庸关",
-          "上都"
+          "上都",
+          "北平"
         ],
         "topics": [
           "战争",
-          "政权"
+          "政权",
+          "北伐",
+          "统一战争"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "yuan",
+          "ming"
+        ]
       }
     ],
     "processActions": [
@@ -1293,6 +1929,19 @@
         "id": "yuan-1340-tuotuo-reform",
         "year": 1340,
         "date": "至元六年",
+        "temporal": {
+          "start": {
+            "year": 1340,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "脱脱倒伯颜，更化与修三史展开",
         "summary": "脱脱参与解除伯父伯颜权力，顺帝改用新班底，恢复科举并启动辽、金、宋三史编修。",
         "people": [
@@ -1307,12 +1956,61 @@
           "文化",
           "制度"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1349-tuotuo-comeback",
+        "year": 1349,
+        "date": "1349年",
+        "temporal": {
+          "start": {
+            "year": 1349,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "脱脱复相与至正更化",
+        "summary": "脱脱在伯颜被废后重新出任中书右丞相，恢复科举、减免赋税、平反冤狱，推行一系列改革措施；至正更化短暂改善了元朝的政治和社会矛盾。",
+        "people": [
+          "脱脱",
+          "妥懽帖睦尔"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "至正更化",
+          "改革"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1351-river-works",
         "year": 1351,
         "date": "至正十一年 · 春夏",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "脱脱主持黄河复故道工程",
         "summary": "元廷征调民夫治理黄河，工程使河道在短期内恢复，但高强度徭役、粮饷和地方组织加剧社会压力。",
         "people": [
@@ -1330,12 +2028,26 @@
           "徭役"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1353-zhang-shicheng",
         "year": 1353,
         "date": "元至正十三年（1353）",
+        "temporal": {
+          "start": {
+            "year": 1353,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "张士诚在高邮起兵",
         "summary": "盐运和漕运压力叠加后，张士诚与弟弟张士德等在泰州白驹场聚众；起义军攻取高邮并利用运河、盐场和水网获得粮船；张士诚随后接受元廷招安又重新反叛，江淮战场出现能够独立控制漕运的武装集团。",
         "people": [
@@ -1354,12 +2066,26 @@
           "江淮战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1354-gaoyou-campaign",
         "year": 1354,
         "date": "元至正十四年（1354）",
+        "temporal": {
+          "start": {
+            "year": 1354,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "脱脱围攻高邮后被罢相",
         "summary": "元廷任命脱脱为总督军务，调集各路军队围攻张士诚据守的高邮；脱脱修筑土山、截断水道并准备长期攻城，张士诚军队一度被压缩在城内；顺帝听信权臣谗言罢免脱脱，元军失去主帅后解围，江淮反元势力重新扩张。",
         "people": [
@@ -1378,7 +2104,8 @@
           "围城"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1442,8 +2169,26 @@
     "story": [
       {
         "id": "yuan-1351-red-turban",
-        "year": 1351,
+        "year": 1344,
         "date": "至正十一年 · 五月以后",
+        "temporal": {
+          "start": {
+            "year": 1344,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1358,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "刘福通起兵，红巾军战争扩展",
         "summary": "韩山童计划泄露被捕杀后，刘福通在颍州发动起事，红巾军迅速进入河南、安徽和淮河流域。",
         "people": [
@@ -1469,6 +2214,19 @@
         "id": "yuan-1355-han-liner",
         "year": 1355,
         "date": "至正十五年 · 二月",
+        "temporal": {
+          "start": {
+            "year": 1355,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "刘福通拥立韩林儿建立宋政权",
         "summary": "刘福通等在亳州拥立韩林儿为帝，国号宋、年号龙凤，把红巾军行动转化为具有朝廷名义的政治战争。",
         "people": [
@@ -1483,7 +2241,83 @@
           "政权",
           "民变"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1357-three-north-expedition",
+        "year": 1357,
+        "date": "1357年",
+        "temporal": {
+          "start": {
+            "year": 1357,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "红巾军三路北伐",
+        "summary": "刘福通在汴梁建立宋政权后，组织三路北伐：中路攻大都，东路取山东山西，西路入关中；北伐深入蒙古腹地，牵制了元军主力。",
+        "people": [
+          "刘福通",
+          "韩林儿"
+        ],
+        "places": [
+          "汴梁",
+          "大都",
+          "关中",
+          "山东"
+        ],
+        "topics": [
+          "北伐",
+          "红巾军",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1359-bianliang-loss",
+        "year": 1359,
+        "date": "1359年",
+        "temporal": {
+          "start": {
+            "year": 1359,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "宋政权失去汴梁退守安丰",
+        "summary": "元军反攻收复汴梁，刘福通携韩林儿退守安丰；宋政权势力大衰，各路红巾军失去统一号令。",
+        "people": [
+          "刘福通",
+          "韩林儿"
+        ],
+        "places": [
+          "汴梁",
+          "安丰"
+        ],
+        "topics": [
+          "宋政权",
+          "红巾军",
+          "衰落"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -1603,8 +2437,26 @@
     "story": [
       {
         "id": "yuan-1351-red-turban",
-        "year": 1351,
+        "year": 1344,
         "date": "至正十一年 · 五月以后",
+        "temporal": {
+          "start": {
+            "year": 1344,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1358,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "刘福通起兵，红巾军战争扩展",
         "summary": "韩山童计划泄露被捕杀后，刘福通在颍州发动起事，红巾军迅速进入河南、安徽和淮河流域。",
         "people": [
@@ -1630,6 +2482,19 @@
         "id": "yuan-1355-han-liner",
         "year": 1355,
         "date": "至正十五年 · 二月",
+        "temporal": {
+          "start": {
+            "year": 1355,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "刘福通拥立韩林儿建立宋政权",
         "summary": "刘福通等在亳州拥立韩林儿为帝，国号宋、年号龙凤，把红巾军行动转化为具有朝廷名义的政治战争。",
         "people": [
@@ -1644,12 +2509,27 @@
           "政权",
           "民变"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "yuan-1356-jiqing",
         "year": 1356,
         "date": "至正十六年 · 三月",
+        "temporal": {
+          "start": {
+            "year": 1356,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "朱元璋攻取集庆，建立江南根据地",
         "summary": "朱元璋军渡江攻取集庆并改称应天府，以长江下游城市、粮赋和士人网络为基础扩张。",
         "people": [
@@ -1667,7 +2547,82 @@
           "政权"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1357-three-north-expedition",
+        "year": 1357,
+        "date": "1357年",
+        "temporal": {
+          "start": {
+            "year": 1357,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "红巾军三路北伐",
+        "summary": "刘福通在汴梁建立宋政权后，组织三路北伐：中路攻大都，东路取山东山西，西路入关中；北伐深入蒙古腹地，牵制了元军主力。",
+        "people": [
+          "刘福通",
+          "韩林儿"
+        ],
+        "places": [
+          "汴梁",
+          "大都",
+          "关中",
+          "山东"
+        ],
+        "topics": [
+          "北伐",
+          "红巾军",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1359-bianliang-loss",
+        "year": 1359,
+        "date": "1359年",
+        "temporal": {
+          "start": {
+            "year": 1359,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "宋政权失去汴梁退守安丰",
+        "summary": "元军反攻收复汴梁，刘福通携韩林儿退守安丰；宋政权势力大衰，各路红巾军失去统一号令。",
+        "people": [
+          "刘福通",
+          "韩林儿"
+        ],
+        "places": [
+          "汴梁",
+          "安丰"
+        ],
+        "topics": [
+          "宋政权",
+          "红巾军",
+          "衰落"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -1786,6 +2741,19 @@
         "id": "yuan-1280-shoushi-calendar",
         "year": 1280,
         "date": "元至元十七年（1280）",
+        "temporal": {
+          "start": {
+            "year": 1280,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "郭守敬、王恂完成授时历",
         "summary": "忽必烈命郭守敬、王恂等校正历法，官员在全国设置观测点并测量日影、星度和节气；郭守敬依据观测结果编成《授时历》，以365.2425日为回归年长度；新历在至元十八年颁行，元廷把天文测算接入国家礼制与行政时间。",
         "people": [
@@ -1804,14 +2772,28 @@
           "科学技术"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1293-tonghui-canal",
         "year": 1293,
         "date": "元至元三十年（1293）",
+        "temporal": {
+          "start": {
+            "year": 1293,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "通惠河通航连接大都与通州",
-        "summary": "大都粮运依赖通州转输，郭守敬受命解决积水、落差和船只无法入城的问题；他沿旧河道开凿闸坝与水柜，把白浮泉水引入城内水系；通惠河完工后漕船可由通州直达大都积水潭，元廷都城的粮运和城市供水由此改变。",
+        "summary": "大都粮运依赖通州转输，郭守敬受命解决积水、落差和船只无法入城的问题；他沿旧河道开凿闸坝与水柜，把白浮泉水引入城内水系；通惠河完工后漕船可由通州直达大都积水潭，元廷都城的粮运和城市供水改变。",
         "people": [
           "郭守敬",
           "忽必烈"
@@ -1828,7 +2810,8 @@
           "都城"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1876,6 +2859,19 @@
         "id": "yuan-1280-shoushi-calendar",
         "year": 1280,
         "date": "元至元十七年（1280）",
+        "temporal": {
+          "start": {
+            "year": 1280,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "郭守敬、王恂完成授时历",
         "summary": "忽必烈命郭守敬、王恂等校正历法，官员在全国设置观测点并测量日影、星度和节气；郭守敬依据观测结果编成《授时历》，以365.2425日为回归年长度；新历在至元十八年颁行，元廷把天文测算接入国家礼制与行政时间。",
         "people": [
@@ -1894,7 +2890,8 @@
           "科学技术"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1942,6 +2939,19 @@
         "id": "yuan-1287-sangge-finance",
         "year": 1287,
         "date": "元至元二十四年（1287）",
+        "temporal": {
+          "start": {
+            "year": 1287,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "桑哥入相与财政整顿",
         "summary": "忽必烈任命桑哥为中书右丞相，要求他处理军费、驿站和旧钞贬值造成的财政缺口；桑哥扩大理算机构并重新核查户赋、盐课和官府欠款，触动地方官僚与贵族利益；其征敛过急引发反弹，最终在1291年被罢黜并处死，财政改革留下制度与政治双重后果。",
         "people": [
@@ -1959,7 +2969,8 @@
           "政治斗争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2003,6 +3014,19 @@
         "id": "yuan-1293-java-expedition",
         "year": 1293,
         "date": "元至元三十年（1293）",
+        "temporal": {
+          "start": {
+            "year": 1293,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元军远征爪哇后撤回泉州",
         "summary": "爪哇国王拒绝元廷要求并伤害来使，忽必烈命史弼、高兴、亦黑迷失率水陆军远征；元军在爪哇登陆并扶立被废国王，随后分兵搜掠、征取粮物；当地新王转而反击，元军撤出爪哇返回福建，远征没有建立长期统治。",
         "people": [
@@ -2022,7 +3046,8 @@
           "外交"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2074,6 +3099,19 @@
         "id": "yuan-1293-java-expedition",
         "year": 1293,
         "date": "元至元三十年（1293）",
+        "temporal": {
+          "start": {
+            "year": 1293,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元军远征爪哇后撤回泉州",
         "summary": "爪哇国王拒绝元廷要求并伤害来使，忽必烈命史弼、高兴、亦黑迷失率水陆军远征；元军在爪哇登陆并扶立被废国王，随后分兵搜掠、征取粮物；当地新王转而反击，元军撤出爪哇返回福建，远征没有建立长期统治。",
         "people": [
@@ -2093,7 +3131,8 @@
           "外交"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2145,6 +3184,19 @@
         "id": "yuan-1293-java-expedition",
         "year": 1293,
         "date": "元至元三十年（1293）",
+        "temporal": {
+          "start": {
+            "year": 1293,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元军远征爪哇后撤回泉州",
         "summary": "爪哇国王拒绝元廷要求并伤害来使，忽必烈命史弼、高兴、亦黑迷失率水陆军远征；元军在爪哇登陆并扶立被废国王，随后分兵搜掠、征取粮物；当地新王转而反击，元军撤出爪哇返回福建，远征没有建立长期统治。",
         "people": [
@@ -2164,7 +3216,8 @@
           "外交"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2216,6 +3269,19 @@
         "id": "yuan-1304-chagatai-peace",
         "year": 1304,
         "date": "元大德八年（1304）",
+        "temporal": {
+          "start": {
+            "year": 1304,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "海都系议和与蒙古诸汗关系缓和",
         "summary": "海都死后，其子察八儿继承西北势力并继续与元廷争夺汗统；察合台汗笃哇与元使往来，提出承认元廷宗主地位以换取领地和安全；双方在大德年间达成和解，蒙古各汗国之间的长期战争暂时收束，元廷得以把兵力转向内政和东南。",
         "people": [
@@ -2235,7 +3301,8 @@
           "边疆"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2287,6 +3354,19 @@
         "id": "yuan-1304-chagatai-peace",
         "year": 1304,
         "date": "元大德八年（1304）",
+        "temporal": {
+          "start": {
+            "year": 1304,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "海都系议和与蒙古诸汗关系缓和",
         "summary": "海都死后，其子察八儿继承西北势力并继续与元廷争夺汗统；察合台汗笃哇与元使往来，提出承认元廷宗主地位以换取领地和安全；双方在大德年间达成和解，蒙古各汗国之间的长期战争暂时收束，元廷得以把兵力转向内政和东南。",
         "people": [
@@ -2306,7 +3386,8 @@
           "边疆"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2358,6 +3439,19 @@
         "id": "yuan-1304-chagatai-peace",
         "year": 1304,
         "date": "元大德八年（1304）",
+        "temporal": {
+          "start": {
+            "year": 1304,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "海都系议和与蒙古诸汗关系缓和",
         "summary": "海都死后，其子察八儿继承西北势力并继续与元廷争夺汗统；察合台汗笃哇与元使往来，提出承认元廷宗主地位以换取领地和安全；双方在大德年间达成和解，蒙古各汗国之间的长期战争暂时收束，元廷得以把兵力转向内政和东南。",
         "people": [
@@ -2377,7 +3471,8 @@
           "边疆"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2429,6 +3524,19 @@
         "id": "yuan-1304-chagatai-peace",
         "year": 1304,
         "date": "元大德八年（1304）",
+        "temporal": {
+          "start": {
+            "year": 1304,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "海都系议和与蒙古诸汗关系缓和",
         "summary": "海都死后，其子察八儿继承西北势力并继续与元廷争夺汗统；察合台汗笃哇与元使往来，提出承认元廷宗主地位以换取领地和安全；双方在大德年间达成和解，蒙古各汗国之间的长期战争暂时收束，元廷得以把兵力转向内政和东南。",
         "people": [
@@ -2448,7 +3556,8 @@
           "边疆"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2506,6 +3615,19 @@
         "id": "yuan-1351-tianwan",
         "year": 1351,
         "date": "元至正十一年（1351）",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "徐寿辉建立天完政权",
         "summary": "淮河流域红巾军扩张后，蕲州一带的徐寿辉与邹普胜等聚众反元；徐寿辉在地方信仰和红巾军网络支持下称帝，国号天完；天完军队向湖广、江西推进，元廷在长江中游面对与刘福通不同的区域反元政权。",
         "people": [
@@ -2524,12 +3646,26 @@
           "元末战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1358-chen-youliang-jiangxi",
         "year": 1358,
         "date": "元至正十八年（1358）",
+        "temporal": {
+          "start": {
+            "year": 1358,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "陈友谅取龙兴并扩大江西势力",
         "summary": "徐寿辉政权内部将领陈友谅控制长江中游水军，趁元军和地方守军互相牵制时进攻江西；陈友谅部攻取龙兴、瑞州等城镇，接管仓粮和水道；江西与湖广连接成新的军事基地，陈友谅后来成为朱元璋争夺长江中游的主要对手。",
         "people": [
@@ -2547,7 +3683,8 @@
           "江西"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2599,6 +3736,19 @@
         "id": "yuan-1351-tianwan",
         "year": 1351,
         "date": "元至正十一年（1351）",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "徐寿辉建立天完政权",
         "summary": "淮河流域红巾军扩张后，蕲州一带的徐寿辉与邹普胜等聚众反元；徐寿辉在地方信仰和红巾军网络支持下称帝，国号天完；天完军队向湖广、江西推进，元廷在长江中游面对与刘福通不同的区域反元政权。",
         "people": [
@@ -2617,7 +3767,8 @@
           "元末战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2676,6 +3827,19 @@
         "id": "yuan-1351-tianwan",
         "year": 1351,
         "date": "元至正十一年（1351）",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "徐寿辉建立天完政权",
         "summary": "淮河流域红巾军扩张后，蕲州一带的徐寿辉与邹普胜等聚众反元；徐寿辉在地方信仰和红巾军网络支持下称帝，国号天完；天完军队向湖广、江西推进，元廷在长江中游面对与刘福通不同的区域反元政权。",
         "people": [
@@ -2694,12 +3858,26 @@
           "元末战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1354-gaoyou-campaign",
         "year": 1354,
         "date": "元至正十四年（1354）",
+        "temporal": {
+          "start": {
+            "year": 1354,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "脱脱围攻高邮后被罢相",
         "summary": "元廷任命脱脱为总督军务，调集各路军队围攻张士诚据守的高邮；脱脱修筑土山、截断水道并准备长期攻城，张士诚军队一度被压缩在城内；顺帝听信权臣谗言罢免脱脱，元军失去主帅后解围，江淮反元势力重新扩张。",
         "people": [
@@ -2718,14 +3896,28 @@
           "围城"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1368-northern-yuan-shangdu",
         "year": 1368,
         "date": "1368年",
+        "temporal": {
+          "start": {
+            "year": 1368,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元顺帝北遁上都延续北元",
-        "summary": "明军北伐逼近大都时，元顺帝没有在城内决战，而是率朝廷北撤至上都；大都被明军接收后，元朝在中原的都城统治结束；北撤的皇室与蒙古诸部仍以元朝名义维系汗廷，后世据此称为北元，明蒙战争也转入漠北和辽东边地；徐达等北伐军沿华北道路推进，元朝在中原的兵站与州县接连失守；大都面临包围风险，朝廷已无法依靠旧有行省体系组织有效救援；元顺帝率随从离开大都北行，保留皇室、印玺和部分官僚体系；撤退虽然失去中原核心，却避免政权首脑被明军一举俘获。",
+        "summary": "明军北伐逼近大都时，元顺帝没有在城内决战，而是率朝廷北撤至上都；大都被明军接收后，元朝在中原的都城统治结束；北撤的皇室与蒙古诸部仍以元朝名义维系汗廷，后世据此称为北元，明蒙战争也转入漠北和辽东边地；徐达等北伐军沿华北道路推进，元朝在中原的兵站与州县接连失守；大都面临包围风险，朝廷已无法依靠旧有行省体系组织有效救援；元顺帝率随从离开大都北行，保留皇室、印玺和部分官僚体系；",
         "people": [
           "元顺帝",
           "徐达"
@@ -2740,8 +3932,9 @@
           "明初北伐",
           "元朝北遁"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2812,6 +4005,19 @@
         "id": "yuan-1353-zhang-shicheng",
         "year": 1353,
         "date": "元至正十三年（1353）",
+        "temporal": {
+          "start": {
+            "year": 1353,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "张士诚在高邮起兵",
         "summary": "盐运和漕运压力叠加后，张士诚与弟弟张士德等在泰州白驹场聚众；起义军攻取高邮并利用运河、盐场和水网获得粮船；张士诚随后接受元廷招安又重新反叛，江淮战场出现能够独立控制漕运的武装集团。",
         "people": [
@@ -2830,12 +4036,26 @@
           "江淮战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1354-gaoyou-campaign",
         "year": 1354,
         "date": "元至正十四年（1354）",
+        "temporal": {
+          "start": {
+            "year": 1354,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "脱脱围攻高邮后被罢相",
         "summary": "元廷任命脱脱为总督军务，调集各路军队围攻张士诚据守的高邮；脱脱修筑土山、截断水道并准备长期攻城，张士诚军队一度被压缩在城内；顺帝听信权臣谗言罢免脱脱，元军失去主帅后解围，江淮反元势力重新扩张。",
         "people": [
@@ -2854,12 +4074,62 @@
           "围城"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1366-zhang-shicheng-king",
+        "year": 1366,
+        "date": "1366年",
+        "temporal": {
+          "start": {
+            "year": 1366,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "张士诚称诚王建立大周",
+        "summary": "张士诚在平江自称诚王，国号大周，建元天祐；大周政权据有江南最富庶的地区，成为朱元璋统一江南的主要障碍。",
+        "people": [
+          "张士诚"
+        ],
+        "places": [
+          "平江",
+          "苏州",
+          "江南"
+        ],
+        "topics": [
+          "张士诚",
+          "大周",
+          "政权"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1367-pingjiang-fall",
         "year": 1367,
         "date": "元至正二十七年（1367）",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "平江陷落与张士诚败亡",
         "summary": "朱元璋命徐达、常遇春率军进攻张士诚控制的平江，吴军外围州县先后失守；明军修筑长围、截断粮道并以火器持续攻城，城内援军无法突破；平江陷落后张士诚被俘并自尽，江南最后一个与朱元璋争夺核心财赋区的政权终结。",
         "people": [
@@ -2879,7 +4149,8 @@
           "江南统一"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2943,6 +4214,19 @@
         "id": "yuan-1353-zhang-shicheng",
         "year": 1353,
         "date": "元至正十三年（1353）",
+        "temporal": {
+          "start": {
+            "year": 1353,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "张士诚在高邮起兵",
         "summary": "盐运和漕运压力叠加后，张士诚与弟弟张士德等在泰州白驹场聚众；起义军攻取高邮并利用运河、盐场和水网获得粮船；张士诚随后接受元廷招安又重新反叛，江淮战场出现能够独立控制漕运的武装集团。",
         "people": [
@@ -2961,7 +4245,8 @@
           "江淮战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3020,6 +4305,19 @@
         "id": "yuan-1358-chen-youliang-jiangxi",
         "year": 1358,
         "date": "元至正十八年（1358）",
+        "temporal": {
+          "start": {
+            "year": 1358,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "陈友谅取龙兴并扩大江西势力",
         "summary": "徐寿辉政权内部将领陈友谅控制长江中游水军，趁元军和地方守军互相牵制时进攻江西；陈友谅部攻取龙兴、瑞州等城镇，接管仓粮和水道；江西与湖广连接成新的军事基地，陈友谅后来成为朱元璋争夺长江中游的主要对手。",
         "people": [
@@ -3037,12 +4335,26 @@
           "江西"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1360-longwan",
         "year": 1360,
         "date": "元至正二十年（1360）",
+        "temporal": {
+          "start": {
+            "year": 1360,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "龙湾之战朱元璋击退陈友谅",
         "summary": "陈友谅率大型水军沿长江东下，目标是夺取应天并消灭朱元璋集团；朱元璋利用江湾、潮汐和伏兵把主力藏在龙湾两侧，先诱使陈军船队进入狭窄水面；陈军遭火攻和夹击后退回江州，朱元璋保住应天并重新掌握下游水路。",
         "people": [
@@ -3061,12 +4373,26 @@
           "应天保卫"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1363-hongdu-siege",
         "year": 1363,
         "date": "元至正二十三年（1363）",
+        "temporal": {
+          "start": {
+            "year": 1363,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "洪都之围与朱文正坚守",
         "summary": "陈友谅率军围攻洪都，试图先拔除朱元璋在江西的要塞再进入下游；朱文正依托城墙、炮楼和江防组织守军，多次击退水陆进攻并维持城内粮秣；朱元璋援军到达后陈友谅撤围转向鄱阳湖，洪都守城成为后续湖战能够展开的前提。",
         "people": [
@@ -3085,7 +4411,44 @@
           "江西"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1365-chen-liang-emperor",
+        "year": 1365,
+        "date": "1365年",
+        "temporal": {
+          "start": {
+            "year": 1365,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "陈友谅称帝建汉",
+        "summary": "陈友谅在杀死徐寿辉后，于采石五通庙称帝，国号汉，建元大义；汉政权据有湖广和江西，成为朱元璋的主要对手。",
+        "people": [
+          "陈友谅"
+        ],
+        "places": [
+          "采石",
+          "武昌",
+          "湖广"
+        ],
+        "topics": [
+          "陈友谅",
+          "称帝",
+          "汉政权"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3157,6 +4520,19 @@
         "id": "yuan-1360-longwan",
         "year": 1360,
         "date": "元至正二十年（1360）",
+        "temporal": {
+          "start": {
+            "year": 1360,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "龙湾之战朱元璋击退陈友谅",
         "summary": "陈友谅率大型水军沿长江东下，目标是夺取应天并消灭朱元璋集团；朱元璋利用江湾、潮汐和伏兵把主力藏在龙湾两侧，先诱使陈军船队进入狭窄水面；陈军遭火攻和夹击后退回江州，朱元璋保住应天并重新掌握下游水路。",
         "people": [
@@ -3175,12 +4551,26 @@
           "应天保卫"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1364-wu-king",
         "year": 1364,
         "date": "元至正二十四年（1364）",
+        "temporal": {
+          "start": {
+            "year": 1364,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "朱元璋称吴王并重组政权",
         "summary": "鄱阳湖战胜陈友谅后，朱元璋控制长江中下游并需要把军府转成稳定的区域政权；他在应天称吴王，设置中书省、六部和行枢密院等机构；吴王府以应天为中心整合江西、湖广和江东赋税，为北伐元大都和建立明朝准备行政与军粮。",
         "people": [
@@ -3199,12 +4589,26 @@
           "元末群雄"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1367-pingjiang-fall",
         "year": 1367,
         "date": "元至正二十七年（1367）",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "平江陷落与张士诚败亡",
         "summary": "朱元璋命徐达、常遇春率军进攻张士诚控制的平江，吴军外围州县先后失守；明军修筑长围、截断粮道并以火器持续攻城，城内援军无法突破；平江陷落后张士诚被俘并自尽，江南最后一个与朱元璋争夺核心财赋区的政权终结。",
         "people": [
@@ -3224,14 +4628,28 @@
           "江南统一"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1368-northern-yuan-shangdu",
         "year": 1368,
         "date": "1368年",
+        "temporal": {
+          "start": {
+            "year": 1368,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元顺帝北遁上都延续北元",
-        "summary": "明军北伐逼近大都时，元顺帝没有在城内决战，而是率朝廷北撤至上都；大都被明军接收后，元朝在中原的都城统治结束；北撤的皇室与蒙古诸部仍以元朝名义维系汗廷，后世据此称为北元，明蒙战争也转入漠北和辽东边地；徐达等北伐军沿华北道路推进，元朝在中原的兵站与州县接连失守；大都面临包围风险，朝廷已无法依靠旧有行省体系组织有效救援；元顺帝率随从离开大都北行，保留皇室、印玺和部分官僚体系；撤退虽然失去中原核心，却避免政权首脑被明军一举俘获。",
+        "summary": "明军北伐逼近大都时，元顺帝没有在城内决战，而是率朝廷北撤至上都；大都被明军接收后，元朝在中原的都城统治结束；北撤的皇室与蒙古诸部仍以元朝名义维系汗廷，后世据此称为北元，明蒙战争也转入漠北和辽东边地；徐达等北伐军沿华北道路推进，元朝在中原的兵站与州县接连失守；大都面临包围风险，朝廷已无法依靠旧有行省体系组织有效救援；元顺帝率随从离开大都北行，保留皇室、印玺和部分官僚体系；",
         "people": [
           "元顺帝",
           "徐达"
@@ -3246,8 +4664,9 @@
           "明初北伐",
           "元朝北遁"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3311,6 +4730,19 @@
         "id": "yuan-1363-hongdu-siege",
         "year": 1363,
         "date": "元至正二十三年（1363）",
+        "temporal": {
+          "start": {
+            "year": 1363,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "洪都之围与朱文正坚守",
         "summary": "陈友谅率军围攻洪都，试图先拔除朱元璋在江西的要塞再进入下游；朱文正依托城墙、炮楼和江防组织守军，多次击退水陆进攻并维持城内粮秣；朱元璋援军到达后陈友谅撤围转向鄱阳湖，洪都守城成为后续湖战能够展开的前提。",
         "people": [
@@ -3329,7 +4761,8 @@
           "江西"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3377,6 +4810,19 @@
         "id": "yuan-1364-wu-king",
         "year": 1364,
         "date": "元至正二十四年（1364）",
+        "temporal": {
+          "start": {
+            "year": 1364,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "朱元璋称吴王并重组政权",
         "summary": "鄱阳湖战胜陈友谅后，朱元璋控制长江中下游并需要把军府转成稳定的区域政权；他在应天称吴王，设置中书省、六部和行枢密院等机构；吴王府以应天为中心整合江西、湖广和江东赋税，为北伐元大都和建立明朝准备行政与军粮。",
         "people": [
@@ -3395,7 +4841,8 @@
           "元末群雄"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3443,6 +4890,19 @@
         "id": "yuan-1367-pingjiang-fall",
         "year": 1367,
         "date": "元至正二十七年（1367）",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "平江陷落与张士诚败亡",
         "summary": "朱元璋命徐达、常遇春率军进攻张士诚控制的平江，吴军外围州县先后失守；明军修筑长围、截断粮道并以火器持续攻城，城内援军无法突破；平江陷落后张士诚被俘并自尽，江南最后一个与朱元璋争夺核心财赋区的政权终结。",
         "people": [
@@ -3462,7 +4922,8 @@
           "江南统一"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3520,6 +4981,19 @@
         "id": "yuan-1357-mingxia-ming-yuzhen-chongqing",
         "year": 1357,
         "date": "1357年",
+        "temporal": {
+          "start": {
+            "year": 1357,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "明玉珍入蜀控制重庆",
         "summary": "元末红巾军扩张到长江上游，明玉珍率部由湖广西进，利用重庆守备薄弱和地方军阀竞争进入四川东部；他占据重庆并以江防、粮运联结巴蜀各地；重庆成为其号令蜀地的枢纽；明玉珍原在红巾军活动范围内用兵，元廷在湖广和四川之间的防线已难互援；他据此沿江向西推进，扩大部众的补给与行动范围；重庆位于嘉陵江与长江交汇处，城池、仓储和水运价值兼备；控制此地后，明玉珍可以向夔州、成都方向派兵，并接收地方士人和官吏。",
         "people": [
@@ -3535,15 +5009,29 @@
           "元末群雄",
           "四川"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "yuan-1362-mingxia-founding",
         "year": 1362,
         "date": "至正二十二年（1362年）",
+        "temporal": {
+          "start": {
+            "year": 1362,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "明玉珍称帝建夏",
-        "summary": "明玉珍在四川经营数年后，已与中原红巾军诸部和元朝行省形成相对独立的关系；他在重庆称帝，国号夏，设置百官并以年号统纪；明夏虽疆域主要限于巴蜀，却以皇帝名义组织军政、赋役和对外往来，成为元末并立政权之一；重庆及蜀东据点被控制后，明玉珍通过将领、地方首领和粮运网络维持统治；他同外部红巾军首领的关系逐步松动，具备自立名号的条件；明玉珍在重庆称帝并以夏为国号，任命百官、使用年号；这一行为把军阀式控制转为明示的王朝建构，也重新界定了与元朝和朱元璋集团的关系。",
+        "summary": "明玉珍在四川经营数年后，已与中原红巾军诸部和元朝行省形成相对独立的关系；他在重庆称帝，国号夏，设置百官并以年号统纪；明夏虽疆域主要限于巴蜀，却以皇帝名义组织军政、赋役和对外往来，成为元末并立政权之一；重庆及蜀东据点被控制后，明玉珍通过将领、地方首领和粮运网络维持统治；他同外部红巾军首领的关系逐步松动，具备自立名号的条件；明玉珍在重庆称帝并以夏为国号，任命百官、使用年号；",
         "people": [
           "明玉珍"
         ],
@@ -3557,8 +5045,9 @@
           "称帝",
           "元末群雄"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3597,6 +5086,19 @@
         "id": "yuan-1370-northern-yuan-yingchang",
         "year": 1370,
         "date": "1370年",
+        "temporal": {
+          "start": {
+            "year": 1370,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "应昌之战明军俘买的里八剌",
         "summary": "明军继续北伐，李文忠部追击北元军至应昌，试图在元室重新集结前夺取其核心成员；北元军在战斗中败退，元昭宗之子买的里八剌被明军俘获；应昌之战未能终结北元，却暴露其皇室与军队在明军追击下难以稳定据守辽北；明军在北伐中继续追击北元残部，李文忠率军深入辽北，意图趁北元朝廷尚未在漠北站稳时夺取人员、牲畜与交通据点；北元军在应昌附近作战后撤退，买的里八剌被明军俘获；皇子落入敌手。",
         "people": [
@@ -3614,8 +5116,9 @@
           "应昌之战",
           "明蒙战争"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3663,6 +5166,19 @@
         "id": "yuan-1370-northern-yuan-yingchang",
         "year": 1370,
         "date": "1370年",
+        "temporal": {
+          "start": {
+            "year": 1370,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "应昌之战明军俘买的里八剌",
         "summary": "明军继续北伐，李文忠部追击北元军至应昌，试图在元室重新集结前夺取其核心成员；北元军在战斗中败退，元昭宗之子买的里八剌被明军俘获；应昌之战未能终结北元，却暴露其皇室与军队在明军追击下难以稳定据守辽北；明军在北伐中继续追击北元残部，李文忠率军深入辽北，意图趁北元朝廷尚未在漠北站稳时夺取人员、牲畜与交通据点；北元军在应昌附近作战后撤退，买的里八剌被明军俘获；皇子落入敌手。",
         "people": [
@@ -3680,8 +5196,9 @@
           "应昌之战",
           "明蒙战争"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3729,6 +5246,19 @@
         "id": "yuan-1370-northern-yuan-yingchang",
         "year": 1370,
         "date": "1370年",
+        "temporal": {
+          "start": {
+            "year": 1370,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "应昌之战明军俘买的里八剌",
         "summary": "明军继续北伐，李文忠部追击北元军至应昌，试图在元室重新集结前夺取其核心成员；北元军在战斗中败退，元昭宗之子买的里八剌被明军俘获；应昌之战未能终结北元，却暴露其皇室与军队在明军追击下难以稳定据守辽北；明军在北伐中继续追击北元残部，李文忠率军深入辽北，意图趁北元朝廷尚未在漠北站稳时夺取人员、牲畜与交通据点；北元军在应昌附近作战后撤退，买的里八剌被明军俘获；皇子落入敌手。",
         "people": [
@@ -3746,8 +5276,46 @@
           "应昌之战",
           "明蒙战争"
         ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1372-north-yuan-after-yingchang",
+        "year": 1372,
+        "date": "1372年",
+        "temporal": {
+          "start": {
+            "year": 1372,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "北元昭宗即位与北元延续",
+        "summary": "元昭宗爱猷识理达腊在应昌之战后即位于漠北，延续元朝法统，史称北元；北元与明朝长期对峙，成为明朝北方边防的持续压力。",
+        "people": [
+          "元昭宗",
+          "爱猷识理达腊"
+        ],
+        "places": [
+          "漠北",
+          "应昌",
+          "蒙古高原"
+        ],
+        "topics": [
+          "北元",
+          "昭宗",
+          "明蒙对峙"
+        ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3795,8 +5363,21 @@
         "id": "yuan-1282-wangzhu-kills-ahmad",
         "year": 1282,
         "date": "1282年（元至元十九年）",
+        "temporal": {
+          "start": {
+            "year": 1282,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "王著在大都杀阿合马，元廷清查其党",
-        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；世祖随后命中书、御史等机构清查阿合马所管财赋和党羽，并对其家产、亲属作出处理。",
+        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；",
         "people": [
           "王著",
           "阿合马",
@@ -3814,7 +5395,9 @@
           "宫廷政变",
           "中书省"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3870,8 +5453,21 @@
         "id": "yuan-1282-wangzhu-kills-ahmad",
         "year": 1282,
         "date": "1282年（元至元十九年）",
+        "temporal": {
+          "start": {
+            "year": 1282,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "王著在大都杀阿合马，元廷清查其党",
-        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；世祖随后命中书、御史等机构清查阿合马所管财赋和党羽，并对其家产、亲属作出处理。",
+        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；",
         "people": [
           "王著",
           "阿合马",
@@ -3889,7 +5485,9 @@
           "宫廷政变",
           "中书省"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3945,8 +5543,21 @@
         "id": "yuan-1282-wangzhu-kills-ahmad",
         "year": 1282,
         "date": "1282年（元至元十九年）",
+        "temporal": {
+          "start": {
+            "year": 1282,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "王著在大都杀阿合马，元廷清查其党",
-        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；世祖随后命中书、御史等机构清查阿合马所管财赋和党羽，并对其家产、亲属作出处理。",
+        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；",
         "people": [
           "王著",
           "阿合马",
@@ -3964,7 +5575,9 @@
           "宫廷政变",
           "中书省"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -4020,8 +5633,21 @@
         "id": "yuan-1282-wangzhu-kills-ahmad",
         "year": 1282,
         "date": "1282年（元至元十九年）",
+        "temporal": {
+          "start": {
+            "year": 1282,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "王著在大都杀阿合马，元廷清查其党",
-        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；世祖随后命中书、御史等机构清查阿合马所管财赋和党羽，并对其家产、亲属作出处理。",
+        "summary": "至元十九年，阿合马长期掌握元朝财赋与中书事务，其专权和聚敛引起官民不满；益都千户王著与高和尚等人利用世祖、皇太子不在大都的时机，伪称东宫将至；他们以假传军令方式调动部分军士，并诱使中书省官员到东宫前候迎；王著当众以铜锤击杀阿合马，同时杀死或拘执其同党官员；伪令很快被识破，王著等被捕并处死，但阿合马的死亡已使其财政集团失去中心；",
         "people": [
           "王著",
           "阿合马",
@@ -4039,7 +5665,9 @@
           "宫廷政变",
           "中书省"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -4095,24 +5723,81 @@
         "id": "yuan-1313-restores-imperial-exams",
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
+        "temporal": {
+          "start": {
+            "year": 1313,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元仁宗下诏恢复科举，颁行取士条制",
-        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；条制区分蒙古、色目与汉人、南人的考试内容和榜次，并规定经疑、经义、古赋、诏诰、章表、策问等科目；汉人、南人第一场以四书疑和经义为主，相关经书分别采用朱熹、蔡沈、程朱等注解；蒙古、色目考生另有明经与策问规则，愿应汉人、南人科目者中选后可加一等授官；1314年举行地方考试、1315年三月首次廷试进士，是诏令执行的后续节点。",
+        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；",
         "people": [
           "元仁宗爱育黎拔力八达",
           "姚燧",
           "李孟",
-          "朱熹"
+          "朱熹",
+          "爱育黎拔力八达"
+        ],
+        "places": [
+          "大都",
+          "国子监",
+          "各行省"
+        ],
+        "topics": [
+          "元代科举",
+          "儒学教育",
+          "官员选拔",
+          "制度",
+          "科举"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "yuan"
+        ]
+      },
+      {
+        "id": "yuan-1315-exam-first",
+        "year": 1315,
+        "date": "1315年",
+        "temporal": {
+          "start": {
+            "year": 1315,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元代首次廷试进士",
+        "summary": "元仁宗恢复科举后，1315年举行首次廷试，护都沓儿、张起岩等五十六人进士及第；科举的恢复为汉人儒士开辟了新的入仕途径。",
+        "people": [
+          "元仁宗爱育黎拔力八达"
         ],
         "places": [
           "大都",
           "国子监"
         ],
         "topics": [
-          "元代科举",
-          "儒学教育",
-          "官员选拔"
+          "科举",
+          "进士",
+          "人才选拔"
         ],
-        "sourceCount": 2
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -4164,24 +5849,46 @@
         "id": "yuan-1313-restores-imperial-exams",
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
+        "temporal": {
+          "start": {
+            "year": 1313,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元仁宗下诏恢复科举，颁行取士条制",
-        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；条制区分蒙古、色目与汉人、南人的考试内容和榜次，并规定经疑、经义、古赋、诏诰、章表、策问等科目；汉人、南人第一场以四书疑和经义为主，相关经书分别采用朱熹、蔡沈、程朱等注解；蒙古、色目考生另有明经与策问规则，愿应汉人、南人科目者中选后可加一等授官；1314年举行地方考试、1315年三月首次廷试进士，是诏令执行的后续节点。",
+        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；",
         "people": [
           "元仁宗爱育黎拔力八达",
           "姚燧",
           "李孟",
-          "朱熹"
+          "朱熹",
+          "爱育黎拔力八达"
         ],
         "places": [
           "大都",
-          "国子监"
+          "国子监",
+          "各行省"
         ],
         "topics": [
           "元代科举",
           "儒学教育",
-          "官员选拔"
+          "官员选拔",
+          "制度",
+          "科举"
         ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "yuan"
+        ]
       }
     ],
     "processActions": [],
@@ -4233,24 +5940,46 @@
         "id": "yuan-1313-restores-imperial-exams",
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
+        "temporal": {
+          "start": {
+            "year": 1313,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元仁宗下诏恢复科举，颁行取士条制",
-        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；条制区分蒙古、色目与汉人、南人的考试内容和榜次，并规定经疑、经义、古赋、诏诰、章表、策问等科目；汉人、南人第一场以四书疑和经义为主，相关经书分别采用朱熹、蔡沈、程朱等注解；蒙古、色目考生另有明经与策问规则，愿应汉人、南人科目者中选后可加一等授官；1314年举行地方考试、1315年三月首次廷试进士，是诏令执行的后续节点。",
+        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；",
         "people": [
           "元仁宗爱育黎拔力八达",
           "姚燧",
           "李孟",
-          "朱熹"
+          "朱熹",
+          "爱育黎拔力八达"
         ],
         "places": [
           "大都",
-          "国子监"
+          "国子监",
+          "各行省"
         ],
         "topics": [
           "元代科举",
           "儒学教育",
-          "官员选拔"
+          "官员选拔",
+          "制度",
+          "科举"
         ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "yuan"
+        ]
       }
     ],
     "processActions": [],
@@ -4302,24 +6031,46 @@
         "id": "yuan-1313-restores-imperial-exams",
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
+        "temporal": {
+          "start": {
+            "year": 1313,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "元仁宗下诏恢复科举，颁行取士条制",
-        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；条制区分蒙古、色目与汉人、南人的考试内容和榜次，并规定经疑、经义、古赋、诏诰、章表、策问等科目；汉人、南人第一场以四书疑和经义为主，相关经书分别采用朱熹、蔡沈、程朱等注解；蒙古、色目考生另有明经与策问规则，愿应汉人、南人科目者中选后可加一等授官；1314年举行地方考试、1315年三月首次廷试进士，是诏令执行的后续节点。",
+        "summary": "元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停用律赋、省题诗和小义，以德行、明经和经术作为取士重点；元仁宗认可奏议，命中书参酌历代制度拟定条制；十一月，朝廷正式下诏恢复科举，预定次年八月由天下郡县荐举贤能参加乡试，再于随后二月在京师会试，中选者由皇帝亲策；",
         "people": [
           "元仁宗爱育黎拔力八达",
           "姚燧",
           "李孟",
-          "朱熹"
+          "朱熹",
+          "爱育黎拔力八达"
         ],
         "places": [
           "大都",
-          "国子监"
+          "国子监",
+          "各行省"
         ],
         "topics": [
           "元代科举",
           "儒学教育",
-          "官员选拔"
+          "官员选拔",
+          "制度",
+          "科举"
         ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "yuan"
+        ]
       }
     ],
     "processActions": [],
@@ -4337,5 +6088,1371 @@
         "count": 1
       }
     ]
+  },
+  "yuan-person-0d7d": {
+    "profile": {
+      "id": "yuan-person-0d7d",
+      "name": "成吉思汗",
+      "period": "yuan",
+      "identity": "成吉思汗",
+      "bio": "成吉思汗，参与「铁木真统一蒙古各部建立大蒙古国」等事件。",
+      "arc": "参与yuan-1206-genghis-khan等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-0d7d",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "成吉思汗"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1206-genghis-khan等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1206-genghis-khan",
+        "year": 1206,
+        "date": "1206年",
+        "temporal": {
+          "start": {
+            "year": 1206,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "铁木真统一蒙古各部建立大蒙古国",
+        "summary": "铁木真通过战争与联盟逐步统一蒙古诸部，在斡难河畔召开忽里台大会，被推举为成吉思汗，建立大蒙古国，以千户制组织部众。",
+        "people": [
+          "成吉思汗"
+        ],
+        "places": [
+          "斡难河",
+          "蒙古高原"
+        ],
+        "topics": [
+          "蒙古建国",
+          "统一"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1218-western-liao",
+        "year": 1218,
+        "date": "1218年",
+        "temporal": {
+          "start": {
+            "year": 1218,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "哲别灭西辽",
+        "summary": "西辽政权在内乱中被乃蛮王子屈出律篡夺；成吉思汗派哲别率军追击，屈出律败逃被杀，西辽故地并入大蒙古国。",
+        "people": [
+          "成吉思汗",
+          "哲别"
+        ],
+        "places": [
+          "西辽",
+          "喀什噶尔",
+          "中亚"
+        ],
+        "topics": [
+          "西辽",
+          "中亚",
+          "战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1219-khwarazm",
+        "year": 1219,
+        "date": "1219—1221年",
+        "temporal": {
+          "start": {
+            "year": 1219,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1221,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "成吉思汗西征花剌子模",
+        "summary": "花剌子模杀害蒙古使队和商队，成吉思汗亲率大军西征，攻陷撒马尔罕、布哈拉等城市，摩诃末逃亡而死，蒙古势力深入中亚和西亚。",
+        "people": [
+          "成吉思汗"
+        ],
+        "places": [
+          "花剌子模",
+          "撒马尔罕",
+          "布哈拉",
+          "中亚"
+        ],
+        "topics": [
+          "西征",
+          "花剌子模",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1227-xia-death",
+        "year": 1227,
+        "date": "1227年",
+        "temporal": {
+          "start": {
+            "year": 1227,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙古灭西夏成吉思汗去世",
+        "summary": "蒙古长期围攻西夏都城中兴府，夏末帝出降被杀，西夏灭亡；成吉思汗在六盘山病逝，遗嘱联宋灭金并秘不发丧。",
+        "people": [
+          "成吉思汗"
+        ],
+        "places": [
+          "中兴府",
+          "六盘山",
+          "西夏"
+        ],
+        "topics": [
+          "灭西夏",
+          "成吉思汗去世"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-fc35": {
+    "profile": {
+      "id": "yuan-person-fc35",
+      "name": "哲别",
+      "period": "yuan",
+      "identity": "哲别",
+      "bio": "哲别，参与「哲别灭西辽」等事件。",
+      "arc": "参与yuan-1218-western-liao等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-fc35",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "哲别"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1218-western-liao等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1218-western-liao",
+        "year": 1218,
+        "date": "1218年",
+        "temporal": {
+          "start": {
+            "year": 1218,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "哲别灭西辽",
+        "summary": "西辽政权在内乱中被乃蛮王子屈出律篡夺；成吉思汗派哲别率军追击，屈出律败逃被杀，西辽故地并入大蒙古国。",
+        "people": [
+          "成吉思汗",
+          "哲别"
+        ],
+        "places": [
+          "西辽",
+          "喀什噶尔",
+          "中亚"
+        ],
+        "topics": [
+          "西辽",
+          "中亚",
+          "战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-caff": {
+    "profile": {
+      "id": "yuan-person-caff",
+      "name": "窝阔台",
+      "period": "yuan",
+      "identity": "窝阔台",
+      "bio": "窝阔台，参与「窝阔台联宋灭金」等事件。",
+      "arc": "参与yuan-1234-jin-fall等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-caff",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "窝阔台"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1234-jin-fall等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1234-jin-fall",
+        "year": 1234,
+        "date": "1234年",
+        "temporal": {
+          "start": {
+            "year": 1234,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "窝阔台联宋灭金",
+        "summary": "蒙古与南宋合围金朝最后据点蔡州，金哀宗自缢、金末帝被杀，金朝灭亡；蒙古获得中原北方，与南宋直接对峙。",
+        "people": [
+          "窝阔台"
+        ],
+        "places": [
+          "蔡州",
+          "金朝"
+        ],
+        "topics": [
+          "灭金",
+          "蒙宋关系"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1235-karakorum",
+        "year": 1235,
+        "date": "1235年",
+        "temporal": {
+          "start": {
+            "year": 1235,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "窝阔台建和林为都城",
+        "summary": "窝阔台在鄂尔浑河畔修建都城哈拉和林，作为大蒙古国政治中心；和林成为连接东西方的国际都市。",
+        "people": [
+          "窝阔台"
+        ],
+        "places": [
+          "哈拉和林",
+          "鄂尔浑河",
+          "蒙古高原"
+        ],
+        "topics": [
+          "都城",
+          "城市建设"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-900e": {
+    "profile": {
+      "id": "yuan-person-900e",
+      "name": "阔端",
+      "period": "yuan",
+      "identity": "阔端",
+      "bio": "阔端，参与「凉州会盟吐蕃归附蒙古」等事件。",
+      "arc": "参与yuan-1247-tibet等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-900e",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "阔端"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1247-tibet等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1247-tibet",
+        "year": 1247,
+        "date": "1247年",
+        "temporal": {
+          "start": {
+            "year": 1247,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "凉州会盟吐蕃归附蒙古",
+        "summary": "萨迦班智达与阔端在凉州会商议定吐蕃归附条件，发出《萨迦班智达致蕃人书》，吐蕃各地归属蒙古，西藏开始纳入蒙古/元朝行政体系。",
+        "people": [
+          "阔端",
+          "萨迦班智达"
+        ],
+        "places": [
+          "凉州",
+          "吐蕃",
+          "萨迦"
+        ],
+        "topics": [
+          "吐蕃",
+          "凉州会盟",
+          "西藏"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-a391": {
+    "profile": {
+      "id": "yuan-person-a391",
+      "name": "萨迦班智达",
+      "period": "yuan",
+      "identity": "萨迦班智达",
+      "bio": "萨迦班智达，参与「凉州会盟吐蕃归附蒙古」等事件。",
+      "arc": "参与yuan-1247-tibet等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-a391",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "萨迦班智达"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1247-tibet等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1247-tibet",
+        "year": 1247,
+        "date": "1247年",
+        "temporal": {
+          "start": {
+            "year": 1247,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "凉州会盟吐蕃归附蒙古",
+        "summary": "萨迦班智达与阔端在凉州会商议定吐蕃归附条件，发出《萨迦班智达致蕃人书》，吐蕃各地归属蒙古，西藏开始纳入蒙古/元朝行政体系。",
+        "people": [
+          "阔端",
+          "萨迦班智达"
+        ],
+        "places": [
+          "凉州",
+          "吐蕃",
+          "萨迦"
+        ],
+        "topics": [
+          "吐蕃",
+          "凉州会盟",
+          "西藏"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-4130": {
+    "profile": {
+      "id": "yuan-person-4130",
+      "name": "蒙哥",
+      "period": "yuan",
+      "identity": "蒙哥",
+      "bio": "蒙哥，参与「蒙哥即大汗位」等事件。",
+      "arc": "参与yuan-1253-mongke等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-4130",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "蒙哥"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1253-mongke等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1251-蒙哥即大汗位",
+        "year": 1251,
+        "date": "蒙古宪宗元年",
+        "temporal": {
+          "start": {
+            "year": 1251,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙哥即大汗位",
+        "summary": "拔都等拥立蒙哥即大汗位；汗位从窝阔台系转入拖雷系；蒙古帝国进入蒙哥时代。",
+        "people": [
+          "蒙哥",
+          "拔都"
+        ],
+        "places": [
+          "哈拉和林",
+          "蒙古高原"
+        ],
+        "topics": [
+          "大汗",
+          "继承",
+          "政治",
+          "皇位"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1258-fish-mountain",
+        "year": 1259,
+        "date": "1259年",
+        "temporal": {
+          "start": {
+            "year": 1259,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙哥攻宋钓鱼城之战",
+        "summary": "蒙哥大汗亲率大军围攻合州钓鱼城，守将王坚顽强抵抗；蒙哥在城下受伤/病逝，蒙古军被迫撤退，改变了蒙古扩张进程。",
+        "people": [
+          "蒙哥",
+          "王坚"
+        ],
+        "places": [
+          "钓鱼城",
+          "合州",
+          "四川"
+        ],
+        "topics": [
+          "钓鱼城",
+          "宋蒙战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-06cd": {
+    "profile": {
+      "id": "yuan-person-06cd",
+      "name": "王坚",
+      "period": "yuan",
+      "identity": "王坚",
+      "bio": "王坚，参与「蒙哥攻宋钓鱼城之战」等事件。",
+      "arc": "参与yuan-1258-fish-mountain等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-06cd",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "王坚"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1258-fish-mountain等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1258-fish-mountain",
+        "year": 1259,
+        "date": "1259年",
+        "temporal": {
+          "start": {
+            "year": 1259,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙哥攻宋钓鱼城之战",
+        "summary": "蒙哥大汗亲率大军围攻合州钓鱼城，守将王坚顽强抵抗；蒙哥在城下受伤/病逝，蒙古军被迫撤退，改变了蒙古扩张进程。",
+        "people": [
+          "蒙哥",
+          "王坚"
+        ],
+        "places": [
+          "钓鱼城",
+          "合州",
+          "四川"
+        ],
+        "topics": [
+          "钓鱼城",
+          "宋蒙战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-a79f": {
+    "profile": {
+      "id": "yuan-person-a79f",
+      "name": "忽必烈",
+      "period": "yuan",
+      "identity": "忽必烈",
+      "bio": "忽必烈，参与「忽必烈即汗位与阿里不哥争位」等事件。",
+      "arc": "参与yuan-1260-kublai-coronation等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-a79f",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "忽必烈"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1260-kublai-coronation等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1260-kublai-coronation",
+        "year": 1260,
+        "date": "1260年",
+        "temporal": {
+          "start": {
+            "year": 1260,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "忽必烈即汗位与阿里不哥争位",
+        "summary": "蒙哥去世后，忽必烈在开平自行即汗位，其弟阿里不哥在哈拉和林也被推举为汗；两汗并立引发数年内战，忽必烈凭借中原财赋优势最终获胜。",
+        "people": [
+          "忽必烈",
+          "阿里不哥"
+        ],
+        "places": [
+          "开平",
+          "哈拉和林",
+          "蒙古高原"
+        ],
+        "topics": [
+          "汗位",
+          "内战"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1268-xiangyang-siege-start",
+        "year": 1268,
+        "date": "1268—1273年",
+        "temporal": {
+          "start": {
+            "year": 1268,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1273,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元军围困襄樊",
+        "summary": "元军采纳刘整建议，在襄樊城外筑城长期围困，切断水陆援通道；南宋多次救援失败，守军坚守六年后城破，元军获得汉水中游控制权。",
+        "people": [
+          "忽必烈",
+          "刘整",
+          "阿术"
+        ],
+        "places": [
+          "襄阳",
+          "樊城",
+          "汉水"
+        ],
+        "topics": [
+          "襄樊之战",
+          "围城",
+          "宋元战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1275-bayan-yangtze",
+        "year": 1275,
+        "date": "1275年",
+        "temporal": {
+          "start": {
+            "year": 1275,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "伯颜率军渡江南下",
+        "summary": "忽必烈命伯颜统帅南征大军，在鄂州大败贾似道率领的宋军主力，沿江州郡望风而降；元军迅速推进至长江中下游。",
+        "people": [
+          "伯颜",
+          "贾似道",
+          "忽必烈"
+        ],
+        "places": [
+          "鄂州",
+          "长江",
+          "汉阳"
+        ],
+        "topics": [
+          "南征",
+          "渡江",
+          "宋元战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "yuan-1285-anam",
+        "year": 1285,
+        "date": "1285—1288年",
+        "temporal": {
+          "start": {
+            "year": 1285,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1288,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元军征安南",
+        "summary": "忽必烈命脱欢率军征讨安南，元军一度攻占升龙城，但陈朝采取游击战术持久抵抗；元军最终因气候和补给问题撤退，安南名义上称臣但保持独立。",
+        "people": [
+          "忽必烈",
+          "脱欢"
+        ],
+        "places": [
+          "安南",
+          "升龙"
+        ],
+        "topics": [
+          "安南",
+          "战争",
+          "外交"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-1ada": {
+    "profile": {
+      "id": "yuan-person-1ada",
+      "name": "阿里不哥",
+      "period": "yuan",
+      "identity": "阿里不哥",
+      "bio": "阿里不哥，参与「忽必烈即汗位与阿里不哥争位」等事件。",
+      "arc": "参与yuan-1260-kublai-coronation等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-1ada",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "阿里不哥"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1260-kublai-coronation等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1260-kublai-coronation",
+        "year": 1260,
+        "date": "1260年",
+        "temporal": {
+          "start": {
+            "year": 1260,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "忽必烈即汗位与阿里不哥争位",
+        "summary": "蒙哥去世后，忽必烈在开平自行即汗位，其弟阿里不哥在哈拉和林也被推举为汗；两汗并立引发数年内战，忽必烈凭借中原财赋优势最终获胜。",
+        "people": [
+          "忽必烈",
+          "阿里不哥"
+        ],
+        "places": [
+          "开平",
+          "哈拉和林",
+          "蒙古高原"
+        ],
+        "topics": [
+          "汗位",
+          "内战"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-157a": {
+    "profile": {
+      "id": "yuan-person-157a",
+      "name": "刘整",
+      "period": "yuan",
+      "identity": "刘整",
+      "bio": "刘整，参与「元军围困襄樊」等事件。",
+      "arc": "参与yuan-1268-xiangyang-siege-start等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-157a",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "刘整"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1268-xiangyang-siege-start等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1268-xiangyang-siege-start",
+        "year": 1268,
+        "date": "1268—1273年",
+        "temporal": {
+          "start": {
+            "year": 1268,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1273,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元军围困襄樊",
+        "summary": "元军采纳刘整建议，在襄樊城外筑城长期围困，切断水陆援通道；南宋多次救援失败，守军坚守六年后城破，元军获得汉水中游控制权。",
+        "people": [
+          "忽必烈",
+          "刘整",
+          "阿术"
+        ],
+        "places": [
+          "襄阳",
+          "樊城",
+          "汉水"
+        ],
+        "topics": [
+          "襄樊之战",
+          "围城",
+          "宋元战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-f0d9": {
+    "profile": {
+      "id": "yuan-person-f0d9",
+      "name": "阿术",
+      "period": "yuan",
+      "identity": "阿术",
+      "bio": "阿术，参与「元军围困襄樊」等事件。",
+      "arc": "参与yuan-1268-xiangyang-siege-start等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-f0d9",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "阿术"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1268-xiangyang-siege-start等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1268-xiangyang-siege-start",
+        "year": 1268,
+        "date": "1268—1273年",
+        "temporal": {
+          "start": {
+            "year": 1268,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1273,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元军围困襄樊",
+        "summary": "元军采纳刘整建议，在襄樊城外筑城长期围困，切断水陆援通道；南宋多次救援失败，守军坚守六年后城破，元军获得汉水中游控制权。",
+        "people": [
+          "忽必烈",
+          "刘整",
+          "阿术"
+        ],
+        "places": [
+          "襄阳",
+          "樊城",
+          "汉水"
+        ],
+        "topics": [
+          "襄樊之战",
+          "围城",
+          "宋元战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-8a2f": {
+    "profile": {
+      "id": "yuan-person-8a2f",
+      "name": "贾似道",
+      "period": "yuan",
+      "identity": "贾似道",
+      "bio": "贾似道，参与「伯颜率军渡江南下」等事件。",
+      "arc": "参与yuan-1275-bayan-yangtze等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-8a2f",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "贾似道"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1275-bayan-yangtze等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1275-bayan-yangtze",
+        "year": 1275,
+        "date": "1275年",
+        "temporal": {
+          "start": {
+            "year": 1275,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "伯颜率军渡江南下",
+        "summary": "忽必烈命伯颜统帅南征大军，在鄂州大败贾似道率领的宋军主力，沿江州郡望风而降；元军迅速推进至长江中下游。",
+        "people": [
+          "伯颜",
+          "贾似道",
+          "忽必烈"
+        ],
+        "places": [
+          "鄂州",
+          "长江",
+          "汉阳"
+        ],
+        "topics": [
+          "南征",
+          "渡江",
+          "宋元战争"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-5624": {
+    "profile": {
+      "id": "yuan-person-5624",
+      "name": "脱欢",
+      "period": "yuan",
+      "identity": "脱欢",
+      "bio": "脱欢，参与「元军征安南」等事件。",
+      "arc": "参与yuan-1285-anam等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-5624",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "脱欢"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1285-anam等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1285-anam",
+        "year": 1285,
+        "date": "1285—1288年",
+        "temporal": {
+          "start": {
+            "year": 1285,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1288,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "元军征安南",
+        "summary": "忽必烈命脱欢率军征讨安南，元军一度攻占升龙城，但陈朝采取游击战术持久抵抗；元军最终因气候和补给问题撤退，安南名义上称臣但保持独立。",
+        "people": [
+          "忽必烈",
+          "脱欢"
+        ],
+        "places": [
+          "安南",
+          "升龙"
+        ],
+        "topics": [
+          "安南",
+          "战争",
+          "外交"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-061a": {
+    "profile": {
+      "id": "yuan-person-061a",
+      "name": "拜住",
+      "period": "yuan",
+      "identity": "拜住",
+      "bio": "拜住，参与「英宗新政与拜住辅政」等事件。",
+      "arc": "参与yuan-1321-yingzong-new-deal等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-061a",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "拜住"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1321-yingzong-new-deal等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1321-yingzong-new-deal",
+        "year": 1321,
+        "date": "1321年",
+        "temporal": {
+          "start": {
+            "year": 1321,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "英宗新政与拜住辅政",
+        "summary": "元英宗擢拔拜住为中书右丞相，推行新政，裁汰冗官、减免赋役、重用儒臣；新政试图以儒学理念改革政务，触动保守贵族利益。",
+        "people": [
+          "硕德八剌",
+          "拜住"
+        ],
+        "places": [
+          "大都"
+        ],
+        "topics": [
+          "新政",
+          "儒臣",
+          "政治改革"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-c412": {
+    "profile": {
+      "id": "yuan-person-c412",
+      "name": "郭子兴",
+      "period": "yuan",
+      "identity": "郭子兴",
+      "bio": "郭子兴，参与「朱元璋加入红巾军」等事件。",
+      "arc": "参与yuan-1352-zhu-yuanzhang-joins等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-c412",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "郭子兴"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1352-zhu-yuanzhang-joins等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1352-zhu-yuanzhang-joins",
+        "year": 1352,
+        "date": "1352年",
+        "temporal": {
+          "start": {
+            "year": 1352,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "朱元璋加入红巾军",
+        "summary": "朱元璋在皇觉寺被乱军烧毁后，投奔濠州红巾军郭子兴部，因才能逐步升掌亲兵九夫长，娶郭子兴养女马氏，起家。",
+        "people": [
+          "朱元璋",
+          "郭子兴"
+        ],
+        "places": [
+          "濠州",
+          "皇觉寺"
+        ],
+        "topics": [
+          "红巾军",
+          "朱元璋",
+          "起家"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-a717": {
+    "profile": {
+      "id": "yuan-person-a717",
+      "name": "陈理",
+      "period": "yuan",
+      "identity": "陈理",
+      "bio": "陈理，参与「朱元璋灭汉攻武昌」等事件。",
+      "arc": "参与yuan-1367-hubei-campaign等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-a717",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "陈理"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1367-hubei-campaign等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1367-hubei-campaign",
+        "year": 1367,
+        "date": "1367年",
+        "temporal": {
+          "start": {
+            "year": 1367,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "朱元璋灭汉攻武昌",
+        "summary": "朱元璋在鄱阳湖取胜后，率军西进围攻武昌，陈友谅之子陈理出降，汉政权灭亡；朱元璋获得湖广地区，消除了长江中游的最大对手。",
+        "people": [
+          "朱元璋",
+          "陈理"
+        ],
+        "places": [
+          "武昌",
+          "湖广",
+          "长江中游"
+        ],
+        "topics": [
+          "灭汉",
+          "朱元璋",
+          "统一"
+        ],
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "yuan-person-40fa": {
+    "profile": {
+      "id": "yuan-person-40fa",
+      "name": "爱猷识理达腊",
+      "period": "yuan",
+      "identity": "爱猷识理达腊",
+      "bio": "爱猷识理达腊，参与「北元昭宗即位与北元延续」等事件。",
+      "arc": "参与yuan-1372-north-yuan-after-yingchang等事件。"
+    },
+    "detail": {
+      "id": "yuan-person-40fa",
+      "lifespan": "史料活动期不详",
+      "origin": "待考",
+      "roles": [
+        "爱猷识理达腊"
+      ],
+      "lifeStages": [],
+      "legacy": "参与yuan-1372-north-yuan-after-yingchang等事件。",
+      "sourceNote": "人物页沿用事件页所列史料入口。"
+    },
+    "story": [
+      {
+        "id": "yuan-1372-north-yuan-after-yingchang",
+        "year": 1372,
+        "date": "1372年",
+        "temporal": {
+          "start": {
+            "year": 1372,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "北元昭宗即位与北元延续",
+        "summary": "元昭宗爱猷识理达腊在应昌之战后即位于漠北，延续元朝法统，史称北元；北元与明朝长期对峙，成为明朝北方边防的持续压力。",
+        "people": [
+          "元昭宗",
+          "爱猷识理达腊"
+        ],
+        "places": [
+          "漠北",
+          "应昌",
+          "蒙古高原"
+        ],
+        "topics": [
+          "北元",
+          "昭宗",
+          "明蒙对峙"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
   }
 }

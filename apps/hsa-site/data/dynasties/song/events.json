@@ -4,7 +4,7 @@
     "year": 937,
     "date": "937年",
     "title": "段思平建大理国",
-    "summary": "南诏覆亡后，滇地先后出现长和、天兴、义宁等短命政权，地方豪族和部落缺少稳定中心；段思平在滇东聚集兵力，攻入羊苴咩城并取代义宁国；他建立大理国、恢复段氏统治，洱海区域由此进入延续三百余年的王朝阶段；南诏末年崩解后，洱海区域的军政集团相继建立短命政权，彼此缺少长期认同；频繁的王位替换为段氏重新组织地方支持创造了空间；段思平以滇东兵力进入洱海中心，夺取羊苴咩城的官署与仓储；他能够同时取得宗教、贸易和地方首领网络的支持。",
+    "summary": "南诏覆亡后，滇地先后出现长和、天兴、义宁等短命政权，地方豪族和部落缺少稳定中心；段思平在滇东聚集兵力，攻入羊苴咩城并取代义宁国；他建立大理国、恢复段氏统治，洱海区域进入延续三百余年的王朝阶段；南诏末年崩解后，洱海区域的军政集团相继建立短命政权，彼此缺少长期认同；频繁的王位替换为段氏重新组织地方支持创造了空间；段思平以滇东兵力进入洱海中心，夺取羊苴咩城的官署与仓储",
     "people": [
       "段思平"
     ],
@@ -21,14 +21,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 2,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 30,
+        "militaryScale": 50,
+        "socialStructure": 40,
+        "ideologicalCultural": 10,
+        "internationalRelations": 30,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 473.68,
+      "score": 474,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 937,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-0960-chenqiao",
@@ -38,7 +62,8 @@
     "summary": "后周禁军北上途中在陈桥拥立赵匡胤；赵匡胤返抵开封，后周恭帝下诏禅位，赵匡胤即皇帝位并改国号为宋。",
     "people": [
       "赵匡胤",
-      "赵光义"
+      "赵光义",
+      "范质"
     ],
     "places": [
       "陈桥驿",
@@ -46,19 +71,105 @@
     ],
     "topics": [
       "建国",
-      "政权转换"
+      "政权转换",
+      "宋建立",
+      "后周结束"
+    ],
+    "sourceCount": 4,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 30,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 90,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 487.28,
+      "score": 487,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 960,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
+  },
+  {
+    "id": "song-0961-beijiushibing",
+    "year": 961,
+    "date": "建隆二年·七月",
+    "title": "杯酒释兵权",
+    "summary": "宋太祖在宫中宴请石守信、高怀德等禁军高级将领，席间暗示拥立之险与释兵之利；诸将次日纷纷请罢宿卫要职，转为节度使并享有优厚待遇。",
+    "people": [
+      "赵匡胤",
+      "石守信",
+      "高怀德"
+    ],
+    "places": [
+      "开封",
+      "皇宫"
+    ],
+    "topics": [
+      "军政",
+      "中央集权",
+      "制度"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
-      "primaryRelation": "direct-causation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 20,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 328.88,
+      "score": 329,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 961,
+        "month": 7,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-0961-military-command",
@@ -84,44 +195,219 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 20,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 346.64,
+      "score": 347,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 961,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "song-0963-hunan-wangzhou",
+    "year": 963,
+    "date": "建隆四年（963年）",
+    "title": "宋军平定湖南周保权",
+    "summary": "宋廷借道荆南出兵湖南，平定周保权势力；湖湘地区纳入宋朝版图，荆州与湖南连成一片。",
+    "people": [
+      "赵匡胤",
+      "周保权"
+    ],
+    "places": [
+      "湖南",
+      "荆州",
+      "潭州"
+    ],
+    "topics": [
+      "统一",
+      "荆湖",
+      "军政"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 20,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 322.68,
+      "score": 323,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 963,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-0963-jingnan",
     "year": 963,
     "date": "建隆四年 · 春",
     "title": "荆南纳土与宋军入荆湖",
-    "summary": "宋廷因湖南张文表之乱出兵，荆南高继冲奉表纳土；江陵及其行政、粮运体系由此进入宋的统一进程。",
+    "summary": "宋廷因湖南张文表之乱出兵，荆南高继冲奉表纳土；江陵及其行政、粮运体系进入宋的统一进程。",
     "people": [
-      "赵匡胤"
+      "赵匡胤",
+      "高继冲",
+      "慕容延钊",
+      "周保权"
     ],
     "places": [
       "江陵",
       "荆门",
-      "荆湖"
+      "荆湖",
+      "荆南",
+      "湖南",
+      "开封",
+      "衡州"
     ],
     "topics": [
       "统一",
       "地方政权",
-      "军政"
+      "军政",
+      "荆南",
+      "宋统一",
+      "接收",
+      "纳土",
+      "荆湖"
     ],
-    "sourceCount": 2,
+    "sourceCount": 5,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 20,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 258.8,
+      "score": 259,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 963,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
+  },
+  {
+    "id": "song-0963-yi-bing-quan",
+    "year": 963,
+    "date": "建隆四年",
+    "title": "罢藩镇支郡与收财权",
+    "summary": "宋太祖下令将藩镇所辖支郡直属中央，由朝廷直接任命知州、通判；同时规定各州财赋除留必需经费外，全部运送中央；此举削弱了藩镇在地方的人事和财政权力，加强了中央集权。",
+    "people": [
+      "赵匡胤",
+      "赵普"
+    ],
+    "places": [
+      "开封",
+      "诸州"
+    ],
+    "topics": [
+      "中央集权",
+      "藩镇",
+      "财政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 70,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 90,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 444.32,
+      "score": 444,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 963,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-0965-houshu",
@@ -130,58 +416,127 @@
     "title": "后蜀归宋",
     "summary": "宋军自荆湖方向进入四川，后蜀孟昶出降；成都及蜀地被纳入宋朝行政，但接收伴随军队调度与地方安抚。",
     "people": [
-      "赵匡胤"
+      "赵匡胤",
+      "孟昶"
     ],
     "places": [
       "成都",
       "剑门",
-      "蜀地"
+      "蜀地",
+      "夔州"
     ],
     "topics": [
       "统一",
       "西南",
-      "行政接收"
+      "行政接收",
+      "后蜀",
+      "宋统一",
+      "四川"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 50,
+        "militaryScale": 80,
+        "socialStructure": 30,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 494.6,
+      "score": 495,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 965,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
   },
   {
-    "id": "song-0971-nanhan",
-    "year": 971,
-    "date": "开宝四年 · 十一月",
-    "title": "南汉归宋",
-    "summary": "宋军推进岭南，南汉主刘鋹出降；广州政权终结，岭南被纳入宋的行政与交通网络。",
+    "id": "song-0969-song-beifa-beihan-fail",
+    "year": 969,
+    "date": "宋开宝二年（969年）二月至闰五月",
+    "title": "宋太祖亲征北汉后撤军",
+    "summary": "969年二月，宋太祖赵匡胤调李继勋、党进、曹彬等分路进攻北汉并亲征太原。宋军四面筑营，引汾水、晋祠水灌城，多次攻城未克；北汉军守城，辽军又从北面策应。闰五月，宋廷采纳班师建议，迁河东民户后撤回。",
     "people": [
-      "赵匡胤"
+      "赵匡胤",
+      "刘继元",
+      "李继勋",
+      "党进",
+      "曹彬",
+      "杨业"
     ],
     "places": [
-      "广州",
-      "岭南",
-      "番禺"
+      "太原",
+      "汾河",
+      "晋祠",
+      "阳曲"
     ],
     "topics": [
-      "统一",
-      "岭南",
-      "海贸"
+      "北汉",
+      "太原围城",
+      "宋辽军事"
     ],
     "sourceCount": 2,
+    "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 209.52,
+      "score": 210,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 969,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
   },
   {
     "id": "song-0975-nantang",
@@ -190,7 +545,8 @@
     "title": "南唐覆亡与江南纳入宋",
     "summary": "宋军围攻金陵，南唐后主李煜出降；江南主要割据政权终结，宋朝获得富庶而复杂的江南财政与文化区域。",
     "people": [
-      "赵匡胤"
+      "赵匡胤",
+      "李煜"
     ],
     "places": [
       "金陵",
@@ -200,19 +556,50 @@
     "topics": [
       "统一",
       "江南",
-      "财政"
+      "财政",
+      "南唐",
+      "宋统一",
+      "金陵"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 80,
+        "militaryScale": 80,
+        "socialStructure": 30,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 599.68,
+      "score": 600,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 975,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
   },
   {
     "id": "song-0976-succession",
@@ -222,7 +609,8 @@
     "summary": "赵匡胤在开封宫中去世，其弟赵光义随即即位；皇位由兄传弟成为宋初统一进程与宗室政治的新转折。",
     "people": [
       "赵匡胤",
-      "赵光义"
+      "赵光义",
+      "赵廷美"
     ],
     "places": [
       "开封",
@@ -230,85 +618,49 @@
     ],
     "topics": [
       "皇位继承",
-      "宗室政治"
+      "宗室政治",
+      "烛影斧声",
+      "宋初政治"
     ],
-    "sourceCount": 3,
+    "sourceCount": 4,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 142.28,
+      "score": 142,
       "primaryRelation": "path-dependency",
       "evidence": "strong"
-    }
-  },
-  {
-    "id": "song-0978-wuyue-submission",
-    "year": 978,
-    "date": "太平兴国三年 · 五月",
-    "title": "钱俶纳土，吴越并入宋朝",
-    "summary": "吴越王钱俶在开封上表献出所辖州县、军队与户籍，宋廷接收两浙；这是一次有军事压力背景、但未经大规模攻城的政权交接。",
-    "people": [
-      "钱俶",
-      "赵光义"
-    ],
-    "places": [
-      "杭州",
-      "开封",
-      "两浙"
-    ],
-    "topics": [
-      "吴越",
-      "纳土",
-      "统一",
-      "行政接收"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "kind": "process",
-    "processCount": 7,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-0979-gaolianghe",
-    "year": 979,
-    "date": "太平兴国四年 · 七月",
-    "title": "高梁河之战，宋军攻幽州失败",
-    "summary": "灭北汉后，宋太宗未作长期休整便转兵攻辽幽州；宋军在高梁河一带遭辽军反击后撤退，收复燕云的首次大规模尝试失败。",
-    "people": [
-      "赵光义"
-    ],
-    "places": [
-      "幽州",
-      "高梁河",
-      "燕云"
-    ],
-    "topics": [
-      "宋辽战争",
-      "燕云",
-      "军事失败"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "missed-opportunity",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 976,
+        "month": 10,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
   },
   {
     "id": "song-0979-northern-han",
@@ -323,26 +675,57 @@
     "places": [
       "太原",
       "石岭关",
-      "河东"
+      "河东",
+      "高梁河",
+      "幽州"
     ],
     "topics": [
       "统一",
       "北汉",
-      "行政接收"
+      "行政接收",
+      "宋统一",
+      "宋辽战争"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "major": true,
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 40,
+        "militaryScale": 80,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 538.96,
+      "score": 539,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 979,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "regimeIds": [
+      "song",
+      "five-dynasties"
+    ]
   },
   {
     "id": "song-0981-qocho-tribute-to-song",
@@ -368,48 +751,95 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 1,
-      "structuralChange": 1,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 1,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 57.84,
+      "score": 58,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 981,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "song-0986-yongxi-campaign",
-    "year": 986,
-    "date": "雍熙三年 · 正月—七月",
-    "title": "雍熙北伐由三路推进转为全线撤军",
-    "summary": "宋廷分三路攻辽，前期取得涿州及云、应、寰、朔等地，随后因粮运、军令和辽军反击而撤退；杨业在掩护迁民时兵败被俘。",
+    "id": "song-0982-lijiqian-pan",
+    "year": 982,
+    "date": "太平兴国七年·五月",
+    "title": "李继迁起兵据银州",
+    "summary": "党项李继迁以恢复夏国为号召在银州起兵抗宋，拒绝宋廷令其内迁的要求；宋朝的西北边防从此进入长期紧张的武装对峙。",
     "people": [
-      "赵光义",
-      "杨业"
+      "李继迁",
+      "赵光义"
     ],
     "places": [
-      "涿州",
-      "飞狐",
-      "雁门",
-      "陈家谷"
+      "银州",
+      "夏州",
+      "黄土高原边境"
     ],
     "topics": [
-      "宋辽战争",
-      "北伐",
-      "军令",
-      "后勤"
+      "党项",
+      "边防",
+      "宋夏关系"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "missed-opportunity",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 10,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 239.6,
+      "score": 240,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 982,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-0993-wang-xiaobo-li-shun",
@@ -437,14 +867,96 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 20,
+        "militaryScale": 60,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 194,
+      "score": 194,
       "primaryRelation": "convergent-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 993,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 995,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-0997-zhenzong-accession",
+    "year": 997,
+    "date": "至道三年（997年）",
+    "title": "宋太宗去世与真宗即位",
+    "summary": "宋太宗赵光义去世，三子赵恒即皇帝位，是为宋真宗；北宋进入守成与对外防御的新阶段。",
+    "people": [
+      "赵光义",
+      "赵恒"
+    ],
+    "places": [
+      "开封"
+    ],
+    "topics": [
+      "皇位继承",
+      "北宋政治"
+    ],
+    "sourceCount": 1,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 128.08,
+      "score": 128,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 997,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1003-six-valleys-pan-luozhi-appointed",
@@ -454,7 +966,7 @@
     "year": 1003,
     "date": "1003年二月",
     "title": "宋授潘罗支朔方节度使，六谷部受命联宋制党项",
-    "summary": "咸平六年二月，宋真宗任命西凉府六谷首领潘罗支为朔方军节度使、灵州西面都巡检使；潘罗支此前表示愿与宋军共同对付李继迁，任命将其地方部众纳入宋朝边防联络；诏命没有把六谷蕃部改置为宋州县，而是以节度和巡检名义建立合作框架；凉州周边的六谷部能够据此调集骑兵、传递边情并与灵州方向往来；潘罗支又派人入贡，请求会师收复灵州；宋廷接受其职衔并记录贡使，对其提出的全面会战计划则持谨慎态度；宋廷结纳六谷首领，并非改置六谷为内地州县。",
+    "summary": "咸平六年二月，宋真宗任命西凉府六谷首领潘罗支为朔方军节度使、灵州西面都巡检使；潘罗支此前表示愿与宋军共同对付李继迁，任命将其地方部众纳入宋朝边防联络；诏命没有把六谷蕃部改置为宋州县，而是以节度和巡检名义建立合作框架；凉州周边的六谷部能够据此调集骑兵、传递边情并与灵州方向往来；潘罗支又派人入贡，请求会师收复灵州；宋廷接受其职衔并记录贡使，对其提出的全面会战计划则持谨慎态度；",
     "people": [
       "潘罗支",
       "宋真宗",
@@ -472,14 +984,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 84.96,
+      "score": 85,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1003,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1004-chanyuan",
@@ -503,27 +1040,165 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 40,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 100,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 492.12,
+      "score": 492,
       "primaryRelation": "direct-causation",
       "evidence": "strong"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1004,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1005,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "song-1005-deli-zhijun",
+    "year": 1005,
+    "date": "景德二年·正月",
+    "title": "澶渊之盟后边境安抚",
+    "summary": "澶渊议和之后，宋沿河北路、陕西路增修塘泊、堡寨和屯田，以防御辽军再度南下；岁币支出纳入国家财政常轨，边务由进攻转入守势。",
+    "people": [
+      "赵恒"
+    ],
+    "places": [
+      "河北路",
+      "澶州",
+      "宋辽边境"
+    ],
+    "topics": [
+      "边防",
+      "财政",
+      "宋辽关系"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 50,
+        "militaryScale": 20,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 252.6,
+      "score": 253,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1005,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1008-fengshan",
+    "year": 1008,
+    "date": "大中祥符元年（1008年）",
+    "title": "真宗东封泰山",
+    "summary": "宋真宗率百官赴泰山举行封禅大典，宣告天命所归；此举消耗巨大国力，引发后续争议。",
+    "people": [
+      "赵恒"
+    ],
+    "places": [
+      "泰山",
+      "开封"
+    ],
+    "topics": [
+      "封禅",
+      "礼制",
+      "财政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 40,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 40,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 97.24,
+      "score": 97,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1008,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1022-renzong-accession-liu-regency",
     "year": 1022,
     "date": "乾兴元年",
     "title": "宋仁宗即位与刘太后摄政",
-    "summary": "乾兴元年，宋真宗去世，年少的赵祯继位，是为仁宗；遗诏尊刘氏为皇太后，并规定军国事暂取皇太后处分，使新君名义与摄政实权同时成立；宰执在殿庐起草遗诏时，丁谓试图删去表示临时代理的“权”字，王曾则以政出宫闱并非国家常态为由坚持保留，最终没有删除；这场文字争执直接限定了太后处分军国事务的性质；随后刘太后垂帘见辅臣，借中书、枢密院处理任命、财政与边防，仁宗则尚不能独立裁决；同年雷允恭因擅移皇堂被诛，丁谓罢相后再贬，王曾入相，摄政初期的中枢人事迅速重组；这一安排避免继统时出现权力空隙，却也把太后、幼主与宰执的权限问题留给以后。",
+    "summary": "乾兴元年，宋真宗去世，年少的赵祯继位，是为仁宗；遗诏尊刘氏为皇太后，并规定军国事暂取皇太后处分，使新君名义与摄政实权同时成立；宰执在殿庐起草遗诏时，丁谓试图删去表示临时代理的“权”字，王曾则以政出宫闱并非国家常态为由坚持保留，最终没有删除；这场文字争执直接限定了太后处分军国事务的性质；随后刘太后垂帘见辅臣，借中书、枢密院处理任命、财政与边防，仁宗则尚不能独立裁决；",
     "people": [
       "宋真宗",
       "宋仁宗",
       "刘太后",
       "丁谓",
-      "王曾"
+      "王曾",
+      "吕夷简"
     ],
     "places": [
       "开封",
@@ -534,19 +1209,44 @@
     "topics": [
       "皇位继承",
       "摄政",
-      "北宋政治"
+      "北宋政治",
+      "刘太后"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 237.84,
+      "score": 238,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1022,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1032-gusiluo-controls-qingtang",
@@ -575,14 +1275,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 228.48,
+      "score": 228,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1032,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1038-xixia",
@@ -601,19 +1325,45 @@
     "topics": [
       "西夏",
       "边疆",
-      "国家建构"
+      "国家建构",
+      "制度",
+      "党项"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 50,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 30,
+        "internationalRelations": 90,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 622.6,
+      "score": 623,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1038,
+        "month": 10,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1043-qingli",
@@ -634,14 +1384,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 40,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 319.76,
+      "score": 320,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1043,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1044-heyi",
@@ -665,14 +1440,270 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 30,
+        "militaryScale": 30,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 328.64,
+      "score": 329,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "major": true,
+    "temporal": {
+      "start": {
+        "year": 1044,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "western-xia"
+    ]
+  },
+  {
+    "id": "song-1052-nongzhigao",
+    "year": 1052,
+    "date": "皇祐四年·四月—皇祐五年正月",
+    "title": "侬智高起事与广南动荡",
+    "summary": "广源州侬智高在交趾压迫下求内附被拒，遂起兵攻宋，连破邕、广等州；狄青率军南征，在昆仑关夜袭破敌，广南重新纳入宋廷控制。",
+    "people": [
+      "侬智高",
+      "狄青"
+    ],
+    "places": [
+      "邕州",
+      "广州",
+      "昆仑关",
+      "广南"
+    ],
+    "topics": [
+      "民变",
+      "南方边防",
+      "军事"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 20,
+        "militaryScale": 60,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 297.16,
+      "score": 297,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1052,
+        "month": 4,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1063-puyi",
+    "year": 1063,
+    "date": "嘉祐八年—治平元年（1063—1067）",
+    "title": "濮议之争",
+    "summary": "宋英宗生父濮安懿王赵允让的称谓问题引发朝臣激烈争论；司马光、吕诲等主张称皇伯，欧阳修等主张称皇父，最终英宗定议称皇考，台谏官员因此大批外放。",
+    "people": [
+      "赵曙",
+      "司马光",
+      "欧阳修",
+      "吕诲"
+    ],
+    "places": [
+      "开封",
+      "濮王府"
+    ],
+    "topics": [
+      "礼制",
+      "党争",
+      "宗室"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 56.72,
+      "score": 57,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1063,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1067,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1067-yingzong-accession",
+    "year": 1067,
+    "date": "治平四年",
+    "title": "宋英宗即位与濮议后续",
+    "summary": "宋英宗赵曙去世，其子赵顼即皇帝位，是为宋神宗；神宗即位后，继承了英宗时期的改革志向，准备推行更大规模的变法；濮议之争的余波在英宗朝后期逐渐平息。",
+    "people": [
+      "赵顼",
+      "赵曙"
+    ],
+    "places": [
+      "开封"
+    ],
+    "topics": [
+      "皇位继承",
+      "北宋政治"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 56.72,
+      "score": 57,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1067,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1069-qingmiaofa",
+    "year": 1069,
+    "date": "熙宁二年·九月",
+    "title": "青苗法推行",
+    "summary": "王安石主持制定青苗法，规定州县在春秋两季向农民贷钱或谷物，收取二分利息；此法旨在抑制兼并、增加财政收入，但在执行中出现了抑配和追呼之弊。",
+    "people": [
+      "王安石",
+      "赵顼"
+    ],
+    "places": [
+      "开封",
+      "诸路州县"
+    ],
+    "topics": [
+      "变法",
+      "财政",
+      "农业"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 80,
+        "militaryScale": 0,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 434.88,
+      "score": 435,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1069,
+        "month": 9,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1069-reforms",
@@ -697,14 +1728,211 @@
     "kind": "process",
     "processCount": 8,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 80,
+        "militaryScale": 50,
+        "socialStructure": 60,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 90,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 580.52,
+      "score": 581,
       "primaryRelation": "structural-incubation",
       "evidence": "strong"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1069,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1085,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "song-1071-mianyifa",
+    "year": 1071,
+    "date": "熙宁四年·正月",
+    "title": "免役法颁布",
+    "summary": "王安石推行免役法，令原来承担差役的民户按资产等级出钱募役；此法将劳役改为货币税，扩大了征收面，也引发民间对敛钱的强烈不满。",
+    "people": [
+      "王安石",
+      "赵顼"
+    ],
+    "places": [
+      "开封",
+      "诸路州县"
+    ],
+    "topics": [
+      "变法",
+      "财政",
+      "役法"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 70,
+        "militaryScale": 0,
+        "socialStructure": 70,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 452.16,
+      "score": 452,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1071,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1074-wanganshi-baixing",
+    "year": 1074,
+    "date": "熙宁七年·四月",
+    "title": "王安石第一次罢相",
+    "summary": "因旱灾、流言和反对派的持续攻击，王安石自请罢相；神宗命其出知江宁府，新法在吕惠卿主持下继续推行，但内部裂痕开始加深。",
+    "people": [
+      "王安石",
+      "赵顼",
+      "吕惠卿"
+    ],
+    "places": [
+      "开封",
+      "江宁"
+    ],
+    "topics": [
+      "变法",
+      "党争",
+      "人事"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 101.08,
+      "score": 101,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1074,
+        "month": 4,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1079-wutaishian",
+    "year": 1079,
+    "date": "元丰二年·七月—十二月",
+    "title": "乌台诗案",
+    "summary": "御史中丞李定、舒亶等弹劾苏轼在诗文中讥讽新法，苏轼被从湖州押送御史台审讯；案件牵动朝野，最终苏轼贬谪黄州，文字之祸加剧。",
+    "people": [
+      "苏轼",
+      "李定",
+      "舒亶",
+      "赵顼"
+    ],
+    "places": [
+      "湖州",
+      "开封",
+      "黄州"
+    ],
+    "topics": [
+      "党争",
+      "文字狱",
+      "文化"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 70,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 146.56,
+      "score": 147,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1079,
+        "month": 7,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1085-zhezong-accession-regency",
@@ -729,21 +1957,46 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 145.76,
+      "score": 146,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1085,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1086-gaotaihou-reverses-new-laws",
     "year": 1086,
     "date": "1086年",
     "title": "高太后垂帘与罢新法诏",
-    "summary": "1086年三月，宋哲宗赵煦即位后高太后垂帘；司马光自洛阳入开封拜门下侍郎；高太后下诏停罢青苗、免役、市易等新法条目；吕公著、文彦博参与政事；蔡确等新法官上章申辩而被外放；州县奉诏改用元祐政令；西夏与辽朝没有借京师政局入侵；元祐更化由太后诏令和宰执更替落实；1086年三月，神宗死后赵煦即位，高太后在开封垂帘听政。她命中书门下先稳定禁军和宫门，再召回司马光；新法官员仍在原任陈述政策得失，却不能绕过太后直接决定诏令，朝廷的政令出口转到帘前议政；司马光自洛阳到开封，拜门下侍郎，与吕公著等讨论青苗、免役、市易等法。高太后采纳停罢建议，下诏各路暂停征收和交易；新法财政用途，未能使诏令收回，部分新法官被改任外郡。",
+    "summary": "1086年三月，宋哲宗赵煦即位后高太后垂帘；司马光自洛阳入开封拜门下侍郎；高太后下诏停罢青苗、免役、市易等新法条目；吕公著、文彦博参与政事；蔡确等新法官上章申辩而被外放；州县奉诏改用元祐政令；西夏与辽朝没有借京师政局入侵；元祐更化由太后诏令和宰执更替落实；1086年三月，神宗死后赵煦即位，高太后在开封垂帘听政。她命中书门下先稳定禁军和宫门，再召回司马光；",
     "people": [
       "宋哲宗赵煦",
       "高太后",
@@ -762,14 +2015,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 40,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 324,
+      "score": 324,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1086,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1086-yuan-you",
@@ -778,7 +2055,9 @@
     "title": "元祐更化展开",
     "summary": "哲宗即位、宣仁太后临朝后，司马光入相，元祐朝廷对熙宁、元丰时期的多项新法和人事安排作出大范围改易，形成“元祐更化”。",
     "people": [
-      "司马光"
+      "司马光",
+      "高太后",
+      "吕公著"
     ],
     "places": [
       "开封",
@@ -787,26 +2066,115 @@
     "topics": [
       "党争",
       "制度反复",
-      "财政"
+      "财政",
+      "新法"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 40,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 324,
+      "score": 324,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1086,
+        "month": 9,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1093-gaotaihou-death-zhezong-rule",
+    "year": 1093,
+    "date": "1093年",
+    "title": "高太后崩与哲宗开始亲政",
+    "summary": "1093年九月，高太后在开封去世；宋哲宗赵煦亲临丧礼并收回帘前裁决权；吕大防等元祐宰执失去太后支持；哲宗命中书照常奏事并亲自阅览章奏；曾布、章惇等上书请求调整人事；苏轼等旧臣留在京师或外任，尚未遭次年式的集中贬谪；禁军仍受京师中枢节制；辽、西夏没有借丧期入侵；1093年九月，高太后在开封去世，哲宗赵煦亲临丧礼，宫中撤去原有的帘前裁决安排。禁军和宫门仍由京师官署掌握，没有宗室带兵入京争位；",
+    "people": [
+      "宋哲宗赵煦",
+      "高太后",
+      "章惇",
+      "苏轼",
+      "宋哲宗"
+    ],
+    "places": [
+      "开封",
+      "宋朝州县"
+    ],
+    "topics": [
+      "哲宗亲政",
+      "高太后崩",
+      "元祐中枢",
+      "北宋政治",
+      "太后去世",
+      "亲政"
+    ],
+    "sourceCount": 4,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 190.16,
+      "score": 190,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1093,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song"
+    ]
   },
   {
     "id": "song-1093-zhezong-personal-rule",
     "year": 1093,
     "date": "1093—1094年（元祐八年至绍圣元年）",
     "title": "宋哲宗亲政与元祐政治转向",
-    "summary": "元祐八年，高太后去世后，宋哲宗赵煦开始亲政，北宋由太皇太后主导的元祐政治格局随之改变；哲宗首先重新掌握诏令与人事裁决，罢黜或外放一批元祐时期居中者，并召回倾向恢复熙宁、元丰政策的官员；绍圣元年章惇入相后，朝廷围绕役法、免行、差役、官制和地方执行权重新展开争论；新旧党人对先朝政策的；哲宗与章惇等人借亲政建立新的决策中心，反对者则被贬逐，元祐更化的制度成果逐步被调整；北宋党争从太后摄政下的相对平衡转向皇帝亲政下的新一轮排斥。",
+    "summary": "元祐八年，高太后去世后，宋哲宗赵煦开始亲政，北宋由太皇太后主导的元祐政治格局随之改变；哲宗首先重新掌握诏令与人事裁决，罢黜或外放一批元祐时期居中者，并召回倾向恢复熙宁、元丰政策的官员；绍圣元年章惇入相后，朝廷围绕役法、免行、差役、官制和地方执行权重新展开争论；新旧党人对先朝政策的；哲宗与章惇等人借亲政建立新的决策中心，反对者则被贬逐，元祐更化的制度成果逐步被调整；",
     "people": [
       "宋哲宗",
       "高太后",
@@ -827,54 +2195,50 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 190.16,
+      "score": 190,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1093-gaotaihou-death-zhezong-rule",
-    "year": 1093,
-    "date": "1093年",
-    "title": "高太后崩与哲宗开始亲政",
-    "summary": "1093年九月，高太后在开封去世；宋哲宗赵煦亲临丧礼并收回帘前裁决权；吕大防等元祐宰执失去太后支持；哲宗命中书照常奏事并亲自阅览章奏；曾布、章惇等上书请求调整人事；苏轼等旧臣留在京师或外任，尚未遭次年式的集中贬谪；禁军仍受京师中枢节制；辽、西夏没有借丧期入侵；1093年九月，高太后在开封去世，哲宗赵煦亲临丧礼，宫中撤去原有的帘前裁决安排。禁军和宫门仍由京师官署掌握，没有宗室带兵入京争位；中书门下改以皇帝名义进呈奏章，吕大防等原在太后支持下执政的宰臣开始等待新君的直接处置；丧礼期间及其后，哲宗命中书、枢密院照常递送军国文书，开始亲自批答而不再由高太后决定。曾布、章惇等上书批评元祐用人和法令，吕大防等则陈述旧政理由；皇帝没有在当年发布改元或大规模追论诏书，却已取得选择宰执的实际权力。",
-    "people": [
-      "宋哲宗赵煦",
-      "高太后",
-      "章惇",
-      "苏轼"
-    ],
-    "places": [
-      "开封",
-      "宋朝州县"
-    ],
-    "topics": [
-      "哲宗亲政",
-      "高太后崩",
-      "元祐中枢"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1093,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1094,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1094-dali-gao-shengtai",
     "year": 1094,
     "date": "1094年",
     "title": "高昇泰夺段氏政权建大中国",
-    "summary": "大理段氏后期王权衰弱，高氏长期掌握军政与财政要害，段正明难以独立统驭诸部；高昇泰废段正明，自立国号大中并控制洱海政局；这次易姓虽持续不久；高氏家族长期占据军事和地方行政要职，能够直接调动洱海周边兵力；段正明虽具王族名分，却逐渐难以制衡掌握实权的高昇泰；高昇泰废去段正明，以大中为国号自立，王朝名义发生改变；废立不是一般宫廷纠纷，而是军政控制者公开取代段氏的夺权举动。",
+    "summary": "大理段氏后期王权衰弱，高氏长期掌握军政与财政要害，段正明难以独立统驭诸部；高昇泰废段正明，自立国号大中并控制洱海政局；这次易姓虽持续不久；高氏家族长期占据军事和地方行政要职，能够直接调动洱海周边兵力；段正明虽具王族名分，却逐渐难以制衡掌握实权的高昇泰；高昇泰废去段正明，以大中为国号自立，王朝名义发生改变；废立军政控制者公开取代段氏的夺权举动。",
     "people": [
       "高昇泰",
       "段正明"
@@ -891,21 +2255,102 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 20,
+        "militaryScale": 40,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 300.48,
+      "score": 300,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1094,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1094-shaosheng",
+    "year": 1094,
+    "date": "绍圣元年·四月",
+    "title": "绍圣绍述与新法恢复",
+    "summary": "宋哲宗亲政后，章惇入相，以绍述名义恢复熙宁、元丰新法；元祐旧臣司马光、吕公著等被追夺谥号，新党对旧党的排斥日趋激烈。",
+    "people": [
+      "赵煦",
+      "章惇",
+      "司马光"
+    ],
+    "places": [
+      "开封",
+      "诸路"
+    ],
+    "topics": [
+      "党争",
+      "新法",
+      "制度反复"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 40,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 324,
+      "score": 324,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1094,
+        "month": 4,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1096-dali-duan-zhengchun",
     "year": 1096,
     "date": "1096年",
     "title": "高泰明奉段正淳复国",
-    "summary": "高昇泰死后，其子高泰明未继续公开占有王号，而选择恢复段氏的统治名义；段正淳被拥立为大理王，高氏则保留相国等实际权力；复国形成段氏为王、高氏主政的双重结构，成为大理后期维持内部平衡的重要安排；高昇泰去世后，高氏虽掌握兵权，却需应对段氏旧臣和地方宗教网络对王族名分的期待，单纯延续大中政权的政治成本随之上升；高泰明迎立段正淳，重用段氏王号以安定各部；这一安排并非高氏退出政治，而是将公开王权与实际军政控制分置于不同家族。",
+    "summary": "高昇泰死后，其子高泰明未继续公开占有王号，而选择恢复段氏的统治名义；段正淳被拥立为大理王，高氏则保留相国等实际权力；复国形成段氏为王、高氏主政的双重结构，成为大理后期维持内部平衡的重要安排；高昇泰去世后，高氏虽掌握兵权，却需应对段氏旧臣和地方宗教网络对王族名分的期待，单纯延续大中政权的政治成本随之上升；高泰明迎立段正淳，重用段氏王号以安定各部；",
     "people": [
       "高泰明",
       "段正淳",
@@ -923,26 +2368,107 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 214.32,
+      "score": 214,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1096,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1100-huizong-accession",
+    "year": 1100,
+    "date": "元符三年（1100年）",
+    "title": "宋徽宗即位与向太后垂帘",
+    "summary": "宋哲宗去世，其弟赵佶即位，是为宋徽宗；向太后一度垂帘听政，新党旧党之争进入新阶段。",
+    "people": [
+      "赵佶",
+      "向太后"
+    ],
+    "places": [
+      "开封"
+    ],
+    "topics": [
+      "皇位继承",
+      "北宋政治",
+      "党争"
+    ],
+    "sourceCount": 1,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 71.28,
+      "score": 71,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1100,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1102-yuanyou-party-tablet",
     "year": 1102,
     "date": "1102年（宋徽宗崇宁元年）",
     "title": "宋徽宗立元祐党籍碑，排斥元祐官员",
-    "summary": "宋徽宗即位后，朝廷围绕新旧党争重新划分官员的政治资格；崇宁元年，蔡京等人主张把元祐时期的反对者以名籍形式固定下来；朝廷据此列出元祐党人，并在京师设碑公布姓名；被列名者及其家属的仕进、教育和社会关系受到不同程度限制，政治定性由朝廷内部争论转为公开可见的名单；立碑并非简单纪念活动，而是把人事排除写入可传播的制度符号；中央以名单和碑刻处理政见分歧的具体方式。",
+    "summary": "宋徽宗即位后，朝廷围绕新旧党争重新划分官员的政治资格；崇宁元年，蔡京等人主张把元祐时期的反对者以名籍形式固定下来；朝廷据此列出元祐党人，并在京师设碑公布姓名；被列名者及其家属的仕进、教育和社会关系受到不同程度限制，政治定性由朝廷内部争论转为公开可见的名单；立碑把人事排除写入可传播的制度符号；中央以名单和碑刻处理政见分歧的具体方式。",
     "people": [
       "宋徽宗赵佶",
       "蔡京",
       "司马光",
-      "苏轼"
+      "苏轼",
+      "赵佶",
+      "童贯"
     ],
     "places": [
       "开封",
@@ -951,29 +2477,123 @@
     "topics": [
       "党争",
       "碑刻政治",
-      "官僚任用"
+      "官僚任用",
+      "权臣",
+      "政治腐败",
+      "政治排斥"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 40,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 212.68,
+      "score": 213,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1102,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song"
+    ]
+  },
+  {
+    "id": "song-1111-huashigang",
+    "year": 1111,
+    "date": "政和元年—宣和二年（1111—1120）",
+    "title": "花石纲扰民",
+    "summary": "宋徽宗在东京营建艮岳，命朱勔在苏杭设应奉局搜求奇花异石北运；花石纲沿途征调民船、强拆民居，东南民怨沸腾，成为方腊起事的导火索。",
+    "people": [
+      "赵佶",
+      "朱勔"
+    ],
+    "places": [
+      "东京",
+      "苏州",
+      "杭州",
+      "太湖"
+    ],
+    "topics": [
+      "财政",
+      "社会矛盾",
+      "土木工程"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 50,
+        "militaryScale": 0,
+        "socialStructure": 60,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 199.48,
+      "score": 199,
+      "primaryRelation": "convergent-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1111,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1120,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1120-haishang",
-    "year": 1120,
+    "year": 1115,
     "date": "宣和二年 · 冬",
     "title": "海上之盟与宋金共同攻辽",
     "summary": "宋与新兴金政权约定共同进攻辽朝并分配燕云目标；辽亡后宋金对边界、军力和归属的预期错位，直接加速了宋金冲突。",
     "people": [
       "赵佶",
       "完颜阿骨打",
-      "赵桓"
+      "赵桓",
+      "童贯"
     ],
     "places": [
       "登州海路",
@@ -990,50 +2610,236 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 100,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 424.12,
+      "score": 424,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1115,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
   },
   {
-    "id": "song-1127-gaozong",
-    "year": 1127,
-    "date": "建炎元年 · 五月",
-    "title": "赵构即位，南宋朝廷开始运作",
-    "summary": "康王赵构在南京应天府即帝位，改元建炎；朝廷在金军压力下辗转南移，逐步以临安为中心。",
+    "id": "song-1121-songjiang",
+    "year": 1119,
+    "date": "宣和元年—三年（1119—1121）",
+    "title": "宋江起事",
+    "summary": "宋江等三十六人在河朔一带起事，转战青、齐、濮等州，官军莫能制；后在海州遭知州张叔夜伏兵袭击，宋江被迫投降。",
     "people": [
-      "赵构"
+      "宋江",
+      "张叔夜"
     ],
     "places": [
-      "南京应天府",
-      "扬州",
-      "临安"
+      "河朔",
+      "梁山泊",
+      "海州"
     ],
     "topics": [
-      "政权重建",
-      "南渡"
+      "民变",
+      "军事",
+      "社会"
     ],
     "sourceCount": 3,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 10,
+        "militaryScale": 30,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 55.64,
+      "score": 56,
+      "primaryRelation": "convergent-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1119,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1121,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1120-fangla",
+    "year": 1120,
+    "date": "宣和二年·十月—宣和三年八月",
+    "title": "方腊起义与东南民变",
+    "summary": "睦州青溪人方腊以摩尼教聚众起兵，连破睦、杭等六州五十二县；宋廷调遣童贯率秦晋蕃汉兵南下镇压，方腊兵败被俘后处死。",
+    "people": [
+      "方腊",
+      "童贯",
+      "赵佶"
+    ],
+    "places": [
+      "青溪",
+      "睦州",
+      "杭州",
+      "苏州"
+    ],
+    "topics": [
+      "民变",
+      "社会矛盾",
+      "军事"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 30,
+        "militaryScale": 70,
+        "socialStructure": 70,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 316.44,
+      "score": 316,
+      "primaryRelation": "convergent-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1120,
+        "month": 10,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1125-jin-first-siege",
+    "year": 1125,
+    "date": "宋宣和七年至靖康元年（1125—1126年）",
+    "title": "金军第一次围攻开封",
+    "summary": "1125年末，金军分东西两路南下；东路军渡过黄河，于1126年正月抵达开封。宋钦宗采纳李纲守城主张，开封守军击退攻城；宋廷同时与金军议和，答应交付财物并割让太原、中山、河间三镇，金军二月撤离城下。",
+    "people": [
+      "宋徽宗",
+      "宋钦宗",
+      "李纲",
+      "完颜宗望",
+      "张邦昌",
+      "赵构"
+    ],
+    "places": [
+      "开封",
+      "黄河",
+      "牟驼冈"
+    ],
+    "topics": [
+      "宋金战争",
+      "开封围城",
+      "靖康之变前奏"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 70,
+        "militaryScale": 80,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 618.24,
+      "score": 618,
       "primaryRelation": "direct-causation",
-      "evidence": "strong"
-    }
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "jin"
+    ]
   },
   {
     "id": "song-1127-jingkang",
     "kind": "process",
     "processCount": 9,
-    "year": 1127,
+    "year": 1125,
     "date": "宣和七年末—靖康二年春（1125—1127）",
     "title": "靖康危机：两次围城与北宋覆亡",
     "summary": "金军两路南下后两度围攻开封；第一次议和未解决太原与三镇问题，第二次合围最终导致开封失守、二帝被废北迁和北宋中央瓦解。",
@@ -1068,14 +2874,266 @@
     "sourceCount": 3,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 90,
+        "militaryScale": 100,
+        "socialStructure": 90,
+        "ideologicalCultural": 20,
+        "internationalRelations": 100,
+        "territorialSovereignty": 90,
+        "institutionalLegacy": 90,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 898.36,
+      "score": 898,
       "primaryRelation": "direct-causation",
       "evidence": "strong"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "song-1126-kaifeng-shouwei",
+    "year": 1126,
+    "date": "靖康元年·正月—十一月",
+    "title": "李纲主持开封防御",
+    "summary": "金军第一次围开封，李纲任行营使主持城防，组织军民抵抗并击退金兵；宋钦宗随后罢李纲以向金人示好，导致防务瓦解。",
+    "people": [
+      "李纲",
+      "赵桓",
+      "完颜宗望"
+    ],
+    "places": [
+      "开封",
+      "黄河"
+    ],
+    "topics": [
+      "宋金战争",
+      "城防",
+      "军政"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 193.84,
+      "score": 194,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1127-gaozong",
+    "year": 1127,
+    "date": "建炎元年 · 五月",
+    "title": "赵构即位，南宋朝廷开始运作",
+    "summary": "康王赵构在南京应天府即帝位，改元建炎；朝廷在金军压力下辗转南移，逐步以临安为中心。",
+    "people": [
+      "赵构"
+    ],
+    "places": [
+      "南京应天府",
+      "扬州",
+      "临安"
+    ],
+    "topics": [
+      "政权重建",
+      "南渡"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 20,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 445.04,
+      "score": 445,
+      "primaryRelation": "direct-causation",
+      "evidence": "strong"
+    },
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1127-jingkang-zhi-bian",
+    "year": 1127,
+    "date": "靖康二年",
+    "title": "靖康之变与北宋灭亡",
+    "summary": "金军第二次攻破开封，宋徽宗、宋钦宗被废为庶人，连同后妃、宗室、百官数千人被北迁；北宋中央政权瓦解，中原地区落入金朝控制；靖康之变是北宋历史的终结，也是中国历史上的重大转折点。",
+    "people": [
+      "赵佶",
+      "赵桓",
+      "赵构",
+      "李纲",
+      "完颜宗望",
+      "完颜宗翰"
+    ],
+    "places": [
+      "开封",
+      "青城",
+      "黄河"
+    ],
+    "topics": [
+      "宋金战争",
+      "靖康之变",
+      "北宋灭亡"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 90,
+        "militaryScale": 100,
+        "socialStructure": 90,
+        "ideologicalCultural": 20,
+        "internationalRelations": 100,
+        "territorialSovereignty": 90,
+        "institutionalLegacy": 90,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 898.36,
+      "score": 898,
+      "primaryRelation": "direct-causation",
+      "evidence": "strong"
+    },
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1128-zongze-dongjing",
+    "year": 1128,
+    "date": "建炎二年（1128年）",
+    "title": "宗泽留守东京",
+    "summary": "宗泽被任命为东京留守，主持开封防务；他招抚义军、整顿秩序，使残破的东京成为抗金重镇。",
+    "people": [
+      "宗泽"
+    ],
+    "places": [
+      "开封",
+      "东京"
+    ],
+    "topics": [
+      "抗金",
+      "城防",
+      "军政"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 127.52,
+      "score": 128,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1128,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1129-miaoliu",
@@ -1084,7 +3142,10 @@
     "title": "苗刘兵变与高宗复位",
     "summary": "苗傅、刘正彦等发动兵变，逼赵构退位并挟持朝廷；张浚、韩世忠等组织平乱，高宗复位，南宋中央权力重建受到军队与内廷关系的深刻影响。",
     "people": [
-      "赵构"
+      "赵构",
+      "苗傅",
+      "刘正彦",
+      "韩世忠"
     ],
     "places": [
       "杭州",
@@ -1098,81 +3159,217 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 251.76,
+      "score": 252,
       "primaryRelation": "convergent-causation",
       "evidence": "adequate"
-    }
+    },
+    "major": true,
+    "temporal": {
+      "start": {
+        "year": 1129,
+        "month": 3,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "song-1130-liu-yu-qi-enthroned",
-    "regimeIds": [
-      "liu-yu-qi"
-    ],
+    "id": "song-1130-fuping",
     "year": 1130,
-    "date": "1130年七月",
-    "title": "金册立刘豫为齐帝，伪齐朝廷设于大名",
-    "summary": "1130年，金朝在占领的北方地区册立原宋济南知府刘豫为齐帝，国号齐，史称刘豫齐；刘豫在金军与金朝使臣支持下受册，所用名号和官属以南朝王朝形式配置；朝廷先以大名为中心，后来迁往汴京，使其行政活动覆盖金宋之间的占领地带；金方通过册立刘豫试图以汉人政权承担征赋、治安和对南宋的军事压力；刘豫并非自行完成称帝，而是受金朝制约并向金输送军资、接受军事指示；南宋将其界定为伪齐，宋金双方文书对其官号和礼仪使用各有立场。",
+    "date": "建炎四年·九月",
+    "title": "富平之战宋军大败",
+    "summary": "张浚在陕西集结大军与金军决战于富平，因指挥失当和内部不协，宋军大败；陕西大部沦陷，吴玠退守和尚原，南宋丧失了从陕西反攻的战略基地。",
     "people": [
-      "刘豫",
-      "完颜宗辅",
-      "宋高宗"
+      "张浚",
+      "吴玠",
+      "完颜宗弼"
     ],
     "places": [
-      "大名府",
-      "汴京",
-      "河北"
+      "富平",
+      "陕西",
+      "和尚原"
     ],
     "topics": [
-      "金朝册立",
-      "伪齐",
-      "宋金战争"
+      "宋金战争",
+      "军事失败",
+      "陕西"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "structural-incubation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1130-huangtiandang",
-    "year": 1130,
-    "date": "建炎四年 · 春",
-    "title": "黄天荡水战牵制金军北撤",
-    "summary": "韩世忠部在长江水域截击完颜宗弼所部，利用水军和江道形成持续牵制；金军最终另辟水道脱离。",
-    "people": [
-      "韩世忠",
-      "梁氏",
-      "完颜宗弼"
-    ],
-    "places": [
-      "建康",
-      "黄天荡",
-      "长江"
-    ],
-    "topics": [
-      "宋金战争",
-      "水战"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 310.48,
+      "score": 310,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1130,
+        "month": 9,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1130-jianyan-tongjing",
+    "year": 1130,
+    "date": "建炎四年",
+    "title": "南宋朝廷的初步巩固",
+    "summary": "金军北撤后，宋高宗赵构在杭州站稳脚跟；他任用吕颐浩、范宗尹等，整顿残余军队，安抚流民；南宋朝廷开始在东南地区建立初步的统治秩序，为后来的偏安局面奠定了基础。",
+    "people": [
+      "赵构",
+      "吕颐浩"
+    ],
+    "places": [
+      "杭州",
+      "临安"
+    ],
+    "topics": [
+      "南宋",
+      "政权巩固",
+      "南渡"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 50,
+        "militaryScale": 30,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 463.72,
+      "score": 464,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1130,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1130-liu-yu-qi-enthroned",
+    "regimeIds": [
+      "liu-yu-qi",
+      "song",
+      "jin"
+    ],
+    "year": 1130,
+    "date": "1130年七月",
+    "title": "金册立刘豫为齐帝，伪齐朝廷设于大名",
+    "summary": "1130年，金朝在占领的北方地区册立原宋济南知府刘豫为齐帝，国号齐，史称刘豫齐；刘豫在金军与金朝使臣支持下受册，所用名号和官属以南朝王朝形式配置；朝廷先以大名为中心，后来迁往汴京，使其行政活动覆盖金宋之间的占领地带；金方通过册立刘豫试图以汉人政权承担征赋、治安和对南宋的军事压力；刘豫受金朝制约并向金输送军资、接受军事指示",
+    "people": [
+      "刘豫",
+      "完颜宗辅",
+      "宋高宗",
+      "金太宗"
+    ],
+    "places": [
+      "大名府",
+      "汴京",
+      "河北",
+      "中原"
+    ],
+    "topics": [
+      "金朝册立",
+      "伪齐",
+      "宋金战争",
+      "外交",
+      "政治"
+    ],
+    "sourceCount": 4,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 50,
+        "militaryScale": 40,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 90,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 482.36,
+      "score": 482,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1130,
+        "month": 7,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1134-xiangyang",
@@ -1194,24 +3391,104 @@
       "江汉防务",
       "军队整合"
     ],
+    "sourceCount": 1,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 282.04,
+      "score": 282,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1134,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1135-yangmiao",
+    "year": 1135,
+    "date": "绍兴五年·六月",
+    "title": "岳飞平定杨么起义",
+    "summary": "岳飞率军讨伐活动在洞庭湖一带的杨么水军；采用离间和堰塞战术瓦解起义军，杨么兵败投水被杀，岳飞收编其部众补充岳家军。",
+    "people": [
+      "岳飞",
+      "杨么"
+    ],
+    "places": [
+      "洞庭湖",
+      "鼎州",
+      "湖南"
+    ],
+    "topics": [
+      "民变",
+      "军事",
+      "军政"
+    ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 10,
+        "militaryScale": 50,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 158.2,
+      "score": 158,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1135,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1138-linan",
     "year": 1138,
     "date": "绍兴八年 ·",
     "title": "南宋以临安为行在的安排定型",
-    "summary": "高宗朝廷在多次迁徙后把临安作为长期行在与行政中心，南宋政治、财政和海运体系由此围绕钱塘江口重新组织。",
+    "summary": "高宗朝廷在多次迁徙后把临安作为长期行在与行政中心，南宋政治、财政和海运体系围绕钱塘江口重新组织。",
     "people": [
       "赵构"
     ],
@@ -1228,14 +3505,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 70,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 436.88,
+      "score": 437,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1138,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1140-yancheng",
@@ -1260,18 +3561,98 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 215.24,
+      "score": 215,
       "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1140,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1140-zhuxianzhen",
+    "year": 1140,
+    "date": "绍兴十年·七—八月",
+    "title": "岳飞进军朱仙镇",
+    "summary": "岳飞在郾城、颍昌连胜后乘胜进军至朱仙镇，距开封仅四十五里；宋高宗连下十二道金字牌命班师，岳飞被迫撤军，所得州郡复失。",
+    "people": [
+      "岳飞",
+      "赵构"
+    ],
+    "places": [
+      "朱仙镇",
+      "郾城",
+      "开封"
+    ],
+    "topics": [
+      "抗金战争",
+      "军令",
+      "和战"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 191.52,
+      "score": 192,
+      "primaryRelation": "missed-opportunity",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1140,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1141-shaoxing",
-    "year": 1141,
+    "year": 1140,
     "date": "绍兴十一年（岳飞遇害折合公历1142年初）",
     "title": "绍兴和议、军权重组与岳飞案",
     "summary": "宋金达成新的君臣名分、边界和岁贡安排；岳飞等大将被解除兵权，岳飞在绍兴十一年腊月死于狱中。",
@@ -1289,57 +3670,176 @@
       "军权",
       "宋金关系"
     ],
-    "sourceCount": 3,
+    "sourceCount": 2,
     "major": true,
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 60,
+        "militaryScale": 30,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 100,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 555.56,
+      "score": 556,
       "primaryRelation": "direct-causation",
       "evidence": "strong"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1140,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1142,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
   },
   {
-    "id": "song-1161-caishi",
-    "year": 1161,
-    "date": "绍兴三十一年 · 十一月",
-    "title": "采石之战阻止金军渡江",
-    "summary": "金帝完颜亮南侵至长江北岸，虞允文在采石整合宋军水陆防御，金军未能成功渡江，随后内部发生兵变。",
+    "id": "song-1142-yuefei-siqiu",
+    "year": 1142,
+    "date": "绍兴十一年·腊月（1142年1月）",
+    "title": "岳飞遇害",
+    "summary": "岳飞在绍兴和议达成前被解除兵权，随后以莫须有罪名下大理寺狱；岳飞与其子岳云、部将张宪在风波亭被害。",
     "people": [
-      "虞允文",
-      "完颜亮"
+      "岳飞",
+      "赵构",
+      "秦桧"
     ],
     "places": [
-      "采石",
-      "长江"
+      "临安",
+      "大理寺",
+      "风波亭"
     ],
     "topics": [
-      "宋金战争",
-      "江防"
+      "政治迫害",
+      "宋金关系",
+      "军政"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 100.96,
+      "score": 101,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1142,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "song-1162-deshou-gong-internal-cession",
-    "year": 1162,
-    "date": "1162年",
-    "title": "德寿宫前内禅与孝宗受玺",
-    "summary": "1162年六月，宋高宗在临安下诏立赵昚为皇太子；同月举行内禅，赵昚即位为宋孝宗；高宗称太上皇，移居德寿宫；张浚、史浩等在朝会协助传国玺与受册礼；孝宗接见百官并发布赦令；金世宗收到宋廷换主消息后未渡淮；宋军仍守江淮；本年禅位完成，南宋朝廷没有发生宗室兵变；1162年六月初，宋高宗在临安下诏立养子赵昚为皇太子，张浚、史浩等奉诏办理册立。宗室和百官在朝会承认赵昚名分，宫门与禁军未出现反对者；金世宗获知宋廷准备换主后，仍令金军守淮北，没有派兵干扰临安礼仪；同月，高宗把皇位禅给赵昚，赵昚受传国玺后即帝位，是为孝宗。百官入贺，孝宗颁布赦令并继续任用部分高宗旧臣；高宗没有被迫退位，而是主动称太上皇。反对传位的宗室未能形成可调动的军队。",
+    "id": "song-1161-wanyanliang-beifa",
+    "year": 1161,
+    "date": "绍兴三十一年·九月—十一月",
+    "title": "完颜亮南侵与采石之战",
+    "summary": "金帝完颜亮调兵六十万四路南侵，在采石遭虞允文指挥的宋军阻击；金军未能渡江，随后完颜亮在瓜洲被部下缢杀，南侵以失败告终。",
     "people": [
+      "完颜亮",
+      "虞允文"
+    ],
+    "places": [
+      "采石",
+      "瓜洲",
+      "长江"
+    ],
+    "topics": [
+      "宋金战争",
+      "江防",
+      "政变",
+      "战争",
+      "宋金"
+    ],
+    "sourceCount": 5,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 100,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 295.2,
+      "score": 295,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1161,
+        "month": 9,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "jin"
+    ]
+  },
+  {
+    "id": "song-1162-gaozong-cedes-to-xiaozong",
+    "year": 1162,
+    "date": "1162年（绍兴三十二年）",
+    "title": "宋高宗禅位孝宗并移居德寿宫",
+    "summary": "绍兴三十二年，高宗赵构以年老倦勤为由，先命两府起草传位诏书，决定把皇位交给皇太子赵昚；朝廷围绕受禅礼安排百官、宫门与诏令的交接，避免皇太子仅以监国名义处理政事；传位诏下后，赵昚即皇帝位，是为孝宗；高宗改以太上皇身份居德寿宫，保留尊号而退出日常发令；孝宗受禅后须承接中枢奏事、禁军宿卫和同金关系的决策责任；两宫并存使朝廷礼仪同时面对太上皇与新帝，但政令的正式出口转入孝宗；",
+    "people": [
+      "赵构",
+      "赵昚",
       "宋高宗赵构",
       "宋孝宗赵昚",
       "金世宗完颜雍"
@@ -1350,53 +3850,52 @@
       "宋金边境"
     ],
     "topics": [
+      "南宋",
+      "高宗",
+      "孝宗",
+      "内禅",
       "南宋禅位",
       "宋孝宗",
       "德寿宫"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "major": true,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 134.88,
+      "score": 135,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1162-gaozong-cedes-to-xiaozong",
-    "year": 1162,
-    "date": "1162年（绍兴三十二年）",
-    "title": "宋高宗禅位孝宗并移居德寿宫",
-    "summary": "绍兴三十二年，高宗赵构以年老倦勤为由，先命两府起草传位诏书，决定把皇位交给皇太子赵昚；朝廷围绕受禅礼安排百官、宫门与诏令的交接，避免皇太子仅以监国名义处理政事；传位诏下后，赵昚即皇帝位，是为孝宗；高宗改以太上皇身份居德寿宫，保留尊号而退出日常发令；孝宗受禅后须承接中枢奏事、禁军宿卫和同金关系的决策责任；两宫并存使朝廷礼仪同时面对太上皇与新帝，但政令的正式出口转入孝宗；这次禅位不是高宗死亡后的自然继承，而是仍在世的皇帝通过诏书和礼仪主动移交权力。",
-    "people": [
-      "赵构",
-      "赵昚"
-    ],
-    "places": [
-      "临安",
-      "德寿宫"
-    ],
-    "topics": [
-      "南宋",
-      "高宗",
-      "孝宗",
-      "内禅"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1162,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song"
+    ]
   },
   {
     "id": "song-1163-longxing",
@@ -1423,52 +3922,108 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 284.88,
+      "score": 285,
       "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1163,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1164,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
   },
   {
-    "id": "song-1164-longxing-peace",
-    "year": 1164,
-    "date": "隆兴二年冬",
-    "title": "隆兴和议重新划定宋金关系",
-    "summary": "隆兴北伐受挫后，宋金经过使者往返达成和议，称谓、岁币和边界有所调整，南宋转回长期守势。",
+    "id": "song-1175-chunxi-zhizhi",
+    "year": 1175,
+    "date": "淳熙二年—淳熙十六年（1175—1189）",
+    "title": "乾淳之治",
+    "summary": "宋孝宗在位期间整顿财政、裁汰冗兵、兴修水利、鼓励生产，史称乾淳之治；南宋在绍兴和议后进入相对稳定繁荣的阶段。",
     "people": [
-      "赵昚",
-      "张浚"
+      "赵昚"
     ],
     "places": [
       "临安",
-      "淮河",
-      "金中都"
+      "南宋州县"
     ],
     "topics": [
-      "外交",
-      "宋金"
+      "政治",
+      "财政",
+      "经济"
     ],
     "sourceCount": 2,
-    "major": false,
+    "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 60,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 213.28,
+      "score": 213,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1175,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1189,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1189-guangzong-accession",
     "year": 1189,
     "date": "1189年（宋淳熙十六年）",
     "title": "宋孝宗禅位赵惇，宋光宗即位",
-    "summary": "淳熙十六年，宋孝宗长期筹划退居重华宫，南宋朝廷必须将皇位、宫廷礼制与中枢政务一并交接；二月，孝宗颁下内禅诏，皇太子赵惇受禅即皇帝位，是为宋光宗；新帝随即完成皇后册立和年号、节日等礼制安排，使朝廷文书改用新君名义；孝宗移居重华宫后仍以太上皇身份存在，父子两宫关系成为南宋政治运行的新条件；宰执、台谏和东宫旧属须重新确认奏事渠道，避免禅位造成行政中断；它记录的是一次完成礼制和政务交接的皇位转换；对孝宗退位原因的不同解释不影响当年受禅事实。",
+    "summary": "淳熙十六年，宋孝宗长期筹划退居重华宫，南宋朝廷必须将皇位、宫廷礼制与中枢政务一并交接；二月，孝宗颁下内禅诏，皇太子赵惇受禅即皇帝位，是为宋光宗；新帝随即完成皇后册立和年号、节日等礼制安排，使朝廷文书改用新君名义；孝宗移居重华宫后仍以太上皇身份存在，父子两宫关系成为南宋政治运行的新条件；宰执、台谏和东宫旧属须重新确认奏事渠道，避免禅位造成行政中断；它记录的是一次完成礼制和政务交接的皇位转换；",
     "people": [
       "宋孝宗赵昚",
       "宋光宗赵惇",
@@ -1486,21 +4041,168 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 105.28,
+      "score": 105,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1189,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1190-qingyuan-party-ban",
+    "year": 1190,
+    "date": "庆元元年—庆元三年（1190—1192）",
+    "title": "庆元党禁",
+    "summary": "韩侂胄排斥道学，将赵汝愚、朱熹等五十九人列入党籍，禁止其担任官职；道学在政治上遭受打压。",
+    "people": [
+      "韩侂胄",
+      "赵汝愚",
+      "朱熹"
+    ],
+    "places": [
+      "开封",
+      "南宋州县"
+    ],
+    "topics": [
+      "党争",
+      "道学",
+      "政治排斥"
+    ],
+    "sourceCount": 1,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 80,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 255.24,
+      "score": 255,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1190,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1192,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1190-zhuxi-daoxue",
+    "year": 1190,
+    "date": "庆元二年—嘉定元年（1190—1208）",
+    "title": "朱熹道学与庆元党禁",
+    "summary": "朱熹集理学之大成，在福建讲学著述；韩侂胄执政时将道学斥为伪学，将赵汝愚、朱熹等五十九人列入党籍，禁止其担任官职和参加科举。",
+    "people": [
+      "朱熹",
+      "韩侂胄",
+      "赵汝愚"
+    ],
+    "places": [
+      "福建",
+      "临安"
+    ],
+    "topics": [
+      "道学",
+      "党争",
+      "思想"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 100,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 273.92,
+      "score": 274,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1190,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1208,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1194-shaoxi-inner-cession-ningzong",
     "year": 1194,
     "date": "1194年（绍熙五年）",
     "title": "赵汝愚与韩侂胄定策立嘉王为宁宗",
-    "summary": "绍熙五年，孝宗死于重华宫，光宗赵惇因病不能亲临执丧，朝廷担忧丧礼和诏令都失去稳定中心；宰臣先请太皇太后垂帘，又请嘉王赵扩正储位以安人心；赵汝愚看到丞相留正离去后，遣韩侂胄借内侍张宗尹向宪圣太后陈述立嘉王之议；韩侂胄两次入宫未得命，遇重华宫提举关礼后由其入内泣请，太皇太后才同意；赵汝愚命殿帅郭杲夜分兵卫南北内，防止宫门与符玺在仪式前落入不受控制者手中；禫祭日太皇太后在丧次垂帘，嘉王即帝位，是为宁宗，并尊光宗为太上皇；这次内禅以宗室、内侍和禁军共同完成权力转换。",
+    "summary": "绍熙五年，孝宗死于重华宫，光宗赵惇因病不能亲临执丧，朝廷担忧丧礼和诏令都失去稳定中心；宰臣先请太皇太后垂帘，又请嘉王赵扩正储位以安人心；赵汝愚看到丞相留正离去后，遣韩侂胄借内侍张宗尹向宪圣太后陈述立嘉王之议；韩侂胄两次入宫未得命，遇重华宫提举关礼后由其入内泣请，太皇太后才同意；赵汝愚命殿帅郭杲夜分兵卫南北内，防止宫门与符玺在仪式前落入不受控制者手中；",
     "people": [
       "赵惇",
       "赵昚",
@@ -1523,17 +4225,41 @@
       "宁宗",
       "赵汝愚"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 214.48,
+      "score": 214,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1194,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1206-kaixi",
@@ -1542,30 +4268,119 @@
     "title": "开禧北伐",
     "summary": "韩侂胄主导恢复议论并发动对金战争，宋军初期在若干地点取得进展，随后因统帅、后勤和金军反击失利，南宋被迫重新议和。",
     "people": [
-      "韩侂胄"
+      "韩侂胄",
+      "金章宗"
     ],
     "places": [
       "淮东",
       "唐州",
       "泗州",
-      "四川"
+      "四川",
+      "淮南",
+      "宋金边境"
     ],
     "topics": [
       "北伐",
       "党争",
-      "军政财政"
+      "军政财政",
+      "战争",
+      "宋金"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 275.92,
+      "score": 276,
+      "primaryRelation": "missed-opportunity",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "song",
+      "jin"
+    ]
+  },
+  {
+    "id": "song-1207-shimiyuan-quanxian",
+    "year": 1207,
+    "date": "开禧三年·十一月",
+    "title": "史弥远诛韩侂胄专权",
+    "summary": "开禧北伐失败后，杨皇后与史弥远合谋，在玉津园槌杀韩侂胄；史弥远随后独揽朝政，与金签订嘉定和议，南宋进入史弥远长期专权时期。",
+    "people": [
+      "史弥远",
+      "韩侂胄",
+      "杨皇后"
+    ],
+    "places": [
+      "临安",
+      "玉津园"
+    ],
+    "topics": [
+      "政变",
+      "权臣",
+      "政治"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "missed-opportunity",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 196.52,
+      "score": 197,
+      "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1207,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1208-jiading-peace",
@@ -1574,7 +4389,8 @@
     "title": "嘉定和议结束开禧战争",
     "summary": "开禧北伐失败后韩侂胄被杀，南宋以其首级、增加岁币等条件与金议和，边境重新进入脆弱停战。",
     "people": [
-      "韩侂胄"
+      "韩侂胄",
+      "史弥远"
     ],
     "places": [
       "临安",
@@ -1588,44 +4404,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 50,
+        "militaryScale": 20,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 90,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 322.04,
+      "score": 322,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1211-mongol-jin",
-    "year": 1211,
-    "date": "嘉定四年 ·",
-    "title": "蒙古攻金与北方格局转折",
-    "summary": "成吉思汗率蒙古军大举进攻金朝，金的北方防线和财政承压，南宋虽未直接参战，却面对金北撤、边贸与淮北安全环境的变化。",
-    "people": [
-      "成吉思汗"
-    ],
-    "places": [
-      "金中都",
-      "野狐岭",
-      "淮北边境"
-    ],
-    "topics": [
-      "蒙古压力",
-      "金宋关系",
-      "北方战争"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 5,
-      "narrativeCentrality": 4,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1208,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1227-xixia-fall",
@@ -1649,521 +4459,101 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 90,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 332.32,
+      "score": 332,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "major": false,
+    "temporal": {
+      "start": {
+        "year": 1227,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "song-1234-caizhou-end",
-    "year": 1234,
-    "date": "端平元年 · 正月",
-    "title": "蔡州陷落与金朝覆亡",
-    "summary": "孟珙率宋军与蒙古军合围蔡州，金哀宗自尽、末帝承麟战死，金朝灭亡；宋蒙合作很快转为边界、河南归属和安全冲突。",
+    "id": "song-1233-lianmeng-miejin",
+    "year": 1233,
+    "date": "绍定六年·十月",
+    "title": "宋蒙联兵灭金决策",
+    "summary": "蒙古遣使约宋共灭金，许以河南之地；宋廷决定联蒙，孟珙率军北上与蒙古军合围蔡州，金朝覆亡进入倒计时。",
     "people": [
+      "赵昀",
       "孟珙"
     ],
     "places": [
       "蔡州",
-      "汝水",
       "襄阳"
     ],
     "topics": [
-      "金亡",
       "宋蒙关系",
-      "边界"
+      "外交",
+      "金亡"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 90,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 377.04,
+      "score": 377,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1253-dali-mongol-conquest",
-    "year": 1253,
-    "date": "1253年",
-    "title": "蒙古军破大理段氏降服",
-    "summary": "蒙哥命忽必烈由四川、青海方向进入云南，以绕开传统险道并切断大理外援；蒙古军渡金沙江后推进至洱海，段兴智在战局不利下出降；大理王朝的中央统治至此结束，但蒙古保留段氏土官并利用其治理滇西，征服与行政改制并非同时完成；蒙古军没有只沿传统川滇道路攻坚，而是通过高原和金沙江方向分进，意在避开大理依山水构筑的正面防线，并破坏其动员节奏；军队渡过金沙江并进入洱海区域，沿途据点的防御被逐步突破；段氏中央失去对外围兵力和交通线的有效控制，难以形成持久会战。",
-    "people": [
-      "忽必烈",
-      "段兴智",
-      "蒙哥"
-    ],
-    "places": [
-      "金沙江",
-      "大理",
-      "洱海"
-    ],
-    "topics": [
-      "大理国",
-      "蒙古征服",
-      "云南"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1259-ezhou",
-    "year": 1259,
-    "date": "开庆元年 · 十一月",
-    "title": "鄂州围城与开庆和议",
-    "summary": "蒙哥汗南征时蒙古军围鄂州，贾似道组织援军并与蒙古议和；蒙哥去世后蒙古退兵，朝廷将解围包装为大捷，军政与信息失真由此加深。",
-    "people": [
-      "贾似道",
-      "蒙哥"
-    ],
-    "places": [
-      "鄂州",
-      "汉阳",
-      "长江"
-    ],
-    "topics": [
-      "蒙古压力",
-      "军政",
-      "信息政治"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "missed-opportunity",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1268-xiangyang",
-    "year": 1268,
-    "date": "咸淳四年—十年",
-    "title": "襄阳—樊城长期围困的展开",
-    "summary": "元军从 1267—1268 年起经营鹿门、新城等堡垒，切断襄阳粮道，围困延续至 1273 年樊城、襄阳相继失守，南宋江汉防线由此崩解。",
-    "people": [
-      "吕文焕",
-      "阿术"
-    ],
-    "places": [
-      "襄阳",
-      "樊城",
-      "汉水"
-    ],
-    "topics": [
-      "蒙古战争",
-      "城防",
-      "江汉"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1271-yuan",
-    "year": 1271,
-    "date": "至元八年 ·",
-    "title": "忽必烈定国号大元",
-    "summary": "忽必烈颁建国号诏，国号改为“大元”；此举是蒙古统治制度与中原帝国名号的重组。",
-    "people": [
-      "忽必烈"
-    ],
-    "places": [
-      "大都",
-      "开平",
-      "中原北方"
-    ],
-    "topics": [
-      "制度",
-      "蒙古帝国",
-      "宋元转折"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
-      "primaryRelation": "structural-incubation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1276-linan",
-    "year": 1276,
-    "date": "德祐二年 · 正月—二月",
-    "title": "临安出降，南宋中央政权瓦解",
-    "summary": "元军逼近临安，太皇太后代表幼帝出降；文天祥等继续在东南组织抵抗，宋廷进入流亡阶段。",
-    "people": [
-      "文天祥",
-      "陆秀夫"
-    ],
-    "places": [
-      "临安",
-      "温州",
-      "福州"
-    ],
-    "topics": [
-      "宋元战争",
-      "政权转折"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1279-yamen",
-    "year": 1279,
-    "date": "祥兴二年 · 二月",
-    "title": "崖山海战与南宋终结",
-    "summary": "元军在崖山海域击败宋军船队，陆秀夫负幼帝赵昺投海，流亡朝廷至此终结。",
-    "people": [
-      "赵昺",
-      "陆秀夫",
-      "张世杰",
-      "张弘范"
-    ],
-    "places": [
-      "崖山",
-      "新会县南海域"
-    ],
-    "topics": [
-      "宋元战争",
-      "海战",
-      "王朝终结"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-0963-hunan-wangzhou",
-    "year": 963,
-    "date": "建隆四年（963年）",
-    "title": "宋军平定湖南周保权",
-    "summary": "宋廷借道荆南出兵湖南，平定周保权势力；湖湘地区纳入宋朝版图，荆州与湖南连成一片。",
-    "people": [
-      "赵匡胤",
-      "周保权"
-    ],
-    "places": [
-      "湖南",
-      "荆州",
-      "潭州"
-    ],
-    "topics": [
-      "统一",
-      "荆湖",
-      "军政"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-0997-zhenzong-accession",
-    "year": 997,
-    "date": "至道三年（997年）",
-    "title": "宋太宗去世与真宗即位",
-    "summary": "宋太宗赵光义去世，三子赵恒即皇帝位，是为宋真宗；北宋进入守成与对外防御的新阶段。",
-    "people": [
-      "赵光义",
-      "赵恒"
-    ],
-    "places": [
-      "开封"
-    ],
-    "topics": [
-      "皇位继承",
-      "北宋政治"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1008-fengshan",
-    "year": 1008,
-    "date": "大中祥符元年（1008年）",
-    "title": "真宗东封泰山",
-    "summary": "宋真宗率百官赴泰山举行封禅大典，宣告天命所归；此举消耗巨大国力，引发后续争议。",
-    "people": [
-      "赵恒"
-    ],
-    "places": [
-      "泰山",
-      "开封"
-    ],
-    "topics": [
-      "封禅",
-      "礼制",
-      "财政"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "structural-incubation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1040-haoshuichuan",
-    "year": 1040,
-    "date": "康定元年（1040年）",
-    "title": "好水川之战宋军大败",
-    "summary": "西夏军诱敌深入，在好水川设伏包围宋军；宋将任福战死，宋军损失惨重，陕西边防形势更加严峻。",
-    "people": [
-      "任福",
-      "李元昊"
-    ],
-    "places": [
-      "好水川",
-      "陕西",
-      "渭州"
-    ],
-    "topics": [
-      "宋夏战争",
-      "军事失败",
-      "陕西边防"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1081-yongle-city",
-    "year": 1081,
-    "date": "元丰四年（1081年）",
-    "title": "永乐城陷落",
-    "summary": "宋军在永乐城遭西夏军围攻，城破后宋军损失惨重；此战是神宗时期对夏用兵的重大挫折。",
-    "people": [
-      "徐禧",
-      "李元昊"
-    ],
-    "places": [
-      "永乐城",
-      "米脂",
-      "银州"
-    ],
-    "topics": [
-      "宋夏战争",
-      "城防",
-      "军事失败"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1100-huizong-accession",
-    "year": 1100,
-    "date": "元符三年（1100年）",
-    "title": "宋徽宗即位与向太后垂帘",
-    "summary": "宋哲宗去世，其弟赵佶即位，是为宋徽宗；向太后一度垂帘听政，新党旧党之争进入新阶段。",
-    "people": [
-      "赵佶",
-      "向太后"
-    ],
-    "places": [
-      "开封"
-    ],
-    "topics": [
-      "皇位继承",
-      "北宋政治",
-      "党争"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1125-jin-first-siege",
-    "year": 1125,
-    "date": "宣和七年—靖康元年（1125—1126）",
-    "title": "金军第一次围攻开封",
-    "summary": "金军南下围攻开封，宋廷割地赔款后金军暂时退去；危机并未根本解决，北宋的边防与财政已濒临崩溃。",
-    "people": [
-      "赵佶",
-      "赵桓",
-      "李纲"
-    ],
-    "places": [
-      "开封",
-      "黄河"
-    ],
-    "topics": [
-      "宋金战争",
-      "围城",
-      "边防危机"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1128-zongze-dongjing",
-    "year": 1128,
-    "date": "建炎二年（1128年）",
-    "title": "宗泽留守东京",
-    "summary": "宗泽被任命为东京留守，主持开封防务；他招抚义军、整顿秩序，使残破的东京成为抗金重镇。",
-    "people": [
-      "宗泽"
-    ],
-    "places": [
-      "开封",
-      "东京"
-    ],
-    "topics": [
-      "抗金",
-      "城防",
-      "军政"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "song-1190-qingyuan-party-ban",
-    "year": 1190,
-    "date": "庆元元年—庆元三年（1190—1192）",
-    "title": "庆元党禁",
-    "summary": "韩侂胄排斥道学，将赵汝愚、朱熹等五十九人列入党籍，禁止其担任官职；道学在政治上遭受打压。",
-    "people": [
-      "韩侂胄",
-      "赵汝愚",
-      "朱熹"
-    ],
-    "places": [
-      "开封",
-      "南宋州县"
-    ],
-    "topics": [
-      "党争",
-      "道学",
-      "政治排斥"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "structural-incubation",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1233,
+        "month": 10,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "song-1235-duanping-rulu",
     "year": 1235,
     "date": "端平元年（1235年）",
     "title": "端平入洛",
-    "summary": "宋军在金亡后北上试图收复三京，因粮运不继、蒙古军反击而失败；宋蒙战争由此全面爆发。",
+    "summary": "宋军在金亡后北上试图收复三京，因粮运不继、蒙古军反击而失败；宋蒙战争全面爆发。",
     "people": [
       "赵昀",
       "赵葵",
@@ -2182,12 +4572,548 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 271.04,
+      "score": 271,
       "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1235,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1243-yujie-shushou",
+    "year": 1243,
+    "date": "淳祐三年—宝祐元年（1243—1253）",
+    "title": "余玠守蜀与山城防御体系",
+    "summary": "余玠任四川安抚制置使，在四川依山筑城、徙治于钓鱼城等山城数十座；这套山城防御体系在后来抵御蒙古入侵中发挥了关键作用。",
+    "people": [
+      "余玠"
+    ],
+    "places": [
+      "四川",
+      "钓鱼城",
+      "重庆"
+    ],
+    "topics": [
+      "边防",
+      "城防",
+      "军事"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 261.76,
+      "score": 262,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1243,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1253,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1253-dali-mongol-conquest",
+    "year": 1253,
+    "date": "1253年",
+    "title": "蒙古军破大理段氏降服",
+    "summary": "蒙哥命忽必烈由四川、青海方向进入云南，以绕开传统险道并切断大理外援；蒙古军渡金沙江后推进至洱海，段兴智在战局不利下出降；大理王朝的中央统治至此结束，但蒙古保留段氏土官并利用其治理滇西，征服与行政改制分阶段完成；蒙古军没有只沿传统川滇道路攻坚，而是通过高原和金沙江方向分进，意在避开大理依山水构筑的正面防线，并破坏其动员节奏；军队渡过金沙江并进入洱海区域，沿途据点的防御被逐步突破",
+    "people": [
+      "忽必烈",
+      "段兴智",
+      "蒙哥"
+    ],
+    "places": [
+      "金沙江",
+      "大理",
+      "洱海"
+    ],
+    "topics": [
+      "大理国",
+      "蒙古征服",
+      "云南"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 10,
+        "militaryScale": 80,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 80,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 541.48,
+      "score": 541,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1253,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1258-jia-shidao-quanxian",
+    "year": 1258,
+    "date": "宝祐六年—开庆元年（1258—1259）",
+    "title": "贾似道专权与鄂州议和",
+    "summary": "贾似道入相后排斥异己、隐匿蒙古南侵军情；鄂州解围后贾似道以战功回朝专权，南宋军政日趋腐败。",
+    "people": [
+      "贾似道",
+      "赵禥"
+    ],
+    "places": [
+      "临安",
+      "鄂州"
+    ],
+    "topics": [
+      "权臣",
+      "军政",
+      "政治腐败"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 217.24,
+      "score": 217,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1258,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1259,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1259-ezhou",
+    "year": 1259,
+    "date": "开庆元年 · 十一月",
+    "title": "鄂州围城与开庆和议",
+    "summary": "蒙哥汗南征时蒙古军围鄂州，贾似道组织援军并与蒙古议和；蒙哥去世后蒙古退兵，朝廷将解围包装为大捷，军政与信息失真加深。",
+    "people": [
+      "贾似道",
+      "蒙哥"
+    ],
+    "places": [
+      "鄂州",
+      "汉阳",
+      "长江"
+    ],
+    "topics": [
+      "蒙古压力",
+      "军政",
+      "信息政治"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 311.76,
+      "score": 312,
+      "primaryRelation": "missed-opportunity",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1259,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1268-xiangyang",
+    "year": 1268,
+    "date": "咸淳四年—十年",
+    "title": "襄阳—樊城长期围困的展开",
+    "summary": "元军从 1267—1268 年起经营鹿门、新城等堡垒，切断襄阳粮道，围困延续至 1273 年樊城、襄阳相继失守，南宋江汉防线崩解。",
+    "people": [
+      "吕文焕",
+      "阿术"
+    ],
+    "places": [
+      "襄阳",
+      "樊城",
+      "汉水"
+    ],
+    "topics": [
+      "蒙古战争",
+      "城防",
+      "江汉"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 90,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 405.44,
+      "score": 405,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1268,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1275-dingjiazhou",
+    "year": 1275,
+    "date": "德祐元年·二月",
+    "title": "丁家洲之战宋军溃败",
+    "summary": "贾似道率十三万宋军在丁家洲与元军遭遇，元军以骑兵冲击并施以水陆夹攻；宋军大溃，贾似道逃奔扬州，长江防线瓦解。",
+    "people": [
+      "贾似道",
+      "伯颜",
+      "孙虎臣"
+    ],
+    "places": [
+      "丁家洲",
+      "长江",
+      "芜湖"
+    ],
+    "topics": [
+      "宋元战争",
+      "军事失败",
+      "江防"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 317.28,
+      "score": 317,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1275,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1276-fuzhou-liuchao",
+    "year": 1276,
+    "date": "景炎元年·五月",
+    "title": "益王即位于福州",
+    "summary": "临安出降后，益王赵昰在福州即皇帝位，改元景炎；文天祥、张世杰、陆秀夫等继续在东南沿海组织抗元斗争。",
+    "people": [
+      "赵昰",
+      "文天祥",
+      "张世杰",
+      "陆秀夫"
+    ],
+    "places": [
+      "福州",
+      "温州"
+    ],
+    "topics": [
+      "宋元战争",
+      "政权延续",
+      "流亡朝廷"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 241.2,
+      "score": 241,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1276,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "song-1072-shiyi-law",
+    "year": 1072,
+    "date": "熙宁五年（1072）",
+    "title": "王安石推行市易法",
+    "summary": "熙宁五年，王安石主持于开封设市易务，以官钱收购滞销货物、许商人抵物赊购，意在平抑京师物价并收兼并之利；市易法继青苗、免役之后成为新法理财的一项。",
+    "people": [
+      "王安石",
+      "赵顼"
+    ],
+    "places": [
+      "开封",
+      "汴梁"
+    ],
+    "topics": [
+      "变法",
+      "财政",
+      "市易法"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 50,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 144.04,
+      "score": 144,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1072,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "song-1104-chongning-xing-xue",
+    "year": 1104,
+    "date": "崇宁三年",
+    "temporal": {
+      "start": {
+        "year": 1104,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "title": "蔡京兴学诏罢科举取士",
+    "summary": "崇宁三年蔡京主政推行三舍法于天下州县并诏罢州郡发解及礼部试法士人悉由学校升贡每岁试上舍如礼部法次年赐上舍生三十五人及第",
+    "people": [
+      "蔡京"
+    ],
+    "places": [
+      "开封",
+      "辟雍"
+    ],
+    "topics": [
+      "教育",
+      "制度",
+      "科举"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 60,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 181.44,
+      "score": 181,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     }
   }

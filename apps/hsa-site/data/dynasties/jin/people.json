@@ -40,30 +40,24 @@
     },
     "story": [
       {
-        "id": "jin-1126-first-kaifeng",
-        "year": 1126,
-        "date": "1126年",
-        "title": "第一次围攻开封",
-        "summary": "金军以宋收纳叛将等为由分东西两路南下；东路军抵达开封并迫使宋割地、交纳财物；金军暂退后宋廷又改变和议安排。",
-        "people": [
-          "金太宗",
-          "宋钦宗"
-        ],
-        "places": [
-          "开封"
-        ],
-        "topics": [
-          "战争",
-          "宋金"
-        ],
-        "sourceCount": 2
-      },
-      {
         "id": "jin-1127-jingkang",
         "year": 1127,
         "date": "1127年",
+        "temporal": {
+          "start": {
+            "year": 1127,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "靖康之变",
-        "summary": "金军再次合围开封并切断外援；城破后徽钦二帝与宗室官员被俘北迁；北宋中央政权终结，赵构在南方建立新朝廷。",
+        "summary": "金军在开封再次围城，宋廷未能组织有效外援；城破后，宋徽宗、宋钦宗、后妃、宗室和大批官员被押解北上，北宋旧都的朝廷机构停止运作，赵构随后在南京应天府即位。",
         "people": [
           "金太宗",
           "宋钦宗"
@@ -76,7 +70,8 @@
           "北宋灭亡"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -130,6 +125,19 @@
         "id": "jin-1141-shaoxing",
         "year": 1141,
         "date": "1141年",
+        "temporal": {
+          "start": {
+            "year": 1141,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "绍兴和议形成宋金边界",
         "summary": "金军南侵与宋军反攻长期相持，双方都面临补给与内部政治压力；宋廷收回诸将兵权并处死岳飞；和议划定淮水—大散关一线并确立岁贡。",
         "people": [
@@ -144,7 +152,9 @@
           "盟约",
           "宋金"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -198,8 +208,21 @@
         "id": "jin-1161-shizong",
         "year": 1161,
         "date": "1161年",
+        "temporal": {
+          "start": {
+            "year": 1161,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "金世宗即位",
-        "summary": "东京留守完颜雍在南侵期间被拥立；他取得女真贵族与地方军支持；完颜亮死后世宗控制中都，转向休养和稳定统治。",
+        "summary": "完颜亮南侵时，东京留守完颜雍在辽阳起兵，得到宗室、女真贵族和地方军队拥立；完颜亮在瓜洲被部将杀死后，完颜雍进入中都即位，改元大定。",
         "people": [
           "完颜雍"
         ],
@@ -211,7 +234,9 @@
           "继承",
           "政治"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -259,9 +284,22 @@
       {
         "id": "jin-1224-aizong",
         "year": 1224,
-        "date": "金正大元年（1224）",
-        "title": "金哀宗即位与迁都危机前夜",
-        "summary": "金宣宗在南京开封去世后，皇太子完颜守绪即位为哀宗；新君继承了与蒙古长期作战、南宋关系紧张和财政紧缩的三重压力；哀宗先整顿中都、南京之间的军政调度，随后试图以和宋、守关和迁徙来延缓金朝崩解。",
+        "date": "金元光二年十二月",
+        "temporal": {
+          "start": {
+            "year": 1224,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金哀宗继位",
+        "summary": "金宣宗去世后，皇太子完颜守绪于元光二年十二月即皇帝位，是为金哀宗；新朝后改元正大，金廷继续在南京开封署理军国政事。",
         "people": [
           "金宣宗",
           "金哀宗"
@@ -276,13 +314,27 @@
           "蒙古战争",
           "财政危机"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "jin-1232-sanfengshan",
         "year": 1232,
         "date": "金正大九年（1232）",
+        "temporal": {
+          "start": {
+            "year": 1232,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "三峰山之战金军主力覆败",
         "summary": "金哀宗从南京开封调集援军，完颜合达、移剌蒲阿率军北上迎击蒙古；拖雷军利用严寒、雪地和连续袭扰消耗金军，金军在三峰山附近被迫展开疲惫的决战；金军主力崩溃后，蒙古军重新包围南京，金朝失去在河南组织大规模野战的能力。",
         "people": [
@@ -302,27 +354,58 @@
           "金朝覆亡"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
-        "id": "jin-1234-caizhou",
+        "id": "jin-1234-jinyang-xian",
         "year": 1234,
-        "date": "1234年",
-        "title": "蔡州陷落与金亡",
-        "summary": "蒙古与南宋约定夹击金朝，金哀宗转移至蔡州；蔡州被围后粮尽城破；哀宗传位完颜承麟后自尽，承麟战死，金朝灭亡。",
+        "date": "金天兴三年、宋端平元年（1234年）正月",
+        "temporal": {
+          "start": {
+            "year": 1234,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蔡州城破与金朝灭亡",
+        "summary": "1234年正月，蒙宋联军以云梯攻入蔡州。城破前，金哀宗把帝位传给完颜承麟，随后在幽兰轩自缢并命近侍焚烧遗体；承麟即位后率众守城，旋即在战斗中被杀。孟珙与蒙古将领分取哀宗遗骨和金廷器物，金朝灭亡。",
         "people": [
           "金哀宗",
-          "完颜承麟"
+          "完颜承麟",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
         ],
         "places": [
-          "蔡州"
+          "蔡州",
+          "幽兰轩",
+          "汝水",
+          "襄阳"
         ],
         "topics": [
+          "蔡州之战",
+          "金朝灭亡",
+          "蒙宋联军",
+          "金亡",
+          "宋蒙关系",
+          "边界",
           "灭国",
           "蒙宋关系"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
       }
     ],
     "processActions": [],
@@ -389,24 +472,54 @@
     },
     "story": [
       {
-        "id": "jin-1234-caizhou",
+        "id": "jin-1234-jinyang-xian",
         "year": 1234,
-        "date": "1234年",
-        "title": "蔡州陷落与金亡",
-        "summary": "蒙古与南宋约定夹击金朝，金哀宗转移至蔡州；蔡州被围后粮尽城破；哀宗传位完颜承麟后自尽，承麟战死，金朝灭亡。",
+        "date": "金天兴三年、宋端平元年（1234年）正月",
+        "temporal": {
+          "start": {
+            "year": 1234,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蔡州城破与金朝灭亡",
+        "summary": "1234年正月，蒙宋联军以云梯攻入蔡州。城破前，金哀宗把帝位传给完颜承麟，随后在幽兰轩自缢并命近侍焚烧遗体；承麟即位后率众守城，旋即在战斗中被杀。孟珙与蒙古将领分取哀宗遗骨和金廷器物，金朝灭亡。",
         "people": [
           "金哀宗",
-          "完颜承麟"
+          "完颜承麟",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
         ],
         "places": [
-          "蔡州"
+          "蔡州",
+          "幽兰轩",
+          "汝水",
+          "襄阳"
         ],
         "topics": [
+          "蔡州之战",
+          "金朝灭亡",
+          "蒙宋联军",
+          "金亡",
+          "宋蒙关系",
+          "边界",
           "灭国",
           "蒙宋关系"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
       }
     ],
     "processActions": [],
@@ -450,26 +563,46 @@
         "id": "jin-1130-huangtiandang",
         "year": 1130,
         "date": "宋建炎四年（1130）",
+        "temporal": {
+          "start": {
+            "year": 1130,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "黄天荡之战与金军北撤",
         "summary": "完颜宗弼率金军南下追击宋高宗，渡江后沿长江东进；韩世忠以水军封锁黄天荡狭口，梁红玉登楼击鼓指挥宋军反复截击；金军掘开老鹳河夺路北撤，宋军未能彻底歼灭来军但阻止其继续南进。",
         "people": [
           "完颜宗弼",
           "韩世忠",
           "梁红玉",
-          "宋高宗"
+          "宋高宗",
+          "梁氏"
         ],
         "places": [
           "黄天荡",
           "长江",
-          "镇江"
+          "镇江",
+          "建康"
         ],
         "topics": [
           "宋金战争",
           "水战",
           "南渡"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
       }
     ],
     "processActions": [],
@@ -521,6 +654,19 @@
         "id": "jin-1131-heshangyuan",
         "year": 1131,
         "date": "宋绍兴元年（1131）",
+        "temporal": {
+          "start": {
+            "year": 1131,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "和尚原之战阻止金军入蜀",
         "summary": "完颜宗弼从陕西南下，试图越过和尚原打通入蜀道路；吴玠依托山地险隘分层设伏，先用弓弩和滚石迟滞金军，再集中兵力攻击其前锋；金军在夜战和山道争夺中败退，宋军守住大散关以南门户。",
         "people": [
@@ -539,7 +685,8 @@
           "山地防御"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -587,6 +734,19 @@
         "id": "jin-1131-heshangyuan",
         "year": 1131,
         "date": "宋绍兴元年（1131）",
+        "temporal": {
+          "start": {
+            "year": 1131,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "和尚原之战阻止金军入蜀",
         "summary": "完颜宗弼从陕西南下，试图越过和尚原打通入蜀道路；吴玠依托山地险隘分层设伏，先用弓弩和滚石迟滞金军，再集中兵力攻击其前锋；金军在夜战和山道争夺中败退，宋军守住大散关以南门户。",
         "people": [
@@ -605,7 +765,8 @@
           "山地防御"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -653,6 +814,19 @@
         "id": "jin-1140-shunchang",
         "year": 1140,
         "date": "宋绍兴十年（1140）",
+        "temporal": {
+          "start": {
+            "year": 1140,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "顺昌大捷击退金军南侵",
         "summary": "完颜宗弼在河南击破宋军后南下，刘锜率八字军退守顺昌并关闭城门；宋军利用雨季、城壕和夜袭削弱金军骑兵，连续出城袭击其营地；金军无法攻城且战马疲惫，撤回北方，顺昌成为宋军反攻的起点。",
         "people": [
@@ -670,7 +844,8 @@
           "反攻"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -714,6 +889,19 @@
         "id": "jin-1140-yancheng",
         "year": 1140,
         "date": "宋绍兴十年（1140）",
+        "temporal": {
+          "start": {
+            "year": 1140,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "郾城之战岳家军击破金军主力",
         "summary": "完颜宗弼集中拐子马和铁浮图进攻郾城，企图在平原迫使岳家军决战；岳飞把骑兵和步军分组，命杨再兴等先冲击金军侧翼，再以长兵器破坏重骑队形；金军主力撤离郾城，宋军继续向颍昌推进。",
         "people": [
@@ -732,7 +920,8 @@
           "岳家军"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -780,6 +969,19 @@
         "id": "jin-1140-yingchang",
         "year": 1140,
         "date": "宋绍兴十年（1140）",
+        "temporal": {
+          "start": {
+            "year": 1140,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "颍昌之战宋军再胜后收兵",
         "summary": "金军在郾城失利后转攻颍昌，王贵率宋军据城迎战；岳云带骑兵突入金军阵地，宋军步骑协同击破金军前锋并斩获其将；宋高宗随后命岳飞班师，宋军的连续胜势没有转化为收复东京。",
         "people": [
@@ -800,7 +1002,8 @@
           "班师"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -856,6 +1059,19 @@
         "id": "jin-1140-yingchang",
         "year": 1140,
         "date": "宋绍兴十年（1140）",
+        "temporal": {
+          "start": {
+            "year": 1140,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "颍昌之战宋军再胜后收兵",
         "summary": "金军在郾城失利后转攻颍昌，王贵率宋军据城迎战；岳云带骑兵突入金军阵地，宋军步骑协同击破金军前锋并斩获其将；宋高宗随后命岳飞班师，宋军的连续胜势没有转化为收复东京。",
         "people": [
@@ -876,7 +1092,8 @@
           "班师"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -932,6 +1149,19 @@
         "id": "jin-1161-tangdao",
         "year": 1161,
         "date": "宋绍兴三十一年（1161）",
+        "temporal": {
+          "start": {
+            "year": 1161,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "唐岛海战切断金军海上攻势",
         "summary": "完颜亮为南侵调集战船并令水军由山东沿海南下；宋将李宝率海船从明州北上，在唐岛附近用火攻突入金军船队；金军战船和粮运受损，宋军控制海上通道并与采石方向的陆战共同阻止南侵。",
         "people": [
@@ -949,7 +1179,8 @@
           "火攻"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -990,28 +1221,51 @@
     },
     "story": [
       {
-        "id": "jin-1164-longxing",
+        "id": "jin-1164-huainan-peace-negotiation",
         "year": 1164,
-        "date": "宋隆兴二年（1164）",
-        "title": "隆兴和议重新确定宋金边界",
-        "summary": "宋孝宗在符离战败后仍准备北伐，金世宗则需要稳定南部边境和国内政局；双方使者围绕称臣、岁币与边界反复交涉，最终把宋金关系调整为叔侄名分；宋朝减少岁币并收回部分失地，淮河—大散关一线重新成为长期边界。",
+        "date": "1164年",
+        "temporal": {
+          "start": {
+            "year": 1164,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "淮南议和与隆兴换约",
+        "summary": "1164年正月，宋孝宗在隆兴北伐失利后命汤思退等改议和；宋使抵金营，提出以淮河为界、恢复通使；金世宗命仆散忠义等索还海州、泗州并要求宋改称侄；宋廷围绕称谓与岁币争执；张浚主战意见未获采用；金军以占领地为谈判筹码而未渡江追击；宋方接受撤军和岁币条件；双方在当年换约，宋金战线由濠州方向退回淮河一带；1164年正月，宋孝宗在隆兴府接到北伐诸军失利的奏报，罢张浚都督，命汤思退主持与金交涉。",
         "people": [
+          "宋孝宗赵昚",
+          "金世宗完颜雍",
+          "张浚",
           "宋孝宗",
           "金世宗",
-          "张浚"
+          "赵昚"
         ],
         "places": [
           "隆兴",
           "淮河",
-          "大散关"
+          "宋金边境",
+          "大散关",
+          "临安",
+          "金中都"
         ],
         "topics": [
-          "和议",
+          "隆兴和议",
           "宋金关系",
-          "边界"
+          "边界",
+          "和议",
+          "外交",
+          "宋金"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 6,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1062,49 +1316,120 @@
     },
     "story": [
       {
-        "id": "jin-1164-longxing",
+        "id": "jin-1164-huainan-peace-negotiation",
         "year": 1164,
-        "date": "宋隆兴二年（1164）",
-        "title": "隆兴和议重新确定宋金边界",
-        "summary": "宋孝宗在符离战败后仍准备北伐，金世宗则需要稳定南部边境和国内政局；双方使者围绕称臣、岁币与边界反复交涉，最终把宋金关系调整为叔侄名分；宋朝减少岁币并收回部分失地，淮河—大散关一线重新成为长期边界。",
+        "date": "1164年",
+        "temporal": {
+          "start": {
+            "year": 1164,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "淮南议和与隆兴换约",
+        "summary": "1164年正月，宋孝宗在隆兴北伐失利后命汤思退等改议和；宋使抵金营，提出以淮河为界、恢复通使；金世宗命仆散忠义等索还海州、泗州并要求宋改称侄；宋廷围绕称谓与岁币争执；张浚主战意见未获采用；金军以占领地为谈判筹码而未渡江追击；宋方接受撤军和岁币条件；双方在当年换约，宋金战线由濠州方向退回淮河一带；1164年正月，宋孝宗在隆兴府接到北伐诸军失利的奏报，罢张浚都督，命汤思退主持与金交涉。",
         "people": [
+          "宋孝宗赵昚",
+          "金世宗完颜雍",
+          "张浚",
           "宋孝宗",
           "金世宗",
-          "张浚"
+          "赵昚"
         ],
         "places": [
           "隆兴",
           "淮河",
-          "大散关"
+          "宋金边境",
+          "大散关",
+          "临安",
+          "金中都"
         ],
         "topics": [
-          "和议",
+          "隆兴和议",
           "宋金关系",
-          "边界"
+          "边界",
+          "和议",
+          "外交",
+          "宋金"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 6,
+        "major": true,
+        "kind": "point"
       },
       {
-        "id": "jin-1189-zhangzong",
-        "year": 1189,
-        "date": "金大定二十九年（1189）",
-        "title": "金章宗即位与承继调整",
-        "summary": "金世宗去世后，皇太孙完颜璟在中都即位；新君沿用世宗时期的部分行政与女真政治安排，同时处理宗室、后族和汉官之间的权力关系；章宗即位使金朝由长期休养的世宗时代转入新的文治与对外防务阶段。",
+        "id": "jin-1173-nvzhen-jinshi-ke",
+        "year": 1173,
+        "date": "金大定十三年（1173）",
+        "temporal": {
+          "start": {
+            "year": 1173,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金设女真进士科",
+        "summary": "金世宗在大定十三年始设女真进士科，以女真大字出题并试策论；徒单镒等中选者被授官职，女真贵族子弟自此有了以本族文字参加科举、进入仕途的正式途径。",
         "people": [
-          "金世宗",
-          "金章宗"
+          "金世宗"
+        ],
+        "places": [
+          "中都"
+        ],
+        "topics": [
+          "制度",
+          "科举",
+          "女真"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1183-fangmian-er-shui-hu",
+        "year": 1183,
+        "date": "金大定二十三年（1183）",
+        "temporal": {
+          "start": {
+            "year": 1183,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金世宗放免二税户",
+        "summary": "金世宗在大定二十三年下诏放免部分二税户为民，辽代遗留的投下与寺院户不再向双主纳租；这些户口重新编入州县，按民户承担赋役。",
+        "people": [
+          "金世宗"
         ],
         "places": [
           "中都",
-          "上京会宁府"
+          "辽东"
         ],
         "topics": [
-          "继承",
-          "宫廷政治",
-          "金朝制度"
+          "制度",
+          "赋役",
+          "社会"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1164,32 +1489,58 @@
     },
     "story": [
       {
-        "id": "jin-1189-zhangzong",
-        "year": 1189,
-        "date": "金大定二十九年（1189）",
-        "title": "金章宗即位与承继调整",
-        "summary": "金世宗去世后，皇太孙完颜璟在中都即位；新君沿用世宗时期的部分行政与女真政治安排，同时处理宗室、后族和汉官之间的权力关系；章宗即位使金朝由长期休养的世宗时代转入新的文治与对外防务阶段。",
+        "id": "jin-1193-zheng-wang-yong-dao",
+        "year": 1193,
+        "date": "明昌四年",
+        "temporal": {
+          "start": {
+            "year": 1193,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金章宗诛郑王允蹈谋逆",
+        "summary": "金章宗明昌四年郑王完颜永蹈谋篡事泄家奴告发逮治诛死朝廷由是益疑诸王增置司马检察府僚出入以严宗室防微杜渐",
         "people": [
-          "金世宗",
           "金章宗"
         ],
         "places": [
-          "中都",
-          "上京会宁府"
+          "中都"
         ],
         "topics": [
-          "继承",
-          "宫廷政治",
-          "金朝制度"
+          "宗室",
+          "法制",
+          "政治"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "jin-1201-taihe-code",
         "year": 1201,
         "date": "金泰和元年（1201）",
+        "temporal": {
+          "start": {
+            "year": 1201,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "《泰和律义》编成，次年颁行",
-        "summary": "金章宗命中书、刑部和律学官员汇集旧律与历次诏令；官员逐条校订刑名、诉讼和官制条文，泰和元年编成《泰和律义》及相关令格式；泰和二年五月朝廷才正式颁行新律，州县司法随后改按统一条文办理案件。",
+        "summary": "泰和元年，金廷修成《泰和律义》三十卷，并编成《律令》《新定敕条》《六部格式》等；新书分十二篇、五百六十三条，书成后朝廷下诏于次年五月颁行。",
         "people": [
           "金章宗"
         ],
@@ -1202,29 +1553,9 @@
           "制度",
           "行政"
         ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "jin-1208-weishao",
-        "year": 1208,
-        "date": "金至大安四年（1208）",
-        "title": "卫绍王即位与金朝中枢换班",
-        "summary": "金章宗无子去世后，宗室拥立卫绍王完颜永济继位；新君调整章宗旧臣和外戚的职权，试图以宗室资历维持中都朝廷；蒙古势力在北方继续扩张，继承更替使金朝面对外部压力时出现新的决策层。",
-        "people": [
-          "金章宗",
-          "卫绍王"
-        ],
-        "places": [
-          "中都",
-          "金朝北部边境"
-        ],
-        "topics": [
-          "继承",
-          "宗室",
-          "北方边防"
-        ],
-        "sourceCount": 2
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1267,29 +1598,7 @@
       "legacy": "卫绍王在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
       "sourceNote": "人物页沿用事件页所列史料入口，共涉及1个可复核来源。"
     },
-    "story": [
-      {
-        "id": "jin-1208-weishao",
-        "year": 1208,
-        "date": "金至大安四年（1208）",
-        "title": "卫绍王即位与金朝中枢换班",
-        "summary": "金章宗无子去世后，宗室拥立卫绍王完颜永济继位；新君调整章宗旧臣和外戚的职权，试图以宗室资历维持中都朝廷；蒙古势力在北方继续扩张，继承更替使金朝面对外部压力时出现新的决策层。",
-        "people": [
-          "金章宗",
-          "卫绍王"
-        ],
-        "places": [
-          "中都",
-          "金朝北部边境"
-        ],
-        "topics": [
-          "继承",
-          "宗室",
-          "北方边防"
-        ],
-        "sourceCount": 2
-      }
-    ],
+    "story": [],
     "processActions": [],
     "connections": [
       {
@@ -1330,9 +1639,22 @@
       {
         "id": "jin-1224-aizong",
         "year": 1224,
-        "date": "金正大元年（1224）",
-        "title": "金哀宗即位与迁都危机前夜",
-        "summary": "金宣宗在南京开封去世后，皇太子完颜守绪即位为哀宗；新君继承了与蒙古长期作战、南宋关系紧张和财政紧缩的三重压力；哀宗先整顿中都、南京之间的军政调度，随后试图以和宋、守关和迁徙来延缓金朝崩解。",
+        "date": "金元光二年十二月",
+        "temporal": {
+          "start": {
+            "year": 1224,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金哀宗继位",
+        "summary": "金宣宗去世后，皇太子完颜守绪于元光二年十二月即皇帝位，是为金哀宗；新朝后改元正大，金廷继续在南京开封署理军国政事。",
         "people": [
           "金宣宗",
           "金哀宗"
@@ -1347,8 +1669,9 @@
           "蒙古战争",
           "财政危机"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 1,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1392,6 +1715,19 @@
         "id": "jin-1232-sanfengshan",
         "year": 1232,
         "date": "金正大九年（1232）",
+        "temporal": {
+          "start": {
+            "year": 1232,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "三峰山之战金军主力覆败",
         "summary": "金哀宗从南京开封调集援军，完颜合达、移剌蒲阿率军北上迎击蒙古；拖雷军利用严寒、雪地和连续袭扰消耗金军，金军在三峰山附近被迫展开疲惫的决战；金军主力崩溃后，蒙古军重新包围南京，金朝失去在河南组织大规模野战的能力。",
         "people": [
@@ -1411,7 +1747,8 @@
           "金朝覆亡"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1463,6 +1800,19 @@
         "id": "jin-1232-sanfengshan",
         "year": 1232,
         "date": "金正大九年（1232）",
+        "temporal": {
+          "start": {
+            "year": 1232,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "三峰山之战金军主力覆败",
         "summary": "金哀宗从南京开封调集援军，完颜合达、移剌蒲阿率军北上迎击蒙古；拖雷军利用严寒、雪地和连续袭扰消耗金军，金军在三峰山附近被迫展开疲惫的决战；金军主力崩溃后，蒙古军重新包围南京，金朝失去在河南组织大规模野战的能力。",
         "people": [
@@ -1482,7 +1832,8 @@
           "金朝覆亡"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1534,6 +1885,19 @@
         "id": "jin-1232-sanfengshan",
         "year": 1232,
         "date": "金正大九年（1232）",
+        "temporal": {
+          "start": {
+            "year": 1232,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "三峰山之战金军主力覆败",
         "summary": "金哀宗从南京开封调集援军，完颜合达、移剌蒲阿率军北上迎击蒙古；拖雷军利用严寒、雪地和连续袭扰消耗金军，金军在三峰山附近被迫展开疲惫的决战；金军主力崩溃后，蒙古军重新包围南京，金朝失去在河南组织大规模野战的能力。",
         "people": [
@@ -1553,7 +1917,8 @@
           "金朝覆亡"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1609,13 +1974,23 @@
     "story": [
       {
         "id": "jin-eastern-liao-1213-liaodong-founding",
-        "regimeIds": [
-          "eastern-liao"
-        ],
         "year": 1213,
         "date": "1213年三月",
+        "temporal": {
+          "start": {
+            "year": 1213,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "耶律留哥受推为王并建东辽",
-        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；金朝继而令辽东宣抚蒲鲜万奴率军进攻，双方在归仁县北河交战；留哥军击败来军，迫使万奴收散卒奔东京；随后安东同知阿憐遣使归附，东辽控制的州郡扩大；留哥又以咸平为中京，形成带有官号、都城和统属州郡的政权框架；此事也把辽东局势由金朝边防问题推进为蒙古、金、东辽三方互动的区域政治格局。",
+        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；",
         "people": [
           "耶律留哥",
           "耶律耶的",
@@ -1636,17 +2011,32 @@
           "金末叛乱",
           "契丹遗民"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "eastern-liao"
+        ]
       },
       {
         "id": "jin-dong-xia-1215-dazhen-founding",
-        "regimeIds": [
-          "dong-xia"
-        ],
         "year": 1215,
         "date": "1215年十月",
+        "temporal": {
+          "start": {
+            "year": 1215,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "蒲鲜万奴据辽东称天王建大真",
-        "summary": "1215年十月，原任金朝辽东宣抚的蒲鲜万奴据辽东自立，称天王；他以“大真”为国号，并改元天泰；这一建号发生在金朝中都失守、朝廷南迁、辽东与中原联络受损的背景下；万奴此前本奉金命与耶律留哥争夺辽东，战败后仍掌握军队和地方资源；称王建号使其与金朝的臣属关系正式断裂；其政权一度向蒙古表示归附并送子为质，次年后局势再变；此事不是单纯换取年号，而是辽东金军统帅在战争压力下以都城、军队和年号建立独立政权的转折；关于“东夏”是否为该政权自称。",
+        "summary": "1215年十月，原任金朝辽东宣抚的蒲鲜万奴据辽东自立，称天王；他以“大真”为国号，并改元天泰；这一建号发生在金朝中都失守、朝廷南迁、辽东与中原联络受损的背景下；万奴此前本奉金命与耶律留哥争夺辽东，战败后仍掌握军队和地方资源；称王建号使其与金朝的臣属关系正式断裂；其政权一度向蒙古表示归附并送子为质，次年后局势再变；",
         "people": [
           "蒲鲜万奴",
           "耶律留哥",
@@ -1665,7 +2055,12 @@
           "金蒙战争",
           "辽东军政"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "dong-xia"
+        ]
       }
     ],
     "processActions": [],
@@ -1728,13 +2123,23 @@
     "story": [
       {
         "id": "jin-eastern-liao-1213-liaodong-founding",
-        "regimeIds": [
-          "eastern-liao"
-        ],
         "year": 1213,
         "date": "1213年三月",
+        "temporal": {
+          "start": {
+            "year": 1213,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "耶律留哥受推为王并建东辽",
-        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；金朝继而令辽东宣抚蒲鲜万奴率军进攻，双方在归仁县北河交战；留哥军击败来军，迫使万奴收散卒奔东京；随后安东同知阿憐遣使归附，东辽控制的州郡扩大；留哥又以咸平为中京，形成带有官号、都城和统属州郡的政权框架；此事也把辽东局势由金朝边防问题推进为蒙古、金、东辽三方互动的区域政治格局。",
+        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；",
         "people": [
           "耶律留哥",
           "耶律耶的",
@@ -1755,7 +2160,12 @@
           "金末叛乱",
           "契丹遗民"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "eastern-liao"
+        ]
       }
     ],
     "processActions": [],
@@ -1810,13 +2220,23 @@
     "story": [
       {
         "id": "jin-eastern-liao-1213-liaodong-founding",
-        "regimeIds": [
-          "eastern-liao"
-        ],
         "year": 1213,
         "date": "1213年三月",
+        "temporal": {
+          "start": {
+            "year": 1213,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "耶律留哥受推为王并建东辽",
-        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；金朝继而令辽东宣抚蒲鲜万奴率军进攻，双方在归仁县北河交战；留哥军击败来军，迫使万奴收散卒奔东京；随后安东同知阿憐遣使归附，东辽控制的州郡扩大；留哥又以咸平为中京，形成带有官号、都城和统属州郡的政权框架；此事也把辽东局势由金朝边防问题推进为蒙古、金、东辽三方互动的区域政治格局。",
+        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；",
         "people": [
           "耶律留哥",
           "耶律耶的",
@@ -1837,7 +2257,12 @@
           "金末叛乱",
           "契丹遗民"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "eastern-liao"
+        ]
       }
     ],
     "processActions": [],
@@ -1897,13 +2322,23 @@
     "story": [
       {
         "id": "jin-eastern-liao-1213-liaodong-founding",
-        "regimeIds": [
-          "eastern-liao"
-        ],
         "year": 1213,
         "date": "1213年三月",
+        "temporal": {
+          "start": {
+            "year": 1213,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "耶律留哥受推为王并建东辽",
-        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；金朝继而令辽东宣抚蒲鲜万奴率军进攻，双方在归仁县北河交战；留哥军击败来军，迫使万奴收散卒奔东京；随后安东同知阿憐遣使归附，东辽控制的州郡扩大；留哥又以咸平为中京，形成带有官号、都城和统属州郡的政权框架；此事也把辽东局势由金朝边防问题推进为蒙古、金、东辽三方互动的区域政治格局。",
+        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；",
         "people": [
           "耶律留哥",
           "耶律耶的",
@@ -1924,17 +2359,32 @@
           "金末叛乱",
           "契丹遗民"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "eastern-liao"
+        ]
       },
       {
         "id": "jin-dong-xia-1215-dazhen-founding",
-        "regimeIds": [
-          "dong-xia"
-        ],
         "year": 1215,
         "date": "1215年十月",
+        "temporal": {
+          "start": {
+            "year": 1215,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "蒲鲜万奴据辽东称天王建大真",
-        "summary": "1215年十月，原任金朝辽东宣抚的蒲鲜万奴据辽东自立，称天王；他以“大真”为国号，并改元天泰；这一建号发生在金朝中都失守、朝廷南迁、辽东与中原联络受损的背景下；万奴此前本奉金命与耶律留哥争夺辽东，战败后仍掌握军队和地方资源；称王建号使其与金朝的臣属关系正式断裂；其政权一度向蒙古表示归附并送子为质，次年后局势再变；此事不是单纯换取年号，而是辽东金军统帅在战争压力下以都城、军队和年号建立独立政权的转折；关于“东夏”是否为该政权自称。",
+        "summary": "1215年十月，原任金朝辽东宣抚的蒲鲜万奴据辽东自立，称天王；他以“大真”为国号，并改元天泰；这一建号发生在金朝中都失守、朝廷南迁、辽东与中原联络受损的背景下；万奴此前本奉金命与耶律留哥争夺辽东，战败后仍掌握军队和地方资源；称王建号使其与金朝的臣属关系正式断裂；其政权一度向蒙古表示归附并送子为质，次年后局势再变；",
         "people": [
           "蒲鲜万奴",
           "耶律留哥",
@@ -1953,7 +2403,12 @@
           "金蒙战争",
           "辽东军政"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "dong-xia"
+        ]
       }
     ],
     "processActions": [],
@@ -2016,13 +2471,23 @@
     "story": [
       {
         "id": "jin-eastern-liao-1213-liaodong-founding",
-        "regimeIds": [
-          "eastern-liao"
-        ],
         "year": 1213,
         "date": "1213年三月",
+        "temporal": {
+          "start": {
+            "year": 1213,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "耶律留哥受推为王并建东辽",
-        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；金朝继而令辽东宣抚蒲鲜万奴率军进攻，双方在归仁县北河交战；留哥军击败来军，迫使万奴收散卒奔东京；随后安东同知阿憐遣使归附，东辽控制的州郡扩大；留哥又以咸平为中京，形成带有官号、都城和统属州郡的政权框架；此事也把辽东局势由金朝边防问题推进为蒙古、金、东辽三方互动的区域政治格局。",
+        "summary": "1213年三月，辽东契丹首领耶律留哥在金朝北边千户的旧身份之外，联合耶律耶的等人所聚部众，接受众人推举为王；参与推戴者同时安排姚里氏为妃，并分授耶厮不、坡沙、僧家奴、耶的、李家奴等郡王、丞相、元帅、尚书等名号；新政权明确以“辽”为国号，而非仅以流动作战的部众自居；其初期据点与活动范围在隆安、韩州及辽东各州郡之间；面对金朝的招降与征讨，留哥没有接受青狗所持的重禄招降；",
         "people": [
           "耶律留哥",
           "耶律耶的",
@@ -2043,7 +2508,12 @@
           "金末叛乱",
           "契丹遗民"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "eastern-liao"
+        ]
       }
     ],
     "processActions": [],
@@ -2098,13 +2568,23 @@
     "story": [
       {
         "id": "jin-dong-xia-1215-dazhen-founding",
-        "regimeIds": [
-          "dong-xia"
-        ],
         "year": 1215,
         "date": "1215年十月",
+        "temporal": {
+          "start": {
+            "year": 1215,
+            "month": 10,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "蒲鲜万奴据辽东称天王建大真",
-        "summary": "1215年十月，原任金朝辽东宣抚的蒲鲜万奴据辽东自立，称天王；他以“大真”为国号，并改元天泰；这一建号发生在金朝中都失守、朝廷南迁、辽东与中原联络受损的背景下；万奴此前本奉金命与耶律留哥争夺辽东，战败后仍掌握军队和地方资源；称王建号使其与金朝的臣属关系正式断裂；其政权一度向蒙古表示归附并送子为质，次年后局势再变；此事不是单纯换取年号，而是辽东金军统帅在战争压力下以都城、军队和年号建立独立政权的转折；关于“东夏”是否为该政权自称。",
+        "summary": "1215年十月，原任金朝辽东宣抚的蒲鲜万奴据辽东自立，称天王；他以“大真”为国号，并改元天泰；这一建号发生在金朝中都失守、朝廷南迁、辽东与中原联络受损的背景下；万奴此前本奉金命与耶律留哥争夺辽东，战败后仍掌握军队和地方资源；称王建号使其与金朝的臣属关系正式断裂；其政权一度向蒙古表示归附并送子为质，次年后局势再变；",
         "people": [
           "蒲鲜万奴",
           "耶律留哥",
@@ -2123,7 +2603,12 @@
           "金蒙战争",
           "辽东军政"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "dong-xia"
+        ]
       }
     ],
     "processActions": [],
@@ -2175,6 +2660,19 @@
         "id": "jin-1150-hailing-usurps-xizong",
         "year": 1150,
         "date": "1150年（金天德二年）",
+        "temporal": {
+          "start": {
+            "year": 1150,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "完颜亮弑金熙宗，改元天德",
         "summary": "皇统末年，金熙宗猜忌嗜杀；宗室完颜亮先在中京经营人脉，并与萧裕、唐括辩等人谋划废立；1150年，内应控制宫门与符钥，完颜亮得以进入宫禁；熙宗被杀后，政变集团迅速处置可能反对的宗室和官员，防止中枢出现并立；完颜亮随即即位并改元天德，以新年号和封授把武力夺位转化为朝廷文书上的新政权；涉及死亡时日的异文。",
         "people": [
@@ -2194,7 +2692,9 @@
           "皇位继承",
           "宫廷禁卫"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2250,6 +2750,19 @@
         "id": "jin-1150-hailing-usurps-xizong",
         "year": 1150,
         "date": "1150年（金天德二年）",
+        "temporal": {
+          "start": {
+            "year": 1150,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "完颜亮弑金熙宗，改元天德",
         "summary": "皇统末年，金熙宗猜忌嗜杀；宗室完颜亮先在中京经营人脉，并与萧裕、唐括辩等人谋划废立；1150年，内应控制宫门与符钥，完颜亮得以进入宫禁；熙宗被杀后，政变集团迅速处置可能反对的宗室和官员，防止中枢出现并立；完颜亮随即即位并改元天德，以新年号和封授把武力夺位转化为朝廷文书上的新政权；涉及死亡时日的异文。",
         "people": [
@@ -2269,7 +2782,9 @@
           "皇位继承",
           "宫廷禁卫"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2325,6 +2840,19 @@
         "id": "jin-1150-hailing-usurps-xizong",
         "year": 1150,
         "date": "1150年（金天德二年）",
+        "temporal": {
+          "start": {
+            "year": 1150,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "完颜亮弑金熙宗，改元天德",
         "summary": "皇统末年，金熙宗猜忌嗜杀；宗室完颜亮先在中京经营人脉，并与萧裕、唐括辩等人谋划废立；1150年，内应控制宫门与符钥，完颜亮得以进入宫禁；熙宗被杀后，政变集团迅速处置可能反对的宗室和官员，防止中枢出现并立；完颜亮随即即位并改元天德，以新年号和封授把武力夺位转化为朝廷文书上的新政权；涉及死亡时日的异文。",
         "people": [
@@ -2344,7 +2872,9 @@
           "皇位继承",
           "宫廷禁卫"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2410,9 +2940,22 @@
       {
         "id": "jin-1189-daan-palace-succession",
         "year": 1189,
-        "date": "1189年",
-        "title": "大安殿受册与章宗即位",
-        "summary": "1189年正月，金世宗在中都去世；皇太孙完颜璟奉遗命入大安殿受册；徒单克宁等宗室与尚书省大臣主持丧仪和传位；中都宿卫封守宫门，未出现争位军队；完颜璟改元明昌，成为金章宗；宋光宗朝收到讣告后遣使吊祭并维持淮北守备；章宗保留世宗重臣以安中枢；当年继承以遗诏和朝会完成，未改变宋金边界；1189年正月，金世宗完颜雍在中都去世，宫中依遗命迎皇太孙完颜璟入大安殿。徒单克宁等宗室与尚书省官员先封守宫门、传告百官，防止丧期出现私自拥立。中都宿卫服从诏令，未有宗王以军队争夺皇位；完颜璟在大安殿受册即皇帝位，百官依次入朝，金廷以新君名义发布赦令。世宗旧臣留在尚书省和枢密院，未被大批撤换；宗室接受册命，未提出另立人选。即位礼把原先的皇太孙身份转为可对内发布诏令的章宗皇帝。",
+        "date": "金大定二十九年正月（1189）",
+        "temporal": {
+          "start": {
+            "year": 1189,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金章宗继位",
+        "summary": "大定二十九年正月，金世宗去世，皇太孙完颜璟在梓宫前即位；金廷随即诏告中外，迁世宗梓宫于大安殿，并向宋、高丽、西夏报丧。",
         "people": [
           "金章宗完颜璟",
           "金世宗完颜雍",
@@ -2428,37 +2971,28 @@
           "中都政治"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "jin-1201-zhangzong-law-compilation",
-        "year": 1201,
-        "date": "1201年",
-        "title": "章宗命修泰和律义",
-        "summary": "1201年，金章宗命尚书省、御史台与刑部整理泰和年间诏敕；中都法官对盗贼、婚姻、户籍、官吏犯罪条款校勘；章宗阅览后令定名《泰和律义》；反对者未能保留互相矛盾的旧例；书成后交有司缮写；1201年完成的是编纂和审定；次年颁行才使各路按新书断狱；1201年春，金章宗在中都命刑部官员取《皇统制》《大定律》及泰和以来诏敕，编为可供断狱的律义。尚书省要求各司交出成案，御史台检核官吏犯罪条目；地方尚未收到新书，只能继续援引旧制，编修工作集中在中都；刑部将盗贼、户婚、田土、官吏赃罪等条文逐项校对，把同案异断的旧例列请裁决。章宗命近臣审阅，要求以律文和诏敕相符为准；主张保留旧例的官员未能阻止删改，法司据此形成可抄录的定本。",
-        "people": [
-          "金章宗完颜璟",
-          "完颜守贞",
-          "金朝法司官员"
-        ],
-        "places": [
-          "中都",
-          "金朝"
-        ],
-        "topics": [
-          "泰和律义",
-          "金代法律",
-          "章宗"
-        ],
-        "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "jin-1208-zhangzong-death-yongji",
         "year": 1208,
-        "date": "1208年",
-        "title": "章宗崩与永济受立",
-        "summary": "1208年十一月，金章宗完颜璟死于中都；皇叔完颜永济由近臣迎入宫中；徒单镒等掌握宿卫、宣读遗诏；百官在大安殿奉永济为帝，是为卫绍王；宋宁宗朝正与金商议嘉定和约，未派军趁丧北进；卫绍王命保留章宗旧臣并换置近侍；金使继续同宋使议岁币和疆界；当年中都完成继承，宋金战事转入和议；1208年十一月，金章宗完颜璟死于中都，近臣和宿卫先封闭宫禁，再迎皇叔完颜永济入宫。徒单镒等宣布遗诏，防止宗室各自调兵；宫门外没有出现拥立别人的军队，永济得以在禁军保护下等待百官朝见；完颜永济在大安殿受百官朝贺，成为卫绍王，尚书省以新帝名义传达赦令和官署留任名单。章宗旧臣没有集体罢官，宿卫仍由中都中枢统辖。宋方得到讣报时，嘉定和议尚在交涉，宋军没有越过边界进攻金营。",
+        "date": "金泰和八年十一月（1208）",
+        "temporal": {
+          "start": {
+            "year": 1208,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金章宗去世，卫绍王继位",
+        "summary": "泰和八年十一月，金章宗去世。元妃李氏、平章政事完颜匡等传遗诏拥立卫王完颜永济；永济举哀后即皇帝位，次日百官在大安殿朝见。",
         "people": [
           "卫绍王完颜永济",
           "金章宗完颜璟",
@@ -2474,7 +3008,8 @@
           "中枢人事"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2533,31 +3068,7 @@
       "legacy": "完颜守贞在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
       "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
     },
-    "story": [
-      {
-        "id": "jin-1201-zhangzong-law-compilation",
-        "year": 1201,
-        "date": "1201年",
-        "title": "章宗命修泰和律义",
-        "summary": "1201年，金章宗命尚书省、御史台与刑部整理泰和年间诏敕；中都法官对盗贼、婚姻、户籍、官吏犯罪条款校勘；章宗阅览后令定名《泰和律义》；反对者未能保留互相矛盾的旧例；书成后交有司缮写；1201年完成的是编纂和审定；次年颁行才使各路按新书断狱；1201年春，金章宗在中都命刑部官员取《皇统制》《大定律》及泰和以来诏敕，编为可供断狱的律义。尚书省要求各司交出成案，御史台检核官吏犯罪条目；地方尚未收到新书，只能继续援引旧制，编修工作集中在中都；刑部将盗贼、户婚、田土、官吏赃罪等条文逐项校对，把同案异断的旧例列请裁决。章宗命近臣审阅，要求以律文和诏敕相符为准；主张保留旧例的官员未能阻止删改，法司据此形成可抄录的定本。",
-        "people": [
-          "金章宗完颜璟",
-          "完颜守贞",
-          "金朝法司官员"
-        ],
-        "places": [
-          "中都",
-          "金朝"
-        ],
-        "topics": [
-          "泰和律义",
-          "金代法律",
-          "章宗"
-        ],
-        "sourceCount": 2,
-        "major": true
-      }
-    ],
+    "story": [],
     "processActions": [],
     "connections": [
       {
@@ -2598,31 +3109,7 @@
       "legacy": "金朝法司官员在本站的故事由1个可定位事件组成；评价与文学形象不替代行动记录。",
       "sourceNote": "人物页沿用事件页所列史料入口，共涉及2个可复核来源。"
     },
-    "story": [
-      {
-        "id": "jin-1201-zhangzong-law-compilation",
-        "year": 1201,
-        "date": "1201年",
-        "title": "章宗命修泰和律义",
-        "summary": "1201年，金章宗命尚书省、御史台与刑部整理泰和年间诏敕；中都法官对盗贼、婚姻、户籍、官吏犯罪条款校勘；章宗阅览后令定名《泰和律义》；反对者未能保留互相矛盾的旧例；书成后交有司缮写；1201年完成的是编纂和审定；次年颁行才使各路按新书断狱；1201年春，金章宗在中都命刑部官员取《皇统制》《大定律》及泰和以来诏敕，编为可供断狱的律义。尚书省要求各司交出成案，御史台检核官吏犯罪条目；地方尚未收到新书，只能继续援引旧制，编修工作集中在中都；刑部将盗贼、户婚、田土、官吏赃罪等条文逐项校对，把同案异断的旧例列请裁决。章宗命近臣审阅，要求以律文和诏敕相符为准；主张保留旧例的官员未能阻止删改，法司据此形成可抄录的定本。",
-        "people": [
-          "金章宗完颜璟",
-          "完颜守贞",
-          "金朝法司官员"
-        ],
-        "places": [
-          "中都",
-          "金朝"
-        ],
-        "topics": [
-          "泰和律义",
-          "金代法律",
-          "章宗"
-        ],
-        "sourceCount": 2,
-        "major": true
-      }
-    ],
+    "story": [],
     "processActions": [],
     "connections": [
       {
@@ -2667,9 +3154,22 @@
       {
         "id": "jin-1208-zhangzong-death-yongji",
         "year": 1208,
-        "date": "1208年",
-        "title": "章宗崩与永济受立",
-        "summary": "1208年十一月，金章宗完颜璟死于中都；皇叔完颜永济由近臣迎入宫中；徒单镒等掌握宿卫、宣读遗诏；百官在大安殿奉永济为帝，是为卫绍王；宋宁宗朝正与金商议嘉定和约，未派军趁丧北进；卫绍王命保留章宗旧臣并换置近侍；金使继续同宋使议岁币和疆界；当年中都完成继承，宋金战事转入和议；1208年十一月，金章宗完颜璟死于中都，近臣和宿卫先封闭宫禁，再迎皇叔完颜永济入宫。徒单镒等宣布遗诏，防止宗室各自调兵；宫门外没有出现拥立别人的军队，永济得以在禁军保护下等待百官朝见；完颜永济在大安殿受百官朝贺，成为卫绍王，尚书省以新帝名义传达赦令和官署留任名单。章宗旧臣没有集体罢官，宿卫仍由中都中枢统辖。宋方得到讣报时，嘉定和议尚在交涉，宋军没有越过边界进攻金营。",
+        "date": "金泰和八年十一月（1208）",
+        "temporal": {
+          "start": {
+            "year": 1208,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金章宗去世，卫绍王继位",
+        "summary": "泰和八年十一月，金章宗去世。元妃李氏、平章政事完颜匡等传遗诏拥立卫王完颜永济；永济举哀后即皇帝位，次日百官在大安殿朝见。",
         "people": [
           "卫绍王完颜永济",
           "金章宗完颜璟",
@@ -2685,7 +3185,8 @@
           "中枢人事"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2732,9 +3233,22 @@
       {
         "id": "jin-1208-zhangzong-death-yongji",
         "year": 1208,
-        "date": "1208年",
-        "title": "章宗崩与永济受立",
-        "summary": "1208年十一月，金章宗完颜璟死于中都；皇叔完颜永济由近臣迎入宫中；徒单镒等掌握宿卫、宣读遗诏；百官在大安殿奉永济为帝，是为卫绍王；宋宁宗朝正与金商议嘉定和约，未派军趁丧北进；卫绍王命保留章宗旧臣并换置近侍；金使继续同宋使议岁币和疆界；当年中都完成继承，宋金战事转入和议；1208年十一月，金章宗完颜璟死于中都，近臣和宿卫先封闭宫禁，再迎皇叔完颜永济入宫。徒单镒等宣布遗诏，防止宗室各自调兵；宫门外没有出现拥立别人的军队，永济得以在禁军保护下等待百官朝见；完颜永济在大安殿受百官朝贺，成为卫绍王，尚书省以新帝名义传达赦令和官署留任名单。章宗旧臣没有集体罢官，宿卫仍由中都中枢统辖。宋方得到讣报时，嘉定和议尚在交涉，宋军没有越过边界进攻金营。",
+        "date": "金泰和八年十一月（1208）",
+        "temporal": {
+          "start": {
+            "year": 1208,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金章宗去世，卫绍王继位",
+        "summary": "泰和八年十一月，金章宗去世。元妃李氏、平章政事完颜匡等传遗诏拥立卫王完颜永济；永济举哀后即皇帝位，次日百官在大安殿朝见。",
         "people": [
           "卫绍王完颜永济",
           "金章宗完颜璟",
@@ -2750,7 +3264,8 @@
           "中枢人事"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2764,5 +3279,1756 @@
         "count": 1
       }
     ]
+  },
+  "jin-person-7862": {
+    "profile": {
+      "id": "jin-person-7862",
+      "name": "完颜阿骨打",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜阿骨打在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-7862",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜阿骨打在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1114-chuhedian",
+        "year": 1114,
+        "date": "辽天庆四年·十一月",
+        "temporal": {
+          "start": {
+            "year": 1114,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "出河店之战",
+        "summary": "辽天祚帝调兵进攻女真，完颜阿骨打率骑兵趁混同江结冰渡河，在出河店突袭辽军；辽军溃败后，女真部落纷纷归附，阿骨打继续向辽边地推进。",
+        "people": [
+          "完颜阿骨打",
+          "辽天祚帝"
+        ],
+        "places": [
+          "出河店",
+          "混同江"
+        ],
+        "topics": [
+          "战争",
+          "女真",
+          "反辽"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1114-ningjiangzhou",
+        "year": 1114,
+        "date": "辽天庆四年·九月",
+        "temporal": {
+          "start": {
+            "year": 1114,
+            "month": 9,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "宁江州之战与女真起兵",
+        "summary": "完颜阿骨打以追索叛人和交涉为名出兵，率女真军在宁江州击败辽军；战后辽军退却，阿骨打获得更多部落响应，起兵由部落冲突转为公开反辽战争。",
+        "people": [
+          "完颜阿骨打"
+        ],
+        "places": [
+          "宁江州",
+          "鸭子河"
+        ],
+        "topics": [
+          "起兵",
+          "女真",
+          "反辽"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1120-shangjing",
+        "year": 1120,
+        "date": "辽天庆十年·五月",
+        "temporal": {
+          "start": {
+            "year": 1120,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金军攻取辽上京",
+        "summary": "金军攻入辽上京临潢府，辽天祚帝离开上京转往西京；上京的宫府、军储和交通线改由金军控制，辽朝北部都城之间的联系被切断。",
+        "people": [
+          "完颜阿骨打",
+          "辽天祚帝"
+        ],
+        "places": [
+          "上京临潢府",
+          "辽中京"
+        ],
+        "topics": [
+          "战争",
+          "灭辽"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-6ba8": {
+    "profile": {
+      "id": "jin-person-6ba8",
+      "name": "辽天祚帝",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "辽天祚帝在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-6ba8",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "辽天祚帝在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1114-chuhedian",
+        "year": 1114,
+        "date": "辽天庆四年·十一月",
+        "temporal": {
+          "start": {
+            "year": 1114,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "出河店之战",
+        "summary": "辽天祚帝调兵进攻女真，完颜阿骨打率骑兵趁混同江结冰渡河，在出河店突袭辽军；辽军溃败后，女真部落纷纷归附，阿骨打继续向辽边地推进。",
+        "people": [
+          "完颜阿骨打",
+          "辽天祚帝"
+        ],
+        "places": [
+          "出河店",
+          "混同江"
+        ],
+        "topics": [
+          "战争",
+          "女真",
+          "反辽"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1120-shangjing",
+        "year": 1120,
+        "date": "辽天庆十年·五月",
+        "temporal": {
+          "start": {
+            "year": 1120,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金军攻取辽上京",
+        "summary": "金军攻入辽上京临潢府，辽天祚帝离开上京转往西京；上京的宫府、军储和交通线改由金军控制，辽朝北部都城之间的联系被切断。",
+        "people": [
+          "完颜阿骨打",
+          "辽天祚帝"
+        ],
+        "places": [
+          "上京临潢府",
+          "辽中京"
+        ],
+        "topics": [
+          "战争",
+          "灭辽"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-c293": {
+    "profile": {
+      "id": "jin-person-c293",
+      "name": "完颜娄室",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜娄室在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-c293",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜娄室在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-5479": {
+    "profile": {
+      "id": "jin-person-5479",
+      "name": "金太宗",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金太宗在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-5479",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金太宗在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1133-nuzhen-sanju-handi",
+        "year": 1133,
+        "date": "天会十一年秋",
+        "temporal": {
+          "start": {
+            "year": 1133,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金太宗徙女真土人散居汉地",
+        "summary": "金太宗天会十一年秋诏尽起女真土人散居中原汉地惟金主与将相亲卫之家得留于上京置屯田军与汉民杂处计户授田镇抚州县",
+        "people": [
+          "金太宗"
+        ],
+        "places": [
+          "上京会宁府",
+          "河北",
+          "河东"
+        ],
+        "topics": [
+          "人口迁徙",
+          "屯田",
+          "民族"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-0c5f": {
+    "profile": {
+      "id": "jin-person-0c5f",
+      "name": "金熙宗完颜亶",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金熙宗完颜亶在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-0c5f",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金熙宗完颜亶在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1135-xizong-gaige",
+        "year": 1135,
+        "date": "金天会十三年—皇统年间（1135—1149）",
+        "temporal": {
+          "start": {
+            "year": 1135,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1149,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金熙宗汉化改革",
+        "summary": "金熙宗完颜亶即位后，金廷改用尚书省等汉官机构，修定朝会、冠服和册礼；中枢文书、地方州县与女真旧制同时运行，金朝由早期部落军事统治转入更固定的官僚体制。",
+        "people": [
+          "金熙宗完颜亶"
+        ],
+        "places": [
+          "上京会宁府",
+          "燕京"
+        ],
+        "topics": [
+          "改革",
+          "汉化",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-9404": {
+    "profile": {
+      "id": "jin-person-9404",
+      "name": "完颜亮",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜亮在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-9404",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜亮在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1149-taihe-gaige",
+        "year": 1149,
+        "date": "金海陵王·天德元年",
+        "temporal": {
+          "start": {
+            "year": 1149,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "海陵王改制与中央集权",
+        "summary": "完颜亮弑熙宗即位后，大肆诛杀宗室、改革官制，将金朝的政治中心从上京迁至燕京；他的改革强化了中央集权，但也激化了内部矛盾。",
+        "people": [
+          "完颜亮"
+        ],
+        "places": [
+          "上京会宁府",
+          "燕京"
+        ],
+        "topics": [
+          "改革",
+          "中央集权",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1156-zhenglong-nanfa",
+        "year": 1156,
+        "date": "金正隆六年·九月",
+        "temporal": {
+          "start": {
+            "year": 1156,
+            "month": 9,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "完颜亮大举南侵",
+        "summary": "完颜亮以南宋未归还失地和宋金边界为由调集诸路军马，水陆军队分别向淮河、长江推进；金军在采石、瓜洲一带准备渡江，南宋沿江布置水师和守军。",
+        "people": [
+          "完颜亮"
+        ],
+        "places": [
+          "采石",
+          "瓜洲",
+          "长江",
+          "和州"
+        ],
+        "topics": [
+          "宋金战争",
+          "南侵",
+          "军事"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-4b22": {
+    "profile": {
+      "id": "jin-person-4b22",
+      "name": "金世宗完颜雍",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金世宗完颜雍在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-4b22",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金世宗完颜雍在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1161-shizong-qinzheng",
+        "year": 1161,
+        "date": "金大定元年—大定二十九年（1161—1189）",
+        "temporal": {
+          "start": {
+            "year": 1161,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1189,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金世宗大定之治",
+        "summary": "金世宗完颜雍在位期间推行休养生息、整顿吏治、发展农业、尊崇儒学，史称大定之治；金朝进入全盛期，与南宋保持长期和平。",
+        "people": [
+          "金世宗完颜雍"
+        ],
+        "places": [
+          "中都",
+          "金朝州县"
+        ],
+        "topics": [
+          "政治",
+          "经济",
+          "治世"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1165-dading-anliu",
+        "year": 1165,
+        "date": "金大定五年·前后",
+        "temporal": {
+          "start": {
+            "year": 1165,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "金世宗整顿吏治与用人",
+        "summary": "金世宗要求地方官核实户口、田亩和刑狱，派遣使者巡行州县；官员升黜逐渐与廉能、治绩和赃罪记录相联系，尚书省据巡察结果调整部分任官。",
+        "people": [
+          "金世宗完颜雍"
+        ],
+        "places": [
+          "中都",
+          "金朝州县"
+        ],
+        "topics": [
+          "吏治",
+          "政治",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-541b": {
+    "profile": {
+      "id": "jin-person-541b",
+      "name": "金章宗完颜璟",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金章宗完颜璟在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-541b",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金章宗完颜璟在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-bff8": {
+    "profile": {
+      "id": "jin-person-bff8",
+      "name": "成吉思汗",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "成吉思汗在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-bff8",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "成吉思汗在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1209-weishao-wang-meng",
+        "year": 1209,
+        "date": "金泰和九年—大安元年（1209—1211）",
+        "temporal": {
+          "start": {
+            "year": 1209,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1211,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "卫绍王时期蒙古威胁加剧",
+        "summary": "卫绍王完颜永济在位期间，蒙古成吉思汗已完成草原统一并多次侵扰金朝北边；金朝边防日益吃紧，卫绍王因措置失当最终导致野狐岭之败。",
+        "people": [
+          "卫绍王完颜永济",
+          "成吉思汗"
+        ],
+        "places": [
+          "金北边",
+          "野狐岭"
+        ],
+        "topics": [
+          "蒙古",
+          "边防",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1211-yehuling",
+        "year": 1211,
+        "date": "金大安三年·八月",
+        "temporal": {
+          "start": {
+            "year": 1211,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "野狐岭之战金军主力溃败",
+        "summary": "成吉思汗在野狐岭以劣势兵力大破金军四十万主力；金朝从此丧失了在蒙古高原组织大规模野战的能力，北境防线全面瓦解。",
+        "people": [
+          "成吉思汗",
+          "完颜承裕",
+          "金卫绍王"
+        ],
+        "places": [
+          "野狐岭",
+          "抚州",
+          "宣德",
+          "居庸关",
+          "华北"
+        ],
+        "topics": [
+          "蒙古",
+          "战争",
+          "军事失败",
+          "蒙金战争",
+          "军事"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "yuan"
+        ]
+      },
+      {
+        "id": "jin-1215-zhongdu-xian",
+        "year": 1215,
+        "date": "金贞祐三年·五月",
+        "temporal": {
+          "start": {
+            "year": 1215,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙古攻陷金中都",
+        "summary": "中都被蒙古军围困时，金宣宗已迁往南京，留守军民仍据城抵抗；木华黎等军攻破城门，蒙古军入城后焚掠宫室和居民，金朝在燕云的旧都停止作为中央驻地。",
+        "people": [
+          "成吉思汗",
+          "金宣宗",
+          "木华黎"
+        ],
+        "places": [
+          "中都",
+          "燕京"
+        ],
+        "topics": [
+          "蒙古",
+          "战争",
+          "迁都"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-a352": {
+    "profile": {
+      "id": "jin-person-a352",
+      "name": "完颜承裕",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜承裕在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-a352",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜承裕在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1211-yehuling",
+        "year": 1211,
+        "date": "金大安三年·八月",
+        "temporal": {
+          "start": {
+            "year": 1211,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "野狐岭之战金军主力溃败",
+        "summary": "成吉思汗在野狐岭以劣势兵力大破金军四十万主力；金朝从此丧失了在蒙古高原组织大规模野战的能力，北境防线全面瓦解。",
+        "people": [
+          "成吉思汗",
+          "完颜承裕",
+          "金卫绍王"
+        ],
+        "places": [
+          "野狐岭",
+          "抚州",
+          "宣德",
+          "居庸关",
+          "华北"
+        ],
+        "topics": [
+          "蒙古",
+          "战争",
+          "军事失败",
+          "蒙金战争",
+          "军事"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "yuan"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-c72a": {
+    "profile": {
+      "id": "jin-person-c72a",
+      "name": "金卫绍王",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金卫绍王在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-c72a",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金卫绍王在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1211-yehuling",
+        "year": 1211,
+        "date": "金大安三年·八月",
+        "temporal": {
+          "start": {
+            "year": 1211,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "野狐岭之战金军主力溃败",
+        "summary": "成吉思汗在野狐岭以劣势兵力大破金军四十万主力；金朝从此丧失了在蒙古高原组织大规模野战的能力，北境防线全面瓦解。",
+        "people": [
+          "成吉思汗",
+          "完颜承裕",
+          "金卫绍王"
+        ],
+        "places": [
+          "野狐岭",
+          "抚州",
+          "宣德",
+          "居庸关",
+          "华北"
+        ],
+        "topics": [
+          "蒙古",
+          "战争",
+          "军事失败",
+          "蒙金战争",
+          "军事"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "yuan"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-03cb": {
+    "profile": {
+      "id": "jin-person-03cb",
+      "name": "金宣宗",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金宣宗在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-03cb",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金宣宗在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1215-zhongdu-xian",
+        "year": 1215,
+        "date": "金贞祐三年·五月",
+        "temporal": {
+          "start": {
+            "year": 1215,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙古攻陷金中都",
+        "summary": "中都被蒙古军围困时，金宣宗已迁往南京，留守军民仍据城抵抗；木华黎等军攻破城门，蒙古军入城后焚掠宫室和居民，金朝在燕云的旧都停止作为中央驻地。",
+        "people": [
+          "成吉思汗",
+          "金宣宗",
+          "木华黎"
+        ],
+        "places": [
+          "中都",
+          "燕京"
+        ],
+        "topics": [
+          "蒙古",
+          "战争",
+          "迁都"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1217-jin-nanfa",
+        "year": 1217,
+        "date": "金兴定元年、宋嘉定十年（1217年）",
+        "temporal": {
+          "start": {
+            "year": 1217,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金军越淮南侵宋境",
+        "summary": "1217年春，金廷因宋朝岁币未至并发生边境冲突，命乌古论庆寿、完颜赛不等经略南边。四月，金军攻击信阳、光州一带，越过淮河，进攻光州中渡镇并分兵指向樊城；宋军在淮西、京湖各地组织防守，战事延续到当年夏季。",
+        "people": [
+          "金宣宗",
+          "术虎高琪",
+          "乌古论庆寿",
+          "完颜赛不",
+          "赵扩"
+        ],
+        "places": [
+          "淮河",
+          "信阳",
+          "光州",
+          "中渡镇",
+          "樊城"
+        ],
+        "topics": [
+          "宋金战争",
+          "淮西战事",
+          "京湖防线"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-2b24": {
+    "profile": {
+      "id": "jin-person-2b24",
+      "name": "木华黎",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "木华黎在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-2b24",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "木华黎在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1215-zhongdu-xian",
+        "year": 1215,
+        "date": "金贞祐三年·五月",
+        "temporal": {
+          "start": {
+            "year": 1215,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蒙古攻陷金中都",
+        "summary": "中都被蒙古军围困时，金宣宗已迁往南京，留守军民仍据城抵抗；木华黎等军攻破城门，蒙古军入城后焚掠宫室和居民，金朝在燕云的旧都停止作为中央驻地。",
+        "people": [
+          "成吉思汗",
+          "金宣宗",
+          "木华黎"
+        ],
+        "places": [
+          "中都",
+          "燕京"
+        ],
+        "topics": [
+          "蒙古",
+          "战争",
+          "迁都"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-1408": {
+    "profile": {
+      "id": "jin-person-1408",
+      "name": "金宣宗完颜珣",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金宣宗完颜珣在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-1408",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金宣宗完颜珣在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1214-xuanzong-nanqian",
+        "year": 1214,
+        "date": "金贞祐二年·七月",
+        "temporal": {
+          "start": {
+            "year": 1214,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金宣宗迁都南京开封",
+        "summary": "蒙古军逼近中都后，金宣宗向成吉思汗请和并献纳财物、宗室女子；蒙古军北撤后，宣宗仍把都城和朝廷迁往南京开封，中都及长城以北的军政联系随之削弱。",
+        "people": [
+          "金宣宗完颜珣"
+        ],
+        "places": [
+          "中都",
+          "南京开封"
+        ],
+        "topics": [
+          "迁都",
+          "蒙古",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-f05c": {
+    "profile": {
+      "id": "jin-person-f05c",
+      "name": "完颜珣",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜珣在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-f05c",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜珣在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1217-jin-nanfa",
+        "year": 1217,
+        "date": "金兴定元年、宋嘉定十年（1217年）",
+        "temporal": {
+          "start": {
+            "year": 1217,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金军越淮南侵宋境",
+        "summary": "1217年春，金廷因宋朝岁币未至并发生边境冲突，命乌古论庆寿、完颜赛不等经略南边。四月，金军攻击信阳、光州一带，越过淮河，进攻光州中渡镇并分兵指向樊城；宋军在淮西、京湖各地组织防守，战事延续到当年夏季。",
+        "people": [
+          "金宣宗",
+          "术虎高琪",
+          "乌古论庆寿",
+          "完颜赛不",
+          "赵扩"
+        ],
+        "places": [
+          "淮河",
+          "信阳",
+          "光州",
+          "中渡镇",
+          "樊城"
+        ],
+        "topics": [
+          "宋金战争",
+          "淮西战事",
+          "京湖防线"
+        ],
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-c614": {
+    "profile": {
+      "id": "jin-person-c614",
+      "name": "金哀宗",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金哀宗在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-c614",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金哀宗在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1233-caizhou-shouwei",
+        "year": 1233,
+        "date": "金天兴二年（1233年）六月至十二月",
+        "temporal": {
+          "start": {
+            "year": 1233,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金哀宗退守蔡州并遭蒙宋合围",
+        "summary": "1233年，金哀宗在归德府发生内乱后转往蔡州。蒙古军追至城下，并与南宋约定夹攻；宋将孟珙率军北上，在真阳击败金军后与蒙古军会合。双方围困蔡州、夺取柴潭等外围据点，城内粮食逐渐耗尽，守军坚持至年末。",
+        "people": [
+          "金哀宗",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
+        ],
+        "places": [
+          "归德府",
+          "蔡州",
+          "真阳",
+          "柴潭",
+          "汝水"
+        ],
+        "topics": [
+          "蔡州之战",
+          "蒙宋联军",
+          "金朝末年"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1234-jinyang-xian",
+        "year": 1234,
+        "date": "金天兴三年、宋端平元年（1234年）正月",
+        "temporal": {
+          "start": {
+            "year": 1234,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蔡州城破与金朝灭亡",
+        "summary": "1234年正月，蒙宋联军以云梯攻入蔡州。城破前，金哀宗把帝位传给完颜承麟，随后在幽兰轩自缢并命近侍焚烧遗体；承麟即位后率众守城，旋即在战斗中被杀。孟珙与蒙古将领分取哀宗遗骨和金廷器物，金朝灭亡。",
+        "people": [
+          "金哀宗",
+          "完颜承麟",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
+        ],
+        "places": [
+          "蔡州",
+          "幽兰轩",
+          "汝水",
+          "襄阳"
+        ],
+        "topics": [
+          "蔡州之战",
+          "金朝灭亡",
+          "蒙宋联军",
+          "金亡",
+          "宋蒙关系",
+          "边界",
+          "灭国",
+          "蒙宋关系"
+        ],
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-13d1": {
+    "profile": {
+      "id": "jin-person-13d1",
+      "name": "完颜守绪",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜守绪在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-13d1",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜守绪在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1233-caizhou-shouwei",
+        "year": 1233,
+        "date": "金天兴二年（1233年）六月至十二月",
+        "temporal": {
+          "start": {
+            "year": 1233,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金哀宗退守蔡州并遭蒙宋合围",
+        "summary": "1233年，金哀宗在归德府发生内乱后转往蔡州。蒙古军追至城下，并与南宋约定夹攻；宋将孟珙率军北上，在真阳击败金军后与蒙古军会合。双方围困蔡州、夺取柴潭等外围据点，城内粮食逐渐耗尽，守军坚持至年末。",
+        "people": [
+          "金哀宗",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
+        ],
+        "places": [
+          "归德府",
+          "蔡州",
+          "真阳",
+          "柴潭",
+          "汝水"
+        ],
+        "topics": [
+          "蔡州之战",
+          "蒙宋联军",
+          "金朝末年"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-8ac1": {
+    "profile": {
+      "id": "jin-person-8ac1",
+      "name": "孟珙",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "孟珙在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-8ac1",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "孟珙在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1233-caizhou-shouwei",
+        "year": 1233,
+        "date": "金天兴二年（1233年）六月至十二月",
+        "temporal": {
+          "start": {
+            "year": 1233,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金哀宗退守蔡州并遭蒙宋合围",
+        "summary": "1233年，金哀宗在归德府发生内乱后转往蔡州。蒙古军追至城下，并与南宋约定夹攻；宋将孟珙率军北上，在真阳击败金军后与蒙古军会合。双方围困蔡州、夺取柴潭等外围据点，城内粮食逐渐耗尽，守军坚持至年末。",
+        "people": [
+          "金哀宗",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
+        ],
+        "places": [
+          "归德府",
+          "蔡州",
+          "真阳",
+          "柴潭",
+          "汝水"
+        ],
+        "topics": [
+          "蔡州之战",
+          "蒙宋联军",
+          "金朝末年"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "jin-1234-jinyang-xian",
+        "year": 1234,
+        "date": "金天兴三年、宋端平元年（1234年）正月",
+        "temporal": {
+          "start": {
+            "year": 1234,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蔡州城破与金朝灭亡",
+        "summary": "1234年正月，蒙宋联军以云梯攻入蔡州。城破前，金哀宗把帝位传给完颜承麟，随后在幽兰轩自缢并命近侍焚烧遗体；承麟即位后率众守城，旋即在战斗中被杀。孟珙与蒙古将领分取哀宗遗骨和金廷器物，金朝灭亡。",
+        "people": [
+          "金哀宗",
+          "完颜承麟",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
+        ],
+        "places": [
+          "蔡州",
+          "幽兰轩",
+          "汝水",
+          "襄阳"
+        ],
+        "topics": [
+          "蔡州之战",
+          "金朝灭亡",
+          "蒙宋联军",
+          "金亡",
+          "宋蒙关系",
+          "边界",
+          "灭国",
+          "蒙宋关系"
+        ],
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-ac29": {
+    "profile": {
+      "id": "jin-person-ac29",
+      "name": "完颜承麟",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "完颜承麟在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-ac29",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "完颜承麟在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1234-jinyang-xian",
+        "year": 1234,
+        "date": "金天兴三年、宋端平元年（1234年）正月",
+        "temporal": {
+          "start": {
+            "year": 1234,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "蔡州城破与金朝灭亡",
+        "summary": "1234年正月，蒙宋联军以云梯攻入蔡州。城破前，金哀宗把帝位传给完颜承麟，随后在幽兰轩自缢并命近侍焚烧遗体；承麟即位后率众守城，旋即在战斗中被杀。孟珙与蒙古将领分取哀宗遗骨和金廷器物，金朝灭亡。",
+        "people": [
+          "金哀宗",
+          "完颜承麟",
+          "孟珙",
+          "塔察儿",
+          "完颜仲德"
+        ],
+        "places": [
+          "蔡州",
+          "幽兰轩",
+          "汝水",
+          "襄阳"
+        ],
+        "topics": [
+          "蔡州之战",
+          "金朝灭亡",
+          "蒙宋联军",
+          "金亡",
+          "宋蒙关系",
+          "边界",
+          "灭国",
+          "蒙宋关系"
+        ],
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "jin",
+          "song"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-5a51": {
+    "profile": {
+      "id": "jin-person-5a51",
+      "name": "金熙宗",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "金熙宗在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-5a51",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "金熙宗在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1137-weifu-jianli",
+        "year": 1137,
+        "date": "金天会十五年·十一月",
+        "temporal": {
+          "start": {
+            "year": 1137,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金废伪齐刘豫",
+        "summary": "金熙宗以刘豫战败无功为由废除伪齐政权，改设汴京行台尚书省；此后金朝直接统治原伪齐辖区，与南宋进入直接对峙阶段。",
+        "people": [
+          "金熙宗",
+          "刘豫"
+        ],
+        "places": [
+          "汴京",
+          "大名府"
+        ],
+        "topics": [
+          "伪齐",
+          "外交",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-df1e": {
+    "profile": {
+      "id": "jin-person-df1e",
+      "name": "刘豫",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "刘豫在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-df1e",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "刘豫在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1137-weifu-jianli",
+        "year": 1137,
+        "date": "金天会十五年·十一月",
+        "temporal": {
+          "start": {
+            "year": 1137,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "金废伪齐刘豫",
+        "summary": "金熙宗以刘豫战败无功为由废除伪齐政权，改设汴京行台尚书省；此后金朝直接统治原伪齐辖区，与南宋进入直接对峙阶段。",
+        "people": [
+          "金熙宗",
+          "刘豫"
+        ],
+        "places": [
+          "汴京",
+          "大名府"
+        ],
+        "topics": [
+          "伪齐",
+          "外交",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "jin-person-4399": {
+    "profile": {
+      "id": "jin-person-4399",
+      "name": "卫绍王完颜永济",
+      "period": "jin",
+      "identity": "jin时期政治、军事或社会事件参与者",
+      "bio": "卫绍王完颜永济在本库jin时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在与jin相关的事件。"
+    },
+    "detail": {
+      "id": "jin-person-4399",
+      "lifespan": "史料活动期见相关事件",
+      "origin": "主要活动空间见相关事件。",
+      "roles": [
+        "jin时期政治、军事或社会事件参与者"
+      ],
+      "lifeStages": [],
+      "legacy": "卫绍王完颜永济在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及编年史料；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "jin-1209-weishao-wang-meng",
+        "year": 1209,
+        "date": "金泰和九年—大安元年（1209—1211）",
+        "temporal": {
+          "start": {
+            "year": 1209,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1211,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "卫绍王时期蒙古威胁加剧",
+        "summary": "卫绍王完颜永济在位期间，蒙古成吉思汗已完成草原统一并多次侵扰金朝北边；金朝边防日益吃紧，卫绍王因措置失当最终导致野狐岭之败。",
+        "people": [
+          "卫绍王完颜永济",
+          "成吉思汗"
+        ],
+        "places": [
+          "金北边",
+          "野狐岭"
+        ],
+        "topics": [
+          "蒙古",
+          "边防",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
   }
 }

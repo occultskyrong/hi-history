@@ -3,7 +3,7 @@
     "eventId": "han--206-founding",
     "title": "楚汉战争：从十八王分封到汉朝建立",
     "span": "汉元年—五年（前206—前202）",
-    "overview": "楚汉战争不是“刘邦与项羽争天下”的一句话，而是分封失衡、汉军还定三秦、彭城惨败、荥阳—成皋消耗、韩信经营北方、鸿沟议和破裂、垓下合围和帝位重建连续相接的四年战争。",
+    "overview": "前206年至前202年，楚汉战争依次经历分封失衡、汉军还定三秦、彭城惨败、荥阳—成皋相持、韩信经营北方、鸿沟议和破裂、垓下合围与刘邦称帝。",
     "granularity": "deep",
     "subevents": [
       {
@@ -52,7 +52,20 @@
         "disputes": [],
         "parentEventId": "han--206-founding",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -206,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-02",
@@ -96,7 +109,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "han--206-founding",
-        "sequence": 2
+        "sequence": 2,
+        "temporal": {
+          "start": {
+            "year": -206,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-03",
@@ -144,7 +170,20 @@
         "disputes": [],
         "parentEventId": "han--206-founding",
         "sequence": 3,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -206,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-04",
@@ -193,7 +232,20 @@
         "disputes": [],
         "parentEventId": "han--206-founding",
         "sequence": 4,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -205,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-05",
@@ -251,7 +303,20 @@
         "disputes": [],
         "parentEventId": "han--206-founding",
         "sequence": 5,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -205,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-06",
@@ -306,7 +371,25 @@
         ],
         "parentEventId": "han--206-founding",
         "sequence": 6,
-        "certainty": "contested"
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": -205,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": -203,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-07",
@@ -360,7 +443,25 @@
         "disputes": [],
         "parentEventId": "han--206-founding",
         "sequence": 7,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -205,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": -204,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-08",
@@ -414,7 +515,25 @@
         "disputes": [],
         "parentEventId": "han--206-founding",
         "sequence": 8,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -204,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": -203,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-09",
@@ -467,7 +586,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "han--206-founding",
-        "sequence": 9
+        "sequence": 9,
+        "temporal": {
+          "start": {
+            "year": -203,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--206-chuhan-10",
@@ -530,7 +662,20 @@
         ],
         "parentEventId": "han--206-founding",
         "sequence": 10,
-        "certainty": "contested"
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -538,7 +683,7 @@
     "eventId": "han--202-gaixia",
     "title": "垓下决战与刘邦称帝：楚汉战争的收束过程",
     "span": "汉高帝四年—五年（前203—前202）",
-    "overview": "垓下不是突然发生的一场孤立会战，而是北方战线扩张、鸿沟议和破裂、楚军回撤、汉军合围、项羽突围与刘邦完成称帝连续相接的过程。",
+    "overview": "前203年至前202年，北方战线扩张、鸿沟议和破裂、楚军回撤、汉军合围、项羽突围与刘邦称帝先后发生，垓下会战处于这一连续进程中。",
     "granularity": "standard",
     "subevents": [
       {
@@ -597,7 +742,20 @@
         "disputes": [],
         "parentEventId": "han--202-gaixia",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -203,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--202-gaixia-process-02",
@@ -641,7 +799,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "han--202-gaixia",
-        "sequence": 2
+        "sequence": 2,
+        "temporal": {
+          "start": {
+            "year": -203,
+            "month": 9,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--202-gaixia-process-03",
@@ -697,7 +868,20 @@
         "disputes": [],
         "parentEventId": "han--202-gaixia",
         "sequence": 3,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--202-gaixia-process-04",
@@ -754,7 +938,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "han--202-gaixia",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--202-gaixia-process-05",
@@ -806,7 +1003,20 @@
         ],
         "parentEventId": "han--202-gaixia",
         "sequence": 5,
-        "certainty": "contested"
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--202-gaixia-process-06",
@@ -856,7 +1066,20 @@
         ],
         "parentEventId": "han--202-gaixia",
         "sequence": 6,
-        "certainty": "contested"
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": -202,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -904,7 +1127,25 @@
         "disputes": [],
         "parentEventId": "han--119-mobei",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -121,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": -119,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--119-mobei-process-02",
@@ -957,7 +1198,20 @@
         "disputes": [],
         "parentEventId": "han--119-mobei",
         "sequence": 2,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": -119,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--119-mobei-process-03",
@@ -995,7 +1249,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "han--119-mobei",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": -119,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--119-mobei-process-04",
@@ -1042,7 +1309,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "han--119-mobei",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": -119,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--119-mobei-process-05",
@@ -1099,7 +1379,20 @@
         ],
         "parentEventId": "han--119-mobei",
         "sequence": 5,
-        "certainty": "contested"
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "han--119-mobei-process-06",
@@ -1151,7 +1444,20 @@
         ],
         "parentEventId": "han--119-mobei",
         "sequence": 6,
-        "certainty": "probable"
+        "certainty": "probable",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   }

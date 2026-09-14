@@ -39,11 +39,59 @@
     },
     "story": [
       {
+        "id": "xia--2080-yu-flood-control",
+        "year": -2080,
+        "date": "传统年表排序锚点（约前2080，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -2080,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "禹主持治水",
+        "summary": "传世文献称舜命禹接续鲧治理洪水；禹巡察山川水道，安排疏导与田土贡赋，完成后向舜复命并进入继承序列。《夏本纪》称他在外劳作十三年，过家门不入。",
+        "people": [
+          "禹"
+        ],
+        "places": [
+          "中原",
+          "黄河"
+        ],
+        "topics": [
+          "治水",
+          "贡赋",
+          "九州"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
         "id": "xia--2070-yu-founding",
         "year": -2070,
         "date": "传统年表排序锚点（约前2070，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -2070,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "禹受禅与夏的建立",
-        "summary": "传世文献把禹治水成功、受舜禅让与划分九州相连；禹的政治中心被置于中原。",
+        "summary": "《史记》和《孟子》均叙舜死后禹避让舜子，但朝觐、讼狱与讴歌者转向禹；禹随后即天子位，并以夏后为氏。《史记》又记其姓姒氏，并举皋陶、益参与政务。",
         "people": [
           "禹"
         ],
@@ -56,7 +104,8 @@
           "传统纪年"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -106,8 +155,21 @@
         "id": "xia--2060-qi-succession",
         "year": -2060,
         "date": "传统年表排序锚点（约前2060，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -2060,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "启继位与世袭转折",
-        "summary": "传统叙事称禹死后启排除伯益并取得统治权；王位由禅让转向家族世袭；诸部族对这一变化并非同时接受。",
+        "summary": "禹死后，益按传世叙事避让禹子启；朝觐诸侯、讼狱者与讴歌者转向启，启遂即位，王位由禹的儿子承接。《史记》称启贤而天下属意于他。",
         "people": [
           "启"
         ],
@@ -118,14 +180,29 @@
           "继承",
           "制度"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "xia--2050-battle-gan",
         "year": -2050,
         "date": "传统年表排序锚点（约前2050，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -2050,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "甘之战",
-        "summary": "有扈氏拒绝启的统治安排；启在甘地誓师并交战；战后有扈氏被压服，世袭王权获得进一步巩固。",
+        "summary": "有扈氏不服启，启在甘地召集六卿并发布军令；《史记》称双方大战于甘，最终有扈氏被灭，其众转为牧竖。《甘誓》还规定车左、车右和御者的职责与赏罚。",
         "people": [
           "启"
         ],
@@ -136,7 +213,9 @@
           "战争",
           "王权"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -185,8 +264,21 @@
         "id": "xia--1970-taikang-loss",
         "year": -1970,
         "date": "传统年表排序锚点（约前1970，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1970,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "太康失国",
-        "summary": "太康长期在外田猎，王畿控制松弛；后羿据守归途并夺取政权；夏后氏由此进入长期失势阶段。",
+        "summary": "传世《五子之歌》称太康越过洛水长期田猎，后羿阻断其归路；太康的母亲与五名兄弟在洛水北面等候。《左传》另记后羿因夏民而代夏政。",
         "people": [
           "太康",
           "后羿"
@@ -198,7 +290,9 @@
           "政变",
           "王权"
         ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -253,8 +347,21 @@
         "id": "xia--1970-taikang-loss",
         "year": -1970,
         "date": "传统年表排序锚点（约前1970，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1970,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "太康失国",
-        "summary": "太康长期在外田猎，王畿控制松弛；后羿据守归途并夺取政权；夏后氏由此进入长期失势阶段。",
+        "summary": "传世《五子之歌》称太康越过洛水长期田猎，后羿阻断其归路；太康的母亲与五名兄弟在洛水北面等候。《左传》另记后羿因夏民而代夏政。",
         "people": [
           "太康",
           "后羿"
@@ -266,14 +373,29 @@
           "政变",
           "王权"
         ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "xia--1950-houyi-regency",
         "year": -1950,
         "date": "传统年表排序锚点（约前1950，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1950,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "后羿代夏",
-        "summary": "后羿依靠东夷有穷氏武力控制夏政；他先立仲康、相等名义君主，继而自居统治中心；寒浞随后又取代后羿。",
+        "summary": "《左传》追述后羿由鉏迁往穷石，借夏人之众取代夏政；他倚仗射术而继续田猎，又任用寒浞掌握政务。武罗、伯因、熊髡、尨圉等旧臣被弃置，寒浞获任用并掌握政务。",
         "people": [
           "后羿"
         ],
@@ -283,7 +405,9 @@
         "topics": [
           "政权更迭"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -337,8 +461,21 @@
         "id": "xia--1900-hanzhuo-usurpation",
         "year": -1900,
         "date": "传统年表排序锚点（约前1900，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1900,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "寒浞夺取政权",
-        "summary": "寒浞利用后羿失去部众支持的时机发动袭杀；他控制有穷氏军事力量并攻灭相；少康一支被迫在诸侯间流亡。",
+        "summary": "《左传》称寒浞取得后羿信任后结纳内外党羽，后羿归猎时被家众杀害；寒浞继而使浇、豷进攻夏后相及其依托者。相妻后缗逃到有仍并生少康。",
         "people": [
           "寒浞",
           "少康"
@@ -350,7 +487,9 @@
           "政变",
           "流亡"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -405,8 +544,21 @@
         "id": "xia--1900-hanzhuo-usurpation",
         "year": -1900,
         "date": "传统年表排序锚点（约前1900，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1900,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "寒浞夺取政权",
-        "summary": "寒浞利用后羿失去部众支持的时机发动袭杀；他控制有穷氏军事力量并攻灭相；少康一支被迫在诸侯间流亡。",
+        "summary": "《左传》称寒浞取得后羿信任后结纳内外党羽，后羿归猎时被家众杀害；寒浞继而使浇、豷进攻夏后相及其依托者。相妻后缗逃到有仍并生少康。",
         "people": [
           "寒浞",
           "少康"
@@ -418,14 +570,64 @@
           "政变",
           "流亡"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "xia--1890-shaokang-exile-before",
+        "year": -1890,
+        "date": "传统年表排序锚点（约前1890，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1890,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "少康由有仍奔有虞",
+        "summary": "相死后，后缗逃到有仍并生少康；少康任牧正时遭浇追索，转奔有虞任庖正，获虞思授予纶邑、田地和一旅之众。少康在纶邑组织所得田地和一旅之众。",
+        "people": [
+          "少康",
+          "虞思"
+        ],
+        "places": [
+          "有虞",
+          "纶"
+        ],
+        "topics": [
+          "流亡",
+          "积聚"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "xia--1880-shaokang-restoration",
         "year": -1880,
         "date": "传统年表排序锚点（约前1880，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1880,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "少康复国",
-        "summary": "少康先依附有虞氏并积聚田邑与军力；他联络斟灌、斟寻旧部，分别攻击寒浞及其子；夏后氏统治在传统叙事中得以恢复。",
+        "summary": "《左传》叙少康在有虞立足后收集夏众，派女艾侦察浇、使季杼对付豷；靡又集合二斟余众，最终拥立少康。少康、杼分别在过与戈进攻浇、豷。",
         "people": [
           "少康"
         ],
@@ -437,8 +639,9 @@
           "复国",
           "联盟"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -493,8 +696,21 @@
         "id": "xia--1850-zhu-succession",
         "year": -1850,
         "date": "传统年表排序锚点（约前1850，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1850,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "杼继位",
-        "summary": "少康之后杼继承夏后氏统治；王权在复国后重新组织贡赋和军事；夏的活动范围继续向东方扩展。",
+        "summary": "《史记》称少康死后其子予继位；《左传》以“杼”称少康之子，并记杼在戈地消灭豷，有穷氏势力至此终结。《史记》把这一继位者记作“予”。",
         "people": [
           "杼"
         ],
@@ -505,25 +721,44 @@
           "继承",
           "重建"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
-        "id": "xia--1750-zhu-eastern-campaign",
-        "year": -1750,
-        "date": "传统年表排序锚点（约前1750，非精确纪年）",
-        "title": "杼经营东夷",
-        "summary": "传世记载把杼与征伐东夷、制作甲胄相联系；夏后氏试图控制东方交通与贡赋。",
+        "id": "xia--1840-zhu-east-sea-campaign",
+        "year": -1840,
+        "date": "约前1840年（夏杼时期，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1840,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "杼征东海",
+        "summary": "夏王杼向东方出兵，进抵东海一带；传世文献称杼能继承禹的功业，夏后氏因此为他举行报祭，把东征列为杼在位期间的军事行动。",
         "people": [
           "杼"
         ],
         "places": [
-          "东夷地区"
+          "东海",
+          "夏"
         ],
         "topics": [
-          "边疆",
-          "军事"
+          "战争",
+          "东征",
+          "夏史"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -572,8 +807,21 @@
         "id": "xia--1680-kongjia-rule",
         "year": -1680,
         "date": "传统年表排序锚点（约前1680，非精确纪年）",
-        "title": "孔甲时期王权失序",
-        "summary": "传统文献称孔甲好方鬼神而疏于政事；诸侯与王室关系日益离散。",
+        "temporal": {
+          "start": {
+            "year": -1680,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "孔甲好方鬼神，诸侯畔夏",
+        "summary": "《史记》称孔甲即位后好方鬼神、事多淫乱，夏后氏德政转衰，诸侯相继背离；又保存刘累为孔甲豢龙后逃走的故事。刘累因一条雌龙死亡而惧罪迁往鲁县。",
         "people": [
           "孔甲"
         ],
@@ -584,7 +832,9 @@
           "政治",
           "史料辨析"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -631,11 +881,59 @@
     },
     "story": [
       {
+        "id": "xia--1630-jie-attacks-youshi",
+        "year": -1630,
+        "date": "约前1630年（夏桀时期，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1630,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "桀征有施氏",
+        "summary": "夏王桀出兵攻打有施氏，有施氏献出妺喜以求免祸；《国语》把妺喜与夏亡相连，称其得宠后参与亡夏。传世叙事以此作为桀失德用兵、众叛亲离的前兆之一。",
+        "people": [
+          "夏桀"
+        ],
+        "places": [
+          "有施",
+          "夏"
+        ],
+        "topics": [
+          "战争",
+          "亡征",
+          "夏史"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
         "id": "xia--1620-jie-crisis",
         "year": -1620,
         "date": "传统年表排序锚点（约前1620，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1620,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "桀在位与诸侯离心",
-        "summary": "夏桀加强征发并与多方诸侯冲突；商部族在成汤领导下逐步联合反夏力量；夏王室的军事与政治支持持续收缩。",
+        "summary": "《史记》称桀不修德而以武力伤害百姓，又曾把成汤囚于夏台后释放；汤继续修德，诸侯逐渐归附并随其伐夏。《汤誓》保存了汤出师前对军众的命令。",
         "people": [
           "夏桀",
           "成汤"
@@ -648,14 +946,66 @@
           "政治危机",
           "联盟"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "xia--1610-tang-wei-gu-kunwu",
+        "year": -1610,
+        "date": "传统年表排序锚点（约前1610，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "汤伐韦、顾与昆吾",
+        "summary": "今本《竹书纪年》把商取韦、取顾和征昆吾排在桀末年的连续年次中；《诗经·长发》称韦、顾既伐，昆吾、夏桀随后被克，把四者并列于成汤征伐叙事。",
+        "people": [
+          "成汤",
+          "伊尹",
+          "夏桀"
+        ],
+        "places": [
+          "韦",
+          "顾",
+          "昆吾"
+        ],
+        "topics": [
+          "战争",
+          "剪除羽翼"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "xia--1600-mingtiao",
         "year": -1600,
         "date": "传统年表排序锚点（约前1600，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1600,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "鸣条之战与夏亡",
-        "summary": "成汤在与夏桀决裂后整合诸侯军队；双方在鸣条一带决战，夏军败退；桀被放逐，商取代夏成为传统王朝序列中的新中心。",
+        "summary": "《史记》称诸侯归汤后，汤率军伐桀，桀败走鸣条并被放逐；《尚书·书序》把双方交战地点记为鸣条之野。《史记》还记汤把桀放逐到南巢。",
         "people": [
           "夏桀",
           "成汤"
@@ -667,8 +1017,9 @@
           "战争",
           "改朝换代"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -728,8 +1079,21 @@
         "id": "xia--1620-jie-crisis",
         "year": -1620,
         "date": "传统年表排序锚点（约前1620，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1620,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "桀在位与诸侯离心",
-        "summary": "夏桀加强征发并与多方诸侯冲突；商部族在成汤领导下逐步联合反夏力量；夏王室的军事与政治支持持续收缩。",
+        "summary": "《史记》称桀不修德而以武力伤害百姓，又曾把成汤囚于夏台后释放；汤继续修德，诸侯逐渐归附并随其伐夏。《汤誓》保存了汤出师前对军众的命令。",
         "people": [
           "夏桀",
           "成汤"
@@ -742,14 +1106,66 @@
           "政治危机",
           "联盟"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "xia--1610-tang-wei-gu-kunwu",
+        "year": -1610,
+        "date": "传统年表排序锚点（约前1610，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "汤伐韦、顾与昆吾",
+        "summary": "今本《竹书纪年》把商取韦、取顾和征昆吾排在桀末年的连续年次中；《诗经·长发》称韦、顾既伐，昆吾、夏桀随后被克，把四者并列于成汤征伐叙事。",
+        "people": [
+          "成汤",
+          "伊尹",
+          "夏桀"
+        ],
+        "places": [
+          "韦",
+          "顾",
+          "昆吾"
+        ],
+        "topics": [
+          "战争",
+          "剪除羽翼"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "xia--1600-mingtiao",
         "year": -1600,
         "date": "传统年表排序锚点（约前1600，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1600,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "鸣条之战与夏亡",
-        "summary": "成汤在与夏桀决裂后整合诸侯军队；双方在鸣条一带决战，夏军败退；桀被放逐，商取代夏成为传统王朝序列中的新中心。",
+        "summary": "《史记》称诸侯归汤后，汤率军伐桀，桀败走鸣条并被放逐；《尚书·书序》把双方交战地点记为鸣条之野。《史记》还记汤把桀放逐到南巢。",
         "people": [
           "夏桀",
           "成汤"
@@ -761,47 +1177,9 @@
           "战争",
           "改朝换代"
         ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "shang--1600-tang-conquest",
-        "year": -1600,
-        "date": "传统年表排序锚点（约前1600，非精确纪年）",
-        "title": "成汤灭夏建商",
-        "summary": "成汤先剪除夏的盟友并争取诸侯支持；鸣条决战后夏桀败亡；商以亳为中心建立新的王权秩序。",
-        "people": [
-          "成汤"
-        ],
-        "places": [
-          "鸣条",
-          "亳"
-        ],
-        "topics": [
-          "建国",
-          "战争"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "shang--1590-bo-capital",
-        "year": -1590,
-        "date": "传统年表排序锚点（约前1590，非精确纪年）",
-        "title": "亳都与早商统治",
-        "summary": "商王室以亳及周边聚落组织祭祀、军队和贡纳；伊尹等协助处理新征服地区；早商政治中心仍多次迁徙。",
-        "people": [
-          "成汤",
-          "伊尹"
-        ],
-        "places": [
-          "亳"
-        ],
-        "topics": [
-          "都城",
-          "治理"
-        ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -815,5 +1193,479 @@
         "count": 1
       }
     ]
+  },
+  "completion-xia--1960-zhongkang-xihe-c252": {
+    "profile": {
+      "id": "completion-xia--1960-zhongkang-xihe-c252",
+      "name": "仲康",
+      "period": "Xia",
+      "identity": "Xia时期政治、军事或社会事件参与者",
+      "bio": "仲康在本库Xia时间线中参与仲康命羲和掌天象等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在\"仲康命羲和掌天象\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+    },
+    "detail": {
+      "id": "completion-xia--1960-zhongkang-xihe-c252",
+      "lifespan": "史料活动期：1960",
+      "origin": "主要活动空间见中原；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Xia时期政治、军事或社会事件参与者",
+        "天象",
+        "历法",
+        "祭祀"
+      ],
+      "lifeStages": [
+        {
+          "years": "传统年表排序锚点（约前1960，非精确纪年）",
+          "title": "进入\"仲康命羲和掌天象\"",
+          "text": "仲康时期王室命羲和氏掌管天象历法，试图通过祭祀与历法维持王权对诸侯的象征约束。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "仲康的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机；相关行动应与同场人物和资源条件一并阅读。"
+        },
+        {
+          "years": "传统年表排序锚点（约前1960，非精确纪年）",
+          "title": "节点后的局势",
+          "text": "仲康时期王室命羲和氏掌管天象历法，试图通过祭祀与历法维持王权对诸侯的象征约束。 人物后续经历若缺乏同等证据，不以传说或戏剧情节补齐。"
+        }
+      ],
+      "legacy": "仲康在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
+      "sourceNote": "主要依据《史记》、《竹书纪年》等；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "xia--1960-zhongkang-xihe",
+        "year": -1960,
+        "date": "传统年表排序锚点（约前1960，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1960,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "胤侯奉命征羲和",
+        "summary": "传世《胤征》称羲和沉湎失职、扰乱历时，仲康命胤侯率六师征讨；誓命要求先歼首恶、胁从者不治，并规定军中赏罚。《史记》记仲康继太康而立。",
+        "people": [
+          "仲康",
+          "羲和"
+        ],
+        "places": [
+          "中原"
+        ],
+        "topics": [
+          "天象",
+          "历法",
+          "祭祀"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-xia--1960-zhongkang-xihe-a600": {
+    "profile": {
+      "id": "completion-xia--1960-zhongkang-xihe-a600",
+      "name": "羲和",
+      "period": "Xia",
+      "identity": "Xia时期政治、军事或社会事件参与者",
+      "bio": "羲和在本库Xia时间线中参与仲康命羲和掌天象等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在\"仲康命羲和掌天象\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+    },
+    "detail": {
+      "id": "completion-xia--1960-zhongkang-xihe-a600",
+      "lifespan": "史料活动期：1960",
+      "origin": "主要活动空间见中原；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Xia时期政治、军事或社会事件参与者",
+        "天象",
+        "历法",
+        "祭祀"
+      ],
+      "lifeStages": [
+        {
+          "years": "传统年表排序锚点（约前1960，非精确纪年）",
+          "title": "进入\"仲康命羲和掌天象\"",
+          "text": "仲康时期王室命羲和氏掌管天象历法，试图通过祭祀与历法维持王权对诸侯的象征约束。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "羲和的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机；相关行动应与同场人物和资源条件一并阅读。"
+        },
+        {
+          "years": "传统年表排序锚点（约前1960，非精确纪年）",
+          "title": "节点后的局势",
+          "text": "仲康时期王室命羲和氏掌管天象历法，试图通过祭祀与历法维持王权对诸侯的象征约束。 人物后续经历若缺乏同等证据，不以传说或戏剧情节补齐。"
+        }
+      ],
+      "legacy": "羲和在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
+      "sourceNote": "主要依据《史记》、《竹书纪年》等；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "xia--1960-zhongkang-xihe",
+        "year": -1960,
+        "date": "传统年表排序锚点（约前1960，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1960,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "胤侯奉命征羲和",
+        "summary": "传世《胤征》称羲和沉湎失职、扰乱历时，仲康命胤侯率六师征讨；誓命要求先歼首恶、胁从者不治，并规定军中赏罚。《史记》记仲康继太康而立。",
+        "people": [
+          "仲康",
+          "羲和"
+        ],
+        "places": [
+          "中原"
+        ],
+        "topics": [
+          "天象",
+          "历法",
+          "祭祀"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-xia--1930-xiang-exile-07c2": {
+    "profile": {
+      "id": "completion-xia--1930-xiang-exile-07c2",
+      "name": "后相",
+      "period": "Xia",
+      "identity": "Xia时期政治、军事或社会事件参与者",
+      "bio": "后相在本库Xia时间线中参与相流亡与依附夷人等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在\"相流亡与依附夷人\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+    },
+    "detail": {
+      "id": "completion-xia--1930-xiang-exile-07c2",
+      "lifespan": "史料活动期：1930",
+      "origin": "主要活动空间见斟灌, 斟鄩, 帝丘；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Xia时期政治、军事或社会事件参与者",
+        "流亡",
+        "夷人"
+      ],
+      "lifeStages": [
+        {
+          "years": "传统年表排序锚点（约前1930，非精确纪年）",
+          "title": "进入\"相流亡与依附夷人\"",
+          "text": "后在后羿压力下东出，依附于同姓诸侯斟灌氏、斟鄩氏，并与东方夷人部族建立联系。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "后相的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机；相关行动应与同场人物和资源条件一并阅读。"
+        },
+        {
+          "years": "传统年表排序锚点（约前1930，非精确纪年）",
+          "title": "节点后的局势",
+          "text": "后在后羿压力下东出，依附于同姓诸侯斟灌氏、斟鄩氏，并与东方夷人部族建立联系。 人物后续经历若缺乏同等证据，不以传说或戏剧情节补齐。"
+        }
+      ],
+      "legacy": "后相在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
+      "sourceNote": "主要依据《史记》、《竹书纪年》等；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "xia--1930-xiang-exile",
+        "year": -1930,
+        "date": "传统年表排序锚点（约前1930，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1930,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "相流亡与依附夷人",
+        "summary": "《左传》追述夏后相被后羿逐出政治中心，先后依托斟灌、斟寻两族；寒浞掌权后又派浇攻灭二斟并杀相。相妻后缗自墙洞逃至有仍并生少康。",
+        "people": [
+          "后相",
+          "浇"
+        ],
+        "places": [
+          "斟灌",
+          "斟鄩",
+          "帝丘"
+        ],
+        "topics": [
+          "流亡",
+          "夷人"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-xia--1930-xiang-exile-12ef": {
+    "profile": {
+      "id": "completion-xia--1930-xiang-exile-12ef",
+      "name": "浇",
+      "period": "Xia",
+      "identity": "Xia时期政治、军事或社会事件参与者",
+      "bio": "浇在本库Xia时间线中参与相流亡与依附夷人等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在\"相流亡与依附夷人\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+    },
+    "detail": {
+      "id": "completion-xia--1930-xiang-exile-12ef",
+      "lifespan": "史料活动期：1930",
+      "origin": "主要活动空间见斟灌, 斟鄩, 帝丘；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Xia时期政治、军事或社会事件参与者",
+        "流亡",
+        "夷人"
+      ],
+      "lifeStages": [
+        {
+          "years": "传统年表排序锚点（约前1930，非精确纪年）",
+          "title": "进入\"相流亡与依附夷人\"",
+          "text": "后在后羿压力下东出，依附于同姓诸侯斟灌氏、斟鄩氏，并与东方夷人部族建立联系。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "浇的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机；相关行动应与同场人物和资源条件一并阅读。"
+        },
+        {
+          "years": "传统年表排序锚点（约前1930，非精确纪年）",
+          "title": "节点后的局势",
+          "text": "后在后羿压力下东出，依附于同姓诸侯斟灌氏、斟鄩氏，并与东方夷人部族建立联系。 人物后续经历若缺乏同等证据，不以传说或戏剧情节补齐。"
+        }
+      ],
+      "legacy": "浇在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
+      "sourceNote": "主要依据《史记》、《竹书纪年》等；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "xia--1930-xiang-exile",
+        "year": -1930,
+        "date": "传统年表排序锚点（约前1930，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1930,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "相流亡与依附夷人",
+        "summary": "《左传》追述夏后相被后羿逐出政治中心，先后依托斟灌、斟寻两族；寒浞掌权后又派浇攻灭二斟并杀相。相妻后缗自墙洞逃至有仍并生少康。",
+        "people": [
+          "后相",
+          "浇"
+        ],
+        "places": [
+          "斟灌",
+          "斟鄩",
+          "帝丘"
+        ],
+        "topics": [
+          "流亡",
+          "夷人"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-xia--1890-shaokang-exile-before-1a4b": {
+    "profile": {
+      "id": "completion-xia--1890-shaokang-exile-before-1a4b",
+      "name": "虞思",
+      "period": "Xia",
+      "identity": "Xia时期政治、军事或社会事件参与者",
+      "bio": "虞思在本库Xia时间线中参与少康奔有虞仍为牧正等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在\"少康奔有虞仍为牧正\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+    },
+    "detail": {
+      "id": "completion-xia--1890-shaokang-exile-before-1a4b",
+      "lifespan": "史料活动期：1890",
+      "origin": "主要活动空间见有虞, 纶；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Xia时期政治、军事或社会事件参与者",
+        "流亡",
+        "积聚"
+      ],
+      "lifeStages": [
+        {
+          "years": "传统年表排序锚点（约前1890，非精确纪年）",
+          "title": "进入\"少康奔有虞仍为牧正\"",
+          "text": "少康在寒浞灭相后逃奔有虞氏，担任牧正之职，获赐纶邑和田一成、众一旅，为复国积聚条件。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "虞思的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机；相关行动应与同场人物和资源条件一并阅读。"
+        },
+        {
+          "years": "传统年表排序锚点（约前1890，非精确纪年）",
+          "title": "节点后的局势",
+          "text": "少康在寒浞灭相后逃奔有虞氏，担任牧正之职，获赐纶邑和田一成、众一旅，为复国积聚条件。 人物后续经历若缺乏同等证据，不以传说或戏剧情节补齐。"
+        }
+      ],
+      "legacy": "虞思在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
+      "sourceNote": "主要依据《史记》、《竹书纪年》等；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "xia--1890-shaokang-exile-before",
+        "year": -1890,
+        "date": "传统年表排序锚点（约前1890，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1890,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "少康由有仍奔有虞",
+        "summary": "相死后，后缗逃到有仍并生少康；少康任牧正时遭浇追索，转奔有虞任庖正，获虞思授予纶邑、田地和一旅之众。少康在纶邑组织所得田地和一旅之众。",
+        "people": [
+          "少康",
+          "虞思"
+        ],
+        "places": [
+          "有虞",
+          "纶"
+        ],
+        "topics": [
+          "流亡",
+          "积聚"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-xia--1610-tang-wei-gu-kunwu-a632": {
+    "profile": {
+      "id": "completion-xia--1610-tang-wei-gu-kunwu-a632",
+      "name": "伊尹",
+      "period": "Xia",
+      "identity": "Xia时期政治、军事或社会事件参与者",
+      "bio": "伊尹在本库Xia时间线中参与汤伐韦、顾与昆吾等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
+      "arc": "当前故事线集中在\"汤伐韦、顾与昆吾\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。"
+    },
+    "detail": {
+      "id": "completion-xia--1610-tang-wei-gu-kunwu-a632",
+      "lifespan": "史料活动期：1610",
+      "origin": "主要活动空间见韦, 顾, 昆吾；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Xia时期政治、军事或社会事件参与者",
+        "战争",
+        "剪除羽翼"
+      ],
+      "lifeStages": [
+        {
+          "years": "传统年表排序锚点（约前1610，非精确纪年）",
+          "title": "进入\"汤伐韦、顾与昆吾\"",
+          "text": "成汤在灭夏前先攻伐韦、顾、昆吾等夏的东方附庸，逐步剪除夏桀的外围支持。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "伊尹的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机；相关行动应与同场人物和资源条件一并阅读。"
+        },
+        {
+          "years": "传统年表排序锚点（约前1610，非精确纪年）",
+          "title": "节点后的局势",
+          "text": "成汤在灭夏前先攻伐韦、顾、昆吾等夏的东方附庸，逐步剪除夏桀的外围支持。 人物后续经历若缺乏同等证据，不以传说或戏剧情节补齐。"
+        }
+      ],
+      "legacy": "伊尹在本站的意义由其参与的具体事件链呈现。评价会区分同时代记录、后世正史编纂与文学记忆，避免用单一成败概括一生。",
+      "sourceNote": "主要依据《史记》、《竹书纪年》等；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "xia--1610-tang-wei-gu-kunwu",
+        "year": -1610,
+        "date": "传统年表排序锚点（约前1610，非精确纪年）",
+        "temporal": {
+          "start": {
+            "year": -1610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "汤伐韦、顾与昆吾",
+        "summary": "今本《竹书纪年》把商取韦、取顾和征昆吾排在桀末年的连续年次中；《诗经·长发》称韦、顾既伐，昆吾、夏桀随后被克，把四者并列于成汤征伐叙事。",
+        "people": [
+          "成汤",
+          "伊尹",
+          "夏桀"
+        ],
+        "places": [
+          "韦",
+          "顾",
+          "昆吾"
+        ],
+        "topics": [
+          "战争",
+          "剪除羽翼"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
   }
 }

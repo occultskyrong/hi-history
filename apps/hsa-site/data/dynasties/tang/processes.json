@@ -3,7 +3,7 @@
     "eventId": "tang-0619-baibi",
     "title": "柏壁对峙：唐军切断宋金刚粮道",
     "span": "武德二年十一月—三年春（619—620）",
-    "overview": "柏壁战事的核心不是一场即时决战，而是李世民选择渡河驻军、依托营垒消耗宋金刚，随后吸收尉迟敬德等降将并等待刘武周集团因粮道受阻而北撤。",
+    "overview": "619年至620年，李世民渡河驻军，依托柏壁营垒与宋金刚相持，随后接纳尉迟敬德等降将，并在刘武周军粮道受阻、向北撤退后展开追击。",
     "granularity": "standard",
     "subevents": [
       {
@@ -61,7 +61,20 @@
         ],
         "parentEventId": "tang-0619-baibi",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0619-baibi-process-02",
@@ -118,7 +131,20 @@
           "局部交锋名称、次数与参战部将有异文；"
         ],
         "parentEventId": "tang-0619-baibi",
-        "sequence": 2
+        "sequence": 2,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0619-baibi-process-03",
@@ -126,7 +152,7 @@
         "date": "武德二年冬—三年初",
         "title": "柏壁位置压迫宋军南北粮运",
         "summary": "唐军控制河渡和谷口，宋金刚军必须在前线作战与后方运粮之间反复调动。",
-        "narrative": "宋军的优势来自连续南下和对河东州县的控制，但这些州县需要粮食、马匹和兵员补充。李世民把柏壁作为阻断点，不急于收复每一座州县，而是让宋军的前锋与后方之间拉长距离；宋金刚不得不把兵力用于护粮、守渡和维持占领区。",
+        "narrative": "宋军的优势来自连续南下和对河东州县的控制，但这些州县需要粮食、马匹和兵员补充。",
         "places": [
           "柏壁",
           "黄河渡口",
@@ -173,7 +199,20 @@
         "disputes": [],
         "parentEventId": "tang-0619-baibi",
         "sequence": 3,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0619-baibi-process-04",
@@ -230,7 +269,20 @@
           "撤退开始的具体日期和各部先后有异文；把“粮尽”理解为单一瞬间会掩盖过程。"
         ],
         "parentEventId": "tang-0619-baibi",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0619-baibi-process-05",
@@ -287,7 +339,20 @@
         ],
         "parentEventId": "tang-0619-baibi",
         "sequence": 5,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0619-baibi-process-06",
@@ -345,7 +410,20 @@
         ],
         "parentEventId": "tang-0619-baibi",
         "sequence": 6,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -412,7 +490,20 @@
         ],
         "parentEventId": "tang-0621-hulao",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0621-hulao-process-02",
@@ -469,7 +560,20 @@
           "对峙持续天数、夏军每日列阵与粮运状况的叙述不完全一致。"
         ],
         "parentEventId": "tang-0621-hulao",
-        "sequence": 2
+        "sequence": 2,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0621-hulao-process-03",
@@ -534,7 +638,20 @@
         ],
         "parentEventId": "tang-0621-hulao",
         "sequence": 3,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0621-hulao-process-04",
@@ -542,7 +659,7 @@
         "date": "武德四年五月",
         "title": "唐军渡汜水，夏军阵列被突破",
         "summary": "李世民选择夏军疲敝时出击，唐军渡汜水后冲击夏军前部，夏军阵形迅速松动。",
-        "narrative": "决战开始时，唐军并非从正面硬攻虎牢外的完整夏军，而是利用夏军列阵、取水和移动间隙突然渡汜水。李世民率军冲击，秦叔宝、程知节等随军突入；窦建德试图重新组织部众，但夏军在狭窄通道和突击压力下无法保持原有阵形。",
+        "narrative": "决战开始时，唐军利用夏军列阵、取水和移动间隙突然渡汜水。李世民率军冲击，秦叔宝、程知节等随军突入；窦建德试图重新组织部众，但夏军在狭窄通道和突击压力下无法保持原有阵形。",
         "places": [
           "汜水",
           "虎牢",
@@ -603,7 +720,20 @@
           "夏军伤亡和俘获人数有夸张异文；"
         ],
         "parentEventId": "tang-0621-hulao",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0621-hulao-process-05",
@@ -658,7 +788,20 @@
         "disputes": [],
         "parentEventId": "tang-0621-hulao",
         "sequence": 5,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0621-hulao-process-06",
@@ -718,7 +861,20 @@
         "certainty": "confirmed",
         "disputes": [],
         "parentEventId": "tang-0621-hulao",
-        "sequence": 6
+        "sequence": 6,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -788,7 +944,25 @@
         ],
         "parentEventId": "tang-0626-xuanwumen",
         "sequence": 1,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 624,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 626,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0626-xuanwumen-process-02",
@@ -855,7 +1029,20 @@
         "disputes": [],
         "parentEventId": "tang-0626-xuanwumen",
         "sequence": 2,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0626-xuanwumen-process-03",
@@ -924,7 +1111,20 @@
           "伏兵人数、进入宫门的先后和具体站位有异文；"
         ],
         "parentEventId": "tang-0626-xuanwumen",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0626-xuanwumen-process-04",
@@ -993,7 +1193,20 @@
           "具体杀人顺序、箭射细节和参与者名单有异文；"
         ],
         "parentEventId": "tang-0626-xuanwumen",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0626-xuanwumen-process-05",
@@ -1062,7 +1275,20 @@
           "李渊在宫内的具体言辞和是否主动退让存在不同叙述；"
         ],
         "parentEventId": "tang-0626-xuanwumen",
-        "sequence": 5
+        "sequence": 5,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0626-xuanwumen-process-06",
@@ -1131,7 +1357,20 @@
         ],
         "parentEventId": "tang-0626-xuanwumen",
         "sequence": 6,
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1139,7 +1378,7 @@
     "eventId": "tang-0630-eastern-tujue",
     "title": "东突厥败亡：渭水会盟后的边疆反攻",
     "span": "武德九年—贞观四年（626—630）",
-    "overview": "东突厥败亡经历渭水会盟后的暂时缓和、边境防御、突厥内部关系变化、唐军北进和颉利可汗被擒，之后还要处理突厥部众安置；它不是单次突袭即可概括的过程。",
+    "overview": "626年至630年，渭水会盟后的暂时缓和、唐朝边境防御、突厥内部关系变化、唐军北进、颉利可汗被擒与突厥部众安置先后发生。",
     "granularity": "standard",
     "subevents": [
       {
@@ -1201,7 +1440,20 @@
           "便桥位置、盟誓细节和突厥兵力数字有异文；"
         ],
         "parentEventId": "tang-0630-eastern-tujue",
-        "sequence": 1
+        "sequence": 1,
+        "temporal": {
+          "start": {
+            "year": 626,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0630-eastern-tujue-process-02",
@@ -1260,7 +1512,25 @@
         "certainty": "probable",
         "disputes": [],
         "parentEventId": "tang-0630-eastern-tujue",
-        "sequence": 2
+        "sequence": 2,
+        "temporal": {
+          "start": {
+            "year": 626,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 628,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0630-eastern-tujue-process-03",
@@ -1321,7 +1591,25 @@
           "各路唐军出发次序、具体路线和兵力有不同记载；此处只呈现多路北进的结构。"
         ],
         "parentEventId": "tang-0630-eastern-tujue",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": 629,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 630,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0630-eastern-tujue-process-04",
@@ -1382,7 +1670,20 @@
           "定襄陷落与各部投降的时间先后有异文；"
         ],
         "parentEventId": "tang-0630-eastern-tujue",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": 630,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0630-eastern-tujue-process-05",
@@ -1443,7 +1744,20 @@
           "颉利被擒的具体地点、追击路线与部众人数存在异文。"
         ],
         "parentEventId": "tang-0630-eastern-tujue",
-        "sequence": 5
+        "sequence": 5,
+        "temporal": {
+          "start": {
+            "year": 630,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0630-eastern-tujue-process-06",
@@ -1502,7 +1816,20 @@
         "certainty": "probable",
         "disputes": [],
         "parentEventId": "tang-0630-eastern-tujue",
-        "sequence": 6
+        "sequence": 6,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1569,7 +1896,25 @@
           "安禄山族属、起兵动机及其与杨国忠关系的叙述有争议；"
         ],
         "parentEventId": "tang-0755-anshi-start",
-        "sequence": 1
+        "sequence": 1,
+        "temporal": {
+          "start": {
+            "year": 751,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 755,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0755-anshi-start-process-02",
@@ -1630,7 +1975,20 @@
           "起兵日期按十一月记载，但具体日次和诏令往返存在异文。"
         ],
         "parentEventId": "tang-0755-anshi-start",
-        "sequence": 2
+        "sequence": 2,
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0755-anshi-start-process-03",
@@ -1638,7 +1996,7 @@
         "date": "天宝十四载十二月—至德元载初（755—756）",
         "title": "河北州县失守，叛军取得东进通道",
         "summary": "安禄山军沿河北推进，地方州县在军事压力、守将选择和交通失控下相继易手。",
-        "narrative": "河北的失守不是所有州县同时投降，而是叛军主力推进、地方守备薄弱、消息与援军迟滞共同造成的连续崩解。安禄山依托范阳军队和既有边镇道路向南，李隆基不断调集关中、河南和边军应对；李亨在朝廷中面对的是防线失守与皇帝是否亲征之间的两重危机。",
+        "narrative": "河北的失守叛军主力推进、地方守备薄弱、消息与援军迟滞共同造成的连续崩解。安禄山依托范阳军队和既有边镇道路向南，李隆基不断调集关中、河南和边军应对；李亨在朝廷中面对的是防线失守与皇帝是否亲征之间的两重危机。",
         "places": [
           "河北",
           "河间",
@@ -1688,7 +2046,25 @@
           "不概括为整省同时投降。"
         ],
         "parentEventId": "tang-0755-anshi-start",
-        "sequence": 3
+        "sequence": 3,
+        "temporal": {
+          "start": {
+            "year": 755,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 756,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0755-anshi-start-process-04",
@@ -1749,7 +2125,20 @@
           "不同史籍叙述有先后差异。"
         ],
         "parentEventId": "tang-0755-anshi-start",
-        "sequence": 4
+        "sequence": 4,
+        "temporal": {
+          "start": {
+            "year": 756,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0755-anshi-start-process-05",
@@ -1810,7 +2199,20 @@
           "高仙芝被杀的具体责任、朝廷命令和前线军情有不同叙述；"
         ],
         "parentEventId": "tang-0755-anshi-start",
-        "sequence": 5
+        "sequence": 5,
+        "temporal": {
+          "start": {
+            "year": 756,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-0755-anshi-start-process-06",
@@ -1818,7 +2220,7 @@
         "date": "至德元载六月—七月（756）",
         "title": "潼关失守，玄宗西幸，李亨在灵武继统",
         "summary": "潼关失守后，长安失去东部屏障；李隆基西行入蜀，李亨北上灵武即位，安史战争由叛军攻城转入唐朝战时中枢重建。",
-        "narrative": "潼关失守并非洛阳陷落的简单重复，而是关中门户和皇帝安全同时崩溃。李隆基带宫廷西向，长安防御和百官秩序随之解体；李亨没有随玄宗入蜀，而是转向朔方、灵武一带组织新的军事政治中心，并以即位重建战时皇权。",
+        "narrative": "潼关失守关中门户和皇帝安全同时崩溃。李隆基带宫廷西向，长安防御和百官秩序随之解体；李亨没有随玄宗入蜀，而是转向朔方、灵武一带组织新的军事政治中心，并以即位重建战时皇权。",
         "places": [
           "潼关",
           "长安",
@@ -1872,7 +2274,20 @@
           "灵武即位的具体程序、玄宗与肃宗关系及潼关失守责任有异文；区分行动事实与后世合法性叙事。"
         ],
         "parentEventId": "tang-0755-anshi-start",
-        "sequence": 6
+        "sequence": 6,
+        "temporal": {
+          "start": {
+            "year": 756,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1880,7 +2295,7 @@
     "eventId": "tang-0875-huangchao-uprising",
     "title": "王仙芝、黄巢起事：并列首领、招抚分化与南下重组",
     "span": "乾符二年—六年（875—879）",
-    "overview": "晚唐起事最初不是黄巢一人统领的单一军队，而是王仙芝、黄巢等多支流动武装分合行动，经招抚失败、王仙芝败亡和南下转战后才逐渐形成黄巢主导的力量。",
+    "overview": "875年至879年，王仙芝、黄巢等多支流动武装分合行动；招抚失败、王仙芝败亡和南下转战后，黄巢逐渐成为主要首领。",
     "granularity": "standard",
     "subevents": [
       {
@@ -1930,7 +2345,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 875,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-rise-02",
@@ -1979,7 +2407,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 875,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 876,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-rise-03",
@@ -2028,7 +2474,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 876,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-rise-04",
@@ -2036,7 +2495,7 @@
         "date": "876—877年",
         "title": "招抚与围剿并行，王、黄路线出现分歧",
         "summary": "唐廷尝试用官爵分化首领，同时继续组织围剿；王仙芝与黄巢对招抚条件和行动方向反应不同，合作关系开始松动。",
-        "narrative": "招抚不是独立于战争的和平程序，而是与官军进攻、首领安全和部众利益同时发生。王仙芝一度考虑接受官职，黄巢及其他部众并未获得同等安排，双方围绕是否接受和如何分配结果产生冲突，起事军由此进一步分化。",
+        "narrative": "招抚与官军进攻、首领安全和部众利益同时发生。王仙芝一度考虑接受官职，黄巢及其他部众并未获得同等安排，双方围绕是否接受和如何分配结果产生冲突，起事军进一步分化。",
         "places": [
           "蕲州",
           "湖北",
@@ -2077,7 +2536,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 876,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 877,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-rise-05",
@@ -2126,7 +2603,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 878,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-rise-06",
@@ -2134,7 +2624,7 @@
         "date": "878—879年",
         "title": "黄巢大举南下，在岭南方向重组战略",
         "summary": "黄巢军突破中原围堵后转向江南、福建和岭南，沿途获取补给并承受疾病与长距离行军损耗，为后续北返重新组织力量。",
-        "narrative": "南下不是稳定占领南方的单向扩张，而是摆脱北方官军合围的一次高风险机动。黄巢军穿越多个地方防区，既扩大活动范围，也因气候、疾病、粮食和地方抵抗遭受损耗；当南方无法提供长期政治中心时，北返成为下一阶段选择。",
+        "narrative": "南下摆脱北方官军合围的一次高风险机动。黄巢军穿越多个地方防区，既扩大活动范围，也因气候、疾病、粮食和地方抵抗遭受损耗；当南方无法提供长期政治中心时，北返成为下一阶段选择。",
         "places": [
           "江南",
           "福建",
@@ -2173,7 +2663,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 878,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 879,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2181,7 +2689,7 @@
     "eventId": "tang-0880-changan",
     "title": "黄巢北返与进入长安：从江淮突破到大齐建政",
     "span": "广明元年—中和元年（879末—881初）",
-    "overview": "黄巢进入长安不是突然出现的首都陷落，而是南下受挫后的北返、江淮防线失衡、洛阳与潼关相继失守、僖宗出奔以及大齐尝试建政的连续过程。",
+    "overview": "879年末至881年初，黄巢军南下受挫后北返，江淮防线失衡，洛阳与潼关相继失守，唐僖宗出奔；黄巢进入长安后建立大齐政权。",
     "granularity": "standard",
     "subevents": [
       {
@@ -2231,7 +2739,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 879,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-capital-02",
@@ -2280,7 +2801,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 880,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-capital-03",
@@ -2329,7 +2863,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 880,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-capital-04",
@@ -2378,7 +2925,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 880,
+            "month": 12,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "probable"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-capital-05",
@@ -2427,7 +2987,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 880,
+            "month": 12,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-capital-06",
@@ -2474,7 +3047,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 881,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2532,7 +3118,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 881,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 882,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-defeat-02",
@@ -2581,7 +3185,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 882,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-defeat-03",
@@ -2630,7 +3247,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 883,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-defeat-04",
@@ -2679,7 +3309,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 883,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-defeat-05",
@@ -2728,7 +3371,25 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 883,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 884,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "tang-hc-defeat-06",
@@ -2777,7 +3438,20 @@
             "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 884,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": []
       }
     ]
   }

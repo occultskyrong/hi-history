@@ -1,5 +1,283 @@
 [
   {
+    "id": "western-xia-1020-李继迁攻陷灵州",
+    "year": 1020,
+    "date": "宋天圣八年",
+    "title": "李继迁攻陷灵州",
+    "summary": "李继迁率军攻克灵州并改名西平府；灵州位于黄河灌区；党项政权获得稳定据点。",
+    "people": [
+      "李继迁"
+    ],
+    "places": [
+      "灵州",
+      "西平府",
+      "黄河"
+    ],
+    "topics": [
+      "党项",
+      "扩张",
+      "灵州"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 50,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 306.4,
+      "score": 306,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1020,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1032-lijiqian-si",
+    "year": 1032,
+    "date": "1032年",
+    "title": "李继迁之死与德明继立",
+    "summary": "李继迁在攻打西凉府时受吐蕃潘罗支伏击伤重而死；其子李德明继位后调整策略，同时向宋、辽称臣，为西夏建国争取了和平发展的时间。",
+    "people": [
+      "李继迁",
+      "李德明",
+      "潘罗支"
+    ],
+    "places": [
+      "西凉府",
+      "灵州",
+      "夏州"
+    ],
+    "topics": [
+      "党项",
+      "继承",
+      "宋夏关系"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 224.56,
+      "score": 225,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1032,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1032-李德明受宋封夏国公",
+    "year": 1032,
+    "date": "宋明道元年",
+    "title": "李德明受宋封夏国公",
+    "summary": "宋仁宗册封李德明为夏国公、定难军节度使；李德明继续向西拓展攻取凉州；党项政权在和平环境中壮大。",
+    "people": [
+      "李德明"
+    ],
+    "places": [
+      "夏州",
+      "凉州",
+      "河西"
+    ],
+    "topics": [
+      "党项",
+      "册封",
+      "宋夏"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 145.6,
+      "score": 146,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1032,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1035-李元昊攻取回鹘凉州",
+    "year": 1035,
+    "date": "宋景祐二年",
+    "title": "李元昊攻取回鹘凉州",
+    "summary": "李元昊继承父业后攻取甘州回鹘的凉州；西夏控制河西走廊东端；向西域扩展的通道被打开。",
+    "people": [
+      "李元昊"
+    ],
+    "places": [
+      "凉州",
+      "甘州",
+      "河西走廊"
+    ],
+    "topics": [
+      "回鹘",
+      "扩张",
+      "河西"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 30,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 269.8,
+      "score": 270,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1035,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1036-li-deming-shoufeng",
+    "year": 1036,
+    "date": "1036年（宋景祐三年）",
+    "title": "宋封李德明为西平王",
+    "summary": "宋景李德明为西平王，承认其对夏、银、绥、宥等州的统治；李德明在此期间西攻回鹘、南击吐蕃，扩展了西夏的疆域。",
+    "people": [
+      "李德明",
+      "宋仁宗"
+    ],
+    "places": [
+      "夏州",
+      "凉州",
+      "河西"
+    ],
+    "topics": [
+      "党项",
+      "宋夏关系",
+      "外交"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 20,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 180.48,
+      "score": 180,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1036,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
     "id": "western-xia-1038-founding",
     "year": 1038,
     "date": "1038年",
@@ -18,14 +296,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 30,
+        "militaryScale": 50,
+        "socialStructure": 50,
+        "ideologicalCultural": 80,
+        "internationalRelations": 70,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 697.8,
+      "score": 698,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1038,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1040-sanchuankou",
@@ -34,26 +336,61 @@
     "title": "三川口之战",
     "summary": "西夏军围延州并诱使宋军深入；刘平、石元孙等率援军在三川口被截断；宋军大败，延州因夏军撤退得以保全。",
     "people": [
-      "李元昊"
+      "李元昊",
+      "刘平",
+      "范雍"
     ],
     "places": [
       "三川口",
-      "延州"
+      "延州",
+      "陕西"
     ],
     "topics": [
       "战争",
-      "宋夏"
+      "宋夏",
+      "宋夏战争",
+      "军事失败",
+      "陕西边防"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 149.76,
+      "score": 150,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1040,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false,
+    "regimeIds": [
+      "western-xia",
+      "song"
+    ]
   },
   {
     "id": "western-xia-1041-haoshuichuan",
@@ -66,22 +403,56 @@
       "任福"
     ],
     "places": [
-      "好水川"
+      "好水川",
+      "陕西",
+      "渭州"
     ],
     "topics": [
       "战争",
-      "宋夏"
+      "宋夏",
+      "宋夏战争",
+      "军事失败",
+      "陕西边防"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 149.76,
+      "score": 150,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1041,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false,
+    "regimeIds": [
+      "western-xia",
+      "song"
+    ]
   },
   {
     "id": "western-xia-1042-dingchuanzhai",
@@ -90,110 +461,194 @@
     "title": "定川寨之战",
     "summary": "西夏军从渭州方向发动进攻并切断宋军联系；葛怀敏所部在定川寨附近被围；宋军败亡，夏军威胁关中西部。",
     "people": [
-      "李元昊"
+      "李元昊",
+      "葛怀敏",
+      "韩琦"
     ],
     "places": [
-      "定川寨"
+      "定川寨",
+      "渭州",
+      "陕西"
     ],
     "topics": [
       "战争",
-      "宋夏"
+      "宋夏",
+      "宋夏战争",
+      "军事失败",
+      "陕西边防"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 155.84,
+      "score": 156,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1042,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false,
+    "regimeIds": [
+      "western-xia",
+      "song"
+    ]
   },
   {
-    "id": "western-xia-1044-peace",
+    "id": "western-xia-1044-西夏设立蕃汉二字院",
     "year": 1044,
-    "date": "1044年",
-    "title": "庆历和议",
-    "summary": "连续战争使宋夏双方财政和边境承压；李元昊接受宋朝册封名义，宋给予岁赐；榷场贸易逐步恢复，但边境冲突并未永久消失。",
+    "date": "宋庆历四年",
+    "title": "西夏设立蕃汉二字院",
+    "summary": "李元昊建立西夏后创制西夏文字；设立蕃字院和汉字院分别处理对宋、辽及周边民族文书；多文并行制度支撑多元外交。",
     "people": [
       "李元昊"
     ],
     "places": [
-      "兴庆府",
-      "延州"
+      "兴庆府"
     ],
     "topics": [
-      "盟约",
-      "贸易"
+      "制度",
+      "文字",
+      "外交"
     ],
     "sourceCount": 2,
-    "major": true,
+    "major": false,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 70,
+        "internationalRelations": 60,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 252.4,
+      "score": 252,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1044,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1048-liang-shi-zhuanzheng",
+    "year": 1048,
+    "date": "1048年·之后",
+    "title": "没藏氏专权与谅祚幼年",
+    "summary": "李元昊被刺死后，没藏讹庞以国相身份总揽军政，尊没藏氏为太后；年幼的谅祚处于没藏氏集团控制之下，西夏进入外戚专权时期。",
+    "people": [
+      "没藏讹庞",
+      "没藏氏",
+      "李谅祚"
+    ],
+    "places": [
+      "兴庆府"
+    ],
+    "topics": [
+      "外戚",
+      "专权",
+      "继承",
+      "内政"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 161.28,
+      "score": 161,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1048,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1048-xingqing-palace-murder",
     "year": 1048,
     "date": "1048年",
     "title": "兴庆府刺元昊与幼主承位",
-    "summary": "李元昊在宫廷矛盾中遭子宁令哥刺杀；没藏讹庞控制禁军并处置宁令哥；元昊重伤后去世；太子李谅祚年幼继位；没藏氏以外戚身份辅政；宋朝获悉夏主变故后加强边备而未立即大举进攻；西夏朝廷通过拥立幼主避免了王位空缺；1048年正月，宁令哥因宫廷婚姻和继承矛盾在兴庆府袭击李元昊，元昊受重伤。宫中近臣与禁军迅速封锁消息，没藏讹庞以外戚和武臣身份介入；宁令哥一方未能掌握禁军，刺杀没有转化为其本人继位；没藏讹庞调动禁军控制宫门，追究宁令哥及相关者，防止宗室乘元昊受伤另立新主。宁令哥一方缺乏外援，未能组织反击；没藏氏以保卫幼主和朝廷秩序为名取得主动，兴庆府没有出现长期的两派军队对峙。",
+    "summary": "李元昊在宫廷矛盾中遭子宁令哥刺杀；没藏讹庞控制禁军并处置宁令哥；元昊重伤后去世；太子李谅祚年幼继位；没藏氏以外戚身份辅政；宋朝获悉夏主变故后加强边备而未立即大举进攻；西夏朝廷通过拥立幼主避免了王位空缺；1048年正月，宁令哥因宫廷婚姻和继承矛盾在兴庆府袭击李元昊，元昊受重伤。宫中近臣与禁军迅速封锁消息，没藏讹庞以外戚和武臣身份介入；宁令哥一方未能掌握禁军，刺杀没有转化为其本人继位；",
     "people": [
       "李元昊",
       "李谅祚",
       "没藏讹庞",
-      "宁令哥"
+      "宁令哥",
+      "没藏氏"
     ],
     "places": [
       "兴庆府",
       "西夏宫廷",
-      "宋夏边境"
+      "宋夏边境",
+      "黄芦"
     ],
     "topics": [
       "西夏继承",
       "宫廷政变",
-      "没藏氏"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "western-xia-1048-yuanhao-assassinated-liangzuo-accession",
-    "year": 1048,
-    "date": "庆历八年正月",
-    "title": "元昊遇弑与李谅祚继位",
-    "summary": "庆历八年，西夏景宗李元昊与后族、太子及贵族的矛盾积累到公开冲突，太子宁令哥在没藏讹庞等人牵动下入宫行刺；宁令哥刺伤元昊后逃离，元昊次日死亡，西夏最高权力出现突然空缺；没藏讹庞随即控制对宁令哥及野利氏相关人员的处置，又否定元昊遗命所涉的继承安排；他召集大酋与重臣，拥立年幼的李谅祚为主，尊没藏氏为太后，并以国相身份总揽军政；这一继位并非单纯父死子继，而是权臣借幼主合法性重新分配宫廷、后族和军权；宋朝得到元昊死亡的消息后，需要重新判断西夏内部是否会影响边境和议，双方关系因此短暂出现调整空间；谅祚即位而没藏氏集团掌权。",
-    "people": [
-      "李元昊",
-      "宁令哥",
-      "没藏讹庞",
-      "李谅祚",
-      "没藏氏"
-    ],
-    "places": [
-      "兴庆府",
-      "西夏宫廷",
-      "黄芦",
-      "宋夏边境"
-    ],
-    "topics": [
-      "宫廷政变",
+      "没藏氏",
       "皇位继承",
       "西夏景宗",
       "西夏毅宗"
@@ -201,49 +656,316 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 153.68,
+      "score": 154,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1048,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "western-xia-1081-song-columns-enter-xia",
-    "year": 1081,
-    "date": "1081年",
-    "title": "宋军分路入夏与灵州受阻",
-    "summary": "宋神宗命五路大军分道攻夏，意图以多路合击夺取横山；夏主李秉常受梁太后集团控制，命各军坚守和袭扰；宋军各路进展不一，难以在沙漠山地按期会师；夏军避开正面决战，攻击粮道与孤军；宋军因补给、地形和指挥分散陆续撤退；西夏保住核心地区；宋朝没有实现迅速灭夏的目标；此役改变了双方对西北军费和城堡布局的判断；1081年夏，宋神宗下令五路大军自不同边路进入夏境，计划夺取横山并牵制灵州。西夏方面由梁太后等掌握军政，命守军固守要地，不在宋军预设地点决战；宋军虽兵力多，却要在山地和沙漠中保持远距离协同；宋军进入夏境后，西夏军没有按宋方期待集中主力交战，而是依城堡、水源和熟悉道路分散防守。夏军对粮道、后队进行袭扰，各路宋军难获相互支援；宋军的进攻速度因此下降，原定会师计划开始失去时间条件。",
+    "id": "western-xia-1056-没藏讹庞侵宋被击退",
+    "year": 1056,
+    "date": "宋至和三年",
+    "title": "没藏讹庞侵宋被击退",
+    "summary": "没藏讹庞试图侵宋扩大势力；宋军击退夏军；西夏内部矛盾加剧为日后谅祚亲政创造条件。",
     "people": [
-      "宋神宗赵顼",
-      "李秉常",
-      "梁太后",
-      "种谔"
+      "没藏讹庞"
     ],
     "places": [
-      "横山",
-      "灵州",
-      "西夏",
-      "宋西北路"
+      "宋夏边境",
+      "延州"
     ],
     "topics": [
-      "宋夏战争",
-      "五路伐夏",
-      "西北边防"
+      "战争",
+      "宋夏",
+      "内政"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 71.92,
+      "score": 72,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1056,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1061-liang-zhengbian",
+    "year": 1061,
+    "date": "1061年",
+    "title": "谅祚亲政与梁氏崛起",
+    "summary": "李谅祚年长后诛杀没藏讹庞集团，开始亲政；此后梁氏（毅宗谅祚之妻）家族逐渐在西夏政治中占据重要地位。",
+    "people": [
+      "李谅祚",
+      "没藏讹庞"
+    ],
+    "places": [
+      "兴庆府"
+    ],
+    "topics": [
+      "亲政",
+      "外戚",
+      "政治"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "missed-opportunity",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 144.56,
+      "score": 145,
+      "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1061,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1067-liang-shi-kongzhi",
+    "year": 1067,
+    "date": "1067年—1086年",
+    "title": "梁太后控制秉常与长期专权",
+    "summary": "李秉常幼年即位，梁太后及其弟梁乙埋长期把持朝政；梁氏集团推行蕃礼、恶化与宋关系，导致宋神宗时期五路伐夏。",
+    "people": [
+      "梁太后",
+      "李秉常",
+      "梁乙埋"
+    ],
+    "places": [
+      "兴庆府"
+    ],
+    "topics": [
+      "外戚",
+      "专权",
+      "宋夏关系"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 243.64,
+      "score": 244,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1067,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 1086,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1068-谅祚去世秉常幼年即位",
+    "year": 1068,
+    "date": "宋熙宁元年",
+    "title": "谅祚去世秉常幼年即位",
+    "summary": "李谅祚去世，其子李秉常幼年即位；梁太后与梁乙埋开始掌权；西夏进入新的外戚专权时期。",
+    "people": [
+      "李谅祚",
+      "李秉常",
+      "梁太后",
+      "梁乙埋"
+    ],
+    "places": [
+      "兴庆府"
+    ],
+    "topics": [
+      "继承",
+      "外戚",
+      "政治"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 144.56,
+      "score": 145,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1068,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1076-梁太后侵宋兰州",
+    "year": 1076,
+    "date": "宋元丰三年",
+    "title": "梁太后侵宋兰州",
+    "summary": "梁太后为巩固权力发动对宋战争；夏军进攻兰州方向；宋军坚守城池；双方进入新一轮边境冲突。",
+    "people": [
+      "梁太后"
+    ],
+    "places": [
+      "兰州",
+      "宋夏边境"
+    ],
+    "topics": [
+      "战争",
+      "宋夏",
+      "梁氏"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 10,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 109.48,
+      "score": 109,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1076,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1081-five-routes",
@@ -264,27 +986,111 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 30,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 275.16,
+      "score": 275,
       "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1081,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "western-xia-1081-song-columns-enter-xia",
+    "year": 1081,
+    "date": "1081年",
+    "title": "宋军分路入夏与灵州受阻",
+    "summary": "宋神宗命五路大军分道攻夏，意图以多路合击夺取横山；夏主李秉常受梁太后集团控制，命各军坚守和袭扰；宋军各路进展不一，难以在沙漠山地按期会师；夏军避开正面决战，攻击粮道与孤军；宋军因补给、地形和指挥分散陆续撤退；西夏保住核心地区；宋朝没有实现迅速灭夏的目标；此役改变了双方对西北军费和城堡布局的判断；1081年夏，宋神宗下令五路大军自不同边路进入夏境，计划夺取横山并牵制灵州。",
+    "people": [
+      "宋神宗赵顼",
+      "李秉常",
+      "梁太后",
+      "种谔"
+    ],
+    "places": [
+      "横山",
+      "灵州",
+      "西夏",
+      "宋西北路"
+    ],
+    "topics": [
+      "宋夏战争",
+      "五路伐夏",
+      "西北边防"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 30,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 275.16,
+      "score": 275,
+      "primaryRelation": "missed-opportunity",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1081,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1082-battle-of-yongle",
     "year": 1082,
     "date": "元丰五年九月",
     "title": "永乐城之战",
-    "summary": "元丰五年，宋神宗命徐禧、李舜举等在横山附近修筑永乐城；种谔指出永乐依山缺水，徐禧等继续筑城；西夏梁氏调集十二监军司兵力，叶悖麻等率军从多路逼近，封锁水源和道路；宋军出城交战失利，徐禧退入城内，援军和粮运被截断；西夏军攻破永乐城，徐禧等人战死，大量宋军、役夫及随军居民伤亡或被俘。",
+    "summary": "元丰五年，宋神宗命徐禧、李舜举等在横山附近修筑永乐城；种谔指出永乐依山缺水，徐禧等继续筑城；西夏梁太后调集十二监军司兵力，叶悖麻等率军从多路逼近，封锁水源和道路；宋军出城交战失利，徐禧退入城内，援军和粮运被截断；西夏军攻破永乐城，徐禧等人战死，大量宋军、役夫及随军居民伤亡或被俘。",
     "people": [
       "宋神宗",
       "徐禧",
       "李舜举",
       "种谔",
-      "梁氏",
+      "梁太后",
       "叶悖麻"
     ],
     "places": [
@@ -302,48 +1108,49 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 239.4,
+      "score": 239,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "western-xia-1086-qianshun",
-    "year": 1086,
-    "date": "1086年",
-    "title": "李乾顺亲政前的权力重组",
-    "summary": "李乾顺幼年即位，梁太后与外戚掌权；夏廷在辽宋之间调整外交；亲政后他削弱外戚并恢复王室控制。",
-    "people": [
-      "李乾顺"
-    ],
-    "places": [
-      "兴庆府"
-    ],
-    "topics": [
-      "继承",
-      "外戚"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1082,
+        "month": 9,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "western-xia",
+      "song"
+    ]
   },
   {
     "id": "western-xia-1086-liang-regency-after-succession",
     "year": 1086,
     "date": "1086年",
     "title": "梁太后摄政与乾顺幼年承统",
-    "summary": "李秉常死后李乾顺继位，梁太后继续以太后名义掌权；没藏、梁氏与宗室围绕军政权力相互制衡；宋哲宗即位后宋廷调整西北策略，未直接决定西夏内廷人事；梁太后清除可能挑战辅政的力量；年幼乾顺被置于朝会名义中心；西夏借辅政集团维持对宋边防；1086年的变化是摄政结构重组，并非乾顺已独立亲政；1086年春，李秉常去世，西夏朝廷在兴庆府拥立年幼的李乾顺。梁太后掌握近臣和军政资源，以保护幼主名义继续摄政；宋廷得报后观察西夏继承，并加强边将戒备，但没有派军干预兴庆府的即位仪式；梁太后为防止宗室与大臣借幼主即位夺权，调整禁军和近臣职位，令朝会政令经由辅政集团发出。反对者未能聚集独立军队，只能接受太后主导；李乾顺虽居君位，却尚不能自行处置军国事务，内廷权力重心仍在太后。",
+    "summary": "李秉常死后李乾顺继位，梁太后继续以太后名义掌权；没藏、梁氏与宗室围绕军政权力相互制衡；宋哲宗即位后宋廷调整西北策略，未直接决定西夏内廷人事；梁太后清除可能挑战辅政的力量；年幼乾顺被置于朝会名义中心；西夏借辅政集团维持对宋边防；1086年的变化是摄政结构重组，并非乾顺已独立亲政；1086年春，李秉常去世，西夏朝廷在兴庆府拥立年幼的李乾顺。梁太后掌握近臣和军政资源，以保护幼主名义继续摄政；",
     "people": [
       "李乾顺",
       "梁太后",
@@ -363,48 +1170,473 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 149.24,
+      "score": 149,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1086,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "western-xia-1139-renxiao",
-    "year": 1139,
-    "date": "1139年",
-    "title": "李仁孝即位",
-    "summary": "李乾顺去世后李仁孝继位；西夏与金保持臣属和贸易关系；国内推进学校、科举与文书制度，王朝进入较长稳定期。",
+    "id": "western-xia-1086-qianshun",
+    "year": 1086,
+    "date": "1086年",
+    "title": "李乾顺亲政前的权力重组",
+    "summary": "李乾顺幼年即位，梁太后与外戚掌权；夏廷在辽宋之间调整外交；亲政后他削弱外戚并恢复王室控制。",
     "people": [
-      "李仁孝"
+      "李乾顺"
     ],
     "places": [
       "兴庆府"
     ],
     "topics": [
       "继承",
-      "制度"
+      "外戚"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 126.52,
+      "score": 127,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1086,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "western-xia-1091-西夏修复洪州与宋对峙",
+    "year": 1091,
+    "date": "宋元祐六年",
+    "title": "西夏修复洪州与宋对峙",
+    "summary": "西夏在边境修复洪州等城堡；宋军加强边防；双方在横山方向持续对峙；边境城堡攻防成为常态。",
+    "people": [],
+    "places": [
+      "洪州",
+      "横山",
+      "宋夏边境"
+    ],
+    "topics": [
+      "边防",
+      "城堡",
+      "宋夏"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 10,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 81.72,
+      "score": 82,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1091,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1098-liao-du-shi",
+    "year": 1098,
+    "date": "1098年",
+    "title": "辽国毒杀梁太后",
+    "summary": "辽道宗遣使至西夏，以毒酒杀害梁太后；此举意在结束梁氏专权、恢复李乾顺的独立统治，西夏与辽关系发生重要变化。",
+    "people": [
+      "梁太后",
+      "李乾顺",
+      "辽道宗"
+    ],
+    "places": [
+      "兴庆府"
+    ],
+    "topics": [
+      "辽夏关系",
+      "外交",
+      "专权"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 183.6,
+      "score": 184,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1098,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1099-李乾顺击败辽军于洪州",
+    "year": 1099,
+    "date": "宋元符二年",
+    "title": "李乾顺击败辽军于洪州",
+    "summary": "李乾顺亲政后击败辽军于洪州方向；西夏与辽关系出现裂痕；西夏在辽金之间寻求新的外交平衡。",
+    "people": [
+      "李乾顺"
+    ],
+    "places": [
+      "洪州",
+      "辽夏边境"
+    ],
+    "topics": [
+      "战争",
+      "辽夏",
+      "外交"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 159.76,
+      "score": 160,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1099,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1108-li-qian-shun-qinzheng",
+    "year": 1108,
+    "date": "1108年前后",
+    "title": "李乾顺亲政与汉制改革",
+    "summary": "辽国毒杀梁太后后，李乾顺开始亲政；他推行汉制、兴办学校、设立科举，试图以儒家礼制巩固皇权，西夏进入崇儒时期。",
+    "people": [
+      "李乾顺"
+    ],
+    "places": [
+      "兴庆府"
+    ],
+    "topics": [
+      "亲政",
+      "制度",
+      "文化"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 60,
+        "internationalRelations": 30,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 320.92,
+      "score": 321,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1108,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1114-西夏助辽抗金",
+    "year": 1114,
+    "date": "宋政和四年",
+    "title": "西夏助辽抗金",
+    "summary": "金军攻辽，西夏出兵援辽；夏军在辽西方向与金军交战；西夏试图阻止金朝扩张。",
+    "people": [],
+    "places": [
+      "辽西",
+      "辽夏边境"
+    ],
+    "topics": [
+      "战争",
+      "辽金",
+      "外交"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 152.24,
+      "score": 152,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1114,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1123-西夏向金称臣",
+    "year": 1123,
+    "date": "宋宣和五年",
+    "title": "西夏向金称臣",
+    "summary": "辽朝灭亡后西夏向金朝称臣；金朝册封李乾顺为夏国王；西夏与金建立宗藩关系。",
+    "people": [
+      "李乾顺"
+    ],
+    "places": [
+      "兴庆府",
+      "金夏边境"
+    ],
+    "topics": [
+      "外交",
+      "金夏",
+      "宗藩"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 209.84,
+      "score": 210,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1123,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1125-西夏取宋天德云内",
+    "year": 1125,
+    "date": "宋宣和七年",
+    "title": "西夏取宋天德云内",
+    "summary": "趁宋金战争之机西夏攻取宋朝天德、云内等地；西夏疆域向东南扩展；宋夏边境格局发生变化。",
+    "people": [
+      "李乾顺"
+    ],
+    "places": [
+      "天德",
+      "云内",
+      "河套"
+    ],
+    "topics": [
+      "战争",
+      "宋夏",
+      "疆域"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 20,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 217.16,
+      "score": 217,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1139-xingqing-rencheng-succession",
     "year": 1139,
     "date": "1139年",
     "title": "兴庆府拥立李仁孝",
-    "summary": "西夏崇宗李乾顺去世后，其子李仁孝在兴庆府继位；朝廷先安置丧礼、宗庙和官署，确保边军听命新主；金朝作为北方强邻遣使或关注继承，未在当年发动吞并；西夏大臣承认仁孝的法统；宋廷亦从边报观察西夏换主；仁孝以继承父位维持既有宋金夏关系；1139年没有发生改朝换代；即位后的制度整顿；1139年春，西夏崇宗李乾顺去世，兴庆府朝廷依据父子继承拥立李仁孝。大臣先控制宫门、宗庙和诏令传达，以免边军因换主而动摇；金朝获知后没有趁丧发动进攻，西夏各军也承认新主名义，继承得以平稳完成；李仁孝在兴庆府接受百官朝贺，官署继续按旧制运转。西夏大臣以维护先王遗绪为由辅佐新主，未出现公开争位者；金方则以观察和使节关系回应，不改变现有边境安排。新主取得的是父位继承而非通过兵变夺位。",
+    "summary": "西夏崇宗李乾顺去世后，其子李仁孝在兴庆府继位；朝廷先安置丧礼、宗庙和官署，确保边军听命新主；金朝作为北方强邻遣使或关注继承，未在当年发动吞并；西夏大臣承认仁孝的法统；宋廷亦从边报观察西夏换主；仁孝以继承父位维持既有宋金夏关系；1139年没有发生改朝换代；即位后的制度整顿；1139年春，西夏崇宗李乾顺去世，兴庆府朝廷依据父子继承拥立李仁孝。大臣先控制宫门、宗庙和诏令传达，以免边军因换主而动摇；",
     "people": [
       "李仁孝",
       "李乾顺",
@@ -418,31 +1650,210 @@
     "topics": [
       "西夏仁宗",
       "王位继承",
-      "宋金夏关系"
+      "宋金夏关系",
+      "继承",
+      "制度"
+    ],
+    "sourceCount": 4,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 108.44,
+      "score": 108,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1139,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "western-xia"
+    ]
+  },
+  {
+    "id": "western-xia-1140-西夏与金划定疆界",
+    "year": 1140,
+    "date": "宋绍兴十年",
+    "title": "西夏与金划定疆界",
+    "summary": "金朝将陕西北部地界划归西夏；西夏与金划定明确疆界；双方进入长期和平相处阶段。",
+    "people": [
+      "李仁孝"
+    ],
+    "places": [
+      "陕西",
+      "金夏边境"
+    ],
+    "topics": [
+      "外交",
+      "金夏",
+      "疆界"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 30,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 270.52,
+      "score": 271,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1140,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1149-li-ren-xiao-gaige",
+    "year": 1149,
+    "date": "1149年前后",
+    "title": "李仁孝时期的制度建设",
+    "summary": "李仁孝在位期间完善科举、学校、法律和祭祀制度，西夏达到全盛；他尊孔子为文宣帝，在全国各州县普遍设立学校。",
+    "people": [
+      "李仁孝"
+    ],
+    "places": [
+      "兴庆府",
+      "西夏州县"
+    ],
+    "topics": [
+      "制度",
+      "文化",
+      "科举"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "path-dependency",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 30,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 80,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 357.4,
+      "score": 357,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1149,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1155-西夏与南宋秘密联络",
+    "year": 1155,
+    "date": "金正隆十年",
+    "title": "西夏与南宋秘密联络",
+    "summary": "西夏与南宋之间存在秘密联络通道；双方通过边境商人传递信息；西夏在宋金之间保持灵活外交。",
+    "people": [
+      "李仁孝"
+    ],
+    "places": [
+      "宋夏边境",
+      "金夏边境"
+    ],
+    "topics": [
+      "外交",
+      "宋夏",
+      "情报"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "direct-causation"
+    },
+    "temporal": {
+      "start": {
+        "year": 1155,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1170-renxiaos-executes-rendejing",
     "year": 1170,
     "date": "1170年（西夏乾祐元年、金大定十年）",
     "title": "西夏仁宗诛任得敬，收回分国危机",
-    "summary": "西夏仁宗李仁孝在位时，任得敬以长期掌兵和相权积累影响，逐步压迫宗室与朝廷；大定十年，任得敬要求分取西南路及灵州一带，自成一国，并迫使仁孝向金廷请求册封；金世宗察觉请求并非夏主自愿，拒绝封建并遣诏谕仁孝守成；任得敬又试图通过对宋联络扩大外援，反而使其意图暴露；仁孝利用金廷不许分国的外部态度，同宗室和可信官员密谋处置；同年任得敬及党羽被诛，原欲分割的州地重新归入夏廷控制；西夏的内部权臣危机同时受到金夏宗藩关系制约。",
+    "summary": "西夏仁宗李仁孝在位时，任得敬以长期掌兵和相权积累影响，逐步压迫宗室与朝廷；大定十年，任得敬要求分取西南路及灵州一带，自成一国，并迫使仁孝向金廷请求册封；金世宗察觉请求并非夏主自愿，拒绝封建并遣诏谕仁孝守成；任得敬又试图通过对宋联络扩大外援，反而使其意图暴露；仁孝利用金廷不许分国的外部态度，同宗室和可信官员密谋处置；同年任得敬及党羽被诛，原欲分割的州地重新归入夏廷控制；",
     "people": [
       "西夏仁宗李仁孝",
       "任得敬",
       "金世宗完颜雍",
-      "李石"
+      "李石",
+      "李仁孝",
+      "金世宗"
     ],
     "places": [
       "兴庆府",
@@ -452,18 +1863,48 @@
     "topics": [
       "西夏内政",
       "权臣政治",
-      "金夏关系"
+      "金夏关系",
+      "权臣",
+      "内政"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 301.2,
+      "score": 301,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1170,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false,
+    "regimeIds": [
+      "western-xia"
+    ]
   },
   {
     "id": "western-xia-1193-chunyou",
@@ -483,14 +1924,80 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "path-dependency"
+    },
+    "temporal": {
+      "start": {
+        "year": 1193,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "western-xia-1205-lianmeng-shibai",
+    "year": 1205,
+    "date": "1205年",
+    "title": "蒙古首次入侵西夏",
+    "summary": "成吉思汗统一蒙古后首次攻夏，攻破力吉里寨；西夏向金朝求援被拒，从此陷入蒙古持续入侵的困境。",
+    "people": [
+      "李安全",
+      "成吉思汗"
+    ],
+    "places": [
+      "力吉里寨",
+      "西夏边境"
+    ],
+    "topics": [
+      "蒙古",
+      "战争",
+      "金夏关系"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 10,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 173,
+      "score": 173,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1205,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "western-xia-1206-anquan",
@@ -511,14 +2018,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 10,
+        "militaryScale": 30,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 248.12,
+      "score": 248,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "western-xia-1209-mongol-siege",
@@ -531,29 +2063,56 @@
       "成吉思汗"
     ],
     "places": [
-      "中兴府"
+      "中兴府",
+      "河西"
     ],
     "topics": [
       "战争",
-      "蒙古"
+      "蒙古",
+      "围城"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 20,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 305.56,
+      "score": 306,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "western-xia-1211-zunxu-accession",
     "year": 1211,
     "date": "嘉定四年七月",
     "title": "李遵顼即位为西夏神宗",
-    "summary": "嘉定四年，西夏襄宗李安全在蒙古首次重创西夏、又同金关系恶化的压力下失去政治支持，宗室齐王李遵顼被拥立为国主；李遵顼早年以进士及第受封齐王，既有宗室血统又在文臣集团中具声望，因而成为替代安全的合适人选；即位后他改元光定，试图以更换君主重建朝廷对军队、宗室与地方官的号令；李安全虽有世子承祯，却未能由子继位，随后不久死亡；李遵顼一面接受金朝封册，一面继续在东胜、平凉等方向对金用兵，试图以军事行动弥补政权合法性的不足；但西夏同时还要面对蒙古威胁、金夏边境冲突和内部财政消耗，换帝并未立即解除外患。",
+    "summary": "嘉定四年，西夏襄宗李安全在蒙古首次重创西夏、又同金关系恶化的压力下失去政治支持，宗室齐王李遵顼被拥立为国主；李遵顼早年以进士及第受封齐王，既有宗室血统又在文臣集团中具声望，因而成为替代安全的合适人选；即位后他改元光定，试图以更换君主重建朝廷对军队、宗室与地方官的号令；李安全虽有世子承祯，却未能由子继位，随后不久死亡；",
     "people": [
       "李遵顼",
       "李安全",
@@ -576,41 +2135,372 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 10,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 20,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 208.68,
+      "score": 209,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 1211,
+        "month": 7,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "western-xia-1227-fall",
-    "year": 1227,
-    "date": "1227年",
-    "title": "蒙古灭西夏",
-    "summary": "西夏多次拒绝或无力配合蒙古西征，蒙古军回师持续攻城；中兴府在饥疫与围困中投降；夏末帝被杀，西夏政权终结。",
+    "id": "western-xia-1217-xixia-touxiang-mengke",
+    "year": 1217,
+    "date": "1217年",
+    "title": "西夏附蒙攻金",
+    "summary": "在蒙古持续压力下，李遵顼改变策略，同意出兵助蒙古攻金；西夏从此成为蒙古的附庸，频繁参与对金战争，国力日益消耗。",
     "people": [
-      "夏末帝",
+      "李遵顼",
+      "成吉思汗"
+    ],
+    "places": [
+      "兴庆府",
+      "金夏边境"
+    ],
+    "topics": [
+      "蒙古",
+      "金夏关系",
+      "外交"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 20,
+        "militaryScale": 50,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 229.52,
+      "score": 230,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1217,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1223-zhongxing-weiji",
+    "year": 1223,
+    "date": "1223年",
+    "title": "李献宗即位与拒蒙尝试",
+    "summary": "李德旺即位为西夏献宗，试图联合金朝共同抗蒙；但金朝自身难保，西夏孤立无援，蒙古军继续深入。",
+    "people": [
+      "李德旺",
       "成吉思汗"
     ],
     "places": [
       "中兴府"
     ],
     "topics": [
-      "灭国",
+      "继承",
+      "外交",
       "蒙古"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 149.68,
+      "score": 150,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1226-mengke-zuihou-jinzhan",
+    "year": 1226,
+    "date": "1226年",
+    "title": "成吉思汗最后攻夏",
+    "summary": "成吉思汗以西夏曾纳叛为由亲率大军攻夏，连破黑水城、沙州、肃州、甘州等；西夏全境遭到蒙古军的全面扫荡。",
+    "people": [
+      "成吉思汗",
+      "李德旺"
+    ],
+    "places": [
+      "黑水城",
+      "沙州",
+      "肃州",
+      "甘州"
+    ],
+    "topics": [
+      "蒙古",
+      "战争",
+      "灭国"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 20,
+        "militaryScale": 80,
+        "socialStructure": 60,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 374,
+      "score": 374,
       "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1226,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "western-xia-1227-zhongxing-touxiang",
+    "year": 1227,
+    "date": "1227年·六月",
+    "title": "中兴府陷落与西夏亡国",
+    "summary": "中兴府被围半年后粮尽力竭，城中又遭瘟疫；夏末帝李睍出降后被杀，立国189年的西夏王朝至此灭亡。",
+    "people": [
+      "夏末帝李睍",
+      "成吉思汗",
+      "夏末帝"
+    ],
+    "places": [
+      "中兴府"
+    ],
+    "topics": [
+      "灭国",
+      "蒙古",
+      "围城"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 20,
+        "militaryScale": 70,
+        "socialStructure": 70,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 80,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 607.52,
+      "score": 608,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 1227,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "western-xia"
+    ]
+  },
+  {
+    "id": "western-xia-1207-mongol-second-campaign",
+    "year": 1207,
+    "date": "夏襄宗应天二年（1207年）",
+    "temporal": {
+      "start": {
+        "year": 1207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "title": "蒙古第二次攻夏",
+    "summary": "成吉思汗以西夏废主不贡为由再征西夏，经黑水城围攻兀剌海城，夏主李安全集右厢诸路军抵御，蒙古军粮匮于次年春引还。",
+    "people": [
+      "成吉思汗",
+      "李安全"
+    ],
+    "places": [
+      "兀剌海城",
+      "黑水城",
+      "中兴府"
+    ],
+    "topics": [
+      "战争",
+      "外交",
+      "蒙夏关系"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 10,
+        "militaryScale": 50,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 139.32,
+      "score": 139,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "western-xia-1165-ren-dejing-xiping-palace",
+    "year": 1165,
+    "date": "夏仁宗天盛十七年（1165年）",
+    "temporal": {
+      "start": {
+        "year": 1165,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "title": "任得敬营建西平府宫殿",
+    "summary": "权臣任得敬以西平府为据点，征发民夫营建宫殿城郭，随后向仁宗李仁孝请求分得灵夏之地自立；李仁孝未即拒绝，曲意周旋以观其变。",
+    "people": [
+      "任得敬",
+      "西夏仁宗李仁孝"
+    ],
+    "places": [
+      "西平府",
+      "灵州",
+      "夏州"
+    ],
+    "topics": [
+      "政治",
+      "权臣",
+      "分国"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 20,
+        "militaryScale": 10,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 180.32,
+      "score": 180,
+      "primaryRelation": "path-dependency",
       "evidence": "adequate"
     }
   }

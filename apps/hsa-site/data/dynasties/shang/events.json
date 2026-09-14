@@ -1,181 +1,419 @@
 [
   {
-    "id": "shang--1600-tang-conquest",
-    "year": -1600,
-    "date": "传统年表排序锚点（约前1600，非精确纪年）",
-    "title": "成汤灭夏建商",
-    "summary": "成汤先剪除夏的盟友并争取诸侯支持；鸣条决战后夏桀败亡；商以亳为中心建立新的王权秩序。",
+    "id": "shang--1620-tang-enfeoff-ally",
+    "year": -1620,
+    "date": "传统年表排序锚点（约前1620，非精确纪年）",
+    "title": "成汤初征葛伯",
+    "summary": "成汤居亳并征讨不祀诸侯，葛伯不祭祀神灵，成汤首先伐葛。《史记》把伐葛列为汤征伐诸侯的开端，《尚书·书序》把亡佚篇章《汤征》系于汤征葛事。",
     "people": [
-      "成汤"
+      "成汤",
+      "葛伯"
     ],
     "places": [
-      "鸣条",
-      "亳"
+      "亳",
+      "葛"
     ],
     "topics": [
-      "建国",
-      "战争"
+      "征伐",
+      "祭祀"
     ],
     "sourceCount": 2,
-    "major": true,
+    "major": false,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
-      "primaryRelation": "direct-causation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 164.2,
+      "score": 164,
+      "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1620,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "shang--1590-bo-capital",
-    "year": -1590,
-    "date": "传统年表排序锚点（约前1590，非精确纪年）",
-    "title": "亳都与早商统治",
-    "summary": "商王室以亳及周边聚落组织祭祀、军队和贡纳；伊尹等协助处理新征服地区；早商政治中心仍多次迁徙。",
+    "id": "shang--1615-yiyin-joins-tang",
+    "year": -1615,
+    "date": "传统年表排序锚点（约前1615，非精确纪年）",
+    "title": "成汤聘用伊尹",
+    "summary": "《孟子》记伊尹耕作于有莘之野，成汤三次派人持币聘请后，伊尹接受征召；《史记》同时保存伊尹负鼎俎以滋味说汤及成汤五次往聘的异说。",
     "people": [
       "成汤",
       "伊尹"
     ],
     "places": [
+      "有莘"
+    ],
+    "topics": [
+      "聘任",
+      "辅政"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 30,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 25.24,
+      "score": 25,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1615,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1600-tang-conquest",
+    "year": -1600,
+    "date": "传统年表排序锚点（约前1600，非精确纪年）",
+    "title": "成汤伐夏与建立商朝",
+    "summary": "成汤率诸侯起兵，先伐昆吾，继而攻夏桀；《汤誓》保存以夏氏有罪为由号令众庶的誓辞。《史记》记桀败后奔鸣条，汤践天子位并还亳。",
+    "people": [
+      "成汤",
+      "夏桀",
+      "伊尹"
+    ],
+    "places": [
+      "昆吾",
+      "有娀之虚",
+      "鸣条",
       "亳"
     ],
     "topics": [
-      "都城",
-      "治理"
+      "战争",
+      "建国"
+    ],
+    "sourceCount": 3,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 10,
+        "militaryScale": 80,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 457.12,
+      "score": 457,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1600,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1575-waibing-zhongren",
+    "year": -1575,
+    "date": "传统年表排序锚点（约前1575，非精确纪年）",
+    "title": "外丙、仲壬相继即位",
+    "summary": "成汤崩后太丁未及即位而卒，外丙继位；外丙崩后仲壬继位，仲壬崩后伊尹立太丁之子太甲。《孟子》另记外丙在位二年、仲壬在位四年。",
+    "people": [
+      "成汤",
+      "太丁",
+      "外丙",
+      "仲壬",
+      "伊尹",
+      "太甲"
+    ],
+    "places": [
+      "亳"
+    ],
+    "topics": [
+      "继承"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 54,
+      "score": 54,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1575,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "shang--1570-yiyin-exile-taijia",
     "year": -1570,
     "date": "传统年表排序锚点（约前1570，非精确纪年）",
-    "title": "伊尹放太甲",
-    "summary": "伊尹将其放逐到桐宫并代行政务；王权与辅政大臣的边界由此受到考验。",
+    "title": "伊尹放太甲与归政",
+    "summary": "太甲即位后不遵成汤法度，伊尹将其放于桐并代行政务；太甲居桐三年后悔过，伊尹迎其返回亳都并交还政权。《史记》与《孟子》均保存这条叙事主线。",
     "people": [
       "伊尹",
       "太甲"
     ],
     "places": [
-      "桐宫"
+      "桐",
+      "亳"
     ],
     "topics": [
       "继承",
-      "辅政"
+      "辅政",
+      "复位"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 104.64,
+      "score": 105,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1570,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
-    "id": "shang--1560-taijia-restored",
-    "year": -1560,
-    "date": "传统年表排序锚点（约前1560，非精确纪年）",
-    "title": "太甲复位",
-    "summary": "太甲在桐宫期间被记载为改过自新；伊尹迎其返都恢复王位；后世以此塑造君臣纠错与权力归还的范例。",
+    "id": "shang--1550-woding-yiyin-death",
+    "year": -1550,
+    "date": "传统年表排序锚点（约前1550，非精确纪年）",
+    "title": "沃丁时期伊尹去世并葬亳",
+    "summary": "太甲崩后沃丁继位；《史记》记伊尹卒于沃丁时期并葬于亳，《尚书·书序》也记沃丁葬伊尹于亳，并称咎单追述伊尹旧事以训戒沃丁，因而作《沃丁》一篇。",
     "people": [
+      "沃丁",
       "伊尹",
-      "太甲"
-    ],
-    "places": [
-      "亳",
-      "桐宫"
-    ],
-    "topics": [
-      "复位",
-      "政治伦理"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "shang--1500-taiwu-revival",
-    "year": -1500,
-    "date": "传统年表排序锚点（约前1500，非精确纪年）",
-    "title": "太戊时期中兴",
-    "summary": "商王朝在多次迁徙与继承波动后由太戊稳定统治；王室重新协调方国和祭祀秩序。",
-    "people": [
-      "太戊"
+      "咎单"
     ],
     "places": [
       "亳"
     ],
     "topics": [
-      "治理",
-      "方国"
+      "丧葬",
+      "文献"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "structural-incubation"
+    },
+    "temporal": {
+      "start": {
+        "year": -1550,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1500-taiwu-revival",
+    "year": -1500,
+    "date": "传统年表排序锚点（约前1500，非精确纪年）",
+    "title": "太戊任用伊陟与巫咸",
+    "summary": "太戊任伊陟为相；亳都出现桑谷同生于朝的异常记载后，伊陟劝太戊修德，太戊从之。《君奭》又把伊陟、臣扈、巫咸列为太戊时期的辅佐者。",
+    "people": [
+      "太戊",
+      "伊陟",
+      "巫咸",
+      "臣扈"
+    ],
+    "places": [
+      "亳"
+    ],
+    "topics": [
+      "辅政",
+      "修德"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "structural-incubation",
-      "evidence": "adequate"
-    }
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "structural-incubation"
+    },
+    "temporal": {
+      "start": {
+        "year": -1500,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "shang-1500-zhongding-relocates-ao",
     "year": -1500,
     "date": "约前15世纪中叶（仲丁元年）",
-    "title": "仲丁自亳迁都于隞",
-    "summary": "仲丁即位后，商王室把都城从亳迁到隞；王室命近侍、史官和承担祭祀的人员随迁，宗庙祭祀、卜问和官属办公转入隞；原在亳地服务的贵族、工役与贡赋接收人员转至新都；仲丁在隞举行朝会、接见方国使者并向王室近臣发布命令。",
+    "title": "仲丁迁都隞或嚣",
+    "summary": "太戊之后仲丁继位，《史记》记仲丁迁于隞；《今本竹书纪年疏证》所辑佚文则记其元年自亳迁于嚣。两种传世记录均把迁都置于仲丁时期，但都名写法不同。",
     "people": [
       "仲丁"
     ],
     "places": [
       "亳",
-      "隞"
+      "隞",
+      "嚣"
     ],
     "topics": [
-      "商朝",
-      "仲丁",
-      "迁都",
-      "王畿"
+      "迁都"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 10,
+        "internationalRelations": 20,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 149,
+      "score": 149,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1500,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "shang-1480-hedanjia-relocates-xiang",
     "year": -1480,
     "date": "约前15世纪中叶（河亶甲元年）",
-    "title": "河亶甲自嚣迁都于相",
-    "summary": "河亶甲即位后下令将商都由嚣迁到相；河亶甲的命令使王室宗庙、卜问和贵族朝会转移至相地；新都需要接收原有的工役、贡赋和武装人员，才能承担王都的日常运作；相地一旦成为王室驻地，诸方朝见和听令的路径也随之调整；河亶甲以迁都的方式把王室对都邑的控制由嚣明确转交到相地。",
+    "title": "河亶甲迁居于相",
+    "summary": "外壬崩后河亶甲继位，《史记》记其“居相”；《今本竹书纪年疏证》所辑佚文记其自嚣迁相。两种记录都把相列为河亶甲时期的王都。",
     "people": [
       "河亶甲"
     ],
@@ -184,216 +422,705 @@
       "相"
     ],
     "topics": [
-      "商朝",
-      "河亶甲",
-      "迁都",
-      "都邑"
+      "迁都"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 146.2,
+      "score": 146,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1480,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "shang--1430-zuding-yangjia",
+    "year": -1430,
+    "date": "传统年表排序锚点（约前1430，非精确纪年）",
+    "title": "祖丁、南庚、阳甲相继即位",
+    "summary": "祖丁、南庚、阳甲相继继承商王位；《史记》称阳甲时期殷势衰弱，又把自仲丁以来的王位更替概括为九世之乱，并记诸侯不再朝见。",
+    "people": [
+      "祖丁",
+      "南庚",
+      "阳甲"
+    ],
+    "places": [],
+    "topics": [
+      "继承",
+      "诸侯"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "structural-incubation"
+    },
+    "temporal": {
+      "start": {
+        "year": -1430,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "shang--1350-zuyi-migration",
     "year": -1350,
     "date": "传统年表排序锚点（约前1350，非精确纪年）",
-    "title": "祖乙迁都",
-    "summary": "祖乙在河患与政治压力下调整王室居地；商王朝的都邑网络继续向黄河中下游展开；早商都城尚未固定。",
+    "title": "祖乙时期迁都异说",
+    "summary": "河亶甲崩后祖乙继位，《史记》记其迁于邢；《尚书·书序》记祖乙在耿遭“圮”；《今本竹书纪年疏证》所辑佚文另记自相迁耿、耿圮后迁庇。",
     "people": [
       "祖乙"
+    ],
+    "places": [
+      "相",
+      "邢",
+      "耿",
+      "庇"
+    ],
+    "topics": [
+      "迁都",
+      "水患"
+    ],
+    "sourceCount": 3,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 77.36,
+      "score": 77,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1350,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "shang--1330-zuyi-wuxian",
+    "year": -1330,
+    "date": "传统年表排序锚点（约前1330，非精确纪年）",
+    "title": "祖乙任用巫贤",
+    "summary": "河亶甲崩后祖乙继位并迁于邢；《史记》称祖乙时殷道复兴，并记巫贤任职。《尚书·君奭》把祖乙与巫贤并列于先王得到辅臣的追述中。",
+    "people": [
+      "祖乙",
+      "巫贤"
     ],
     "places": [
       "邢"
     ],
     "topics": [
-      "迁都",
-      "环境"
+      "继承",
+      "辅政"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 2,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 30.52,
+      "score": 31,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1330,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "shang--1300-pangeng-yin",
     "year": -1300,
     "date": "传统年表排序锚点（约前1300，非精确纪年）",
-    "title": "盘庚迁殷",
-    "summary": "盘庚面对贵族与民众不愿迁徙的阻力，多次发布诰命说明理由；王室最终迁至殷地；此后晚商政治中心趋于稳定。",
+    "title": "盘庚迁殷与诰谕臣民",
+    "summary": "盘庚决定迁居时，臣民不愿迁徙并出言反对；盘庚分别向在位者和民众发布诰谕。《史记》又记其渡河南、复居成汤故居并整顿亳都政事。",
     "people": [
       "盘庚"
     ],
     "places": [
-      "殷"
+      "殷",
+      "河南",
+      "亳"
     ],
     "topics": [
       "迁都",
-      "政治动员"
+      "诰命"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 267.08,
+      "score": 267,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1300,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1270-wuding-guifang",
+    "year": -1270,
+    "date": "传统年表排序锚点（约前1270，非精确纪年）",
+    "title": "武丁伐鬼方",
+    "summary": "《周易·既济》记高宗征伐鬼方，历时三年才攻克，并在其后写有“小人勿用”；《后汉书·西羌传》把高宗解释为商王武丁，记其征伐西戎、鬼方，三年乃克。",
+    "people": [
+      "武丁"
+    ],
+    "places": [
+      "鬼方"
+    ],
+    "topics": [
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 143.2,
+      "score": 143,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1270,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1260-xiaoxin-xiaoyi",
+    "year": -1260,
+    "date": "传统年表排序锚点（约前1260，非精确纪年）",
+    "title": "小辛、小乙相继即位",
+    "summary": "盘庚崩后小辛继位，《史记》称小辛时殷复衰；小辛崩后其弟小乙继位，小乙崩后其子武丁即位。《今本竹书纪年疏证》所辑材料也依次记录三王世次。",
+    "people": [
+      "小辛",
+      "小乙",
+      "武丁"
+    ],
+    "places": [],
+    "topics": [
+      "继承"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "structural-incubation"
+    },
+    "temporal": {
+      "start": {
+        "year": -1260,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "shang--1250-wuding-enthroned",
     "year": -1250,
     "date": "传统年表排序锚点（约前1250，非精确纪年）",
-    "title": "武丁即位",
-    "summary": "武丁继位后通过占卜和任官重整王室；他任用傅说等人并扩大军事行动；殷墟甲骨为这一时期提供了同时代材料。",
+    "title": "武丁求得傅说并任相",
+    "summary": "小乙崩后武丁继位，《史记》记其三年不言、政事决于冢宰；武丁梦得贤者后命百工寻访，在傅险找到傅说并举为相。清华简《傅说之命》保存相关战国文本。",
     "people": [
-      "武丁"
+      "武丁",
+      "傅说"
     ],
     "places": [
-      "殷"
+      "傅险"
     ],
     "topics": [
-      "王权",
-      "甲骨"
+      "继承",
+      "任相"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 10,
+        "militaryScale": 50,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 240.88,
+      "score": 241,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1250,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "shang--1230-fuhao-campaigns",
     "year": -1230,
     "date": "传统年表排序锚点（约前1230，非精确纪年）",
-    "title": "妇好统兵征伐",
-    "summary": "甲骨卜辞记录妇好参与祭祀并率军出征；她先后面对土方、羌方等方国。",
+    "title": "妇好参与武丁时期征伐",
+    "summary": "武丁时期卜辞记录商王命妇好参与对土方、巴方等方国的征伐；妇好墓出土带“妇好”铭文的器物和兵器，可与甲骨文中的妇好称谓相互印证。",
     "people": [
       "妇好",
-      "武丁"
-    ],
-    "places": [
-      "殷",
-      "北方方国"
-    ],
-    "topics": [
-      "军事",
-      "女性"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "shang--1200-oracle-system",
-    "year": -1200,
-    "date": "传统年表排序锚点（约前1200，非精确纪年）",
-    "title": "甲骨卜辞体系成熟",
-    "summary": "王室贞人把祭祀、战争、田猎和疾病问题刻写于甲骨；占卜结果与事后验证被连续记录；这些材料使晚商年代和人物可以得到直接观察。",
-    "people": [
       "武丁"
     ],
     "places": [
       "殷墟"
     ],
     "topics": [
-      "文字",
-      "史料"
+      "甲骨文",
+      "战争",
+      "墓葬"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 5,
-      "spatialReach": 3,
-      "narrativeCentrality": 4,
-      "primaryRelation": "structural-incubation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 10,
+        "internationalRelations": 20,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 111.84,
+      "score": 112,
+      "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1230,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
-    "id": "shang--1100-diyi-politics",
-    "year": -1100,
-    "date": "传统年表排序锚点（约前1100，非精确纪年）",
-    "title": "帝乙时期周商关系变化",
-    "summary": "帝乙时期商王室继续维持东方与西方方国关系；周族势力在西部增长并接受商的爵命体系；双方合作与竞争同时存在。",
+    "id": "shang--1120-jizi-weizi",
+    "year": -1120,
+    "date": "传统年表排序锚点（约前1120，非精确纪年）",
+    "title": "微子出走及箕子、比干事迹",
+    "summary": "《尚书·微子》记微子与父师、少师商议殷政将亡，父师劝其离开；《论语》并列微子离去、箕子沦为奴隶与比干因进谏而死三件事，并称三人为殷朝三仁。",
     "people": [
-      "帝乙"
+      "微子",
+      "箕子",
+      "比干"
     ],
-    "places": [
-      "殷",
-      "周原"
-    ],
+    "places": [],
     "topics": [
-      "方国",
-      "政治"
+      "谏诤",
+      "商亡"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 82.88,
+      "score": 83,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1120,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1100-renfang-campaign",
+    "year": -1100,
+    "date": "传统年表排序锚点（约前1100，非精确纪年）",
+    "title": "商末征人方与东夷记载",
+    "summary": "作册般甗铭文记商王“宜人方”，小臣艅犀尊铭文记商王“来征人方”；国家博物馆器物说明援引卜辞，记十祀九月从大邑商出发、次年五月返归。《左传》另有“纣克东夷而陨其身”的追述。",
+    "people": [
+      "商王",
+      "帝辛"
+    ],
+    "places": [
+      "人方",
+      "东夷"
+    ],
+    "topics": [
+      "金文",
+      "战争"
+    ],
+    "sourceCount": 3,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 115.12,
+      "score": 115,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1100,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "contested"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "shang--1046-muye",
     "year": -1046,
     "date": "约公元前1046年",
-    "title": "牧野之战与商亡",
-    "summary": "周武王率诸侯军渡河东进；商军在牧野交战后迅速瓦解；帝辛自焚，周接收王畿并分封殷商遗民。",
+    "title": "牧野之战与商王帝辛之死",
+    "summary": "《牧誓》记周武王到达商郊牧野，号令六师及庸、蜀、羌、髳、微、卢、彭、濮等部众列阵进军；《史记》记商军在牧野战败，帝辛退入鹿台，穿戴宝玉衣饰后自焚。",
     "people": [
-      "帝辛",
-      "周武王"
+      "周武王",
+      "帝辛"
     ],
     "places": [
       "牧野",
-      "朝歌"
+      "鹿台"
     ],
     "topics": [
       "战争",
-      "改朝换代"
+      "政权覆亡"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 10,
+        "militaryScale": 80,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 467.52,
+      "score": 468,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -1046,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "shang--1240-wuding-qiang-campaign",
+    "year": -1240,
+    "date": "约前1240年（武丁时期，非精确纪年）",
+    "title": "武丁伐羌方",
+    "summary": "商王武丁多次调集军队进攻羌方，卜辞保存王亲征羌方的记录；羌人是武丁时期主要征伐对象之一，俘获常被用于祭祀与劳作。传世甲骨显示这场战争延续多年。",
+    "people": [
+      "武丁"
+    ],
+    "places": [
+      "羌方",
+      "殷"
+    ],
+    "topics": [
+      "战争",
+      "羌方",
+      "卜辞"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 143.2,
+      "score": 143,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1240,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "shang--1080-di-xin-wine-pool",
+    "year": -1080,
+    "date": "约前1080年（帝辛时期，非精确纪年）",
+    "title": "帝辛作酒池肉林",
+    "summary": "商王帝辛令人掘池贮酒、张肉如林，使男女裸身相逐，通宵宴饮；《史记》记其奢靡无度，并筑鹿台聚敛。传世叙事把这类行乐视为商政败坏的表征之一。",
+    "people": [
+      "帝辛"
+    ],
+    "places": [
+      "鹿台",
+      "殷"
+    ],
+    "topics": [
+      "奢侈",
+      "亡征",
+      "政治"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 74.92,
+      "score": 75,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -1080,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": []
   }
 ]

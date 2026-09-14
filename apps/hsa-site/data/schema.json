@@ -1,0 +1,1525 @@
+{
+  "schemaVersion": 4,
+  "version": "0.68.0",
+  "tabs": [
+    {
+      "id": "manifest",
+      "label": "清单",
+      "classes": [
+        {
+          "name": "Manifest",
+          "storage": "data/dynasties/manifest.json",
+          "purpose": "站点版本、全库计数与朝代分片入口。",
+          "fields": [
+            {
+              "name": "schemaVersion",
+              "type": "integer",
+              "required": "是",
+              "purpose": "数据契约版本；不兼容变更时递增。"
+            },
+            {
+              "name": "version",
+              "type": "semver string",
+              "required": "是",
+              "purpose": "站点与数据快照版本，必须与页面和 package.json 一致。"
+            },
+            {
+              "name": "eventCount",
+              "type": "integer",
+              "required": "是",
+              "purpose": "所有朝代事件总数，由分片实算。"
+            },
+            {
+              "name": "personCount",
+              "type": "integer",
+              "required": "是",
+              "purpose": "朝代人物与共享人物总数。"
+            },
+            {
+              "name": "subEventCount",
+              "type": "integer",
+              "required": "是",
+              "purpose": "所有过程事件的子事件总数。"
+            },
+            {
+              "name": "sharedPeople",
+              "type": "integer",
+              "required": "是",
+              "purpose": "共享人物分片中的人物数。"
+            },
+            {
+              "name": "dynasties",
+              "type": "Dynasty[]",
+              "required": "是",
+              "purpose": "有序朝代目录及其时期范围。"
+            }
+          ],
+          "rules": [
+            "清单只承载入口与计数，不承载事件正文。",
+            "所有计数必须从对应 JSON 实算。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dynasty",
+      "label": "朝代与时期",
+      "classes": [
+        {
+          "name": "Dynasty",
+          "storage": "Manifest.dynasties[]",
+          "purpose": "定义一个独立加载的朝代或并立政权分组。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "kebab-case string",
+              "required": "是",
+              "purpose": "稳定分片 ID，同时是目录名。"
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": "是",
+              "purpose": "页面显示名称。"
+            },
+            {
+              "name": "years",
+              "type": "string",
+              "required": "是",
+              "purpose": "面向读者的完整时间范围。"
+            },
+            {
+              "name": "status",
+              "type": "\"published\"",
+              "required": "是",
+              "purpose": "运行时只接受已发布分片。"
+            },
+            {
+              "name": "counts",
+              "type": "DynastyCounts",
+              "required": "是",
+              "purpose": "本分片事件、详情、过程与人物实算计数。"
+            },
+            {
+              "name": "officialRange",
+              "type": "YearRange",
+              "required": "是",
+              "purpose": "政权正式存在的包含边界。"
+            },
+            {
+              "name": "coverageRange",
+              "type": "YearRange",
+              "required": "是",
+              "purpose": "资料分片完整覆盖边界，可含前史或延续。"
+            },
+            {
+              "name": "periods",
+              "type": "Period[]",
+              "required": "是",
+              "purpose": "连续、无重叠的时期目录。"
+            }
+          ],
+          "rules": [
+            "事件归属由所在朝代分片决定，不由标题或 ID 前缀推断。"
+          ]
+        },
+        {
+          "name": "Period",
+          "storage": "Dynasty.periods[]",
+          "purpose": "朝代内的导航和事件年份归属区间。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "朝代内唯一且稳定的时期 ID。"
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": "是",
+              "purpose": "中性的时期名称。"
+            },
+            {
+              "name": "years",
+              "type": "string",
+              "required": "是",
+              "purpose": "页面显示范围。"
+            },
+            {
+              "name": "start",
+              "type": "integer",
+              "required": "是",
+              "purpose": "包含的起始年；公元前用负数。"
+            },
+            {
+              "name": "end",
+              "type": "integer",
+              "required": "是",
+              "purpose": "包含的结束年；不得早于 start。"
+            },
+            {
+              "name": "relation",
+              "type": "\"prelude\" | \"official\" | \"continuation\"",
+              "required": "是",
+              "purpose": "相对正式朝代区间的关系。"
+            },
+            {
+              "name": "relationLabel",
+              "type": "string",
+              "required": "是",
+              "purpose": "前史或延续的页面短标签；正式时期为空。"
+            },
+            {
+              "name": "status",
+              "type": "\"published\"",
+              "required": "是",
+              "purpose": "当前运行时状态。"
+            }
+          ],
+          "rules": [
+            "每个事件锚点年必须唯一命中一个时期。",
+            "时期关系不得跨越 officialRange 边界。"
+          ]
+        },
+        {
+          "name": "YearRange",
+          "storage": "Dynasty.officialRange / coverageRange",
+          "purpose": "闭区间年份边界。",
+          "fields": [
+            {
+              "name": "start",
+              "type": "integer",
+              "required": "是",
+              "purpose": "起始年。"
+            },
+            {
+              "name": "end",
+              "type": "integer",
+              "required": "是",
+              "purpose": "结束年。"
+            }
+          ]
+        },
+        {
+          "name": "DynastyCounts",
+          "storage": "Dynasty.counts",
+          "purpose": "单个朝代分片的文件对象计数。",
+          "fields": [
+            {
+              "name": "events",
+              "type": "integer",
+              "required": "是",
+              "purpose": "events.json 条目数。"
+            },
+            {
+              "name": "details",
+              "type": "integer",
+              "required": "是",
+              "purpose": "details.json 对象数。"
+            },
+            {
+              "name": "processes",
+              "type": "integer",
+              "required": "是",
+              "purpose": "processes.json 对象数。"
+            },
+            {
+              "name": "people",
+              "type": "integer",
+              "required": "是",
+              "purpose": "people.json 人物数。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "label": "事件",
+      "classes": [
+        {
+          "name": "EventSummary",
+          "storage": "data/dynasties/<dynasty-id>/events.json[]",
+          "purpose": "首页事件卡片、检索、年份归属与评分的权威摘要。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "全站唯一稳定身份；标题变化不得改 ID。"
+            },
+            {
+              "name": "year",
+              "type": "integer",
+              "required": "是",
+              "purpose": "导航锚点，必须等于 temporal.start.year。"
+            },
+            {
+              "name": "date",
+              "type": "string",
+              "required": "是",
+              "purpose": "只用于展示的纪年文本。"
+            },
+            {
+              "name": "temporal",
+              "type": "EventTime",
+              "required": "是",
+              "purpose": "排序、范围与时期归属的唯一时间依据。"
+            },
+            {
+              "name": "afterEventIds",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "同分片内有史料支撑的相对先后边。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "可定位的事实动作，不写评价。"
+            },
+            {
+              "name": "summary",
+              "type": "string",
+              "required": "是",
+              "purpose": "50–180 字首页概述，写主体、行动、对象和直接结果。"
+            },
+            {
+              "name": "people",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "实际行动或直接承受结果的人物规范名。"
+            },
+            {
+              "name": "places",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "事件发生或直接作用的历史地点。"
+            },
+            {
+              "name": "topics",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "检索主题；新增事件不得为空。"
+            },
+            {
+              "name": "sourceCount",
+              "type": "integer",
+              "required": "是",
+              "purpose": "详情证据按独立史料作品去重后的数量。"
+            },
+            {
+              "name": "major",
+              "type": "boolean",
+              "required": "是",
+              "purpose": "页面展示标记，不参与评分。"
+            },
+            {
+              "name": "kind",
+              "type": "\"point\" | \"process\"",
+              "required": "是",
+              "purpose": "区分单点事件与多阶段过程。"
+            },
+            {
+              "name": "processCount",
+              "type": "integer",
+              "required": "process 时",
+              "purpose": "必须等于对应过程的 subevents.length。"
+            },
+            {
+              "name": "impactScore",
+              "type": "ImpactScore",
+              "required": "是",
+              "purpose": "九维影响力检索分。"
+            },
+            {
+              "name": "regimeIds",
+              "type": "string[]",
+              "required": "否",
+              "purpose": "跨政权关联标签，不改变事件所属分片。"
+            }
+          ],
+          "rules": [
+            "同一史实只保留一个权威事件。",
+            "事件身份由时间、主体、行动、对象与直接结果共同确定。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "label": "时间",
+      "classes": [
+        {
+          "name": "EventTime",
+          "storage": "EventSummary.temporal / SubEvent.temporal",
+          "purpose": "可计算的历史时间与确定性。",
+          "fields": [
+            {
+              "name": "start",
+              "type": "HistoricalDate",
+              "required": "是",
+              "purpose": "开始时间；顶层事件必须有年份。"
+            },
+            {
+              "name": "end",
+              "type": "HistoricalDate | null",
+              "required": "是",
+              "purpose": "结束时间；单点或不详时为 null。"
+            },
+            {
+              "name": "calendar",
+              "type": "\"chinese-lunisolar\" | \"gregorian\" | \"unknown\"",
+              "required": "是",
+              "purpose": "历法类型；不同历法不直接比较月日。"
+            },
+            {
+              "name": "precision",
+              "type": "\"year\" | \"month\" | \"day\" | \"relative\"",
+              "required": "是",
+              "purpose": "当前可确认的时间精度。"
+            },
+            {
+              "name": "certainty",
+              "type": "\"confirmed\" | \"probable\" | \"contested\"",
+              "required": "是",
+              "purpose": "时间可靠度；争议必须由 disputes 支撑。"
+            }
+          ],
+          "rules": [
+            "年内顺序先使用 afterEventIds 拓扑关系，再比较可比月日，最后按 ID 稳定排序。",
+            "未知月日使用 null，不用 0 或 1 占位。"
+          ]
+        },
+        {
+          "name": "HistoricalDate",
+          "storage": "EventTime.start / end",
+          "purpose": "历史日期的结构化年月日。",
+          "fields": [
+            {
+              "name": "year",
+              "type": "integer | null",
+              "required": "是",
+              "purpose": "公元前年份用负数，没有 0 年。"
+            },
+            {
+              "name": "month",
+              "type": "integer 1..12 | null",
+              "required": "是",
+              "purpose": "月份不详时为 null。"
+            },
+            {
+              "name": "day",
+              "type": "integer | null",
+              "required": "是",
+              "purpose": "日期不详时为 null。"
+            },
+            {
+              "name": "leapMonth",
+              "type": "boolean | null",
+              "required": "是",
+              "purpose": "传统历法月份已知时标明是否闰月。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "label": "事件详情",
+      "classes": [
+        {
+          "name": "EventDetail",
+          "storage": "data/dynasties/<dynasty-id>/details.json[id]",
+          "purpose": "普通事件的时间顺序详情、证据与争议。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "必须与对象键和事件 ID 一致。"
+            },
+            {
+              "name": "chronology",
+              "type": "ChronologyStep[]",
+              "required": "是",
+              "purpose": "普通事件至少两步；过程事件可为空。"
+            },
+            {
+              "name": "evidence",
+              "type": "Evidence[]",
+              "required": "是",
+              "purpose": "支撑正文的独立史料入口。"
+            },
+            {
+              "name": "disputes",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "日期、数字、责任或动机差异；无争议写空数组。"
+            },
+            {
+              "name": "originalQuote",
+              "type": "string",
+              "required": "否",
+              "purpose": "可由 evidence 定位的短引文。"
+            }
+          ],
+          "rules": [
+            "详情步骤必须增加新事实，不能把首页摘要换句话重复。"
+          ]
+        },
+        {
+          "name": "ChronologyStep",
+          "storage": "EventDetail.chronology[]",
+          "purpose": "普通事件中的一个可定位过程步骤。",
+          "fields": [
+            {
+              "name": "marker",
+              "type": "string",
+              "required": "是",
+              "purpose": "年月、阶段或可定位时间点。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "该步骤的具体动作或变化。"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "required": "是",
+              "purpose": "参与者、行动、对象、过程与直接结果。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "label": "史料",
+      "classes": [
+        {
+          "name": "Evidence",
+          "storage": "EventDetail.evidence[] / SubEvent.evidence[]",
+          "purpose": "史料作品与可访问定位入口。",
+          "fields": [
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "作品、卷次、篇章或纪年条目的定位说明。"
+            },
+            {
+              "name": "url",
+              "type": "http(s) URL",
+              "required": "是",
+              "purpose": "正文、影印本或权威目录的稳定链接。"
+            }
+          ],
+          "rules": [
+            "镜像 URL 不构成新的独立史料作品。",
+            "AI、百科摘要和搜索结果不能作为正式 evidence。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "label": "过程",
+      "classes": [
+        {
+          "name": "EventProcess",
+          "storage": "data/dynasties/<dynasty-id>/processes.json[eventId]",
+          "purpose": "跨年、多阶段或多行动主体的大型事件过程。",
+          "fields": [
+            {
+              "name": "eventId",
+              "type": "string",
+              "required": "是",
+              "purpose": "父事件 ID，必须与对象键一致。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "过程名称。"
+            },
+            {
+              "name": "span",
+              "type": "string",
+              "required": "是",
+              "purpose": "完整起止时间文本。"
+            },
+            {
+              "name": "overview",
+              "type": "string",
+              "required": "是",
+              "purpose": "只概括过程边界，不复制全部子事件。"
+            },
+            {
+              "name": "granularity",
+              "type": "\"standard\" | \"deep\"",
+              "required": "是",
+              "purpose": "过程拆分深度标记。"
+            },
+            {
+              "name": "subevents",
+              "type": "SubEvent[]",
+              "required": "是",
+              "purpose": "非空并按 sequence 连续排序。"
+            }
+          ],
+          "rules": [
+            "跨年、多阶段、多战线或多轮决策的事件应使用过程结构。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subevent",
+      "label": "子事件",
+      "classes": [
+        {
+          "name": "SubEvent",
+          "storage": "EventProcess.subevents[]",
+          "purpose": "大型过程中的一个可定位阶段。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "全站唯一稳定 ID。"
+            },
+            {
+              "name": "parentEventId",
+              "type": "string",
+              "required": "是",
+              "purpose": "指向父事件。"
+            },
+            {
+              "name": "sequence",
+              "type": "integer",
+              "required": "是",
+              "purpose": "从 1 开始连续递增。"
+            },
+            {
+              "name": "phase",
+              "type": "string",
+              "required": "是",
+              "purpose": "所属阶段；同阶段可有多个连续子事件。"
+            },
+            {
+              "name": "date",
+              "type": "string",
+              "required": "是",
+              "purpose": "面向读者的纪年或时间范围。"
+            },
+            {
+              "name": "temporal",
+              "type": "EventTime",
+              "required": "是",
+              "purpose": "可计算时间。"
+            },
+            {
+              "name": "afterEventIds",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "同一父过程内的相对先后边。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "该阶段的具体行动或状态变化。"
+            },
+            {
+              "name": "narrative",
+              "type": "string",
+              "required": "是",
+              "purpose": "唯一人工编写正文，按时间或行动顺序说明过程。"
+            },
+            {
+              "name": "places",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "本阶段实际涉及地点。"
+            },
+            {
+              "name": "actorActions",
+              "type": "ActorAction[]",
+              "required": "是",
+              "purpose": "从核对事实派生的人物行动。"
+            },
+            {
+              "name": "certainty",
+              "type": "\"confirmed\" | \"probable\" | \"contested\"",
+              "required": "是",
+              "purpose": "本阶段叙述可靠度。"
+            },
+            {
+              "name": "evidence",
+              "type": "Evidence[]",
+              "required": "是",
+              "purpose": "直接支撑本子事件的史料。"
+            },
+            {
+              "name": "disputes",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "本阶段的具体争议。"
+            },
+            {
+              "name": "summary",
+              "type": "string",
+              "required": "兼容存量",
+              "purpose": "已废弃；页面不读取，不得新增。"
+            },
+            {
+              "name": "consequence",
+              "type": "string",
+              "required": "兼容存量",
+              "purpose": "已废弃；直接结果写入 narrative。"
+            },
+            {
+              "name": "transition",
+              "type": "string",
+              "required": "兼容存量",
+              "purpose": "已废弃；阶段连接写入 narrative。"
+            }
+          ],
+          "rules": [
+            "正文通常 220–420 字，关键节点 420–650 字；少于 180 字不通过。",
+            "每个子事件必须有自己的证据，不能自动继承父事件证据。"
+          ]
+        },
+        {
+          "name": "ActorAction",
+          "storage": "SubEvent.actorActions[]",
+          "purpose": "人物在某一子事件中的可核对行动。",
+          "fields": [
+            {
+              "name": "personId",
+              "type": "string",
+              "required": "是",
+              "purpose": "指向人物记录。"
+            },
+            {
+              "name": "personName",
+              "type": "string",
+              "required": "是",
+              "purpose": "人物规范显示名。"
+            },
+            {
+              "name": "role",
+              "type": "string",
+              "required": "是",
+              "purpose": "事件发生时点的身份。"
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": "是",
+              "purpose": "有来源支撑的具体行为。"
+            },
+            {
+              "name": "result",
+              "type": "string",
+              "required": "是",
+              "purpose": "该行为的直接可观察结果。"
+            },
+            {
+              "name": "target",
+              "type": "string",
+              "required": "否",
+              "purpose": "明确的行动对象；不详时省略。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "label": "评分",
+      "classes": [
+        {
+          "name": "ImpactScore",
+          "storage": "EventSummary.impactScore",
+          "purpose": "九维千分制影响力检索评分。",
+          "fields": [
+            {
+              "name": "algorithm",
+              "type": "\"hpif-nine-dimension-smoothstep-v1\"",
+              "required": "是",
+              "purpose": "评分算法标识。"
+            },
+            {
+              "name": "status",
+              "type": "\"rated\" | \"unrated\"",
+              "required": "是",
+              "purpose": "资料是否足以完成九维评分。"
+            },
+            {
+              "name": "dimensions",
+              "type": "ScoreDimensions",
+              "required": "rated 时",
+              "purpose": "九个 0–100、步长 10 的原始维度。"
+            },
+            {
+              "name": "rawScore",
+              "type": "number",
+              "required": "rated 时",
+              "purpose": "样条加权后、取整前的分数。"
+            },
+            {
+              "name": "score",
+              "type": "integer 0..1000",
+              "required": "rated 时",
+              "purpose": "按公式四舍五入后的页面总分。"
+            },
+            {
+              "name": "primaryRelation",
+              "type": "RelationType",
+              "required": "否",
+              "purpose": "主要可验证因果关系，不参与得分。"
+            },
+            {
+              "name": "evidence",
+              "type": "\"adequate\" | \"strong\"",
+              "required": "rated 时可选",
+              "purpose": "九维评分依据覆盖状态。"
+            }
+          ],
+          "rules": [
+            "每维先计算 g(x)=3x²−2x³，再乘维度上限并求和；最终范围 0–1000。",
+            "资料不足使用 unrated，不得写成零分。"
+          ]
+        },
+        {
+          "name": "ScoreDimensions",
+          "storage": "ImpactScore.dimensions",
+          "purpose": "九个影响维度的原始分。",
+          "fields": [
+            {
+              "name": "politicalChange",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "政治变革；权重上限 200。"
+            },
+            {
+              "name": "economicImpact",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "经济影响；权重上限 150。"
+            },
+            {
+              "name": "militaryScale",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "军事规模；权重上限 120。"
+            },
+            {
+              "name": "socialStructure",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "社会结构；权重上限 120。"
+            },
+            {
+              "name": "ideologicalCultural",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "思想文化；权重上限 100。"
+            },
+            {
+              "name": "internationalRelations",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "对外关系；权重上限 100。"
+            },
+            {
+              "name": "territorialSovereignty",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "领土主权；权重上限 80。"
+            },
+            {
+              "name": "institutionalLegacy",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "制度遗产；权重上限 80。"
+            },
+            {
+              "name": "historicalTurningPoint",
+              "type": "0..100 step 10",
+              "required": "是",
+              "purpose": "历史转折；权重上限 50。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "score-guide",
+      "label": "算分说明",
+      "guide": {
+        "kicker": "hpif-nine-dimension-smoothstep-v1",
+        "title": "九维千分制如何计算",
+        "summary": "评分用于影响力排序与检索，不评价事件正当性、人物功过或历史事实真伪。九个维度分别依据史料给出原始分，再通过同一单调样条换算并按上限加权。",
+        "metrics": [
+          {
+            "label": "总分范围",
+            "value": "0–1000",
+            "note": "九个维度上限之和"
+          },
+          {
+            "label": "原始分步长",
+            "value": "10",
+            "note": "每维只允许 0、10…100"
+          },
+          {
+            "label": "中点锚点",
+            "value": "500",
+            "note": "九维全部为 50 时"
+          }
+        ],
+        "formulae": [
+          {
+            "label": "归一化",
+            "expression": "xᵢ = dᵢ / 100",
+            "note": "把每维原始分 dᵢ 映射到 0–1。"
+          },
+          {
+            "label": "单维变换",
+            "expression": "g(x) = 3x² − 2x³",
+            "note": "单调不减；压低低段、抬高高段，并保留 0、50、100 三个锚点。"
+          },
+          {
+            "label": "未取整总分",
+            "expression": "rawScore = Σ[cᵢ × g(dᵢ/100)]",
+            "note": "cᵢ 是该维度上限，不得逐维取整。"
+          },
+          {
+            "label": "页面整数分",
+            "expression": "score = floor((numerator + 500000) / 1000000)",
+            "note": "numerator = Σ[cᵢ × dᵢ² × (300 − 2dᵢ)]，按正数四舍五入。"
+          }
+        ],
+        "sections": [
+          {
+            "title": "九维上限",
+            "intro": "上限决定每个维度最多贡献多少分；同一事实只有产生不同类型的可观察变化时，才可在多个维度分别评分。",
+            "table": {
+              "columns": [
+                "维度",
+                "字段",
+                "上限",
+                "判断对象"
+              ],
+              "rows": [
+                [
+                  "政治变革",
+                  "politicalChange",
+                  "200",
+                  "政权、权力结构、政治制度与统治方式的实际变化"
+                ],
+                [
+                  "经济影响",
+                  "economicImpact",
+                  "150",
+                  "财政、税制、土地、生产、贸易与资源配置变化"
+                ],
+                [
+                  "军事规模",
+                  "militaryScale",
+                  "120",
+                  "参战范围、兵力动员、战线规模与军事结果"
+                ],
+                [
+                  "社会结构",
+                  "socialStructure",
+                  "120",
+                  "人口、阶层、身份、迁徙与社会组织变化"
+                ],
+                [
+                  "思想文化",
+                  "ideologicalCultural",
+                  "100",
+                  "思想、宗教、教育、学术、技术与文化传播变化"
+                ],
+                [
+                  "对外关系",
+                  "internationalRelations",
+                  "100",
+                  "政权间外交、条约、朝贡、联盟与区域格局变化"
+                ],
+                [
+                  "领土主权",
+                  "territorialSovereignty",
+                  "80",
+                  "领土控制、边界、行政归属与主权状态变化"
+                ],
+                [
+                  "制度遗产",
+                  "institutionalLegacy",
+                  "80",
+                  "制度被延续、复制、改造或成为后续治理依据"
+                ],
+                [
+                  "历史转折",
+                  "historicalTurningPoint",
+                  "50",
+                  "事件改变既有进程、选择集合或后续路径的程度"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "输入与证据规则",
+            "items": [
+              "每个维度必须单独依据可定位史料判断，不得从标题、知名度或事件类型自动推分。",
+              "0 分表示史料足以确认该维度没有可识别影响；资料不足必须标为 unrated，不能用 0 代替。",
+              "任一维度资料不足时，整个 impactScore 为 unrated，并省略 dimensions、rawScore、score 与 evidence。",
+              "影响范围、持续时间和制度延续已经进入九维原始分，不再追加范围奖、时长奖或关键词加分。",
+              "primaryRelation 与 evidence 是审计元数据，不参加总分计算。"
+            ]
+          },
+          {
+            "title": "边界与同分",
+            "table": {
+              "columns": [
+                "检查",
+                "预期结果"
+              ],
+              "rows": [
+                [
+                  "九维全部为 0 / 50 / 100",
+                  "总分必须分别为 0 / 500 / 1000"
+                ],
+                [
+                  "任一维度提高，其余不变",
+                  "总分不得下降"
+                ],
+                [
+                  "页面整数分相同",
+                  "先比较 rawScore"
+                ],
+                [
+                  "rawScore 仍相同",
+                  "检查帕累托占优；互有高低时保持并列，仅用稳定事件 ID 排列"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "identity-guide",
+      "label": "重复检查",
+      "guide": {
+        "kicker": "five-factor-containment-v2",
+        "title": "如何判断两个标题是否是同一事件",
+        "summary": "标题相同不等于同一事件，标题不同也可能记录同一史实。系统先在全库召回相似候选，再由五要素证据作人工裁决；任何相似度分数都不能直接触发删除或合并。",
+        "metrics": [
+          {
+            "label": "人工身份要素",
+            "value": "5 项",
+            "note": "必须全部满足才可合并"
+          },
+          {
+            "label": "候选特征",
+            "value": "6 项",
+            "note": "只负责召回"
+          },
+          {
+            "label": "裁决关系",
+            "value": "4 类",
+            "note": "合并、阶段、因果或不同发生"
+          }
+        ],
+        "formulae": [
+          {
+            "label": "候选召回分",
+            "expression": "0.20×标题 + 0.20×时间 + 0.15×人物 + 0.10×地点 + 0.25×事实 + 0.10×史料",
+            "note": "集合字段用 Jaccard；标题与事实正文使用规范化连续二字片段 Jaccard。"
+          },
+          {
+            "label": "事实包含度",
+            "expression": "共同二字片段数 / 较短正文二字片段数",
+            "note": "补充识别短卡被长叙事完整包含的情况。"
+          },
+          {
+            "label": "过程包含度",
+            "expression": "max(子事件正文对另一事件全文的包含度)",
+            "note": "识别顶层事件与某个过程阶段的重复投影。"
+          }
+        ],
+        "sections": [
+          {
+            "title": "五要素身份裁决",
+            "steps": [
+              {
+                "title": "时间范围兼容",
+                "text": "区间相交，或史料能够证明某条记录存在锚点年误差；仅相邻一年不能证明同一事件。"
+              },
+              {
+                "title": "核心行动相同",
+                "text": "必须是同一次可定位的出兵、诏令、受禅、会盟、城池交接等行动。"
+              },
+              {
+                "title": "行动对象相同",
+                "text": "行动指向同一政权、军队、人物、制度或地点目标。"
+              },
+              {
+                "title": "直接结果相同",
+                "text": "行动完成后立即出现的可核实状态一致，例如同一城池陷落或同一诏令生效。"
+              },
+              {
+                "title": "至少一项旁证重合",
+                "text": "主要人物、关键地点或独立史料作品至少一项重合。"
+              }
+            ]
+          },
+          {
+            "title": "候选召回条件",
+            "table": {
+              "columns": [
+                "候选类型",
+                "触发条件",
+                "处理"
+              ],
+              "rows": [
+                [
+                  "高重复候选",
+                  "规范化标题相同且时间兼容，或 duplicateScore ≥ 0.82",
+                  "进入人工五要素裁决"
+                ],
+                [
+                  "边界候选",
+                  "0.68 ≤ duplicateScore < 0.82",
+                  "进入人工复核"
+                ],
+                [
+                  "弱候选",
+                  "同年实体、史料或正文发生组合碰撞；或宽窄正文/过程包含度 ≥ 0.72",
+                  "不得自动忽略"
+                ],
+                [
+                  "近距错年",
+                  "相差 2–5 年，标题相似度 ≥ 0.40、人物重合，且地点或史料重合",
+                  "先用史料校正年份"
+                ],
+                [
+                  "远距错年",
+                  "相差 6–15 年，标题 ≥ 0.45，人物、地点、史料均重合，事实 ≥ 0.10",
+                  "仅召回约年误差候选"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "四种人工裁决",
+            "table": {
+              "columns": [
+                "关系",
+                "判定",
+                "数据处理"
+              ],
+              "rows": [
+                [
+                  "same-occurrence",
+                  "五要素全部相同，是同一史实的改名、错年或跨分片复制",
+                  "保留一个权威事件，合并资料并重定向全部引用"
+                ],
+                [
+                  "same-process-stage",
+                  "属于同一大型过程，但核心行动或直接结果不同",
+                  "分别保留为子事件或相邻事件"
+                ],
+                [
+                  "causal-neighbor",
+                  "互为前因、后果或相邻动作，且各自可独立定位",
+                  "分别保留，用时序或过程关系连接"
+                ],
+                [
+                  "different-occurrence",
+                  "仅人物、地点或主题相似",
+                  "分别保留，不建立去重关系"
+                ]
+              ]
+            }
+          },
+          {
+            "title": "裁决有效性与硬失败",
+            "items": [
+              "保留关系必须绑定 policyVersion、reviewEpoch、双方身份指纹和结构化五要素 reviewEvidence。",
+              "身份指纹覆盖时间、标题、摘要、人物、地点、史料作品与详细叙事；任一内容变化都会使旧裁决失效。",
+              "未裁决候选、过期关系、关系集合摘要变化、已合并 ID 仍存在或引用未重定向，身份审计均失败。",
+              "same-occurrence 合并必须同时处理事件、详情、过程、人物投影、afterEventIds、统计数量和版本，不能只删除一张卡。",
+              "审计通过只证明候选已裁决且结构一致，不证明历史事实已经完成外部史料复核。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "person",
+      "label": "人物",
+      "classes": [
+        {
+          "name": "PersonRecord",
+          "storage": "people.json[id] / shared/people.json[id]",
+          "purpose": "人物权威资料与事件派生索引的根对象。",
+          "fields": [
+            {
+              "name": "profile",
+              "type": "PersonProfile",
+              "required": "是",
+              "purpose": "规范名、身份和短生平。"
+            },
+            {
+              "name": "detail",
+              "type": "PersonDetail",
+              "required": "是",
+              "purpose": "人物专属分阶段生平。"
+            },
+            {
+              "name": "story",
+              "type": "PersonStory[]",
+              "required": "是",
+              "purpose": "由事件摘要生成的投影。"
+            },
+            {
+              "name": "processActions",
+              "type": "PersonProcessAction[]",
+              "required": "是",
+              "purpose": "由子事件人物行动生成的反向索引。"
+            },
+            {
+              "name": "connections",
+              "type": "PersonConnection[]",
+              "required": "是",
+              "purpose": "共同出现次数投影。"
+            }
+          ],
+          "rules": [
+            "profile 和 detail 是人物资料；story、processActions、connections 均为派生数据。"
+          ]
+        },
+        {
+          "name": "PersonProfile",
+          "storage": "PersonRecord.profile",
+          "purpose": "人物身份和短生平。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "全站唯一稳定人物 ID。"
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": "是",
+              "purpose": "规范显示名。"
+            },
+            {
+              "name": "otherNames",
+              "type": "string[]",
+              "required": "否",
+              "purpose": "字、号、庙号、谥号或异名。"
+            },
+            {
+              "name": "period",
+              "type": "string",
+              "required": "是",
+              "purpose": "所属时代或政权范围。"
+            },
+            {
+              "name": "identity",
+              "type": "string",
+              "required": "是",
+              "purpose": "中性身份概述。"
+            },
+            {
+              "name": "bio",
+              "type": "string",
+              "required": "是",
+              "purpose": "可核实的生平要点，不复制事件全文。"
+            },
+            {
+              "name": "arc",
+              "type": "string",
+              "required": "是",
+              "purpose": "按时间概括人物行动轨迹。"
+            }
+          ]
+        },
+        {
+          "name": "PersonDetail",
+          "storage": "PersonRecord.detail",
+          "purpose": "人物专属的详细生平与来源范围。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "必须与对象键和 profile.id 一致。"
+            },
+            {
+              "name": "lifespan",
+              "type": "string",
+              "required": "是",
+              "purpose": "生卒年或可确认活动期。"
+            },
+            {
+              "name": "origin",
+              "type": "string",
+              "required": "是",
+              "purpose": "籍贯、出身或主要活动地域，必须区分。"
+            },
+            {
+              "name": "roles",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "可验证身份、官职或历史角色。"
+            },
+            {
+              "name": "lifeStages",
+              "type": "LifeStage[]",
+              "required": "是",
+              "purpose": "以人物为主体的分阶段生平。"
+            },
+            {
+              "name": "sourceNote",
+              "type": "string",
+              "required": "是",
+              "purpose": "人物资料采用的具体史料范围。"
+            },
+            {
+              "name": "legacy",
+              "type": "string",
+              "required": "兼容存量",
+              "purpose": "已废弃评价字段，页面不展示。"
+            }
+          ]
+        },
+        {
+          "name": "LifeStage",
+          "storage": "PersonDetail.lifeStages[]",
+          "purpose": "人物生平中的一个时间阶段。",
+          "fields": [
+            {
+              "name": "years",
+              "type": "string",
+              "required": "是",
+              "purpose": "阶段时间范围。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "阶段内的主要处境或行动。"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "required": "是",
+              "purpose": "以人物为主体说明行动、处境与直接结果。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "人物故事",
+      "classes": [
+        {
+          "name": "PersonStory",
+          "storage": "PersonRecord.story[]",
+          "purpose": "事件摘要在人物页的轻量投影。",
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": "是",
+              "purpose": "对应事件 ID。"
+            },
+            {
+              "name": "year",
+              "type": "integer",
+              "required": "是",
+              "purpose": "对应事件锚点年。"
+            },
+            {
+              "name": "date",
+              "type": "string",
+              "required": "是",
+              "purpose": "继承事件纪年文本。"
+            },
+            {
+              "name": "temporal",
+              "type": "EventTime",
+              "required": "是",
+              "purpose": "必须与事件源一致。"
+            },
+            {
+              "name": "afterEventIds",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "必须与事件源一致。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "必须与事件源一致。"
+            },
+            {
+              "name": "summary",
+              "type": "string",
+              "required": "是",
+              "purpose": "必须与事件源一致。"
+            },
+            {
+              "name": "people",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "由事件源复制生成。"
+            },
+            {
+              "name": "places",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "由事件源复制生成。"
+            },
+            {
+              "name": "topics",
+              "type": "string[]",
+              "required": "是",
+              "purpose": "由事件源复制生成。"
+            },
+            {
+              "name": "sourceCount",
+              "type": "integer",
+              "required": "是",
+              "purpose": "必须与事件源一致。"
+            },
+            {
+              "name": "major",
+              "type": "boolean",
+              "required": "否",
+              "purpose": "继承事件展示标记。"
+            },
+            {
+              "name": "kind",
+              "type": "\"point\" | \"process\"",
+              "required": "否",
+              "purpose": "继承事件类型。"
+            },
+            {
+              "name": "processCount",
+              "type": "integer",
+              "required": "process 时",
+              "purpose": "继承子事件数量。"
+            },
+            {
+              "name": "regimeIds",
+              "type": "string[]",
+              "required": "否",
+              "purpose": "继承跨政权关联标签。"
+            }
+          ],
+          "rules": [
+            "PersonStory 不得独立编辑；事件变化后必须重新生成。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "person-relations",
+      "label": "人物关系",
+      "classes": [
+        {
+          "name": "PersonProcessAction",
+          "storage": "PersonRecord.processActions[]",
+          "purpose": "子事件 ActorAction 在人物页的反向索引。",
+          "fields": [
+            {
+              "name": "processId",
+              "type": "string",
+              "required": "是",
+              "purpose": "父过程 ID。"
+            },
+            {
+              "name": "processTitle",
+              "type": "string",
+              "required": "是",
+              "purpose": "父过程标题。"
+            },
+            {
+              "name": "subEventId",
+              "type": "string",
+              "required": "是",
+              "purpose": "子事件 ID。"
+            },
+            {
+              "name": "date",
+              "type": "string",
+              "required": "是",
+              "purpose": "子事件日期。"
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "required": "是",
+              "purpose": "子事件标题。"
+            },
+            {
+              "name": "role",
+              "type": "string",
+              "required": "是",
+              "purpose": "该人物在当时的身份。"
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": "是",
+              "purpose": "必须与对应 ActorAction 一致。"
+            },
+            {
+              "name": "result",
+              "type": "string",
+              "required": "是",
+              "purpose": "必须与对应 ActorAction 一致。"
+            }
+          ],
+          "rules": [
+            "任一字段与对应子事件不一致，都不是有效投影。"
+          ]
+        },
+        {
+          "name": "PersonConnection",
+          "storage": "PersonRecord.connections[]",
+          "purpose": "人物共同出现在事件中的计数索引。",
+          "fields": [
+            {
+              "name": "personId",
+              "type": "string",
+              "required": "是",
+              "purpose": "共同出现的另一人物 ID。"
+            },
+            {
+              "name": "count",
+              "type": "integer",
+              "required": "是",
+              "purpose": "共同事件数，不表示关系性质或强度。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -15,19 +15,104 @@
     ],
     "topics": [
       "建国",
-      "制度"
+      "制度",
+      "隋朝",
+      "禅让"
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 5,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 30,
+        "militaryScale": 40,
+        "socialStructure": 40,
+        "ideologicalCultural": 10,
+        "internationalRelations": 10,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 468.2,
+      "score": 468,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 581,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "sui",
+      "southern-northern-dynasties"
+    ]
+  },
+  {
+    "id": "sui-0582-embassy-to-tujue",
+    "year": 582,
+    "date": "隋开皇二年（582年）",
+    "title": "隋文帝与突厥和亲",
+    "summary": "隋文帝以宗室女安义公主嫁突厥佗钵可汗，以和亲之策暂时稳定北部边境；但突厥内部四可汗并立，对隋威胁仍未消除。",
+    "people": [
+      "杨坚",
+      "佗钵可汗"
+    ],
+    "places": [
+      "长安",
+      "北方"
+    ],
+    "topics": [
+      "隋朝",
+      "突厥",
+      "和亲"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 60.8,
+      "score": 61,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 582,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0583-kaihuang-law",
@@ -47,16 +132,41 @@
       "制度",
       "律法"
     ],
-    "sourceCount": 2,
+    "sourceCount": 1,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 264.04,
+      "score": 264,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 583,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "sui-0584-guangtong-canal",
@@ -81,21 +191,46 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 70,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 212.08,
+      "score": 212,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 584,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "sui-0585-yicang-system",
     "year": 585,
     "date": "585年（隋开皇五年五月）",
     "title": "长孙平建议置义仓，隋文帝下诏施行",
-    "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限。",
+    "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；",
     "people": [
       "隋文帝",
       "长孙平"
@@ -113,14 +248,148 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 80,
+        "militaryScale": 0,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 282.8,
+      "score": 283,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 585,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "sui-0585-yulin-tuyuhun",
+    "year": 585,
+    "date": "隋开皇五年（585年）",
+    "title": "隋文帝定输籍法",
+    "summary": "隋文帝采纳高颎建议，实行输籍法，按户等标准确定赋役负担；此法使隐匿户口逐渐归于编齐，增加了国家财政收入。",
+    "people": [
+      "杨坚",
+      "高颎"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "隋朝",
+      "赋役",
+      "户籍"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 70,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 276.56,
+      "score": 277,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 585,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0586-palace-huizu",
+    "year": 586,
+    "date": "隋开皇六年（586年）",
+    "title": "隋文帝大兴土木营建新都",
+    "summary": "隋文帝命宇文恺在长安附近营建新都（大兴城），为后来的唐长安城奠定基础；新都规模宏大，布局严整，是当时世界上最大的城市之一。",
+    "people": [
+      "杨坚",
+      "宇文恺"
+    ],
+    "places": [
+      "长安",
+      "大兴城"
+    ],
+    "topics": [
+      "隋朝",
+      "营建",
+      "长安"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 30,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 30,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 128.64,
+      "score": 129,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 586,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0587-western-liang",
@@ -129,7 +398,8 @@
     "title": "隋废西梁，接收江陵",
     "summary": "隋文帝征召西梁后主萧琮入朝，随后废除西梁政权并接收江陵，为两年后渡江灭陈控制长江中游通道。",
     "people": [
-      "杨坚"
+      "杨坚",
+      "萧琮"
     ],
     "places": [
       "江陵",
@@ -138,23 +408,161 @@
     ],
     "topics": [
       "统一",
-      "政权"
+      "政权",
+      "兼并"
+    ],
+    "sourceCount": 3,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 258.28,
+      "score": 258,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 587,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "sui",
+      "southern-northern-dynasties"
+    ]
+  },
+  {
+    "id": "sui-0587-yulin-tuyuhun-first",
+    "year": 587,
+    "date": "隋开皇七年（587年）",
+    "title": "隋文帝与突厥和亲，北方稍安",
+    "summary": "隋文帝继续以和亲、赐币等手段维系与启民可汗的关系，北方边境暂时稳定；隋朝得以集中力量经营南伐。",
+    "people": [
+      "杨坚",
+      "启民可汗",
+      "长孙晟"
+    ],
+    "places": [
+      "长安",
+      "河套"
+    ],
+    "topics": [
+      "隋朝",
+      "突厥",
+      "和亲"
     ],
     "sourceCount": 2,
     "major": false,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "unrated",
+      "primaryRelation": "path-dependency"
+    },
+    "temporal": {
+      "start": {
+        "year": 587,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0588-chen-di-captured-detail",
+    "year": 588,
+    "date": "隋开皇八年（588年）三月至十月",
+    "title": "隋文帝下诏伐陈并部署九路大军",
+    "summary": "588年三月，隋文帝杨坚发布伐陈诏书；十月，任命晋王杨广、秦王杨俊和杨素为行军元帅，调九十名总管、五十一万八千人，从六合、襄阳、信州等地分路集结。各军受杨广节度，准备沿长江上中下游同时进攻陈朝。",
+    "people": [
+      "杨坚",
+      "杨广",
+      "杨俊",
+      "杨素",
+      "高颎",
+      "陈叔宝"
+    ],
+    "places": [
+      "长安",
+      "六合",
+      "襄阳",
+      "信州",
+      "长江",
+      "建康"
+    ],
+    "topics": [
+      "隋灭陈",
+      "军事动员",
+      "统一战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 80,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 138.12,
+      "score": 138,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 588,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "sui",
+      "southern-northern-dynasties"
+    ]
   },
   {
     "id": "sui-0589-unification-chen",
-    "year": 589,
+    "year": 588,
     "date": "开皇九年·正月至二月",
     "title": "隋灭陈，南北再次统一",
     "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
@@ -178,14 +586,98 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 40,
+        "militaryScale": 80,
+        "socialStructure": 60,
+        "ideologicalCultural": 10,
+        "internationalRelations": 10,
+        "territorialSovereignty": 80,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 610.2,
+      "score": 610,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 588,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 590,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "sui-0589-chen-di-captured",
+    "year": 589,
+    "date": "隋开皇九年（589年）",
+    "title": "陈后主被擒入长安",
+    "summary": "隋军灭陈后，陈后主陈叔宝被押送至长安；隋文帝封其为长城公，陈朝宗室与百官随后分批北迁，南朝至此完全结束。",
+    "people": [
+      "陈叔宝",
+      "杨坚",
+      "杨广"
+    ],
+    "places": [
+      "长安",
+      "建康"
+    ],
+    "topics": [
+      "陈朝",
+      "隋朝",
+      "灭陈"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 144.88,
+      "score": 145,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 589,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0590-jiangnan-rebellions",
@@ -213,14 +705,257 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 60,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 205.72,
+      "score": 206,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 590,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0590-jiangnan-settlement",
+    "year": 590,
+    "date": "隋开皇十年（590年）",
+    "title": "江南平定后隋朝推行南北一体化政策",
+    "summary": "隋灭陈后，在南方推行北方法令、官制和度量衡，废除南朝旧制；南方士族和百姓对此反应不一，部分地区发生叛乱。",
+    "people": [
+      "杨坚",
+      "杨素",
+      "萧摩诃"
+    ],
+    "places": [
+      "建康",
+      "江南"
+    ],
+    "topics": [
+      "隋朝",
+      "统一",
+      "制度"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 60,
+        "militaryScale": 0,
+        "socialStructure": 40,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 365.96,
+      "score": 366,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 590,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0591-yitong-china",
+    "year": 591,
+    "date": "隋开皇十一年（591年）",
+    "title": "隋朝统一后南北制度融合",
+    "summary": "隋朝在灭陈后数年间，逐步将北方推行已久的均田制、府兵制、户籍制度推广至南方，南北制度开始融合统一。",
+    "people": [
+      "杨坚"
+    ],
+    "places": [
+      "长安",
+      "建康"
+    ],
+    "topics": [
+      "隋朝",
+      "制度",
+      "统一"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 60,
+        "militaryScale": 0,
+        "socialStructure": 40,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 365.96,
+      "score": 366,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 591,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0592-census-increase",
+    "year": 592,
+    "date": "隋开皇十二年（592年）",
+    "title": "隋朝户籍大增，国力鼎盛",
+    "summary": "隋朝经过多年整顿户籍，全国著籍户口由灭陈时的约四百万户增至七百余户；府库存粮可供五六十年之用，国力达到鼎盛。",
+    "people": [
+      "杨坚"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "隋朝",
+      "户籍",
+      "国力"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 90,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 197.24,
+      "score": 197,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 592,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0593-jiangnan-culture",
+    "year": 593,
+    "date": "隋开皇十三年（593年）",
+    "title": "隋朝禁绝南朝艳乐，推行礼乐改革",
+    "summary": "隋文帝下诏禁止南朝艳曲和奢靡音乐，推行以中原雅乐为基础的礼乐制度；试图以文化统一配合政治统一。",
+    "people": [
+      "杨坚",
+      "牛弘",
+      "何妥"
+    ],
+    "places": [
+      "长安",
+      "建康"
+    ],
+    "topics": [
+      "隋朝",
+      "文化",
+      "礼乐"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 50,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 65.32,
+      "score": 65,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 593,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0594-supply-register",
@@ -243,14 +978,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 80,
+        "militaryScale": 0,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 70,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 393.96,
+      "score": 394,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 594,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "sui-0595-renshou-palace-completion",
@@ -276,14 +1036,149 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 0
+      },
+      "rawScore": 16.72,
+      "score": 17,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 595,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0596-feng-di-dies",
+    "year": 596,
+    "date": "隋开皇十六年（596年）",
+    "title": "隋文帝加强中央集权削弱门阀",
+    "summary": "隋文帝继续削弱地方豪强和门阀势力，规定刺史、县令三年一迁，不得本地任职；同时完善科举选拔，中央集权进一步加强。",
+    "people": [
+      "杨坚"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "隋朝",
+      "集权",
+      "门阀"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 30,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 269.56,
+      "score": 270,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 596,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0597-wendi-paranoia",
+    "year": 597,
+    "date": "隋开皇十七年（597年）",
+    "title": "隋文帝猜忌日深，功臣虞庆则史万岁被杀",
+    "summary": "隋文帝晚年猜忌心加重，虞庆则、史万岁等开国功臣相继被诛杀；朝臣人人自危，政治气氛由宽转酷。",
+    "people": [
+      "杨坚",
+      "虞庆则",
+      "史万岁"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "隋朝",
+      "功臣",
+      "猜忌"
+    ],
+    "sourceCount": 3,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 17.52,
+      "score": 18,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 597,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "sui"
+    ]
   },
   {
     "id": "sui-0598-goguryeo",
@@ -307,14 +1202,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 5,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 10,
+        "militaryScale": 70,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 190.84,
+      "score": 191,
       "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 598,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0599-qimin-tujue",
@@ -343,14 +1262,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 4,
-      "spatialReach": 5,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 90,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 163.76,
+      "score": 164,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 599,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0600-yangyong-deposed",
@@ -378,14 +1321,206 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 166.28,
+      "score": 166,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 600,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0601-gaoli-tension",
+    "year": 601,
+    "date": "隋仁寿元年（601年）",
+    "title": "高句丽王高元朝隋后归国整军备战",
+    "summary": "高句丽王高阳入隋朝见后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化。",
+    "people": [
+      "高阳",
+      "杨坚"
+    ],
+    "places": [
+      "高句丽"
+    ],
+    "topics": [
+      "高句丽",
+      "隋朝",
+      "外交"
+    ],
+    "sourceCount": 3,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 43.76,
+      "score": 44,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 601,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "sui"
+    ]
+  },
+  {
+    "id": "sui-0602-yong-dethroned-preliminary",
+    "year": 602,
+    "date": "隋仁寿二年（602年）",
+    "title": "独孤皇后去世与宫廷权力变化",
+    "summary": "独孤皇后去世后，隋文帝宫中的后妃与储位关系发生变化；文帝此后宠幸宣华夫人陈氏、容华夫人蔡氏，太子杨广继续接近中枢。",
+    "people": [
+      "杨坚",
+      "独孤皇后",
+      "杨广"
+    ],
+    "places": [
+      "长安"
+    ],
+    "topics": [
+      "隋朝",
+      "独孤后",
+      "继承"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 10.8,
+      "score": 11,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 602,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0603-yang-yong-death",
+    "year": 603,
+    "date": "隋仁寿三年（603年）",
+    "title": "废太子杨勇被杨广矫诏赐死",
+    "summary": "杨广被立为太子后，废太子杨勇被幽禁；仁寿初年，杨广遣人杀之，或云文帝欲召勇复为太子而被广阻。",
+    "people": [
+      "杨勇",
+      "杨广",
+      "杨坚"
+    ],
+    "places": [
+      "长安",
+      "东宫"
+    ],
+    "topics": [
+      "隋朝",
+      "继承",
+      "宫廷"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 31.6,
+      "score": 32,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 603,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0604-yangdi-succession",
@@ -409,49 +1544,42 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 173.68,
+      "score": 174,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "sui-0605-dongdu",
-    "year": 605,
-    "date": "大业元年",
-    "title": "营建东都洛阳",
-    "summary": "隋炀帝下诏营建东京洛阳，宇文恺等负责城市与宫殿规划；洛阳成为连接关中、河北和江淮的政治交通枢纽。",
-    "people": [
-      "杨广",
-      "宇文恺"
-    ],
-    "places": [
-      "洛阳",
-      "黄河流域"
-    ],
-    "topics": [
-      "城市",
-      "制度",
-      "工程"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
-      "primaryRelation": "path-dependency",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 604,
+        "month": 7,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0605-grand-canal",
-    "year": 605,
+    "year": 604,
     "date": "大业元年起",
     "title": "通济渠等运河工程展开",
     "summary": "隋廷开凿通济渠并连接既有河道，随后继续推进永济渠、江南河等工程，逐步连接黄河、淮河与江南。",
@@ -475,49 +1603,151 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 80,
+        "militaryScale": 20,
+        "socialStructure": 30,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 273.44,
+      "score": 273,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 604,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
   },
   {
-    "id": "sui-0607-yulin-qimin-audience",
-    "year": 607,
-    "date": "607年",
-    "title": "隋炀帝巡幸榆林与启民可汗迎谒",
-    "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+    "id": "sui-0605-dongdu",
+    "year": 605,
+    "date": "大业元年",
+    "title": "营建东都洛阳",
+    "summary": "隋炀帝下诏营建东京洛阳，宇文恺等负责城市与宫殿规划；洛阳成为连接关中、河北和江淮的政治交通枢纽。",
     "people": [
-      "隋炀帝杨广",
-      "启民可汗",
-      "隋朝随行官员"
+      "杨广",
+      "宇文恺"
     ],
     "places": [
-      "东都洛阳",
-      "并州",
-      "雁门",
-      "榆林郡"
+      "洛阳",
+      "黄河流域"
     ],
     "topics": [
-      "隋炀帝北巡",
-      "榆林",
-      "启民可汗",
-      "隋突厥关系"
+      "城市",
+      "制度",
+      "工程"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
-      "primaryRelation": "direct-causation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 60,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 20,
+        "internationalRelations": 10,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 194.16,
+      "score": 194,
+      "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 605,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0606-yangdi-expedition-tuyuhun-second",
+    "year": 606,
+    "date": "隋大业二年（606年）",
+    "title": "隋炀帝在洛阳大会各国使臣",
+    "summary": "隋炀帝在洛阳召集藩属与各国使臣，组织百戏表演和商贸活动；裴矩参与联络西域商人与使团。",
+    "people": [
+      "杨广",
+      "裴矩"
+    ],
+    "places": [
+      "洛阳"
+    ],
+    "topics": [
+      "隋朝",
+      "炀帝",
+      "万国来朝"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 20,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 71.6,
+      "score": 72,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 606,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0607-jun-county-reform",
@@ -541,14 +1771,97 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 76.96,
+      "score": 77,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 607,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0607-yulin-qimin-audience",
+    "year": 607,
+    "date": "607年",
+    "title": "隋炀帝巡幸榆林与启民可汗迎谒",
+    "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；",
+    "people": [
+      "隋炀帝杨广",
+      "启民可汗",
+      "隋朝随行官员"
+    ],
+    "places": [
+      "东都洛阳",
+      "并州",
+      "雁门",
+      "榆林郡"
+    ],
+    "topics": [
+      "隋炀帝北巡",
+      "榆林",
+      "启民可汗",
+      "隋突厥关系"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 102.64,
+      "score": 103,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 607,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0608-tuyuhun",
@@ -571,14 +1884,94 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 233.36,
+      "score": 233,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 608,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "sui-0609-liuqiu-contact",
+    "year": 609,
+    "date": "隋大业五年（609年）",
+    "title": "隋炀帝遣朱宽入海求访异俗，抵达流求",
+    "summary": "隋炀帝遣武贲郎将朱宽入海求访异俗，抵达流求（今台湾）；此为大陆政权与台湾接触的早期记录之一。",
+    "people": [
+      "杨广",
+      "朱宽"
+    ],
+    "places": [
+      "流求",
+      "建安郡"
+    ],
+    "topics": [
+      "隋朝",
+      "海外",
+      "流求"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 10,
+        "internationalRelations": 40,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 39.4,
+      "score": 39,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 609,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0609-yangdi-hexi-tour",
@@ -606,14 +1999,95 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 70,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 119.16,
+      "score": 119,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 609,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "sui-0610-dongdu-grand-canal",
+    "year": 610,
+    "date": "隋大业六年（610年）",
+    "title": "通济渠邗沟全部贯通",
+    "summary": "隋炀帝命开凿通济渠与邗沟（山阳渎），将洛阳与江都（扬州）以运河连接起来；运河全长两千余里，成为南北交通大动脉。",
+    "people": [
+      "杨广",
+      "宇文恺"
+    ],
+    "places": [
+      "洛阳",
+      "江都",
+      "通济渠"
+    ],
+    "topics": [
+      "隋朝",
+      "运河",
+      "工程"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 90,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 309.56,
+      "score": 310,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 610,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0610-liuqiu-expedition",
@@ -639,14 +2113,39 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 1,
-      "structuralChange": 1,
-      "temporalReach": 1,
-      "spatialReach": 4,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 0
+      },
+      "rawScore": 47.52,
+      "score": 48,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 610,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "sui-0611-wangbo-uprising",
@@ -672,18 +2171,42 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 92.72,
+      "score": 93,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 611,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0612-gaoli-first",
-    "year": 612,
+    "year": 611,
     "date": "大业八年",
     "title": "第一次征高句丽，隋军围辽东而退",
     "summary": "隋炀帝大举征高句丽，隋军围攻辽东城并进至平壤方向，因行军、补给和战场抵抗等问题退兵。",
@@ -705,14 +2228,98 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 5,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 20,
+        "militaryScale": 100,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 90,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 303.52,
+      "score": 304,
       "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 611,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
+  },
+  {
+    "id": "sui-0612-yang-xuangan-second",
+    "year": 612,
+    "date": "隋大业八年（612年）",
+    "title": "隋军征高句丽惨败于萨水",
+    "summary": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治动摇。",
+    "people": [
+      "杨广",
+      "乙支文德"
+    ],
+    "places": [
+      "萨水",
+      "高句丽",
+      "辽东"
+    ],
+    "topics": [
+      "隋朝",
+      "高句丽",
+      "战争"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 20,
+        "militaryScale": 90,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 292.56,
+      "score": 293,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 612,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0613-yangxuangan",
@@ -739,44 +2346,98 @@
     "kind": "process",
     "processCount": 6,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 179.28,
+      "score": 179,
       "primaryRelation": "convergent-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
   },
   {
-    "id": "sui-0614-gaoli-second",
+    "id": "sui-0614-gaoli-third-peace",
     "year": 614,
-    "date": "大业十年",
-    "title": "第二次征高句丽，隋廷以和议收束",
-    "summary": "隋炀帝再次征高句丽，高句丽王高元遣使请降并送还相关人员，隋廷接受阶段性和议，远征未形成稳定战略结局。",
+    "date": "隋大业十年（614年）",
+    "title": "第三次征高句丽以和议收场",
+    "summary": "隋炀帝第三次征高句丽，高句丽王高元因连年战争国力耗竭，遣使请降；炀帝以此为台阶下令班师，但隋朝内部民变已成燎原之势。",
     "people": [
       "杨广",
       "高元"
     ],
     "places": [
+      "高句丽",
       "辽东",
-      "涿郡",
-      "高句丽"
+      "涿郡"
     ],
     "topics": [
+      "隋朝",
+      "高句丽",
+      "和议",
       "战争",
       "外交"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
+    "major": false,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 5,
-      "narrativeCentrality": 2,
-      "primaryRelation": "direct-causation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 0,
+        "economicImpact": 10,
+        "militaryScale": 60,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 60,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 160.92,
+      "score": 161,
+      "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 614,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "regimeIds": [
+      "sui"
+    ]
   },
   {
     "id": "sui-0615-yanmen-siege",
@@ -803,14 +2464,38 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 80,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 240.24,
+      "score": 240,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 615,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "sui-0616-wagang",
@@ -834,77 +2519,99 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 10,
+        "militaryScale": 60,
+        "socialStructure": 60,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 242.12,
+      "score": 242,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 616,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
-    "id": "sui-0617-liyuan-jinyang",
-    "year": 617,
-    "date": "大业十三年",
-    "title": "李渊晋阳起兵，向长安推进",
-    "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
+    "id": "sui-0618-jiangdu-coup",
+    "year": 616,
+    "date": "大业十四年·三月",
+    "title": "江都政变，宇文化及弑杀杨广",
+    "summary": "隋炀帝在江都被宇文化及等禁军将领发动政变杀害，隋廷失去实际统治核心，群雄争夺进入最后阶段。",
     "people": [
-      "李渊",
-      "李密"
+      "杨广",
+      "宇文化及"
     ],
     "places": [
-      "晋阳",
-      "河东",
-      "长安"
+      "江都",
+      "江都宫"
     ],
     "topics": [
-      "起兵",
-      "建国"
+      "政变",
+      "隋亡"
     ],
     "sourceCount": 2,
     "major": true,
+    "kind": "process",
+    "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 0,
+        "militaryScale": 40,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 282.52,
+      "score": 283,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "sui-0617-wagang-luokou",
-    "year": 617,
-    "date": "大业十三年春",
-    "title": "瓦岗军夺取洛口仓，李密称魏公",
-    "summary": "李密与翟让率瓦岗军攻取洛口仓，开仓吸纳饥民并设置政权机构，洛阳与运河粮运受到直接威胁。",
-    "people": [
-      "李密",
-      "杨广"
-    ],
-    "places": [
-      "洛口仓",
-      "洛阳",
-      "通济渠"
-    ],
-    "topics": [
-      "瓦岗",
-      "粮运",
-      "民变"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 616,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": []
   },
   {
     "id": "sui-0617-changan",
@@ -928,46 +2635,213 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 20,
+        "militaryScale": 60,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 375.48,
+      "score": 375,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "sui-0618-jiangdu-coup",
-    "year": 618,
-    "date": "大业十四年·三月",
-    "title": "江都政变，宇文化及弑杀杨广",
-    "summary": "隋炀帝在江都被宇文化及等禁军将领发动政变杀害，隋廷失去实际统治核心，群雄争夺进入最后阶段。",
+    "id": "sui-0617-liyuan-jinyang",
+    "year": 617,
+    "date": "大业十三年",
+    "title": "李渊晋阳起兵，向长安推进",
+    "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
     "people": [
-      "杨广",
-      "宇文化及"
+      "李渊",
+      "李密",
+      "李世民",
+      "裴寂",
+      "刘文静",
+      "王威",
+      "高君雅"
     ],
     "places": [
-      "江都",
-      "江都宫"
+      "晋阳",
+      "河东",
+      "长安",
+      "太原"
     ],
     "topics": [
-      "政变",
-      "隋亡"
+      "起兵",
+      "建国",
+      "义仓"
     ],
     "sourceCount": 2,
     "major": true,
-    "kind": "process",
-    "processCount": 6,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 10,
+        "militaryScale": 40,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 10,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 299.24,
+      "score": 299,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0617-wagang-luokou",
+    "year": 617,
+    "date": "大业十三年春",
+    "title": "瓦岗军夺取洛口仓，李密称魏公",
+    "summary": "李密与翟让率瓦岗军攻取洛口仓，开仓吸纳饥民并设置政权机构，洛阳与运河粮运受到直接威胁。",
+    "people": [
+      "李密",
+      "杨广",
+      "翟让"
+    ],
+    "places": [
+      "洛口仓",
+      "洛阳",
+      "通济渠",
+      "瓦岗",
+      "荥阳"
+    ],
+    "topics": [
+      "瓦岗",
+      "粮运",
+      "民变"
+    ],
+    "sourceCount": 2,
+    "major": true,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 30,
+        "militaryScale": 50,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 230.24,
+      "score": 230,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0618-luoyang-court",
+    "year": 618,
+    "date": "义宁二年至皇泰元年",
+    "title": "洛阳隋廷延续，王世充控制东都",
+    "summary": "杨侗在洛阳继续代表隋廷，王世充掌握东都军政；长安唐朝建立后，洛阳仍是独立政治中心，直至次年王世充逼杨侗让位。",
+    "people": [
+      "杨侗",
+      "王世充"
+    ],
+    "places": [
+      "洛阳",
+      "东都"
+    ],
+    "topics": [
+      "政权",
+      "隋唐易代"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 10,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 174.8,
+      "score": 175,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "sui-0618-yuwen-north",
@@ -991,41 +2865,146 @@
     "sourceCount": 2,
     "major": false,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 185.64,
+      "score": 186,
       "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "sui-0581-lihou-lichu",
+    "year": 581,
+    "date": "开皇元年（581年）",
+    "temporal": {
+      "start": {
+        "year": 581,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "title": "隋文帝立独孤皇后与杨勇为太子",
+    "summary": "开皇元年二月，隋文帝杨坚受禅建隋，册立独孤氏为皇后，长子杨勇为皇太子，并营宗庙、封诸弟，开皇初年的中宫与储君之位至此奠定，朝仪初定。",
+    "people": [
+      "独孤皇后",
+      "杨勇"
+    ],
+    "places": [
+      "大兴城",
+      "长安"
+    ],
+    "topics": [
+      "立后",
+      "立储",
+      "制度"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 10,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 104.36,
+      "score": 104,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     }
   },
   {
-    "id": "sui-0618-luoyang-court",
-    "year": 618,
-    "date": "义宁二年至皇泰元年",
-    "title": "洛阳隋廷延续，王世充控制东都",
-    "summary": "杨侗在洛阳继续代表隋廷，王世充掌握东都军政；长安唐朝建立后，洛阳仍是独立政治中心，直至次年王世充逼杨侗让位。",
+    "id": "sui-0601-qimin-kehan-ru-sui",
+    "year": 601,
+    "date": "仁寿元年（601年）",
+    "temporal": {
+      "start": {
+        "year": 601,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "title": "启民可汗南奔入隋受护",
+    "summary": "仁寿元年，突厥都蓝可汗联合达头可汗大举攻启民，启民不敌，率部众南奔入隋。隋文帝遣长孙晟持节出护，处启民于碛口，厚加赈给，朔方边患遂暂息。",
     "people": [
-      "杨侗",
-      "王世充"
+      "启民可汗",
+      "长孙晟"
     ],
     "places": [
-      "洛阳",
-      "东都"
+      "朔方",
+      "碛口"
     ],
     "topics": [
-      "政权",
-      "隋唐易代"
+      "突厥",
+      "外交",
+      "边防"
     ],
     "sourceCount": 2,
+    "major": false,
+    "kind": "point",
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "path-dependency",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 10,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 66.4,
+      "score": 66,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     }
   }

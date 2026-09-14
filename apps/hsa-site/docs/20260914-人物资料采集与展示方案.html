@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>人物资料采集与展示方案 · selected</title>
+<style>
+:root{--ink:#17222a;--muted:#5a6970;--line:#d9e1df;--paper:#fff;--ground:#f3f6f5;--accent:#0a6461;--mark:#ffe9a5;--soft:#e8f2f1}*{box-sizing:border-box}body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:1040px;margin:auto;padding:36px 24px 64px}header,section{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px;margin:16px 0}header{border-top:5px solid var(--accent)}h1{font-size:clamp(28px,4vw,40px);line-height:1.25;margin:0 0 8px}h2{font-size:22px;margin:0 0 14px}h3{font-size:17px;margin:0 0 5px}.meta,.note{color:var(--muted);margin:0}.status{display:inline-block;background:#dff1e5;color:#185633;border:1px solid #93c3a1;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:700}mark{background:var(--mark);padding:1px 4px;border-radius:3px;font-weight:700}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{border:1px solid var(--line);border-radius:8px;padding:16px;background:#fbfdfc}.card p{margin:5px 0 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#edf4f3}tr:last-child td{border-bottom:0}code{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#edf2f2;padding:2px 4px;border-radius:3px;overflow-wrap:anywhere}.wire{margin:14px 0;padding:16px;border:1px dashed #96aaa6;background:var(--soft);font:15px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow:auto}.links{font-size:15px}.links a{color:var(--accent);text-underline-offset:3px}@media(max-width:720px){main{padding:20px 14px 42px}header,section{padding:18px}.grid{grid-template-columns:1fr}table{min-width:610px}.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:7px}.wire{font-size:13px;padding:12px}}@media print{body{background:#fff}main{max-width:none;padding:0}header,section{break-inside:avoid;border-color:#aaa}.wire{background:#fff}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<span class="status">已确认 · selected</span>
+<h1>人物资料采集与展示方案</h1>
+<p class="meta">2026-09-14 · HSA 人物传记扩展的精简入口</p>
+<p>结论：保留 <mark>五主体证据链</mark>，按证据整理而非按故事补写；展示放入既有站点的 <mark>人物 Tab 单人详情</mark>。本页是方案，不是运行页面、schema 5 实施或资料完成证明。</p>
+</header>
+
+<section>
+<h2>三项已选核心</h2>
+<div class="grid">
+<div class="card"><h3>1. 结构</h3><p>规范人物 ID → <mark>Biography / LifeEntry / Claim / Citation / Source</mark>。章节只组织条目，正文唯一且由 Claim 支撑。</p></div>
+<div class="card"><h3>2. 范围</h3><p>基本资料、生平、死后记载、异说/推断、文学传说分开；内容类别、来源体裁、证据强度/争议是三条轴。</p></div>
+<div class="card"><h3>3. 展示</h3><p>紧凑资料栏加“生平｜身后记载｜史料考证”；先出处，原文、理由、异说按需查看。</p></div>
+</div>
+</section>
+
+<section>
+<h2>采集与整理边界</h2>
+<div class="scroll"><table>
+<thead><tr><th>材料</th><th>收录规则</th><th>正文边界</th></tr></thead>
+<tbody>
+<tr><td>基本资料</td><td>名/异名、籍贯、生卒或活动期、身份；进入正文前绑定 Claim、Citation、Source。</td><td>既有 <code>profile</code> 提供 ID/姓名/异名/身份等，<code>detail.origin</code>/<code>detail.lifespan</code> 提供文本籍贯/生卒等；不把展示诉求误作已有字段绑定。</td></tr>
+<tr><td>本人经历</td><td>家庭、求学、任免、政治与战争、交游、迁居、财产、疾病、日常、著述、信仰、死亡安葬等均可收录。</td><td>交代何时、何地、身份、对象、行动、过程、直接结果；缺项不补造，同一经历不因换书名或标题重复。</td></tr>
+<tr><td>死后与传说</td><td>追赠、谥号、迁葬、建祠、纪念另记；异说和学术推断单列。</td><td>纪念事实与文学传说分组；小说、戏曲、民间传说仅作形象研究，不混作史实。</td></tr>
+<tr><td>来源与判断</td><td>正史、编年、文书、书信、碑志、出土材料、方志、家谱、笔记、学术研究均须可定位。</td><td><mark>正史不自动可信</mark>；体裁不替代 <code>strength</code>/<code>disputeStatus</code>。未查到只表示本轮未获材料。</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2>拟定阅读结构</h2>
+<div class="wire">既有框架：朝代 → 时期菜单 ｜ 顶部：编年 / 人物 / 数据结构 ｜ 夜览 / 版本
+
+人物 Tab（单人详情，非独立长页）
+  资料栏：姓名 · 异名 · 籍贯 · 生卒 · 身份
+  子 Tab：生平 ｜ 身后记载 ｜ 史料考证
+  桌面三列：左侧年份/阶段目录 ｜ 中间条目标题 + 唯一过程正文 ｜ 右侧当前条目史料
+             相关人物置于右侧史料下方
+  通用规则：生平或身后记载中的未系年条目均单列
+  身后：纪念事实 / 文学传说分组
+  考证：出处优先；原文、评定理由、异说按需展开
+
+手机：单列内容 ｜ 横向年份/阶段目录 ｜ 史料抽屉</div>
+<p>长文折叠只隐藏后续段落并继续阅读，不重复给概述；桌面三列中的相关人物固定置于右侧史料下方。按人物载入正文、按需载入证据，刷新应保持人物、子 Tab 与阅读位置。字段表、JSON 指纹和整理日志仍归数据结构 Tab，不占传记正文。</p>
+</section>
+
+<section>
+<h2>项目边界与验收</h2>
+<ul>
+<li>本轮不修改 <code>schemaVersion: 4</code>、现有 JSON、正式 <code>index.html</code>、加载器或校验器；不新增人物关系、地点、任官、著作实体或字段 class。</li>
+<li>当前契约中基本资料与相关人物到 Claim 的可执行字段绑定仍待补齐；实施前先设计物理索引、迁移和校验，再用少量样本验证。</li>
+<li>验收以条目正文唯一、段落事实被 Claim 覆盖、出处可定位、异说就近可见、未系年与死后材料正确分组、移动端无横向正文溢出为准。</li>
+<li><mark>关羽仅为离线试采</mark>；其独立长页布局不再采纳，资料试样保留，不表示正式迁移、运行实现、验证或发布。</li>
+</ul>
+<p class="links">配套文档：<a href="./人物传记数据结构.html">数据结构</a> · <a href="./人物传记收集与整理逻辑.html">收集与整理逻辑</a> · <a href="./previews/guanyu/README.md">关羽资料试采说明</a> · <a href="../../../docs/决策记录/ADR-20260914-hsa-biography-evidence.md">ADR</a></p>
+</section>
+</main>
+</body>
+</html>

@@ -3,7 +3,7 @@
     "eventId": "yuan-1351-red-turban",
     "title": "红巾军战争展开：河工压力、颍州起兵与宋政权建立",
     "span": "至正四年—十八年（1344—1358）",
-    "overview": "红巾军不是一个统一组织突然席卷全国，而是黄河灾害与河工征发、秘密网络暴露、刘福通起兵、多支集团并起、元军反攻和韩林儿建政连续作用的跨区域战争。",
+    "overview": "1344年至1358年间，黄河灾害与河工征发、秘密网络暴露、刘福通起兵、多支集团并起、元军反攻和韩林儿建政先后推动红巾军战争扩展至多个地区。",
     "granularity": "standard",
     "subevents": [
       {
@@ -62,7 +62,25 @@
             "title": "《元史纪事本末》 · 相关卷",
             "url": "https://zh.wikisource.org/zh-hans/元史紀事本末"
           }
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1344,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "yuan-red-02",
@@ -119,7 +137,20 @@
             "url": "https://zh.wikisource.org/zh-hans/元史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "yuan-red-03",
@@ -177,7 +208,20 @@
             "url": "https://zh.wikisource.org/zh-hans/元史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1351,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "yuan-red-04",
@@ -232,7 +276,25 @@
             "url": "https://zh.wikisource.org/zh-hans/元史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1352,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1354,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "yuan-red-05",
@@ -288,7 +350,20 @@
             "url": "https://zh.wikisource.org/zh-hans/元史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1355,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "yuan-red-06",
@@ -344,7 +419,25 @@
             "url": "https://zh.wikisource.org/zh-hans/元史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1355,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1358,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   }

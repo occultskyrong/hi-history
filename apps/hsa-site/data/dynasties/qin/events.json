@@ -1,99 +1,869 @@
 [
   {
-    "id": "qin--221-move-wealthy",
-    "year": -221,
-    "date": "秦始皇二十六年（前221年）",
-    "title": "秦始皇徙天下豪富十二万户于咸阳",
-    "summary": "前221年秦灭齐后，嬴政把新取得的海内看作须立即纳入直辖控制的疆域，诏令把六国旧都及各地豪富迁往咸阳；迁徙对象不是普通编户，而是有财产、门客和地方声望的家族，咸阳官署因此承担登记、安置与日常监察；徙民离开关东乡里，原有宗族网络和地方资产被切断，迁入者必须在新都重新申报身份并接受秦法；廷臣以集中富户可便于管理为回应，旧贵族则失去凭借本土聚众的条件，地方县吏转而直接向郡守负责；迁置使咸阳获得人口、工役和消费资源，也让中央能够把潜在的政治竞争者置于皇帝与官府近旁；该举措与收兵、统一度量衡和郡县部署同时发生；六国旧势力在原居地被削弱，咸阳成为监控豪强和调配财富的中心，秦制由此更深入关东社会。",
+    "id": "zhou--250-qin-zhuangxiang-wang",
+    "year": -250,
+    "date": "秦孝文王元年、庄襄王元年之际（约前250年）",
+    "title": "秦庄襄王继位并任吕不韦为相国",
+    "summary": "秦昭襄王去世后，孝文王服丧期满即位不久便去世，异人继位为庄襄王；庄襄王任吕不韦为相国，封文信侯，吕不韦进入秦国决策中枢。",
     "people": [
-      "秦始皇",
-      "李斯"
+      "秦庄襄王",
+      "吕不韦"
     ],
     "places": [
-      "咸阳",
-      "关东",
-      "六国故地"
+      "秦国"
     ],
     "topics": [
-      "迁徙",
-      "中央集权",
-      "秦制"
+      "即位",
+      "秦国"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 57.36,
+      "score": 57,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -250,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "zhou--240-qin-zheng-ascends",
+    "year": -247,
+    "date": "秦庄襄王三年（前247年）",
+    "title": "秦王政继位，吕不韦继续任相国",
+    "summary": "秦庄襄王去世，十三岁的嬴政继承秦王位；吕不韦继续担任相国并被尊称为仲父，秦国军政暂由相国和既有官僚体系主持。",
+    "people": [
+      "秦始皇",
+      "吕不韦",
+      "嫪毐"
+    ],
+    "places": [
+      "秦国"
+    ],
+    "topics": [
+      "即位",
+      "秦国"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 91.36,
+      "score": 91,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -247,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "zhou--230-lao-ai-rebellion",
+    "year": -238,
+    "date": "秦王政九年（前238年）",
+    "title": "嫪毐盗用玺印发兵叛乱",
+    "summary": "秦王政在雍城举行冠礼期间，嫪毐盗用王玺和太后玺调发县卒、卫卒，企图进攻蕲年宫；秦王命昌平君、昌文君发兵迎击，嫪毐兵败被捕。",
+    "people": [
+      "秦始皇",
+      "嫪毐",
+      "吕不韦"
+    ],
+    "places": [
+      "秦国"
+    ],
+    "topics": [
+      "叛乱",
+      "秦国"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 103.84,
+      "score": 104,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "zhou--220-lu-wei-exiled",
+    "year": -235,
+    "date": "秦王政十二年（前235年）",
+    "title": "吕不韦被迫迁蜀后自杀",
+    "summary": "吕不韦因嫪毐案被免去相国职务并迁居河南；宾客和诸侯使者仍不断前往拜访，秦王随后命其举家迁往蜀地，吕不韦读诏后饮鸩自杀。",
+    "people": [
+      "秦始皇",
+      "吕不韦"
+    ],
+    "places": [
+      "秦国"
+    ],
+    "topics": [
+      "逐臣",
+      "秦国"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 51.76,
+      "score": 52,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -235,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "qin--230-han-destroyed",
+    "year": -230,
+    "date": "秦王政十七年（前230年）",
+    "title": "秦灭韩并置颍川郡",
+    "summary": "前230年，秦王政命内史腾率军攻韩；韩王安献出南阳后仍被秦军俘获，韩国王廷终结。秦廷在韩地设置颍川郡，取得继续向魏、楚推进的中原据点。",
+    "people": [
+      "秦王政",
+      "内史腾",
+      "韩王安"
+    ],
+    "places": [
+      "南阳",
+      "颍川郡"
+    ],
+    "topics": [
+      "战争",
+      "兼并"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "structural-incubation",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 20,
+        "militaryScale": 70,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 364.32,
+      "score": 364,
+      "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -230,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
-    "id": "qin--221-unification",
+    "id": "qin--228-zhao-destroyed",
+    "year": -228,
+    "date": "秦王政十九年（前228年）",
+    "title": "秦军攻取邯郸与赵王迁被俘",
+    "summary": "前228年，王翦、杨端和攻取邯郸，赵王迁被俘；赵公子嘉逃往代地，自立为代王。秦军接收赵国本土，赵王迁一系不再统治邯郸。",
+    "people": [
+      "王翦",
+      "杨端和",
+      "赵王迁",
+      "公子嘉"
+    ],
+    "places": [
+      "邯郸",
+      "代"
+    ],
+    "topics": [
+      "战争",
+      "兼并"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 10,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 50,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 340.44,
+      "score": 340,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--225-wei-destroyed",
+    "year": -225,
+    "date": "秦王政二十二年（前225年）",
+    "title": "王贲引水灌大梁灭魏",
+    "summary": "前225年，王贲率秦军围攻魏都大梁，引河沟水灌城；围攻三个月后城墙毁坏，魏王假出降，魏国王廷随之终结，魏地转入秦军控制。",
+    "people": [
+      "王贲",
+      "魏王假"
+    ],
+    "places": [
+      "大梁"
+    ],
+    "topics": [
+      "战争",
+      "兼并"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 10,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 295.92,
+      "score": 296,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--223-chu-destroyed",
+    "year": -223,
+    "date": "秦王政二十四年（前223年）",
+    "title": "王翦、蒙武灭楚",
+    "summary": "李信、蒙恬率军攻楚失利后，秦王政改命王翦率军出征；前223年，王翦、蒙武击败楚军并俘楚王负刍，楚国王廷覆亡，秦军接收楚地，继续向江南推进。",
+    "people": [
+      "秦王政",
+      "李信",
+      "蒙恬",
+      "王翦",
+      "蒙武",
+      "楚王负刍"
+    ],
+    "places": [
+      "楚地"
+    ],
+    "topics": [
+      "战争",
+      "兼并"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 30,
+        "militaryScale": 90,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 80,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 487.12,
+      "score": 487,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--222-yan-destroyed",
+    "year": -222,
+    "date": "秦王政二十五年（前222年）",
+    "title": "王贲攻辽东俘燕王喜",
+    "summary": "前226年秦军攻取燕都蓟，燕王喜退到辽东维持残余政权；前222年，王贲率秦军攻取辽东并俘燕王喜，燕国余部被秦军接收。",
+    "people": [
+      "王贲",
+      "燕王喜"
+    ],
+    "places": [
+      "蓟",
+      "辽东"
+    ],
+    "topics": [
+      "战争",
+      "兼并"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 10,
+        "militaryScale": 60,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 258.92,
+      "score": 259,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--221-collect-weapons",
+    "year": -221,
+    "date": "秦始皇二十六年（前221年）",
+    "title": "收缴天下兵器并铸十二金人",
+    "summary": "前221年统一后，秦始皇下令收缴各地兵器，集中运到咸阳销毁，并以其金属铸成十二金人；《史记》和《资治通鉴》都把此事列在统一后的措施中。",
+    "people": [
+      "秦始皇"
+    ],
+    "places": [
+      "咸阳"
+    ],
+    "topics": [
+      "兵器",
+      "统一"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 109.68,
+      "score": 110,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--221-commandery",
     "year": -221,
     "date": "约公元前221年",
-    "title": "秦统一六国与称皇帝",
-    "summary": "秦军先后灭韩赵魏楚燕齐；嬴政在咸阳召集群臣讨论新称号；他采用“皇帝”名号并建立统一政权。",
+    "title": "统一后议行郡县",
+    "summary": "前221年统一后，丞相王绾建议在东方分封宗室，廷尉李斯主张由中央直接设置郡县；秦始皇采纳李斯意见，东方新占地区由郡守、县令等官吏治理。",
     "people": [
       "秦始皇",
+      "王绾",
       "李斯"
     ],
     "places": [
       "咸阳"
     ],
     "topics": [
+      "郡县",
+      "行政"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 30,
+        "militaryScale": 10,
+        "socialStructure": 50,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 30,
+        "institutionalLegacy": 100,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 436.04,
+      "score": 436,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--221-measures-weights",
+    "year": -221,
+    "date": "秦始皇二十六年（前221年）",
+    "title": "统一度量衡标准",
+    "summary": "前221年统一后，秦廷以秦制作为天下度量衡标准，并通过刻有统一诏文的权衡器具把尺度下达郡县；地方官署据此核定长度、容量与重量。",
+    "people": [
+      "秦始皇"
+    ],
+    "places": [],
+    "topics": [
+      "度量衡",
+      "制度"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 80,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 80,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 361.12,
+      "score": 361,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "qin--221-move-wealthy",
+    "year": -221,
+    "date": "秦始皇二十六年（前221年）",
+    "title": "迁六国豪富十二万户至咸阳",
+    "summary": "前221年灭齐后，秦始皇下令把六国旧地豪富十二万户迁到咸阳；郡县官府清点、押送并登记迁户，原有宗族、财富与地方声望随人口迁移而重新分布。",
+    "people": [
+      "秦始皇"
+    ],
+    "places": [
+      "咸阳"
+    ],
+    "topics": [
+      "迁徙",
+      "治理"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 30,
+        "militaryScale": 0,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 227.8,
+      "score": 228,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--221-qi-surrender",
+    "year": -221,
+    "date": "秦王政二十六年（前221年）",
+    "title": "齐王建降秦",
+    "summary": "前221年，王贲率秦军自燕地南下攻齐，进逼临淄；齐王建向秦军投降，随后被迁往共地。秦军接收齐地，战国六国的兼并至此完成。",
+    "people": [
+      "王贲",
+      "齐王建"
+    ],
+    "places": [
+      "临淄",
+      "共"
+    ],
+    "topics": [
+      "兼并",
+      "受降"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 10,
+        "militaryScale": 30,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 40,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 197.96,
+      "score": 198,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--221-unification",
+    "year": -221,
+    "date": "约公元前221年",
+    "title": "秦完成兼并并采用皇帝称号",
+    "summary": "前221年齐王建降秦后，秦王政在咸阳召集群臣议定尊号，采用“皇帝”称号并自称始皇帝；统一后的秦廷开始以皇帝名义发布政令。",
+    "people": [
+      "秦始皇",
+      "王绾",
+      "李斯",
+      "齐王建"
+    ],
+    "places": [
+      "咸阳"
+    ],
+    "topics": [
       "统一",
-      "皇帝"
+      "帝号"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 70,
+        "militaryScale": 100,
+        "socialStructure": 70,
+        "ideologicalCultural": 50,
+        "internationalRelations": 60,
+        "territorialSovereignty": 100,
+        "institutionalLegacy": 100,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 856.48,
+      "score": 856,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "qin--221-commandery",
+    "id": "qin--221-writing",
     "year": -221,
-    "date": "约公元前221年",
-    "title": "全国推行郡县",
-    "summary": "丞相王绾建议在东方分封宗室，李斯主张郡县直辖；秦始皇采纳郡县方案；地方长官由中央任免，行政权不再世袭。",
+    "date": "秦始皇二十六年（前221年）",
+    "title": "颁行统一文字规范",
+    "summary": "前221年统一后，秦廷废止与秦文不合的六国文字写法，命李斯作《仓颉篇》、赵高作《爰历篇》、胡毋敬作《博学篇》，用作识字和行政书写范本。",
     "people": [
       "秦始皇",
-      "李斯"
+      "李斯",
+      "赵高",
+      "胡毋敬"
     ],
-    "places": [
-      "咸阳",
-      "各郡"
-    ],
+    "places": [],
     "topics": [
-      "制度",
-      "郡县"
+      "文字",
+      "制度"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
-      "primaryRelation": "path-dependency",
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 90,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 90,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 333.12,
+      "score": 333,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "qin--220-shihuangdi-longxi-tour",
     "year": -220,
     "date": "秦始皇二十七年（前220年）",
-    "title": "秦始皇巡陇西北地并开通甘泉道路",
-    "summary": "前220年，秦始皇从咸阳出发巡视陇西、北地，越过鸡头山并经过回中；沿途郡县负责供应车驾、组织护卫和整治道路；返程前后，秦廷把信宫改称极庙，又在渭南营造甘泉前殿，并修筑连接咸阳与宫殿的甬道；秦始皇同时下令修治驰道。",
+    "title": "秦始皇巡行陇西、北地",
+    "summary": "前220年，秦始皇从咸阳出发巡行陇西、北地，越鸡头山并经过回中；返程前后，秦廷改信宫为极庙，营建甘泉前殿并整治通往咸阳的道路。",
     "people": [
       "秦始皇"
     ],
@@ -103,126 +873,113 @@
       "北地",
       "鸡头山",
       "回中",
-      "渭南"
+      "甘泉"
     ],
     "topics": [
       "巡行",
-      "驰道",
-      "边郡治理"
+      "道路"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 47.04,
+      "score": 47,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "qin--220-standardization",
-    "year": -220,
-    "date": "约公元前220年",
-    "title": "文字度量衡与交通标准化",
-    "summary": "秦廷统一小篆书写规范并整顿度量衡；车辆轨距与道路制度被规范；统一措施依托郡县官府逐步推行，并非一日完成。",
-    "people": [
-      "秦始皇",
-      "李斯"
-    ],
-    "places": [
-      "咸阳"
-    ],
-    "topics": [
-      "制度",
-      "交通"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 5,
-      "temporalReach": 5,
-      "spatialReach": 5,
-      "narrativeCentrality": 5,
-      "primaryRelation": "structural-incubation",
-      "evidence": "adequate"
-    }
-  },
-  {
-    "id": "qin-0219-langye-inscription",
-    "year": -219,
-    "date": "前219年",
-    "title": "秦始皇东巡琅邪刻石",
-    "summary": "秦始皇二十八年，车驾由关中东行，先登邹峄山，并在泰山、梁父举行封禅和祭祀活动，随后南下琅邪；秦始皇到达琅邪后十分满意，在当地停留三个月；朝廷迁徙黔首三万户到琅邪台下，并免除这些迁户十二年赋役，以人口迁置支持台地营建；工程完成琅邪台，并在台上立石刻辞；刻文以皇帝口吻追述兼并诸侯，又宣称法度、器量和文字已经统一，是秦廷向齐地展示新秩序的政治文本。",
-    "people": [
-      "秦始皇"
-    ],
-    "places": [
-      "琅邪台",
-      "齐地",
-      "关中"
-    ],
-    "topics": [
-      "秦朝",
-      "东巡",
-      "刻石"
-    ],
-    "sourceCount": 2,
-    "impactScore": {
-      "causalReach": 1,
-      "structuralChange": 1,
-      "temporalReach": 1,
-      "spatialReach": 1,
-      "narrativeCentrality": 1,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -220,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--219-taishan-fengshan",
     "year": -219,
     "date": "秦始皇二十八年（前219年）",
-    "title": "秦始皇登泰山封禅梁父",
-    "summary": "前219年，秦始皇东行郡县，先登邹峄山立石，再到泰山寻求把统一功业置入古代帝王礼制；鲁地儒生被召来议论封禅和望祭山川，秦廷由此面对地方礼学传统与皇帝新秩序的接合问题；始皇登泰山立石行封礼，下山后又在梁父举行禅祭，把天、地与皇帝巡行的空间次序串联起来；突发风雨使车驾在树下暂避，始皇随后封树为五大夫；从臣负责撰刻颂德文字，把二十六年兼并天下、法度统一和远方巡察写成皇帝功业；鲁儒参与议礼却没有留下对新礼式的完整异议；封禅没有产生新的领土，却使泰山、梁父和东海巡行成为秦皇权公开展示的场所；秦廷以一次山岳祭祀宣告旧王朝礼制由统一皇帝重新解释，刻石也为后来巡游留下政治文本。",
+    "title": "秦始皇泰山封禅",
+    "summary": "前219年，秦始皇东行登邹峄山、泰山，立石并行封礼；下山后在梁父举行禅祭，随行群臣把秦统一、法度和巡行功业写入刻石文字。",
     "people": [
-      "秦始皇",
-      "李斯"
+      "秦始皇"
     ],
     "places": [
       "邹峄山",
       "泰山",
-      "梁父",
-      "东海"
+      "梁父"
     ],
     "topics": [
-      "封禅",
-      "刻石",
-      "皇权礼制"
+      "巡行",
+      "封禅"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 60,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 113.68,
+      "score": 114,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--219-xufu-sea-expedition",
     "year": -219,
     "date": "秦始皇二十八年（前219年）东巡后",
-    "title": "徐福受命率童男女入海求三神山",
-    "summary": "前219年，秦始皇东巡至海上，齐人徐巿上书说海中有蓬莱、方丈、瀛洲三神山并有仙人居住；徐巿以斋戒和携带童男女为条件，请求获得寻找不死药的机会，皇帝接受了这套海上求仙方案；秦廷于是发童男女数千人交给徐巿，出发地与航路由沿海官府及随行人员配合安排；方士的说法把始皇追求长生的愿望转成国家可以投入人力、船只和财物的远行，齐地术士因此得到进入宫廷决策圈的通道；这次派遣与泰山祭祀同在东巡期间发生；秦国家机器首次以数千童男女为规模支持求仙航行，也为后来方士费用、失期和皇帝疑怒埋下可见的关系链。",
+    "title": "徐巿受命入海求神山",
+    "summary": "前219年，齐人徐巿上书称东海有蓬莱、方丈、瀛洲三神山，请求斋戒后带童男女出海求仙人；秦始皇批准，并发童男女数千人随其入海。",
     "people": [
       "秦始皇",
-      "徐巿（徐福）"
+      "徐巿"
     ],
     "places": [
-      "琅邪",
       "东海",
       "蓬莱",
       "方丈",
@@ -230,90 +987,208 @@
     ],
     "topics": [
       "求仙",
-      "海上交通",
-      "徭役征发"
+      "航海"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 1,
-      "structuralChange": 1,
-      "temporalReach": 1,
-      "spatialReach": 3,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 20,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 55.88,
+      "score": 56,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin-0219-langye-inscription",
+    "year": -219,
+    "date": "前219年",
+    "title": "琅邪巡行、迁户与刻石",
+    "summary": "前219年秦始皇东行至琅邪并停留三个月，迁三万户居住琅邪台下并免除十二年赋役；秦廷营建琅邪台、立刻石，刻文追述统一后的法度、度量与文字。",
+    "people": [
+      "秦始皇"
+    ],
+    "places": [
+      "琅邪"
+    ],
+    "topics": [
+      "巡行",
+      "刻石",
+      "迁徙"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 10,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 40,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 79.96,
+      "score": 80,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin-0218-bolangsha-assassination-attempt",
     "year": -218,
     "date": "秦始皇二十九年（前218年）",
-    "title": "张良在博浪沙狙击秦始皇未果",
-    "summary": "秦统一后，六国宗室、游士和旧贵族失去封国，部分人仍寻求以刺杀或联络方式推翻秦廷；韩国旧贵族张良因国亡而散尽家财，寻找能袭击始皇车驾的大力士；前218年始皇东巡，车驾经过阳武博浪沙，张良与力士以铁椎击副车；铁椎没有击中始皇本人，秦廷随即在当地大索十日，试图从道路、亭舍和可疑人物中追查刺客；张良改名避匿下邳，未被当场捕获，秦军的搜捕也未能消除旧国遗民的反抗意图；始皇继续东巡并强化随驾警卫，地方官吏须对道路和人户承担更重的治安责任；统一初年政治暴力仍能穿透皇帝巡行的防卫；张良后来参加反秦并辅佐刘邦，博浪沙行动成为他从亡国贵族到反秦谋士的早期节点。",
+    "title": "张良博浪沙袭击秦始皇未果",
+    "summary": "前218年秦始皇东巡至阳武博浪沙，张良与力士投掷铁椎袭击车驾，铁椎击中副车而未中始皇；秦廷在当地搜捕十日，张良改名逃往下邳。",
     "people": [
-      "张良",
       "秦始皇",
-      "大力士",
-      "秦廷追捕者"
+      "张良"
     ],
     "places": [
-      "博浪沙",
       "阳武",
+      "博浪沙",
       "下邳"
     ],
     "topics": [
-      "秦朝",
-      "张良",
       "刺杀",
       "巡行"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 1,
-      "structuralChange": 1,
-      "temporalReach": 1,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 0,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 23.28,
+      "score": 23,
       "primaryRelation": "missed-opportunity",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -218,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--216-self-report-fields",
     "year": -216,
     "date": "秦始皇三十一年（前216年）",
-    "title": "秦廷命黔首自实田以核定田地负担",
-    "summary": "前216年，秦始皇三十一年，秦廷下令使黔首自实田，把各户实际占有和耕作的田地交由本人申报；这项命令针对统一后各地田制、亩制和旧国文书不一的局面，郡县官吏因此获得重新核验土地与赋役的行政任务；申报者需要面对县吏的登记和核查；秦法所要求的是可计算、可追责的土地记录，而不是继续依赖诸侯旧籍和地方豪强口述；地方农户、占田较多的家族与县廷之间形成新的信息关系，谁能够说明田亩，谁就更容易被纳入统一征收程序；国家把土地事实纳入书面治理，为后来的赋税、户籍和兼并争议提供了可追索的记录入口。",
+    "title": "黔首自实田",
+    "summary": "前216年，秦廷命黔首向郡县自行申报实际占有田地；基层官吏接收户口和田亩申报，把土地登记纳入统一后的行政文书与赋役追索体系。",
     "people": [
       "秦始皇"
     ],
-    "places": [
-      "咸阳",
-      "关中郡县",
-      "关东郡县"
-    ],
+    "places": [],
     "topics": [
-      "田籍",
-      "赋役",
-      "郡县行政"
+      "土地",
+      "户籍"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 60,
+        "militaryScale": 0,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 191.84,
+      "score": 192,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -216,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--215-jieshi-inscription",
     "year": -215,
     "date": "秦始皇三十二年（前215年）",
-    "title": "秦始皇北巡碣石刻石纪功",
-    "summary": "前215年，秦始皇北巡到碣石，命人在碣石门刻石，刻文记述平乱、整饬城郭和疏通堤防；燕人卢生在同一行程中受命入海寻访羡门、高誓；秦始皇随后从北边经上郡返回；卢生回报“亡秦者胡也”后，秦始皇命蒙恬发兵北击匈奴。",
+    "title": "北巡碣石刻石与卢生入海",
+    "summary": "前215年，秦始皇北巡到碣石并刻石记述统一功业；卢生奉命入海寻访仙人，归来奏报带有“亡秦者胡也”之语的图书。始皇返经上郡后命蒙恬北击。",
     "people": [
       "秦始皇",
       "卢生",
@@ -321,148 +1196,330 @@
     ],
     "places": [
       "碣石",
-      "北边",
-      "上郡",
-      "燕地海滨"
+      "上郡"
     ],
     "topics": [
-      "巡边",
+      "巡行",
       "刻石",
-      "北方治理"
+      "求仙"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 1,
-      "structuralChange": 1,
-      "temporalReach": 1,
-      "spatialReach": 1,
-      "narrativeCentrality": 1,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 0,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 10
+      },
+      "rawScore": 19.64,
+      "score": 20,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -215,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--215-meng-tian-north",
     "year": -215,
     "date": "约公元前215年",
-    "title": "蒙恬北击匈奴",
-    "summary": "秦始皇命蒙恬率军由上郡等地北进；秦军夺取河套并设置县治；旧诸侯长城被连接修缮，形成北方防御线。",
+    "title": "蒙恬率秦军北取河套",
+    "summary": "前215年前后，秦始皇命蒙恬率军向北进击，秦军进入河套并取得黄河以南地区；随后秦廷在当地设置郡县、驻军和城障。",
     "people": [
-      "蒙恬",
-      "秦始皇"
+      "秦始皇",
+      "蒙恬"
     ],
     "places": [
-      "河套",
-      "上郡"
+      "上郡",
+      "河套"
     ],
     "topics": [
-      "边疆",
-      "战争"
+      "战争",
+      "边防"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 10,
+        "militaryScale": 80,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 342.2,
+      "score": 342,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -215,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--214-great-wall",
+    "year": -214,
+    "date": "秦始皇三十三年（前214年）",
+    "title": "蒙恬连接修缮北方旧长城",
+    "summary": "前214年前后，蒙恬在秦军取得河套地区后，连接并修缮秦、赵、燕旧有边墙，沿线配置驻军与郡县；北方防线与新占地区的治理同时推进。",
+    "people": [
+      "秦始皇",
+      "蒙恬"
+    ],
+    "places": [
+      "河套",
+      "临洮",
+      "辽东"
+    ],
+    "topics": [
+      "边防",
+      "工程"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 60,
+        "institutionalLegacy": 50,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 266.56,
+      "score": 267,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--214-lingqu-lingnan",
     "year": -214,
     "date": "约公元前214年",
-    "title": "灵渠与岭南经营",
-    "summary": "秦军南下百越地区时补给困难；史禄主持开凿灵渠，沟通湘江与漓江水系；秦廷随后设置南海、桂林、象郡。",
+    "title": "开凿灵渠与设置岭南三郡",
+    "summary": "前214年前后，秦军经营岭南时，史禄主持开凿灵渠，沟通湘水与漓水水系；秦廷随后在岭南设置南海、桂林、象郡，水运服务南征与驻军补给。",
+    "people": [
+      "秦始皇",
+      "史禄"
+    ],
+    "places": [
+      "灵渠",
+      "岭南",
+      "南海郡",
+      "桂林郡",
+      "象郡"
+    ],
+    "topics": [
+      "水利",
+      "郡县"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 60,
+        "militaryScale": 60,
+        "socialStructure": 30,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 70,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 465.04,
+      "score": 465,
+      "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin--214-south-expansion",
+    "year": -214,
+    "date": "秦始皇三十三年（前214年）",
+    "title": "秦军南征百越并置三郡",
+    "summary": "前214年，秦廷征发逃亡者、赘婿和商人等组成军队，向陆梁地推进；秦军取得部分岭南地区后设置桂林、象、南海三郡，部署郡县官吏与驻军。",
     "people": [
       "秦始皇"
     ],
     "places": [
-      "灵渠",
-      "岭南"
+      "陆梁",
+      "桂林郡",
+      "象郡",
+      "南海郡"
     ],
     "topics": [
-      "工程",
-      "边疆"
+      "战争",
+      "郡县"
     ],
     "sourceCount": 2,
+    "major": false,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 30,
+        "militaryScale": 80,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 80,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 408.48,
+      "score": 408,
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
-    "id": "qin--213-burning-books",
+    "id": "qin--213-park-land-restriction",
     "year": -213,
-    "date": "约公元前213年",
-    "title": "焚书令",
-    "summary": "博士淳于越借古制批评郡县，李斯上书反对私学议政；秦始皇下令收缴并焚毁部分民间典籍；医药、卜筮、种树等书不在禁毁范围。",
+    "date": "秦始皇三十四年（前213年）",
+    "title": "秦廷颁行禁书令",
+    "summary": "前213年，博士淳于越在咸阳主张依古制分封，李斯反对并建议限制私学；秦始皇下令收缴民间《诗》《书》和百家语，医药、卜筮、种树等书不在禁毁之列。",
     "people": [
       "秦始皇",
+      "淳于越",
       "李斯"
     ],
     "places": [
       "咸阳"
     ],
     "topics": [
-      "思想控制",
-      "制度"
+      "禁书",
+      "思想"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 4,
-      "temporalReach": 5,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 50,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 70,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 257.48,
+      "score": 257,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "qin-0212-meng-tian-zhidao",
-    "year": -212,
-    "date": "前212年",
-    "title": "秦始皇命蒙恬修筑直道",
-    "summary": "始皇三十五年，秦廷命蒙恬开通由九原通往云阳的直道；工程持续数年仍未全部完成；蒙恬当时统率北方军队、常驻上郡，修路同九原方向的边防和皇帝巡行路线相联系；同一年秦廷还大规模营建阿房宫和骊山陵墓，多项工程共同征发刑徒与民力；始皇死后，载尸的辒辌车从九原经直道返回咸阳。",
-    "people": [
-      "秦始皇",
-      "蒙恬"
-    ],
-    "places": [
-      "云阳",
-      "九原",
-      "关中"
-    ],
-    "topics": [
-      "秦朝",
-      "直道",
-      "交通工程"
-    ],
-    "sourceCount": 3,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 3,
-      "primaryRelation": "structural-incubation",
-      "evidence": "strong"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -213,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--212-fangshi-investigation",
     "year": -212,
     "date": "秦始皇三十五年（前212年）",
-    "title": "侯生卢生逃亡引发咸阳方士案",
-    "summary": "前212年，方士侯生、卢生在咸阳议论秦始皇刚愎、重刑和不纳直言，随后逃亡；始皇得知两人离去，又追究韩众、徐巿等求药费用和失期问题，把个人求仙失望转成对咸阳诸生的政治怀疑；御史奉命审问在咸阳的诸生，受讯者相互告引，四百六十余人被认定触禁并坑于咸阳；长子扶苏以天下初定、远方黔首未集为理由进谏，认为重法处置诸生会使天下不安；秦始皇不采纳扶苏意见，反而把他派到上郡监视蒙恬，父子之间的权力距离因此被拉开；咸阳官府通过御史审案和边地谪徙回应皇帝疑怒，求仙圈、博士和刑狱系统由此同时承受压力；秦廷对思想言论的控制明显加重，咸阳处置和扶苏出监成为秦末政治裂痕的一处具体节点。",
+    "title": "侯生、卢生逃亡与咸阳诸生案",
+    "summary": "前212年，侯生、卢生议论秦始皇后逃亡；始皇命御史审问咸阳诸生，受讯者相互告引，史书记四百六十余人被坑于咸阳。扶苏进谏后被遣往上郡。",
     "people": [
       "秦始皇",
       "侯生",
@@ -471,107 +1528,228 @@
     ],
     "places": [
       "咸阳",
-      "上郡",
-      "秦宫"
+      "上郡"
     ],
     "topics": [
-      "方士",
-      "御史审案",
-      "言论控制"
+      "案件",
+      "诸生"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 50,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 188.6,
+      "score": 189,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -212,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin-0212-meng-tian-zhidao",
+    "year": -212,
+    "date": "前212年",
+    "title": "蒙恬主持修筑九原至云阳直道",
+    "summary": "前212年，秦廷命蒙恬主持修筑九原至云阳的直道；工程穿越山地并持续数年，到秦始皇去世时仍未完全竣工，用于连接关中与北方边防。",
+    "people": [
+      "秦始皇",
+      "蒙恬"
+    ],
+    "places": [
+      "九原",
+      "云阳"
+    ],
+    "topics": [
+      "交通",
+      "边防"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 10,
+        "economicImpact": 30,
+        "militaryScale": 40,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 122.56,
+      "score": 123,
+      "primaryRelation": "structural-incubation",
+      "evidence": "strong"
+    },
+    "temporal": {
+      "start": {
+        "year": -212,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin-0212-xianyang-palace-expansion",
     "year": -212,
     "date": "秦始皇三十五年（前212年）",
-    "title": "秦始皇营建阿房前殿并征发刑徒",
-    "summary": "秦统一后持续修筑驰道、陵墓和宫室，关中需要集中工匠、刑徒、转运与粮食，徭役压力不断累积；前212年始皇在渭南上林苑营建朝宫前殿，后世称阿房宫，计划以高台大殿容纳朝会和仪卫；工程规模巨大，刑徒和隐宫者被调入工地，郡县必须按命令输送劳力与材料；博士、方士与近臣对始皇奢侈、求仙和严刑的议论也在宫廷内外流传，皇帝对此加深猜忌；侯生、卢生逃亡后，始皇令御史按言论追查，牵连诸生的案件与宫室工程同年发生；关中居民面对征役、巡查和刑罚，不能以朝会工程只是一项建筑美化来理解；阿房前殿在始皇死前未完全竣工，秦二世又续作，最终在秦末战争中停废；把皇帝中心的礼仪空间建立在高度征发之上，也加剧了秦末社会对劳役与刑政的反感。",
+    "title": "营建朝宫前殿与骊山陵",
+    "summary": "前212年，秦始皇在渭南上林苑营作朝宫前殿，同时继续经营骊山陵；工程征用刑徒、工匠和运输劳力，始皇生前尚未完成，秦二世续作后因起义而停。",
     "people": [
       "秦始皇",
-      "刑徒",
-      "侯生",
-      "卢生",
-      "御史"
+      "秦二世"
     ],
     "places": [
-      "咸阳",
-      "渭南",
       "上林苑",
-      "阿房"
+      "阿房",
+      "骊山"
     ],
     "topics": [
-      "秦朝",
-      "阿房宫",
-      "徭役",
-      "刑徒"
+      "宫殿",
+      "陵墓",
+      "劳役"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 20,
+        "militaryScale": 0,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 92.16,
+      "score": 92,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -212,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--211-dongjun-meteor-stone",
     "year": -211,
     "date": "秦始皇三十六年（前211年）",
-    "title": "东郡陨石刻字后秦始皇毁石徙民",
-    "summary": "前211年，东郡有陨星坠地化为石，黔首在石上刻下“始皇帝死而地分”八字；消息传到咸阳后，秦始皇派御史逐一追问附近居民，希望查出刻字者，然而受问者无人认罪；皇帝没有接受无法查明的结果，而是把石旁居人全部收捕诛杀，并焚毁那块带有预言文字的石头；秦始皇又因不祥传闻而不乐，命博士作仙真人诗，试图以求仙和歌弦转移宫廷的恐惧；占卜得到游徙吉后，秦廷把北河、榆中三万家迁出原居地并加赐爵一级；迁徙把天象、文字和政治秩序连成一次集体惩罚，东郡的石头不再作为证物保存；秦廷把民间刻字视为可追究的政治威胁；东郡居民受诛、石被焚、北河榆中出现大规模迁户，皇帝对异兆的回应进一步扩大了国家强制。",
+    "title": "东郡陨石刻字案",
+    "summary": "前211年，东郡有陨石坠地，石上出现“始皇帝死而地分”刻字；秦始皇命御史逐户追问，因无人承认而诛石旁居民、焚毁陨石，随后迁三万家至北河、榆中并赐爵。",
     "people": [
       "秦始皇"
     ],
     "places": [
       "东郡",
-      "咸阳",
       "北河",
-      "榆中",
-      "华阴"
+      "榆中"
     ],
     "topics": [
-      "天象",
-      "文字禁忌",
-      "迁徙惩罚"
+      "案件",
+      "迁徙"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 1,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 30,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 30,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 30
+      },
+      "rawScore": 92.56,
+      "score": 93,
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -211,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--210-first-emperor-death",
     "year": -210,
     "date": "约公元前210年",
-    "title": "始皇死与沙丘政变",
-    "summary": "秦始皇巡行途中病死沙丘，死讯暂被封锁；赵高、李斯改变继承诏书，扶胡亥即位；扶苏、蒙恬被迫自杀，权力结构骤变。",
+    "title": "秦始皇死与沙丘继承政变",
+    "summary": "前210年，秦始皇巡行至沙丘病死；赵高与李斯秘不发丧，拥立胡亥并改变继承安排，扶苏接到命令后自杀，蒙恬被拘押后亦死。",
     "people": [
       "秦始皇",
+      "赵高",
       "李斯",
-      "赵高"
+      "胡亥",
+      "扶苏",
+      "蒙恬"
     ],
     "places": [
-      "沙丘",
-      "咸阳"
+      "沙丘"
     ],
     "topics": [
       "继承",
@@ -580,21 +1758,102 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 10,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 292.6,
+      "score": 293,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -210,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "qin--210-shiqui-road",
+    "year": -210,
+    "date": "秦始皇三十七年（前210年）",
+    "title": "秦代驰道与直道网络",
+    "summary": "秦统一后以咸阳为中心修筑驰道，向东通燕齐、向南达吴楚；蒙恬又主持九原至云阳直道。驰道与直道的路线、开工时间和功能不同，共同服务巡行、军队和物资运输。",
+    "people": [
+      "秦始皇",
+      "蒙恬"
+    ],
+    "places": [
+      "咸阳",
+      "燕齐",
+      "吴楚",
+      "九原",
+      "云阳"
+    ],
+    "topics": [
+      "交通",
+      "道路"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 40,
+        "militaryScale": 40,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 60,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 205.16,
+      "score": 205,
+      "primaryRelation": "structural-incubation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -210,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--209-chen-sheng",
     "year": -209,
     "date": "约公元前209年",
-    "title": "陈胜吴广起事",
-    "summary": "戍卒因雨误期滞留大泽乡，陈胜、吴广利用严苛军法风险发动起事；队伍攻取陈县并建立张楚；各地反秦力量迅速响应。",
+    "title": "陈胜、吴广大泽乡起事",
+    "summary": "前209年，戍卒遇雨停留大泽乡，陈胜、吴广发动起事；队伍推举陈胜为将军、吴广为都尉，攻取陈县后建立张楚政权，反秦武装继而在多地出现。",
     "people": [
       "陈胜",
       "吴广"
@@ -604,67 +1863,59 @@
       "陈县"
     ],
     "topics": [
-      "起义",
+      "起事",
       "秦末"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 10,
+        "militaryScale": 50,
+        "socialStructure": 60,
+        "ideologicalCultural": 0,
+        "internationalRelations": 40,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 421.6,
+      "score": 422,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
-  },
-  {
-    "id": "qin-0208-zhao-gao-executes-li-si",
-    "year": -208,
-    "date": "前208年",
-    "title": "赵高构陷并处死李斯",
-    "summary": "秦末关东诸侯相继起兵、秦廷政务紧张时，赵高与丞相李斯在二世面前已形成权力冲突；赵高在胡亥面前指称李斯及其子李由有谋反情状，胡亥命赵高按治丞相狱；赵高又收捕李斯宗族和宾客，把李斯父子的案件扩大为牵连亲属门客的狱案；赵高遣十余门客假称御史、谒者、侍中，轮番进入狱中审讯李斯；李斯按实情答覆时，赵高命人再加笞击，迫使供辞在酷刑下反复改变；李斯上书申辩后，赵高使其所遣使者妄为反辞，二世未能据李斯本人的申辩改判；秦二世二年七月，李斯受具五刑，论腰斩于咸阳市，其子和亲属亦受案件牵连；李斯死后，胡亥拜赵高为中丞相，朝廷大小事务转由赵高裁决。",
-    "people": [
-      "赵高",
-      "李斯",
-      "秦二世胡亥",
-      "李由"
-    ],
-    "places": [
-      "咸阳",
-      "咸阳市"
-    ],
-    "topics": [
-      "李斯案",
-      "赵高",
-      "秦二世"
-    ],
-    "sourceCount": 2,
-    "major": true,
-    "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
-      "primaryRelation": "direct-causation",
-      "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "qin--208-zhanghan-counter",
     "year": -208,
     "date": "约公元前208年",
-    "title": "章邯反击关东起义军",
-    "summary": "秦廷把骊山刑徒等编成军队交章邯统率；章邯先击败逼近关中的周文军，随后转战关东；陈胜势力受挫，但六国旧地的反秦军继续重组。",
+    "title": "章邯率军反击关东起义军",
+    "summary": "前208年，秦廷把骊山刑徒等编成军队交章邯统率；章邯击败逼近关中的周文军后转战关东，陈胜部众连续受挫，但各地反秦军仍继续活动。",
     "people": [
       "章邯",
+      "周文",
       "陈胜"
     ],
     "places": [
-      "戏水",
-      "陈县"
+      "骊山",
+      "关东"
     ],
     "topics": [
       "战争",
@@ -672,56 +1923,105 @@
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 2,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 70,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 157.6,
+      "score": 158,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -208,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
-    "id": "qin-0207-zhao-gao-kills-er-shi",
-    "year": -207,
-    "date": "秦二世三年八月（前207年）",
-    "title": "赵高以阎乐逼杀秦二世胡亥",
-    "summary": "巨鹿败后关东诸侯相继西向，赵高先前对胡亥所称盗贼不足忧的说法已无法维持；章邯军连败上书求援，赵高反以战局恶化恐遭归罪，转而与弟赵成、女婿咸阳令阎乐密谋；赵高令阎乐率吏卒千余人直抵望夷宫殿门，并以贼入宫的名义拘缚卫令仆射；阎乐入殿后称关东群盗将至，胡亥要求见赵高而不得，才明白宫门和近侍已不受本人节制；胡亥先求退为郡王、又求为万户侯，阎乐均以赵高之令拒绝；胡亥被迫自杀，阎乐将其死讯报赵高，二世遗体被以庶人礼安葬于杜南宜春苑；赵高随即迎立二世兄子子婴，却不敢再称皇帝，只使其称秦王；子婴即位五日即诛赵高，赵高藉宫禁和诏令自保的安排反而迅速终结。",
+    "id": "qin-0208-zhao-gao-executes-li-si",
+    "year": -208,
+    "date": "前208年",
+    "title": "赵高构陷并处死李斯",
+    "summary": "前208年，赵高以李斯、李由谋反为由推动胡亥治丞相狱，收捕李斯宗族宾客，并派门客假扮御史轮番拷讯；李斯被迫承认罪名，后在咸阳被腰斩，赵高任中丞相。",
     "people": [
       "赵高",
-      "胡亥",
-      "阎乐",
-      "子婴"
+      "李斯",
+      "李由",
+      "胡亥"
     ],
     "places": [
-      "咸阳",
-      "望夷宫"
+      "咸阳"
     ],
     "topics": [
-      "秦末",
-      "宫廷政变",
-      "皇位继承"
+      "案件",
+      "政变"
     ],
     "sourceCount": 2,
+    "major": true,
     "impactScore": {
-      "causalReach": 3,
-      "structuralChange": 3,
-      "temporalReach": 2,
-      "spatialReach": 3,
-      "narrativeCentrality": 3,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 70,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 70
+      },
+      "rawScore": 214.08,
+      "score": 214,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -208,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "qin--207-julu",
     "year": -207,
     "date": "约公元前207年",
     "title": "巨鹿之战",
-    "summary": "章邯、王离秦军围攻赵地巨鹿；项羽渡河后破釜沉舟并连续作战；王离军被歼，诸侯军推项羽为上将军。",
+    "summary": "前207年，章邯、王离所部围攻巨鹿；项羽率楚军渡河后连续进击，王离军败，赵军之围解除。诸侯军随后在辕门会见项羽，推其为上将军。",
     "people": [
-      "项羽",
-      "章邯"
+      "章邯",
+      "王离",
+      "项羽"
     ],
     "places": [
       "巨鹿"
@@ -733,99 +2033,474 @@
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 90,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 50,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 90
+      },
+      "rawScore": 319.88,
+      "score": 320,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
   },
   {
     "id": "qin--207-ziying",
     "year": -207,
     "date": "约公元前207年",
     "title": "子婴即位并诛赵高",
-    "summary": "赵高逼死秦二世后试图控制继承；子婴以患病不朝为由诱赵高入宫并诛杀；他取消皇帝称号，改称秦王。",
+    "summary": "前207年，赵高逼杀秦二世胡亥后立子婴为秦王；子婴称病不赴宗庙受玺，诱使赵高入宫，随即诛杀赵高并掌握咸阳秦廷。",
     "people": [
-      "子婴",
-      "赵高"
+      "赵高",
+      "胡亥",
+      "子婴"
     ],
     "places": [
       "咸阳"
     ],
     "topics": [
-      "继承",
-      "政变"
+      "政变",
+      "继承"
     ],
     "sourceCount": 2,
     "impactScore": {
-      "causalReach": 2,
-      "structuralChange": 2,
-      "temporalReach": 1,
-      "spatialReach": 2,
-      "narrativeCentrality": 2,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 195.28,
+      "score": 195,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
+  },
+  {
+    "id": "qin-0207-zhao-gao-kills-er-shi",
+    "year": -207,
+    "date": "秦二世三年八月（前207年）",
+    "title": "赵高使阎乐逼杀秦二世",
+    "summary": "前207年，赵高使咸阳令阎乐率吏卒进入望夷宫，逼迫秦二世胡亥自杀；胡亥请求降为郡王、万户侯或平民均未获准。赵高随后改立子婴为秦王。",
+    "people": [
+      "赵高",
+      "阎乐",
+      "胡亥",
+      "子婴"
+    ],
+    "places": [
+      "望夷宫",
+      "咸阳"
+    ],
+    "topics": [
+      "政变",
+      "继承"
+    ],
+    "sourceCount": 2,
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 80,
+        "economicImpact": 0,
+        "militaryScale": 10,
+        "socialStructure": 20,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 80
+      },
+      "rawScore": 242.08,
+      "score": 242,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -207,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": false
   },
   {
     "id": "qin--206-liubang-guanzhong",
     "year": -206,
     "date": "约公元前206年",
-    "title": "刘邦入关受降",
-    "summary": "刘邦军由武关进入关中，秦军主力已在巨鹿战线瓦解；子婴出轵道旁向刘邦投降；刘邦约法三章并封存秦宫府库。",
+    "title": "刘邦入关与子婴投降",
+    "summary": "前206年，刘邦军由武关进入关中，秦王子婴乘白马素车在轵道旁投降；刘邦进入咸阳后封存秦宫府库，并向关中民众宣布约法三章。",
     "people": [
       "刘邦",
       "子婴"
     ],
     "places": [
       "武关",
-      "咸阳"
+      "轵道",
+      "咸阳",
+      "霸上"
     ],
     "topics": [
-      "战争",
-      "受降"
+      "受降",
+      "秦亡"
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "impactScore": {
-      "causalReach": 4,
-      "structuralChange": 3,
-      "temporalReach": 3,
-      "spatialReach": 4,
-      "narrativeCentrality": 4,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 100,
+        "economicImpact": 10,
+        "militaryScale": 40,
+        "socialStructure": 40,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 30,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 366.36,
+      "score": 366,
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
-    }
+    },
+    "temporal": {
+      "start": {
+        "year": -206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point",
+    "major": true
   },
   {
     "id": "qin--206-xiangyu-enfeoffment",
     "year": -206,
     "date": "约公元前206年",
-    "title": "项羽分封与秦亡",
-    "summary": "项羽率诸侯军进入关中并处死子婴；他焚毁秦宫室、分封十八路诸侯；旧秦中央秩序终结，楚汉战争随分封矛盾展开。",
+    "title": "项羽入关与分封诸侯",
+    "summary": "前206年，项羽率诸侯军进入关中，杀秦王子婴并焚毁秦宫室；随后以楚怀王所封鲁公、西楚霸王等名义主持分封十八王，秦中央政权与原有辖地被重新分配。",
     "people": [
       "项羽",
-      "子婴"
+      "子婴",
+      "楚怀王"
     ],
     "places": [
       "咸阳",
-      "戏下"
+      "关中",
+      "彭城"
     ],
     "topics": [
       "分封",
-      "改朝换代"
+      "秦亡"
     ],
     "sourceCount": 2,
     "major": true,
     "impactScore": {
-      "causalReach": 5,
-      "structuralChange": 4,
-      "temporalReach": 4,
-      "spatialReach": 4,
-      "narrativeCentrality": 5,
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 90,
+        "economicImpact": 0,
+        "militaryScale": 50,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 30,
+        "territorialSovereignty": 20,
+        "institutionalLegacy": 20,
+        "historicalTurningPoint": 100
+      },
+      "rawScore": 368.56,
+      "score": 369,
       "primaryRelation": "path-dependency",
+      "evidence": "adequate"
+    },
+    "temporal": {
+      "start": {
+        "year": -206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "kind": "point"
+  },
+  {
+    "id": "qin--237-li-si-jian-zhu-ke-shu",
+    "year": -237,
+    "date": "秦王政十年（前237年）",
+    "temporal": {
+      "start": {
+        "year": -237,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "title": "李斯上《谏逐客书》",
+    "summary": "秦王政十年，秦廷因郑国渠事怀疑客卿为诸侯间谍，下令驱逐六国来秦的客卿；楚人李斯时任客卿亦在被逐之列，乃上书陈说秦穆公至昭襄王任用客卿之功，劝止逐客，秦王读后撤销成命。",
+    "people": [
+      "李斯",
+      "秦始皇"
+    ],
+    "places": [
+      "咸阳"
+    ],
+    "topics": [
+      "上书",
+      "客卿",
+      "制度"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 40,
+        "economicImpact": 0,
+        "militaryScale": 0,
+        "socialStructure": 10,
+        "ideologicalCultural": 20,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 40,
+        "historicalTurningPoint": 40
+      },
+      "rawScore": 129.92,
+      "score": 130,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "qin--209-xiang-yu-ju-bing",
+    "year": -209,
+    "date": "秦二世元年（前209年）",
+    "temporal": {
+      "start": {
+        "year": -209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "title": "项羽会稽举兵",
+    "summary": "秦二世元年，陈胜起事后会稽郡守殷通欲起兵响应，召项梁商议；项梁与项羽在府中杀殷通，收其兵员，以项羽为裨将，举兵渡江西进反秦。",
+    "people": [
+      "项羽"
+    ],
+    "places": [
+      "会稽",
+      "吴中"
+    ],
+    "topics": [
+      "起兵",
+      "反秦",
+      "秦末"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 50
+      },
+      "rawScore": 219.08,
+      "score": 219,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "qin--209-liu-bang-qi-bing",
+    "year": -209,
+    "date": "秦二世元年（前209年）",
+    "temporal": {
+      "start": {
+        "year": -209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "title": "刘邦沛中起兵",
+    "summary": "秦二世元年，陈胜起事后沛县县令欲以沛响应陈王，遣人召流亡在外的刘邦回邑；刘邦至沛，城中父老杀县令迎之，推为沛公，设祠祭旗起兵反秦。",
+    "people": [
+      "刘邦"
+    ],
+    "places": [
+      "沛县",
+      "芒砀"
+    ],
+    "topics": [
+      "起兵",
+      "反秦",
+      "秦末"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 60,
+        "economicImpact": 0,
+        "militaryScale": 30,
+        "socialStructure": 30,
+        "ideologicalCultural": 0,
+        "internationalRelations": 20,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 10,
+        "historicalTurningPoint": 60
+      },
+      "rawScore": 226.48,
+      "score": 226,
+      "primaryRelation": "direct-causation",
+      "evidence": "adequate"
+    }
+  },
+  {
+    "id": "qin--208-wu-guang-killed",
+    "year": -208,
+    "date": "秦二世二年（前208年）",
+    "temporal": {
+      "start": {
+        "year": -208,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEventIds": [],
+    "title": "吴广被部将所杀",
+    "summary": "秦二世二年，吴广率军围荥阳久攻不克，部将田臧假托陈王之命杀吴广并夺其兵权，田臧随后与章邯交战败死，所部并入秦军。",
+    "people": [
+      "吴广"
+    ],
+    "places": [
+      "荥阳",
+      "敖仓"
+    ],
+    "topics": [
+      "内乱",
+      "起义",
+      "秦末"
+    ],
+    "sourceCount": 2,
+    "major": false,
+    "kind": "point",
+    "impactScore": {
+      "algorithm": "hpif-nine-dimension-smoothstep-v1",
+      "status": "rated",
+      "dimensions": {
+        "politicalChange": 20,
+        "economicImpact": 0,
+        "militaryScale": 20,
+        "socialStructure": 10,
+        "ideologicalCultural": 0,
+        "internationalRelations": 0,
+        "territorialSovereignty": 0,
+        "institutionalLegacy": 0,
+        "historicalTurningPoint": 20
+      },
+      "rawScore": 41.84,
+      "score": 42,
+      "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     }
   }

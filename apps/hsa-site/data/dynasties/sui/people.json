@@ -54,31 +54,22 @@
     },
     "story": [
       {
-        "id": "sui-0617-liyuan-jinyang",
-        "year": 617,
-        "date": "大业十三年",
-        "title": "李渊晋阳起兵，向长安推进",
-        "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
-        "people": [
-          "李渊",
-          "李密"
-        ],
-        "places": [
-          "晋阳",
-          "河东",
-          "长安"
-        ],
-        "topics": [
-          "起兵",
-          "建国"
-        ],
-        "sourceCount": 2,
-        "major": true
-      },
-      {
         "id": "sui-0617-changan",
         "year": 617,
         "date": "义宁元年十一月",
+        "temporal": {
+          "start": {
+            "year": 617,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "李渊攻入长安，拥立杨侑",
         "summary": "李渊自晋阳南下进入关中，攻克长安后拥立代王杨侑为帝，以隋朝名义建立由唐王控制的关中政府。",
         "people": [
@@ -95,104 +86,51 @@
           "统一战争"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "tang-0618-establishment",
-        "year": 618,
-        "date": "武德元年 · 五月",
-        "title": "李渊受禅，唐朝建立",
-        "summary": "隋恭帝杨侑在长安让位于唐王李渊。李渊即皇帝位，改国号为唐；但洛阳、陇右、河北与江淮的战争仍未结束。",
-        "people": [
-          "李渊",
-          "杨侑",
-          "杨侗",
-          "李建成",
-          "李世民",
-          "李元吉"
-        ],
-        "places": [
-          "长安",
-          "太极殿",
-          "洛阳"
-        ],
-        "topics": [
-          "建国",
-          "制度"
-        ],
-        "sourceCount": 3,
-        "major": true
-      },
-      {
-        "id": "tang-0624-yang-wengan",
-        "year": 624,
-        "date": "武德七年 · 六月",
-        "title": "杨文干事件牵动东宫与秦王府",
-        "summary": "东宫属官私运铠甲事发，杨文干在庆州起兵；事件牵连东宫与秦王府，但李建成仍保有太子位。",
-        "people": [
-          "杨文干",
-          "李建成",
-          "李渊",
-          "李世民"
-        ],
-        "places": [
-          "仁智宫",
-          "庆州"
-        ],
-        "topics": [
-          "政治"
-        ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0626-taizong",
-        "year": 626,
-        "date": "武德九年 · 六月—八月",
-        "title": "李世民立为太子并即皇帝位",
-        "summary": "玄武门事变后三日，李世民被立为太子；八月受禅即位，是为唐太宗。",
-        "people": [
-          "李世民",
-          "李渊",
-          "魏征"
-        ],
-        "places": [
-          "长安",
-          "显德殿"
-        ],
-        "topics": [
-          "政治",
-          "皇位"
-        ],
-        "sourceCount": 3,
-        "major": true
-      },
-      {
-        "id": "tang-0626-xuanwumen",
-        "year": 626,
-        "date": "武德九年 · 六月初四",
-        "title": "玄武门之变",
-        "summary": "李世民在长安宫城北门内设伏，李建成、李元吉在交战中被杀，东宫与秦王府的政治冲突由此决断。",
-        "people": [
-          "李渊",
-          "李世民",
-          "李建成",
-          "李元吉",
-          "长孙无忌",
-          "尉迟敬德"
-        ],
-        "places": [
-          "玄武门",
-          "太极宫",
-          "长安"
-        ],
-        "topics": [
-          "政治",
-          "政变"
-        ],
-        "sourceCount": 3,
         "major": true,
-        "kind": "process",
-        "processCount": 6
+        "kind": "point"
+      },
+      {
+        "id": "sui-0617-liyuan-jinyang",
+        "year": 617,
+        "date": "大业十三年",
+        "temporal": {
+          "start": {
+            "year": 617,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "李渊晋阳起兵，向长安推进",
+        "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
+        "people": [
+          "李渊",
+          "李密",
+          "李世民",
+          "裴寂",
+          "刘文静",
+          "王威",
+          "高君雅"
+        ],
+        "places": [
+          "晋阳",
+          "河东",
+          "长安",
+          "太原"
+        ],
+        "topics": [
+          "起兵",
+          "建国",
+          "义仓"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -314,6 +252,19 @@
         "id": "sui-0617-changan",
         "year": 617,
         "date": "义宁元年十一月",
+        "temporal": {
+          "start": {
+            "year": 617,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "李渊攻入长安，拥立杨侑",
         "summary": "李渊自晋阳南下进入关中，攻克长安后拥立代王杨侑为帝，以隋朝名义建立由唐王控制的关中政府。",
         "people": [
@@ -330,33 +281,8 @@
           "统一战争"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "tang-0618-establishment",
-        "year": 618,
-        "date": "武德元年 · 五月",
-        "title": "李渊受禅，唐朝建立",
-        "summary": "隋恭帝杨侑在长安让位于唐王李渊。李渊即皇帝位，改国号为唐；但洛阳、陇右、河北与江淮的战争仍未结束。",
-        "people": [
-          "李渊",
-          "杨侑",
-          "杨侗",
-          "李建成",
-          "李世民",
-          "李元吉"
-        ],
-        "places": [
-          "长安",
-          "太极殿",
-          "洛阳"
-        ],
-        "topics": [
-          "建国",
-          "制度"
-        ],
-        "sourceCount": 3,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -453,6 +379,19 @@
         "id": "sui-0618-luoyang-court",
         "year": 618,
         "date": "义宁二年至皇泰元年",
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "洛阳隋廷延续，王世充控制东都",
         "summary": "杨侗在洛阳继续代表隋廷，王世充掌握东都军政；长安唐朝建立后，洛阳仍是独立政治中心，直至次年王世充逼杨侗让位。",
         "people": [
@@ -467,53 +406,9 @@
           "政权",
           "隋唐易代"
         ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0618-establishment",
-        "year": 618,
-        "date": "武德元年 · 五月",
-        "title": "李渊受禅，唐朝建立",
-        "summary": "隋恭帝杨侑在长安让位于唐王李渊。李渊即皇帝位，改国号为唐；但洛阳、陇右、河北与江淮的战争仍未结束。",
-        "people": [
-          "李渊",
-          "杨侑",
-          "杨侗",
-          "李建成",
-          "李世民",
-          "李元吉"
-        ],
-        "places": [
-          "长安",
-          "太极殿",
-          "洛阳"
-        ],
-        "topics": [
-          "建国",
-          "制度"
-        ],
-        "sourceCount": 3,
-        "major": true
-      },
-      {
-        "id": "tang-0619-wang-shichong",
-        "year": 619,
-        "date": "武德二年 · 四月",
-        "title": "王世充废杨侗，在洛阳称帝",
-        "summary": "王世充逼隋越王杨侗让位，在洛阳建立郑政权，与唐及河北势力相对。",
-        "people": [
-          "王世充",
-          "杨侗"
-        ],
-        "places": [
-          "洛阳",
-          "新安",
-          "慈涧"
-        ],
-        "topics": [
-          "政权"
-        ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -617,6 +512,19 @@
         "id": "sui-0616-wagang",
         "year": 616,
         "date": "大业十二年",
+        "temporal": {
+          "start": {
+            "year": 616,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "瓦岗军壮大，隋末群雄格局成形",
         "summary": "李密进入瓦岗军并逐步取得领导地位，瓦岗势力控制河南部分交通与仓储，隋廷在中原的基层控制松动。",
         "people": [
@@ -633,44 +541,83 @@
           "战争",
           "财政"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "sui-0617-liyuan-jinyang",
         "year": 617,
         "date": "大业十三年",
+        "temporal": {
+          "start": {
+            "year": 617,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "李渊晋阳起兵，向长安推进",
         "summary": "太原留守李渊在晋阳起兵，攻取长安并拥立代王杨侑，为唐朝建立和隋唐易代创造直接政治前提。",
         "people": [
           "李渊",
-          "李密"
+          "李密",
+          "李世民",
+          "裴寂",
+          "刘文静",
+          "王威",
+          "高君雅"
         ],
         "places": [
           "晋阳",
           "河东",
-          "长安"
+          "长安",
+          "太原"
         ],
         "topics": [
           "起兵",
-          "建国"
+          "建国",
+          "义仓"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "sui-0617-wagang-luokou",
         "year": 617,
         "date": "大业十三年春",
+        "temporal": {
+          "start": {
+            "year": 617,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "瓦岗军夺取洛口仓，李密称魏公",
         "summary": "李密与翟让率瓦岗军攻取洛口仓，开仓吸纳饥民并设置政权机构，洛阳与运河粮运受到直接威胁。",
         "people": [
           "李密",
-          "杨广"
+          "杨广",
+          "翟让"
         ],
         "places": [
           "洛口仓",
           "洛阳",
-          "通济渠"
+          "通济渠",
+          "瓦岗",
+          "荥阳"
         ],
         "topics": [
           "瓦岗",
@@ -678,30 +625,8 @@
           "民变"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "tang-0618-li-mi",
-        "year": 618,
-        "date": "武德元年 · 十二月",
-        "title": "李密归唐后出关，被盛彦师截杀",
-        "summary": "瓦岗军首领李密归唐后试图东行招集旧部，在熊耳山一带遭唐将盛彦师设伏截杀。",
-        "people": [
-          "李密",
-          "王伯当",
-          "王世充",
-          "盛彦师"
-        ],
-        "places": [
-          "潼关",
-          "桃林",
-          "熊耳山"
-        ],
-        "topics": [
-          "人物",
-          "战争"
-        ],
-        "sourceCount": 2
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -809,6 +734,19 @@
         "id": "sui-0618-luoyang-court",
         "year": 618,
         "date": "义宁二年至皇泰元年",
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "洛阳隋廷延续，王世充控制东都",
         "summary": "杨侗在洛阳继续代表隋廷，王世充掌握东都军政；长安唐朝建立后，洛阳仍是独立政治中心，直至次年王世充逼杨侗让位。",
         "people": [
@@ -823,118 +761,9 @@
           "政权",
           "隋唐易代"
         ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0618-li-mi",
-        "year": 618,
-        "date": "武德元年 · 十二月",
-        "title": "李密归唐后出关，被盛彦师截杀",
-        "summary": "瓦岗军首领李密归唐后试图东行招集旧部，在熊耳山一带遭唐将盛彦师设伏截杀。",
-        "people": [
-          "李密",
-          "王伯当",
-          "王世充",
-          "盛彦师"
-        ],
-        "places": [
-          "潼关",
-          "桃林",
-          "熊耳山"
-        ],
-        "topics": [
-          "人物",
-          "战争"
-        ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0619-wang-shichong",
-        "year": 619,
-        "date": "武德二年 · 四月",
-        "title": "王世充废杨侗，在洛阳称帝",
-        "summary": "王世充逼隋越王杨侗让位，在洛阳建立郑政权，与唐及河北势力相对。",
-        "people": [
-          "王世充",
-          "杨侗"
-        ],
-        "places": [
-          "洛阳",
-          "新安",
-          "慈涧"
-        ],
-        "topics": [
-          "政权"
-        ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0620-luoyang",
-        "year": 620,
-        "date": "武德三年 · 七月—十二月",
-        "title": "李世民东征，包围洛阳",
-        "summary": "唐军出潼关东进，逐步切断洛阳外围道路与粮区，郑政权的活动空间不断缩小。",
-        "people": [
-          "李世民",
-          "王世充",
-          "屈突通"
-        ],
-        "places": [
-          "潼关",
-          "慈涧",
-          "洛阳"
-        ],
-        "topics": [
-          "战争"
-        ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0621-hulao",
-        "year": 621,
-        "date": "武德四年 · 五月",
-        "title": "虎牢之战，窦建德被俘",
-        "summary": "唐军待夏军列阵疲敝后渡汜水出击，前后夹攻。窦建德兵败被俘，洛阳失去外援。",
-        "people": [
-          "李世民",
-          "窦建德",
-          "王世充",
-          "秦叔宝",
-          "程知节"
-        ],
-        "places": [
-          "虎牢",
-          "汜水",
-          "洛阳"
-        ],
-        "topics": [
-          "战争"
-        ],
-        "sourceCount": 3,
-        "major": true,
-        "kind": "process",
-        "processCount": 6
-      },
-      {
-        "id": "tang-0621-zheng-xia-end",
-        "year": 621,
-        "date": "武德四年 · 五月—七月",
-        "title": "王世充降唐，郑与夏政权结束",
-        "summary": "王世充在洛阳出降，唐军接管宫城与州县；郑、夏辖区并入唐朝，但河北旧部并未全部解散。",
-        "people": [
-          "王世充",
-          "窦建德",
-          "独孤修德"
-        ],
-        "places": [
-          "洛阳",
-          "长安"
-        ],
-        "topics": [
-          "政权",
-          "战争"
-        ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -1068,6 +897,19 @@
         "id": "sui-0599-qimin-tujue",
         "year": 599,
         "date": "开皇十九年冬",
+        "temporal": {
+          "start": {
+            "year": 599,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋朝接纳突利，扶立启民可汗",
         "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
         "people": [
@@ -1089,81 +931,8 @@
           "边防"
         ],
         "sourceCount": 2,
-        "major": true
-      },
-      {
-        "id": "tang-0625-turks",
-        "year": 625,
-        "date": "武德八年 · 七月—八月",
-        "title": "东突厥连续进入河东、关中北部",
-        "summary": "颉利、突利可汗部从多线南下，唐廷同时采取迎击、设防和遣使交涉。",
-        "people": [
-          "颉利可汗",
-          "突利可汗",
-          "李世民",
-          "李元吉"
-        ],
-        "places": [
-          "灵州",
-          "并州",
-          "潞州",
-          "关中"
-        ],
-        "topics": [
-          "战争",
-          "突厥"
-        ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0626-wei-river",
-        "year": 626,
-        "date": "武德九年 · 八月",
-        "title": "突厥进抵渭水，便桥会盟",
-        "summary": "突厥军进至长安北面的渭水。双方没有在城下大会战，而是经交涉在便桥结盟后撤军。",
-        "people": [
-          "李世民",
-          "颉利可汗",
-          "突利可汗"
-        ],
-        "places": [
-          "渭水",
-          "便桥",
-          "长安"
-        ],
-        "topics": [
-          "外交",
-          "突厥"
-        ],
-        "sourceCount": 3,
-        "major": true
-      },
-      {
-        "id": "tang-0630-eastern-tujue",
-        "year": 630,
-        "date": "贞观四年",
-        "title": "东突厥败亡，颉利可汗被擒",
-        "summary": "唐军在漠南方向连续行动，东突厥汗国核心力量瓦解，颉利可汗被擒；唐廷随后重新安排突厥部众与北方边防。",
-        "people": [
-          "李世民",
-          "李靖",
-          "颉利可汗",
-          "突利可汗"
-        ],
-        "places": [
-          "漠南",
-          "定襄",
-          "长安"
-        ],
-        "topics": [
-          "边疆",
-          "战争",
-          "外交"
-        ],
-        "sourceCount": 2,
         "major": true,
-        "kind": "process",
-        "processCount": 6
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -1276,6 +1045,19 @@
         "id": "sui-0581-establishment",
         "year": 581,
         "date": "开皇元年·二月",
+        "temporal": {
+          "start": {
+            "year": 581,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨坚受禅，隋朝建立",
         "summary": "杨坚接受周静帝宇文阐禅让，在长安即皇帝位，改国号为隋；新朝承接北周的中央与州县框架。",
         "people": [
@@ -1288,10 +1070,17 @@
         ],
         "topics": [
           "建国",
-          "制度"
+          "制度",
+          "隋朝",
+          "禅让"
         ],
-        "sourceCount": 2,
-        "major": true
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "sui",
+          "southern-northern-dynasties"
+        ]
       }
     ],
     "processActions": [],
@@ -1351,6 +1140,19 @@
         "id": "sui-0583-kaihuang-law",
         "year": 583,
         "date": "开皇初年·约开皇三年",
+        "temporal": {
+          "start": {
+            "year": 583,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "开皇律令修订，北方制度重新整饬",
         "summary": "隋廷在开皇初年组织修订律令，逐步形成以开皇律为代表的法律与行政规范，并在北方州县推行。",
         "people": [
@@ -1365,12 +1167,32 @@
           "制度",
           "律法"
         ],
-        "sourceCount": 2
+        "sourceCount": 1,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "sui-0589-unification-chen",
-        "year": 589,
+        "year": 588,
         "date": "开皇九年·正月至二月",
+        "temporal": {
+          "start": {
+            "year": 588,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 590,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋灭陈，南北再次统一",
         "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
         "people": [
@@ -1397,6 +1219,19 @@
         "id": "sui-0594-supply-register",
         "year": 594,
         "date": "开皇十四年（594）前后",
+        "temporal": {
+          "start": {
+            "year": 594,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
         "title": "大索貌阅与输籍法，户籍财政进一步整顿",
         "summary": "隋廷在开皇中期整顿户籍与赋役，通过大索貌阅、输籍等办法核实户口、调整课役，削弱地方豪强隐匿编户。",
         "people": [
@@ -1412,7 +1247,9 @@
           "户籍",
           "制度"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -1492,9 +1329,58 @@
     },
     "story": [
       {
+        "id": "sui-0581-lihou-lichu",
+        "year": 581,
+        "date": "开皇元年（581年）",
+        "temporal": {
+          "start": {
+            "year": 581,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝立独孤皇后与杨勇为太子",
+        "summary": "开皇元年二月，隋文帝杨坚受禅建隋，册立独孤氏为皇后，长子杨勇为皇太子，并营宗庙、封诸弟，开皇初年的中宫与储君之位至此奠定，朝仪初定。",
+        "people": [
+          "独孤皇后",
+          "杨勇"
+        ],
+        "places": [
+          "大兴城",
+          "长安"
+        ],
+        "topics": [
+          "立后",
+          "立储",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
         "id": "sui-0600-yangyong-deposed",
         "year": 600,
         "date": "开皇二十年十一月",
+        "temporal": {
+          "start": {
+            "year": 600,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨坚废杨勇，立杨广为太子",
         "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
         "people": [
@@ -1515,12 +1401,26 @@
           "宫廷政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "sui-0604-yangdi-succession",
         "year": 604,
         "date": "仁寿四年·七月",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨广即位，隋进入炀帝时期",
         "summary": "隋文帝杨坚在仁寿宫去世，杨广即皇帝位，改元大业；继统伴随东宫旧案与宫廷权力重组。",
         "people": [
@@ -1537,7 +1437,8 @@
           "政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1602,8 +1503,26 @@
     "story": [
       {
         "id": "sui-0589-unification-chen",
-        "year": 589,
+        "year": 588,
         "date": "开皇九年·正月至二月",
+        "temporal": {
+          "start": {
+            "year": 588,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 590,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋灭陈，南北再次统一",
         "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
         "people": [
@@ -1727,6 +1646,19 @@
         "id": "sui-0584-guangtong-canal",
         "year": 584,
         "date": "开皇四年",
+        "temporal": {
+          "start": {
+            "year": 584,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "宇文恺开凿广通渠，转运关中粮食",
         "summary": "关中漕运受渭水浅涩牵制，隋文帝命宇文恺勘定自大兴东北通向潼关的水道，征发夫役开凿广通渠；工匠与役夫依地势疏浚渠道、设置闸堰，漕船由黄河转入关中，京师仓储获得较稳定的粮食输入；朝廷把渠务交由有关官司管理，并以水运接续地方输送，减轻陆路车牛在丰歉年之间承担的转粮压力。",
         "people": [
@@ -1744,34 +1676,32 @@
           "漕运",
           "工程"
         ],
-        "sourceCount": 2
-      },
-      {
-        "id": "sui-0605-dongdu",
-        "year": 605,
-        "date": "大业元年",
-        "title": "营建东都洛阳",
-        "summary": "隋炀帝下诏营建东京洛阳，宇文恺等负责城市与宫殿规划；洛阳成为连接关中、河北和江淮的政治交通枢纽。",
-        "people": [
-          "杨广",
-          "宇文恺"
-        ],
-        "places": [
-          "洛阳",
-          "黄河流域"
-        ],
-        "topics": [
-          "城市",
-          "制度",
-          "工程"
-        ],
         "sourceCount": 2,
-        "major": true
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "sui-0605-grand-canal",
-        "year": 605,
+        "year": 604,
         "date": "大业元年起",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "通济渠等运河工程展开",
         "summary": "隋廷开凿通济渠并连接既有河道，随后继续推进永济渠、江南河等工程，逐步连接黄河、淮河与江南。",
         "people": [
@@ -1793,6 +1723,42 @@
         "major": true,
         "kind": "process",
         "processCount": 6
+      },
+      {
+        "id": "sui-0605-dongdu",
+        "year": 605,
+        "date": "大业元年",
+        "temporal": {
+          "start": {
+            "year": 605,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "营建东都洛阳",
+        "summary": "隋炀帝下诏营建东京洛阳，宇文恺等负责城市与宫殿规划；洛阳成为连接关中、河北和江淮的政治交通枢纽。",
+        "people": [
+          "杨广",
+          "宇文恺"
+        ],
+        "places": [
+          "洛阳",
+          "黄河流域"
+        ],
+        "topics": [
+          "城市",
+          "制度",
+          "工程"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -1871,6 +1837,19 @@
         "id": "sui-0608-tuyuhun",
         "year": 608,
         "date": "大业四年",
+        "temporal": {
+          "start": {
+            "year": 608,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋军进攻吐谷浑，河湟与西域通道重组",
         "summary": "隋军进入河湟及吐谷浑地区，慕容伏允败走，隋试图以郡县和军镇经营通向西域的交通。",
         "people": [
@@ -1886,28 +1865,9 @@
           "边疆",
           "战争"
         ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0635-tuyuhun",
-        "year": 635,
-        "date": "贞观九年",
-        "title": "唐军击破吐谷浑，河湟边防再调整",
-        "summary": "吐谷浑内部与唐关系恶化后，唐军西进，慕容伏允败走；唐廷在河湟重新布置军政关系。",
-        "people": [
-          "李靖",
-          "慕容伏允"
-        ],
-        "places": [
-          "河湟",
-          "青海",
-          "吐谷浑"
-        ],
-        "topics": [
-          "边疆",
-          "战争"
-        ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -1965,6 +1925,19 @@
         "id": "sui-0598-goguryeo",
         "year": 598,
         "date": "开皇十八年",
+        "temporal": {
+          "start": {
+            "year": 598,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋第一次征高句丽失利",
         "summary": "高句丽军进入辽西后，隋文帝命汉王杨谅率水陆军出征；雨季、疾病、补给和海况使军队未能形成有效攻势。",
         "people": [
@@ -1981,12 +1954,31 @@
           "战争"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "sui-0612-gaoli-first",
-        "year": 612,
+        "year": 611,
         "date": "大业八年",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "第一次征高句丽，隋军围辽东而退",
         "summary": "隋炀帝大举征高句丽，隋军围攻辽东城并进至平壤方向，因行军、补给和战场抵抗等问题退兵。",
         "people": [
@@ -2008,25 +2000,46 @@
         "processCount": 6
       },
       {
-        "id": "sui-0614-gaoli-second",
+        "id": "sui-0614-gaoli-third-peace",
         "year": 614,
-        "date": "大业十年",
-        "title": "第二次征高句丽，隋廷以和议收束",
-        "summary": "隋炀帝再次征高句丽，高句丽王高元遣使请降并送还相关人员，隋廷接受阶段性和议，远征未形成稳定战略结局。",
+        "date": "隋大业十年（614年）",
+        "temporal": {
+          "start": {
+            "year": 614,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "第三次征高句丽以和议收场",
+        "summary": "隋炀帝第三次征高句丽，高句丽王高元因连年战争国力耗竭，遣使请降；炀帝以此为台阶下令班师，但隋朝内部民变已成燎原之势。",
         "people": [
           "杨广",
           "高元"
         ],
         "places": [
+          "高句丽",
           "辽东",
-          "涿郡",
-          "高句丽"
+          "涿郡"
         ],
         "topics": [
+          "隋朝",
+          "高句丽",
+          "和议",
           "战争",
           "外交"
         ],
-        "sourceCount": 2
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
       }
     ],
     "processActions": [],
@@ -2084,6 +2097,19 @@
         "id": "sui-0613-yangxuangan",
         "year": 613,
         "date": "大业九年",
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨玄感起兵，隋军征高句丽期间爆发内乱",
         "summary": "杨玄感在黎阳起兵，向洛阳进军；隋廷从高句丽战线调军回救，叛乱被平定，但中央动员和政治信任受到冲击。",
         "people": [
@@ -2226,8 +2252,26 @@
     "story": [
       {
         "id": "sui-0618-jiangdu-coup",
-        "year": 618,
+        "year": 616,
         "date": "大业十四年·三月",
+        "temporal": {
+          "start": {
+            "year": 616,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "江都政变，宇文化及弑杀杨广",
         "summary": "隋炀帝在江都被宇文化及等禁军将领发动政变杀害，隋廷失去实际统治核心，群雄争夺进入最后阶段。",
         "people": [
@@ -2251,6 +2295,19 @@
         "id": "sui-0618-yuwen-north",
         "year": 618,
         "date": "大业十四年夏秋",
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "宇文化及挟江都军北上，隋末力量再分流",
         "summary": "弑杀杨广后，宇文化及拥立杨浩并率骁果军北上；军队在河南、河北连续作战和离散，江都集团未能重建中央。",
         "people": [
@@ -2267,7 +2324,8 @@
           "战争"
         ],
         "sourceCount": 2,
-        "major": false
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -2363,6 +2421,19 @@
         "id": "sui-0590-jiangnan-rebellions",
         "year": 590,
         "date": "开皇十年十一月",
+        "temporal": {
+          "start": {
+            "year": 590,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨素分路平定江南州县反叛",
         "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
         "people": [
@@ -2383,12 +2454,26 @@
           "州县治理"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "sui-0595-renshou-palace-completion",
         "year": 595,
         "date": "595年",
+        "temporal": {
+          "start": {
+            "year": 595,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋文帝幸仁寿宫与离宫政治",
         "summary": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。",
         "people": [
@@ -2407,12 +2492,26 @@
           "离宫"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "sui-0600-yangyong-deposed",
         "year": 600,
         "date": "开皇二十年十一月",
+        "temporal": {
+          "start": {
+            "year": 600,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨坚废杨勇，立杨广为太子",
         "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
         "people": [
@@ -2433,7 +2532,8 @@
           "宫廷政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -2508,6 +2608,19 @@
         "id": "sui-0590-jiangnan-rebellions",
         "year": 590,
         "date": "开皇十年十一月",
+        "temporal": {
+          "start": {
+            "year": 590,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨素分路平定江南州县反叛",
         "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
         "people": [
@@ -2528,7 +2641,8 @@
           "州县治理"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2580,6 +2694,19 @@
         "id": "sui-0590-jiangnan-rebellions",
         "year": 590,
         "date": "开皇十年十一月",
+        "temporal": {
+          "start": {
+            "year": 590,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨素分路平定江南州县反叛",
         "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
         "people": [
@@ -2600,7 +2727,8 @@
           "州县治理"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2658,6 +2786,19 @@
         "id": "sui-0599-qimin-tujue",
         "year": 599,
         "date": "开皇十九年冬",
+        "temporal": {
+          "start": {
+            "year": 599,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋朝接纳突利，扶立启民可汗",
         "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
         "people": [
@@ -2679,14 +2820,64 @@
           "边防"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0601-qimin-kehan-ru-sui",
+        "year": 601,
+        "date": "仁寿元年（601年）",
+        "temporal": {
+          "start": {
+            "year": 601,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "启民可汗南奔入隋受护",
+        "summary": "仁寿元年，突厥都蓝可汗联合达头可汗大举攻启民，启民不敌，率部众南奔入隋。隋文帝遣长孙晟持节出护，处启民于碛口，厚加赈给，朔方边患遂暂息。",
+        "people": [
+          "启民可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "朔方",
+          "碛口"
+        ],
+        "topics": [
+          "突厥",
+          "外交",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       },
       {
         "id": "sui-0607-yulin-qimin-audience",
         "year": 607,
         "date": "607年",
+        "temporal": {
+          "start": {
+            "year": 607,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝巡幸榆林与启民可汗迎谒",
-        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；",
         "people": [
           "隋炀帝杨广",
           "启民可汗",
@@ -2705,7 +2896,8 @@
           "隋突厥关系"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2769,6 +2961,19 @@
         "id": "sui-0599-qimin-tujue",
         "year": 599,
         "date": "开皇十九年冬",
+        "temporal": {
+          "start": {
+            "year": 599,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋朝接纳突利，扶立启民可汗",
         "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
         "people": [
@@ -2790,7 +2995,8 @@
           "边防"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2846,6 +3052,19 @@
         "id": "sui-0599-qimin-tujue",
         "year": 599,
         "date": "开皇十九年冬",
+        "temporal": {
+          "start": {
+            "year": 599,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋朝接纳突利，扶立启民可汗",
         "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
         "people": [
@@ -2867,7 +3086,44 @@
           "边防"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0601-qimin-kehan-ru-sui",
+        "year": 601,
+        "date": "仁寿元年（601年）",
+        "temporal": {
+          "start": {
+            "year": 601,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "启民可汗南奔入隋受护",
+        "summary": "仁寿元年，突厥都蓝可汗联合达头可汗大举攻启民，启民不敌，率部众南奔入隋。隋文帝遣长孙晟持节出护，处启民于碛口，厚加赈给，朔方边患遂暂息。",
+        "people": [
+          "启民可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "朔方",
+          "碛口"
+        ],
+        "topics": [
+          "突厥",
+          "外交",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -2926,9 +3182,58 @@
     },
     "story": [
       {
+        "id": "sui-0581-lihou-lichu",
+        "year": 581,
+        "date": "开皇元年（581年）",
+        "temporal": {
+          "start": {
+            "year": 581,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝立独孤皇后与杨勇为太子",
+        "summary": "开皇元年二月，隋文帝杨坚受禅建隋，册立独孤氏为皇后，长子杨勇为皇太子，并营宗庙、封诸弟，开皇初年的中宫与储君之位至此奠定，朝仪初定。",
+        "people": [
+          "独孤皇后",
+          "杨勇"
+        ],
+        "places": [
+          "大兴城",
+          "长安"
+        ],
+        "topics": [
+          "立后",
+          "立储",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
         "id": "sui-0595-renshou-palace-completion",
         "year": 595,
         "date": "595年",
+        "temporal": {
+          "start": {
+            "year": 595,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋文帝幸仁寿宫与离宫政治",
         "summary": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。",
         "people": [
@@ -2947,12 +3252,26 @@
           "离宫"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       },
       {
         "id": "sui-0600-yangyong-deposed",
         "year": 600,
         "date": "开皇二十年十一月",
+        "temporal": {
+          "start": {
+            "year": 600,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "杨坚废杨勇，立杨广为太子",
         "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
         "people": [
@@ -2973,7 +3292,8 @@
           "宫廷政治"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3035,6 +3355,19 @@
         "id": "sui-0610-liuqiu-expedition",
         "year": 610,
         "date": "大业六年春",
+        "temporal": {
+          "start": {
+            "year": 610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "陈棱率舟师至流求，掠还俘获",
         "summary": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。",
         "people": [
@@ -3053,42 +3386,9 @@
           "海外",
           "军事"
         ],
-        "sourceCount": 2
-      },
-      {
-        "id": "tang-0619-li-zitong-proclaims-wu",
-        "regimeIds": [
-          "wu-lizitong"
-        ],
-        "year": 619,
-        "date": "619年（唐武德二年）",
-        "title": "李子通入据江都，称帝建吴",
-        "summary": "李子通从海陵起兵后进攻江都太守陈棱，陈棱向沈法兴、杜伏威求援，三方军队分别驻于清流、扬子和江都周边；李子通采纳纳言毛文深的计策，招募江南人伪装成沈法兴部众，于夜间袭击杜伏威军营；杜伏威误以为沈法兴先发难，转而派兵袭击沈法兴，沈法兴也因相疑不敢先战；李子通乘两军互相猜忌，集中精锐攻陷江都，陈棱逃往杜伏威处；他进入江都后收纳陈棱部众，僭即皇帝位，国号吴，建元明政；乐伯通率万余人来降，李子通任其为尚书左仆射，并以李百药掌文檄、殷芊掌礼乐，开始配置文武官属。",
-        "people": [
-          "李子通",
-          "陈棱",
-          "沈法兴",
-          "杜伏威",
-          "毛文深",
-          "乐伯通",
-          "李百药",
-          "殷芊"
-        ],
-        "places": [
-          "海陵",
-          "江都",
-          "清流",
-          "扬子"
-        ],
-        "topics": [
-          "隋末群雄",
-          "吴",
-          "江都",
-          "谋略",
-          "建元"
-        ],
         "sourceCount": 2,
-        "major": true
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3160,6 +3460,19 @@
         "id": "sui-0610-liuqiu-expedition",
         "year": 610,
         "date": "大业六年春",
+        "temporal": {
+          "start": {
+            "year": 610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "陈棱率舟师至流求，掠还俘获",
         "summary": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。",
         "people": [
@@ -3178,7 +3491,9 @@
           "海外",
           "军事"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3226,6 +3541,19 @@
         "id": "sui-0611-wangbo-uprising",
         "year": 611,
         "date": "大业七年春",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "王薄据长白山起兵，作《无向辽东浪死歌》",
         "summary": "隋廷征发山东民众赴辽东服役，齐郡邹平人王薄在长白山聚集逃役者，以歌辞指陈徭役与远征之苦；王薄部众在山泽间往来，袭扰地方道路，郡县守令增派差役守仓巡道，并把姓名和人数报送朝廷；隋炀帝仍命地方官追捕首领、催办征发，逃亡者继续投向山寨，这一支起兵由具体征役压力触发而未能被初期官军迅速消散。",
         "people": [
@@ -3244,7 +3572,8 @@
           "隋末"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3288,6 +3617,19 @@
         "id": "sui-0615-yanmen-siege",
         "year": 615,
         "date": "大业十一年八月",
+        "temporal": {
+          "start": {
+            "year": 615,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "始毕可汗围雁门，隋炀帝突围南返",
         "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
         "people": [
@@ -3307,7 +3649,8 @@
           "隋末"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3359,6 +3702,19 @@
         "id": "sui-0615-yanmen-siege",
         "year": 615,
         "date": "大业十一年八月",
+        "temporal": {
+          "start": {
+            "year": 615,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "始毕可汗围雁门，隋炀帝突围南返",
         "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
         "people": [
@@ -3378,7 +3734,8 @@
           "隋末"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3430,6 +3787,19 @@
         "id": "sui-0615-yanmen-siege",
         "year": 615,
         "date": "大业十一年八月",
+        "temporal": {
+          "start": {
+            "year": 615,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "始毕可汗围雁门，隋炀帝突围南返",
         "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
         "people": [
@@ -3449,7 +3819,8 @@
           "隋末"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3502,8 +3873,21 @@
         "id": "sui-0585-yicang-system",
         "year": 585,
         "date": "585年（隋开皇五年五月）",
+        "temporal": {
+          "start": {
+            "year": 585,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "长孙平建议置义仓，隋文帝下诏施行",
-        "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限。",
+        "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；",
         "people": [
           "隋文帝",
           "长孙平"
@@ -3519,7 +3903,9 @@
           "救荒",
           "粮食储备"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3564,8 +3950,21 @@
         "id": "sui-0585-yicang-system",
         "year": 585,
         "date": "585年（隋开皇五年五月）",
+        "temporal": {
+          "start": {
+            "year": 585,
+            "month": 5,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "长孙平建议置义仓，隋文帝下诏施行",
-        "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；义仓以民间秋收积谷作为救荒储备，既增加基层粮食保障，也把乡社人口、收成和库存纳入官府可查的账册；开皇十五、十六年，朝廷又因民间储粮耗损而调整部分州的存放地点和上中下户纳粮上限。",
+        "summary": "开皇四年关中亢旱，隋廷曾从山东转运粮食并开仓赈给，暴露灾后临时调粮耗时且难以覆盖乡里的问题；度支尚书长孙平据此上奏，主张由诸州百姓和军人在每年收获后按贫富差等出粟麦，在本乡社共同建立义仓；所纳粮食不送入中央国库，而在当地建仓窖储存，由社司执掌账册、检查损耗；一旦本社遭遇歉收和饥馑，即可用本社积谷赈给，缩短州县逐级请发官仓的等待；开皇五年五月甲申，隋文帝采纳建议，下诏郡县推行义仓；",
         "people": [
           "隋文帝",
           "长孙平"
@@ -3581,7 +3980,9 @@
           "救荒",
           "粮食储备"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3626,6 +4027,19 @@
         "id": "sui-0609-yangdi-hexi-tour",
         "year": 609,
         "date": "609年",
+        "temporal": {
+          "start": {
+            "year": 609,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝西巡河西与吐谷浑归附",
         "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
         "people": [
@@ -3646,7 +4060,9 @@
           "吐谷浑",
           "西域交通"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3699,6 +4115,19 @@
         "id": "sui-0609-yangdi-hexi-tour",
         "year": 609,
         "date": "609年",
+        "temporal": {
+          "start": {
+            "year": 609,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝西巡河西与吐谷浑归附",
         "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
         "people": [
@@ -3719,7 +4148,9 @@
           "吐谷浑",
           "西域交通"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3772,6 +4203,19 @@
         "id": "sui-0609-yangdi-hexi-tour",
         "year": 609,
         "date": "609年",
+        "temporal": {
+          "start": {
+            "year": 609,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝西巡河西与吐谷浑归附",
         "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
         "people": [
@@ -3792,7 +4236,9 @@
           "吐谷浑",
           "西域交通"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -3845,6 +4291,19 @@
         "id": "sui-0609-yangdi-hexi-tour",
         "year": 609,
         "date": "609年",
+        "temporal": {
+          "start": {
+            "year": 609,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝西巡河西与吐谷浑归附",
         "summary": "609年，隋炀帝西巡河西并抵达张掖；沿途州县供应车驾、修治道路并调集随从。吐谷浑可汗伏允避走，其部分部众与地方首领在隋军压力下归附，隋廷在河湟、鄯善等方向设置郡县和军镇；西域诸国使者在张掖会聚，隋廷举行朝见并安排赏赐和贸易。",
         "people": [
@@ -3865,7 +4324,9 @@
           "吐谷浑",
           "西域交通"
         ],
-        "sourceCount": 2
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
       }
     ],
     "processActions": [
@@ -3989,8 +4450,21 @@
         "id": "sui-0607-yulin-qimin-audience",
         "year": 607,
         "date": "607年",
+        "temporal": {
+          "start": {
+            "year": 607,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝巡幸榆林与启民可汗迎谒",
-        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；",
         "people": [
           "隋炀帝杨广",
           "启民可汗",
@@ -4009,7 +4483,8 @@
           "隋突厥关系"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -4058,8 +4533,21 @@
         "id": "sui-0607-yulin-qimin-audience",
         "year": 607,
         "date": "607年",
+        "temporal": {
+          "start": {
+            "year": 607,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
         "title": "隋炀帝巡幸榆林与启民可汗迎谒",
-        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；隋廷利用会见确认北方通道和边境联盟；隋与启民之间的宗主—归附关系在榆林被公开演示；榆林大帐的礼仪既服务外交，也服务炀帝对边疆军政的巡视与展示。",
+        "summary": "大业三年，隋炀帝由东都北巡，经并州、雁门方向进入榆林郡，以皇帝行幸把北部军镇、草原交通与朝廷仪卫置于同一行程；榆林是隋朝面向突厥的前沿节点，炀帝在当地设置大帐、集结侍卫与随行官员；东突厥启民可汗率部前来迎谒，接受隋廷所安排的朝见秩序，而非以敌对军队阻断巡幸；炀帝在大帐中宴飨可汗及其随从；启民一方以入朝、称臣和参与宴会回应，借隋朝支持巩固其在草原诸部中的地位；",
         "people": [
           "隋炀帝杨广",
           "启民可汗",
@@ -4078,7 +4566,8 @@
           "隋突厥关系"
         ],
         "sourceCount": 2,
-        "major": true
+        "major": true,
+        "kind": "point"
       }
     ],
     "processActions": [],
@@ -4092,5 +4581,2172 @@
         "count": 1
       }
     ]
+  },
+  "completion-sui-581-fd26dbeb4e2a": {
+    "profile": {
+      "id": "completion-sui-581-fd26dbeb4e2a",
+      "name": "杨坚",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "杨坚在本库Sui时间线中参与杨坚受禅，隋朝建立等节点。",
+      "arc": "故事线从\"杨坚受禅，隋朝建立\"延伸到\"杨广即位，隋进入炀帝时期\"。"
+    },
+    "detail": {
+      "id": "completion-sui-581-fd26dbeb4e2a",
+      "lifespan": "史料活动期：581—604",
+      "origin": "主要活动空间见长安；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "建国",
+        "制度"
+      ],
+      "lifeStages": [
+        {
+          "years": "581年",
+          "title": "进入\"杨坚受禅，隋朝建立\"",
+          "text": "杨坚接受周静帝宇文阐禅让，在长安即皇帝位，改国号为隋；新朝承接北周的中央与州县框架。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "杨坚的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "604年",
+          "title": "故事线当前终点：杨广即位，隋进入炀帝时期",
+          "text": "隋文帝杨坚在仁寿宫去世，杨广即皇帝位，改元大业；继统伴随东宫旧案与宫廷权力重组。"
+        }
+      ],
+      "legacy": "杨坚在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0581-establishment",
+        "year": 581,
+        "date": "开皇元年·二月",
+        "temporal": {
+          "start": {
+            "year": 581,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨坚受禅，隋朝建立",
+        "summary": "杨坚接受周静帝宇文阐禅让，在长安即皇帝位，改国号为隋；新朝承接北周的中央与州县框架。",
+        "people": [
+          "杨坚",
+          "宇文阐"
+        ],
+        "places": [
+          "长安",
+          "大兴宫"
+        ],
+        "topics": [
+          "建国",
+          "制度",
+          "隋朝",
+          "禅让"
+        ],
+        "sourceCount": 4,
+        "major": true,
+        "kind": "point",
+        "regimeIds": [
+          "sui",
+          "southern-northern-dynasties"
+        ]
+      },
+      {
+        "id": "sui-0582-embassy-to-tujue",
+        "year": 582,
+        "date": "隋开皇二年（582年）",
+        "temporal": {
+          "start": {
+            "year": 582,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝与突厥和亲",
+        "summary": "隋文帝以宗室女安义公主嫁突厥佗钵可汗，以和亲之策暂时稳定北部边境；但突厥内部四可汗并立，对隋威胁仍未消除。",
+        "people": [
+          "杨坚",
+          "佗钵可汗"
+        ],
+        "places": [
+          "长安",
+          "北方"
+        ],
+        "topics": [
+          "隋朝",
+          "突厥",
+          "和亲"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0583-kaihuang-law",
+        "year": 583,
+        "date": "开皇初年·约开皇三年",
+        "temporal": {
+          "start": {
+            "year": 583,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "开皇律令修订，北方制度重新整饬",
+        "summary": "隋廷在开皇初年组织修订律令，逐步形成以开皇律为代表的法律与行政规范，并在北方州县推行。",
+        "people": [
+          "杨坚",
+          "高颎"
+        ],
+        "places": [
+          "长安",
+          "北方州县"
+        ],
+        "topics": [
+          "制度",
+          "律法"
+        ],
+        "sourceCount": 1,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0584-guangtong-canal",
+        "year": 584,
+        "date": "开皇四年",
+        "temporal": {
+          "start": {
+            "year": 584,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "宇文恺开凿广通渠，转运关中粮食",
+        "summary": "关中漕运受渭水浅涩牵制，隋文帝命宇文恺勘定自大兴东北通向潼关的水道，征发夫役开凿广通渠；工匠与役夫依地势疏浚渠道、设置闸堰，漕船由黄河转入关中，京师仓储获得较稳定的粮食输入；朝廷把渠务交由有关官司管理，并以水运接续地方输送，减轻陆路车牛在丰歉年之间承担的转粮压力。",
+        "people": [
+          "杨坚",
+          "宇文恺"
+        ],
+        "places": [
+          "大兴城",
+          "渭水",
+          "潼关",
+          "黄河"
+        ],
+        "topics": [
+          "运河",
+          "漕运",
+          "工程"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0585-yulin-tuyuhun",
+        "year": 585,
+        "date": "隋开皇五年（585年）",
+        "temporal": {
+          "start": {
+            "year": 585,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝定输籍法",
+        "summary": "隋文帝采纳高颎建议，实行输籍法，按户等标准确定赋役负担；此法使隐匿户口逐渐归于编齐，增加了国家财政收入。",
+        "people": [
+          "杨坚",
+          "高颎"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "赋役",
+          "户籍"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0586-palace-huizu",
+        "year": 586,
+        "date": "隋开皇六年（586年）",
+        "temporal": {
+          "start": {
+            "year": 586,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝大兴土木营建新都",
+        "summary": "隋文帝命宇文恺在长安附近营建新都（大兴城），为后来的唐长安城奠定基础；新都规模宏大，布局严整，是当时世界上最大的城市之一。",
+        "people": [
+          "杨坚",
+          "宇文恺"
+        ],
+        "places": [
+          "长安",
+          "大兴城"
+        ],
+        "topics": [
+          "隋朝",
+          "营建",
+          "长安"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0587-western-liang",
+        "year": 587,
+        "date": "开皇七年",
+        "temporal": {
+          "start": {
+            "year": 587,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋废西梁，接收江陵",
+        "summary": "隋文帝征召西梁后主萧琮入朝，随后废除西梁政权并接收江陵，为两年后渡江灭陈控制长江中游通道。",
+        "people": [
+          "杨坚",
+          "萧琮"
+        ],
+        "places": [
+          "江陵",
+          "长安",
+          "长江中游"
+        ],
+        "topics": [
+          "统一",
+          "政权",
+          "兼并"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui",
+          "southern-northern-dynasties"
+        ]
+      },
+      {
+        "id": "sui-0589-unification-chen",
+        "year": 588,
+        "date": "开皇九年·正月至二月",
+        "temporal": {
+          "start": {
+            "year": 588,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 590,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋灭陈，南北再次统一",
+        "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
+        "people": [
+          "杨坚",
+          "杨广",
+          "高颎",
+          "陈叔宝"
+        ],
+        "places": [
+          "长江",
+          "建康",
+          "江南"
+        ],
+        "topics": [
+          "统一",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0589-chen-di-captured",
+        "year": 589,
+        "date": "隋开皇九年（589年）",
+        "temporal": {
+          "start": {
+            "year": 589,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "陈后主被擒入长安",
+        "summary": "隋军灭陈后，陈后主陈叔宝被押送至长安；隋文帝封其为长城公，陈朝宗室与百官随后分批北迁，南朝至此完全结束。",
+        "people": [
+          "陈叔宝",
+          "杨坚",
+          "杨广"
+        ],
+        "places": [
+          "长安",
+          "建康"
+        ],
+        "topics": [
+          "陈朝",
+          "隋朝",
+          "灭陈"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0590-jiangnan-rebellions",
+        "year": 590,
+        "date": "开皇十年十一月",
+        "temporal": {
+          "start": {
+            "year": 590,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨素分路平定江南州县反叛",
+        "summary": "陈朝旧境的王国庆、高智慧等人在婺州、苏州等地聚众抗拒隋吏征发，州县文书无法按期上达，新置官署被迫闭城自守；隋文帝命杨素为行军元帅，配合总管军沿江分道推进，攻取据点后收缴兵器、处置首领并恢复驿传；中央继而令州县核实户口、续行赋役簿籍，地方官以新任长吏接管城邑，将军队清剿后的地区重新纳入隋朝行政体系。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "王国庆",
+          "高智慧"
+        ],
+        "places": [
+          "江南",
+          "婺州",
+          "苏州",
+          "浙江"
+        ],
+        "topics": [
+          "平叛",
+          "江南",
+          "州县治理"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0591-yitong-china",
+        "year": 591,
+        "date": "隋开皇十一年（591年）",
+        "temporal": {
+          "start": {
+            "year": 591,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋朝统一后南北制度融合",
+        "summary": "隋朝在灭陈后数年间，逐步将北方推行已久的均田制、府兵制、户籍制度推广至南方，南北制度开始融合统一。",
+        "people": [
+          "杨坚"
+        ],
+        "places": [
+          "长安",
+          "建康"
+        ],
+        "topics": [
+          "隋朝",
+          "制度",
+          "统一"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0592-census-increase",
+        "year": 592,
+        "date": "隋开皇十二年（592年）",
+        "temporal": {
+          "start": {
+            "year": 592,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋朝户籍大增，国力鼎盛",
+        "summary": "隋朝经过多年整顿户籍，全国著籍户口由灭陈时的约四百万户增至七百余户；府库存粮可供五六十年之用，国力达到鼎盛。",
+        "people": [
+          "杨坚"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "户籍",
+          "国力"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0594-supply-register",
+        "year": 594,
+        "date": "开皇十四年（594）前后",
+        "temporal": {
+          "start": {
+            "year": 594,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "title": "大索貌阅与输籍法，户籍财政进一步整顿",
+        "summary": "隋廷在开皇中期整顿户籍与赋役，通过大索貌阅、输籍等办法核实户口、调整课役，削弱地方豪强隐匿编户。",
+        "people": [
+          "杨坚",
+          "高颎"
+        ],
+        "places": [
+          "关中",
+          "北方州县"
+        ],
+        "topics": [
+          "财政",
+          "户籍",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0595-renshou-palace-completion",
+        "year": 595,
+        "date": "595年",
+        "temporal": {
+          "start": {
+            "year": 595,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝幸仁寿宫与离宫政治",
+        "summary": "开皇十五年，隋文帝命宇文恺营建的仁寿宫工程告成，宫址在岐州仁寿山一带，作为关中西部的离宫使用；工程完成后，文帝移幸仁寿宫，朝廷的随从、诏令和行幸仪式随皇帝由大兴城转至新宫；宇文恺以营造技术主持设计；在大兴城留守的百官仍按中央官制运作，地方州郡并未因皇帝移幸而更换行政隶属；文帝在新建离宫居停，仁寿宫从工程项目转为实际承载皇帝行幸的场所。",
+        "people": [
+          "杨坚",
+          "杨素",
+          "独孤皇后"
+        ],
+        "places": [
+          "仁寿宫",
+          "长安"
+        ],
+        "topics": [
+          "隋文帝",
+          "仁寿宫",
+          "杨素",
+          "离宫"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0596-feng-di-dies",
+        "year": 596,
+        "date": "隋开皇十六年（596年）",
+        "temporal": {
+          "start": {
+            "year": 596,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝加强中央集权削弱门阀",
+        "summary": "隋文帝继续削弱地方豪强和门阀势力，规定刺史、县令三年一迁，不得本地任职；同时完善科举选拔，中央集权进一步加强。",
+        "people": [
+          "杨坚"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "集权",
+          "门阀"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0597-wendi-paranoia",
+        "year": 597,
+        "date": "隋开皇十七年（597年）",
+        "temporal": {
+          "start": {
+            "year": 597,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝猜忌日深，功臣虞庆则史万岁被杀",
+        "summary": "隋文帝晚年猜忌心加重，虞庆则、史万岁等开国功臣相继被诛杀；朝臣人人自危，政治气氛由宽转酷。",
+        "people": [
+          "杨坚",
+          "虞庆则",
+          "史万岁"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "功臣",
+          "猜忌"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
+      },
+      {
+        "id": "sui-0598-goguryeo",
+        "year": 598,
+        "date": "开皇十八年",
+        "temporal": {
+          "start": {
+            "year": 598,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋第一次征高句丽失利",
+        "summary": "高句丽军进入辽西后，隋文帝命汉王杨谅率水陆军出征；雨季、疾病、补给和海况使军队未能形成有效攻势。",
+        "people": [
+          "杨坚",
+          "高元"
+        ],
+        "places": [
+          "辽西",
+          "辽河",
+          "渤海"
+        ],
+        "topics": [
+          "高句丽",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0599-qimin-tujue",
+        "year": 599,
+        "date": "开皇十九年冬",
+        "temporal": {
+          "start": {
+            "year": 599,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋朝接纳突利，扶立启民可汗",
+        "summary": "突厥内部的突利可汗被达头可汗攻迫，率部进入隋境求援，边将先安置来降部众并上报长安；隋文帝遣长孙晟持诏出塞，向突利部授予旗鼓、车服与可汗名号，令其以启民可汗名义收拢旧部；隋军与边州继续提供粮食和卫护，启民在河套一带重新立帐，隋廷借此牵制达头部，改变北方诸部与中原朝廷交涉的路线。",
+        "people": [
+          "杨坚",
+          "突利可汗",
+          "启民可汗",
+          "达头可汗",
+          "长孙晟"
+        ],
+        "places": [
+          "长安",
+          "河套",
+          "朔州",
+          "突厥牙帐"
+        ],
+        "topics": [
+          "突厥",
+          "册封",
+          "边防"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0600-yangyong-deposed",
+        "year": 600,
+        "date": "开皇二十年十一月",
+        "temporal": {
+          "start": {
+            "year": 600,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨坚废杨勇，立杨广为太子",
+        "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
+        "people": [
+          "杨坚",
+          "杨勇",
+          "杨广",
+          "独孤皇后",
+          "杨素"
+        ],
+        "places": [
+          "大兴城",
+          "东宫",
+          "长安"
+        ],
+        "topics": [
+          "继承",
+          "皇室",
+          "宫廷政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0601-gaoli-tension",
+        "year": 601,
+        "date": "隋仁寿元年（601年）",
+        "temporal": {
+          "start": {
+            "year": 601,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "高句丽王高元朝隋后归国整军备战",
+        "summary": "高句丽王高阳入隋朝见后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化。",
+        "people": [
+          "高阳",
+          "杨坚"
+        ],
+        "places": [
+          "高句丽"
+        ],
+        "topics": [
+          "高句丽",
+          "隋朝",
+          "外交"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
+      },
+      {
+        "id": "sui-0602-yong-dethroned-preliminary",
+        "year": 602,
+        "date": "隋仁寿二年（602年）",
+        "temporal": {
+          "start": {
+            "year": 602,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "独孤皇后去世与宫廷权力变化",
+        "summary": "独孤皇后去世后，隋文帝宫中的后妃与储位关系发生变化；文帝此后宠幸宣华夫人陈氏、容华夫人蔡氏，太子杨广继续接近中枢。",
+        "people": [
+          "杨坚",
+          "独孤皇后",
+          "杨广"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "独孤后",
+          "继承"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0604-yangdi-succession",
+        "year": 604,
+        "date": "仁寿四年·七月",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨广即位，隋进入炀帝时期",
+        "summary": "隋文帝杨坚在仁寿宫去世，杨广即皇帝位，改元大业；继统伴随东宫旧案与宫廷权力重组。",
+        "people": [
+          "杨广",
+          "杨坚",
+          "杨勇"
+        ],
+        "places": [
+          "仁寿宫",
+          "长安"
+        ],
+        "topics": [
+          "皇位",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-sui-589-898f211d57d5": {
+    "profile": {
+      "id": "completion-sui-589-898f211d57d5",
+      "name": "杨广",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "杨广在本库Sui时间线中参与隋灭陈，南北再次统一等节点。",
+      "arc": "故事线从\"隋灭陈，南北再次统一\"延伸到\"宇文化及挟江都军北上，隋末力量再分流\"。"
+    },
+    "detail": {
+      "id": "completion-sui-589-898f211d57d5",
+      "lifespan": "史料活动期：589—618",
+      "origin": "主要活动空间见长江；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "统一",
+        "战争"
+      ],
+      "lifeStages": [
+        {
+          "years": "589年",
+          "title": "进入\"隋灭陈，南北再次统一\"",
+          "text": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "杨广的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "618年",
+          "title": "故事线当前终点：宇文化及挟江都军北上，隋末力量再分流",
+          "text": "弑杀杨广后，宇文化及拥立杨浩并率骁果军北上；军队在河南、河北连续作战和离散，江都集团未能重建中央。"
+        }
+      ],
+      "legacy": "杨广在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0589-unification-chen",
+        "year": 588,
+        "date": "开皇九年·正月至二月",
+        "temporal": {
+          "start": {
+            "year": 588,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 590,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋灭陈，南北再次统一",
+        "summary": "隋军分路渡江攻陈，进入建康并俘陈后主陈叔宝；江南主要州郡随后纳入隋的州县体系。",
+        "people": [
+          "杨坚",
+          "杨广",
+          "高颎",
+          "陈叔宝"
+        ],
+        "places": [
+          "长江",
+          "建康",
+          "江南"
+        ],
+        "topics": [
+          "统一",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0589-chen-di-captured",
+        "year": 589,
+        "date": "隋开皇九年（589年）",
+        "temporal": {
+          "start": {
+            "year": 589,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "陈后主被擒入长安",
+        "summary": "隋军灭陈后，陈后主陈叔宝被押送至长安；隋文帝封其为长城公，陈朝宗室与百官随后分批北迁，南朝至此完全结束。",
+        "people": [
+          "陈叔宝",
+          "杨坚",
+          "杨广"
+        ],
+        "places": [
+          "长安",
+          "建康"
+        ],
+        "topics": [
+          "陈朝",
+          "隋朝",
+          "灭陈"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0600-yangyong-deposed",
+        "year": 600,
+        "date": "开皇二十年十一月",
+        "temporal": {
+          "start": {
+            "year": 600,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨坚废杨勇，立杨广为太子",
+        "summary": "太子杨勇因奢侈失宠，又被独孤皇后与杨素等人在宫廷中不断指陈过失，东宫属官与禁卫均等待皇帝裁断；隋文帝召集大臣审议后下诏废杨勇为庶人，收回太子印绶，并命军士守卫东宫以防部曲生变；杨坚同日册立晋王杨广为皇太子，朝廷按诏改换东宫官属和文书受理路径，使皇位继承人在法定名分上发生明确更替。",
+        "people": [
+          "杨坚",
+          "杨勇",
+          "杨广",
+          "独孤皇后",
+          "杨素"
+        ],
+        "places": [
+          "大兴城",
+          "东宫",
+          "长安"
+        ],
+        "topics": [
+          "继承",
+          "皇室",
+          "宫廷政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0602-yong-dethroned-preliminary",
+        "year": 602,
+        "date": "隋仁寿二年（602年）",
+        "temporal": {
+          "start": {
+            "year": 602,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "独孤皇后去世与宫廷权力变化",
+        "summary": "独孤皇后去世后，隋文帝宫中的后妃与储位关系发生变化；文帝此后宠幸宣华夫人陈氏、容华夫人蔡氏，太子杨广继续接近中枢。",
+        "people": [
+          "杨坚",
+          "独孤皇后",
+          "杨广"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "独孤后",
+          "继承"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0604-yangdi-succession",
+        "year": 604,
+        "date": "仁寿四年·七月",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨广即位，隋进入炀帝时期",
+        "summary": "隋文帝杨坚在仁寿宫去世，杨广即皇帝位，改元大业；继统伴随东宫旧案与宫廷权力重组。",
+        "people": [
+          "杨广",
+          "杨坚",
+          "杨勇"
+        ],
+        "places": [
+          "仁寿宫",
+          "长安"
+        ],
+        "topics": [
+          "皇位",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0605-grand-canal",
+        "year": 604,
+        "date": "大业元年起",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "通济渠等运河工程展开",
+        "summary": "隋廷开凿通济渠并连接既有河道，随后继续推进永济渠、江南河等工程，逐步连接黄河、淮河与江南。",
+        "people": [
+          "杨广",
+          "宇文恺"
+        ],
+        "places": [
+          "黄河",
+          "淮河",
+          "江都",
+          "江南"
+        ],
+        "topics": [
+          "水利",
+          "交通",
+          "财政"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0605-dongdu",
+        "year": 605,
+        "date": "大业元年",
+        "temporal": {
+          "start": {
+            "year": 605,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "营建东都洛阳",
+        "summary": "隋炀帝下诏营建东京洛阳，宇文恺等负责城市与宫殿规划；洛阳成为连接关中、河北和江淮的政治交通枢纽。",
+        "people": [
+          "杨广",
+          "宇文恺"
+        ],
+        "places": [
+          "洛阳",
+          "黄河流域"
+        ],
+        "topics": [
+          "城市",
+          "制度",
+          "工程"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0606-yangdi-expedition-tuyuhun-second",
+        "year": 606,
+        "date": "隋大业二年（606年）",
+        "temporal": {
+          "start": {
+            "year": 606,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋炀帝在洛阳大会各国使臣",
+        "summary": "隋炀帝在洛阳召集藩属与各国使臣，组织百戏表演和商贸活动；裴矩参与联络西域商人与使团。",
+        "people": [
+          "杨广",
+          "裴矩"
+        ],
+        "places": [
+          "洛阳"
+        ],
+        "topics": [
+          "隋朝",
+          "炀帝",
+          "万国来朝"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0607-jun-county-reform",
+        "year": 607,
+        "date": "大业三年",
+        "temporal": {
+          "start": {
+            "year": 607,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋炀帝改州为郡，调整地方官名",
+        "summary": "隋炀帝认为州郡并置的名称和属官层级繁复，命尚书省清点各州辖县、户口与官员名籍，准备统一地方行政称谓；诏书将州改称郡，刺史改称太守，郡丞、郡尉等属官依新的官制受命，原州治继续承担文书、仓储和司法事务；各郡将户籍、租调和兵役材料改用郡名上报，中央通过尚书省汇总数字，以同一套名称统辖原有州县网络。",
+        "people": [
+          "杨广"
+        ],
+        "places": [
+          "东都洛阳",
+          "各州郡",
+          "尚书省"
+        ],
+        "topics": [
+          "地方行政",
+          "官制",
+          "制度"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0608-tuyuhun",
+        "year": 608,
+        "date": "大业四年",
+        "temporal": {
+          "start": {
+            "year": 608,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋军进攻吐谷浑，河湟与西域通道重组",
+        "summary": "隋军进入河湟及吐谷浑地区，慕容伏允败走，隋试图以郡县和军镇经营通向西域的交通。",
+        "people": [
+          "杨广",
+          "慕容伏允"
+        ],
+        "places": [
+          "河湟",
+          "青海",
+          "吐谷浑"
+        ],
+        "topics": [
+          "边疆",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0610-dongdu-grand-canal",
+        "year": 610,
+        "date": "隋大业六年（610年）",
+        "temporal": {
+          "start": {
+            "year": 610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "通济渠邗沟全部贯通",
+        "summary": "隋炀帝命开凿通济渠与邗沟（山阳渎），将洛阳与江都（扬州）以运河连接起来；运河全长两千余里，成为南北交通大动脉。",
+        "people": [
+          "杨广",
+          "宇文恺"
+        ],
+        "places": [
+          "洛阳",
+          "江都",
+          "通济渠"
+        ],
+        "topics": [
+          "隋朝",
+          "运河",
+          "工程"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0610-liuqiu-expedition",
+        "year": 610,
+        "date": "大业六年春",
+        "temporal": {
+          "start": {
+            "year": 610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "陈棱率舟师至流求，掠还俘获",
+        "summary": "隋炀帝得知流求不遣使入朝，命虎贲郎将陈棱和朝请大夫张镇周在东南沿海集结舟师，准备横渡海峡；舰队自义安等港出发，抵达流求后与当地守卫交战，焚毁聚落并俘获男女，首领未能被军队拘获；陈棱把俘获者和所得物品带回京师，兵部与朝廷据战报叙功，此次航海军事行动以掳掠返航收束，未建立持续驻防。",
+        "people": [
+          "杨广",
+          "陈棱",
+          "张镇周"
+        ],
+        "places": [
+          "义安",
+          "东南沿海",
+          "流求",
+          "东都洛阳"
+        ],
+        "topics": [
+          "海军",
+          "海外",
+          "军事"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0611-wangbo-uprising",
+        "year": 611,
+        "date": "大业七年春",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "王薄据长白山起兵，作《无向辽东浪死歌》",
+        "summary": "隋廷征发山东民众赴辽东服役，齐郡邹平人王薄在长白山聚集逃役者，以歌辞指陈徭役与远征之苦；王薄部众在山泽间往来，袭扰地方道路，郡县守令增派差役守仓巡道，并把姓名和人数报送朝廷；隋炀帝仍命地方官追捕首领、催办征发，逃亡者继续投向山寨，这一支起兵由具体征役压力触发而未能被初期官军迅速消散。",
+        "people": [
+          "杨广",
+          "王薄"
+        ],
+        "places": [
+          "长白山",
+          "齐郡",
+          "邹平",
+          "辽东"
+        ],
+        "topics": [
+          "民变",
+          "徭役",
+          "隋末"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0612-gaoli-first",
+        "year": 611,
+        "date": "大业八年",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "第一次征高句丽，隋军围辽东而退",
+        "summary": "隋炀帝大举征高句丽，隋军围攻辽东城并进至平壤方向，因行军、补给和战场抵抗等问题退兵。",
+        "people": [
+          "杨广",
+          "高元"
+        ],
+        "places": [
+          "辽东",
+          "平壤",
+          "大同江"
+        ],
+        "topics": [
+          "战争",
+          "边疆"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0612-yang-xuangan-second",
+        "year": 612,
+        "date": "隋大业八年（612年）",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋军征高句丽惨败于萨水",
+        "summary": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治动摇。",
+        "people": [
+          "杨广",
+          "乙支文德"
+        ],
+        "places": [
+          "萨水",
+          "高句丽",
+          "辽东"
+        ],
+        "topics": [
+          "隋朝",
+          "高句丽",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0613-yangxuangan",
+        "year": 613,
+        "date": "大业九年",
+        "temporal": {
+          "start": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "杨玄感起兵，隋军征高句丽期间爆发内乱",
+        "summary": "杨玄感在黎阳起兵，向洛阳进军；隋廷从高句丽战线调军回救，叛乱被平定，但中央动员和政治信任受到冲击。",
+        "people": [
+          "杨玄感",
+          "杨广"
+        ],
+        "places": [
+          "黎阳",
+          "洛阳",
+          "弘农"
+        ],
+        "topics": [
+          "内乱",
+          "战争",
+          "政治"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0614-gaoli-third-peace",
+        "year": 614,
+        "date": "隋大业十年（614年）",
+        "temporal": {
+          "start": {
+            "year": 614,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "第三次征高句丽以和议收场",
+        "summary": "隋炀帝第三次征高句丽，高句丽王高元因连年战争国力耗竭，遣使请降；炀帝以此为台阶下令班师，但隋朝内部民变已成燎原之势。",
+        "people": [
+          "杨广",
+          "高元"
+        ],
+        "places": [
+          "高句丽",
+          "辽东",
+          "涿郡"
+        ],
+        "topics": [
+          "隋朝",
+          "高句丽",
+          "和议",
+          "战争",
+          "外交"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
+      },
+      {
+        "id": "sui-0615-yanmen-siege",
+        "year": 615,
+        "date": "大业十一年八月",
+        "temporal": {
+          "start": {
+            "year": 615,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "始毕可汗围雁门，隋炀帝突围南返",
+        "summary": "隋炀帝北巡至雁门郡时，始毕可汗率突厥骑兵包围郡城，随驾官军仓促闭门，地方守军以城垣和储粮固守；萧皇后亲属义成公主向始毕谎称北方有急，朝廷又令各郡举烽驰援，围城部队因而出现撤离机会；杨广在援军未全面交战前离开雁门南返，随驾官员清点损失并继续向州郡发令，突厥围城构成的直接危机至此结束。",
+        "people": [
+          "杨广",
+          "始毕可汗",
+          "义成公主",
+          "萧皇后"
+        ],
+        "places": [
+          "雁门郡",
+          "代州",
+          "北方边塞"
+        ],
+        "topics": [
+          "突厥",
+          "围城",
+          "隋末"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0616-wagang",
+        "year": 616,
+        "date": "大业十二年",
+        "temporal": {
+          "start": {
+            "year": 616,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "瓦岗军壮大，隋末群雄格局成形",
+        "summary": "李密进入瓦岗军并逐步取得领导地位，瓦岗势力控制河南部分交通与仓储，隋廷在中原的基层控制松动。",
+        "people": [
+          "李密",
+          "杨广"
+        ],
+        "places": [
+          "瓦岗",
+          "荥阳",
+          "河南"
+        ],
+        "topics": [
+          "群雄",
+          "战争",
+          "财政"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0618-jiangdu-coup",
+        "year": 616,
+        "date": "大业十四年·三月",
+        "temporal": {
+          "start": {
+            "year": 616,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "江都政变，宇文化及弑杀杨广",
+        "summary": "隋炀帝在江都被宇文化及等禁军将领发动政变杀害，隋廷失去实际统治核心，群雄争夺进入最后阶段。",
+        "people": [
+          "杨广",
+          "宇文化及"
+        ],
+        "places": [
+          "江都",
+          "江都宫"
+        ],
+        "topics": [
+          "政变",
+          "隋亡"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "process",
+        "processCount": 6
+      },
+      {
+        "id": "sui-0617-wagang-luokou",
+        "year": 617,
+        "date": "大业十三年春",
+        "temporal": {
+          "start": {
+            "year": 617,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "瓦岗军夺取洛口仓，李密称魏公",
+        "summary": "李密与翟让率瓦岗军攻取洛口仓，开仓吸纳饥民并设置政权机构，洛阳与运河粮运受到直接威胁。",
+        "people": [
+          "李密",
+          "杨广",
+          "翟让"
+        ],
+        "places": [
+          "洛口仓",
+          "洛阳",
+          "通济渠",
+          "瓦岗",
+          "荥阳"
+        ],
+        "topics": [
+          "瓦岗",
+          "粮运",
+          "民变"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      },
+      {
+        "id": "sui-0618-yuwen-north",
+        "year": 618,
+        "date": "大业十四年夏秋",
+        "temporal": {
+          "start": {
+            "year": 618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "宇文化及挟江都军北上，隋末力量再分流",
+        "summary": "弑杀杨广后，宇文化及拥立杨浩并率骁果军北上；军队在河南、河北连续作战和离散，江都集团未能重建中央。",
+        "people": [
+          "宇文化及",
+          "杨广"
+        ],
+        "places": [
+          "江都",
+          "彭城",
+          "魏县"
+        ],
+        "topics": [
+          "政变",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-sui-582-d169e63ac598": {
+    "profile": {
+      "id": "completion-sui-582-d169e63ac598",
+      "name": "佗钵可汗",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "佗钵可汗在本库Sui时间线中参与隋文帝与突厥和亲等节点。",
+      "arc": "故事线从\"隋文帝与突厥和亲\"延伸到\"隋文帝与突厥和亲\"。"
+    },
+    "detail": {
+      "id": "completion-sui-582-d169e63ac598",
+      "lifespan": "史料活动期：582—582",
+      "origin": "主要活动空间见长安；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "隋朝",
+        "突厥",
+        "和亲"
+      ],
+      "lifeStages": [
+        {
+          "years": "582年",
+          "title": "进入\"隋文帝与突厥和亲\"",
+          "text": "隋文帝以宗室女安义公主嫁突厥佗钵可汗，以和亲之策暂时稳定北部边境；但突厥内部四可汗并立，对隋威胁仍未消除。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "佗钵可汗的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "582年",
+          "title": "故事线当前终点：隋文帝与突厥和亲",
+          "text": "隋文帝以宗室女安义公主嫁突厥佗钵可汗，以和亲之策暂时稳定北部边境；但突厥内部四可汗并立，对隋威胁仍未消除。"
+        }
+      ],
+      "legacy": "佗钵可汗在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0582-embassy-to-tujue",
+        "year": 582,
+        "date": "隋开皇二年（582年）",
+        "temporal": {
+          "start": {
+            "year": 582,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝与突厥和亲",
+        "summary": "隋文帝以宗室女安义公主嫁突厥佗钵可汗，以和亲之策暂时稳定北部边境；但突厥内部四可汗并立，对隋威胁仍未消除。",
+        "people": [
+          "杨坚",
+          "佗钵可汗"
+        ],
+        "places": [
+          "长安",
+          "北方"
+        ],
+        "topics": [
+          "隋朝",
+          "突厥",
+          "和亲"
+        ],
+        "sourceCount": 2,
+        "major": false,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-sui-597-8e41b90836c8": {
+    "profile": {
+      "id": "completion-sui-597-8e41b90836c8",
+      "name": "虞庆则",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "虞庆则在本库Sui时间线中参与隋文帝猜忌功臣等节点。",
+      "arc": "故事线从\"隋文帝猜忌功臣\"延伸到\"隋文帝猜忌功臣\"。"
+    },
+    "detail": {
+      "id": "completion-sui-597-8e41b90836c8",
+      "lifespan": "史料活动期：597—597",
+      "origin": "主要活动空间见长安；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "隋朝",
+        "功臣",
+        "猜忌"
+      ],
+      "lifeStages": [
+        {
+          "years": "597年",
+          "title": "进入\"隋文帝猜忌功臣\"",
+          "text": "隋文帝晚年日益猜忌，虞庆则、史万岁等功臣相继被诛杀；政治气氛由开皇初年的宽厚转为严酷。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "虞庆则的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "597年",
+          "title": "故事线当前终点：隋文帝猜忌功臣",
+          "text": "隋文帝晚年日益猜忌，虞庆则、史万岁等功臣相继被诛杀；政治气氛由开皇初年的宽厚转为严酷。"
+        }
+      ],
+      "legacy": "虞庆则在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0597-wendi-paranoia",
+        "year": 597,
+        "date": "隋开皇十七年（597年）",
+        "temporal": {
+          "start": {
+            "year": 597,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝猜忌日深，功臣虞庆则史万岁被杀",
+        "summary": "隋文帝晚年猜忌心加重，虞庆则、史万岁等开国功臣相继被诛杀；朝臣人人自危，政治气氛由宽转酷。",
+        "people": [
+          "杨坚",
+          "虞庆则",
+          "史万岁"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "功臣",
+          "猜忌"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-sui-597-656f01a690b5": {
+    "profile": {
+      "id": "completion-sui-597-656f01a690b5",
+      "name": "史万岁",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "史万岁在本库Sui时间线中参与隋文帝猜忌功臣等节点。",
+      "arc": "故事线从\"隋文帝猜忌功臣\"延伸到\"隋文帝猜忌功臣\"。"
+    },
+    "detail": {
+      "id": "completion-sui-597-656f01a690b5",
+      "lifespan": "史料活动期：597—597",
+      "origin": "主要活动空间见长安；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "隋朝",
+        "功臣",
+        "猜忌"
+      ],
+      "lifeStages": [
+        {
+          "years": "597年",
+          "title": "进入\"隋文帝猜忌功臣\"",
+          "text": "隋文帝晚年日益猜忌，虞庆则、史万岁等功臣相继被诛杀；政治气氛由开皇初年的宽厚转为严酷。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "史万岁的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "597年",
+          "title": "故事线当前终点：隋文帝猜忌功臣",
+          "text": "隋文帝晚年日益猜忌，虞庆则、史万岁等功臣相继被诛杀；政治气氛由开皇初年的宽厚转为严酷。"
+        }
+      ],
+      "legacy": "史万岁在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0597-wendi-paranoia",
+        "year": 597,
+        "date": "隋开皇十七年（597年）",
+        "temporal": {
+          "start": {
+            "year": 597,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋文帝猜忌日深，功臣虞庆则史万岁被杀",
+        "summary": "隋文帝晚年猜忌心加重，虞庆则、史万岁等开国功臣相继被诛杀；朝臣人人自危，政治气氛由宽转酷。",
+        "people": [
+          "杨坚",
+          "虞庆则",
+          "史万岁"
+        ],
+        "places": [
+          "长安"
+        ],
+        "topics": [
+          "隋朝",
+          "功臣",
+          "猜忌"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-sui-601-4807a2f36052": {
+    "profile": {
+      "id": "completion-sui-601-4807a2f36052",
+      "name": "高阳",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "高阳在本库Sui时间线中参与高句丽不服隋诏等节点。",
+      "arc": "故事线从\"高句丽不服隋诏\"延伸到\"高句丽不服隋诏\"。"
+    },
+    "detail": {
+      "id": "completion-sui-601-4807a2f36052",
+      "lifespan": "史料活动期：601—601",
+      "origin": "主要活动空间见高句丽；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "高句丽",
+        "隋朝",
+        "外交"
+      ],
+      "lifeStages": [
+        {
+          "years": "601年",
+          "title": "进入\"高句丽不服隋诏\"",
+          "text": "高句丽王高阳入朝后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化，为后来隋丽战争埋下伏笔。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "高阳的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "601年",
+          "title": "故事线当前终点：高句丽不服隋诏",
+          "text": "高句丽王高阳入朝后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化，为后来隋丽战争埋下伏笔。"
+        }
+      ],
+      "legacy": "高阳在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0601-gaoli-tension",
+        "year": 601,
+        "date": "隋仁寿元年（601年）",
+        "temporal": {
+          "start": {
+            "year": 601,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "高句丽王高元朝隋后归国整军备战",
+        "summary": "高句丽王高阳入隋朝见后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化。",
+        "people": [
+          "高阳",
+          "杨坚"
+        ],
+        "places": [
+          "高句丽"
+        ],
+        "topics": [
+          "高句丽",
+          "隋朝",
+          "外交"
+        ],
+        "sourceCount": 3,
+        "major": false,
+        "kind": "point",
+        "regimeIds": [
+          "sui"
+        ]
+      }
+    ],
+    "processActions": [],
+    "connections": []
+  },
+  "completion-sui-612-65461e025d15": {
+    "profile": {
+      "id": "completion-sui-612-65461e025d15",
+      "name": "乙支文德",
+      "period": "Sui",
+      "identity": "Sui时期政治、军事或社会事件参与者",
+      "bio": "乙支文德在本库Sui时间线中参与隋军征高句丽惨败于萨水等节点。",
+      "arc": "故事线从\"隋军征高句丽惨败于萨水\"延伸到\"隋军征高句丽惨败于萨水\"。"
+    },
+    "detail": {
+      "id": "completion-sui-612-65461e025d15",
+      "lifespan": "史料活动期：612—612",
+      "origin": "主要活动空间见萨水；籍贯或出生信息不足时不作推定。",
+      "roles": [
+        "Sui时期政治、军事或社会事件参与者",
+        "隋朝",
+        "高句丽",
+        "战争"
+      ],
+      "lifeStages": [
+        {
+          "years": "612年",
+          "title": "进入\"隋军征高句丽惨败于萨水\"",
+          "text": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治由此动摇。"
+        },
+        {
+          "years": "事件推进中",
+          "title": "行动与选择",
+          "text": "乙支文德的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。"
+        },
+        {
+          "years": "612年",
+          "title": "故事线当前终点：隋军征高句丽惨败于萨水",
+          "text": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治由此动摇。"
+        }
+      ],
+      "legacy": "乙支文德在本站的意义由其参与的具体事件链呈现。",
+      "sourceNote": "主要依据相关正史及《资治通鉴》；人物页与事件页使用同一证据边界。"
+    },
+    "story": [
+      {
+        "id": "sui-0612-yang-xuangan-second",
+        "year": 612,
+        "date": "隋大业八年（612年）",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "title": "隋军征高句丽惨败于萨水",
+        "summary": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治动摇。",
+        "people": [
+          "杨广",
+          "乙支文德"
+        ],
+        "places": [
+          "萨水",
+          "高句丽",
+          "辽东"
+        ],
+        "topics": [
+          "隋朝",
+          "高句丽",
+          "战争"
+        ],
+        "sourceCount": 2,
+        "major": true,
+        "kind": "point"
+      }
+    ],
+    "processActions": [],
+    "connections": []
   }
 }

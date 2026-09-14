@@ -1,0 +1,6057 @@
+{
+  "version": 2,
+  "identityRule": "time + primaryActors + coreAction + actionObject + immediateResult; distinctRelations bind both current identity fingerprints",
+  "sameOccurrence": [
+    {
+      "canonicalId": "three-kingdoms-0228-jieting-defeat-and-command-accountability",
+      "removedId": "three-kingdoms-0228-jie-ting-zhi-bai",
+      "reason": "两条均描述228年第一次北伐中马谡失守街亭、蜀军撤回及诸葛亮自贬，核心行动和直接结果相同。"
+    },
+    {
+      "canonicalId": "southern-northern-dynasties-0439-north-unified",
+      "removedId": "jin-sixteen-kingdoms-0439-bei-wei-tong-yi",
+      "reason": "两条均描述439年北魏攻取姑臧、北凉灭亡及北方政局统一，保留南北朝分片的权威记录。"
+    },
+    {
+      "canonicalId": "sui-0588-chen-di-captured-detail",
+      "removedId": "southern-northern-dynasties-0588-sui-preparation",
+      "reason": "两条均描述588年隋文帝下诏伐陈并任命杨广统军的同一次动员，保留隋分片记录。"
+    },
+    {
+      "canonicalId": "song-0969-song-beifa-beihan-fail",
+      "removedId": "five-dynasties-968-song-beifa-beihan",
+      "reason": "两条均描述宋太祖开宝二年亲征北汉并从太原撤军，968年记录的锚点年有误。"
+    },
+    {
+      "canonicalId": "five-dynasties-0978-wuyue",
+      "removedId": "song-0978-wuyue-submission",
+      "reason": "两条过程均描述978年钱俶入朝、纳土和宋廷接收两浙，子事件链相同，保留吴越终结所在分片的记录。"
+    },
+    {
+      "canonicalId": "liao-1125-fall",
+      "removedId": "jin-1125-tianzuo-beifu",
+      "reason": "两条均描述1125年天祚帝在应州附近被完颜娄室等俘获及辽帝国统治终结。"
+    },
+    {
+      "canonicalId": "song-1125-jin-first-siege",
+      "removedId": "jin-1126-first-kaifeng",
+      "reason": "两条均描述1125年末至1126年初金军第一次进抵开封、宋廷议和和金军退兵。"
+    },
+    {
+      "canonicalId": "jin-1217-jin-nanfa",
+      "removedId": "song-1217-quanmengmiejin",
+      "reason": "宋分片条目的标题错误地并入蒙古灭金，正文实际仍是1217年金军南侵，与金分片记录相同。"
+    },
+    {
+      "canonicalId": "ming-1619-saerhu",
+      "removedId": "qing-1619-saerhu",
+      "reason": "两条均描述1619年明军四路进攻后金及萨尔浒战败，字段和正文重复。"
+    },
+    {
+      "canonicalId": "ming-1622-guangning",
+      "removedId": "qing-1622-guangning",
+      "reason": "两条均描述1622年后金进攻、明军西平与广宁防线崩溃及撤入山海关。"
+    },
+    {
+      "canonicalId": "ming-1642-songjin",
+      "removedId": "qing-1642-songjin",
+      "reason": "两条均描述松山被破、洪承畴被俘及锦州祖大寿出降的同一战役收束。"
+    },
+    {
+      "canonicalId": "ming-1648-李成栋叛清复明",
+      "removedId": "qing-1647-李成栋叛清复明",
+      "reason": "两条均描述李成栋在广东归附永历政权；事件发生于永历二年即1648年，1647年锚点错误。"
+    },
+    {
+      "canonicalId": "liao-0920-khitan-law",
+      "removedId": "liao-916-yelu-abaoji-writing",
+      "reason": "两条都描述耶律阿保机命人创制契丹大字；《辽史》将该事系于天赞元年（920），故保留重锚后的920年记录。"
+    },
+    {
+      "canonicalId": "liao-0920-khitan-law",
+      "removedId": "liao-0917-khitan-writing",
+      "reason": "两条都描述同一次契丹大字创制；917年记录与《辽史》所系天赞元年不合，合并到920年权威记录。"
+    },
+    {
+      "canonicalId": "liao-0951-shizong-assassinated-muzong-accession",
+      "removedId": "liao-952-muzong-rule",
+      "reason": "后者的正文实际叙述耶律璟在世宗遇弑后即位，与951年火神淀夜变及穆宗入继属于同一继承事件，952年锚点错误。"
+    },
+    {
+      "canonicalId": "liao-1055-yelu-daozong-accession",
+      "removedId": "liao-1055-daozong-rule",
+      "reason": "两条均以1055年兴宗去世、耶律洪基即位为核心，前者保留了可定位的即位行动，后者只是同一事实的概括性重复。"
+    },
+    {
+      "canonicalId": "liao-1077-yixin-frames-heir",
+      "removedId": "liao-1077-yixin-power",
+      "reason": "两条均围绕1077年耶律乙辛控制枢密与近侍、构陷太子耶律濬的同一宫廷案件，保留事实链更完整的前者。"
+    },
+    {
+      "canonicalId": "liao-1042-fubi-northern-mission",
+      "removedId": "liao-1042-qingli",
+      "reason": "两条均描述1042年辽兴宗以增币要求施压、富弼交涉和宋辽议定新增岁币，保留定位更明确的重熙增币记录。"
+    },
+    {
+      "canonicalId": "song-1102-yuanyou-party-tablet",
+      "removedId": "song-1102-caijing-zhuanquan",
+      "reason": "两条均以1102年为时间锚点，摘要分别记载“宋徽宗即位后，朝廷围绕新旧党争重新划分官员的政治资格；崇宁元年，蔡京等人主张把元祐时期的反对者以名籍形式固定下来…”与“蔡京入相后，与童贯等结成权力集团，将元祐党籍碑立于端礼门，排斥司马光、苏轼等旧党及其家属；同时大兴土木，进奉花石…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-1102-yuanyou-party-tablet",
+      "removedId": "song-1102-yuan-you-dangji",
+      "reason": "两条均以1102年为时间锚点，摘要分别记载“宋徽宗即位后，朝廷围绕新旧党争重新划分官员的政治资格；崇宁元年，蔡京等人主张把元祐时期的反对者以名籍形式固定下来…”与“蔡京入相后，与童贯等结成权力集团，将元祐党籍碑立于端礼门，排斥司马光、苏轼等旧党及其家属；同时大兴土木，进奉花石…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial",
+      "removedId": "three-kingdoms-0227-chu-shi-biao",
+      "reason": "两条均以227年为时间锚点，摘要分别记载“227年，诸葛亮率蜀汉诸军北驻汉中，把后方整备转化为北伐前沿部署；他命张裔、蒋琬统留府事；临行前，他向刘禅上表；…”与“227年，诸葛亮率诸军北驻汉中，临行上《出师表》于刘禅；表文要求宫府赏罚一致、任用郭攸之、费祎、董允等人，并推举…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "sui-0597-wendi-paranoia",
+      "removedId": "sui-0597-wendi-suspects",
+      "reason": "两条均以597年为时间锚点，摘要分别记载“隋文帝晚年猜忌心加重，虞庆则、史万岁等开国功臣相继被诛杀；朝臣人人自危，政治气氛由宽转酷。”与“隋文帝晚年日益猜忌，虞庆则、史万岁等功臣相继被诛杀；政治气氛由开皇初年的宽厚转为严酷。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "sui-0601-gaoli-tension",
+      "removedId": "sui-0601-gaoli-envoy",
+      "reason": "两条均以601年为时间锚点，摘要分别记载“高句丽王高阳入隋朝见后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化。”与“高句丽王高阳入朝后归国，随即整军备战，对隋廷命令阳奉阴违；隋丽关系逐渐恶化，为后来隋丽战争埋下伏笔。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "southern-northern-dynasties-0439-north-unified",
+      "removedId": "jin-sixteen-kingdoms-0439-northern-liang-fall",
+      "reason": "两条均以439年为时间锚点，摘要分别记载“439年六月，北魏太武帝拓跋焘发兵进攻北凉，八月越过贺兰山，进抵北凉都城姑臧。九月，北凉王沮渠牧犍率文武出降，魏…”与“沮渠牧犍继承北凉后据守姑臧，河西虽有城郭与绿洲资源，却难以长期抵挡北魏集中的骑兵和攻城力量；拓跋焘命军西征，北魏…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "qing-1616-later-jin-tianming",
+      "removedId": "ming-1616-nurhaci",
+      "reason": "两条均以1616年为时间锚点，摘要分别记载“建州女真各部经过长期兼并后，努尔哈赤控制赫图阿拉周边的兵员、城寨和贡赋；他以可汗身份建立后金，建元天命，并将八旗…”与“努尔哈赤在赫图阿拉称汗，建立后金，建元天命；后金对明战争进入新的阶段。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "yuan-1271-great-yuan",
+      "removedId": "song-1271-yuan",
+      "reason": "两条均以1271年为时间锚点，摘要分别记载“忽必烈依据《易经》“大哉乾元”建国号大元，把此前的大蒙古国汗廷进一步改造为面向中原王朝治理的国家。”与“忽必烈颁建国号诏，国号改为“大元”；此举是蒙古统治制度与中原帝国名号的重组。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "sui-0581-establishment",
+      "removedId": "sui-0581-becomes-emperor",
+      "reason": "两条均以581年为时间锚点，摘要分别记载“杨坚接受周静帝宇文阐禅让，在长安即皇帝位，改国号为隋；新朝承接北周的中央与州县框架。”与“北周静帝宇文阐下诏禅位，杨坚入宫改穿皇帝服饰，正式即皇帝位，国号隋，改元开皇，是为隋文帝。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "sui-0581-establishment",
+      "removedId": "southern-northern-dynasties-0581-sui",
+      "reason": "两条均以581年为时间锚点，摘要分别记载“杨坚接受周静帝宇文阐禅让，在长安即皇帝位，改国号为隋；新朝承接北周的中央与州县框架。”与“北周宣帝死后杨坚以外戚身份辅政并镇压反对力量；周静帝禅位；杨坚建立隋朝并开始重整北方官制。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "sui-0614-gaoli-third-peace",
+      "removedId": "sui-0614-gaoli-second",
+      "reason": "两条均以614年为时间锚点，摘要分别记载“隋炀帝第三次征高句丽，高句丽王高元因连年战争国力耗竭，遣使请降；炀帝以此为台阶下令班师，但隋朝内部民变已成燎原之…”与“隋炀帝再次征高句丽，高句丽王高元遣使请降并送还相关人员，隋廷接受阶段性和议，远征未形成稳定战略结局。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "ming-1524-大礼议廷杖",
+      "removedId": "ming-1524-da-li-yi",
+      "reason": "两条均以1524年为时间锚点，摘要分别记载“嘉靖帝在大礼议中廷杖群臣；多名官员受伤或被杀；皇权与官僚集团矛盾激化。”与“嘉靖帝坚持尊崇生父兴献王为帝，朝臣杨廷和等反对；左顺门前百官伏阙哭谏，嘉靖帝下令廷杖，杖死多人。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "western-xia-1227-zhongxing-touxiang",
+      "removedId": "western-xia-1227-fall",
+      "reason": "两条均以1227年为时间锚点，摘要分别记载“中兴府被围半年后粮尽力竭，城中又遭瘟疫；夏末帝李睍出降后被杀，立国189年的西夏王朝至此灭亡。”与“西夏多次拒绝或无力配合蒙古西征，蒙古军回师持续攻城；中兴府在饥疫与围困中投降；夏末帝被杀，西夏政权终结。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "southern-northern-dynasties-0420-liusong",
+      "removedId": "jin-sixteen-kingdoms-0420-liuyu",
+      "reason": "两条均以420年为时间锚点，摘要分别记载“刘裕凭北府军功控制东晋中枢；晋恭帝禅位后刘裕在建康称帝；南朝政权开始。”与“刘裕在平定桓玄、北伐南燕与后秦后掌握东晋军政；晋恭帝被迫禅让；刘裕建立刘宋，东晋终结。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-1161-wanyanliang-beifa",
+      "removedId": "song-1161-caishi",
+      "reason": "两条均以1161年为时间锚点，摘要分别记载“金帝完颜亮调兵六十万四路南侵，在采石遭虞允文指挥的宋军阻击；金军未能渡江，随后完颜亮在瓜洲被部下缢杀，南侵以失败…”与“金帝完颜亮南侵至长江北岸，虞允文在采石整合宋军水陆防御，金军未能成功渡江，随后内部发生兵变。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-1161-wanyanliang-beifa",
+      "removedId": "jin-1161-caishi",
+      "reason": "两条均以1161年为时间锚点，摘要分别记载“金帝完颜亮调兵六十万四路南侵，在采石遭虞允文指挥的宋军阻击；金军未能渡江，随后完颜亮在瓜洲被部下缢杀，南侵以失败…”与“完颜亮发动大规模南侵，金军推进到长江北岸；宋军在采石以水军和火器阻止渡江；金国内另立世宗，完颜亮随后在军中被杀。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-0960-chenqiao",
+      "removedId": "five-dynasties-0960-chenqiao",
+      "reason": "两条均以960年为时间锚点，摘要分别记载“后周禁军北上途中在陈桥拥立赵匡胤；赵匡胤返抵开封，后周恭帝下诏禅位，赵匡胤即皇帝位并改国号为宋。”与“赵匡胤率禁军北上途中在陈桥被军中将领拥立，返抵开封后接受后周恭帝禅位，建立宋朝并改元建隆。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-0976-succession",
+      "removedId": "five-dynasties-976-song-taizong-jiwei",
+      "reason": "两条均以976年为时间锚点，摘要分别记载“赵匡胤在开封宫中去世，其弟赵光义随即即位；皇位由兄传弟成为宋初统一进程与宗室政治的新转折。”与“宋太祖赵匡胤在万岁殿暴卒，其弟赵光义即皇帝位；关于太祖死因，史称烛影斧声之疑；赵光义即位后，命弟赵廷美为开封尹，…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "qing-1685-yakesa",
+      "removedId": "qing-1685-清军攻雅克萨",
+      "reason": "两条均以1685年为时间锚点，摘要分别记载“康熙帝命彭春等率军攻雅克萨，击败沙俄守军；清军焚毁雅克萨城后撤退，但俄人很快又重占。”与“清军攻雅克萨；俄军投降；清俄开始谈判。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "qing-1905-abolition-imperial-examinations",
+      "removedId": "qing-1905-废除科举",
+      "reason": "两条均以1905年为时间锚点，摘要分别记载“清末新政推行学堂后，朝廷原拟逐科减少乡试、会试中额，希望让传统取士与新式教育逐步转换；袁世凯、张之洞等督抚认为科…”与“清廷下诏废除科举；延续千年的科举制度终结；新式教育兴起。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "five-dynasties-0911-li-cunxu-baixiang",
+      "removedId": "five-dynasties-0911-li-cunxu-first",
+      "reason": "两条均以911年为时间锚点，摘要分别记载“911年正月，晋王李存勖应赵王王镕求援进至柏乡。周德威、史建瑭和李嗣源以骑兵逼近梁营诱其出战，双方转战至高邑南、…”与“李存勖在柏乡大败后梁军，斩首二万级；此战使后梁军元气大伤，晋军声威大振。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-1093-gaotaihou-death-zhezong-rule",
+      "removedId": "song-1093-gaotaihou-death",
+      "reason": "两条均以1093年为时间锚点，摘要分别记载“1093年九月，高太后在开封去世；宋哲宗赵煦亲临丧礼并收回帘前裁决权；吕大防等元祐宰执失去太后支持；哲宗命中书照…”与“高太后去世，宋哲宗赵煦开始亲政；哲宗召回章惇等新党官员，开始调整元祐时期的政策；高太后去世后，北宋政治格局从太后…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "yuan-1279-yamen",
+      "removedId": "song-1279-yamen",
+      "reason": "两条均以1279年为时间锚点，摘要分别记载“张弘范所率元军在崖山围攻宋军船队，陆秀夫负幼帝赵昺投海，南宋最后的行朝覆亡。”与“元军在崖山海域击败宋军船队，陆秀夫负幼帝赵昺投海，流亡朝廷至此终结。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-0979-northern-han",
+      "removedId": "five-dynasties-0979-northern-han",
+      "reason": "两条均以979年为时间锚点，摘要分别记载“宋太宗集中兵力围攻太原并阻断辽援，北汉主刘继元出降；河东政权终结，宋廷开始接收太原及周边州县。”与“宋太宗围攻太原，北汉主刘继元在辽援受阻后出降；宋军随即转攻幽州却在高梁河失败。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "western-xia-1170-renxiaos-executes-rendejing",
+      "removedId": "western-xia-1170-ren-de-jing-fengguo",
+      "reason": "两条均以1170年为时间锚点，摘要分别记载“西夏仁宗李仁孝在位时，任得敬以长期掌兵和相权积累影响，逐步压迫宗室与朝廷；大定十年，任得敬要求分取西南路及灵州一…”与“任得敬胁迫李仁孝分国为楚，因金世宗拒绝册封而未遂；李仁孝在金朝支持下诛杀任得敬，避免了西夏的分裂。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0249-gao-ping-ling-zhi-bian",
+      "removedId": "three-kingdoms-0249-gaopingling",
+      "reason": "两条均以249年为时间锚点，摘要分别记载“249年正月，曹爽与弟曹羲、曹训、曹彦从魏帝曹芳谒高平陵；司马懿与子司马师、司马昭谋诛曹爽；以太后令召司徒高柔行…”与“曹爽陪魏帝曹芳出洛阳祭陵，司马懿在都城发动政变；他控制武库与宫门并迫使曹爽交权；曹爽集团被诛，司马氏掌握魏廷实权…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-1162-gaozong-cedes-to-xiaozong",
+      "removedId": "song-1162-deshou-gong-internal-cession",
+      "reason": "两条均以1162年为时间锚点，摘要分别记载“绍兴三十二年，高宗赵构以年老倦勤为由，先命两府起草传位诏书，决定把皇位交给皇太子赵昚；朝廷围绕受禅礼安排百官、宫…”与“1162年六月，宋高宗在临安下诏立赵昚为皇太子；同月举行内禅，赵昚即位为宋孝宗；高宗称太上皇，移居德寿宫；张浚、…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "qing-1689-treaty-of-nerchinsk",
+      "removedId": "qing-1689-nerchinsk-trilingual-treaty",
+      "reason": "两条均以1689年为时间锚点，摘要分别记载“康熙二十八年，清廷为处置黑龙江上游雅克萨争端，命索额图、佟国纲等赴尼布楚与俄国使臣戈洛文会谈；清方把雅克萨反复筑…”与“1689年七月，索额图率清使到尼布楚；俄使戈洛文提出保留雅克萨周边利益；双方以满文、拉丁文、俄文文本议定边界；清…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-0975-nantang",
+      "removedId": "five-dynasties-0975-southern-tang",
+      "reason": "两条均以975年为时间锚点，摘要分别记载“宋军围攻金陵，南唐后主李煜出降；江南主要割据政权终结，宋朝获得富庶而复杂的江南财政与文化区域。”与“宋军渡江围攻金陵，南唐后主李煜出降；南唐政权结束，江南财赋与官僚逐步并入宋。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0258-zhuge-dan-bai-wang",
+      "removedId": "three-kingdoms-0258-sima-zhao",
+      "reason": "两条均以258年为时间锚点，摘要分别记载“258年，司马昭调集军队长期围困寿春，切断诸葛诞与孙吴援军联系；诸葛诞与吴将朱异等冲突，又杀文钦，钦子文鸯、文虎…”与“司马昭调集军队长期围困寿春，切断诸葛诞与孙吴援军联系；诸葛诞突围失败被杀；淮南最后一次大规模反司马氏起兵结束，司…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "yuan-1278-wen-tianxiang-capture",
+      "removedId": "song-1278-wen-tianxiang-beifu",
+      "reason": "两条均以1278年为时间锚点，摘要分别记载“南宋行朝退至广东后，文天祥在潮阳组织勤王军并试图联络各地抗元力量；张弘范率元军追击，宋军在五坡岭遭突袭，文天祥被…”与“文天祥在江西抗元兵败后率部转移，在海丰五坡岭遭元军突袭被俘；文天祥拒绝降元，在狱中写下《正气歌》，最终就义于大都…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0238-gongsun-yuan-fu-wang",
+      "removedId": "three-kingdoms-0238-liaodong",
+      "reason": "两条均以238年为时间锚点，摘要分别记载“238年，魏明帝遣司马懿率四万军攻辽东公孙渊；渊遣将军卑衍、杨祚等步骑数万屯辽隧，围堑二十余里；懿乃多张旗帜，欲…”与“公孙渊在辽东自立燕王并与魏决裂；司马懿率军围襄平，利用雨季后水退发动总攻；公孙氏政权覆灭，辽东重新归魏。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "jin-1130-huangtiandang",
+      "removedId": "song-1130-huangtiandang",
+      "reason": "两条均以1130年为时间锚点，摘要分别记载“完颜宗弼率金军南下追击宋高宗，渡江后沿长江东进；韩世忠以水军封锁黄天荡狭口，梁红玉登楼击鼓指挥宋军反复截击；金军…”与“韩世忠部在长江水域截击完颜宗弼所部，利用水军和江道形成持续牵制；金军最终另辟水道脱离。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "western-xia-1040-sanchuankou",
+      "removedId": "song-1040-sanchuankou",
+      "reason": "两条均以1040年为时间锚点，摘要分别记载“西夏军围延州并诱使宋军深入；刘平、石元孙等率援军在三川口被截断；宋军大败，延州因夏军撤退得以保全。”与“西夏军围延州，宋将刘平、石元孙等率援军在三川口遭夏军截断；宋军大败，延州几陷，陕西边防形势骤然紧张。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "han-0106-deng-tai-hou-lin-zhao",
+      "removedId": "han-0106-andi-accession-deng-regency",
+      "reason": "两条均以106年为时间锚点，摘要分别记载“延平元年，殇帝在位不足一年去世。邓太后与邓骘商议继承人，迎清河王刘庆之子刘祜入宫即位，是为安帝；邓太后继续临朝，…”与“汉和帝死后，皇子刘隆年幼即位为殇帝，邓皇后以皇太后身份临朝，皇统稳定依赖后族和近侍共同维持；殇帝在位不足一年而死…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "qing-1636-founding",
+      "removedId": "ming-1636-qing",
+      "reason": "两条均以1636年为时间锚点，摘要分别记载“皇太极整合满洲、蒙古与汉军旗力量并改革官制；他在盛京称帝，将后金国号改为大清；多族群统治架构由汗国进一步转为皇帝…”与“皇太极在盛京称帝并改国号大清，通过八旗、蒙古盟旗和汉官体系重组政权，对明战争进入新的国家动员阶段。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "ming-1621-shenyang-liaoyang-fall",
+      "removedId": "qing-1621-shenyang-liaoyang",
+      "reason": "两条均以1621年为时间锚点，摘要分别记载“天启元年三月（1621年），努尔哈赤率后金军攻向沈阳，明军将领贺世贤、尤世功在浑河一带迎战，沈阳城防和援军联络迅…”与“努尔哈赤率后金军攻取沈阳、辽阳，辽东重镇相继沦陷；明廷经略袁应泰自杀，辽河以东尽入后金版图。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "jin-1211-yehuling",
+      "removedId": "yuan-1211-wanyuohan",
+      "reason": "两条均以1211年为时间锚点，摘要分别记载“成吉思汗在野狐岭以劣势兵力大破金军四十万主力；金朝从此丧失了在蒙古高原组织大规模野战的能力，北境防线全面瓦解。”与“成吉思汗率军攻金，在野狐岭以少胜多击溃金国主力，金军精锐损失殆尽，蒙古获得进攻华北的通道。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "western-xia-1042-dingchuanzhai",
+      "removedId": "song-1042-dingchuanzhai",
+      "reason": "两条均以1042年为时间锚点，摘要分别记载“西夏军从渭州方向发动进攻并切断宋军联系；葛怀敏所部在定川寨附近被围；宋军败亡，夏军威胁关中西部。”与“西夏军从渭州方向发动进攻，葛怀敏所部在定川寨附近被围；宋军败亡，关中西部直接暴露在夏军威胁之下，宋廷被迫加速议和…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "yuan-1368-dadu-fall",
+      "removedId": "ming-1368-northern-expedition",
+      "reason": "两条均以1368年为时间锚点，摘要分别记载“徐达军逼近大都后，元顺帝率皇室和官员北走上都；明军进入城中，元朝对中原的中央统治结束。”与“徐达等率北伐军攻入元大都，元顺帝北遁；华北接收与北元战争仍持续。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-0965-houshu",
+      "removedId": "five-dynasties-0965-later-shu",
+      "reason": "两条均以965年为时间锚点，摘要分别记载“宋军自荆湖方向进入四川，后蜀孟昶出降；成都及蜀地被纳入宋朝行政，但接收伴随军队调度与地方安抚。”与“宋军分路入蜀，孟昶在成都出降，后蜀灭亡；接收后的军纪、赋税与地方反抗仍持续。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "jin-1234-jinyang-xian",
+      "removedId": "song-1234-caizhou-end",
+      "reason": "两条均以1234年为时间锚点，摘要分别记载“1234年正月，蒙宋联军以云梯攻入蔡州。城破前，金哀宗把帝位传给完颜承麟，随后在幽兰轩自缢并命近侍焚烧遗体；承麟…”与“孟珙率宋军与蒙古军合围蔡州，金哀宗自尽、末帝承麟战死，金朝灭亡；宋蒙合作很快转为边界、河南归属和安全冲突。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "han-0190-guandong-coalition-against-dong-zhuo",
+      "removedId": "han-0190-guan-dong-lian-meng",
+      "reason": "两条均以190年为时间锚点，摘要分别记载“初平元年，董卓控制洛阳朝廷并废立皇帝后，关东州郡的军政首领相继举兵；袁绍被推为盟主，曹操、袁术、韩馥等人以讨董名…”与“初平元年，关东州郡官员分别起兵，以讨伐董卓为名会集，推袁绍为盟主。董卓胁迫献帝及洛阳居民西迁长安，并焚毁宫室；各…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "jin-1164-huainan-peace-negotiation",
+      "removedId": "song-1164-longxing-peace",
+      "reason": "两条均以1164年为时间锚点，摘要分别记载“宋孝宗在符离战败后仍准备北伐，金世宗则需要稳定南部边境和国内政局；双方使者围绕称臣、岁币与边界反复交涉，最终把宋…”与“隆兴北伐受挫后，宋金经过使者往返达成和议，称谓、岁币和边界有所调整，南宋转回长期守势。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0279-jin-fa-wu",
+      "removedId": "three-kingdoms-0279-jin-invasion",
+      "reason": "两条均以279年为时间锚点，摘要分别记载“279年，晋武帝司马炎发兵二十余万，分六路伐吴：镇军将军司马伷出涂中，安东将军王浑出江西，建威将军王戎出武昌，平…”与“晋武帝在王濬造船与边境准备完成后下令伐吴；六路大军从长江上游和北岸并进；吴军指挥分散，沿江防线连续失守。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "yuan-1313-restores-imperial-exams",
+      "removedId": "yuan-1313-examination",
+      "reason": "两条均以1313年为时间锚点，摘要分别记载“元初多次议行科举却未形成连续制度，士人入仕仍主要依赖荐举、吏职和学校出身；皇庆二年十月，中书省臣再次上奏，主张停…”与“仁宗下诏实行科举，规定经学考试与分榜取士；次年开考，使停废多年的考试重新进入官僚选拔。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "sui-0587-western-liang",
+      "removedId": "southern-northern-dynasties-0587-western-liang",
+      "reason": "两条均以587年为时间锚点，摘要分别记载“隋文帝征召西梁后主萧琮入朝，随后废除西梁政权并接收江陵，为两年后渡江灭陈控制长江中游通道。”与“西梁长期依附北朝并据守江陵；隋廷召萧琮入朝后撤销其政权；江陵直接纳入隋朝，为南征陈朝清理上游基地。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0263-shu-han-mie-wang",
+      "removedId": "three-kingdoms-0263-shu-fall",
+      "reason": "两条均以263年为时间锚点，摘要分别记载“263年，司马昭遣钟会、邓艾、诸葛绪等分路攻蜀；钟会率十余万攻汉中，邓艾率三万牵制姜维于沓中，诸葛绪断姜维归路。…”与“魏军分钟会、邓艾等路线进攻汉中与剑阁；邓艾偷渡阴平直抵成都附近；刘禅开城投降，蜀汉灭亡。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "yuan-1276-linan-surrender",
+      "removedId": "song-1276-linan",
+      "reason": "两条均以1276年为时间锚点，摘要分别记载“伯颜率军逼近临安，南宋谢太后以幼帝名义递交降表；元军接收宫城、官署和册籍，但沿海抵抗继续。”与“元军逼近临安，太皇太后代表幼帝出降；文天祥等继续在东南组织抵抗，宋廷进入流亡阶段。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0265-sima-yan-dai-wei",
+      "removedId": "jin-sixteen-kingdoms-0265-founding",
+      "reason": "两条均以265年为时间锚点，摘要分别记载“265年，司马昭薨，司马炎嗣为晋王；冬十二月，魏帝曹奂禅位于晋王司马炎，炎即皇帝位，改国号晋，改元泰始，追尊司马…”与“司马炎继承司马氏军政基础并迫使魏帝禅让；晋廷沿用魏的官僚与州郡体系。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-1130-liu-yu-qi-enthroned",
+      "removedId": "jin-1130-金立刘豫为伪齐帝",
+      "reason": "两条均以1130年为时间锚点，摘要分别记载“1130年，金朝在占领的北方地区册立原宋济南知府刘豫为齐帝，国号齐，史称刘豫齐；刘豫在金军与金朝使臣支持下受册，…”与“金太宗命刘豫在大名府受册称帝，建立齐政权；金军把原宋地的州县和军队交给刘豫经营，金廷保留元帅府等军事控制，南宋与…”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "western-xia-1139-xingqing-rencheng-succession",
+      "removedId": "western-xia-1139-renxiao",
+      "reason": "两条均以1139年为时间锚点，摘要分别记载“西夏崇宗李乾顺去世后，其子李仁孝在兴庆府继位；朝廷先安置丧礼、宗庙和官署，确保边军听命新主；金朝作为北方强邻遣使…”与“李乾顺去世后李仁孝继位；西夏与金保持臣属和贸易关系；国内推进学校、科举与文书制度，王朝进入较长稳定期。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "song-0963-jingnan",
+      "removedId": "five-dynasties-0963-jingnan",
+      "reason": "两条均以963年为时间锚点，摘要分别记载“宋廷因湖南张文表之乱出兵，荆南高继冲奉表纳土；江陵及其行政、粮运体系进入宋的统一进程。”与“宋军借道讨伐湖南时进入江陵，高继冲出降，荆南政权终结；随后宋军继续接收湖南。”。主要主体、核心行动及行动对象一致，直接结果指向同一可定位事实；人物、地点或史料字段亦至少有一项互证，符合时间、主体、行动、对象、结果五要素的同一发生判定。"
+    },
+    {
+      "canonicalId": "five-dynasties-0947-khitan-kaifeng",
+      "removedId": "liao-0947-kaifeng",
+      "reason": "两条均记946年后晋出帝降辽、947年耶律德光入开封并接收后晋朝廷；时间、主体、行动对象和直接结果一致，保留五代十国分片记录。"
+    },
+    {
+      "canonicalId": "five-dynasties-0947-khitan-kaifeng",
+      "removedId": "liao-947-yelu-deguang-kaifeng",
+      "reason": "两条均记947年耶律德光灭后晋并进入开封；为同一发生的跨分片重复，保留五代十国分片记录。"
+    },
+    {
+      "canonicalId": "liao-1004-chanyuan",
+      "removedId": "liao-1004-chanzhou-war-peace",
+      "reason": "两条均记1004年辽军至澶州、宋辽议和并缔结盟书，核心行动及直接结果一致，保留澶渊之盟记录。"
+    },
+    {
+      "canonicalId": "jin-1114-ningjiangzhou",
+      "removedId": "liao-1114-ningjiangzhou-uprising",
+      "reason": "两条均记1114年完颜阿骨打攻取宁江州，主体、行动对象和城破结果一致，保留金分片记录。"
+    },
+    {
+      "canonicalId": "liao-0951-shizong-assassinated-muzong-accession",
+      "removedId": "liao-0951-huoshendian-night-coup",
+      "reason": "两条均记951年世宗在祥古山遇弑、察割伏诛与耶律璟即位，属于同一继承事件，保留标题和时间锚点更明确的记录。"
+    },
+    {
+      "canonicalId": "liao-0986-yongxi-northern-expedition",
+      "removedId": "liao-986-yelu-shengzong-campaign-song",
+      "reason": "两条均记986年宋军雍熙北伐及辽军反击，主体、战事和结果一致，保留宋辽双方行动链更完整的记录。"
+    },
+    {
+      "canonicalId": "liao-919-yelu-abaoji-conquer-xi",
+      "removedId": "liao-928-khitan-move",
+      "reason": "被删除记录将919年辽阳故城修筑与东平郡设置误锚为928年太宗升南京；其时间、主体和行动均无法成立，不保留为独立事件。"
+    },
+    {
+      "canonicalId": "liao-0926-balhae",
+      "removedId": "tang-0926-balhae-sanguk",
+      "reason": "两条均记926年耶律阿保机攻取扶余、围忽汗城并使大諲譔降服；以辽廷东征和东丹设置为核心，保留辽分片记录。"
+    },
+    {
+      "canonicalId": "five-dynasties-0971-southern-han",
+      "removedId": "song-0971-nanhan",
+      "reason": "两条均记开宝四年二月宋军攻入广州、南汉主刘鋹出降；宋分片十一月锚点与《宋史》卷二及卷四百八十一不符，校正后合并至五代十国分片。"
+    },
+    {
+      "canonicalId": "liao-1125-fall",
+      "removedId": "jin-1125-liao-fall",
+      "reason": "两条均记1125年金军俘获辽天祚帝、辽朝残余政权终结；时间、主体、对象和直接结果一致，保留过程更完整的辽分片记录。"
+    },
+    {
+      "canonicalId": "ming-1385-郭桓案株连扩大",
+      "removedId": "ming-1390-guohuan",
+      "reason": "两条均以郭桓及户部官吏盗取官粮、追核钱粮税课为主体和核心行动，行动对象同为官粮与税课文册，直接结果均为郭桓等被处置及相关官吏、豪民被追论；《明史》将案件系于洪武十八年（1385），故保留1385年记录。"
+    },
+    {
+      "canonicalId": "liao-947-liao-rule-china",
+      "removedId": "liao-0947-north-retreat",
+      "reason": "两条均记947年辽军占据开封后因征发和州镇离叛而北撤，且都以耶律德光离开开封为直接结果；合并为一条统治、离叛与北撤的连续事件。"
+    },
+    {
+      "canonicalId": "song-1206-kaixi",
+      "removedId": "jin-1206-南宋开禧北伐",
+      "reason": "两条均记1206年韩侂胄主持宋军分路攻金、金军反击及宋廷转向议和；时间、主体、作战对象和直接结果完全一致，保留宋分片记录。"
+    },
+    {
+      "canonicalId": "qing-1717-zunghar-tibet",
+      "removedId": "qing-1717-准噶尔入藏",
+      "reason": "两条均记1717年策凌敦多布率准噶尔军进入西藏、杀拉藏汗及清廷随后筹备出兵；核心行动、对象和直接结果一致。"
+    },
+    {
+      "canonicalId": "ming-1552-wokou-peak",
+      "removedId": "ming-1552-倭患加剧",
+      "reason": "两条均以1552年东南沿海倭患扩大和明廷加强海防为核心，没有可独立定位的不同战斗或诏令；时间、行动对象和直接结果一致。"
+    },
+    {
+      "canonicalId": "jin-1234-jinyang-xian",
+      "removedId": "jin-1234-caizhou",
+      "reason": "两条均记1234年蒙宋联军攻入蔡州、金哀宗传位后自尽、完颜承麟战死及金朝灭亡；保留日期和过程更完整的记录。"
+    },
+    {
+      "canonicalId": "ming-1395-hongwu-death",
+      "removedId": "ming-1398-jianwen",
+      "reason": "两条均记洪武三十一年闰五月朱元璋崩逝后朱允炆即位并确定次年改元建文；同一次皇位交接被拆成两条重复正文。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0272-xi-ling-zhi-zhan",
+      "removedId": "three-kingdoms-0272-xiling",
+      "reason": "两条均记272年步阐据西陵降晋、陆抗围城并击退晋援、攻克西陵处置步阐；时间、参战者、地点和直接结果完全相同。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0219-liu-bei-han-zhong",
+      "removedId": "three-kingdoms-0221-liu-bei-han-zhong-wang",
+      "reason": "两条均记刘备取得汉中后进位汉中王；该事发生于建安二十四年即219年，221年条目属于错年重复，保留汉末分片记录。"
+    },
+    {
+      "canonicalId": "ming-1426-gaoxu",
+      "removedId": "ming-1426-le-an-surrender-of-han-king",
+      "reason": "两条均记1426年朱高煦在乐安起兵、朱瞻基自北京亲征并使其出降的同一发生；时间、主体、核心行动、乐安这一行动地点及禁锢高煦的直接结果一致，保留卷页史料与过程记录完整的规范化事件。"
+    },
+    {
+      "canonicalId": "jin-sixteen-kingdoms-0386-northern-wei",
+      "removedId": "jin-sixteen-kingdoms-0386-tuo-ba-gui-cheng-di",
+      "reason": "386年“称帝”卡实际把正月牛川即代王位、二月居盛乐和四月改称魏王并为一事；《魏书》卷二与《资治通鉴》卷一百六均未记386年称帝。旧卡无独立史实，保留四月改称魏王卡，正月、二月阶段另有独立记录。"
+    },
+    {
+      "canonicalId": "jin-sixteen-kingdoms-0291-eight-princes",
+      "removedId": "jin-sixteen-kingdoms-0291-jia-nan-feng-zhuan-quan",
+      "reason": "两条均叙述291年贾南风发动宫变诛杨骏、借楚王司马玮杀司马亮和卫瓘、旋又处死司马玮的同一连续政变；主体、行动对象和直接结果一致，保留以八王之乱起点为题的记录。"
+    },
+    {
+      "canonicalId": "five-dynasties-0948-later-han-succession",
+      "removedId": "five-dynasties-948-later-han-rule",
+      "reason": "后条把947年后汉建国与948年刘知远去世、刘承祐继位重复聚合；947年建国已有独立事件，后条的948年锚点与直接结果和继位事件相同。"
+    },
+    {
+      "canonicalId": "five-dynasties-0930-an-chonghui",
+      "removedId": "five-dynasties-0931-later-tang-crisis",
+      "reason": "0931卡与0930卡均记安重诲出镇河中、被解除职权并与诸子一同被杀；0930卡已覆盖930至931年全过程，主体、行动、地点和直接结果相同。"
+    },
+    {
+      "canonicalId": "five-dynasties-0936-later-jin",
+      "removedId": "five-dynasties-0937-shi-jong-gui",
+      "reason": "0937卡所记石敬瑭起兵、向契丹求援、受册称帝、后唐灭亡与入洛均发生于936年，已由0936过程完整覆盖，属于错年重复卡。"
+    },
+    {
+      "canonicalId": "song-1044-heyi",
+      "removedId": "western-xia-1044-peace",
+      "reason": "两条均描述1044年庆历和议：李元昊接受宋朝册封、宋廷给与岁赐并恢复贡使和边贸；保留史料链接和叙事更完整的宋分片记录，并以 regimeIds 承接西夏归属。"
+    },
+    {
+      "canonicalId": "qing-1889-guangxu",
+      "removedId": "qing-1890-光绪帝亲政",
+      "reason": "两条均描述光绪帝亲政及慈禧仍握实权；1889年记录标为光绪十五年且史料字段更完整，1890年记录为错年重复，保留1889年记录。"
+    },
+    {
+      "canonicalId": "western-xia-1082-battle-of-yongle",
+      "removedId": "song-1081-yongle-city",
+      "reason": "两条均描述永乐城筑城、夏军围攻破城、徐禧战死和宋军重损；保留明确标注元丰五年九月（1082）的西夏分片记录，并以 regimeIds 与宋人物投影承接跨分片关系。"
+    },
+    {
+      "canonicalId": "zhou--828-gonghe-ends",
+      "removedId": "zhou--820-xuanwang-accession",
+      "reason": "两条均记厉王死于彘、共和行政结束及周宣王继位，主要人物、地点、核心行动和直接结果相同；保留信息与史料入口更完整的前828年约年记录。"
+    },
+    {
+      "canonicalId": "zhou--810-xuanwang-rule",
+      "removedId": "zhou--800-xuanwang-revival",
+      "reason": "两条均以周宣王整顿政务、诸侯重新朝周及形成宣王中兴局面为核心，人物、地点、行动和直接结果相同；保留叙事较完整的前810年约年记录。"
+    },
+    {
+      "canonicalId": "ming-1510-liu-jin-death",
+      "removedId": "ming-1512-刘瑾被诛",
+      "reason": "1512卡仅以“刘瑾被诛”概括正德五年伏诛，主体、地点、核心行动和直接结果均与1510卡相同；《明史》卷十六及《明史纪事本末》卷四十七均记正德五年刘瑾伏诛，1512为错年重复。"
+    },
+    {
+      "canonicalId": "zhou--790-xuanwang-jiangrong",
+      "removedId": "zhou--780-xuanwang-qianmu",
+      "reason": "两卡均记宣王伐姜氏之戎于千亩、王师大败、继而料民太原；人物、地点、行动和结果完全相同。保留已有年代争议说明的-790卡，删除-780错年重复。"
+    },
+    {
+      "canonicalId": "jin-1135-xizong-gaige",
+      "removedId": "jin-1138-金熙宗开始汉化改革",
+      "reason": "1135—1149卡与1138卡均记金熙宗参用汉官、设置尚书省枢密院体系、改定礼仪并保留女真旧制；后者是父范围内同一改革的重复切片，保留资料范围和来源更完整的1135卡。"
+    },
+    {
+      "canonicalId": "five-dynasties-0955-huainan",
+      "removedId": "five-dynasties-957-zhou-huainan",
+      "reason": "957卡所记后周取得淮南、南唐去帝号、州县接收均已由955—958过程的957阶段及后续接收阶段覆盖；两卡主体、战场、行动对象和结果相同，独立卡属于过程重复投影。"
+    },
+    {
+      "canonicalId": "zhou--636-jin-wengong-return",
+      "removedId": "zhou--640-jin-wengong-rise",
+      "reason": "两卡均记重耳结束流亡、在秦穆公支持下返晋即位并整顿内政；-640卡为错年简卡，保留带《史记·晋世家》与《左传》定位和年代争议的-636卡。"
+    },
+    {
+      "canonicalId": "western-xia-1041-haoshuichuan",
+      "removedId": "song-1040-haoshuichuan",
+      "reason": "两卡均记任福在好水川被西夏诱入伏击、宋军大败、陕西防务转入被动。1041卡的锚点与标题相符，保留为跨政权战事的唯一权威事件并并入宋分片的叙事与史料。"
+    },
+    {
+      "canonicalId": "sui-0617-wagang-luokou",
+      "removedId": "sui-0616-wagang-detail",
+      "reason": "616卡已经记载李密入瓦岗后取洛口仓、开仓赈济和势力壮大；617卡给出同一行动的合流、夺仓与称魏公顺序，616为将617行动提前的重复卡。"
+    },
+    {
+      "canonicalId": "song-1086-yuan-you",
+      "removedId": "song-1085-yuan-you-geng-hua",
+      "reason": "1085卡把神宗去世后的过渡与司马光入相、系统更易法令混作同年“元祐更化”；1086卡保留神宗去世为前提并以司马光入相后实际展开为核心，前者为错年重复概括。"
+    },
+    {
+      "canonicalId": "western-xia-1209-mongol-siege",
+      "removedId": "western-xia-1210-mengke-ruxia",
+      "reason": "两卡均记成吉思汗围中兴府、李安全求援无果和蒙古军撤围/议和；1210卡没有可区分的第二次行动证据，且正文为重复性概括，按同一1209—1210围城过程并入1209卡。"
+    },
+    {
+      "canonicalId": "western-xia-1048-liang-shi-zhuanzheng",
+      "removedId": "western-xia-1049-谅祚出生与没藏氏专权延续",
+      "reason": "两卡均记李元昊死后没藏氏与没藏讹庞控制幼主谅祚及西夏军政；1049卡把持续状态另立为“出生与专权延续”，未提供可区分的独立行动，合并至1048权力交接卡。"
+    },
+    {
+      "canonicalId": "song-0963-jingnan",
+      "removedId": "five-dynasties-960-gao-jichong-jingnan",
+      "reason": "两卡均记高继冲向宋纳土、宋廷接收荆南州县并将高继冲调离；960卡错误提前三年且使用占位卷次，保留有963年荆湖军政背景和可定位史料的宋分片卡。"
+    },
+    {
+      "canonicalId": "ming-1450-beijing-defense-aftermath",
+      "removedId": "ming-1450-明朝赎回英宗",
+      "reason": "两卡均记杨善赴瓦剌交涉、也先同意、朱祁镇经居庸关返京并入南宫；后者只是前者的窄写，合并为同一次返京。"
+    },
+    {
+      "canonicalId": "ming-1583-zhang-purge",
+      "removedId": "ming-1583-张居正去世与抄家",
+      "reason": "两卡均记万历帝追夺张居正官爵、抄家及改革清算；后者把已发生的死亡混入同一清算，未有独立直接结果。"
+    },
+    {
+      "canonicalId": "song-1194-shaoxi-inner-cession-ningzong",
+      "removedId": "song-1194-shaoxi-neichan",
+      "reason": "两卡均记孝宗丧礼危机、赵汝愚与韩侂胄请太后、嘉王即位；后者为前者的摘要式重复。"
+    },
+    {
+      "canonicalId": "tang-0757-guo-ziyi",
+      "removedId": "tang-0757-recapture-changan",
+      "reason": "两卡共同记录郭子仪、广平王与回纥援军收复长安；收复洛阳和还京是同一两京收复行动链的后续，窄卡无独立结果。"
+    },
+    {
+      "canonicalId": "song-1022-renzong-accession-liu-regency",
+      "removedId": "song-1022-liu-hou-regency",
+      "reason": "两卡共同记录真宗死、仁宗即位与刘太后临朝；后者将此一继统安排泛化为摄政时期，未另立可定位行动。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0229-sun-quan-cheng-di",
+      "removedId": "three-kingdoms-0229-wu",
+      "reason": "两卡共同记录孙权在武昌称帝、立太子并与蜀复盟；后者只是概括并带出迁都后续。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0223-baidi",
+      "removedId": "three-kingdoms-0223-liu-bei-bai-di",
+      "reason": "两卡共同记录刘备白帝托孤、去世、刘禅继位与诸葛亮辅政；托孤窄卡无独立结果。"
+    },
+    {
+      "canonicalId": "ming-1620-taichang",
+      "removedId": "ming-1620-红丸案",
+      "reason": "红丸案卡只抽取泰昌服红丸、死亡及争议，均已由泰昌即位与死亡卡完整叙述。"
+    },
+    {
+      "canonicalId": "jin-sixteen-kingdoms-0311-yongjia",
+      "removedId": "jin-sixteen-kingdoms-0311-jin-huai-di-fu",
+      "reason": "怀帝在洛阳陷落中出逃被俘，是永嘉城破同一行动链的窄写；现有资料未给出脱离城破的独立直接结果。"
+    },
+    {
+      "canonicalId": "tang-0835-sweet-dew-incident",
+      "removedId": "tang-0835-wenzong-eunuch",
+      "reason": "文宗受制于宦官是甘露之变失败的直接结局，窄卡没有另一个可定位行动。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0251-wang-ling-rebellion",
+      "removedId": "three-kingdoms-0251-wang-ling-zhi-luan",
+      "reason": "两卡完整记载王凌谋立曹彪、司马懿进军、王凌投降服毒和曹彪死，属于同一次淮南起兵。"
+    },
+    {
+      "canonicalId": "liao-0979-youzhou-retreat-gaoliang",
+      "removedId": "liao-0979-gaoliang",
+      "reason": "两卡均为幽州围攻失败后高梁河追击和宋军撤退；保留行动顺序与结果更完整者。"
+    },
+    {
+      "canonicalId": "liao-0979-youzhou-retreat-gaoliang",
+      "removedId": "song-0979-gaolianghe",
+      "reason": "跨分片卡均为979幽州围攻、高梁河辽军反击和宋军南撤；宋卡是简写投影。"
+    },
+    {
+      "canonicalId": "yuan-1273-xiangyang-fall",
+      "removedId": "song-1273-xiangyang-xian",
+      "reason": "吕文焕出降、襄樊失守和江汉门户洞开是同一战役结果；宋卡是守臣视角的窄写。"
+    },
+    {
+      "canonicalId": "ming-1465-west-factory",
+      "removedId": "ming-1465-xichang",
+      "reason": "两卡均为成化十三年设西厂、汪直主事及厂卫扩张；1477卡年份正确，1465卡为错年重复。"
+    },
+    {
+      "canonicalId": "liao-0986-yongxi-northern-expedition",
+      "removedId": "song-0979-qiguanzhizhan",
+      "reason": "岐沟关战事属986雍熙北伐，979卡错误套入高梁河后的幽州攻防；保留含岐沟关阶段的986过程。"
+    },
+    {
+      "canonicalId": "song-0963-jingnan",
+      "removedId": "five-dynasties-970-song-nanping-jinglue",
+      "reason": "970卡将963借道荆南纳土与平湖南两张独立卡聚合且错年；保留荆南与湖南各自的963事件，删除错误聚合卡。"
+    },
+    {
+      "canonicalId": "liao-0986-yongxi-northern-expedition",
+      "removedId": "song-0986-yongxi-campaign",
+      "reason": "两卡均记986雍熙北伐三路推进、辽军在岐沟关等地反击和宋军全线撤退；保留含辽军应对与岐沟关阶段的过程记录。"
+    },
+    {
+      "canonicalId": "qing-1697-galdan-death",
+      "removedId": "qing-1697-康熙帝亲征噶尔丹",
+      "reason": "两卡均记康熙帝第三次亲征、噶尔丹败死及清军控制漠北，时间、主体、核心行动、对象和直接结果相同；保留史料与过程较完整的噶尔丹败死卡。"
+    },
+    {
+      "canonicalId": "qin--206-liubang-guanzhong",
+      "removedId": "qin--206-qin-ends",
+      "reason": "两卡均记刘邦入关、子婴在轵道奉玺投降、刘邦进入咸阳和秦廷终结；后者是同一受降过程的窄写。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0260-cao-mao-zhi-si",
+      "removedId": "three-kingdoms-0260-caomao",
+      "reason": "两卡均记曹髦出宫讨司马昭、成济刺杀曹髦及曹奂继位，属于同一次宫廷政变。"
+    },
+    {
+      "canonicalId": "three-kingdoms-0264-zhong-hui-zhi-luan",
+      "removedId": "three-kingdoms-0264-zhonghui",
+      "reason": "两卡均记钟会与姜维在成都谋反、扣押将领、军中兵变以及钟会和姜维被杀，属于同一次钟会之乱。"
+    },
+    {
+      "canonicalId": "liao-1042-fubi-northern-mission",
+      "removedId": "liao-1042-yelu-xingzong-zengbi",
+      "reason": "两卡均记辽兴宗借宋夏战事要求增币、富弼北使交涉和宋辽议定增加银绢，属于同一次庆历增币谈判。"
+    },
+    {
+      "canonicalId": "song-1038-xixia",
+      "removedId": "song-1038-yuanhao-gaizhi",
+      "reason": "两卡均记元昊改姓、服制、文字和官制的蕃汉改制及其服务于脱离宋辽羁縻；后者没有可脱离称帝建国的独立直接结果，保留含称帝、宋夏关系转折和可定位史料的卡。"
+    },
+    {
+      "canonicalId": "five-dynasties-0959-zhou-captures-yingmo",
+      "removedId": "five-dynasties-959-zhou-beifa-cangxian",
+      "reason": "两卡均记显德六年柴荣北伐、三关与瀛莫易手、欲进幽州而病还；后者是占位式全程摘要，保留有州城接收与还师边界的卡。"
+    },
+    {
+      "canonicalId": "han--121-huo-qubing-hexi",
+      "removedId": "han--121-huo-qubing-ju-qi-lian",
+      "reason": "两卡均记霍去病两次出陇西、河西击破休屠浑邪并接纳浑邪降众；保留同时说明战役、受降和郡县接管的完整卡。"
+    },
+    {
+      "canonicalId": "jin-1211-mongol-war",
+      "removedId": "song-1211-mongol-jin",
+      "reason": "跨分片两卡均记成吉思汗1211年攻金、野狐岭失利与金北方防线南移；宋卡只是南宋视角的简写，合并为金分片权威战事。"
+    },
+    {
+      "canonicalId": "qing-1855-pingti",
+      "removedId": "qing-1855-太平军北伐",
+      "reason": "两卡均记林凤祥、李开芳北伐入直隶并遭清军围歼；后者只写进军与围剿，未有独立直接结果。"
+    },
+    {
+      "canonicalId": "sui-0617-liyuan-jinyang",
+      "removedId": "sui-0617-li-yuan-jinyang-detail",
+      "reason": "两卡核心均为李渊在晋阳开义仓、诛王威高君雅并举兵；长安推进是该起兵的后续链条，保留能定位具体起兵动作与史料的完整卡。"
+    },
+    {
+      "canonicalId": "jin-1164-huainan-peace-negotiation",
+      "removedId": "jin-1164-longxing",
+      "reason": "两卡均记符离失利后宋金围绕称谓、岁币、边界换约并形成隆兴和议；后者为摘要式重复，保留含谈判过程和淮河防线结果的卡。"
+    },
+    {
+      "canonicalId": "qing-1735-qianlong",
+      "removedId": "qing-1735-雍正帝去世",
+      "reason": "两卡均记雍正帝去世、弘历即位及清廷转入乾隆时代；后者没有独立行动或结果，保留含改元与继统经过的乾隆即位卡。"
+    },
+    {
+      "canonicalId": "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei",
+      "removedId": "jin-sixteen-kingdoms-0290-wudi-death",
+      "reason": "两卡均记司马炎崩、司马衷即位和杨骏依遗诏掌握中外军政；后者是同一继统的窄写，保留时间、地点与遗诏经过更完整的即位卡。"
+    }
+  ],
+  "distinctRelations": [
+    {
+      "leftId": "jin-1233-caizhou-shouwei",
+      "rightId": "jin-1234-jinyang-xian",
+      "relation": "same-process-stage",
+      "leftFingerprint": "0fa526615ba9ddc57b5afbf2b33b35cf60885632ba74d78d26037e195c5c8112",
+      "rightFingerprint": "2275100862e8db852e25d06e31263ed62015d0e4f81fe9e1c2ed6f057fcde4d6",
+      "reason": "前者止于1233年蒙宋军合围与蔡州守城，后者从1234年正月攻城、哀宗传位自缢和承麟战死展开，核心行动与直接结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1233:1233",
+          "right": "1234:1234"
+        },
+        "actors": {
+          "left": [
+            "金哀宗",
+            "孟珙",
+            "塔察儿",
+            "完颜仲德"
+          ],
+          "right": [
+            "金哀宗",
+            "完颜承麟",
+            "孟珙",
+            "塔察儿",
+            "完颜仲德"
+          ]
+        },
+        "coreAction": {
+          "left": "金哀宗进入蔡州",
+          "right": "蒙宋联军总攻蔡州"
+        },
+        "objectOrPlace": {
+          "left": [
+            "归德府",
+            "蔡州",
+            "真阳",
+            "柴潭",
+            "汝水"
+          ],
+          "right": [
+            "蔡州",
+            "幽兰轩",
+            "汝水",
+            "襄阳"
+          ]
+        },
+        "directResult": {
+          "left": "蔡州粮尽仍未陷落",
+          "right": "联军接收金廷遗物"
+        },
+        "sourceRefs": {
+          "left": [
+            "《金史》卷十八·哀宗纪下",
+            "《宋史》卷四百一十二·孟珙传"
+          ],
+          "right": [
+            "《金史》卷十八·哀宗纪下",
+            "《宋史》卷四百一十二·孟珙传",
+            "《宋史纪事本末》卷九十一·会蒙古兵灭金",
+            "《金史》 · 蔡州陷落与金亡检索入口",
+            "《三朝北盟会编》 · 蔡州陷落与金亡检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qin--221-collect-weapons",
+      "rightId": "qin--221-move-wealthy",
+      "relation": "different-occurrence",
+      "leftFingerprint": "0a4f7ae61696d3212f6f86779e32a91ebacd865828cec8552a7aaa75e4602871",
+      "rightFingerprint": "9161617696f17bed30f38c49d900a161f9f8693d1d5d620e6cd1d225563821f3",
+      "reason": "左卡“收缴天下兵器并铸十二金人”：行动为颁布收兵命令，结果为铸造金人；右卡“迁六国豪富十二万户至咸阳”：行动为下令迁徙，结果为登记安置；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-221:-221",
+          "right": "-221:-221"
+        },
+        "actors": {
+          "left": [
+            "秦始皇"
+          ],
+          "right": [
+            "秦始皇"
+          ]
+        },
+        "coreAction": {
+          "left": "颁布收兵命令",
+          "right": "下令迁徙"
+        },
+        "objectOrPlace": {
+          "left": [
+            "咸阳"
+          ],
+          "right": [
+            "咸阳"
+          ]
+        },
+        "directResult": {
+          "left": "铸造金人",
+          "right": "登记安置"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ],
+          "right": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "three-kingdoms-0200-guan-yu-ci-cao",
+      "rightId": "three-kingdoms-0200-guan-yu-jiang-cao",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "00583c96160e0da8504315205fc54e17e94b535c9010b46ce188f3db8275f8b7",
+      "rightFingerprint": "944d4ffa46b621d767bcd711d8d7b33919597ed889fe8c27ac5c39dacf2008f1",
+      "reason": "左卡“关羽辞别曹操归附刘备”：行动为得知刘备所在，结果为曹操不许追击；右卡“关羽在下邳归附曹操”：行动为曹操东征刘备，结果为刘备北走；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "200:200",
+          "right": "200:200"
+        },
+        "actors": {
+          "left": [
+            "关羽",
+            "曹操",
+            "刘备"
+          ],
+          "right": [
+            "关羽",
+            "曹操",
+            "刘备"
+          ]
+        },
+        "coreAction": {
+          "left": "得知刘备所在",
+          "right": "曹操东征刘备"
+        },
+        "objectOrPlace": {
+          "left": [
+            "许都",
+            "袁军"
+          ],
+          "right": [
+            "下邳",
+            "许都"
+          ]
+        },
+        "directResult": {
+          "left": "曹操不许追击",
+          "right": "刘备北走"
+        },
+        "sourceRefs": {
+          "left": [
+            "《三国志》卷三十六·蜀书六·关张马黄赵传",
+            "《资治通鉴》卷63·汉纪五十五"
+          ],
+          "right": [
+            "《三国志》卷三十二·蜀书二·先主传",
+            "《资治通鉴》卷63·汉纪五十五"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei",
+      "rightId": "jin-sixteen-kingdoms-0290-yang-jun-zhuan-quan",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "533bca9a49561b0e6e65a8de76003cfc4de5825e82f9af46c247d0a8a52255fa",
+      "rightFingerprint": "f3198c9b5e77d65e47bd62681f9a339efbeac75a27d5a8eeac1968f03a8306a5",
+      "reason": "左卡“晋惠帝司马衷即位”：行动为晋武帝去世，结果为杨骏受命辅政；右卡“杨骏专权”：行动为杨骏领中外军事，结果为宗室被排出中枢；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "290:290",
+          "right": "290:290"
+        },
+        "actors": {
+          "left": [
+            "司马衷",
+            "司马炎",
+            "贾南风"
+          ],
+          "right": [
+            "杨骏",
+            "司马衷",
+            "贾南风"
+          ]
+        },
+        "coreAction": {
+          "left": "晋武帝去世",
+          "right": "杨骏领中外军事"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳"
+          ],
+          "right": [
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "杨骏受命辅政",
+          "right": "宗室被排出中枢"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷4·相关记载",
+            "《资治通鉴》卷82·晋纪",
+            "《晋书》卷3·相关记载"
+          ],
+          "right": [
+            "《晋书》卷40·相关记载",
+            "《资治通鉴》卷82·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qin--221-commandery",
+      "rightId": "qin--221-unification",
+      "relation": "same-process-stage",
+      "leftFingerprint": "5d419a62ab4f936cd145852047ea6b144896258fd1c65955a8d80891afe908a3",
+      "rightFingerprint": "d48da1928cdc5a549c2042233566b7719b90520b030ca11f9712995141fcfa56",
+      "reason": "左卡“统一后议行郡县”：行动为王绾请分封，结果为郡县治理；右卡“秦完成兼并并采用皇帝称号”：行动为齐国投降，结果为颁行新称号；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-221:-221",
+          "right": "-221:-221"
+        },
+        "actors": {
+          "left": [
+            "秦始皇",
+            "王绾",
+            "李斯"
+          ],
+          "right": [
+            "秦始皇",
+            "王绾",
+            "李斯",
+            "齐王建"
+          ]
+        },
+        "coreAction": {
+          "left": "王绾请分封",
+          "right": "齐国投降"
+        },
+        "objectOrPlace": {
+          "left": [
+            "咸阳"
+          ],
+          "right": [
+            "咸阳"
+          ]
+        },
+        "directResult": {
+          "left": "郡县治理",
+          "right": "颁行新称号"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ],
+          "right": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0950-guo-wei",
+      "rightId": "five-dynasties-0950-later-han-purge",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "2eb147920326a4d428b5683baea1e2114ff1011152719d777b5f5de98840ad73",
+      "rightFingerprint": "3f7ee2290d8b64fec48398a8e010ce7a3ac917dc43f1c0e7824470d71cc7fae7",
+      "reason": "左卡“郭威起兵进入开封，后汉覆亡”：行动为格局形成，结果为政权重组；右卡“后汉宫廷清洗引发郭威起兵”：行动为皇帝与顾命大臣矛盾加深，结果为郭威由邺都南下；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "950:950",
+          "right": "950:950"
+        },
+        "actors": {
+          "left": [
+            "郭威"
+          ],
+          "right": [
+            "郭威"
+          ]
+        },
+        "coreAction": {
+          "left": "格局形成",
+          "right": "皇帝与顾命大臣矛盾加深"
+        },
+        "objectOrPlace": {
+          "left": [
+            "邺都",
+            "开封"
+          ],
+          "right": [
+            "开封",
+            "邺都",
+            "澶州"
+          ]
+        },
+        "directResult": {
+          "left": "政权重组",
+          "right": "郭威由邺都南下"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷103 · 汉书隐帝纪下",
+            "《资治通鉴》卷289 · 后汉纪四"
+          ],
+          "right": [
+            "《旧五代史》",
+            "《新五代史》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1587-努尔哈赤统一建州",
+      "rightId": "qing-1587-努尔哈赤吞并完颜部",
+      "relation": "same-process-stage",
+      "leftFingerprint": "934c4efcc200eef58474b3a1f56bd55dc9cbade926989d328c557d0890e1d4db",
+      "rightFingerprint": "ae9813eaa83aed1623159ed92a7d3d1e6c6f791082eca7df85eb930d868edce4",
+      "reason": "左卡“努尔哈赤统一建州”：行动为统一建州女真，结果为边防压力增大；右卡“努尔哈赤吞并完颜部”：行动为吞并完颜部，结果为后金基础奠定；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1587:1587",
+          "right": "1587:1587"
+        },
+        "actors": {
+          "left": [
+            "努尔哈赤"
+          ],
+          "right": [
+            "努尔哈赤"
+          ]
+        },
+        "coreAction": {
+          "left": "统一建州女真",
+          "right": "吞并完颜部"
+        },
+        "objectOrPlace": {
+          "left": [
+            "建州",
+            "赫图阿拉"
+          ],
+          "right": [
+            "建州",
+            "完颜部"
+          ]
+        },
+        "directResult": {
+          "left": "边防压力增大",
+          "right": "后金基础奠定"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》·努尔哈赤统一建州检索入口",
+            "《清史稿》·努尔哈赤统一建州检索入口"
+          ],
+          "right": [
+            "《清史稿》·努尔哈赤吞并完颜部检索入口",
+            "《清实录》·努尔哈赤吞并完颜部检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0318-si-ma-rui-cheng-di",
+      "rightId": "jin-sixteen-kingdoms-0318-wang-dao-fu-zheng",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "dffcf767bb93a40db7cc5e426b6a0cb12e0224f1f41c55981579dc72113e63ad",
+      "rightFingerprint": "17e00e131c3256a782b77279931a5d6b2c1d178fb8f992d64211dd482434c7e0",
+      "reason": "左卡“司马睿即皇帝位”：行动为愍帝崩问传至建康，结果为司马睿即皇帝位；右卡“王导辅政”：行动为王导进骠骑大将军，结果为王导参与中枢奏事；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "318:318",
+          "right": "318:318"
+        },
+        "actors": {
+          "left": [
+            "司马睿",
+            "王导"
+          ],
+          "right": [
+            "王导",
+            "刁协",
+            "庾亮",
+            "司马睿"
+          ]
+        },
+        "coreAction": {
+          "left": "愍帝崩问传至建康",
+          "right": "王导进骠骑大将军"
+        },
+        "objectOrPlace": {
+          "left": [
+            "建康"
+          ],
+          "right": [
+            "建康"
+          ]
+        },
+        "directResult": {
+          "left": "司马睿即皇帝位",
+          "right": "王导参与中枢奏事"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷6·帝纪第六·大兴元年",
+            "《资治通鉴》卷90·晋纪"
+          ],
+          "right": [
+            "《晋书》卷65·列传第三十五·王导",
+            "《资治通鉴》卷90·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1380-chancellery",
+      "rightId": "ming-1380-kongyin",
+      "relation": "different-occurrence",
+      "leftFingerprint": "17ad403c9518642680bf6ecf294b1a20a5c1346708ddb121d4bb21d0a655de8e",
+      "rightFingerprint": "2efad566a41506e81d7d6a021831881bf8bfa3abef76439db0e357f919dde79e",
+      "reason": "左卡“胡惟庸伏诛，明廷罢中书省”：行动为胡惟庸等伏诛，结果为撤御史台并置谏院、四辅；右卡“空印案查处”：行动为考校钱谷册书，结果为郑氏兄弟输作江浦；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1380:1380",
+          "right": "1376:1376"
+        },
+        "actors": {
+          "left": [
+            "朱元璋"
+          ],
+          "right": [
+            "朱元璋"
+          ]
+        },
+        "coreAction": {
+          "left": "胡惟庸等伏诛",
+          "right": "考校钱谷册书"
+        },
+        "objectOrPlace": {
+          "left": [
+            "应天府",
+            "中书省",
+            "五军都督府"
+          ],
+          "right": [
+            "应天府",
+            "户部",
+            "江浦"
+          ]
+        },
+        "directResult": {
+          "left": "撤御史台并置谏院、四辅",
+          "right": "郑氏兄弟输作江浦"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》卷2·太祖二·洪武十三年正月",
+            "《大明太祖高皇帝实录》卷129·洪武十三年正月"
+          ],
+          "right": [
+            "《明史》卷139·列传第二十七·郑士利",
+            "《明会要》卷24·刑法·空印事"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "liao-938-sixteen-prefecture",
+      "rightId": "liao-938-yelu-deguang-yanjing",
+      "relation": "same-process-stage",
+      "leftFingerprint": "1b06ee2f53a26abd0204bcafdcafbab407ae27718a86b6026ea17f6dc93bcf89",
+      "rightFingerprint": "2e9ccd9258f42a3a4c6471259541568e53e9fb04d47eed9aad807da50b9debd8",
+      "reason": "左卡“辽取得燕云十六州”：行动为后晋履行割地约定，结果为后晋继续岁输财物；右卡“辽太宗建皇都于燕京”：行动为升幽州为南京析津府，结果为南京与上京分担职能；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "938:938",
+          "right": "938:938"
+        },
+        "actors": {
+          "left": [
+            "耶律德光",
+            "石敬瑭"
+          ],
+          "right": [
+            "耶律德光",
+            "石敬瑭"
+          ]
+        },
+        "coreAction": {
+          "left": "后晋履行割地约定",
+          "right": "升幽州为南京析津府"
+        },
+        "objectOrPlace": {
+          "left": [
+            "太原",
+            "幽州"
+          ],
+          "right": [
+            "幽州",
+            "南京析津府",
+            "燕云"
+          ]
+        },
+        "directResult": {
+          "left": "后晋继续岁输财物",
+          "right": "南京与上京分担职能"
+        },
+        "sourceRefs": {
+          "left": [
+            "《辽史》卷4·太宗下"
+          ],
+          "right": [
+            "《辽史》卷4·太宗下"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1901-boxer-protocol",
+      "rightId": "qing-1901-xinzheng",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "1762aed3a1f7898c84a05893cc1074a9b62a3f4bce0fa2d4c661ae170ef5b563",
+      "rightFingerprint": "0af24f5629ec5a4374209f4191c48c81420fd1772d18b38ceeed9719bd0bd8b9",
+      "reason": "左卡“《辛丑条约》签订”：行动为义和团运动和清廷对列强宣战引发八国联军入北京，结果为巨额赔款 驻兵与外交限制写入条约；右卡“清末新政”：行动为清末新政，结果为挽救统治；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1901:1901",
+          "right": "1901:1901"
+        },
+        "actors": {
+          "left": [
+            "慈禧太后",
+            "光绪帝"
+          ],
+          "right": [
+            "慈禧太后",
+            "光绪帝"
+          ]
+        },
+        "coreAction": {
+          "left": "义和团运动和清廷对列强宣战引发八国联军入北京",
+          "right": "清末新政"
+        },
+        "objectOrPlace": {
+          "left": [
+            "北京"
+          ],
+          "right": [
+            "北京"
+          ]
+        },
+        "directResult": {
+          "left": "巨额赔款 驻兵与外交限制写入条约",
+          "right": "挽救统治"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》 · 《辛丑条约》签订检索入口",
+            "《清实录》 · 《辛丑条约》签订检索入口"
+          ],
+          "right": [
+            "《清史稿》卷18—24·德宗本纪",
+            "《清德宗实录》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0640-gaochang",
+      "rightId": "tang-0640-xi-duhu",
+      "relation": "same-process-stage",
+      "leftFingerprint": "0bb10ba3749939d6b8f9d84cb58fa7bcc95c586268a1434c7ab25bbc42f05461",
+      "rightFingerprint": "9b614849deaedaccc387acb997c06794d969493fc20979378dc7a98ed8810605",
+      "reason": "左卡“唐灭高昌，西州设置与西域经营展开”：行动为唐廷决定西征，结果为置西州；右卡“唐置安西都护府于西州”：行动为灭高昌，结果为置安西都护府；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "640:640",
+          "right": "640:640"
+        },
+        "actors": {
+          "left": [
+            "侯君集",
+            "麴文泰"
+          ],
+          "right": [
+            "侯君集",
+            "郭孝恪",
+            "麴文泰"
+          ]
+        },
+        "coreAction": {
+          "left": "唐廷决定西征",
+          "right": "灭高昌"
+        },
+        "objectOrPlace": {
+          "left": [
+            "高昌",
+            "西州",
+            "吐鲁番"
+          ],
+          "right": [
+            "西州",
+            "交河城",
+            "高昌",
+            "安西都护府"
+          ]
+        },
+        "directResult": {
+          "left": "置西州",
+          "right": "置安西都护府"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧唐书》卷2",
+            "《资治通鉴》卷193"
+          ],
+          "right": [
+            "《旧唐书》卷八十·郭孝恪传",
+            "《资治通鉴》卷一百九十五"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1395-hongwu-death",
+      "rightId": "ming-1395-朱元璋编《祖训录》",
+      "relation": "different-occurrence",
+      "leftFingerprint": "251f3a8ebe579bed37a246e2aca2bbcbdab9d8ce4d1791f725092c5f52667c8b",
+      "rightFingerprint": "bb333880c5bbbd7d55e8f299c16dd664018a97f633eb2b0603c9d28971291cc3",
+      "reason": "左卡“朱元璋崩，朱允炆即位”：行动为朱元璋不豫，结果为朱允炆即位；右卡“《祖训录》重定，更名《皇明祖训》”：行动为开始编纂，结果为重定并更名；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1398:1398",
+          "right": "1395:1395"
+        },
+        "actors": {
+          "left": [
+            "朱元璋"
+          ],
+          "right": [
+            "朱元璋"
+          ]
+        },
+        "coreAction": {
+          "left": "朱元璋不豫",
+          "right": "开始编纂"
+        },
+        "objectOrPlace": {
+          "left": [
+            "西宫",
+            "应天府",
+            "孝陵"
+          ],
+          "right": [
+            "应天府"
+          ]
+        },
+        "directResult": {
+          "left": "朱允炆即位",
+          "right": "重定并更名"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》卷3·太祖三·洪武三十一年闰五月",
+            "《明史》卷4·恭闵帝·洪武三十一年闰五月",
+            "《大明太祖高皇帝实录》卷257·洪武三十一年闰五月"
+          ],
+          "right": [
+            "《皇明祖训》卷1·书名与编纂沿革",
+            "《大明太祖高皇帝实录》卷236·洪武二十八年正月"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "song-1227-xixia-fall",
+      "rightId": "yuan-1227-xia-death",
+      "relation": "different-occurrence",
+      "leftFingerprint": "7c3779183d1c3932a935bfb638097f4a7bdb442201990dda82af2fa5a12562c9",
+      "rightFingerprint": "14b7ee1a27aa9c93c54c41f8cc7e6f8d69964c5e5d862f1ac31fd0d22eba5df5",
+      "reason": "左卡“蒙古灭西夏与宋金北方环境改变”：行动为蒙古攻夏，结果为蒙古转向金；右卡“蒙古灭西夏成吉思汗去世”：行动为成吉思汗亲征西夏，结果为成吉思汗去世；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1227:1227",
+          "right": "1227:1227"
+        },
+        "actors": {
+          "left": [
+            "成吉思汗"
+          ],
+          "right": [
+            "成吉思汗"
+          ]
+        },
+        "coreAction": {
+          "left": "蒙古攻夏",
+          "right": "成吉思汗亲征西夏"
+        },
+        "objectOrPlace": {
+          "left": [
+            "西夏",
+            "河西",
+            "六盘山",
+            "四川边路"
+          ],
+          "right": [
+            "中兴府",
+            "六盘山",
+            "西夏"
+          ]
+        },
+        "directResult": {
+          "left": "蒙古转向金",
+          "right": "成吉思汗去世"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史纪事本末》卷九十·蒙古取汴",
+            "《元史》卷一·太祖本纪"
+          ],
+          "right": [
+            "《元史》卷1·太祖本纪",
+            "《西夏书事》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "han--124-gong-sun-hong-xiang",
+      "rightId": "han--124-tai-xue-she-li",
+      "relation": "same-process-stage",
+      "leftFingerprint": "03c569b363c8f4d69cf91d9872da5d58e5895ccd3eb6410c0969f170b0d54d12",
+      "rightFingerprint": "27899180fb25fc9658cdb855b0632b60e3a2e9e5fdef7547e43c8eb6701b1f8c",
+      "reason": "左卡“公孙弘拜相并封平津侯”：行动为由御史大夫入相，结果为参与朝议；右卡“公孙弘请置博士弟子员”：行动为公孙弘奏议，结果为岁终考课；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-124:-124",
+          "right": "-124:-124"
+        },
+        "actors": {
+          "left": [
+            "汉武帝",
+            "公孙弘"
+          ],
+          "right": [
+            "汉武帝",
+            "公孙弘"
+          ]
+        },
+        "coreAction": {
+          "left": "由御史大夫入相",
+          "right": "公孙弘奏议"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安"
+          ],
+          "right": [
+            "长安",
+            "太常"
+          ]
+        },
+        "directResult": {
+          "left": "参与朝议",
+          "right": "岁终考课"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·儒林列传》",
+            "《汉书·公孙弘卜式儿宽传》"
+          ],
+          "right": [
+            "《史记·儒林列传》",
+            "《汉书·儒林传》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0304-si-ma-yi-sha",
+      "rightId": "jin-sixteen-kingdoms-0304-si-ma-ying-zhuan-quan",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "8c7eb47215fdb3bfba3fa113835c4abb3ecf9a900e6246008f26048050abed64",
+      "rightFingerprint": "728e759bea73f42c89fa92798ac68e7bef5bb9b9c0f010e8db4c2683351a6715",
+      "reason": "左卡“司马乂被杀”：行动为司马乂守卫洛阳，结果为张方处死司马乂；右卡“司马颖专权”：行动为石超控制京城门户，结果为东海王越起兵；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "304:304",
+          "right": "304:304"
+        },
+        "actors": {
+          "left": [
+            "司马乂",
+            "司马颙",
+            "司马颖"
+          ],
+          "right": [
+            "司马颖",
+            "司马衷"
+          ]
+        },
+        "coreAction": {
+          "left": "司马乂守卫洛阳",
+          "right": "石超控制京城门户"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳"
+          ],
+          "right": [
+            "邺城",
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "张方处死司马乂",
+          "right": "东海王越起兵"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷59·列传第二十九·长沙厉王乂",
+            "《资治通鉴》卷85·晋纪"
+          ],
+          "right": [
+            "《晋书》卷59·列传第二十九·成都王颖",
+            "《资治通鉴》卷85·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "liao-1122-nanjing-fall",
+      "rightId": "liao-1122-yelu-chun-northern-liao",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "fb6e80402562a9864ecb046bf344ba503ddc60386c2f9bd4a8dcda0e58ec4b8c",
+      "rightFingerprint": "e241264a9e6d6271d5d8a6378cdf6417accfe6b540ffc7349336f8438be1f767",
+      "reason": "左卡“金军攻占辽南京”：行动为金军逼近辽南京，结果为金军控制南京地区；右卡“燕京群臣拥立耶律淳，北辽分立”：行动为天祚帝入夹山使燕京号令中断，结果为北辽划定六路并把军务交给大石；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1122:1122",
+          "right": "1122:1122"
+        },
+        "actors": {
+          "left": [
+            "耶律淳",
+            "耶律大石",
+            "萧普贤女",
+            "金军"
+          ],
+          "right": [
+            "耶律淳",
+            "耶律大石",
+            "萧普贤女"
+          ]
+        },
+        "coreAction": {
+          "left": "金军逼近辽南京",
+          "right": "天祚帝入夹山使燕京号令中断"
+        },
+        "objectOrPlace": {
+          "left": [
+            "燕京",
+            "夹山",
+            "燕云"
+          ],
+          "right": [
+            "燕京",
+            "夹山",
+            "燕云"
+          ]
+        },
+        "directResult": {
+          "left": "金军控制南京地区",
+          "right": "北辽划定六路并把军务交给大石"
+        },
+        "sourceRefs": {
+          "left": [
+            "《辽史》卷30·天祚帝四"
+          ],
+          "right": [
+            "《辽史》卷三十·耶律淳",
+            "《宋史纪事本末》卷五十二·复燕云"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-952-later-zhou-reform",
+      "rightId": "five-dynasties-952-wang-jun-quanxian",
+      "relation": "same-process-stage",
+      "leftFingerprint": "f1b3ac13a0190b8c119ee21fcd2884a58ceb220e361bf02d6a0028fd9f205752",
+      "rightFingerprint": "fe86a3e51da3f771caa5323a770b6012d4ecaf537a7b3b0480af763794f4b600",
+      "reason": "左卡“郭威初步改革后周”：行动为郭威整顿州县赋役，结果为后周调整官吏考课；右卡“王峻专权与后周初政”：行动为王峻专权与后周初政的背景，结果为王峻专权与后周初政的结局；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "952:952",
+          "right": "952:952"
+        },
+        "actors": {
+          "left": [
+            "郭威",
+            "王峻",
+            "王朴"
+          ],
+          "right": [
+            "王峻",
+            "郭威",
+            "王朴"
+          ]
+        },
+        "coreAction": {
+          "left": "郭威整顿州县赋役",
+          "right": "王峻专权与后周初政的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "开封"
+          ],
+          "right": [
+            "开封",
+            "邺都"
+          ]
+        },
+        "directResult": {
+          "left": "后周调整官吏考课",
+          "right": "王峻专权与后周初政的结局"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷一百一十一·太祖纪",
+            "《资治通鉴》卷二百九十"
+          ],
+          "right": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qin--207-ziying",
+      "rightId": "qin-0207-zhao-gao-kills-er-shi",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "bce78f1d610fd1c06a4f6b56308385ea53c0fc8149ebba97708946aefa3dfc61",
+      "rightFingerprint": "cbdc20d9592b01536c13fb41b9c74a45b3664008e2fd480ec718060bf843049d",
+      "reason": "左卡“子婴即位并诛赵高”：行动为胡亥被杀，结果为诛杀赵高；右卡“赵高使阎乐逼杀秦二世”：行动为赵高谋划宫变，结果为改立子婴；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-207:-207",
+          "right": "-207:-207"
+        },
+        "actors": {
+          "left": [
+            "赵高",
+            "胡亥",
+            "子婴"
+          ],
+          "right": [
+            "赵高",
+            "阎乐",
+            "胡亥",
+            "子婴"
+          ]
+        },
+        "coreAction": {
+          "left": "胡亥被杀",
+          "right": "赵高谋划宫变"
+        },
+        "objectOrPlace": {
+          "left": [
+            "咸阳"
+          ],
+          "right": [
+            "望夷宫",
+            "咸阳"
+          ]
+        },
+        "directResult": {
+          "left": "诛杀赵高",
+          "right": "改立子婴"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ],
+          "right": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷八》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0756-mawei",
+      "rightId": "tang-0756-suzong",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "8cdb726d22c16f4eb656c1a39728e9121a4a03bb59cb8aa2ef6fbc930b1b7f8e",
+      "rightFingerprint": "4229e708e804d43e60ca86abad8fa4de4a0b8a1e055e7fcce459b513f4d543b9",
+      "reason": "左卡“马嵬坡之变，杨贵妃被杀”：行动为禁军杀杨国忠，结果为杨贵妃被杀；右卡“李亨灵武即位，是为肃宗”：行动为李亨北上灵武，结果为肃宗即位；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "756:756",
+          "right": "756:756"
+        },
+        "actors": {
+          "left": [
+            "李隆基",
+            "杨贵妃",
+            "杨国忠",
+            "陈玄礼",
+            "李亨",
+            "高力士"
+          ],
+          "right": [
+            "李亨",
+            "李隆基",
+            "李辅国",
+            "张良娣",
+            "杜鸿渐"
+          ]
+        },
+        "coreAction": {
+          "left": "禁军杀杨国忠",
+          "right": "李亨北上灵武"
+        },
+        "objectOrPlace": {
+          "left": [
+            "马嵬坡",
+            "长安",
+            "灵武"
+          ],
+          "right": [
+            "灵武",
+            "长安"
+          ]
+        },
+        "directResult": {
+          "left": "杨贵妃被杀",
+          "right": "肃宗即位"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧唐书》卷一百八·杨贵妃传",
+            "《资治通鉴》卷二百一十八"
+          ],
+          "right": [
+            "《旧唐书》卷十·肃宗本纪",
+            "《资治通鉴》卷二百一十八"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1865-jiangnan-zhizao",
+      "rightId": "qing-1865-洋务运动开始",
+      "relation": "same-process-stage",
+      "leftFingerprint": "31079a98ca2f250216d37875fd4a901f00177f20cd5239405b37898fbdc2c766",
+      "rightFingerprint": "8c97006b42344e4f6a832e16974c1db6b94fdc0004b83ef9311aee7fa7918dfd",
+      "reason": "左卡“江南制造总局”：行动为江南制造总局，结果为洋务军事工业；右卡“洋务运动开始”：行动为洋务运动开始，结果为近代化尝试；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1865:1865",
+          "right": "1865:1865"
+        },
+        "actors": {
+          "left": [
+            "李鸿章",
+            "曾国藩"
+          ],
+          "right": [
+            "曾国藩",
+            "李鸿章"
+          ]
+        },
+        "coreAction": {
+          "left": "江南制造总局",
+          "right": "洋务运动开始"
+        },
+        "objectOrPlace": {
+          "left": [
+            "上海",
+            "江南"
+          ],
+          "right": [
+            "上海",
+            "安庆"
+          ]
+        },
+        "directResult": {
+          "left": "洋务军事工业",
+          "right": "近代化尝试"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》卷18—22·穆宗本纪",
+            "《清穆宗实录》"
+          ],
+          "right": [
+            "《清史稿》·洋务运动开始检索入口",
+            "《东华录》·洋务运动开始检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "song-1140-yancheng",
+      "rightId": "song-1140-zhuxianzhen",
+      "relation": "same-process-stage",
+      "leftFingerprint": "1a55f831c22dc961aaab649ed4c1a58ddf58ca46f120b4377fb9917e9c81a6e3",
+      "rightFingerprint": "f317723682c5dcc885baa24a90a5220a12940a9cb034d86c6546f6c42e801055",
+      "reason": "左卡“郾城等战与宋金再战”：行动为金军南下，结果为军令转向撤军；右卡“岳飞进军朱仙镇”：行动为岳飞进军朱仙镇的背景，结果为岳飞进军朱仙镇的影响；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1140:1140",
+          "right": "1140:1140"
+        },
+        "actors": {
+          "left": [
+            "岳飞",
+            "赵构"
+          ],
+          "right": [
+            "岳飞",
+            "赵构"
+          ]
+        },
+        "coreAction": {
+          "left": "金军南下",
+          "right": "岳飞进军朱仙镇的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "郾城",
+            "颍昌",
+            "朱仙镇方向"
+          ],
+          "right": [
+            "朱仙镇",
+            "郾城",
+            "开封"
+          ]
+        },
+        "directResult": {
+          "left": "军令转向撤军",
+          "right": "岳飞进军朱仙镇的影响"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史》卷三百六十五·岳飞传",
+            "《宋史纪事本末》卷七十一·顺昌柘皋之捷"
+          ],
+          "right": [
+            "《宋史》相关纪传",
+            "《建炎以来系年要录》相关卷次"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0713-kaiyuan-realignment",
+      "rightId": "tang-0713-yao-chong",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "1f6be990f868cc1dae04ae7d2fcd6ea3173652c2cf553a84e33afea69177960a",
+      "rightFingerprint": "f26755ee65d7596c00d5a080690ba2cecbf075efa3c5f3fb90bb7331f9c10419",
+      "reason": "左卡“李隆基整顿政局，开元政治班底形成”：行动为睿宗让位与政争，结果为姚崇等入相；右卡“姚崇上十事要说，玄宗许之”：行动为姚崇上十事要说，结果为玄宗许之；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "713:713",
+          "right": "713:713"
+        },
+        "actors": {
+          "left": [
+            "李隆基",
+            "姚崇"
+          ],
+          "right": [
+            "姚崇",
+            "李隆基",
+            "张说"
+          ]
+        },
+        "coreAction": {
+          "left": "睿宗让位与政争",
+          "right": "姚崇上十事要说"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "洛阳"
+          ],
+          "right": [
+            "长安",
+            "大明宫"
+          ]
+        },
+        "directResult": {
+          "left": "姚崇等入相",
+          "right": "玄宗许之"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧唐书》卷7",
+            "《资治通鉴》卷203"
+          ],
+          "right": [
+            "《旧唐书》卷九十六·姚崇传",
+            "《资治通鉴》卷二百一十"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "liao-1114-aguda",
+      "rightId": "jin-1114-ningjiangzhou",
+      "relation": "same-process-stage",
+      "leftFingerprint": "5d349507200fd4023615e4bb39b078f9e07ac77e9d843faecf173253aba62f66",
+      "rightFingerprint": "5170609b4455248625d0526a02e126abb5864a6a1730853c9b565aca43e4b94c",
+      "reason": "左卡“完颜阿骨打反辽”：行动为阿骨打聚众起兵，结果为辽军失利；右卡“宁江州之战与女真起兵”：行动为辽军进逼宁江州，结果为更多部落响应起兵；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1114:1114",
+          "right": "1114:1114"
+        },
+        "actors": {
+          "left": [
+            "完颜阿骨打"
+          ],
+          "right": [
+            "完颜阿骨打"
+          ]
+        },
+        "coreAction": {
+          "left": "阿骨打聚众起兵",
+          "right": "辽军进逼宁江州"
+        },
+        "objectOrPlace": {
+          "left": [
+            "涞流水",
+            "宁江州"
+          ],
+          "right": [
+            "宁江州",
+            "鸭子河"
+          ]
+        },
+        "directResult": {
+          "left": "辽军失利，女真部众归附",
+          "right": "更多部落响应起兵"
+        },
+        "sourceRefs": {
+          "left": [
+            "《辽史》卷27·天祚帝纪",
+            "《金史》卷2·太祖纪"
+          ],
+          "right": [
+            "《金史》相关纪传",
+            "《三朝北盟会编》相关卷次"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0683-gaozong-succession",
+      "rightId": "tang-0683-gaozong-testament",
+      "relation": "same-process-stage",
+      "leftFingerprint": "a89fb1fe41e06823353578d7050a1013498b7756cd75f3ed241514b8f8b68b92",
+      "rightFingerprint": "3470a82b9e0d6af5da4f33119bc65de45b7738e78843abe0cc374299a30a3aab",
+      "reason": "左卡“高宗去世，李显继位而武后临朝”：行动为高宗崩于东都，结果为武后以太后临朝；右卡“唐高宗遗诏令军国大事兼取天后进止”：行动为高宗病重立遗诏，结果为高宗去世；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "683:683",
+          "right": "683:683"
+        },
+        "actors": {
+          "left": [
+            "李治",
+            "李显",
+            "武则天"
+          ],
+          "right": [
+            "李治",
+            "武则天",
+            "裴炎",
+            "李显"
+          ]
+        },
+        "coreAction": {
+          "left": "高宗崩于东都",
+          "right": "高宗病重立遗诏"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "东都宫城",
+            "长安"
+          ],
+          "right": [
+            "洛阳",
+            "长安"
+          ]
+        },
+        "directResult": {
+          "left": "武后以太后临朝",
+          "right": "高宗去世"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧唐书》卷五·高宗纪下",
+            "《新唐书》卷三·高宗纪"
+          ],
+          "right": [
+            "《旧唐书》卷五·高宗本纪",
+            "《资治通鉴》卷二百三"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "han--195-baima-zhi-meng",
+      "rightId": "han--195-gaozu-death",
+      "relation": "different-occurrence",
+      "leftFingerprint": "d56f28a989febc8b20ec55e931050b4f6d93f0833f3de2eed855e1b802c1b7e6",
+      "rightFingerprint": "f44432e9fce035aa053c23838f2fee50c026624cffbd81330ad0cd923618857a",
+      "reason": "左卡“群臣刑白马盟誓”：行动为平定英布，结果为宣示封侯原则；右卡“刘邦去世，惠帝即位”：行动为刘邦病重，结果为吕后居中；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-195:-195",
+          "right": "-195:-195"
+        },
+        "actors": {
+          "left": [
+            "刘邦"
+          ],
+          "right": [
+            "刘邦",
+            "吕雉"
+          ]
+        },
+        "coreAction": {
+          "left": "平定英布",
+          "right": "刘邦病重"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安"
+          ],
+          "right": [
+            "长安",
+            "未央宫"
+          ]
+        },
+        "directResult": {
+          "left": "宣示封侯原则",
+          "right": "吕后居中"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·高祖本纪》",
+            "《汉书·高帝纪》"
+          ],
+          "right": [
+            "《史记·高祖本纪》",
+            "《汉书·高帝纪》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0926-xingjiao",
+      "rightId": "five-dynasties-926-kang-yanxiao-rebellion",
+      "relation": "same-process-stage",
+      "leftFingerprint": "467130af93e10e495af3830b2b793a257bc469c702a401b87ecad0690b54a8e7",
+      "rightFingerprint": "5ed94a8c1e9205fdaafd0e8db437a40a40e660cc7eca9a1e250ebe8eb620ae97",
+      "reason": "左卡“兴教门之变与李嗣源即位”：行动为赵在礼起兵，结果为李嗣源即位；右卡“康延孝反叛与后唐内乱”：行动为康延孝反叛与后唐内乱的背景，结果为康延孝反叛与后唐内乱的结局；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "926:926",
+          "right": "926:926"
+        },
+        "actors": {
+          "left": [
+            "李存勖",
+            "李嗣源",
+            "赵在礼",
+            "郭从谦"
+          ],
+          "right": [
+            "康延孝",
+            "李存勖",
+            "李嗣源"
+          ]
+        },
+        "coreAction": {
+          "left": "赵在礼起兵，李嗣源奉诏讨魏",
+          "right": "康延孝反叛与后唐内乱的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "邺都",
+            "魏县",
+            "汴州",
+            "洛阳",
+            "兴教门"
+          ],
+          "right": [
+            "剑州",
+            "西川",
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "李嗣源即位，后唐由庄宗朝转入明宗朝",
+          "right": "康延孝反叛与后唐内乱的结局"
+        },
+        "sourceRefs": {
+          "left": [
+            "《新五代史》卷六·唐本纪第六",
+            "《资治通鉴》卷二百七十五·后唐纪四",
+            "《旧五代史》卷三十六·唐明宗纪二"
+          ],
+          "right": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0938-later-jin-prepare",
+      "rightId": "liao-938-sixteen-prefecture",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "76081d72a20c283a6580b7a81d15d1ac500a7c0733ee94d0dddd6c8bc33a32d1",
+      "rightFingerprint": "1b06ee2f53a26abd0204bcafdcafbab407ae27718a86b6026ea17f6dc93bcf89",
+      "reason": "左卡“石敬瑭巩固后晋统治”：行动为后晋依约向契丹输帛，结果为契丹使节受领后晋岁输；右卡“辽取得燕云十六州”：行动为后晋履行割地约定，结果为后晋继续岁输财物；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "938:938",
+          "right": "938:938"
+        },
+        "actors": {
+          "left": [
+            "石敬瑭",
+            "耶律德光"
+          ],
+          "right": [
+            "耶律德光",
+            "石敬瑭"
+          ]
+        },
+        "coreAction": {
+          "left": "后晋依约向契丹输帛",
+          "right": "后晋履行割地约定"
+        },
+        "objectOrPlace": {
+          "left": [
+            "太原",
+            "洛阳",
+            "燕云"
+          ],
+          "right": [
+            "太原",
+            "幽州"
+          ]
+        },
+        "directResult": {
+          "left": "契丹使节受领后晋岁输",
+          "right": "后晋继续岁输财物"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷七十五·高祖纪",
+            "《资治通鉴》卷二百八十一"
+          ],
+          "right": [
+            "《辽史》卷4·太宗下"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1645-jiangsu-qianzang",
+      "rightId": "qing-1645-嘉定三屠",
+      "relation": "different-occurrence",
+      "leftFingerprint": "681aeba5d25a120e498f88a4561dad6103b6d26a75169d8d9438dfbbc0b295ea",
+      "rightFingerprint": "17d3bf42df25fbaff18be46ab4fedd9bb59448b56560fcf5b153252e933e3ffb",
+      "reason": "左卡“江阴守城与嘉定三屠”：行动为剃发令下达，结果为三屠；右卡“嘉定三屠”：行动为攻破嘉定，结果为抗清斗争激烈；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1645:1645",
+          "right": "1645:1645"
+        },
+        "actors": {
+          "left": [
+            "阎应元",
+            "多铎"
+          ],
+          "right": [
+            "多铎"
+          ]
+        },
+        "coreAction": {
+          "left": "剃发令下达",
+          "right": "攻破嘉定"
+        },
+        "objectOrPlace": {
+          "left": [
+            "江阴",
+            "嘉定",
+            "江南"
+          ],
+          "right": [
+            "嘉定",
+            "江南"
+          ]
+        },
+        "directResult": {
+          "left": "三屠",
+          "right": "抗清斗争激烈"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》卷274—276·相关列传",
+            "《南明史》"
+          ],
+          "right": [
+            "《清史稿》·嘉定三屠检索入口",
+            "《东华录》·嘉定三屠检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "southern-northern-dynasties-0583-sui-reforms",
+      "rightId": "sui-0583-kaihuang-law",
+      "relation": "same-process-stage",
+      "leftFingerprint": "4c1cec06f524e36a697a6b5f54679743cb8eb0938fd63b2ed61e05fa8fd9a5d9",
+      "rightFingerprint": "29644bc26700e46fbb88075c535af3770a57541d1fd1bf66208eba93494c0bbf",
+      "reason": "左卡“隋文帝继续推行新律令与州县改革”：行动为背景，结果为经过；右卡“开皇律令修订，北方制度重新整饬”：行动为组织修订律令，结果为成为唐律渊源之一；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "583:583",
+          "right": "583:583"
+        },
+        "actors": {
+          "left": [
+            "杨坚",
+            "高颎",
+            "苏威"
+          ],
+          "right": [
+            "杨坚",
+            "高颎"
+          ]
+        },
+        "coreAction": {
+          "left": "背景",
+          "right": "组织修订律令"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "北方州县"
+          ],
+          "right": [
+            "长安",
+            "北方州县"
+          ]
+        },
+        "directResult": {
+          "left": "经过",
+          "right": "成为唐律渊源之一"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋书》",
+            "《资治通鉴》"
+          ],
+          "right": [
+            "《隋书》卷一·高祖纪",
+            "《隋书》卷25"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0620-hedong",
+      "rightId": "tang-0620-liu-wuzhou-defeat",
+      "relation": "same-process-stage",
+      "leftFingerprint": "a6188ef03f0b5062dc7400077f5def79eb61a91f6a3567a6a064dc29f5cb8f99",
+      "rightFingerprint": "990483a9dcb378dfe0ceaf5217d658b99f5ace9da1046b2cc6406c4e77187327",
+      "reason": "左卡“宋金刚北撤，唐收复河东”：行动为宋金刚粮尽北撤，结果为唐收复河东；右卡“刘武周败亡，突厥杀之”：行动为背景，结果为经过；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "620:620",
+          "right": "620:620"
+        },
+        "actors": {
+          "left": [
+            "宋金刚",
+            "刘武周",
+            "李世民",
+            "尉迟敬德"
+          ],
+          "right": [
+            "刘武周",
+            "宋金刚",
+            "李世民",
+            "突厥"
+          ]
+        },
+        "coreAction": {
+          "left": "宋金刚粮尽北撤",
+          "right": "背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "雀鼠谷",
+            "晋阳",
+            "河东"
+          ],
+          "right": [
+            "马邑",
+            "突厥",
+            "晋阳"
+          ]
+        },
+        "directResult": {
+          "left": "唐收复河东",
+          "right": "经过"
+        },
+        "sourceRefs": {
+          "left": [
+            "《资治通鉴》卷一百八十八",
+            "《旧唐书》卷二 · 太宗本纪"
+          ],
+          "right": [
+            "《旧唐书》",
+            "《资治通鉴》唐纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0938-later-jin-prepare",
+      "rightId": "liao-938-yelu-deguang-yanjing",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "76081d72a20c283a6580b7a81d15d1ac500a7c0733ee94d0dddd6c8bc33a32d1",
+      "rightFingerprint": "2e9ccd9258f42a3a4c6471259541568e53e9fb04d47eed9aad807da50b9debd8",
+      "reason": "左卡“石敬瑭巩固后晋统治”：行动为后晋依约向契丹输帛，结果为契丹使节受领后晋岁输；右卡“辽太宗建皇都于燕京”：行动为升幽州为南京析津府，结果为南京与上京分担职能；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "938:938",
+          "right": "938:938"
+        },
+        "actors": {
+          "left": [
+            "石敬瑭",
+            "耶律德光"
+          ],
+          "right": [
+            "耶律德光",
+            "石敬瑭"
+          ]
+        },
+        "coreAction": {
+          "left": "后晋依约向契丹输帛",
+          "right": "升幽州为南京析津府"
+        },
+        "objectOrPlace": {
+          "left": [
+            "太原",
+            "洛阳",
+            "燕云"
+          ],
+          "right": [
+            "幽州",
+            "南京析津府",
+            "燕云"
+          ]
+        },
+        "directResult": {
+          "left": "契丹使节受领后晋岁输",
+          "right": "南京与上京分担职能"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷七十五·高祖纪",
+            "《资治通鉴》卷二百八十一"
+          ],
+          "right": [
+            "《辽史》卷4·太宗下"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "han--74-xuandi",
+      "rightId": "han-0074-zhao-emperor-succession",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "60240ca0d0905a835a53e3e44a32ae8b72015b262f8f1adcc27d57339d46ab0c",
+      "rightFingerprint": "9ef30b6c3f3983fa53c2bda385460add7a7cea6f6154b17bed2693de24e11880",
+      "reason": "左卡“昌邑王刘贺被废与宣帝即位”：行动为昭帝去世，结果为刘病已即位；右卡“汉昭帝崩与昌邑王刘贺即位”：行动为昭帝无子崩而霍光请征昌邑王，结果为霍光奏废刘贺并迎立刘病已；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-74:-74",
+          "right": "-74:-74"
+        },
+        "actors": {
+          "left": [
+            "汉昭帝",
+            "刘贺",
+            "霍光",
+            "刘病已"
+          ],
+          "right": [
+            "刘弗陵",
+            "刘贺",
+            "霍光",
+            "上官太后",
+            "张安世",
+            "刘病已"
+          ]
+        },
+        "coreAction": {
+          "left": "昭帝去世",
+          "right": "昭帝无子崩而霍光请征昌邑王"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "未央宫"
+          ],
+          "right": [
+            "未央宫",
+            "长安",
+            "昌邑"
+          ]
+        },
+        "directResult": {
+          "left": "刘病已即位",
+          "right": "霍光奏废刘贺并迎立刘病已"
+        },
+        "sourceRefs": {
+          "left": [
+            "《汉书·宣帝纪》",
+            "《资治通鉴·卷二十四》"
+          ],
+          "right": [
+            "《汉书》卷8 · 宣帝纪",
+            "《资治通鉴》卷24 · 汉纪十六"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "southern-northern-dynasties-0557-northern-zhou",
+      "rightId": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "3b67c08707ffdb2ab1a73fd9ebc90c69fa4165b3e2222d79d9aa6287f325fe06",
+      "rightFingerprint": "665c513ab07cc8d97ae2f12475f04b460e8ee534b266633072882023b47092a7",
+      "reason": "左卡“宇文觉建立北周”：行动为宇文泰去世后宇文护控制西魏朝廷，结果为北周建立 宇文护长期掌握实际权力；右卡“宇文护废杀宇文觉并立宇文毓”：行动为宇文觉即位后不愿受宇文护制约，结果为宇文护迎立宇文毓为周明帝；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "557:557",
+          "right": "557:557"
+        },
+        "actors": {
+          "left": [
+            "宇文觉",
+            "宇文护"
+          ],
+          "right": [
+            "宇文护",
+            "宇文觉",
+            "宇文毓",
+            "赵贵"
+          ]
+        },
+        "coreAction": {
+          "left": "宇文泰去世后宇文护控制西魏朝廷",
+          "right": "宇文觉即位后不愿受宇文护制约，与李植、孙恒等在宫中谋划诛护"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安"
+          ],
+          "right": [
+            "长安"
+          ]
+        },
+        "directResult": {
+          "left": "北周建立 宇文护长期掌握实际权力",
+          "right": "宇文护迎立宇文毓为周明帝，未自称皇帝"
+        },
+        "sourceRefs": {
+          "left": [
+            "《南史》《北史》 · 宇文觉建立北周检索入口",
+            "《资治通鉴·南北朝纪》 · 宇文觉建立北周检索入口"
+          ],
+          "right": [
+            "《周书·帝纪第三·孝闵帝》",
+            "《北史·周本纪上》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "zhou--770-eastward",
+      "rightId": "zhou--770-qin-xianggong",
+      "relation": "same-process-stage",
+      "leftFingerprint": "f7c9617fcc56565596aa410ca7f38a1d86151434e24a9b71224a9d40fb87941f",
+      "rightFingerprint": "4f9f3b2d4cfda270e3efe608f2aa77e37033aee4c214502e9834224fbd8ebe41",
+      "reason": "左卡“平王东迁洛邑”：行动为周平王在晋 郑 秦等诸侯护送下迁至洛邑，结果为诸侯在会盟与战争中获得更强自主权；右卡“秦襄公护送平王东迁并受封诸侯”：行动为护送东迁，结果为秦国建立；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-770:-770",
+          "right": "-770:-770"
+        },
+        "actors": {
+          "left": [
+            "周平王"
+          ],
+          "right": [
+            "秦襄公",
+            "周平王"
+          ]
+        },
+        "coreAction": {
+          "left": "周平王在晋 郑 秦等诸侯护送下迁至洛邑",
+          "right": "护送东迁"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛邑"
+          ],
+          "right": [
+            "洛邑",
+            "岐"
+          ]
+        },
+        "directResult": {
+          "left": "诸侯在会盟与战争中获得更强自主权",
+          "right": "秦国建立"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·周本纪》 · 平王东迁洛邑检索入口",
+            "《春秋左氏传》与《战国策》 · 平王东迁洛邑检索入口"
+          ],
+          "right": [
+            "《史记·秦本纪》 · 秦襄公护送检索入口",
+            "《史记·周本纪》 · 秦襄公护送检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "zhou--720-huanwang-anger",
+      "rightId": "zhou-0720-pingwang-death-huanwang",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "69e35fc8f71328ac6d631a8ff9ebab6fde7ff7eda992e683f8a298146d63e9f3",
+      "rightFingerprint": "3e35e696933bd3e35310b0b2817723f92a8289359f73e2cbdeecbfd27f151acd",
+      "reason": "左卡“周桓王恶郑庄公”：行动为周桓王即位，结果为郑伯不朝；右卡“周平王崩与周桓王继位”：行动为平王东迁后倚郑等国维持王畿，结果为继位争执发展为周郑繻葛交兵；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-720:-720",
+          "right": "-720:-720"
+        },
+        "actors": {
+          "left": [
+            "周桓王",
+            "郑庄公"
+          ],
+          "right": [
+            "周平王",
+            "周桓王",
+            "郑庄公",
+            "祭足"
+          ]
+        },
+        "coreAction": {
+          "left": "周桓王即位，恶郑庄公专权，欲夺郑伯政",
+          "right": "平王东迁后倚郑等国维持王畿"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛邑",
+            "郑国"
+          ],
+          "right": [
+            "洛邑",
+            "王畿",
+            "郑国"
+          ]
+        },
+        "directResult": {
+          "left": "郑伯不朝。",
+          "right": "继位争执发展为周郑繻葛交兵"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·周本纪》 · 检索入口",
+            "《左传》 · 检索入口"
+          ],
+          "right": [
+            "《史记》卷4 · 周本纪",
+            "《左传》·隐公三年"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0280-du-yu-mie-wu",
+      "rightId": "jin-sixteen-kingdoms-0280-unification",
+      "relation": "same-process-stage",
+      "leftFingerprint": "960f44759a0167f50b6091a18ed841541b752f1ad1c663e7f3e1050c714e2f02",
+      "rightFingerprint": "bb1b1ce468ea12dd1f44dc6dc6052a327637572941186b8fc687e8557f4dcb95",
+      "reason": "左卡“杜预灭吴”：行动为杜预攻取江陵，结果为王濬水师入建业；右卡“西晋灭吴统一”：行动为王濬水师突破江防，结果为孙皓出降；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "280:280",
+          "right": "280:280"
+        },
+        "actors": {
+          "left": [
+            "杜预",
+            "王濬",
+            "孙皓",
+            "司马炎"
+          ],
+          "right": [
+            "司马炎",
+            "王濬"
+          ]
+        },
+        "coreAction": {
+          "left": "杜预攻取江陵",
+          "right": "王濬水师突破江防"
+        },
+        "objectOrPlace": {
+          "left": [
+            "江陵",
+            "建业",
+            "长江"
+          ],
+          "right": [
+            "长江",
+            "建业"
+          ]
+        },
+        "directResult": {
+          "left": "王濬水师入建业",
+          "right": "孙皓出降"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷三十四·杜预传",
+            "《资治通鉴》卷八十一·晋纪三"
+          ],
+          "right": [
+            "《晋书》卷3·相关记载",
+            "《资治通鉴》卷81·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "song-1044-heyi",
+      "rightId": "western-xia-1044-西夏设立蕃汉二字院",
+      "relation": "same-process-stage",
+      "leftFingerprint": "b687f3123772625f2a4e022e32c630b2363293ba002401dbde5b7312c4c3f50d",
+      "rightFingerprint": "4fdb93caa5a6de11396d8f018910935f48b4f1388fc5249177d9e67401cf4bf1",
+      "reason": "1044年时间相同；左条为合并后承接西夏归属的庆历和议，主体李元昊、行动为接受宋朝册封并恢复岁赐和边贸；右条为蕃汉二字院设置，行动对象是制度与文书体系，直接结果是多文并行的外交行政安排。二者主体相近但核心行动、对象和直接结果不同，按同一过程不同阶段保留。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1044:1044",
+          "right": "1044:1044"
+        },
+        "actors": {
+          "left": [
+            "李元昊",
+            "范仲淹"
+          ],
+          "right": [
+            "李元昊"
+          ]
+        },
+        "coreAction": {
+          "left": "宋夏战争延续",
+          "right": "创制西夏文字"
+        },
+        "objectOrPlace": {
+          "left": [
+            "西北边地",
+            "庆州",
+            "兴州"
+          ],
+          "right": [
+            "兴庆府"
+          ]
+        },
+        "directResult": {
+          "left": "和议成立",
+          "right": "多文并行制度"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史》卷十一·仁宗本纪三",
+            "《宋史纪事本末》卷三十·夏元昊拒命"
+          ],
+          "right": [
+            "《宋史》·西夏设立蕃汉二字院检索入口",
+            "《西夏书事》·西夏设立蕃汉二字院检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "yuan-1356-jiqing",
+      "rightId": "yuan-1356-朱元璋建立江南行省",
+      "relation": "same-process-stage",
+      "leftFingerprint": "d2b1001bf6176d6ccb386851837c6e0cda83833580bd3d8748392d37bd3bc439",
+      "rightFingerprint": "539aec645004b3cf6cd4b8920e78bdb60133e71102ef1439168e388f616443f4",
+      "reason": "左卡“朱元璋攻取集庆，建立江南根据地”：行动为由淮西准备渡江，结果为改应天府并经营江南；右卡“朱元璋建立江南行省”：行动为建立江南行省，结果为奠定行政基础；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1356:1356",
+          "right": "1356:1356"
+        },
+        "actors": {
+          "left": [
+            "朱元璋",
+            "韩林儿"
+          ],
+          "right": [
+            "朱元璋"
+          ]
+        },
+        "coreAction": {
+          "left": "由淮西准备渡江",
+          "right": "建立江南行省"
+        },
+        "objectOrPlace": {
+          "left": [
+            "和州",
+            "采石",
+            "集庆",
+            "应天府"
+          ],
+          "right": [
+            "应天",
+            "江南"
+          ]
+        },
+        "directResult": {
+          "left": "改应天府并经营江南",
+          "right": "奠定行政基础"
+        },
+        "sourceRefs": {
+          "left": [
+            "《元史》",
+            "《元史纪事本末》"
+          ],
+          "right": [
+            "《明史》·朱元璋建立江南行省检索入口",
+            "《元史》·朱元璋建立江南行省检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qin--214-lingqu-lingnan",
+      "rightId": "qin--214-south-expansion",
+      "relation": "same-process-stage",
+      "leftFingerprint": "b1c2fd58f66b30c4282ea762688e337cf0b900af035ac082b4daa03fb18d20b6",
+      "rightFingerprint": "8552d8d04622c0b4ca45dd9d92ce0f0f53232b26cf8f3434c233fb03fe73b427",
+      "reason": "左卡“开凿灵渠与设置岭南三郡”：行动为南征受阻，结果为设置三郡；右卡“秦军南征百越并置三郡”：行动为征发军队，结果为部署驻军；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-214:-214",
+          "right": "-214:-214"
+        },
+        "actors": {
+          "left": [
+            "秦始皇",
+            "史禄"
+          ],
+          "right": [
+            "秦始皇"
+          ]
+        },
+        "coreAction": {
+          "left": "南征受阻",
+          "right": "征发军队"
+        },
+        "objectOrPlace": {
+          "left": [
+            "灵渠",
+            "岭南",
+            "南海郡",
+            "桂林郡",
+            "象郡"
+          ],
+          "right": [
+            "陆梁",
+            "桂林郡",
+            "象郡",
+            "南海郡"
+          ]
+        },
+        "directResult": {
+          "left": "设置三郡",
+          "right": "部署驻军"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·秦始皇本纪》",
+            "《汉书·沟洫志》"
+          ],
+          "right": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-1211-mongol-war",
+      "rightId": "jin-1211-yehuling",
+      "relation": "same-process-stage",
+      "leftFingerprint": "00dd2bce8eab7ed58731419d0fe893d088e2f91bbe131e54ba3f2f3e43ec759e",
+      "rightFingerprint": "fbd572ee7373d47ac2613096063640d306f0f55b95fc74dabb837582a6ff416f",
+      "reason": "左卡“蒙古全面攻金”：行动为蒙古军分道进入金北部，结果为战线延伸到华北；右卡“野狐岭之战金军主力溃败”：行动为野狐岭之战金军主力溃败的背景，结果为野狐岭之战金军主力溃败的影响；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1211:1211",
+          "right": "1211:1211"
+        },
+        "actors": {
+          "left": [
+            "成吉思汗",
+            "金卫绍王"
+          ],
+          "right": [
+            "成吉思汗",
+            "完颜承裕",
+            "金卫绍王"
+          ]
+        },
+        "coreAction": {
+          "left": "蒙古军分道进入金北部",
+          "right": "野狐岭之战金军主力溃败的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "野狐岭",
+            "中都",
+            "金中都",
+            "淮北边境"
+          ],
+          "right": [
+            "野狐岭",
+            "抚州",
+            "宣德",
+            "居庸关",
+            "华北"
+          ]
+        },
+        "directResult": {
+          "left": "战线延伸到华北",
+          "right": "野狐岭之战金军主力溃败的影响"
+        },
+        "sourceRefs": {
+          "left": [
+            "《金史》 · 蒙古全面攻金检索入口",
+            "《三朝北盟会编》 · 蒙古全面攻金检索入口",
+            "《宋史纪事本末》卷八十六·蒙古侵金",
+            "《金史》卷二·太祖本纪"
+          ],
+          "right": [
+            "《金史》相关纪传",
+            "《三朝北盟会编》相关卷次",
+            "《元史》卷1·太祖本纪",
+            "《金史》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0936-later-jin",
+      "rightId": "liao-0936-sixteen-prefectures",
+      "relation": "same-process-stage",
+      "leftFingerprint": "feb8b2aa31846d9fdea21bd964bfa68a5b3eae6de71c5ea696b2c0ed52a02fa7",
+      "rightFingerprint": "735919f7de8073b11496b3e48683b53edb3c414c1ea9541c4a3dff2b408eb874",
+      "reason": "左卡“石敬瑭反唐，契丹援立后晋”：行动为河东与后唐中枢关系恶化，结果为燕云十六州与臣属关系落地；右卡“援立石敬瑭与取得燕云”：行动为石敬瑭遣使向契丹求援，结果为燕云十六州转入契丹管辖；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "936:936",
+          "right": "936:936"
+        },
+        "actors": {
+          "left": [
+            "石敬瑭",
+            "李从珂",
+            "耶律德光",
+            "刘知远",
+            "桑维翰"
+          ],
+          "right": [
+            "耶律德光",
+            "石敬瑭"
+          ]
+        },
+        "coreAction": {
+          "left": "河东与后唐中枢关系恶化",
+          "right": "石敬瑭遣使向契丹求援"
+        },
+        "objectOrPlace": {
+          "left": [
+            "太原",
+            "晋阳",
+            "洛阳",
+            "契丹",
+            "燕云"
+          ],
+          "right": [
+            "太原",
+            "幽州"
+          ]
+        },
+        "directResult": {
+          "left": "燕云十六州与臣属关系落地",
+          "right": "燕云十六州转入契丹管辖"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷七十五·晋书高祖纪一",
+            "《资治通鉴》卷二百八十·后晋纪一"
+          ],
+          "right": [
+            "《辽史》卷3·太宗上"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "xia--1600-mingtiao",
+      "rightId": "shang--1600-tang-conquest",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "417bf9f63dc24e9322e557ac3827cbb8fcb01a058ac0b1e8a825167b37bf32ab",
+      "rightFingerprint": "770a10e94cc13ef55c4871867562df5a699473fc052f2fb8370b742cc587fd1d",
+      "reason": "左卡“鸣条之战与夏亡”：行动为汤获释后继续聚集诸侯，结果为桀被放逐；右卡“成汤伐夏与建立商朝”：行动为起兵，结果为践位还亳；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-1600:-1600",
+          "right": "-1600:-1600"
+        },
+        "actors": {
+          "left": [
+            "夏桀",
+            "成汤"
+          ],
+          "right": [
+            "成汤",
+            "夏桀",
+            "伊尹"
+          ]
+        },
+        "coreAction": {
+          "left": "汤获释后继续聚集诸侯",
+          "right": "起兵"
+        },
+        "objectOrPlace": {
+          "left": [
+            "鸣条"
+          ],
+          "right": [
+            "昆吾",
+            "有娀之虚",
+            "鸣条",
+            "亳"
+          ]
+        },
+        "directResult": {
+          "left": "桀被放逐，汤承接王朝序列",
+          "right": "践位还亳"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记》卷二·夏本纪",
+            "《尚书·书序》",
+            "《尚书·汤誓》"
+          ],
+          "right": [
+            "《史记·殷本纪》",
+            "《尚书·书序》",
+            "《尚书·汤誓》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1563-wokou-end",
+      "rightId": "ming-1563-戚继光平定福建倭患",
+      "relation": "same-process-stage",
+      "leftFingerprint": "2cc8755da3a5775b04b3a9b58958fdd41b42ef311dd7ec2ec4a42c0a66d65f0f",
+      "rightFingerprint": "9c06630d76df48a2225203bd93c27b8ad8bb28538579d076bc8e90a415d59f72",
+      "reason": "左卡“倭患基本平息”：行动为倭患平息，结果为海防恢复；右卡“戚继光平定福建倭患”：行动为戚继光率军平倭，结果为福建倭患平息；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1563:1563",
+          "right": "1563:1563"
+        },
+        "actors": {
+          "left": [
+            "戚继光",
+            "俞大猷"
+          ],
+          "right": [
+            "戚继光"
+          ]
+        },
+        "coreAction": {
+          "left": "倭患平息",
+          "right": "戚继光率军平倭"
+        },
+        "objectOrPlace": {
+          "left": [
+            "浙江",
+            "福建",
+            "广东"
+          ],
+          "right": [
+            "福建",
+            "横屿",
+            "牛田"
+          ]
+        },
+        "directResult": {
+          "left": "海防恢复",
+          "right": "福建倭患平息"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》卷19—20·世宗/穆宗本纪",
+            "《明史》卷212·戚继光传"
+          ],
+          "right": [
+            "《明史》·戚继光平定福建倭患检索入口",
+            "《明实录》·戚继光平定福建倭患检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0947-khitan-kaifeng",
+      "rightId": "liao-947-liao-rule-china",
+      "relation": "same-process-stage",
+      "leftFingerprint": "e037d07f00a522e7b0207af10fdd4d74db780fb9a5dbdb56f02aaac2ec585bf8",
+      "rightFingerprint": "e96e7382709e6093e4696a23527cac54aa0c4fd0675f35ccb62981a6ed123e8b",
+      "reason": "左卡“契丹灭后晋并进入开封”：行动为后晋改变对契丹的依附关系，结果为辽军北撤；右卡“辽廷接管开封后北撤”：行动为耶律德光进入开封，结果为耶律德光病逝；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "947:947",
+          "right": "947:947"
+        },
+        "actors": {
+          "left": [
+            "耶律德光",
+            "石重贵"
+          ],
+          "right": [
+            "耶律德光",
+            "耶律阮"
+          ]
+        },
+        "coreAction": {
+          "left": "后晋改变对契丹的依附关系",
+          "right": "耶律德光进入开封"
+        },
+        "objectOrPlace": {
+          "left": [
+            "开封",
+            "契丹",
+            "中原"
+          ],
+          "right": [
+            "开封",
+            "中原",
+            "栾城"
+          ]
+        },
+        "directResult": {
+          "left": "辽军北撤，中原权力真空出现",
+          "right": "耶律德光病逝"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷85 · 晋书少帝纪五",
+            "《资治通鉴》卷286 · 后汉纪一"
+          ],
+          "right": [
+            "《辽史》卷4·太宗纪下",
+            "《资治通鉴》卷286·后汉纪一"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "han--110-er-kuan-yu-shi-da-fu",
+      "rightId": "han--110-feng-shan-tai-shan",
+      "relation": "same-process-stage",
+      "leftFingerprint": "de3e774a0777d000e4126d9f1b66813e4475557c37593312d1244327e2188084",
+      "rightFingerprint": "b78be1473de2821e34519b62fc198e7d6bd511b0dceeedb673188ab826a8e6f1",
+      "reason": "左卡“儿宽任御史大夫参与礼制定议”：行动为升任御史大夫，结果为配合制度调整；右卡“武帝封禅泰山”：行动为群臣议礼，结果为改元元封；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-110:-110",
+          "right": "-110:-110"
+        },
+        "actors": {
+          "left": [
+            "汉武帝",
+            "儿宽"
+          ],
+          "right": [
+            "汉武帝"
+          ]
+        },
+        "coreAction": {
+          "left": "升任御史大夫",
+          "right": "群臣议礼"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "泰山"
+          ],
+          "right": [
+            "泰山",
+            "长安"
+          ]
+        },
+        "directResult": {
+          "left": "配合制度调整",
+          "right": "改元元封"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·儒林列传》",
+            "《汉书·公孙弘卜式儿宽传》"
+          ],
+          "right": [
+            "《史记·封禅书》",
+            "《汉书·武帝纪》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qin--215-jieshi-inscription",
+      "rightId": "qin--215-meng-tian-north",
+      "relation": "same-process-stage",
+      "leftFingerprint": "47a9d7487d2f71e3b256025f42ce9b5778c7cd34c0eae7b6abb1b1e64196a302",
+      "rightFingerprint": "d4593b2d34ef89a0ac3de92355406c1106ed54d98e4b596e07c0d8407f6d162d",
+      "reason": "左卡“北巡碣石刻石与卢生入海”：行动为车驾至碣石，结果为返程下令北击；右卡“蒙恬率秦军北取河套”：行动为受命北进，结果为设置郡县驻军；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-215:-215",
+          "right": "-215:-215"
+        },
+        "actors": {
+          "left": [
+            "秦始皇",
+            "卢生",
+            "蒙恬"
+          ],
+          "right": [
+            "秦始皇",
+            "蒙恬"
+          ]
+        },
+        "coreAction": {
+          "left": "车驾至碣石",
+          "right": "受命北进"
+        },
+        "objectOrPlace": {
+          "left": [
+            "碣石",
+            "上郡"
+          ],
+          "right": [
+            "上郡",
+            "河套"
+          ]
+        },
+        "directResult": {
+          "left": "返程下令北击",
+          "right": "设置郡县驻军"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·秦始皇本纪》",
+            "《资治通鉴·卷七》"
+          ],
+          "right": [
+            "《史记·匈奴列传》",
+            "《资治通鉴·卷七》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0302-si-ma-ying-zhuan-quan",
+      "rightId": "jin-sixteen-kingdoms-0302-sima-jiong-coalition",
+      "relation": "same-process-stage",
+      "leftFingerprint": "bc55c1b4f31bc508c7b9ea4b9120186a40b26a369ba37abc1bb440f5833d24a5",
+      "rightFingerprint": "5abced1c37f86e9c54083c21a853fd751983734a70fc72c79709d15e5ec204a6",
+      "reason": "左卡“司马颙专权”：行动为司马颙、张方进逼洛阳，结果为惠帝被迁往长安；右卡“齐王司马冏起兵，诸王合讨司马伦”：行动为司马冏在许昌传檄讨伦，结果为洛阳军变；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "302:302",
+          "right": "301:301"
+        },
+        "actors": {
+          "left": [
+            "司马颙",
+            "张方",
+            "司马衷"
+          ],
+          "right": [
+            "司马冏",
+            "司马颖",
+            "司马颙",
+            "司马伦",
+            "孙秀",
+            "何勖",
+            "董艾"
+          ]
+        },
+        "coreAction": {
+          "left": "司马颙、张方进逼洛阳",
+          "right": "司马冏在许昌传檄讨伦"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "洛阳"
+          ],
+          "right": [
+            "许昌",
+            "邺城",
+            "朝歌",
+            "洛阳",
+            "华阴"
+          ]
+        },
+        "directResult": {
+          "left": "惠帝被迁往长安",
+          "right": "洛阳军变，惠帝复位"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷59·相关记载",
+            "《资治通鉴》卷85·晋纪"
+          ],
+          "right": [
+            "《晋书》卷59·列传第二十九·齐王冏、河间王颙",
+            "《资治通鉴》卷84·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1652-southern-ming-li-dingguo",
+      "rightId": "qing-1652-guilin",
+      "relation": "same-process-stage",
+      "leftFingerprint": "ecc2d41f9848c521fe899c618c136cf2f6436d3372a9e4f0b8c1ffe3305d3792",
+      "rightFingerprint": "1604db28b251dd340a33b7f51a9e52e145a27e4bcd40e2170ae0c8c5875d39da",
+      "reason": "左卡“李定国两厥名王振兴永历”：行动为李定国受命经营两广战场，结果为李定国再败尼堪所部；右卡“李定国桂林大捷”：行动为桂林大捷，结果为恢复声势；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1652:1652",
+          "right": "1652:1652"
+        },
+        "actors": {
+          "left": [
+            "李定国",
+            "永历帝",
+            "尼堪",
+            "孔有德"
+          ],
+          "right": [
+            "李定国",
+            "孔有德"
+          ]
+        },
+        "coreAction": {
+          "left": "李定国受命经营两广战场",
+          "right": "桂林大捷"
+        },
+        "objectOrPlace": {
+          "left": [
+            "桂林",
+            "衡州",
+            "两广"
+          ],
+          "right": [
+            "桂林",
+            "广西",
+            "南明"
+          ]
+        },
+        "directResult": {
+          "left": "李定国再败尼堪所部",
+          "right": "恢复声势"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》卷二百七十五·李定国传",
+            "《清史稿》卷四·世祖本纪一"
+          ],
+          "right": [
+            "《南明史》",
+            "《清史稿》卷4—5·世祖本纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "han-0192-li-jue-guo-si-seize-changan",
+      "rightId": "han-0192-wang-yun-lv-bu-kill-dong-zhuo",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "0c18abcf182ff47b24b267b71e85152c51c5062648ed9258ec06fe9af53183ca",
+      "rightFingerprint": "1b3313ed0658fdc4b5629b7cffa0538d5a4ce711d4d2f9a0a97e79113190cff0",
+      "reason": "左卡“李傕郭汜攻入长安夺取朝廷”：行动为李傕郭汜求赦未获后听从贾诩建议聚兵，结果为李傕郭汜入城杀王允并控制献帝百官；右卡“王允吕布杀董卓并接管长安朝廷”：行动为王允利用吕布与董卓的矛盾联结宫卫，结果为李傕郭汜集结凉州军向长安施压；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "192:192",
+          "right": "192:192"
+        },
+        "actors": {
+          "left": [
+            "王允",
+            "吕布",
+            "李傕",
+            "郭汜",
+            "贾诩",
+            "汉献帝"
+          ],
+          "right": [
+            "王允",
+            "吕布",
+            "董卓",
+            "李傕",
+            "郭汜"
+          ]
+        },
+        "coreAction": {
+          "left": "李傕郭汜求赦未获后听从贾诩建议聚兵",
+          "right": "王允利用吕布与董卓的矛盾联结宫卫"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "凉州"
+          ],
+          "right": [
+            "长安",
+            "未央宫",
+            "关中"
+          ]
+        },
+        "directResult": {
+          "left": "李傕郭汜入城杀王允并控制献帝百官",
+          "right": "李傕郭汜集结凉州军向长安施压"
+        },
+        "sourceRefs": {
+          "left": [
+            "《后汉书》卷七十二·董卓列传，李傕郭汜攻长安",
+            "《资治通鉴》卷六十·汉纪五十二，王允失守长安"
+          ],
+          "right": [
+            "《三国志》卷一·魏书武帝纪，董卓死与关中军变起因",
+            "《资治通鉴》卷六十·汉纪五十二，王允吕布诛董卓"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "zhou--950-muwang-lvxing",
+      "rightId": "zhou--950-muwang-rule",
+      "relation": "same-process-stage",
+      "leftFingerprint": "17a2cbb0691940bf95f05aba7c40a3e739f90a8c88f3ef16b9521da773dd453d",
+      "rightFingerprint": "8d1d447eb49595f9fe072281904b89a7162d92cc83b3d7c7499b1933a4eb5997",
+      "reason": "左卡“穆王命吕侯作吕刑”：行动为穆王命吕侯为司寇，结果为刑罚制度趋于完备；右卡“穆王在位与西征前准备”：行动为穆王继位，结果为西征前奏；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-950:-950",
+          "right": "-950:-950"
+        },
+        "actors": {
+          "left": [
+            "周穆王",
+            "吕侯"
+          ],
+          "right": [
+            "周穆王"
+          ]
+        },
+        "coreAction": {
+          "left": "穆王命吕侯为司寇，作吕刑，以诰四方",
+          "right": "穆王继位"
+        },
+        "objectOrPlace": {
+          "left": [
+            "宗周"
+          ],
+          "right": [
+            "宗周",
+            "西北"
+          ]
+        },
+        "directResult": {
+          "left": "刑罚制度趋于完备。",
+          "right": "西征前奏"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·周本纪》 · 检索入口",
+            "《左传》 · 检索入口"
+          ],
+          "right": [
+            "《史记·周本纪》 · 穆王西征检索入口",
+            "《竹书纪年》 · 穆王西征检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0303-li-te-death",
+      "rightId": "jin-sixteen-kingdoms-0303-liu-liu-zu",
+      "relation": "different-occurrence",
+      "leftFingerprint": "9b5ae6866a6fe2577d83722a7b8279eda2c52d966f4cc9bde18ec5790c39df6a",
+      "rightFingerprint": "f17396ee8ff262a49df95e2e0ee52b3993cea50841a6d0b81d91ee8c03cdd38c",
+      "reason": "左卡“李特败死与李雄续领巴氐流民”：行动为巴氐流民与罗尚冲突扩大，结果为李雄收集余众继续作战；右卡“李流卒”：行动为李流在蜀地去世，结果为李雄整合旧部；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "303:303",
+          "right": "303:303"
+        },
+        "actors": {
+          "left": [
+            "李特",
+            "李雄",
+            "罗尚",
+            "李流"
+          ],
+          "right": [
+            "李流",
+            "李雄",
+            "李特"
+          ]
+        },
+        "coreAction": {
+          "left": "巴氐流民与罗尚冲突扩大",
+          "right": "李流在蜀地去世"
+        },
+        "objectOrPlace": {
+          "left": [
+            "益州",
+            "成都",
+            "蜀地",
+            "绵竹"
+          ],
+          "right": [
+            "益州",
+            "蜀地"
+          ]
+        },
+        "directResult": {
+          "left": "李雄收集余众继续作战",
+          "right": "李雄整合旧部"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书·卷121·李特传》：记罗尚击李特、李特败死与李雄继领其众",
+            "《资治通鉴·卷84》：记益州流民军与罗尚交战及李雄承继"
+          ],
+          "right": [
+            "《晋书》卷120·相关记载",
+            "《资治通鉴》卷85·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0300-ba-wang-zhi-luan",
+      "rightId": "jin-sixteen-kingdoms-0300-crown-prince",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "fd70fdb91ef5f1903b02605be1784ab187a1a991538f71f43691c3de84301657",
+      "rightFingerprint": "7cdd8836abdb63eec8a49630b6ee6f79af9a206b038de76c8f3c35ba60ea6e9f",
+      "reason": "左卡“八王之乱扩大”：行动为司马伦发动宫变，结果为司马伦总摄朝政；右卡“太子司马遹被害”：行动为司马遹被害，结果为司马伦以太子死起兵；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "300:300",
+          "right": "300:300"
+        },
+        "actors": {
+          "left": [
+            "司马伦",
+            "贾南风",
+            "司马冏",
+            "司马颖"
+          ],
+          "right": [
+            "贾南风",
+            "司马伦"
+          ]
+        },
+        "coreAction": {
+          "left": "司马伦发动宫变",
+          "right": "司马遹被害"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "邺城",
+            "长安"
+          ],
+          "right": [
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "司马伦总摄朝政",
+          "right": "司马伦以太子死起兵"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷59·相关记载",
+            "《资治通鉴》卷84·晋纪"
+          ],
+          "right": [
+            "《晋书》卷53·相关记载",
+            "《资治通鉴》卷84·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1645-yangzhou",
+      "rightId": "qing-1645-嘉定三屠",
+      "relation": "different-occurrence",
+      "leftFingerprint": "ca0c8cb6603feae4739887f063f5b31a23a309a1f43e0c0d3c9ea010ebdd7b98",
+      "rightFingerprint": "17d3bf42df25fbaff18be46ab4fedd9bb59448b56560fcf5b153252e933e3ffb",
+      "reason": "左卡“扬州十日”：行动为攻扬州，结果为扬州十日；右卡“嘉定三屠”：行动为攻破嘉定，结果为抗清斗争激烈；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1645:1645",
+          "right": "1645:1645"
+        },
+        "actors": {
+          "left": [
+            "多铎",
+            "史可法"
+          ],
+          "right": [
+            "多铎"
+          ]
+        },
+        "coreAction": {
+          "left": "攻扬州",
+          "right": "攻破嘉定"
+        },
+        "objectOrPlace": {
+          "left": [
+            "扬州",
+            "江南"
+          ],
+          "right": [
+            "嘉定",
+            "江南"
+          ]
+        },
+        "directResult": {
+          "left": "扬州十日",
+          "right": "抗清斗争激烈"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》卷4—5·世祖本纪",
+            "《明史》卷274·史可法传"
+          ],
+          "right": [
+            "《清史稿》·嘉定三屠检索入口",
+            "《东华录》·嘉定三屠检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "three-kingdoms-0220-cao-cao-zhi-si",
+      "rightId": "three-kingdoms-0220-wei",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "5924a075ee4d6fbc224a70cd06170d72c418b4a775dde95d2be6f237f88a98a5",
+      "rightFingerprint": "d6df7738bad0df23c9c7a5c019501326eb12c2818c79dbc7a8235b6f86b0bde7",
+      "reason": "左卡“曹操薨于洛阳”：行动为事件起因，结果为直接后果；右卡“曹丕代汉建魏”：行动为曹操死后曹丕继承魏王与丞相权力，结果为曹丕在洛阳称帝 东汉名义终结；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "220:220",
+          "right": "220:220"
+        },
+        "actors": {
+          "left": [
+            "曹操",
+            "曹丕"
+          ],
+          "right": [
+            "曹丕"
+          ]
+        },
+        "coreAction": {
+          "left": "事件起因",
+          "right": "曹操死后曹丕继承魏王与丞相权力"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "邺城"
+          ],
+          "right": [
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "直接后果",
+          "right": "曹丕在洛阳称帝 东汉名义终结"
+        },
+        "sourceRefs": {
+          "left": [
+            "《三国志》卷001·魏书·武帝纪",
+            "《资治通鉴》卷066·汉纪五十八"
+          ],
+          "right": [
+            "《三国志》 · 曹丕代汉建魏检索入口",
+            "《资治通鉴·魏纪》 · 曹丕代汉建魏检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0306-huai-emperor-accession",
+      "rightId": "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan",
+      "relation": "same-process-stage",
+      "leftFingerprint": "9e15ed8f082bc8378b873368b0ee63f51c23aa2de57c53cff2d8156926695470",
+      "rightFingerprint": "d9ea72e1941a6b34fcf081662b6da558e26e286252d7bdeafba6403e23183bb7",
+      "reason": "左卡“司马炽即晋怀帝位”：行动为惠帝司马衷崩于洛阳旧宫，结果为怀帝名义继承掩盖宗室军权分立；右卡“司马越专权”：行动为司马越劝河间王送帝，结果为祁弘攻入长安；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "306:306",
+          "right": "306:306"
+        },
+        "actors": {
+          "left": [
+            "司马炽",
+            "司马衷",
+            "司马越"
+          ],
+          "right": [
+            "司马越",
+            "司马衷"
+          ]
+        },
+        "coreAction": {
+          "left": "惠帝司马衷崩于洛阳旧宫",
+          "right": "司马越劝河间王送帝"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "尚书阁",
+            "弘训宫"
+          ],
+          "right": [
+            "洛阳",
+            "长安"
+          ]
+        },
+        "directResult": {
+          "left": "怀帝名义继承掩盖宗室军权分立",
+          "right": "祁弘攻入长安"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书·帝纪第五·怀帝纪》",
+            "《资治通鉴·卷八十六》"
+          ],
+          "right": [
+            "《晋书》卷59·列传第二十九·东海孝献王越",
+            "《资治通鉴》卷86·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "three-kingdoms-0229-jianye-capital",
+      "rightId": "three-kingdoms-0229-sun-quan-cheng-di",
+      "relation": "same-process-stage",
+      "leftFingerprint": "1f259b48d701ae88f4fcecc6ac8ead7bcc2a1c387192d048858ac4948aec9ce2",
+      "rightFingerprint": "980a5a7c54459c2637472a717c4bcb2d6603381af05eb335288b56a8690e73f5",
+      "reason": "左卡“孙权迁都建业”：行动为孙权在武昌建立帝号后的中枢安排，结果为建业成为吴廷主都而武昌保留留镇职能；右卡“孙权称帝与吴蜀盟约”：行动为事件起因，结果为直接后果；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "229:229",
+          "right": "229:229"
+        },
+        "actors": {
+          "left": [
+            "孙权",
+            "陆逊",
+            "孙登"
+          ],
+          "right": [
+            "孙权",
+            "孙登",
+            "诸葛亮"
+          ]
+        },
+        "coreAction": {
+          "left": "孙权在武昌建立帝号后的中枢安排",
+          "right": "事件起因"
+        },
+        "objectOrPlace": {
+          "left": [
+            "武昌",
+            "建业",
+            "石头",
+            "江东"
+          ],
+          "right": [
+            "武昌",
+            "建业"
+          ]
+        },
+        "directResult": {
+          "left": "建业成为吴廷主都而武昌保留留镇职能",
+          "right": "直接后果"
+        },
+        "sourceRefs": {
+          "left": [
+            "《三国志·吴书二·吴主传》",
+            "《资治通鉴·卷七十一》"
+          ],
+          "right": [
+            "《三国志》卷001·魏书·武帝纪",
+            "《资治通鉴》卷066·汉纪五十八",
+            "《三国志》 · 孙权称帝建吴检索入口",
+            "《资治通鉴·魏纪》 · 孙权称帝建吴检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "three-kingdoms-0280-wu-mie-wang",
+      "rightId": "jin-sixteen-kingdoms-0280-du-yu-mie-wu",
+      "relation": "same-process-stage",
+      "leftFingerprint": "fcc7b3be7ee31d54af064b8aad76802ddc92ae57da0f07489dfe49c19fd3bb9c",
+      "rightFingerprint": "960f44759a0167f50b6091a18ed841541b752f1ad1c663e7f3e1050c714e2f02",
+      "reason": "左卡“孙皓降晋与三国终结”：行动为事件起因，结果为直接后果；右卡“杜预灭吴”：行动为杜预攻取江陵，结果为王濬水师入建业；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "280:280",
+          "right": "280:280"
+        },
+        "actors": {
+          "left": [
+            "孙皓",
+            "王濬",
+            "张象",
+            "陶濬",
+            "司马炎"
+          ],
+          "right": [
+            "杜预",
+            "王濬",
+            "孙皓",
+            "司马炎"
+          ]
+        },
+        "coreAction": {
+          "left": "事件起因",
+          "right": "杜预攻取江陵"
+        },
+        "objectOrPlace": {
+          "left": [
+            "建业",
+            "石头城",
+            "巴蜀"
+          ],
+          "right": [
+            "江陵",
+            "建业",
+            "长江"
+          ]
+        },
+        "directResult": {
+          "left": "直接后果",
+          "right": "王濬水师入建业"
+        },
+        "sourceRefs": {
+          "left": [
+            "《三国志》卷001·魏书·武帝纪",
+            "《资治通鉴》卷066·汉纪五十八"
+          ],
+          "right": [
+            "《晋书》卷三十四·杜预传",
+            "《资治通鉴》卷八十一·晋纪三"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-1195-金朝与南宋嘉定和议",
+      "rightId": "jin-1208-zhangzong-death-yongji",
+      "relation": "different-occurrence",
+      "leftFingerprint": "24bb5495c48252c6edcd68eedcce96219fd45bca6c44579fc72b085727924d9e",
+      "rightFingerprint": "5b2475576e98aaf92b76d2364deaac2de16b0a916656b665fc48f140e2111402",
+      "reason": "左卡“开禧战争后宋金议和”：行动为南宋重新向金议和，结果为金方归还部分所取州地；右卡“金章宗去世，卫绍王继位”：行动为章宗病重，结果为百官在大安殿朝见；行动对象或直接结果不同，保留为不同发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1208:1208",
+          "right": "1208:1208"
+        },
+        "actors": {
+          "left": [
+            "金章宗",
+            "宋宁宗"
+          ],
+          "right": [
+            "卫绍王完颜永济",
+            "金章宗完颜璟",
+            "宋宁宗赵扩"
+          ]
+        },
+        "coreAction": {
+          "left": "南宋重新向金议和",
+          "right": "章宗病重，卫王奉召入朝"
+        },
+        "objectOrPlace": {
+          "left": [
+            "宋金边境",
+            "淮河"
+          ],
+          "right": [
+            "中都",
+            "宋金边境"
+          ]
+        },
+        "directResult": {
+          "left": "金方归还部分所取州地",
+          "right": "百官在大安殿朝见"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史》卷四百三十七·真德秀传",
+            "《钦定续通志》卷六百十七·韩侂胄与嘉定议和"
+          ],
+          "right": [
+            "《金史》卷十三·卫绍王本纪",
+            "《续资治通鉴》卷一百五十八·泰和八年继统"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1644-beijing",
+      "rightId": "qing-1644-tonsure",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "e41c55568ca9f99c8ac45b715e90f8b0dc58d28f643c57e79e875b6d4d5c7be0",
+      "rightFingerprint": "ec1cf3910814e7e4f0eb8ec59ecbbf7b281e9a20eef946747eac3e74d19e8481",
+      "reason": "左卡“清军入关并定都北京”：行动为李自成军攻入北京后 吴三桂引清军进入山海关，结果为顺治帝迁都北京 清开始争夺全国；右卡“剃发令颁布”：行动为剃发令颁布，结果为争议政策；前后存在因果，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1644:1644",
+          "right": "1644:1644"
+        },
+        "actors": {
+          "left": [
+            "多尔衮",
+            "顺治帝"
+          ],
+          "right": [
+            "多尔衮"
+          ]
+        },
+        "coreAction": {
+          "left": "李自成军攻入北京后 吴三桂引清军进入山海关",
+          "right": "剃发令颁布"
+        },
+        "objectOrPlace": {
+          "left": [
+            "山海关",
+            "北京"
+          ],
+          "right": [
+            "北京",
+            "江南",
+            "全国"
+          ]
+        },
+        "directResult": {
+          "left": "顺治帝迁都北京 清开始争夺全国",
+          "right": "争议政策"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》 · 清军入关并定都北京检索入口",
+            "《清实录》 · 清军入关并定都北京检索入口"
+          ],
+          "right": [
+            "《清史稿》卷4—5·世祖本纪",
+            "《东华录》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "western-xia-1048-liang-shi-zhuanzheng",
+      "rightId": "western-xia-1048-xingqing-palace-murder",
+      "relation": "same-process-stage",
+      "leftFingerprint": "16ea5dfe94667dc2cf24826921fbf69fcd57a8b6afc2c8a571b42651ec721b18",
+      "rightFingerprint": "9f46cf4a1f04ef3a36ac052cabc5ca6b3e6a44292a38dd81082bd68e7faf1580",
+      "reason": "左卡“没藏氏专权与谅祚幼年”：行动为没藏氏专权与谅祚幼年的背景，结果为没藏氏专权与谅祚幼年的影响；右卡“兴庆府刺元昊与幼主承位”：行动为宁令哥在兴庆府刺伤李元昊，结果为宋方整备防守而西夏完成继承；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1048:1048",
+          "right": "1048:1048"
+        },
+        "actors": {
+          "left": [
+            "没藏讹庞",
+            "没藏氏",
+            "李谅祚"
+          ],
+          "right": [
+            "李元昊",
+            "李谅祚",
+            "没藏讹庞",
+            "宁令哥",
+            "没藏氏"
+          ]
+        },
+        "coreAction": {
+          "left": "没藏氏专权与谅祚幼年的背景",
+          "right": "宁令哥在兴庆府刺伤李元昊"
+        },
+        "objectOrPlace": {
+          "left": [
+            "兴庆府"
+          ],
+          "right": [
+            "兴庆府",
+            "西夏宫廷",
+            "宋夏边境",
+            "黄芦"
+          ]
+        },
+        "directResult": {
+          "left": "没藏氏专权与谅祚幼年的影响",
+          "right": "宋方整备防守而西夏完成继承"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史·夏国传》",
+            "《续资治通鉴长编》相关卷次",
+            "《西夏书事》·谅祚出生与没藏氏专权延续检索入口"
+          ],
+          "right": [
+            "《宋史·夏国传上》",
+            "《辽史·西夏外纪》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "shang--1046-muye",
+      "rightId": "zhou--1046-foundation",
+      "relation": "same-process-stage",
+      "leftFingerprint": "0c30854c4a3cba51fcc7361b6169ae373afcd6e99e721292edb89b153edeb7dd",
+      "rightFingerprint": "c147ebbc9717bd577952fa7a2d9f154e7e758c8f73f3913e6b8ca63a0f9ca4aa",
+      "reason": "左卡“牧野之战与商王帝辛之死”：行动为周军至牧野，结果为帝辛自焚；右卡“武王克商建周”：行动为周军在牧野击败商军并进入朝歌，结果为新王朝开始从关中向东方建立控制点；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-1046:-1046",
+          "right": "-1046:-1046"
+        },
+        "actors": {
+          "left": [
+            "周武王",
+            "帝辛"
+          ],
+          "right": [
+            "周武王"
+          ]
+        },
+        "coreAction": {
+          "left": "周军至牧野",
+          "right": "周军在牧野击败商军并进入朝歌"
+        },
+        "objectOrPlace": {
+          "left": [
+            "牧野",
+            "鹿台"
+          ],
+          "right": [
+            "牧野",
+            "镐京"
+          ]
+        },
+        "directResult": {
+          "left": "帝辛自焚",
+          "right": "新王朝开始从关中向东方建立控制点"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·殷本纪》",
+            "《尚书·牧誓》"
+          ],
+          "right": [
+            "《史记·周本纪》 · 武王克商建周检索入口",
+            "《春秋左氏传》与《战国策》 · 武王克商建周检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "zhou--770-qin-xianggong",
+      "rightId": "zhou-0770-jin-wenhou-receives-pingwang",
+      "relation": "same-process-stage",
+      "leftFingerprint": "4f9f3b2d4cfda270e3efe608f2aa77e37033aee4c214502e9834224fbd8ebe41",
+      "rightFingerprint": "59b1ce2d462001e6fb6b0c2c9d406627f9120d864f985271c7a0b0a1b0d7f587",
+      "reason": "左卡“秦襄公护送平王东迁并受封诸侯”：行动为护送东迁，结果为秦国建立；右卡“晋文侯受周平王赐命协助东迁”：行动为平王需要诸侯护卫新都，结果为晋国借王命扩大北方影响；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-770:-770",
+          "right": "-770:-770"
+        },
+        "actors": {
+          "left": [
+            "秦襄公",
+            "周平王"
+          ],
+          "right": [
+            "周平王",
+            "晋文侯",
+            "郑武公",
+            "秦襄公"
+          ]
+        },
+        "coreAction": {
+          "left": "护送东迁",
+          "right": "平王需要诸侯护卫新都"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛邑",
+            "岐"
+          ],
+          "right": [
+            "镐京",
+            "洛邑",
+            "晋国",
+            "王畿"
+          ]
+        },
+        "directResult": {
+          "left": "秦国建立",
+          "right": "晋国借王命扩大北方影响"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·秦本纪》 · 秦襄公护送检索入口",
+            "《史记·周本纪》 · 秦襄公护送检索入口"
+          ],
+          "right": [
+            "《史记》卷39 · 晋世家",
+            "《尚书》·文侯之命"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "song-1275-dingjiazhou",
+      "rightId": "yuan-1275-bayan-yangtze",
+      "relation": "same-process-stage",
+      "leftFingerprint": "30d5a822822b3100005b76580be381b85f83be486792b1ab4e963ffdeaf181f4",
+      "rightFingerprint": "67f1be05c48f0f6e664f7b5d10a47b3f82ec6f31105b1feec74f6a0b908110f3",
+      "reason": "左卡“丁家洲之战宋军溃败”：行动为丁家洲之战宋军溃败的背景，结果为丁家洲之战宋军溃败的影响；右卡“伯颜率军渡江南下”：行动为伯颜受命南征，结果为沿江推进；行动在同一过程内前后可定位，保留为不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1275:1275",
+          "right": "1275:1275"
+        },
+        "actors": {
+          "left": [
+            "贾似道",
+            "伯颜",
+            "孙虎臣"
+          ],
+          "right": [
+            "伯颜",
+            "贾似道",
+            "忽必烈"
+          ]
+        },
+        "coreAction": {
+          "left": "丁家洲之战宋军溃败的背景",
+          "right": "伯颜受命南征"
+        },
+        "objectOrPlace": {
+          "left": [
+            "丁家洲",
+            "长江",
+            "芜湖"
+          ],
+          "right": [
+            "鄂州",
+            "长江",
+            "汉阳"
+          ]
+        },
+        "directResult": {
+          "left": "丁家洲之战宋军溃败的影响",
+          "right": "沿江推进"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史》相关纪传",
+            "《建炎以来系年要录》相关卷次"
+          ],
+          "right": [
+            "《元史》卷4·世祖本纪",
+            "《元史》卷127·伯颜传"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1399-jingnan",
+      "rightId": "ming-1401-燕军劫大宁",
+      "relation": "same-process-stage",
+      "leftFingerprint": "6ad1da7a0d282bc94bf909345c36c11e9316083a6de334153acaf242e02760f4",
+      "rightFingerprint": "6b405fd9584ca82cc3f7f73553333b7a07d7bd257bee2ecb7665927325e9a18c",
+      "reason": "两条主体均为朱棣且同属1399年靖难战争；前条核心行动是夺取北平九门、建立靖难军名义，行动对象为北平王城和朝廷守军，结果为战争开始；后条核心行动是进入大宁、挟宁王朱权并带走大宁军与朵颜三卫，行动对象为大宁军镇，结果为燕军重编五军南返。二者属于同一战争过程的不同阶段，保留两条。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1399:1399",
+          "right": "1399:1399"
+        },
+        "actors": {
+          "left": [
+            "朱允炆",
+            "朱棣"
+          ],
+          "right": [
+            "朱棣"
+          ]
+        },
+        "coreAction": {
+          "left": "建文朝削藩使北平关系全面紧张",
+          "right": "燕军转向大宁"
+        },
+        "objectOrPlace": {
+          "left": [
+            "北平",
+            "端礼门",
+            "居庸关",
+            "怀来"
+          ],
+          "right": [
+            "大宁",
+            "会州",
+            "松亭关",
+            "北平"
+          ]
+        },
+        "directResult": {
+          "left": "燕军入南京，建文帝下落成为未决问题",
+          "right": "会州编置五军"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》卷5·成祖一·建文元年七月",
+            "《大明文皇帝实录》卷2·建文元年七月"
+          ],
+          "right": [
+            "《明史》卷5·成祖一·建文元年十月",
+            "《大明文皇帝实录》卷4下·建文元年十月"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "sui-0617-changan",
+      "rightId": "sui-0617-liyuan-jinyang",
+      "relation": "same-process-stage",
+      "leftFingerprint": "6e48d983225c5cbd47c173c5b61cd128c590ccd0c52bb78fed4dd59bbceb6bb3",
+      "rightFingerprint": "dc4dd92740c5b4eb4957b3623dae9398906fdb7e97ebf947c77d50fc88d1e03a",
+      "reason": "前条记李渊军进入长安并拥立杨侑，后条记其从晋阳起兵向长安推进；时间相连但行动地点和直接结果不同，属于同一进军过程的不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "617:617",
+          "right": "617:617"
+        },
+        "actors": {
+          "left": [
+            "李渊",
+            "杨侑"
+          ],
+          "right": [
+            "李渊",
+            "李密",
+            "李世民",
+            "裴寂",
+            "刘文静",
+            "王威",
+            "高君雅"
+          ]
+        },
+        "coreAction": {
+          "left": "李渊由晋阳起兵",
+          "right": "晋阳起兵"
+        },
+        "objectOrPlace": {
+          "left": [
+            "晋阳",
+            "河东",
+            "长安"
+          ],
+          "right": [
+            "晋阳",
+            "河东",
+            "长安",
+            "太原"
+          ]
+        },
+        "directResult": {
+          "left": "拥立杨侑并自任唐王",
+          "right": "由拥隋转受禅"
+        },
+        "sourceRefs": {
+          "left": [
+            "《隋书》",
+            "《资治通鉴》隋纪"
+          ],
+          "right": [
+            "《隋书》卷五·恭帝纪",
+            "《资治通鉴》卷185",
+            "《隋书》",
+            "《资治通鉴》隋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1705-康熙帝第五次南巡",
+      "rightId": "qing-1710-康熙帝第六次南巡",
+      "relation": "different-occurrence",
+      "leftFingerprint": "a89e47cf0c8f6a27c651a94079c8b923070e205e12020b8d2a2ae785700731fe",
+      "rightFingerprint": "2da3e1a552bb7a745745c74a936235383b438ee106211f3d6c8be7a92b1ece3e",
+      "reason": "两条分别记录1705年第五次和1710年第六次南巡，年份、行程和随行安排均不同；同一皇帝重复巡幸不是同一次发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1705:1705",
+          "right": "1710:1710"
+        },
+        "actors": {
+          "left": [
+            "康熙帝"
+          ],
+          "right": [
+            "康熙帝"
+          ]
+        },
+        "coreAction": {
+          "left": "第五次南巡",
+          "right": "第六次南巡"
+        },
+        "objectOrPlace": {
+          "left": [
+            "江南",
+            "苏州"
+          ],
+          "right": [
+            "江南",
+            "杭州"
+          ]
+        },
+        "directResult": {
+          "left": "减免江南赋税",
+          "right": "了解民情"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》·康熙帝第五次南巡检索入口",
+            "《东华录》·康熙帝第五次南巡检索入口"
+          ],
+          "right": [
+            "《清史稿》·康熙帝第六次南巡检索入口",
+            "《东华录》·康熙帝第六次南巡检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0907-ma-yin-chu",
+      "rightId": "five-dynasties-0907-wang-shenzhi-min",
+      "relation": "different-occurrence",
+      "leftFingerprint": "324398cb4049178072a497b12250c653e7a69698a2aed384e6b8491093dd1022",
+      "rightFingerprint": "37f0be8b58afb035fac435131fea3fba7a0bcf93db3b6e4220dd3865b71a72ff",
+      "reason": "马殷受封楚王与王审知受封闽王虽同在907年并出自后梁册封，受封主体、所辖地域和形成的政权均不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "907:907",
+          "right": "907:907"
+        },
+        "actors": {
+          "left": [
+            "马殷",
+            "朱温"
+          ],
+          "right": [
+            "王审知",
+            "朱温"
+          ]
+        },
+        "coreAction": {
+          "left": "马殷受封楚王的背景",
+          "right": "王审知受封闽王的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长沙",
+            "湖南",
+            "潭州"
+          ],
+          "right": [
+            "福州",
+            "福建",
+            "建州"
+          ]
+        },
+        "directResult": {
+          "left": "马殷受封楚王的结局",
+          "right": "王审知受封闽王的结局"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ],
+          "right": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0907-gao-ji-xing-jingnan",
+      "rightId": "five-dynasties-0907-ma-yin-chu",
+      "relation": "different-occurrence",
+      "leftFingerprint": "acddfd4f8655b336333cc41918f8749795bd249e1eb9ea86f08d8c9d74edd068",
+      "rightFingerprint": "324398cb4049178072a497b12250c653e7a69698a2aed384e6b8491093dd1022",
+      "reason": "高季兴获授荆南军镇与马殷受封楚王分别作用于荆南和湖南，受命主体、管辖对象及直接形成的政治格局不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "907:907",
+          "right": "907:907"
+        },
+        "actors": {
+          "left": [
+            "高季兴",
+            "朱温"
+          ],
+          "right": [
+            "马殷",
+            "朱温"
+          ]
+        },
+        "coreAction": {
+          "left": "高季兴受封荆南节度使的背景",
+          "right": "马殷受封楚王的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "江陵",
+            "荆南"
+          ],
+          "right": [
+            "长沙",
+            "湖南",
+            "潭州"
+          ]
+        },
+        "directResult": {
+          "left": "高季兴受封荆南节度使的结局",
+          "right": "马殷受封楚王的结局"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ],
+          "right": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0959-shizong-death",
+      "rightId": "five-dynasties-0959-zhou-captures-yingmo",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "934ced96aab360651d4d46412da57cafe7d06dda304542207a48df04ef198c2f",
+      "rightFingerprint": "65b6f66f3e8602a121143127a1f6eda5a89ab1c565c4cd013b9505fa38ccf1de",
+      "reason": "周世宗北伐夺取瀛莫发生在前，病重返京去世及幼主即位发生在后；军事攻城和皇位继承的核心行动与结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "959:959",
+          "right": "959:959"
+        },
+        "actors": {
+          "left": [
+            "柴荣",
+            "赵匡胤"
+          ],
+          "right": [
+            "周世宗柴荣",
+            "韩通",
+            "赵匡胤",
+            "柴荣"
+          ]
+        },
+        "coreAction": {
+          "left": "格局形成",
+          "right": "周世宗在河北方向部署北伐军，准备越过既有边防线"
+        },
+        "objectOrPlace": {
+          "left": [
+            "开封",
+            "雄州",
+            "瓦桥关"
+          ],
+          "right": [
+            "瀛州",
+            "莫州",
+            "河北",
+            "瓦桥关",
+            "益津关",
+            "淤口关"
+          ]
+        },
+        "directResult": {
+          "left": "政权重组",
+          "right": "世宗在继续北进前病重还师，北伐未延伸为燕云全境收复"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷119 · 周书世宗纪六",
+            "《资治通鉴》卷294 · 后周纪五"
+          ],
+          "right": [
+            "《资治通鉴》卷二百九十四，显德六年周军北伐取瀛莫",
+            "《旧五代史》卷一百二十，周世宗北伐与瀛莫州归附",
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0907-gao-ji-xing-jingnan",
+      "rightId": "five-dynasties-0907-wang-shenzhi-min",
+      "relation": "different-occurrence",
+      "leftFingerprint": "acddfd4f8655b336333cc41918f8749795bd249e1eb9ea86f08d8c9d74edd068",
+      "rightFingerprint": "37f0be8b58afb035fac435131fea3fba7a0bcf93db3b6e4220dd3865b71a72ff",
+      "reason": "高季兴受命经营荆南与王审知受封闽王分别发生在荆州和福建，主体、对象、地域及直接结果均不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "907:907",
+          "right": "907:907"
+        },
+        "actors": {
+          "left": [
+            "高季兴",
+            "朱温"
+          ],
+          "right": [
+            "王审知",
+            "朱温"
+          ]
+        },
+        "coreAction": {
+          "left": "高季兴受封荆南节度使的背景",
+          "right": "王审知受封闽王的背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "江陵",
+            "荆南"
+          ],
+          "right": [
+            "福州",
+            "福建",
+            "建州"
+          ]
+        },
+        "directResult": {
+          "left": "高季兴受封荆南节度使的结局",
+          "right": "王审知受封闽王的结局"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ],
+          "right": [
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0622-liu-heita-end",
+      "rightId": "tang-0622-liu-heita-second",
+      "relation": "same-process-stage",
+      "leftFingerprint": "f43c101fb8d7f87b793c6bfca7e065af489360674ff2c2372e64308c97b37b42",
+      "rightFingerprint": "b158fdf073e614117a74938385419a3a23c12ce4fcb2834bc1d2141b5b4526cf",
+      "reason": "刘黑闼借突厥兵再次进入河北是第二次起兵的开端，李建成平定河北并处死刘黑闼是其收束；直接结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "622:622",
+          "right": "622:622"
+        },
+        "actors": {
+          "left": [
+            "李建成",
+            "刘黑闼",
+            "诸葛德威"
+          ],
+          "right": [
+            "刘黑闼",
+            "李道玄",
+            "李建成",
+            "魏征"
+          ]
+        },
+        "coreAction": {
+          "left": "馆陶交战",
+          "right": "再入河北"
+        },
+        "objectOrPlace": {
+          "left": [
+            "馆陶",
+            "饶阳",
+            "洺州"
+          ],
+          "right": [
+            "定州",
+            "瀛州",
+            "洺州"
+          ]
+        },
+        "directResult": {
+          "left": "洺州处死",
+          "right": "分化部众"
+        },
+        "sourceRefs": {
+          "left": [
+            "《资治通鉴》卷一百九十",
+            "《旧唐书》卷五十五 · 刘黑闼传"
+          ],
+          "right": [
+            "《资治通鉴》卷一百九十",
+            "《旧唐书》卷五十五 · 刘黑闼传"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "yuan-1312-元仁宗整顿吏治",
+      "rightId": "yuan-1316-元仁宗整顿驿站",
+      "relation": "different-occurrence",
+      "leftFingerprint": "bc8f45e41fd89be6b7e8a56dbc56a618579f187248344cefb866f073a2086806",
+      "rightFingerprint": "5289bcd96387403e9cceb5d8de371e123b104f6f311e91eb99991043c398d600",
+      "reason": "两条分别记录1312年官吏考核整顿与1316年驿站制度整顿，规范对象、施行政令和直接结果均不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1312:1312",
+          "right": "1316:1316"
+        },
+        "actors": {
+          "left": [
+            "爱育黎拔力八达"
+          ],
+          "right": [
+            "爱育黎拔力八达"
+          ]
+        },
+        "coreAction": {
+          "left": "整顿吏治",
+          "right": "整顿驿站系统"
+        },
+        "objectOrPlace": {
+          "left": [
+            "大都"
+          ],
+          "right": [
+            "大都",
+            "各行省"
+          ]
+        },
+        "directResult": {
+          "left": "推行儒治",
+          "right": "改善交通通信"
+        },
+        "sourceRefs": {
+          "left": [
+            "《元史》·元仁宗整顿吏治检索入口"
+          ],
+          "right": [
+            "《元史》·元仁宗整顿驿站检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "three-kingdoms-0200-guan-yu-jiang-cao",
+      "rightId": "three-kingdoms-0200-liu-bei-yuan-shao",
+      "relation": "same-process-stage",
+      "leftFingerprint": "944d4ffa46b621d767bcd711d8d7b33919597ed889fe8c27ac5c39dacf2008f1",
+      "rightFingerprint": "7175a11cdd2aab95be46574c9bea86cc57d8dc5f294fda7e8f6cf7da9da47158",
+      "reason": "两条同属刘备在徐州败于曹操后的分散过程，但一条是关羽留在下邳后归曹，另一条是刘备北投袁绍，主体行动和去向不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "200:200",
+          "right": "200:200"
+        },
+        "actors": {
+          "left": [
+            "关羽",
+            "曹操",
+            "刘备"
+          ],
+          "right": [
+            "刘备",
+            "袁绍",
+            "曹操"
+          ]
+        },
+        "coreAction": {
+          "left": "曹操东征刘备",
+          "right": "曹操东征"
+        },
+        "objectOrPlace": {
+          "left": [
+            "下邳",
+            "许都"
+          ],
+          "right": [
+            "邺城",
+            "徐州"
+          ]
+        },
+        "directResult": {
+          "left": "刘备北走",
+          "right": "进入袁军"
+        },
+        "sourceRefs": {
+          "left": [
+            "《三国志》卷三十二·蜀书二·先主传",
+            "《资治通鉴》卷63·汉纪五十五"
+          ],
+          "right": [
+            "《三国志》卷三十二·蜀书二·先主传",
+            "《资治通鉴》卷63·汉纪五十五"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0280-tai-kang-zhi-zhi",
+      "rightId": "jin-sixteen-kingdoms-0280-unification",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "e5578ad7d33a82ea19594d01bb5eef6c0a9ebb613366573e60c58851713777ce",
+      "rightFingerprint": "bb1b1ce468ea12dd1f44dc6dc6052a327637572941186b8fc687e8557f4dcb95",
+      "reason": "灭吴统一是280年的军事与政权接收事件，太康年间治理是统一后展开的制度和社会过程；行动对象及直接结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "280:280",
+          "right": "280:280"
+        },
+        "actors": {
+          "left": [
+            "司马炎"
+          ],
+          "right": [
+            "司马炎",
+            "王濬"
+          ]
+        },
+        "coreAction": {
+          "left": "孙皓降服，吴国归于西晋",
+          "right": "王濬水师突破江防"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "天下"
+          ],
+          "right": [
+            "长江",
+            "建业"
+          ]
+        },
+        "directResult": {
+          "left": "吴地州郡改隶晋廷",
+          "right": "孙皓出降"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷三·武帝纪",
+            "《资治通鉴》卷八十一·晋纪三"
+          ],
+          "right": [
+            "《晋书》卷3·相关记载",
+            "《资治通鉴》卷81·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0621-dou-jiande",
+      "rightId": "tang-0621-hulao",
+      "relation": "same-process-stage",
+      "leftFingerprint": "d1cd66d7485637ec76250676fd00daa896f34b6f8604e6b9e5de3e4d54c5b453",
+      "rightFingerprint": "76e395bd636454755b3ded0ca56c022a97207fe357a6b279dec056db3d7ecf2b",
+      "reason": "窦建德西援洛阳、李世民转守虎牢是会战前的调动，虎牢之战及窦建德被俘是随后决战结果，属于同一战役的不同阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "621:621",
+          "right": "621:621"
+        },
+        "actors": {
+          "left": [
+            "窦建德",
+            "李世民",
+            "屈突通",
+            "李元吉"
+          ],
+          "right": [
+            "李世民",
+            "窦建德",
+            "王世充",
+            "秦叔宝",
+            "程知节"
+          ]
+        },
+        "coreAction": {
+          "left": "窦建德集结夏军",
+          "right": "窦建德西援洛阳，李世民分兵据虎牢"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洺州",
+            "洛阳",
+            "虎牢"
+          ],
+          "right": [
+            "虎牢",
+            "汜水",
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "两处战场并行",
+          "right": "王世充降唐，洛阳并入唐的统一战争"
+        },
+        "sourceRefs": {
+          "left": [
+            "《资治通鉴》卷一百八十九",
+            "《旧唐书》卷二 · 太宗本纪"
+          ],
+          "right": [
+            "《资治通鉴》卷一百八十九",
+            "《旧唐书》卷二 · 太宗本纪",
+            "《新唐书》卷二 · 太宗本纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1623-后金迁都辽阳",
+      "rightId": "qing-1625-后金迁都沈阳",
+      "relation": "different-occurrence",
+      "leftFingerprint": "dff5d865d8ed06d4d694e54038b53a80670b09cb35568960312b8f09b57c92bf",
+      "rightFingerprint": "3b1ddb6934d2a82dbd1b26317934c656e180e3c8090039c39672f3c2b2010715",
+      "reason": "后金先迁辽阳、后迁沈阳，发生年份和迁入城址不同；两次迁都均有独立命令和城市接收结果，不能合并。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1623:1623",
+          "right": "1625:1625"
+        },
+        "actors": {
+          "left": [
+            "努尔哈赤"
+          ],
+          "right": [
+            "努尔哈赤"
+          ]
+        },
+        "coreAction": {
+          "left": "迁都辽阳",
+          "right": "迁都沈阳"
+        },
+        "objectOrPlace": {
+          "left": [
+            "辽阳",
+            "东京"
+          ],
+          "right": [
+            "沈阳",
+            "盛京"
+          ]
+        },
+        "directResult": {
+          "left": "政治中心南移",
+          "right": "奠定入关基础"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》·后金迁都辽阳检索入口",
+            "《清实录》·后金迁都辽阳检索入口"
+          ],
+          "right": [
+            "《清史稿》·后金迁都沈阳检索入口",
+            "《清实录》·后金迁都沈阳检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0622-liu-heita-end",
+      "rightId": "tang-0622-mingshui",
+      "relation": "same-process-stage",
+      "leftFingerprint": "f43c101fb8d7f87b793c6bfca7e065af489360674ff2c2372e64308c97b37b42",
+      "rightFingerprint": "4bdeef40572ce51648894e0035db9d3fa507a027083c13162452a1cd1aed8da7",
+      "reason": "洺水战败使刘黑闼逃往突厥，李建成随后追讨并完成平定；一条是战场败退，一条是最终被捕处死，结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "622:622",
+          "right": "622:622"
+        },
+        "actors": {
+          "left": [
+            "李建成",
+            "刘黑闼",
+            "诸葛德威"
+          ],
+          "right": [
+            "李世民",
+            "刘黑闼"
+          ]
+        },
+        "coreAction": {
+          "left": "馆陶交战",
+          "right": "洺水相持"
+        },
+        "objectOrPlace": {
+          "left": [
+            "馆陶",
+            "饶阳",
+            "洺州"
+          ],
+          "right": [
+            "洺水",
+            "河北"
+          ]
+        },
+        "directResult": {
+          "left": "洺州处死",
+          "right": "北逃突厥"
+        },
+        "sourceRefs": {
+          "left": [
+            "《资治通鉴》卷一百九十",
+            "《旧唐书》卷五十五 · 刘黑闼传"
+          ],
+          "right": [
+            "《旧唐书》卷二 · 太宗本纪",
+            "《资治通鉴》卷一百九十"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "tang-0622-liu-heita-second",
+      "rightId": "tang-0622-mingshui",
+      "relation": "same-process-stage",
+      "leftFingerprint": "b158fdf073e614117a74938385419a3a23c12ce4fcb2834bc1d2141b5b4526cf",
+      "rightFingerprint": "4bdeef40572ce51648894e0035db9d3fa507a027083c13162452a1cd1aed8da7",
+      "reason": "刘黑闼借突厥兵重入河北是复起，洺水败走是该轮战争中的会战结果；起兵与败退是前后两个可独立定位阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "622:622",
+          "right": "622:622"
+        },
+        "actors": {
+          "left": [
+            "刘黑闼",
+            "李道玄",
+            "李建成",
+            "魏征"
+          ],
+          "right": [
+            "李世民",
+            "刘黑闼"
+          ]
+        },
+        "coreAction": {
+          "left": "再入河北",
+          "right": "洺水相持"
+        },
+        "objectOrPlace": {
+          "left": [
+            "定州",
+            "瀛州",
+            "洺州"
+          ],
+          "right": [
+            "洺水",
+            "河北"
+          ]
+        },
+        "directResult": {
+          "left": "分化部众",
+          "right": "北逃突厥"
+        },
+        "sourceRefs": {
+          "left": [
+            "《资治通鉴》卷一百九十",
+            "《旧唐书》卷五十五 · 刘黑闼传"
+          ],
+          "right": [
+            "《旧唐书》卷二 · 太宗本纪",
+            "《资治通鉴》卷一百九十"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "zhou--1043-wang-death",
+      "rightId": "zhou--1043-zhougong-regency",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "f54b9f71fb8b4877bcec2cd8be429407f3ec198d5ffb05cbc5248025f8a5c767",
+      "rightFingerprint": "803fd9e90a2da3b303fee5e3d8d8a5e80d401e2b1a2d0931c3ba4f27bb038ed4",
+      "reason": "周武王去世造成成王幼年继位，周公随后摄政；君主死亡与辅政安排的主体行动、对象和直接结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-1043:-1043",
+          "right": "-1043:-1043"
+        },
+        "actors": {
+          "left": [
+            "周武王",
+            "周成王"
+          ],
+          "right": [
+            "周公旦"
+          ]
+        },
+        "coreAction": {
+          "left": "武王去世",
+          "right": "武王去世后成王年幼 周公旦摄政"
+        },
+        "objectOrPlace": {
+          "left": [
+            "镐京"
+          ],
+          "right": [
+            "镐京"
+          ]
+        },
+        "directResult": {
+          "left": "危机开端",
+          "right": "王朝核心发生继承与地方叛乱的双重危机"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·周本纪》 · 武王去世检索入口",
+            "《尚书·金縢》 · 武王去世检索入口"
+          ],
+          "right": [
+            "《史记·周本纪》 · 周公摄政检索入口",
+            "《春秋左氏传》与《战国策》 · 周公摄政检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qin--206-liubang-guanzhong",
+      "rightId": "qin--206-xiangyu-enfeoffment",
+      "relation": "same-process-stage",
+      "leftFingerprint": "f14f1efc504d2137250e87082ad1d24572eeb78fb118abd8d8a255ccdb23d709",
+      "rightFingerprint": "516a355fd7e200c4fd547de3c9c02fc80c8da31d58545fae4081b2ebb43fc935",
+      "reason": "刘邦先入关接受子婴投降，项羽随后进入关中并分封诸侯；两次入关由不同主体完成，行动对象与直接结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "-206:-206",
+          "right": "-206:-206"
+        },
+        "actors": {
+          "left": [
+            "刘邦",
+            "子婴"
+          ],
+          "right": [
+            "项羽",
+            "子婴",
+            "楚怀王"
+          ]
+        },
+        "coreAction": {
+          "left": "由武关入秦",
+          "right": "诸侯军入关"
+        },
+        "objectOrPlace": {
+          "left": [
+            "武关",
+            "轵道",
+            "咸阳",
+            "霸上"
+          ],
+          "right": [
+            "咸阳",
+            "关中",
+            "彭城"
+          ]
+        },
+        "directResult": {
+          "left": "约法三章",
+          "right": "自立霸王"
+        },
+        "sourceRefs": {
+          "left": [
+            "《史记·高祖本纪》",
+            "《资治通鉴·卷八》",
+            "《史记·秦始皇本纪》"
+          ],
+          "right": [
+            "《史记·项羽本纪》",
+            "《资治通鉴·卷八》"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "ming-1659-永历帝入缅甸",
+      "rightId": "qing-1659-yunnan",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "8d7b389a2d5b7b8d45709cfbe756f20973c8e9d957e7e05cc41f70f04df2c8c2",
+      "rightFingerprint": "5c48df03b00f542a675a3d3e0b4d1df28fe9061b7f9e86eeca0841791645d5ca",
+      "reason": "清军攻入云南迫使永历帝离开云南进入缅甸，前者是军事占领，后者是流亡转移；两者有因果关系但不是同一行动。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1659:1659",
+          "right": "1659:1659"
+        },
+        "actors": {
+          "left": [
+            "永历帝",
+            "李定国"
+          ],
+          "right": [
+            "吴三桂",
+            "永历帝"
+          ]
+        },
+        "coreAction": {
+          "left": "永历帝退入缅甸",
+          "right": "永历政权在西南依靠李定国等维持抵抗"
+        },
+        "objectOrPlace": {
+          "left": [
+            "缅甸",
+            "云南"
+          ],
+          "right": [
+            "昆明"
+          ]
+        },
+        "directResult": {
+          "left": "抵抗接近尾声",
+          "right": "永历帝退入缅甸 清控制云南主要城镇"
+        },
+        "sourceRefs": {
+          "left": [
+            "《明史》·永历帝入缅甸检索入口",
+            "《清史稿》·永历帝入缅甸检索入口"
+          ],
+          "right": [
+            "《清史稿》 · 清军进入云南检索入口",
+            "《清实录》 · 清军进入云南检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1612-努尔哈赤征乌拉部",
+      "rightId": "qing-1614-努尔哈赤征叶赫部",
+      "relation": "different-occurrence",
+      "leftFingerprint": "8ce77456770f7c608c3a83f24e2cae3f08f0e6f6cfcff2035eecb9047d9feedb",
+      "rightFingerprint": "dd5a23e56ad8f69eb09de98caa88faf4466edde9ce9f1da85d7b8ccd4dde8b00",
+      "reason": "两条分别以乌拉部和叶赫部为作战对象，发生年份、进军地点、对手及战后控制结果不同，只是同一扩张过程中的不同战争。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1612:1612",
+          "right": "1614:1614"
+        },
+        "actors": {
+          "left": [
+            "努尔哈赤"
+          ],
+          "right": [
+            "努尔哈赤"
+          ]
+        },
+        "coreAction": {
+          "left": "征讨乌拉部",
+          "right": "征讨叶赫部"
+        },
+        "objectOrPlace": {
+          "left": [
+            "乌拉部",
+            "建州"
+          ],
+          "right": [
+            "叶赫部",
+            "建州"
+          ]
+        },
+        "directResult": {
+          "left": "统一接近完成",
+          "right": "明金矛盾加剧"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》·努尔哈赤征乌拉部检索入口",
+            "《清实录》·努尔哈赤征乌拉部检索入口"
+          ],
+          "right": [
+            "《清史稿》·努尔哈赤征叶赫部检索入口",
+            "《明实录》·努尔哈赤征叶赫部检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "five-dynasties-0908-jin-succession",
+      "rightId": "five-dynasties-0913-li-cunxu-rise",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "e3d8296903f5b8a5d949c080b74dfb8081c07c243340183edd7ec3e5cea3cf9a",
+      "rightFingerprint": "6ff9bdf20fe6d5f0d0b9f19ab8104606ab135ed9914af5575f16ca00fe314d5e",
+      "reason": "908年李克用去世后李存勖继承晋王是权位交接，913年消灭刘守光势力是后续扩张；时间、行动对象和直接结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "908:908",
+          "right": "913:913"
+        },
+        "actors": {
+          "left": [
+            "李克用",
+            "李存勖"
+          ],
+          "right": [
+            "李存勖",
+            "李克用",
+            "刘守光"
+          ]
+        },
+        "coreAction": {
+          "left": "李克用在太原去世",
+          "right": "周德威等攻取燕外围州县"
+        },
+        "objectOrPlace": {
+          "left": [
+            "太原",
+            "河东",
+            "河北"
+          ],
+          "right": [
+            "太原",
+            "河东",
+            "河北"
+          ]
+        },
+        "directResult": {
+          "left": "河东继续对梁作战",
+          "right": "刘守光逃往沧州后被擒"
+        },
+        "sourceRefs": {
+          "left": [
+            "《旧五代史·唐书庄宗纪一》卷二十七",
+            "《资治通鉴》卷二百六十六"
+          ],
+          "right": [
+            "《旧五代史》卷二十七·庄宗纪",
+            "《资治通鉴》卷二百六十九·后梁纪四"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "yuan-1368-dadu-fall",
+      "rightId": "yuan-1368-northern-yuan-shangdu",
+      "relation": "same-process-stage",
+      "leftFingerprint": "8f6c1dd8c2ec67c86e6a4156eab74469091db03b94aab8283041845a90fd6e20",
+      "rightFingerprint": "aa3986c68274ec25b1ea5e6f6771d94f465c3babb8237993f7b448b043f59481",
+      "reason": "明军进入大都与元顺帝由大都北撤上都是同一政权撤退过程的相邻阶段，但前者结果是大都易手，后者是元廷在上都续存。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1368:1368",
+          "right": "1368:1368"
+        },
+        "actors": {
+          "left": [
+            "妥懽帖睦尔",
+            "朱元璋"
+          ],
+          "right": [
+            "元顺帝",
+            "徐达"
+          ]
+        },
+        "coreAction": {
+          "left": "明军越过河南、河北",
+          "right": "明军向大都推进"
+        },
+        "objectOrPlace": {
+          "left": [
+            "大都",
+            "居庸关",
+            "上都",
+            "北平"
+          ],
+          "right": [
+            "大都",
+            "上都",
+            "漠北"
+          ]
+        },
+        "directResult": {
+          "left": "徐达军接收大都",
+          "right": "北元汗廷在漠北延续"
+        },
+        "sourceRefs": {
+          "left": [
+            "《元史》",
+            "《元史纪事本末》",
+            "《明史》卷1 · 太祖一",
+            "《明史纪事本末》卷8 · 北伐中原"
+          ],
+          "right": [
+            "《明史》卷三·太祖本纪三",
+            "《明史》卷一百二十四·扩廓帖木儿传"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-1120-shangjing",
+      "rightId": "jin-1122-zhongjing",
+      "relation": "different-occurrence",
+      "leftFingerprint": "87c92c5c909e9f687f956b28ce1ab400d71fe7148f53601a552fd8e48a152e84",
+      "rightFingerprint": "91881295826e8c1d70f9bb96be90ff994df281fd05feeb9fc734532155decd8f",
+      "reason": "1120年金军攻取辽上京与1122年攻取中京是对不同都城实施的两次战役，年份、攻城地点及守军处置均不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1120:1120",
+          "right": "1122:1122"
+        },
+        "actors": {
+          "left": [
+            "完颜阿骨打",
+            "辽天祚帝"
+          ],
+          "right": [
+            "完颜阿骨打"
+          ]
+        },
+        "coreAction": {
+          "left": "金军沿松花江流域推进",
+          "right": "辽军在护步答冈受挫"
+        },
+        "objectOrPlace": {
+          "left": [
+            "上京临潢府",
+            "辽中京"
+          ],
+          "right": [
+            "中京大定府"
+          ]
+        },
+        "directResult": {
+          "left": "上京军储转入金军控制",
+          "right": "辽廷继续向西迁移"
+        },
+        "sourceRefs": {
+          "left": [
+            "《金史》相关纪传",
+            "《三朝北盟会编》相关卷次"
+          ],
+          "right": [
+            "《金史》 · 金军攻取辽中京检索入口",
+            "《三朝北盟会编》 · 金军攻取辽中京检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan",
+      "rightId": "jin-sixteen-kingdoms-0311-si-ma-yue-zu",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "d9ea72e1941a6b34fcf081662b6da558e26e286252d7bdeafba6403e23183bb7",
+      "rightFingerprint": "eb089547626fbca35c72c5a27cf492e4ad57debdc86a71a403c897345057b3a1",
+      "reason": "司马越在306年控制朝政与311年去世分别是掌权和权力终止事件，时间、核心行动及直接政治结果不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "306:306",
+          "right": "311:311"
+        },
+        "actors": {
+          "left": [
+            "司马越",
+            "司马衷"
+          ],
+          "right": [
+            "司马越",
+            "司马范"
+          ]
+        },
+        "coreAction": {
+          "left": "司马越劝河间王送帝",
+          "right": "司马越病卒于项"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "长安"
+          ],
+          "right": [
+            "项",
+            "洛阳"
+          ]
+        },
+        "directResult": {
+          "left": "祁弘攻入长安",
+          "right": "石勒截击送葬军"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷59·列传第二十九·东海孝献王越",
+            "《资治通鉴》卷86·晋纪"
+          ],
+          "right": [
+            "《晋书》卷59·列传第二十九·东海孝献王越",
+            "《资治通鉴》卷87·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "sui-0582-embassy-to-tujue",
+      "rightId": "sui-0587-yulin-tuyuhun-first",
+      "relation": "different-occurrence",
+      "leftFingerprint": "334abbeca4798d69ed0724b3d43b5acfbd27a26d65ecccac277c47ee2a8e2033",
+      "rightFingerprint": "842aed9dbb98d44cfde2afad6d4d1a910cf2d18e98faf8d670734eb79ba5d285",
+      "reason": "前条处理隋与突厥使节和册封关系，后条处理榆林方向与吐谷浑的军事事务；对象政权、地点和直接结果均不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "582:582",
+          "right": "587:587"
+        },
+        "actors": {
+          "left": [
+            "杨坚",
+            "佗钵可汗"
+          ],
+          "right": [
+            "杨坚",
+            "启民可汗",
+            "长孙晟"
+          ]
+        },
+        "coreAction": {
+          "left": "隋文帝以宗室女安义公主嫁突厥佗钵可汗，以和亲之策暂时稳定北部",
+          "right": "背景"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "北方"
+          ],
+          "right": [
+            "长安",
+            "河套"
+          ]
+        },
+        "directResult": {
+          "left": "但突厥内部四可汗并立，对隋威胁仍未消除。",
+          "right": "经过"
+        },
+        "sourceRefs": {
+          "left": [
+            "《隋书》 · 隋文帝与突厥和亲检索入口",
+            "《资治通鉴·隋纪》 · 隋文帝与突厥和亲检索入口"
+          ],
+          "right": [
+            "《隋书》",
+            "《资治通鉴》隋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1715-准噶尔侵哈密",
+      "rightId": "qing-1717-zunghar-tibet",
+      "relation": "different-occurrence",
+      "leftFingerprint": "724c9606e2a02e67c2f1285dbda4c79a49b8264ad7b7680f8a1f9e7f55b320e1",
+      "rightFingerprint": "5982fe3fdd4fa6dda6b72cab7d4a9b44752ad25dd8d5f9115baef8e2682d0e0c",
+      "reason": "1715年准噶尔军侵扰哈密与1717年策凌敦多布率军进入西藏是不同方向、不同目标的两次军事行动，地点和直接结果均不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1715:1715",
+          "right": "1717:1717"
+        },
+        "actors": {
+          "left": [
+            "康熙帝"
+          ],
+          "right": [
+            "策凌敦多布",
+            "拉藏汗",
+            "康熙帝"
+          ]
+        },
+        "coreAction": {
+          "left": "准噶尔侵扰哈密",
+          "right": "准噶尔侵藏"
+        },
+        "objectOrPlace": {
+          "left": [
+            "哈密",
+            "西北"
+          ],
+          "right": [
+            "西藏",
+            "拉萨",
+            "准噶尔"
+          ]
+        },
+        "directResult": {
+          "left": "准噶尔战争前奏",
+          "right": "清朝威胁"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》·准噶尔侵哈密检索入口",
+            "《东华录》·准噶尔侵哈密检索入口"
+          ],
+          "right": [
+            "《清史稿》卷6—8·圣祖本纪",
+            "《清圣祖实录》",
+            "《清史稿》·准噶尔入藏检索入口",
+            "《东华录》·准噶尔入藏检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0301-sima-lun-usurpation",
+      "rightId": "jin-sixteen-kingdoms-0302-sima-jiong-coalition",
+      "relation": "causal-neighbor",
+      "leftFingerprint": "1c8940b7817d6f0396c55e5776d95d72aa2218e6cba060fc53b9c782f6d080ab",
+      "rightFingerprint": "5abced1c37f86e9c54083c21a853fd751983734a70fc72c79709d15e5ec204a6",
+      "reason": "左条记录301年司马伦以帝位自居的篡位行动，主体是司马伦、直接结果是建立其朝廷；右条记录同年稍后司马冏起兵并获司马颖、司马颙兵力响应的讨伐行动，主体、行动对象和直接结果分别为反伦军事动员与惠帝复位。二者前后相连，但不是同一发生。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "301:301",
+          "right": "301:301"
+        },
+        "actors": {
+          "left": [
+            "司马伦",
+            "孙秀",
+            "司马衷",
+            "司马冏",
+            "司马颖",
+            "司马颙",
+            "司马乂"
+          ],
+          "right": [
+            "司马冏",
+            "司马颖",
+            "司马颙",
+            "司马伦",
+            "孙秀",
+            "何勖",
+            "董艾"
+          ]
+        },
+        "coreAction": {
+          "left": "司马伦以禁军逼惠帝让位",
+          "right": "司马冏在许昌传檄讨伦"
+        },
+        "objectOrPlace": {
+          "left": [
+            "洛阳",
+            "金墉城",
+            "阳翟",
+            "伊阙",
+            "荥阪"
+          ],
+          "right": [
+            "许昌",
+            "邺城",
+            "朝歌",
+            "洛阳",
+            "华阴"
+          ]
+        },
+        "directResult": {
+          "left": "王舆入宫擒孙秀使惠帝复位",
+          "right": "洛阳军变，惠帝复位"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书·帝纪第四·惠帝纪》",
+            "《资治通鉴·卷八十四》"
+          ],
+          "right": [
+            "《晋书》卷59·列传第二十九·齐王冏、河间王颙",
+            "《资治通鉴》卷84·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0384-tuo-ba-gui-sheng-le",
+      "rightId": "jin-sixteen-kingdoms-0386-northern-wei",
+      "relation": "same-process-stage",
+      "leftFingerprint": "0f2b02493f40f150e2d6e03b6b4af6593c99e820a0b222b1a8ef8eb6b7622ad2",
+      "rightFingerprint": "47a8b15ee49ec8c459428b438b06afcf443c2ab4b79b2a5c14c867ffdfc9743e",
+      "reason": "两条同属386年拓跋珪复国过程：左条的核心行动是正月牛川即代王位及二月到盛乐，右条是四月改称魏王；时间先后、行动与直接结果均不同，保留为同一过程的两个阶段。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "386:386",
+          "right": "386:386"
+        },
+        "actors": {
+          "left": [
+            "拓跋珪"
+          ],
+          "right": [
+            "拓跋珪"
+          ]
+        },
+        "coreAction": {
+          "left": "诸部请推拓跋珪为主",
+          "right": "代王改称魏王"
+        },
+        "objectOrPlace": {
+          "left": [
+            "盛乐",
+            "代北"
+          ],
+          "right": [
+            "盛乐"
+          ]
+        },
+        "directResult": {
+          "left": "牛川即位后到盛乐",
+          "right": "魏王处置属部离叛"
+        },
+        "sourceRefs": {
+          "left": [
+            "《魏书》卷2·太祖纪",
+            "《资治通鉴》卷106·晋纪"
+          ],
+          "right": [
+            "《魏书》卷2·太祖纪",
+            "《资治通鉴》卷106·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "jin-sixteen-kingdoms-0384-qin-wa-jie",
+      "rightId": "jin-sixteen-kingdoms-0385-later-qin",
+      "relation": "different-occurrence",
+      "leftFingerprint": "430de2a9d5833b15a567cba7768113f26a92401505dfc0be76072e0eb4074e4c",
+      "rightFingerprint": "71051bf41002d91f71b8932b13acb31265da8cb29db04107f9bd949ba0e6890b",
+      "reason": "左条记录前秦在关东的军镇脱离，主体为苻坚、慕容垂等，结果是河北控制变化；右条记录姚苌在渭北马牧受羌豪推举称万年秦王，结果是后秦军府建立。虽同年并共涉苻坚，核心行动、对象、地点及结果均不同。",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "384:384",
+          "right": "384:384"
+        },
+        "actors": {
+          "left": [
+            "苻坚",
+            "慕容垂",
+            "姚苌"
+          ],
+          "right": [
+            "姚苌",
+            "苻坚"
+          ]
+        },
+        "coreAction": {
+          "left": "苻坚收兵返长安",
+          "right": "姚苌在华泽战败出走"
+        },
+        "objectOrPlace": {
+          "left": [
+            "长安",
+            "河北",
+            "关中"
+          ],
+          "right": [
+            "长安"
+          ]
+        },
+        "directResult": {
+          "left": "慕容垂部脱离前秦",
+          "right": "姚苌建立军府"
+        },
+        "sourceRefs": {
+          "left": [
+            "《晋书》卷114·载记第十四·苻坚",
+            "《资治通鉴》卷105·晋纪"
+          ],
+          "right": [
+            "《晋书》卷116·载记第十六·姚苌",
+            "《资治通鉴》卷105·晋纪"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "qing-1780-乾隆帝七旬万寿",
+      "rightId": "qing-1790-乾隆帝八旬万寿",
+      "relation": "different-occurrence",
+      "reason": "前条记录乾隆帝七十寿辰，后条记录十年后的八十寿辰；虽人物、地点和礼仪相似，但时间、庆典对象年龄及实际举行批次均不同。",
+      "leftFingerprint": "952dcbd0654e76ccb5bc3dee55c34ea5bd817ac9ed938307186d84cc137b0f3c",
+      "rightFingerprint": "50039e38f9b89b74cb9eff4ebd59f3cf4e8e28c12d59b59e2f89a5c3e7d63aa6",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "1780:1780",
+          "right": "1790:1790"
+        },
+        "actors": {
+          "left": [
+            "乾隆帝"
+          ],
+          "right": [
+            "乾隆帝"
+          ]
+        },
+        "coreAction": {
+          "left": "七旬万寿庆典",
+          "right": "八旬万寿庆典"
+        },
+        "objectOrPlace": {
+          "left": [
+            "北京",
+            "热河"
+          ],
+          "right": [
+            "北京"
+          ]
+        },
+        "directResult": {
+          "left": "清朝鼎盛",
+          "right": "由盛转衰前夜"
+        },
+        "sourceRefs": {
+          "left": [
+            "《清史稿》·乾隆帝七旬万寿检索入口",
+            "《东华录》·乾隆帝七旬万寿检索入口"
+          ],
+          "right": [
+            "《清史稿》·乾隆帝八旬万寿检索入口",
+            "《东华录》·乾隆帝八旬万寿检索入口"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "liao-0936-sixteen-prefectures",
+      "rightId": "liao-938-sixteen-prefecture",
+      "relation": "same-process-stage",
+      "reason": "936卡记石敬瑭求援、契丹援立及割让约定，938卡记辽廷接收州县、户口与南京道官属。人物和燕云对象相同，但时间、核心行动及直接结果分别是援立/约定与行政接收，属于同一过程的不同阶段，保留两卡。",
+      "leftFingerprint": "735919f7de8073b11496b3e48683b53edb3c414c1ea9541c4a3dff2b408eb874",
+      "rightFingerprint": "1b06ee2f53a26abd0204bcafdcafbab407ae27718a86b6026ea17f6dc93bcf89",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "936:936",
+          "right": "938:938"
+        },
+        "actors": {
+          "left": [
+            "耶律德光",
+            "石敬瑭"
+          ],
+          "right": [
+            "耶律德光",
+            "石敬瑭"
+          ]
+        },
+        "coreAction": {
+          "left": "石敬瑭遣使向契丹求援",
+          "right": "后晋履行割地约定"
+        },
+        "objectOrPlace": {
+          "left": [
+            "太原",
+            "幽州"
+          ],
+          "right": [
+            "太原",
+            "幽州"
+          ]
+        },
+        "directResult": {
+          "left": "燕云十六州转入契丹管辖",
+          "right": "后晋继续岁输财物"
+        },
+        "sourceRefs": {
+          "left": [
+            "《辽史》卷3·太宗上"
+          ],
+          "right": [
+            "《辽史》卷4·太宗下"
+          ]
+        }
+      }
+    },
+    {
+      "leftId": "song-0963-jingnan",
+      "rightId": "song-0963-hunan-wangzhou",
+      "relation": "same-process-stage",
+      "reason": "宋军借道荆南并接收高继冲，与随后平定周保权、处置张文表分别针对荆南和湖南，虽同属963荆湖行动，直接对象和结果不同。",
+      "leftFingerprint": "fbd4c7d5c3a1224bd4994b7aae343fa34600b64da5d2de97510f889ee83ae485",
+      "rightFingerprint": "1e1f53208e326b3c8accab9a0e5f6e80b160419f71dc1a4c4bc1447e860dbcd2",
+      "policyVersion": "five-factor-containment-v2",
+      "reviewEpoch": "2026-09-08-round7",
+      "reviewEvidence": {
+        "time": {
+          "left": "963:963",
+          "right": "963:963"
+        },
+        "actors": {
+          "left": [
+            "赵匡胤",
+            "高继冲",
+            "慕容延钊",
+            "周保权"
+          ],
+          "right": [
+            "赵匡胤",
+            "周保权"
+          ]
+        },
+        "coreAction": {
+          "left": "湖南生变",
+          "right": "宋军借道荆南进入湖南"
+        },
+        "objectOrPlace": {
+          "left": [
+            "江陵",
+            "荆门",
+            "荆湖",
+            "荆南",
+            "湖南",
+            "开封",
+            "衡州"
+          ],
+          "right": [
+            "湖南",
+            "荆州",
+            "潭州"
+          ]
+        },
+        "directResult": {
+          "left": "高继冲纳土",
+          "right": "湖湘纳入宋朝版图"
+        },
+        "sourceRefs": {
+          "left": [
+            "《宋史》卷四百八十三·荆南世家",
+            "《宋史纪事本末》卷三·平荆湖",
+            "《新五代史》卷69 · 南平世家第九",
+            "《十国春秋》· 荆南世家",
+            "《旧五代史》卷XX",
+            "《新五代史》卷XX"
+          ],
+          "right": [
+            "《宋史》卷1·太祖本纪一",
+            "《续资治通鉴长编》卷4"
+          ]
+        }
+      }
+    }
+  ]
+}

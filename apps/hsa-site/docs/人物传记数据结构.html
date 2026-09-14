@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>人物传记数据结构 · 已确认</title>
+<style>
+:root{--ink:#202c31;--muted:#52626b;--line:#dce3e5;--paper:#fff;--ground:#f5f7f7;--accent:#075c60;--mark:#ffedaf;--mark-ink:#493807;--gutter:28px}
+*{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--ground);color:var(--ink);font:18px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible,.table-wrap:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;left:16px;top:-90px;background:#fff;padding:8px 16px;z-index:2}.skip:focus{top:8px}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1440px;margin:auto;min-height:100vh}
+nav{position:sticky;top:0;height:100vh;overflow:auto;padding:30px 20px;border-right:1px solid var(--line)}
+.nav-title{font-size:18px;font-weight:750;margin:0 0 2px}.nav-sub{font-size:14px;color:var(--muted);margin:0 0 20px}
+nav a{display:block;padding:7px 10px;font-size:15px;text-decoration:none;border-radius:5px}nav a:hover{background:#e7eeee}nav a:first-of-type{font-weight:700;margin-bottom:12px}
+main{min-width:0;background:var(--paper);padding:28px clamp(24px,4vw,60px) 56px}
+header{border-bottom:2px solid var(--ink);padding-bottom:20px}
+.status{display:inline-block;background:var(--mark);color:var(--mark-ink);border:1px solid #c9a342;padding:2px 10px;font-size:15px;font-weight:750;border-radius:4px}
+h1{font-size:clamp(27px,3vw,36px);line-height:1.3;letter-spacing:-.03em;margin:12px 0}
+header p{margin:0;color:var(--muted)}
+h2{font-size:24px;line-height:1.45;margin:40px 0 16px;padding-bottom:9px;border-bottom:1px solid var(--line);scroll-margin-top:24px}
+h3{font-size:20px;line-height:1.5;margin:26px 0 12px}
+p{margin:12px 0;overflow-wrap:anywhere}
+ul,ol{padding-left:1.4em}li{margin:6px 0}
+mark{background:var(--mark);color:var(--mark-ink);padding:1px 4px;border-radius:3px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+mark.field{padding:2px 4px}mark code{background:none;padding:0;color:inherit}
+code{font: .89em/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f1f4f5;border-radius:3px;padding:2px 4px;overflow-wrap:anywhere}
+pre{background:#f4f7f7;border:1px solid var(--line);border-radius:6px;padding:18px;overflow:auto;font-size:16px;line-height:1.7}
+pre code{background:transparent;padding:0;white-space:pre}
+.table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:6px;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.7}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#edf3f3;font-weight:700}tbody tr:last-child td{border-bottom:0}td:first-child{width:22%}td:nth-child(2){width:29%}tbody tr:nth-child(even){background:#fafcfc}
+.review-list{list-style:none;padding:0;margin:0}.review-list li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.review-number{font:600 15px/2 ui-monospace,monospace;color:var(--muted)}
+.review-list p{margin:4px 0 0;font-size:16px}.review-list a{font-size:18px;font-weight:700}.review-list small{display:block;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.note{font-size:15px;color:var(--muted)}.boundary{border-left:4px solid var(--accent);background:#eff6f6;padding:12px 16px;margin:18px 0}
+.contract-intro{margin-top:32px;border-top:2px solid var(--ink);padding-top:18px}.contract-intro h2{border:0;margin:0;padding:0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:14px;color:var(--muted);font-size:14px}
+@media(max-width:900px){.layout{display:block}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:14px 20px}nav .nav-sub{margin-bottom:8px}nav .links{display:flex;gap:2px;overflow:auto;padding-bottom:6px}nav a{white-space:nowrap;padding:6px 9px}nav a:first-of-type{margin-bottom:0}.nav-title{font-size:16px}main{padding:22px 20px 40px}}
+@media(max-width:560px){body{font-size:17px}main{padding:20px 16px 36px}h2{font-size:22px}table{min-width:610px}th,td{padding:10px 12px}.review-list a{font-size:17px}.review-list p{font-size:16px}.review-list li{gap:8px}.status{font-size:14px}pre{font-size:14px;padding:12px}}
+@media print{body{background:white;color:black;font-size:11pt}.layout{display:block}nav,.skip{display:none}main{padding:0}h1{font-size:24pt}h2{font-size:16pt;break-after:avoid}h3{break-after:avoid}.table-wrap{overflow:visible;border:0}table{min-width:0!important;font-size:10pt}tr{break-inside:avoid}th,td{padding:6px;border-color:#aaa}thead{display:table-header-group}a{color:inherit}mark,.status{-webkit-print-color-adjust:exact;print-color-adjust:exact}pre{white-space:pre-wrap}pre code{white-space:pre-wrap}.review-list li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到文档正文</a>
+<div class="layout">
+<nav aria-label="文档目录"><p class="nav-title">人物传记 / 结构审阅</p><p class="nav-sub">2026-09-14 · 结构已确认</p><div class="links"><a href="#review">已确认：六项核心选择</a><a href="#section-1">确认边界</a>
+<a href="#section-2">对象关系</a>
+<a href="#section-3">通用类型</a>
+<a href="#section-4">传记 Biography</a>
+<a href="#section-5">条目 LifeEntry</a>
+<a href="#section-6">说法 Claim</a>
+<a href="#section-7">史料 Source</a>
+<a href="#section-8">引用 Citation</a>
+<a href="#section-9">文件与加载</a>
+<a href="#section-10">时间与一致性</a>
+<a href="#section-11">现有结构兼容</a>
+<a href="#section-12">配套方法</a>
+<a href="#section-13">范围与展示</a>
+<a href="#references">设计参考</a></div></nav>
+<main id="main">
+<header><span class="status" style="background:#e0f2e6;color:#174c2b;border-color:#8bb69b">结构已确认 · selected</span><h1>人物传记数据结构</h1><p>2026-09-14 已获用户确认。<strong>数据结构与收集整理方法均已确认</strong>，正式站点尚未实施；关羽仅保留离线试采。</p></header>
+<section aria-labelledby="review"><h2 id="review">已确认的六项核心选择</h2><p class="note"><mark>黄色重点</mark>保留核心关键词；以下结构选择已确认，不代表资料已收集或迁移。</p>
+<ol class="review-list"><li><span class="review-number">01</span><div><a href="#section-4"><mark>一人一传</mark></a><small>personId</small><p>每个规范人物只维护一份传记，沿用现有人物 ID。</p></div></li>
+<li><span class="review-number">02</span><div><a href="#section-5"><mark>正文只存一份</mark></a><small>paragraphs · claimIds</small><p>传记与年谱共用生平条目；正文关联具体说法，不复制整件公共事件。</p></div></li>
+<li><span class="review-number">03</span><div><a href="#section-6"><mark>记载、推断、传说分开</mark></a><small>kind · alternativeClaimIds</small><p>不同说法分别保存，冲突不静默合并。</p></div></li>
+<li><span class="review-number">04</span><div><a href="#assessment"><mark>可信度落在具体说法</mark></a><small>strength · disputeStatus</small><p>证据强度与争议状态分开；不按正史/非正史直接定可信度。</p></div></li>
+<li><span class="review-number">05</span><div><a href="#section-10"><mark>未知时间不补造</mark></a><small>temporal · afterEntryIds · scope</small><p>区分确切时间、约年与未知；区分本人经历和死后事项。</p></div></li>
+<li><span class="review-number">06</span><div><a href="#section-8"><mark>每条引用可定位</mark></a><small>locator · workId · derivationStatus</small><p>记录卷页、作品版本与转引关系；同书多版本不算独立互证。</p></div></li></ol>
+<p class="boundary"><strong>已确认的加载方向：</strong>采用<mark>独立文件、按需加载、页面内存缓存</mark>；现行 schema 4 不变，schema 5 仅为候选。物理分片包装在实施前补齐。<a href="#section-9">查看加载边界</a></p>
+<p class="note">配套方法：<a href="./人物传记收集与整理逻辑.html">收集与整理逻辑（已确认）</a>。后续若需改动已确认字段，将另列结构变更。</p></section>
+<div class="contract-intro"><h2 id="full-contract">完整字段与约束</h2><p class="note">以下为已确认 Markdown 结构契约的完整内容。高亮只强调重点，不改变字段含义。</p></div>
+<article aria-labelledby="full-contract"><ul>
+<li>状态：<code>selected</code>；用户已确认数据结构，未实现、未迁移。</li>
+<li>确认记录：2026-09-14，用户先审阅结构 HTML 确认阶段 A，再审阅方法 HTML 确认阶段 B；两阶段均已确认，尚未实施。</li>
+<li>日期：2026-09-14。</li>
+<li>适用范围：独立人物传记、生平年谱、非正史记载及其证据关联。</li>
+<li>当前运行契约仍为 schema 4；本文拟用于 schema 5，不是现行数据的验收规则。</li>
+<li>关联决策：<a href="../../../docs/%E5%86%B3%E7%AD%96%E8%AE%B0%E5%BD%95/ADR-20260914-hsa-biography-evidence.md">人物传记与逐条史料引用</a>。</li>
+</ul>
+<h2 id="section-1">1. 确认顺序</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">阶段</th>
+<th scope="col">本次状态</th>
+<th scope="col">确认对象</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A：数据结构</td>
+<td>已确认（selected）</td>
+<td>对象、字段、类型、引用、权威归属、兼容边界</td>
+</tr>
+<tr>
+<td>B：收集与整理逻辑</td>
+<td>已确认（selected）</td>
+<td>来源检索、单源收录条件、证据强度判定、去重、写作、复核流程</td>
+</tr>
+<tr>
+<td>C：实现与资料更新</td>
+<td>未开始</td>
+<td>根据已确认的 A、B 实现迁移、页面和批量整理</td>
+</tr>
+</tbody></table></div>
+<p>本文定义“记录什么以及如何关联”，包括已确认的可信度字段和枚举；各等级如何判定、何种材料进入正文及篇幅标准，见<a href="./%E4%BA%BA%E7%89%A9%E4%BC%A0%E8%AE%B0%E6%94%B6%E9%9B%86%E4%B8%8E%E6%95%B4%E7%90%86%E9%80%BB%E8%BE%91.html">收集与整理逻辑（已确认）</a>。阶段 A、B 已分别获得用户确认；设计与方法确认不代表已经实施或迁移。</p>
+<h2 id="section-2">2. 对象与权威归属</h2>
+<pre><code class="language-text">现有 Person（规范人物 ID）
+  └─ Biography（独立传记，1:1）
+       ├─ BiographyChapter[]（章节，仅组织条目）
+       └─ LifeEntry[]（本人经历或死后相关事项）
+            └─ NarrativeParagraph[] → Claim[]（具体说法）
+                                        └─ ClaimEvidence[] → Citation → Source
+</code></pre>
+<p>五个主体类为 <code>Biography</code>、<code>LifeEntry</code>、<code>Claim</code>、<code>Citation</code>、<code>Source</code>。章节、段落、证据关系、可信度及复核记录是嵌套值对象，不另建一套实体库。</p>
+<ul>
+<li>人物身份沿用现有 <code>PersonRecord.profile.id</code>；一个规范人物只有一份传记。别名与重复 ID 的合并必须先裁决并保留重定向，不能仅凭同名自动合并。</li>
+<li>传记和年谱共用 <code>LifeEntry</code> 正文，章节不再保存一份同义长文。</li>
+<li><code>Claim</code> 是经引用支撑或质疑的具体说法，存在于库中不等于已确认为史实。</li>
+<li>同一公共事件继续由现有事件/子事件保存权威过程。传记引用事件，描述该人物在其中的行动与遭遇；不复制整个事件作为生平。</li>
+<li>同一说法跨人物复用同一个 <code>Claim.id</code>；同一引文复用同一个 <code>Citation.id</code>。底层记录只维护一份，引用可跨分片。</li>
+<li>当前 <code>story</code>、<code>processActions</code>、<code>connections</code> 的派生语义暂不改变。未来传记不能把这些投影直接当作经过逐条复核的原始史料。</li>
+</ul>
+<h2 id="section-3">3. 通用类型与空值</h2>
+<ul>
+<li><code>ID</code>：全库内同类唯一、稳定、非空的字符串；仅章节 ID 的唯一性范围为所属传记。新 ID 用小写 ASCII kebab-case；保留已发布旧 ID，迁移不按标题重建 ID。</li>
+<li><code>string</code>：纯文本、去除首尾空白且非空；正文不可携带可执行 HTML。</li>
+<li>所有字段默认必填；仅标明 <code>| null</code> 的值可为 <code>null</code>。数组必填，可否为空由用途栏规定，元素不得重复或为空。</li>
+<li><code>EventTime</code>：复用<a href="./%E4%BA%8B%E4%BB%B6%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84.md">事件数据结构 §3</a>的历法、精度和年月日对象。传记对未知时间的扩展见 §10，不改变顶层事件必须有锚点年的现行规则。</li>
+<li><code>Timestamp</code>：带时区的 ISO 8601 日期时间，例如 <code>2026-09-14T10:00:00+08:00</code>；仅用于整理记录，不用于古代事发时间。</li>
+<li>本文对象拟采用封闭字段集；未来如需增删字段，应先更新契约。以下规则尚未接入运行校验器。</li>
+</ul>
+<h2 id="section-4">4. Biography：独立传记</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><mark class="field"><code>personId</code></mark></td>
+<td><code>ID</code></td>
+<td>外键，解析到唯一规范人物；同时作为传记的稳定标识</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>integer &gt;= 1</code></td>
+<td>本传记内容修订号，与全站版本和 schema 版本分开</td>
+</tr>
+<tr>
+<td><mark class="field"><code>entryIds</code></mark></td>
+<td><code>ID[]</code></td>
+<td>传记所包含的全部 <code>LifeEntry</code>；允许空表示尚无已整理条目，不能用占位正文代替</td>
+</tr>
+<tr>
+<td><code>chapters</code></td>
+<td><code>BiographyChapter[]</code></td>
+<td>连续阅读的章节目录；有条目时非空</td>
+</tr>
+</tbody></table></div>
+<p><code>BiographyChapter</code>：</p>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td><code>ID</code></td>
+<td>传记内唯一章节 ID；完整唯一键为 (personId, chapter.id)</td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>string</code></td>
+<td>人生阶段或资料分组标题，不写评价</td>
+</tr>
+<tr>
+<td><mark class="field"><code>entryIds</code></mark></td>
+<td><code>ID[]</code></td>
+<td>非空；必须是该传记条目集合的子集</td>
+</tr>
+</tbody></table></div>
+<p>各章节条目集合必须恰好覆盖 <code>Biography.entryIds</code>，无重叠、无遗漏；章节数组顺序仅表示阅读编排，不证明历史先后。条目修改不产生第二份章节正文。</p>
+<h2 id="section-5">5. LifeEntry：生平条目</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td><code>ID</code></td>
+<td>稳定条目标识，改标题不改 ID</td>
+</tr>
+<tr>
+<td><mark class="field"><code>personId</code></mark></td>
+<td><code>ID</code></td>
+<td>必须与所属传记一致</td>
+</tr>
+<tr>
+<td><mark class="field"><code>scope</code></mark></td>
+<td><code>&quot;lifetime&quot; | &quot;posthumous&quot; | &quot;undetermined&quot;</code></td>
+<td>本人经历、死后相关事项、尚无法判断；不把追赠、禁毁等当作本人行动</td>
+</tr>
+<tr>
+<td><code>category</code></td>
+<td><code>LifeCategory</code></td>
+<td>一个主类别；不以类别决定可信度</td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>string</code></td>
+<td>具体经历或事项名称</td>
+</tr>
+<tr>
+<td><code>dateLabel</code></td>
+<td><code>string</code></td>
+<td>原始纪年或可读日期；未知明确写“时间不详”，不用来解析排序</td>
+</tr>
+<tr>
+<td><mark class="field"><code>temporal</code></mark></td>
+<td><code>EventTime | null</code></td>
+<td>有据可录的时间；完全不详写 null</td>
+</tr>
+<tr>
+<td><mark class="field"><code>afterEntryIds</code></mark></td>
+<td><code>ID[]</code></td>
+<td>同一人物内有依据的前置条目，无则 []；不能由数组顺序自动生成</td>
+</tr>
+<tr>
+<td><mark class="field"><code>paragraphs</code></mark></td>
+<td><code>NarrativeParagraph[]</code></td>
+<td>非空；唯一可读正文，传记和年谱都使用它</td>
+</tr>
+<tr>
+<td><code>relatedEventIds</code></td>
+<td><code>ID[]</code></td>
+<td>可为空；关联全站权威事件，不要求人物小事必须升级为公共事件</td>
+</tr>
+<tr>
+<td><code>relatedSubEventIds</code></td>
+<td><code>ID[]</code></td>
+<td>可为空；关联子事件，不能指向不存在的阶段</td>
+</tr>
+</tbody></table></div>
+<p><code>LifeCategory</code> 固定枚举：<code>family</code> 家庭婚姻、<code>education</code> 求学科举、<code>office</code> 仕宦、<code>public-action</code> 公共行动、<code>social</code> 交游、<code>residence-travel</code> 居住出行、<code>livelihood</code> 生计财产、<code>health</code> 疾病、<code>daily-life</code> 日常生活、<code>works</code> 著述艺术、<code>belief</code> 信仰、<code>death-burial</code> 去世安葬、<code>reception</code> 后世纪念与形象、<code>other</code> 其他。</p>
+<p><code>NarrativeParagraph</code>：</p>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>text</code></td>
+<td><code>string</code></td>
+<td>以本人物为主体的叙述；结构层面不设凑字数门槛</td>
+</tr>
+<tr>
+<td><mark class="field"><code>claimIds</code></mark></td>
+<td><code>ID[]</code></td>
+<td>非空；本段每项事实、日期及明确先后说法均须被所引主张覆盖</td>
+</tr>
+</tbody></table></div>
+<p>条目内所有被引 <code>Claim.subjectIds</code> 必须包含本人物；关联事件仅代表相关，不自动证明本人参加。跨人物叙事角度可以不同，但共享主张不得产生不同的事实值。</p>
+<h2 id="section-6">6. Claim：具体说法</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td><code>ID</code></td>
+<td>稳定主张 ID；相同说法追加证据而非复制</td>
+</tr>
+<tr>
+<td><code>subjectIds</code></td>
+<td><code>ID[]</code></td>
+<td>非空；说法涉及的规范人物，均须存在</td>
+</tr>
+<tr>
+<td><mark class="field"><code>statement</code></mark></td>
+<td><code>string</code></td>
+<td>一项可独立核对的陈述；不可把确定事实和传闻捆成一条</td>
+</tr>
+<tr>
+<td><mark class="field"><code>kind</code></mark></td>
+<td><code>&quot;attestation&quot; | &quot;inference&quot; | &quot;tradition&quot;</code></td>
+<td>文献/物证记载、研究推断、传说或文学形象；kind 本身不代表可信度等级</td>
+</tr>
+<tr>
+<td><code>evidence</code></td>
+<td><code>ClaimEvidence[]</code></td>
+<td>非空；至少一个 support 或 mention，不允许只有反驳而没有说法出处</td>
+</tr>
+<tr>
+<td><mark class="field"><code>alternativeClaimIds</code></mark></td>
+<td><code>ID[]</code></td>
+<td>可为空；同一问题上互不相容的其他说法，不指向自身；建立双向关联；仅补充细节不算异说</td>
+</tr>
+<tr>
+<td><mark class="field"><code>assessment</code></mark></td>
+<td><code>ClaimAssessment</code></td>
+<td>对具体说法的证据强度与争议判断</td>
+</tr>
+</tbody></table></div>
+<p><code>ClaimEvidence</code>：</p>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>citationId</code></td>
+<td><code>ID</code></td>
+<td>精确引文外键</td>
+</tr>
+<tr>
+<td><code>relation</code></td>
+<td><code>&quot;support&quot; | &quot;contradict&quot; | &quot;mention&quot;</code></td>
+<td>支持、反驳、仅提及；“提及”不能自动计为支持</td>
+</tr>
+</tbody></table></div>
+<p>同一 Claim 内 citationId 必须唯一，每条 Citation 对该 Claim 只能有一个 relation。同一条 Citation 对不同主张可起不同作用，因此 relation 保存在证据关系上。推断的依据与推断结论分开；不得借 <code>attestation</code> 把“书中如此写”转换为“事情必然如此发生”。</p>
+<h3 id="assessment">6.1 ClaimAssessment：可信度结构</h3>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><mark class="field"><code>strength</code></mark></td>
+<td><code>&quot;sufficient&quot; | &quot;limited&quot; | &quot;insufficient&quot; | &quot;unassessed&quot;</code></td>
+<td>证据充分、有限、不足、未评定；具体判定标准见已确认的方法文档 §5</td>
+</tr>
+<tr>
+<td><mark class="field"><code>disputeStatus</code></mark></td>
+<td><code>&quot;none-known&quot; | &quot;contested&quot; | &quot;refuted&quot; | &quot;unchecked&quot;</code></td>
+<td>在已检材料内未发现冲突、存在异说、已有反证、尚未检查；未发现冲突不代表全库无争议</td>
+</tr>
+<tr>
+<td><code>reason</code></td>
+<td><code>string | null</code></td>
+<td>具体判断依据；完成评定时必填，放在考证界面，不进入史实正文</td>
+</tr>
+<tr>
+<td><code>review</code></td>
+<td><code>ReviewRecord | null</code></td>
+<td>未评定时 null；完成评定时必须有可追溯复核记录</td>
+</tr>
+</tbody></table></div>
+<p>未评定状态固定为 <code>unassessed + unchecked + reason:null + review:null</code>；完成评定时不得使用 unchecked。<code>contested</code> 必须由替代主张或 contradict 引用表达分歧；<code>refuted</code> 必须至少有一条 contradict 引用，不能仅凭存在异说成立；理由均须说明冲突点。<code>none-known</code> 不得同时具有替代主张或 contradict 引用。强度与争议是两个轴，不取全书平均分，不参加既有九维事件影响力评分。</p>
+<p><code>ReviewRecord</code>：</p>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>reviewerId</code></td>
+<td><code>string</code></td>
+<td>稳定的整理/复核责任标识，非历史人物 ID；责任记录与复核分工见已确认的方法文档 §7</td>
+</tr>
+<tr>
+<td><code>reviewedAt</code></td>
+<td><code>Timestamp</code></td>
+<td>本次复核时间</td>
+</tr>
+<tr>
+<td><code>policyVersion</code></td>
+<td><code>string</code></td>
+<td>使用的可信度规则版本；规则未确认前不能填正式评定</td>
+</tr>
+<tr>
+<td><code>inputFingerprint</code></td>
+<td><code>string</code></td>
+<td>64 位小写十六进制 SHA-256；绑定本主张、证据关系、相关引文/来源和替代主张内容</td>
+</tr>
+</tbody></table></div>
+<p>指纹输入必须排除 review 本身及其他主张的 review，避免循环；相关资料变化则已有判断标为待复核，不再显示为当前有效评定。规范化字节、依赖传播和复核操作细则见已确认的方法文档 §8。</p>
+<h2 id="section-7">7. Source：史料作品与版本</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td><code>ID</code></td>
+<td>具体版本的来源 ID</td>
+</tr>
+<tr>
+<td><mark class="field"><code>workId</code></mark></td>
+<td><code>ID</code></td>
+<td>同一作品不同版本共用的作品标识；归组键，不是另一份正文外键</td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>string</code></td>
+<td>作品或出土材料名称</td>
+</tr>
+<tr>
+<td><code>authors</code></td>
+<td><code>string[]</code></td>
+<td>可为空表示作者不详；不虚构作者，不强制作者已在人物库建档</td>
+</tr>
+<tr>
+<td><mark class="field"><code>sourceType</code></mark></td>
+<td><code>SourceType</code></td>
+<td>史料体裁；不自动映射为高低可信度</td>
+</tr>
+<tr>
+<td><code>compositionLabel</code></td>
+<td><code>string</code></td>
+<td>成书/制作时间的原始说明，不详时明确标注</td>
+</tr>
+<tr>
+<td><code>compositionTime</code></td>
+<td><code>EventTime | null</code></td>
+<td>可确认的成书/制作时间，与条目事发时间分开</td>
+</tr>
+<tr>
+<td><code>edition</code></td>
+<td><code>string | null</code></td>
+<td>刊本、抄本、整理本或材料编号；尚未查明时 null</td>
+</tr>
+<tr>
+<td><code>url</code></td>
+<td><code>http(s) URL | null</code></td>
+<td>该版本正文、影印本或目录入口；线下资料允许 null</td>
+</tr>
+</tbody></table></div>
+<p><code>SourceType</code>：<code>official-history</code> 正史、<code>chronicle</code> 编年/纪事本末、<code>document</code> 档案诏令等、<code>letter</code> 书信、<code>diary</code> 日记、<code>collected-works</code> 文集、<code>epigraphy</code> 碑志、<code>excavated-material</code> 出土材料、<code>gazetteer</code> 方志、<code>genealogy</code> 家谱、<code>notes-miscellany</code> 笔记杂史、<code>scholarship</code> 学术研究、<code>literary-work</code> 小说戏曲等、<code>oral-tradition</code> 口述/民间传说、<code>other</code> 其他。</p>
+<p>同一作品不同版本不是独立互证；同一版本的多个网站也不是新来源。不同作品间是否承袭需要落实到相应引文，不能仅按作品数量判定独立性。</p>
+<h2 id="section-8">8. Citation：逐条引用</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">字段</th>
+<th scope="col">类型</th>
+<th scope="col">用途与约束</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td><code>ID</code></td>
+<td>稳定引用 ID</td>
+</tr>
+<tr>
+<td><code>sourceId</code></td>
+<td><code>ID</code></td>
+<td>指向一个具体版本的 Source</td>
+</tr>
+<tr>
+<td><mark class="field"><code>locator</code></mark></td>
+<td><code>string</code></td>
+<td>卷、篇、页、条、简号或文物编号等可复核位置；不可只写书名</td>
+</tr>
+<tr>
+<td><code>quote</code></td>
+<td><code>string | null</code></td>
+<td>原文摘录；无原文时 null，不把转述写成原文</td>
+</tr>
+<tr>
+<td><code>url</code></td>
+<td><code>http(s) URL | null</code></td>
+<td>本段直达入口；没有线上资源时 null，不伪造链接</td>
+</tr>
+<tr>
+<td><mark class="field"><code>derivationStatus</code></mark></td>
+<td><code>&quot;unknown&quot; | &quot;none-identified&quot; | &quot;derived&quot;</code></td>
+<td>承袭关系未查明、已检范围未发现承袭、已知转引；非自动独立性认证</td>
+</tr>
+<tr>
+<td><mark class="field"><code>derivedFromCitationIds</code></mark></td>
+<td><code>ID[]</code></td>
+<td>已知上游引文；derived 时非空，其余为 []；禁止自身引用和循环</td>
+</tr>
+</tbody></table></div>
+<p>同一引文可支持多个人物或事件；同一作品的不同定位可分别建 Citation。旧 Evidence 的 title/url 不足以自动填满版本与定位；缺少原文和版本仍可保存为未评定材料，其正式收录规则见已确认的方法文档 §3。</p>
+<h2 id="section-9">9. 全局引用、文件与加载边界</h2>
+<p>拟增加独立的轻量传记目录，每个目录项仅含：<code>personId:ID</code>、<code>path:string</code>、<code>revision:integer</code>。path 是 data 下非空相对路径，禁止绝对路径、.. 和任意网络地址；同一 personId 唯一，revision 与目标传记一致。</p>
+<ul>
+<li>人物列表继续按朝代加载轻量索引；点击人物才读取传记目录指定的文件。</li>
+<li>Biography、LifeEntry、Claim、Citation、Source 逻辑上使用全局稳定 ID，按目录解析到唯一权威文件；跨人物共享 Claim/Citation 不复制到各人文件。</li>
+<li>章节引用与来源引用按需读取，缓存到页面内存；无需服务端数据库或写回接口。</li>
+<li>实际 JSON 包装、分片阈值和具体路径属于后续实现设计，本次不创建运行 JSON。若涉及新的索引根对象，须在实现前补齐其正式字段表。</li>
+</ul>
+<h2 id="section-10">10. 时间与一致性约束</h2>
+<ol>
+<li>LifeEntry.temporal=null 表示完全不详；只有相对先后时可用 EventTime 的 relative 精度并由 afterEntryIds 说明，不能生成伪年份。</li>
+<li>时间值不直接沿用现有“事件出现年份推导生卒/活动期”的文本。出生、死亡、任官、迁居等都必须有各自可核对的主张。</li>
+<li>afterEntryIds 仅引用同一人物条目，不得有环。日期可比较时不能与前置边矛盾；不同历法保持既有“未换算不得比较月日”边界。</li>
+<li>日期不详的条目不强行塞入某年；稳定显示顺序不代表史实先后。scope 无法判断时用 undetermined，不能从文字主题猜测生死边界。</li>
+<li>有依据的约年用 year 精度与 probable，不降为 relative；LifeEntry 未换算纪年用 relative 并保留原始 dateLabel，完全不详用 null。Source 无先后边：未换算年代保留在 compositionLabel，compositionTime=null。来源成书早晚不能替代条目发生时间。</li>
+<li>传记条目、引用、章节须解析完整；同一 Claim 的多来源不增加生平条目数，同一事件在多个传记中出现不增加公共事件数。</li>
+<li>关联已合并事件/人物 ID 时必须先经过规范重定向，不保留悬空引用；旧投影的错误不自动继承为新传记事实。</li>
+<li>本文检查对象是结构自洽；事实准确性、证据等级和同一经历的语义去重仍需要阶段 B 的复核规范。</li>
+</ol>
+<p>传记和来源没有现行事件的 disputes 字段，因此显式替换该上下文约束：LifeEntry 的 probable 日期必须在 dateLabel 标明限定词并由段落所引 Claim 覆盖；contested 日期须在 dateLabel 明示争议，段落关联不同日期说法及其证据，不静默选边。Source 的 probable/contested 成书时间须在 compositionLabel 标明限定或异说；无法确定用于计算的年份时保留文字并令 compositionTime=null。上述扩展不改变现行事件/子事件的 disputes 规则。</p>
+<h2 id="section-11">11. 与 schema 4 的关系</h2>
+<div class="table-wrap" role="region" aria-label="字段或规则对照表，可横向滚动" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">当前结构</th>
+<th scope="col">方案关系</th>
+<th scope="col">兼容处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PersonRecord.profile</td>
+<td>人物身份与简介入口</td>
+<td>保留有效规范 ID，重复身份另行裁决</td>
+</tr>
+<tr>
+<td>detail.lifeStages</td>
+<td>旧式阶段正文</td>
+<td>逐条整理为 LifeEntry 候选，不能机械复制并标为已评定</td>
+</tr>
+<tr>
+<td>story / processActions</td>
+<td>已有事件行动投影</td>
+<td>保留现行消费；新传记通过事件引用关联，退出旧复制另议</td>
+</tr>
+<tr>
+<td>Evidence {title,url}</td>
+<td>简单来源入口</td>
+<td>原值保留并可映射新引用；不得猜测作者、版本、页码或强度</td>
+</tr>
+<tr>
+<td>EventTime</td>
+<td>共享时间值对象</td>
+<td>保留事件约束，对传记/来源的未知时间显式定义上下文规则</td>
+</tr>
+<tr>
+<td>impactScore</td>
+<td>九维影响力评分</td>
+<td>不改公式，不用于可信度评定</td>
+</tr>
+</tbody></table></div>
+<p>现行封闭对象会拒绝上述新增字段。A、B 确认后，另行实现 schema 5 的验证器、加载器、数据结构展示页和迁移；迁移须保存可恢复旧快照，并先验证完整的候选数据与入口配套后再切换。仅修改本文不递增 manifest.schemaVersion、站点版本或已审计基线。</p>
+<h2 id="section-12">12. 配套方法（已确认，尚未实施）</h2>
+<ul>
+<li>搜索范围、来源目录、原文取得与引用记录方式。</li>
+<li>单源、非正史、传说及研究推断的收录与展示条件。</li>
+<li>strength、disputeStatus 的逐项判定、独立来源判断和复核责任。</li>
+<li>人物身份归一、生平经历去重、相关说法复用和原有投影清理顺序。</li>
+<li>传记写作、详略、段落主张覆盖、资料缺口与完整度记录方法。</li>
+<li>指纹规范化、依赖变动后的失效传播和审查闭环。</li>
+</ul>
+<p>已确认对象为 §2–11 的结构与兼容边界；上述方法另见<a href="./%E4%BA%BA%E7%89%A9%E4%BC%A0%E8%AE%B0%E6%94%B6%E9%9B%86%E4%B8%8E%E6%95%B4%E7%90%86%E9%80%BB%E8%BE%91.md">收集与整理逻辑</a>，也已确认，状态为 selected；尚未实施资料清洗或运行迁移。</p>
+<h2 id="section-13">13. 已选择的资料范围与站点展示（尚未实施）</h2>
+<p>本结构与<a href="./人物传记收集与整理逻辑.md">收集与整理逻辑</a>共同约束后续整理；其简明入口和展示边界见<a href="./20260914-人物资料采集与展示方案.html">人物资料采集与展示方案</a>。以下均为 <mark>selected</mark>，不是当前站点能力；<a href="./previews/guanyu/README.md">关羽资料试采</a>仅保留为离线样本，未正式迁移。</p>
+<ul>
+<li>既有 <code>PersonRecord</code> 是人物入口：<code>profile</code> 提供规范 ID、姓名、异名、身份等，<code>detail.origin</code>/<code>detail.lifespan</code> 提供文本籍贯/生卒或活动期等；这些基本资料进入传记正文前，仍须由 <mark>Claim → Citation → Source</mark> 绑定。现有契约没有独立的<strong>人物关系、地点、任官、著作</strong>实体，本轮只记录该字段绑定缺口，不擅自增加 class 或字段。</li>
+<li>资料按内容类别、来源体裁、证据强度/争议三轴组织：正史、编年、文书、书信、碑志、出土材料、方志、家谱、笔记和学术研究均可形成可定位的证据链；小说、戏曲和民间传说只以 <code>tradition</code> 进入人物形象研究，不混入本人经历事实。</li>
+<li>连续正文的最小单位仍是 <code>LifeEntry</code>：交代何时、何地、身份、对象、行动、过程及直接结果；证据未给出的项目保持缺项，不补造。相同经历换书名或标题不重复建条目；“未查到”只表示本轮范围未获材料，不等于没有发生。</li>
+<li>站点拟保留朝代→时期菜单、固定顶部编年/人物/数据结构、夜览与版本；人物 Tab 内改为单人详情，而非独立长页或把完整传记塞入折叠卡。桌面为三列：左侧阶段目录｜中间条目正文｜右侧当前条目史料，相关人物置于史料下方；正文唯一，长文折叠只隐藏后续段落。手机为单列、横向阶段目录与史料抽屉；按人物加载正文、按需加载证据，刷新保留人物、子 Tab 与阅读位置。</li>
+<li>子 Tab 为“生平｜身后记载｜史料考证”。生平或身后记载中的未系年条目均单列；身后记载把纪念事实和文学传说分组；出处优先，原文、评定理由和异说按需查看并在争议条目旁短提示。字段表、JSON 指纹和整理日志不占正文，字段说明仍归数据结构 Tab。</li>
+</ul>
+<p>本节不新增任何运行 JSON、加载器、页面实现或 schema 5 正式字段；基本资料与相关人物的展示诉求也不等于已有字段绑定契约。</p>
+<h2 id="references">参考</h2>
+<ul>
+<li><a href="https://cbdb-project.github.io/cbdb-user-guide/chapter_2_the_structure_of_cbdb/">CBDB 数据结构</a>：人物与任官、交游等关系及逐项来源定位的设计参考；本文不是其数据库复制。</li>
+<li><a href="https://tei-c.org/release/doc/tei-p5-doc/en/html/CE.html">TEI 确定性、精度与责任</a>：分开记录具体内容的不确定性、时间精度与整理责任；本文等级枚举是本站提案。</li>
+</ul>
+</article>
+<footer>HTML 结构确认稿 · 对应 <a href="./人物传记数据结构.md">人物传记数据结构.md</a> · 无需启动器即可打开。<br>结构与收集整理逻辑均已确认，尚未实施。本文件不代表数据迁移、页面改造或发布。</footer>
+</main></div>
+</body>
+</html>

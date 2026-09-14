@@ -75,7 +75,20 @@
             "url": "https://zh.wikisource.org/zh-hans/金史/卷3"
           }
         ],
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-02-first-siege",
@@ -141,7 +154,20 @@
             "url": "https://zh.wikisource.org/zh-hans/金史/卷3"
           }
         ],
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-03-night-raid-withdrawal",
@@ -208,7 +234,20 @@
         ],
         "disputes": [
           "《宋史·李纲传》记姚平仲率步骑万人夜袭；《金史·太宗本纪》记为四十万。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-04-taiyuan-fall",
@@ -276,7 +315,20 @@
             "url": "https://zh.wikisource.org/zh-hans/金史/卷3"
           }
         ],
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-05-second-invasion",
@@ -346,7 +398,20 @@
         ],
         "disputes": [
           "真定陷落，《宋史》系于十月丁酉，《金史》系于九月辛未；宗望抵汴，《宋史》记十一月乙酉，《金史》记丙戌。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-06-capital-breached",
@@ -412,7 +477,20 @@
         ],
         "disputes": [
           "郭京募兵及撤下城防守军的细节见《宋史·孙傅传》；《金史·太宗本纪》同记闰月丙辰克汴城，未叙郭京。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-07-emperor-detained",
@@ -472,7 +550,20 @@
             "url": "https://zh.wikisource.org/zh-hans/金史/卷3"
           }
         ],
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-08-deposition-dachu",
@@ -554,7 +645,20 @@
         ],
         "disputes": [
           "李若水抗拒更服、绝食及被杀的细节据《宋史·李若水传》；《金史·太宗本纪》仅载废二帝、立张邦昌等政令。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "jingkang-09-deportation",
@@ -623,303 +727,20 @@
         ],
         "disputes": [
           "张叔夜在白沟绝食死亡的经过据《宋史·张叔夜传》，该传未载确切月日。"
-        ]
-      }
-    ]
-  },
-  "song-0978-wuyue-submission": {
-    "eventId": "song-0978-wuyue-submission",
-    "title": "钱俶纳土：吴越并入宋朝的完整过程",
-    "span": "太平兴国三年（978）",
-    "overview": "南唐灭亡后吴越失去缓冲，钱俶在入朝、军事压力和既有称臣传统共同作用下献出两浙州县、军队和户籍，宋廷随后完成行政接收。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-0978-wuyue-submission-01",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 1,
-        "phase": "南唐覆亡后的包围",
-        "date": "975年后",
-        "title": "南唐灭亡，吴越失去缓冲",
-        "summary": "宋军攻灭南唐后，吴越几乎被宋控制区包围。",
-        "narrative": "吴越长期在中原王朝名义下维持地方统治，南唐存在时仍有地缘缓冲。975年南唐覆亡后，杭州与两浙直接面对宋朝的军政和财政体系，继续保持独立的空间明显缩小。",
-        "places": [
-          "金陵",
-          "杭州",
-          "两浙"
         ],
-        "actorActions": [
-          {
-            "personId": "qian-chu",
-            "personName": "钱俶",
-            "role": "吴越忠懿王",
-            "action": "在南唐灭亡后维持两浙行政和对宋关系。",
-            "result": "吴越没有立即开战，而是进入更密集的交涉阶段。"
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
           },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "接管江南后把吴越纳入统一议程。",
-            "result": "宋对吴越形成地缘包围。"
-          }
-        ],
-        "consequence": "纳土的前置条件是区域格局变化，而不是单一的个人决定。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四百八十 · 吴越钱氏",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷480"
-          },
-          {
-            "title": "《宋史纪事本末》卷十一 · 吴越归地",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷11"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": []
-      },
-      {
-        "id": "song-0978-wuyue-submission-02",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 2,
-        "phase": "南唐覆亡后的包围",
-        "date": "978年前",
-        "title": "钱氏延续奉中原正朔的外交传统",
-        "summary": "钱氏长期以称臣、入贡和受封方式保持吴越地方政权。",
-        "narrative": "吴越并非在978年第一次与中原王朝发生关系。钱氏通过奉正朔、接受册封和提供地方资源，换取两浙内部的相对自主；这为后来的政治交接提供了既有名义和礼仪渠道。",
-        "places": [
-          "杭州",
-          "开封",
-          "两浙"
-        ],
-        "actorActions": [
-          {
-            "personId": "qian-chu",
-            "personName": "钱俶",
-            "role": "吴越国王",
-            "action": "延续对中原王朝的称臣和入贡关系。",
-            "result": "吴越与宋之间具备通过文书和朝觐处理政权交接的基础。"
-          }
-        ],
-        "consequence": "纳土应同时理解为外交传统的延续和现实压力下的制度转向。",
-        "evidence": [
-          {
-            "title": "《新五代史》卷六十七 · 吴越世家",
-            "url": "https://zh.wikisource.org/zh-hans/五代史記/卷67"
-          },
-          {
-            "title": "《十国春秋》 · 吴越世家",
-            "url": "https://zh.wikisource.org/zh-hans/十國春秋"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": []
-      },
-      {
-        "id": "song-0978-wuyue-submission-03",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 3,
-        "phase": "入朝与纳土",
-        "date": "978年春",
-        "title": "钱俶入朝开封",
-        "summary": "钱俶进入宋廷，政治交接从两浙地方关系转为开封中枢决策。",
-        "narrative": "钱俶入朝使宋廷可以在皇帝、宗室和官僚体系内处理吴越问题。钱氏是否返回杭州、原有军政边界如何安排，成为纳土前后需要解决的现实议题。",
-        "places": [
-          "开封",
-          "杭州"
-        ],
-        "actorActions": [
-          {
-            "personId": "qian-chu",
-            "personName": "钱俶",
-            "role": "吴越国王、入朝者",
-            "action": "赴开封与宋廷处理两浙政权前途。",
-            "result": "吴越交接进入公开的中央谈判场景。"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "接见钱俶并推进吴越纳入宋朝的安排。",
-            "result": "宋廷取得以政治程序完成统一的机会。"
-          }
-        ],
-        "consequence": "入朝不是纳土完成本身，但它改变了谈判的参与者和权力位置。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四百八十 · 吴越钱氏",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷480"
-          },
-          {
-            "title": "《宋史纪事本末》卷十一 · 吴越归地",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷11"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": []
-      },
-      {
-        "id": "song-0978-wuyue-submission-04",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 4,
-        "phase": "入朝与纳土",
-        "date": "太平兴国三年五月",
-        "title": "钱俶上表献出两浙",
-        "summary": "钱俶向宋廷献出所辖州县、军队与户籍土地控制权。",
-        "narrative": "钱俶在开封向宋廷上纳土表，把吴越所辖州县、军队、户籍和土地控制权转交给宋朝；吴越国主的统治权随之终止，宋廷开始接收两浙军政事务。",
-        "places": [
-          "开封",
-          "杭州",
-          "两浙十三州一军"
-        ],
-        "actorActions": [
-          {
-            "personId": "qian-chu",
-            "personName": "钱俶",
-            "role": "吴越忠懿王",
-            "action": "上表献出两浙州县、军队与户籍。",
-            "result": "吴越作为独立政权的行政权终止。"
-          }
-        ],
-        "consequence": "宋廷获得接收两浙的法理和行政入口，纳土成为明确的制度节点。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四百八十 · 吴越钱氏",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷480"
-          },
-          {
-            "title": "《宋史纪事本末》卷十一 · 吴越归地",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷11"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": []
-      },
-      {
-        "id": "song-0978-wuyue-submission-05",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 5,
-        "phase": "州县接收与安置",
-        "date": "978年夏",
-        "title": "宋廷接收州县与军政资源",
-        "summary": "宋朝把两浙原有政权改入州县体系，并接收军队、仓储和户籍。",
-        "narrative": "钱俶上表献出两浙后，宋廷派员接收杭州及各州县的军队、仓储、户籍和文书；部分吴越旧官继续办理地方事务，新的宋朝官员和转运命令陆续进入两浙。",
-        "places": [
-          "杭州",
-          "两浙",
-          "钱塘江"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "下令接收吴越州县并重新配置官员军队。",
-            "result": "两浙进入宋朝行政和财赋网络。"
-          },
-          {
-            "personId": "qian-chu",
-            "personName": "钱俶",
-            "role": "原吴越国主",
-            "action": "配合交出地方军政控制。",
-            "result": "过渡未发展为大规模都城攻城。"
-          }
-        ],
-        "consequence": "宋廷接收两浙州县、军队、仓储和户籍，并重新配置官员与转运关系。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四百八十 · 吴越钱氏",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷480"
-          },
-          {
-            "title": "《宋史纪事本末》卷十一 · 吴越归地",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷11"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": []
-      },
-      {
-        "id": "song-0978-wuyue-submission-06",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 6,
-        "phase": "州县接收与安置",
-        "date": "978年后数年",
-        "title": "钱氏宗族与旧臣获安置",
-        "summary": "宋廷对钱氏宗族及部分旧臣进行封授和安置。",
-        "narrative": "钱俶纳土后本人和钱氏宗族没有被作为战败王室整体消灭，宋廷以封爵、居处和官职安排吸收其政治资源。这种安置既是对和平交接的回报，也服务于防止两浙旧部重新组织抵抗。",
-        "places": [
-          "开封",
-          "杭州"
-        ],
-        "actorActions": [
-          {
-            "personId": "qian-chu",
-            "personName": "钱俶",
-            "role": "归宋后的吴越旧主",
-            "action": "接受宋廷封授和居处安排。",
-            "result": "钱氏家族保留一定社会地位，吴越旧政权不再独立运作。"
-          },
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "以封赏和安置处理吴越宗族。",
-            "result": "宋朝完成政治吸收而非仅军事占领。"
-          }
-        ],
-        "consequence": "宋廷通过封爵、官职和居处安置吸收钱氏宗族，降低两浙旧部重新组织抵抗的可能。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四百八十 · 吴越钱氏",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷480"
-          },
-          {
-            "title": "《宋史纪事本末》卷十一 · 吴越归地",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷11"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": []
-      },
-      {
-        "id": "song-0978-wuyue-submission-07",
-        "parentEventId": "song-0978-wuyue-submission",
-        "sequence": 7,
-        "phase": "州县接收与安置",
-        "date": "978年后",
-        "title": "两浙进入宋朝财赋与海运体系",
-        "summary": "吴越的州县、漕运和海贸资源逐步纳入宋朝的中央财政网络。",
-        "narrative": "吴越并入宋朝后，杭州和钱塘江流域不再是独立国的财政中心，而成为宋朝东南州县和转运体系的一部分。这个后续变化不是纳土当天。",
-        "places": [
-          "杭州",
-          "钱塘江",
-          "两浙"
-        ],
-        "actorActions": [
-          {
-            "personId": "zhao-guangyi",
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "把两浙纳入宋朝州县和财赋体系。",
-            "result": "宋朝东南财政基础进一步扩大。"
-          }
-        ],
-        "consequence": "两浙州县、漕运和海贸资源此后逐步纳入宋朝中央财政网络。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四百八十 · 吴越钱氏",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷480"
-          },
-          {
-            "title": "《宋史纪事本末》卷十一 · 吴越归地",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷11"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "“和平并入”不等于社会和行政成本为零。"
-        ]
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -964,7 +785,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 960,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 961,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0961-military-command-02",
@@ -1001,7 +840,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0961-military-command-03",
@@ -1037,7 +889,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0961-military-command-04",
@@ -1047,7 +912,7 @@
         "date": "961年后",
         "title": "枢密与三衙形成分掌关系",
         "summary": "军令、训练和统兵不再长期集中于同一名将领。",
-        "narrative": "宋初继续以枢密院掌军令、三衙掌训练和统兵等方式分散军权。分掌不是完全取消将领作用，而是让调兵、训练、统领和财政供给彼此制约。",
+        "narrative": "宋初继续以枢密院掌军令、三衙掌训练和统兵等方式分散军权。分掌让调兵、训练、统领和财政供给彼此制约。",
         "places": [
           "开封",
           "枢密院",
@@ -1076,7 +941,20 @@
         "certainty": "probable",
         "disputes": [
           "制度分掌的具体成熟时间跨越宋初多年。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 961,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0961-military-command-05",
@@ -1112,7 +990,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0961-military-command-06",
@@ -1151,7 +1042,20 @@
         "certainty": "probable",
         "disputes": [
           "后世将宋代军制的全部问题归因于一次收兵权，属于过度简化。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1204,7 +1108,25 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 976,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 978,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0979-northern-han-02",
@@ -1214,7 +1136,7 @@
         "date": "979年正月—春",
         "title": "宋军部署围城与阻援",
         "summary": "宋太宗调集诸军和军储，形成围攻太原、外围阻截辽援的部署。",
-        "narrative": "宋军的目标不是只在城下攻坚，而是同时控制外围道路、粮运和辽军可能进入的方向。围城与阻援结合，逐步压缩北汉守军的选择。",
+        "narrative": "宋军的目标同时控制外围道路、粮运和辽军可能进入的方向。围城与阻援结合，逐步压缩北汉守军的选择。",
         "places": [
           "太原",
           "石岭关",
@@ -1241,7 +1163,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 979,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0979-northern-han-03",
@@ -1287,7 +1222,20 @@
         "certainty": "probable",
         "disputes": [
           "太原守城持续时间、攻城细节和伤亡数字在不同记载中有差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 979,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0979-northern-han-04",
@@ -1331,7 +1279,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 979,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0979-northern-han-05",
@@ -1375,7 +1336,20 @@
         "certainty": "probable",
         "disputes": [
           "“五代十国结束于960或979”取决于分期口径。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-0979-northern-han-06",
@@ -1418,7 +1392,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1456,7 +1443,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1004,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1004-chanyuan-02",
@@ -1498,7 +1498,20 @@
         "certainty": "probable",
         "disputes": [
           "迁都讨论的参与者和表述有多种记载，不能用后世单一英雄叙事覆盖。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1004,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1004-chanyuan-03",
@@ -1538,7 +1551,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1004-chanyuan-04",
@@ -1573,7 +1599,20 @@
         "certainty": "probable",
         "disputes": [
           "具体条款的形成顺序和使者姓名在不同材料中有异文。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1004-chanyuan-05",
@@ -1607,7 +1646,20 @@
         "certainty": "probable",
         "disputes": [
           "“岁币”数量、交付时间及双方称谓在不同史料中存在细节差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1004-chanyuan-06",
@@ -1640,7 +1692,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1686,7 +1751,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-02",
@@ -1726,7 +1804,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1069,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-03",
@@ -1769,7 +1860,25 @@
         "certainty": "probable",
         "disputes": [
           "青苗法利息、强制借贷和民间负担的实际情况在不同地区并不相同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1069,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1071,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-04",
@@ -1807,7 +1916,25 @@
         "certainty": "probable",
         "disputes": [
           "免役、保甲对不同户等和地区的影响存在差别。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1070,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1073,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-05",
@@ -1849,7 +1976,20 @@
         "certainty": "probable",
         "disputes": [
           "“新党”“旧党”内部立场会随法令和年份变化。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-06",
@@ -1889,7 +2029,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1074,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1076,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-07",
@@ -1917,7 +2075,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1085,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1069-reforms-08",
@@ -1957,7 +2128,20 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2002,7 +2186,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1162,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1163-longxing-02",
@@ -2046,7 +2243,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1162,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1163,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1163-longxing-03",
@@ -2090,7 +2305,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1163,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1163-longxing-04",
@@ -2100,7 +2328,7 @@
         "date": "隆兴元年夏秋",
         "title": "符离失利，宋军退回淮南",
         "summary": "宋军在符离方向受挫，军队协同和后勤问题暴露。",
-        "narrative": "符离失利不是单一将领或单一战术的结果。前线部队、指挥关系、粮运和皇帝对进退的要求共同影响战局；失败后宋军需要重新守住淮南，而不是继续按原计划深入。",
+        "narrative": "符离失利不是单一将领或单一战术的结果。前线部队、指挥关系、粮运和皇帝对进退的要求共同影响战局；失败后宋军需要重新守住淮南，并未继续按原计划深入。",
         "places": [
           "符离",
           "两淮",
@@ -2136,7 +2364,20 @@
         "certainty": "probable",
         "disputes": [
           "符离失利责任涉及统帅、部队协同、后勤和朝廷命令，不能归咎一人。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1163-longxing-05",
@@ -2146,7 +2387,7 @@
         "date": "隆兴元年末",
         "title": "张浚退居，朝廷转向议和",
         "summary": "北伐受挫后，张浚退出中枢，宋廷与金朝恢复条款谈判。",
-        "narrative": "失败改变了朝廷内部力量对比。继续北伐可能扩大两淮风险，恢复派需要面对军费、粮运和金军反击能力；谈判由此成为重新稳定边界和降低战争成本的政策选择。",
+        "narrative": "失败改变了朝廷内部力量对比。继续北伐可能扩大两淮风险，恢复派需要面对军费、粮运和金军反击能力；谈判成为重新稳定边界和降低战争成本的政策选择。",
         "places": [
           "临安",
           "建康",
@@ -2180,7 +2421,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-1163-longxing-06",
@@ -2226,7 +2480,20 @@
         "certainty": "probable",
         "disputes": [
           "“改臣称侄”等条款的文本、顺序和评价在宋金材料中存在差异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1164,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2284,7 +2551,25 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1115,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1118,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-sea-02",
@@ -2333,7 +2618,25 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1118,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1120,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-sea-03",
@@ -2380,7 +2683,25 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1120,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1122,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-sea-04",
@@ -2429,7 +2750,25 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1122,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1123,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-sea-05",
@@ -2479,7 +2818,25 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1123,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1125,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-sea-06",
@@ -2528,7 +2885,20 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1125,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2536,7 +2906,7 @@
     "eventId": "song-1141-shaoxing",
     "title": "绍兴和议、收兵权与岳飞案：战争转入长期对峙",
     "span": "绍兴十年—十二年（1140—1142）",
-    "overview": "绍兴和议不是一个签字节点，而是前线战果、皇帝收回诸将兵权、宋金议约、岳飞等将领失去军权、案件处置和边界执行彼此交织的政治军事过程。",
+    "overview": "1140年至1142年，宋金前线作战、宋高宗收回诸将兵权、双方议约、岳飞等将领失去军权、相关案件处置与边界执行相继发生。",
     "granularity": "standard",
     "subevents": [
       {
@@ -2594,7 +2964,20 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1140,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-shaoxing-02",
@@ -2649,7 +3032,20 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1141,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-shaoxing-03",
@@ -2706,7 +3102,20 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1141,
+            "month": 11,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-shaoxing-04",
@@ -2762,7 +3171,20 @@
             "title": "《宋史纪事本末》 · 相关卷",
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1141,
+            "month": 12,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-shaoxing-05",
@@ -2818,7 +3240,20 @@
             "title": "《宋史纪事本末》 · 相关卷",
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1141,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "song-shaoxing-06",
@@ -2865,7 +3300,20 @@
             "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   }

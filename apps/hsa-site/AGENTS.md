@@ -18,13 +18,17 @@ HSA 是只读的中国历史史料浏览站，不是百科全书正文、历史�
 
 ## 2. 当前实现状态
 
-当前本地数据清单版本为 `0.55.0`，数据结构仍为 `schemaVersion: 1`；此版本尚未发布：
+当前本地数据清单版本为 `0.67.0`，数据结构为 `schemaVersion: 4`；此版本尚未发布：
 
 - 18 个朝代或并立政权分组；
-- 849 个事件和 849 份事件详情；
-- 44 个过程事件、277 个子事件；
-- 1529 个朝代分片人物，加 2 个共享人物，全站共 1531 人；
+- 1645 个事件和 1645 份事件详情；
+- 42 个过程事件、264 个子事件；
+- 2299 个朝代分片人物，加 2 个共享人物，全站共 2301 人；
 - 74 个 JSON：1 个清单、18 × 4 个朝代分片、1 个共享人物分片。
+
+`schemaVersion: 4` 已把正式朝代区间、资料覆盖区间和时期关系写入清单契约，并禁止迁移器根据事件最早或最晚年份反向扩张正式时期。三国分片的起点固定为 220 年；原存于该分片的 195—219 年事件已迁入汉分片并完成同义事件归并。周分片中四条秦国前史事件已迁入秦分片并修正锚点年。五代十国正式区间从 907 年起，902—906 年明确标为唐末前史。`0.67.0` 以“时间、主体、核心行动、对象、直接结果”执行全库事件身份审计，并用宽窄叙述事实包含度和过程子事件包含度补足同一事件的召回：当前累计归并 144 组同一史实、错年重复或重复聚合卡；另有 95 组相似但经逐条复审应保留的事件，其中 44 组为同一过程的不同阶段、30 组为相邻因果事件、21 组为不同发生。保留关系必须同时绑定双方内容指纹、`five-factor-containment-v2` 策略版本、复审 epoch 和五要素证据，内容、策略或 epoch 变化后旧裁决自动失效。跨分片事件迁移必须同步目标分片人物投影和故事引用，并清理源分片的无依据投影。结构校验只证明字段、引用、时间锚点、顺序图、归属、事件身份决策和派生投影自洽。全库内容审计仍有 124 条单一史料作品事件、676 条短摘要、328 条摘要/详情完全重复、494 条高重复详情、61 条待复核详情、188 个短子事件、1000 个占位证据位置、38 个 chronology 缺字段位置、444 个人物页可见性缺口、715 个废弃子事件字段位置和 198 个评分元数据缺项，空主题数组已归零；另有 9 个重复证据 URL 与 30 个模板化详情位置。人物双向行动投影、人物 ID/显示名冲突以及摘要、过程概述和详情中的已识别禁用编辑表述当前均为 0。上述问题的位置、测量值及相关正文、证据和关系指纹与当前 `0.67.0` 精确基线绑定；任何修复、恶化、新增、同位置改写或原位复发都要求显式更新并审查基线。未经逐条补证前不得表述为历史准确性或内容规范通过。
+
+`0.67.0` 已逐条复审保留关系：累计同一发生归并 144 组；现存 95 组保留关系（44 阶段、30 因果、21 不同发生）。每条保留关系必须同时绑定内容指纹、`five-factor-containment-v2`、当前 `reviewEpoch` 和结构化五要素 `reviewEvidence`（时间、人物、行动、对象/地点、结果及各端已列史料题名）。任一内容、策略或 epoch 变化会被 `audit-event-identity.mjs` 计入 stale backlog 并使审计失败，未裁决 candidate 同样使审计失败，不能由 `candidateCount=0` 隐藏。该门禁只验证裁决时效与结构一致性，不等于外部史料复核。
 
 当前 `index.html` 使用原生 HTML、CSS 和 JavaScript：
 
@@ -32,6 +36,7 @@ HSA 是只读的中国历史史料浏览站，不是百科全书正文、历史�
 - 选择朝代时只读取该朝代的 `events.json`；
 - 展开事件时才读取该朝代的 `details.json` 和 `processes.json`；
 - 进入人物页时才读取该朝代的 `people.json` 和 `shared/people.json`；
+- 进入数据结构页时才读取 `data/schema.json`；
 - 已读取分片保存在页面内存的 `Map` 中；刷新页面后重新读取；
 - URL 参数保存 `dynasty`、`period`、`view` 和 `year`；
 - `localStorage` 只保存夜览模式；
@@ -45,11 +50,29 @@ HSA 是只读的中国历史史料浏览站，不是百科全书正文、历史�
 apps/hsa-site/
 ├── AGENTS.md
 ├── docs/
+│   ├── 事件数据结构.md
+│   ├── 事件评分标准.md
 │   └── 子事件内容标准.md
 ├── index.html
 ├── package.json
+├── scripts/
+│   ├── audit-content.mjs
+│   ├── audit-event-identity.mjs
+│   ├── content-issue-baseline.json
+│   ├── contract-regression.test.mjs
+│   ├── data-loading-policy.test.mjs
+│   ├── dynasty-attribution.test.mjs
+│   ├── event-identity-decisions.json
+│   ├── event-identity.test.mjs
+│   ├── migrate-schema-v4.mjs
+│   ├── reconcile-event-identity.mjs
+│   ├── repair-content.mjs
+│   ├── temporal-utils.mjs
+│   ├── temporal-utils.test.mjs
+│   └── validate-schema-v4.mjs
 ├── server.mjs
 └── data/
+    ├── schema.json
     └── dynasties/
         ├── manifest.json
         ├── shared/
@@ -76,9 +99,11 @@ apps/hsa-site/
 
 运行文件职责：
 
-- `package.json`：只声明站点版本、Node.js 版本下限和 `npm start`；不得增加与静态阅读无关的依赖或构建链；
+- `package.json`：声明站点版本、Node.js 版本下限、`npm start` 和零依赖数据校验命令；不得增加与静态阅读无关的依赖或构建链；
 - `server.mjs`：本地静态文件启动器，不是业务后端；不得加入数据写回、登录或隐式代理；
 - `index.html`：不得包含 `events`、`details`、`processes` 或 `people` 的内嵌副本。
+- `data/schema.json`：页面数据结构 Tab 的只读展示投影，包含数据类字段表、算分说明和重复事件检查说明；必须与当前 `schemaVersion` 和站点版本一致，不得反向覆盖权威契约文档。
+- `scripts/`：零依赖的离线迁移、时序算法和校验工具；不进入浏览器运行时，不构成后端。
 
 当前朝代 ID 为：`xia`、`shang`、`zhou`、`qin`、`han`、`three-kingdoms`、`jin-sixteen-kingdoms`、`southern-northern-dynasties`、`sui`、`tang`、`five-dynasties`、`liao`、`song`、`western-xia`、`jin`、`yuan`、`ming`、`qing`。
 
@@ -105,10 +130,20 @@ apps/hsa-site/
 | `schemaVersion` | `number` | 数据契约版本；字段含义或兼容性发生破坏性变化时递增 |
 | `version` | `string` | 三段式站点/数据版本，当前处于 `0.x.x` |
 | `eventCount` | `number` | 所有朝代 `events.json` 的事件总数 |
-| `personCount` | `number` | 全站人物总数，包含朝代分片人物和共享人物；当前为 1529 + 2 = 1531 |
+| `personCount` | `number` | 全站人物总数，包含朝代分片人物和共享人物；当前为 2299 + 2 = 2301 |
 | `subEventCount` | `number` | 所有 `processes.json` 的子事件总数 |
 | `sharedPeople` | `number` | `shared/people.json` 人物数 |
 | `dynasties` | `Dynasty[]` | 有序的朝代/并立政权目录 |
+
+#### 5.1.1 版本号更新规则
+
+站点版本固定使用 `0.minor.patch`，在 1.0 前保持主版本为 `0`：
+
+- `patch + 1`：史实文字修正、字段值修复、校验/测试加强、样式或交互缺陷修复，且不改变现有数据字段含义；
+- `minor + 1, patch = 0`：新增一批朝代/事件/人物资料、增加向后兼容的页面能力，或完成可单独识别的数据里程碑；
+- `schemaVersion + 1`：删除字段、改变字段含义/类型、改变 ID 或跨文件引用契约等不兼容数据变更；它与站点版本分别递增，并必须记录 ADR。
+
+任何影响页面输出、JSON 数据或验收规则的修改，至少递增 `patch`；纯注释、尚未进入站点的方案文档可不递增。`package.json.version`、`manifest.version`、页面版本标记和内容基线 `baselineFor.version` 必须完全一致。版本递增只表示本地资料快照改变，不等于提交、推送或发布。
 
 ### 5.2 `Dynasty`
 
@@ -119,6 +154,8 @@ apps/hsa-site/
 | `years` | `string` | 面向读者的完整时间范围，可表达“约”与并立延续 |
 | `status` | `"published"` | 当前运行时只接受已发布分片；草稿不得混入运行时数据 |
 | `counts` | `object` | `events`、`details`、`processes`、`people` 的实算数量 |
+| `officialRange` | `{start,end}` | 该朝代或页面政权组正式存在的包含边界；不得由事件年份自动改写 |
+| `coverageRange` | `{start,end}` | 当前分片实际覆盖的导航范围，等于首尾时期边界，可包含建国前史或同期政权延续 |
 | `periods` | `Period[]` | 该分片的时期列表，必须覆盖全部事件锚点年份 |
 
 ### 5.3 `Period`
@@ -129,42 +166,52 @@ apps/hsa-site/
 | `name` | `string` | 基于政治、战争或制度阶段的中性名称 |
 | `years` | `string` | 页面显示范围 |
 | `start` / `end` | `number` | 包含边界的排序范围；公元前年份用负整数，没有 0 年 |
+| `relation` | `"prelude"`、`"official"` 或 `"continuation"` | 该时期相对于正式朝代区间的关系；不得跨越 `officialRange` 边界 |
+| `relationLabel` | `string` | 页面短标签；正式时期为空，前史和延续必须明确显示 |
 | `status` | `"published"` | 当前运行时状态 |
 
-时期边界是导航分组，不应被描述成学界唯一分期。发生边界调整时，必须证明每个事件仍恰好落入一个时期。
+时期边界是导航分组，不应被描述成学界唯一分期。分片目录决定事件的权威归属；事件 ID 是稳定标识，其中已有的朝代前缀不得再用于推断归属。每个事件必须恰好落入一个时期，且时期 `relation` 必须与事件锚点年相对 `officialRange` 的位置一致。迁移器发现越界时只能迁移事件、拆分时期或明确标记前史/延续，不得修改正式区间来掩盖问题。
 
 ## 6. 事件摘要结构
 
-`<dynasty-id>/events.json` 是 `EventSummary[]`。每个事件必须有同 ID 的详情对象。
+`<dynasty-id>/events.json` 是 `EventSummary[]`。事件所属朝代由其唯一分片路径决定，每个事件必须有同 ID 的详情对象。完整的目标结构、归属范围、时间排序、九维评分、内容检查与事件身份计算统一见[事件数据结构](./docs/事件数据结构.md)。当前 `0.67.0` 数据已实现 `schemaVersion: 4` 的结构契约和带内容指纹、策略版本、复审 epoch、五要素证据及事实包含度的事件身份门禁；内容深度和史料互证仍按独立的精确债务基线持续收敛，不因 schema 迁移或去重自动等于通过。
 
 | 字段 | 类型 | 用途与约束 |
 | --- | --- | --- |
-| `id` | `string` | 全站唯一、稳定的 kebab-case ID；发布后不得因改标题而改 ID |
-| `year` | `number` | 排序和时期归属使用的锚点年；公元前用负数；多年过程不等同于只发生在该年 |
-| `date` | `string` | 读者看到的纪年、月日或完整时段；不确定性必须保留 |
+| `id` | `string` | 全站唯一、非空且稳定；新 ID 使用小写 ASCII kebab-case，schema 4 对已有中文或负年旧 ID 保持兼容；不得因改标题而改 ID |
+| `year` | `number` | 兼容性锚点年，必须等于 `temporal.start.year`；公元前用负数且没有 0 年 |
+| `date` | `string` | 只供读者阅读的原始纪年、月日或完整时段；不得解析它来排序 |
+| `temporal` | `EventTime`，schema v3+ | 结构化起止时间、历法、精度与确定性；年月日缺失时写 `null`，不得猜测 |
+| `afterEventIds` | `string[]`，schema v3+ | 有史料依据但无法仅靠年月日表达的先后关系；仅表达“本事件发生在这些事件之后” |
 | `title` | `string` | 可定位的事件名称，写发生了什么，不写评价 |
 | `summary` | `string` | 首页事实概述；应回答谁、何时、何地、做了什么，不复制详情 |
 | `people` | `string[]` | 使用人物规范显示名；别名放入人物 `otherNames` |
 | `places` | `string[]` | 事件当时的历史地名；现代对应关系应明确标注为说明而非原名 |
-| `topics` | `string[]` | 用于检索的受控主题词，避免同义词和空泛词 |
-| `sourceCount` | `number` | 独立史料作品数，必须等于详情 `evidence.length`；镜像 URL 不算新来源 |
+| `topics` | `string[]` | 用于检索的主题词；schema 4 尚无全站枚举，空数组属于内容债务，新事件不得为空 |
+| `sourceCount` | `number` | 独立史料作品数，必须等于详情 `evidence` 按作品名去重后的数量；同一作品的卷次或镜像 URL 不算新来源 |
 | `major` | `boolean`，schema v1 可缺省 | 展示层的重要事件标记，不是历史价值判断；新建或编辑事件必须显式填写 |
 | `impactScore` | `ImpactScore` | 因果与叙事检索评分，不是史实和道德评分 |
-| `kind` | `"process"`，可选 | 仅大型过程事件使用 |
-| `processCount` | `number`，可选 | 必须等于对应过程的 `subevents.length` |
+| `kind` | `"point"` 或 `"process"`，schema v3+ | 显式区分单点/短期事件与大型过程 |
+| `processCount` | `number`，仅 `process` | 必须等于对应过程的 `subevents.length` |
 | `regimeIds` | `string[]`，可选 | 兼容性元数据；当前无独立政权表和页面消费方，不得制造悬空 ID |
+
+年内顺序必须由 `temporal` 与 `afterEventIds` 计算：先校验相对关系无环，再以“前置关系 → 已知月日 → 日期不详 → 稳定 ID”进行确定性拓扑排序。JSON 数组位置和 `date` 文本均不得参与排序。多年过程统一以开始年作为 `year`，完整范围写入 `temporal.start/end`；子事件使用同一个 `EventTime`，其 `sequence` 必须与计算后的先后顺序一致。
 
 ### 6.1 `ImpactScore`
 
-五个分项均为 1–5 的整数：
+`ImpactScore` 使用 `hpif-nine-dimension-smoothstep-v1` 九维千分制。完整维度定义、上限、公式与证据规则见[事件评分标准](./docs/事件评分标准.md)。
 
-| 字段 | 含义 |
-| --- | --- |
-| `causalReach` | 事件直接或间接连接的后续事件范围 |
-| `structuralChange` | 对制度、权力、经济或社会结构的改变量 |
-| `temporalReach` | 可验证影响持续的时间跨度 |
-| `spatialReach` | 可验证影响涉及的地域范围 |
-| `narrativeCentrality` | 事件在当前时期因果网络中的中心程度，不等于知名度 |
+| 字段 | 类型 | 含义 |
+| --- | --- | --- |
+| `algorithm` | `"hpif-nine-dimension-smoothstep-v1"` | 算法与契约标识 |
+| `status` | `"rated"` 或 `"unrated"` | 是否具备完整九维评分依据 |
+| `dimensions` | `object`，仅 `rated` | 九维原始分；每项只能为 0、10、20……100 |
+| `rawScore` | `number`，仅 `rated` | 未取整的九维样条加权和 |
+| `score` | `integer`，仅 `rated` | 正数四舍五入后的页面分，范围 0–1000 |
+| `primaryRelation` | `string`，可选 | 主要因果关系类型 |
+| `evidence` | `"adequate"` 或 `"strong"`，仅 `rated` 可选 | 评分证据状态 |
+
+`dimensions` 必须且只能包含 `politicalChange`、`economicImpact`、`militaryScale`、`socialStructure`、`ideologicalCultural`、`internationalRelations`、`territorialSovereignty`、`institutionalLegacy`、`historicalTurningPoint`。资料不足必须使用 `status: "unrated"`，并省略 `dimensions`、`rawScore`、`score` 和 `evidence`，不得写成零分。
 
 `primaryRelation` 只能是：
 
@@ -174,9 +221,9 @@ apps/hsa-site/
 - `path-dependency`：路径依赖；
 - `convergent-causation`：复合原因。
 
-`evidence` 当前只允许 `adequate` 或 `strong`。证据不足的候选事件不得通过调低评分进入已发布 JSON。评分只帮助排序和发现因果链缺口，不得成为删掉“小事件”的理由。
+`evidence` 当前只允许 `adequate` 或 `strong`。证据不足的事件保留在资料库并标记 `unrated`，不得通过调低评分伪装成低影响事件。评分只帮助排序和发现因果链缺口，不得成为删掉“小事件”的理由。
 
-事件卡片必须直接展示五项分值及其总和（满分 25），并同时展示 `primaryRelation` 和 `evidence`。总分仅为五项整数之和，不得另造权重，也不得称为历史价值、人物功过或道德评价。
+事件卡片必须展示九维原始分和千分制总分，并同时展示 `primaryRelation` 和 `evidence`；`unrated` 必须显示“待评”，不得显示 0。评分不得称为历史价值、人物功过或道德评价。
 
 ## 7. 事件详情结构
 
@@ -191,7 +238,6 @@ apps/hsa-site/
 | `evidence` | `Evidence[]` | 支撑事件正文的独立史料入口，当前要求 2–3 条 |
 | `disputes` | `string[]` | 日期、数字、责任、动机或叙述差异；不得静默选边 |
 | `originalQuote` | `string`，可选 | 可核对的短引文；必须能由 `evidence` 定位，不得伪造或过量摘录 |
-| `narrative` | `string` | 兼容性回退正文；`chronology` 完整时不得再复制一遍相同内容 |
 
 `ChronologyStep`：
 
@@ -208,15 +254,9 @@ apps/hsa-site/
 | `title` | `string` | 史料作品、卷次/篇章和相关条目的可定位说明 |
 | `url` | `string` | 指向正文、影印本或权威目录的稳定 `http(s)` 链接 |
 
-### 7.2 兼容字段
+### 7.2 schema v3 清理
 
-`placeNote`、`background`、`factors`、`immediateAftermath`、`longTermImpact` 当前仍存在于 schema v1，但页面不展示它们。它们不得继续承载新增正文：
-
-- 不得把 `chronology` 再复制到这些字段；
-- 不得写“历史意义”“由此可见”等评价；
-- `factors` 的既有条目包含 `label`（因素类别）和 `text`（旧版说明正文），只为旧数据兼容保留；
-- `placeNote` 保持空字符串，不再添加编辑说明；
-- 下次正式删除这些字段时必须递增 `schemaVersion`，同步入口兼容逻辑和 ADR。
+`narrative`、`placeNote`、`background`、`factors`、`immediateAftermath` 和 `longTermImpact` 已在 schema v3 从事件详情删除。可读过程只存于 `chronology`，避免把首页摘要换句话重复到多个兼容字段。
 
 ## 8. 过程事件与子事件
 
@@ -228,7 +268,7 @@ apps/hsa-site/
 4. 前一阶段的结果直接改变下一阶段条件；
 5. 不拆分就无法回答主要人物分别做了什么。
 
-子事件正文的篇幅、事实密度、人物行动、史料与验收规则，以[子事件内容标准](./docs/子事件内容标准.md)为准。标准状态为 `selected`。`0.55.0` 已重写汉 22 条、隋 30 条及靖康之变 9 条，共 61 条，并刷新相关人物行动投影；其余 216 条仍待处理，不得视为全量迁移完成。详细范围与验证边界见[本轮任务记录](../../docs/协作任务/20260903-HSA子事件刷新.md)。
+子事件正文的篇幅、事实密度、人物行动、史料与验收规则，以[子事件内容标准](./docs/子事件内容标准.md)为准。标准状态为 `selected`。当前 264 个子事件中仍有 188 个正文少于 180 字，并保留 715 个 `summary`、`consequence`、`transition` 废弃字段位置；人物双向行动投影已归零，但其余内容债务仍已进入精确内容基线，不得视为全量迁移完成。
 
 ### 8.1 `EventProcess`
 
@@ -239,7 +279,7 @@ apps/hsa-site/
 | `span` | `string` | 完整起止时间 |
 | `overview` | `string` | 只概括阶段范围，不复制所有子事件 |
 | `granularity` | `"standard"` 或 `"deep"` | 深度标识；不能代替实际子事件数量与质量 |
-| `subevents` | `SubEvent[]` | 按 `sequence` 连续排序的子事件 |
+| `subevents` | `SubEvent[]` | 非空；按 `sequence` 连续排序的子事件 |
 
 ### 8.2 `SubEvent`
 
@@ -275,6 +315,8 @@ apps/hsa-site/
 子事件与父事件适用相同的来源、清洗和禁评规则。`certainty: probable` 或 `contested` 时，正文必须使用与证据强度相符的表述，争议内容不得写成无条件事实。`summary`、`consequence`、`transition` 的正式删除属于破坏性契约变化，必须另行递增 `schemaVersion`、更新入口兼容逻辑并记录 ADR。
 
 ## 9. 人物数据结构
+
+独立传记扩展见[人物传记数据结构](./docs/人物传记数据结构.md)、[收集与整理逻辑](./docs/人物传记收集与整理逻辑.md)及其[资料采集与展示方案](./docs/20260914-人物资料采集与展示方案.html)。三者已于 2026-09-14 依次由用户确认，状态均为 `selected`；已选方法版本仍为 `biography-evidence-v1`，正式站点尚未实现。关羽仅保留离线试采，不是运行迁移或发布；原独立长页布局不再采纳。确认顺序为“数据结构 → 收集与整理逻辑 → 实现与资料更新”；后续须补齐物理索引、迁移与校验实现，不得把已确认字段直接加进现行 schema 4 JSON，也不得把文档确认称为已完成资料更新。
 
 `people.json` 与 `shared/people.json` 都是以人物 ID 为键的对象。对象键、`profile.id` 和 `detail.id` 必须一致。
 
@@ -322,6 +364,8 @@ apps/hsa-site/
 | --- | --- | --- |
 | `id` | `string` | 对应事件 ID |
 | `year` | `number` | 对应事件锚点年 |
+| `temporal` | `EventTime` | 对应事件的可计算时间，必须与事件源一致 |
+| `afterEventIds` | `string[]` | 对应事件的相对先后边，必须与事件源一致 |
 | `date` / `title` / `summary` | `string` | 必须与事件源保持一致 |
 | `people` / `places` / `topics` | `string[]` | 必须由事件源复制生成 |
 | `sourceCount` | `number` | 必须与事件源一致 |
@@ -447,9 +491,11 @@ schema v1 的 `Evidence` 只有 `title` 和 `url`，因此 `title` 必须尽量�
 
 ### 13.3 去重规则
 
-- ID 相同、标题不同：先判断是否为同一事件的改名，不得直接新增副本。
-- 同年同地点同一行动链：优先合并为一个事件的多个步骤。
-- 同一大型事件的不同阶段：建子事件，不在 `events.json` 同时保留一份重复长概述。
+- 事件身份固定按“时间范围 + 主要主体 + 核心行动 + 行动对象 + 直接结果”判断；标题、朝代视角和相似度分数不能单独判重。
+- 时间兼容、核心行动相同、对象相同、直接结果相同，且人物、地点或史料至少一项重合时，才能定为 `same-occurrence` 并合并。
+- 同一大型事件的不同阶段若行动或直接结果不同，登记为 `same-process-stage`，分别保留为子事件或相邻事件，不得误删。
+- 相似度只召回候选；最终裁决必须写入 `scripts/event-identity-decisions.json`，合并时同步删除重复详情/过程并重定向人物故事与先后引用。
+- 保留关系不是永久豁免：缺少当前策略、复审 epoch、五要素证据声明或任一端点指纹变化，均进入审计 stale backlog。
 - 同一人物的异名：合并人物记录并补 `otherNames`。
 - 同一史料的不同镜像：保留最稳定访问链接，只计一个来源。
 
@@ -473,13 +519,13 @@ schema v1 的 `Evidence` 只有 `title` 和 `url`，因此 `title` 必须尽量�
 - 全部 JSON 通过 `jq empty`；
 - 事件 ID 全站唯一；
 - 每个事件恰有一个同 ID 详情，无孤立详情；
-- `sourceCount === evidence.length`；
+- `sourceCount` 等于 `evidence` 按史料作品去重后的数量，同一作品的卷次或镜像不重复计数；
 - 过程对象键、`eventId`、父事件 ID 一致；
 - `processCount === subevents.length`；
 - 子事件 `sequence` 从 1 连续递增，`parentEventId` 正确；
 - 新增 `actorActions.personId` 能解析到人物记录；
 - 人物对象键、`profile.id`、`detail.id` 一致；
-- 每个事件锚点年落入所属朝代的一个时期；
+- 每个事件锚点年落入所属分片的一个时期，且时期关系与正式朝代区间一致；
 - 清单的事件、详情、过程、人物、子事件和共享人物计数全部实算一致；
 - 派生人物故事、过程行动和连接与事件源一致。
 

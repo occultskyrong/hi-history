@@ -52,7 +52,25 @@
         "certainty": "confirmed",
         "disputes": [
           "削藩设计者及各辅臣的具体责任。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1398,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1399,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-jingnan-02",
@@ -100,7 +118,20 @@
         "certainty": "confirmed",
         "disputes": [
           "“清君侧”等口号的实际支持范围，不能与后来的胜利叙事混同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1399,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-jingnan-03",
@@ -149,7 +180,20 @@
         "certainty": "probable",
         "disputes": [
           "个别战役日期、将领临阵决策和兵力数字在不同记载中有出入。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1399,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-jingnan-04",
@@ -196,7 +240,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1400,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1401,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-jingnan-05",
@@ -245,7 +307,20 @@
         "certainty": "confirmed",
         "disputes": [
           "渡江与各部队行动次序的叙述存在版本差异，不宜拼接成单一戏剧场景。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1402,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-jingnan-06",
@@ -285,7 +360,20 @@
         "certainty": "confirmed",
         "disputes": [
           "僧装出亡、海外逃亡等说法属于后出传说。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1402,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -340,7 +428,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-tumu-02",
@@ -389,7 +490,20 @@
         "certainty": "probable",
         "disputes": [
           "出征人数与随行规模的不同记载差异很大。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-tumu-03",
@@ -438,7 +552,20 @@
         "certainty": "probable",
         "disputes": [
           "撤退路线的每一次改动及其责任归属，在官修叙事中存在明显简化。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-tumu-04",
@@ -486,7 +613,20 @@
         "certainty": "confirmed",
         "disputes": [
           "水源距离、营地细部和交战时刻各书记述不同。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-tumu-05",
@@ -532,7 +672,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "probable"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-tumu-06",
@@ -578,7 +731,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -633,7 +799,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-defense-02",
@@ -679,7 +858,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-defense-03",
@@ -728,7 +920,20 @@
         "certainty": "confirmed",
         "disputes": [
           "各城门兵力与临时部队数量不宜根据后世概述作精确化断言。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-defense-04",
@@ -738,7 +943,7 @@
         "date": "1449年九月—十月",
         "title": "瓦剌抵近北京，守军依托城防与营垒对峙",
         "summary": "瓦剌军逼近京畿时，北京守军依城门、营垒和外郭道路布置防线，使敌方无法把土木战场的胜利直接转换为攻城突破。",
-        "narrative": "敌军抵近北京后，守军的目标不是追求一次决定性会战，而是守住城门和交通要点，避免对方获得可持续的攻城条件。城外的接触、城内的戒严和后方的粮饷调度相互依存，瓦剌也受到补给、季节和战略选择限制。",
+        "narrative": "敌军抵近北京后，守军的目标守住城门和交通要点，避免对方获得可持续的攻城条件。城外的接触、城内的戒严和后方的粮饷调度相互依存，瓦剌也受到补给、季节和战略选择限制。",
         "places": [
           "北京",
           "德胜门",
@@ -777,7 +982,20 @@
         "certainty": "probable",
         "disputes": [
           "具体攻城次数与个别战斗细节在叙事史料中带有较强的英雄化倾向。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 9,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-defense-05",
@@ -825,7 +1043,20 @@
         "certainty": "confirmed",
         "disputes": [
           "瓦剌撤军动机涉及多重因素。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-defense-06",
@@ -871,7 +1102,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1450,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -929,7 +1173,20 @@
         "certainty": "confirmed",
         "disputes": [
           "参与者的国籍与身份随时间和地点而异。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1555,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-wokou-02",
@@ -978,7 +1235,25 @@
         "certainty": "probable",
         "disputes": [
           "具体训练法的形成时间与相互影响。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1556,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1557,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-wokou-03",
@@ -1027,7 +1302,25 @@
         "certainty": "probable",
         "disputes": [
           "训练成果不能脱离地方供应和其他将领配合而完全归功于一人。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1558,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1560,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-wokou-04",
@@ -1076,7 +1369,20 @@
         "certainty": "confirmed",
         "disputes": [
           "各次战斗的斩获与参战人数在后世叙述中往往被放大。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1561,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-wokou-05",
@@ -1125,7 +1431,20 @@
         "certainty": "probable",
         "disputes": [
           "不同将领在福建各地战役的指挥隶属须按具体战事核验。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1562,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-wokou-06",
@@ -1174,7 +1493,20 @@
         "certainty": "confirmed",
         "disputes": [
           "“完全平倭”的说法掩盖了后续仍存的海上治安和贸易治理问题。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1563,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1231,7 +1563,20 @@
         "certainty": "confirmed",
         "disputes": [
           "辅政集团内部的权力分配不能被压缩为张居正单独控制朝廷。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1572,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-zhang-02",
@@ -1241,7 +1586,7 @@
         "date": "1573年",
         "title": "考成法强化对中央命令和地方考核的追踪",
         "summary": "考成法以期限、稽核和层级责任追踪政令执行，试图减少文书空转并使中央能更清楚掌握地方事务。",
-        "narrative": "考成法不是单一法条，而是一套要求官员按期呈报、上级复核和追究延误的行政实践。它提高了中央对地方执行的可见性，也可能使地方官为了完成指标而选择形式化报功。",
+        "narrative": "考成法一套要求官员按期呈报、上级复核和追究延误的行政实践。它提高了中央对地方执行的可见性，也可能使地方官为了完成指标而选择形式化报功。",
         "places": [
           "北京",
           "各省"
@@ -1279,7 +1624,20 @@
         "certainty": "confirmed",
         "disputes": [
           "考成法的实际覆盖与地方规避方式须以各地档案和奏疏检验。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1573,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-zhang-03",
@@ -1326,7 +1684,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1574,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1576,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-zhang-04",
@@ -1336,7 +1712,7 @@
         "date": "1577年—1579年",
         "title": "一条鞭法在更多地区推行，赋役折银趋势加强",
         "summary": "赋役合并折银的实践在不同地区继续推广，试图降低项目分散的征收成本，但其实施程度和负担分配存在显著区域差异。",
-        "narrative": "一条鞭法并非由张居正突然发明，而是长期赋役改革的汇合和推广。把田赋、徭役等折合征收有助于中央财政核算，也更依赖市场、银流与基层胥役；它既可能减少名目繁杂，也可能以新的方式转嫁负担。",
+        "narrative": "一条鞭法长期赋役改革的汇合和推广。把田赋、徭役等折合征收有助于中央财政核算，也更依赖市场、银流与基层胥役；它既可能减少名目繁杂，也可能以新的方式转嫁负担。",
         "places": [
           "江南",
           "湖广",
@@ -1375,7 +1751,25 @@
         "certainty": "probable",
         "disputes": [
           "一条鞭法在各地的起源、完成时间和实际负担不能以全国统一年份表述。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1577,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1579,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-zhang-05",
@@ -1422,7 +1816,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1580,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1581,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-zhang-06",
@@ -1468,7 +1880,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1582,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1525,7 +1950,20 @@
         "certainty": "confirmed",
         "disputes": [
           "七大恨是后金立场文本，不能被不加分析地当作冲突原因的中性说明。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1618,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-liaodong-02",
@@ -1572,7 +2010,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1619,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-liaodong-03",
@@ -1621,7 +2072,20 @@
         "certainty": "confirmed",
         "disputes": [
           "伤亡和战果统计差异明显，本节点只确认会师失败与战略主动权转移。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1619,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-liaodong-04",
@@ -1670,7 +2134,20 @@
         "certainty": "confirmed",
         "disputes": [
           "城镇失守中的居民流动和损失需要避免采用未经验证的概括数字。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1621,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-liaodong-05",
@@ -1719,7 +2196,25 @@
         "certainty": "probable",
         "disputes": [
           "关宁防线形成是渐进过程。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1622,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1625,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-liaodong-06",
@@ -1767,7 +2262,20 @@
         "certainty": "confirmed",
         "disputes": [
           "努尔哈赤死因与宁远战事关联存在争议。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1626,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -1825,7 +2333,20 @@
         "certainty": "confirmed",
         "disputes": [
           "各地区起事的社会构成和直接诱因不同，不能简化为单一“农民”身份。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1628,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-peasant-02",
@@ -1874,7 +2395,25 @@
         "certainty": "probable",
         "disputes": [
           "各首领的联合、隶属和行动路线有多种版本。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1629,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1631,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-peasant-03",
@@ -1921,7 +2460,25 @@
           }
         ],
         "certainty": "probable",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1633,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1635,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-peasant-04",
@@ -1970,7 +2527,25 @@
         "certainty": "probable",
         "disputes": [
           "李自成早期经历的具体细节多经后人加工。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1636,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1639,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-peasant-05",
@@ -2019,7 +2594,25 @@
         "certainty": "confirmed",
         "disputes": [
           "气候、税负、军饷和政治因素的相对比重因地区不同，不能给出单一原因排序。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1640,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1642,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-peasant-06",
@@ -2065,7 +2658,20 @@
           }
         ],
         "certainty": "confirmed",
-        "disputes": []
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1643,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2123,7 +2729,20 @@
         "certainty": "confirmed",
         "disputes": [
           "大顺军总兵力与具体征粮规模在不同材料中差异很大。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-beijing-02",
@@ -2172,7 +2791,20 @@
         "certainty": "probable",
         "disputes": [
           "具体城镇的投降、攻取与时间先后。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-beijing-03",
@@ -2221,7 +2853,20 @@
         "certainty": "confirmed",
         "disputes": [
           "部分关隘的开闭责任与个人行为在后世叙事中高度戏剧化，宜保留争议。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-beijing-04",
@@ -2270,7 +2915,20 @@
         "certainty": "probable",
         "disputes": [
           "哪些城门以何种方式开启、守将个人责任为何，史料异文较多，不能选择传奇版本定论。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-beijing-05",
@@ -2319,7 +2977,20 @@
         "certainty": "confirmed",
         "disputes": [
           "北京陷落的具体时刻、城内暴力规模与各方责任须依据具体材料分层处理。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-beijing-06",
@@ -2368,7 +3039,20 @@
         "certainty": "confirmed",
         "disputes": [
           "大顺接管北京的秩序与政策不能由后来的失败结果倒推为毫无治理能力。"
-        ]
+        ],
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   },
@@ -2376,7 +3060,7 @@
     "eventId": "ming-1644-shanhaiguan",
     "title": "山海关之战：北京失守后的谈判、结盟与清军入关",
     "span": "崇祯十七年三月—五月（1644）",
-    "overview": "山海关之战不是吴三桂“冲冠一怒”的单一选择，而是北京失守、李自成接管京师、吴军处境变化、双方谈判破裂、吴三桂向多尔衮求援、关前会战和清军进入北京连续作用的政权转换。",
+    "overview": "1644年三月至五月，北京失守、李自成接管京师、吴军处境变化、双方接触破裂、吴三桂向多尔衮求援、关前会战与清军进入北京先后发生。",
     "granularity": "standard",
     "subevents": [
       {
@@ -2434,7 +3118,20 @@
             "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "probable"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-shanhai-02",
@@ -2491,7 +3188,20 @@
             "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-shanhai-03",
@@ -2548,7 +3258,20 @@
             "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-shanhai-04",
@@ -2556,7 +3279,7 @@
         "date": "1644年四月二十一日前后",
         "title": "吴三桂接受清方条件，清吴形成临时联军",
         "summary": "多尔衮在出兵前要求明确政治归属，吴三桂接受合作并让清军通过关门；双方把共同打击大顺置于原有敌对关系之上。",
-        "narrative": "清军援助不是无条件借兵。多尔衮需要确保入关后不被吴军重新封锁，也要把行动解释为新的政治归附；吴三桂则在大顺军已到关前的压力下接受。军队标识、入关顺序和战场分工由此成为下一日会战的重要条件。",
+        "narrative": "清军援助不是无条件借兵。多尔衮需要确保入关后不被吴军重新封锁，也要把行动解释为新的政治归附；吴三桂则在大顺军已到关前的压力下接受。军队标识、入关顺序和战场分工成为下一日会战的重要条件。",
         "places": [
           "山海关",
           "关外",
@@ -2603,7 +3326,20 @@
             "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "probable"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-shanhai-05",
@@ -2660,7 +3396,20 @@
             "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       },
       {
         "id": "ming-shanhai-06",
@@ -2715,7 +3464,20 @@
             "url": "https://zh.wikisource.org/zh-hans/明史紀事本末"
           }
         ],
-        "certainty": "confirmed"
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1644,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": []
       }
     ]
   }
