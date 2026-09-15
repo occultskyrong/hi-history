@@ -24,7 +24,7 @@ assert.match(
 );
 assert.match(
   source,
-  /const dataPath=\(id,file\)=>`\$\{DATA_ROOT\}\/\$\{encodeURIComponent\(id\)\}\/\$\{file\}\?v=\$\{encodeURIComponent\(state\.manifest\.version\)\}`;/,
+  /const dataPath=\(slug,file\)=>`\$\{DATA_ROOT\}\/\$\{encodeURIComponent\(slug\)\}\/\$\{file\}\?v=\$\{encodeURIComponent\(state\.manifest\.version\)\}`;/,
   '朝代分片 URL 应带 manifest.version 查询参数'
 );
 assert.match(

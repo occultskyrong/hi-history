@@ -1,6 +1,6 @@
 [
   {
-    "id": "five-dynasties-0902-yangxingmi-wu-wang",
+    "id": 3000922,
     "year": 902,
     "date": "902年",
     "title": "唐封杨行密为吴王",
@@ -54,16 +54,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000922,
     "dynastyId": 1000011,
     "periodId": 2000040,
     "peopleIds": [
       7001330,
       7001390
-    ]
+    ],
+    "eventSlug": "five-dynasties-0902-yangxingmi-wu-wang"
   },
   {
-    "id": "five-dynasties-0905-baishayi",
+    "id": 3000923,
     "year": 905,
     "date": "天复三年—四年（905—907）",
     "title": "朱温诛杀朝臣与白马驿之祸",
@@ -111,7 +111,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000923,
     "dynastyId": 1000011,
     "periodId": 2000040,
     "peopleIds": [
@@ -120,10 +119,11 @@
       7001390,
       7001391,
       7001392
-    ]
+    ],
+    "eventSlug": "five-dynasties-0905-baishayi"
   },
   {
-    "id": "five-dynasties-0907-gao-ji-xing-jingnan",
+    "id": 3000924,
     "year": 907,
     "date": "开平元年",
     "title": "高季兴受封荆南节度使",
@@ -162,16 +162,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000924,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001346,
       7001388
-    ]
+    ],
+    "eventSlug": "five-dynasties-0907-gao-ji-xing-jingnan"
   },
   {
-    "id": "five-dynasties-0907-later-liang",
+    "id": 3000925,
     "year": 907,
     "date": "开平元年四月",
     "title": "朱温代唐建立后梁",
@@ -227,17 +227,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000925,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001388,
       7001106,
       7001346
-    ]
+    ],
+    "eventSlug": "five-dynasties-0907-later-liang"
   },
   {
-    "id": "five-dynasties-0907-ma-yin-chu",
+    "id": 3000926,
     "year": 907,
     "date": "开平元年",
     "title": "马殷受封楚王",
@@ -277,16 +277,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000926,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001394,
       7001388
-    ]
+    ],
+    "eventSlug": "five-dynasties-0907-ma-yin-chu"
   },
   {
-    "id": "five-dynasties-0907-wang-shenzhi-min",
+    "id": 3000927,
     "year": 907,
     "date": "开平元年",
     "title": "王审知受封闽王",
@@ -326,16 +326,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000927,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001393,
       7001388
-    ]
+    ],
+    "eventSlug": "five-dynasties-0907-wang-shenzhi-min"
   },
   {
-    "id": "five-dynasties-0907-wangjian-former-shu",
+    "id": 3000928,
     "year": 907,
     "date": "907年",
     "title": "王建在成都称帝建立前蜀",
@@ -391,17 +391,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000928,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001354,
       7001355,
       7001388
-    ]
+    ],
+    "eventSlug": "five-dynasties-0907-wangjian-former-shu"
   },
   {
-    "id": "five-dynasties-0908-jin-succession",
+    "id": 3000929,
     "year": 908,
     "date": "开平二年正月",
     "title": "李克用去世，李存勖继掌河东",
@@ -455,16 +455,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000929,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001106,
       7001326
-    ]
+    ],
+    "eventSlug": "five-dynasties-0908-jin-succession"
   },
   {
-    "id": "five-dynasties-0908-xuwen-zhanghao",
+    "id": 3000930,
     "year": 908,
     "date": "908年",
     "title": "徐温诛张颢并控制杨吴军政",
@@ -519,7 +519,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000930,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
@@ -527,10 +526,11 @@
       7001357,
       7001358,
       7001359
-    ]
+    ],
+    "eventSlug": "five-dynasties-0908-xuwen-zhanghao"
   },
   {
-    "id": "five-dynasties-0909-liang-jin-war",
+    "id": 3000931,
     "year": 909,
     "date": "开平三年前后",
     "title": "梁晋战争，朱温与李克用争夺河北",
@@ -585,17 +585,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000931,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001388,
       7001106,
       7001329
-    ]
+    ],
+    "eventSlug": "five-dynasties-0909-liang-jin-war"
   },
   {
-    "id": "five-dynasties-0910-yan-yangwu",
+    "id": 3000932,
     "year": 910,
     "date": "天祐七年前后",
     "title": "燕、晋、梁争夺河北，杨吴稳固淮南",
@@ -648,15 +648,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000932,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001329
-    ]
+    ],
+    "eventSlug": "five-dynasties-0910-yan-yangwu"
   },
   {
-    "id": "five-dynasties-0911-li-cunxu-baixiang",
+    "id": 3000933,
     "year": 911,
     "date": "乾化元年",
     "title": "李存勖柏乡大捷",
@@ -701,17 +701,17 @@
     "regimeIds": [
       "five-dynasties"
     ],
-    "eventId": 3000933,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001397,
       7001398
-    ]
+    ],
+    "eventSlug": "five-dynasties-0911-li-cunxu-baixiang"
   },
   {
-    "id": "five-dynasties-0912-liang-coup",
+    "id": 3000934,
     "year": 912,
     "date": "乾化二年六月—乾化三年二月（912—913）",
     "title": "朱温被杀，后梁宫廷连续政变",
@@ -762,15 +762,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000934,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001388
-    ]
+    ],
+    "eventSlug": "five-dynasties-0912-liang-coup"
   },
   {
-    "id": "five-dynasties-0913-li-cunxu-rise",
+    "id": 3000935,
     "year": 913,
     "date": "乾化三年",
     "title": "李存勖继掌河东后的扩张",
@@ -824,17 +824,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000935,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001106,
       7001329
-    ]
+    ],
+    "eventSlug": "five-dynasties-0913-li-cunxu-rise"
   },
   {
-    "id": "five-dynasties-0914-yan-end",
+    "id": 3000936,
     "year": 914,
     "date": "后梁乾化四年正月",
     "title": "晋军攻破幽州，燕政权覆亡",
@@ -888,16 +888,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000936,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001329
-    ]
+    ],
+    "eventSlug": "five-dynasties-0914-yan-end"
   },
   {
-    "id": "five-dynasties-0916-later-tang-prepare",
+    "id": 3000937,
     "year": 916,
     "date": "后梁贞明二年（916）",
     "title": "李存勖扩张河朔，攻取相、邢、沧等州",
@@ -951,16 +951,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000937,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001401
-    ]
+    ],
+    "eventSlug": "five-dynasties-0916-later-tang-prepare"
   },
   {
-    "id": "five-dynasties-0917-southern-han",
+    "id": 3000938,
     "year": 917,
     "date": "后梁贞明三年、乾亨元年（917）",
     "title": "刘龑在番禺称帝，国号大越",
@@ -1013,15 +1013,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000938,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001331
-    ]
+    ],
+    "eventSlug": "five-dynasties-0917-southern-han"
   },
   {
-    "id": "five-dynasties-0918-liu-liu-zhizhou",
+    "id": 3000939,
     "year": 918,
     "date": "贞明四年",
     "title": "胡柳之战晋军惨胜",
@@ -1062,17 +1062,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000939,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001397,
       7001399
-    ]
+    ],
+    "eventSlug": "five-dynasties-0918-liu-liu-zhizhou"
   },
   {
-    "id": "five-dynasties-0918-wuyue",
+    "id": 3000940,
     "year": 918,
     "date": "后梁贞明四年（918）",
     "title": "吴越设元帅府，钱镠改由海道入贡",
@@ -1125,15 +1125,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000940,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001332
-    ]
+    ],
+    "eventSlug": "five-dynasties-0918-wuyue"
   },
   {
-    "id": "five-dynasties-0919-deshoug-puzhu",
+    "id": 3000941,
     "year": 919,
     "date": "贞明五年",
     "title": "德胜渡争夺战",
@@ -1174,17 +1174,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000941,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001399,
       7001327
-    ]
+    ],
+    "eventSlug": "five-dynasties-0919-deshoug-puzhu"
   },
   {
-    "id": "five-dynasties-0921-zhao-wangrong-killed",
+    "id": 3000942,
     "regimeIds": [
       "zhao-wangrong"
     ],
@@ -1243,7 +1243,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000942,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
@@ -1251,10 +1250,11 @@
       7001364,
       7001365,
       7001326
-    ]
+    ],
+    "eventSlug": "five-dynasties-0921-zhao-wangrong-killed"
   },
   {
-    "id": "five-dynasties-0922-later-tang-prepare2",
+    "id": 3000943,
     "year": 922,
     "date": "龙德二年",
     "title": "李存勖击退契丹并收复镇州",
@@ -1310,16 +1310,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000943,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001401
-    ]
+    ],
+    "eventSlug": "five-dynasties-0922-later-tang-prepare2"
   },
   {
-    "id": "five-dynasties-0923-later-tang",
+    "id": 3000944,
     "year": 923,
     "date": "同光元年四月至十月（923）",
     "title": "李存勖称帝并灭后梁",
@@ -1376,16 +1376,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000944,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001326,
       7001328
-    ]
+    ],
+    "eventSlug": "five-dynasties-0923-later-tang"
   },
   {
-    "id": "five-dynasties-923-guo-chongtao-executed",
+    "id": 3000945,
     "year": 923,
     "date": "同光元年",
     "title": "郭崇韬被冤杀于蜀",
@@ -1426,17 +1426,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000945,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001401,
       7001326,
       7001402
-    ]
+    ],
+    "eventSlug": "five-dynasties-923-guo-chongtao-executed"
   },
   {
-    "id": "five-dynasties-0924-qi-li-maozhen-submits",
+    "id": 3000946,
     "regimeIds": [
       "qi-limaozhen"
     ],
@@ -1494,17 +1494,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000946,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001366,
       7001326,
       7001367
-    ]
+    ],
+    "eventSlug": "five-dynasties-0924-qi-li-maozhen-submits"
   },
   {
-    "id": "five-dynasties-0925-former-shu",
+    "id": 3000947,
     "year": 925,
     "date": "同光三年十一月",
     "title": "后唐灭前蜀，王衍在成都出降",
@@ -1560,16 +1560,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000947,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001326,
       7001333
-    ]
+    ],
+    "eventSlug": "five-dynasties-0925-former-shu"
   },
   {
-    "id": "five-dynasties-0926-eastern-dan-human-king",
+    "id": 3000948,
     "regimeIds": [
       "eastern-dan"
     ],
@@ -1626,16 +1626,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000948,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001045,
       7001362
-    ]
+    ],
+    "eventSlug": "five-dynasties-0926-eastern-dan-human-king"
   },
   {
-    "id": "five-dynasties-0926-xingjiao",
+    "id": 3000949,
     "year": 926,
     "date": "同光四年二月至四月（926）",
     "title": "兴教门之变与李嗣源即位",
@@ -1695,17 +1695,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000949,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001326,
       7001327,
       7001406
-    ]
+    ],
+    "eventSlug": "five-dynasties-0926-xingjiao"
   },
   {
-    "id": "five-dynasties-926-kang-yanxiao-rebellion",
+    "id": 3000950,
     "year": 926,
     "date": "同光四年",
     "title": "康延孝反叛与后唐内乱",
@@ -1746,17 +1746,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000950,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001403,
       7001326,
       7001327
-    ]
+    ],
+    "eventSlug": "five-dynasties-926-kang-yanxiao-rebellion"
   },
   {
-    "id": "five-dynasties-0927-later-tang-peace",
+    "id": 3000951,
     "year": 927,
     "date": "天成二年",
     "title": "天成二年后唐朝政与汴州兵变",
@@ -1816,17 +1816,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000951,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001327,
       7001346,
       7001379
-    ]
+    ],
+    "eventSlug": "five-dynasties-0927-later-tang-peace"
   },
   {
-    "id": "five-dynasties-0928-ganzhou-uyghur-renyu-tribute",
+    "id": 3000952,
     "regimeIds": [
       "ganzhou-uyghur"
     ],
@@ -1883,16 +1883,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000952,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001368,
       7001327
-    ]
+    ],
+    "eventSlug": "five-dynasties-0928-ganzhou-uyghur-renyu-tribute"
   },
   {
-    "id": "five-dynasties-0930-an-chonghui",
+    "id": 3000953,
     "year": 930,
     "date": "长兴元年至二年（930—931）",
     "title": "安重诲出镇河中及被杀",
@@ -1959,7 +1959,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000953,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
@@ -1969,10 +1968,11 @@
       7001334,
       7001405,
       7001336
-    ]
+    ],
+    "eventSlug": "five-dynasties-0930-an-chonghui"
   },
   {
-    "id": "five-dynasties-930-meng-zhixiang-dongchuan",
+    "id": 3000954,
     "year": 930,
     "date": "长兴元年",
     "title": "孟知祥吞并东川",
@@ -2014,17 +2014,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000954,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001334,
       7001405,
       7001327
-    ]
+    ],
+    "eventSlug": "five-dynasties-930-meng-zhixiang-dongchuan"
   },
   {
-    "id": "five-dynasties-931-zhao-yanshou-rebellion",
+    "id": 3000955,
     "year": 931,
     "date": "长兴二年",
     "title": "赵在礼魏州兵变",
@@ -2065,17 +2065,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000955,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001406,
       7001327,
       7001407
-    ]
+    ],
+    "eventSlug": "five-dynasties-931-zhao-yanshou-rebellion"
   },
   {
-    "id": "five-dynasties-0933-mingzong-death",
+    "id": 3000956,
     "year": 933,
     "date": "长兴四年十一月",
     "title": "明宗病逝与李从厚即位",
@@ -2129,16 +2129,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000956,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001327,
       7001409
-    ]
+    ],
+    "eventSlug": "five-dynasties-0933-mingzong-death"
   },
   {
-    "id": "five-dynasties-0934-later-shu",
+    "id": 3000957,
     "year": 934,
     "date": "应顺元年闰正月至七月",
     "title": "孟知祥即位建蜀，孟昶继位",
@@ -2191,16 +2191,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000957,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001334,
       7001335
-    ]
+    ],
+    "eventSlug": "five-dynasties-0934-later-shu"
   },
   {
-    "id": "five-dynasties-934-li-congke-raised-king",
+    "id": 3000958,
     "year": 934,
     "date": "应顺元年",
     "title": "李从珂凤翔起兵夺位",
@@ -2241,17 +2241,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000958,
     "dynastyId": 1000011,
     "periodId": 2000042,
     "peopleIds": [
       7001337,
       7001409,
       7001327
-    ]
+    ],
+    "eventSlug": "five-dynasties-934-li-congke-raised-king"
   },
   {
-    "id": "five-dynasties-0936-later-jin",
+    "id": 3000959,
     "year": 936,
     "date": "清泰三年至天福元年（936）",
     "title": "石敬瑭反唐，契丹援立后晋",
@@ -2312,7 +2312,6 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000959,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
@@ -2320,10 +2319,11 @@
       7001337,
       7001338,
       7001342
-    ]
+    ],
+    "eventSlug": "five-dynasties-0936-later-jin"
   },
   {
-    "id": "five-dynasties-0937-southern-tang",
+    "id": 3000960,
     "year": 937,
     "date": "升元元年—升元三年",
     "title": "徐知诰代吴建齐，后改国号唐",
@@ -2376,15 +2376,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000960,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001340
-    ]
+    ],
+    "eventSlug": "five-dynasties-0937-southern-tang"
   },
   {
-    "id": "five-dynasties-937-yang-guangyuan-rebellion",
+    "id": 3000961,
     "year": 937,
     "date": "天福二年",
     "title": "杨光远叛晋降辽",
@@ -2425,17 +2425,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000961,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001410,
       7001336,
       7001342
-    ]
+    ],
+    "eventSlug": "five-dynasties-937-yang-guangyuan-rebellion"
   },
   {
-    "id": "five-dynasties-0938-later-jin-prepare",
+    "id": 3000962,
     "year": 938,
     "date": "天福三年",
     "title": "石敬瑭巩固后晋统治",
@@ -2489,16 +2489,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000962,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001336,
       7001338
-    ]
+    ],
+    "eventSlug": "five-dynasties-0938-later-jin-prepare"
   },
   {
-    "id": "five-dynasties-940-later-jin-tribute",
+    "id": 3000963,
     "year": 940,
     "date": "天福五年",
     "title": "后晋对契丹称儿皇帝",
@@ -2551,16 +2551,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000963,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001336,
       7001338
-    ]
+    ],
+    "eventSlug": "five-dynasties-940-later-jin-tribute"
   },
   {
-    "id": "five-dynasties-941-an-zhongrong-rebellion",
+    "id": 3000964,
     "year": 941,
     "date": "天福六年",
     "title": "安重荣反晋",
@@ -2601,17 +2601,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000964,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001413,
       7001339,
       7001415
-    ]
+    ],
+    "eventSlug": "five-dynasties-941-an-zhongrong-rebellion"
   },
   {
-    "id": "five-dynasties-0942-shi-chonggui",
+    "id": 3000965,
     "year": 942,
     "date": "天福七年六月",
     "title": "石敬瑭去世，石重贵即位",
@@ -2664,16 +2664,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000965,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001336,
       7001338
-    ]
+    ],
+    "eventSlug": "five-dynasties-0942-shi-chonggui"
   },
   {
-    "id": "five-dynasties-0943-jin-liao-war",
+    "id": 3000966,
     "year": 943,
     "date": "开运元年前后",
     "title": "后晋与契丹战争全面爆发",
@@ -2726,15 +2726,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000966,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001338
-    ]
+    ],
+    "eventSlug": "five-dynasties-0943-jin-liao-war"
   },
   {
-    "id": "five-dynasties-0943-min-yin-split",
+    "id": 3000967,
     "year": 943,
     "date": "943年",
     "title": "王延政在建州称帝建殷",
@@ -2788,16 +2788,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000967,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001360,
       7001361
-    ]
+    ],
+    "eventSlug": "five-dynasties-0943-min-yin-split"
   },
   {
-    "id": "five-dynasties-944-later-jin-war-prepare",
+    "id": 3000968,
     "year": 944,
     "date": "开运元年",
     "title": "后晋与契丹战争准备",
@@ -2850,16 +2850,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000968,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001339,
       7001338
-    ]
+    ],
+    "eventSlug": "five-dynasties-944-later-jin-war-prepare"
   },
   {
-    "id": "five-dynasties-944-li-jinquan-rebellion",
+    "id": 3000969,
     "year": 944,
     "date": "开运二年",
     "title": "李金全据安州叛晋",
@@ -2900,17 +2900,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000969,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001416,
       7001341,
       7001418
-    ]
+    ],
+    "eventSlug": "five-dynasties-944-li-jinquan-rebellion"
   },
   {
-    "id": "five-dynasties-0945-min-end",
+    "id": 3000970,
     "year": 945,
     "date": "保大三年",
     "title": "南唐攻灭闽国，福建再度分裂",
@@ -2963,15 +2963,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000970,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001341
-    ]
+    ],
+    "eventSlug": "five-dynasties-0945-min-end"
   },
   {
-    "id": "five-dynasties-0946-khitan-invasion",
+    "id": 3000971,
     "year": 946,
     "date": "开运三年冬",
     "title": "杜重威降契丹，后晋北方主力瓦解",
@@ -3024,15 +3024,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000971,
     "dynastyId": 1000011,
     "periodId": 2000043,
     "peopleIds": [
       7001338
-    ]
+    ],
+    "eventSlug": "five-dynasties-0946-khitan-invasion"
   },
   {
-    "id": "five-dynasties-0947-khitan-kaifeng",
+    "id": 3000972,
     "year": 947,
     "date": "开运四年正月",
     "title": "契丹灭后晋并进入开封",
@@ -3087,16 +3087,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000972,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001338,
       7001339
-    ]
+    ],
+    "eventSlug": "five-dynasties-0947-khitan-kaifeng"
   },
   {
-    "id": "five-dynasties-0947-later-han",
+    "id": 3000973,
     "year": 947,
     "date": "天福十二年二月—六月",
     "title": "刘知远称帝建立后汉",
@@ -3149,15 +3149,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000973,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001342
-    ]
+    ],
+    "eventSlug": "five-dynasties-0947-later-han"
   },
   {
-    "id": "five-dynasties-947-li-shouzhen-rebellion",
+    "id": 3000974,
     "year": 947,
     "date": "天福十二年",
     "title": "李守贞等三镇连叛",
@@ -3198,17 +3198,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000974,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001419,
       7001343,
       7001421
-    ]
+    ],
+    "eventSlug": "five-dynasties-947-li-shouzhen-rebellion"
   },
   {
-    "id": "five-dynasties-0948-later-han-succession",
+    "id": 3000975,
     "year": 948,
     "date": "乾祐元年正月",
     "title": "刘知远去世，刘承祐继位",
@@ -3266,16 +3266,16 @@
     "regimeIds": [
       "five-dynasties"
     ],
-    "eventId": 3000975,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001342,
       7001343
-    ]
+    ],
+    "eventSlug": "five-dynasties-0948-later-han-succession"
   },
   {
-    "id": "five-dynasties-0949-hezhong",
+    "id": 3000976,
     "year": 949,
     "date": "乾祐二年夏",
     "title": "郭威平定河中叛乱，禁军威望上升",
@@ -3328,15 +3328,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000976,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001343
-    ]
+    ],
+    "eventSlug": "five-dynasties-0949-hezhong"
   },
   {
-    "id": "five-dynasties-0950-guo-wei",
+    "id": 3000977,
     "year": 950,
     "date": "乾祐三年十一月",
     "title": "郭威起兵进入开封，后汉覆亡",
@@ -3388,15 +3388,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000977,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001343
-    ]
+    ],
+    "eventSlug": "five-dynasties-0950-guo-wei"
   },
   {
-    "id": "five-dynasties-0950-later-han-purge",
+    "id": 3000978,
     "year": 950,
     "date": "乾祐三年十一月",
     "title": "后汉宫廷清洗引发郭威起兵",
@@ -3448,15 +3448,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000978,
     "dynastyId": 1000011,
     "periodId": 2000044,
     "peopleIds": [
       7001343
-    ]
+    ],
+    "eventSlug": "five-dynasties-0950-later-han-purge"
   },
   {
-    "id": "five-dynasties-0951-chu-end",
+    "id": 3000979,
     "year": 951,
     "date": "保大九年",
     "title": "马楚内乱与南唐入湖南",
@@ -3509,15 +3509,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000979,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001341
-    ]
+    ],
+    "eventSlug": "five-dynasties-0951-chu-end"
   },
   {
-    "id": "five-dynasties-0951-later-zhou",
+    "id": 3000980,
     "year": 951,
     "date": "广顺元年正月",
     "title": "郭威建立后周，北汉同时立国",
@@ -3572,16 +3572,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000980,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001343,
       7001344
-    ]
+    ],
+    "eventSlug": "five-dynasties-0951-later-zhou"
   },
   {
-    "id": "five-dynasties-952-later-zhou-reform",
+    "id": 3000981,
     "year": 952,
     "date": "广顺二年",
     "title": "郭威初步改革后周",
@@ -3633,17 +3633,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000981,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001343,
       7001422,
       7001384
-    ]
+    ],
+    "eventSlug": "five-dynasties-952-later-zhou-reform"
   },
   {
-    "id": "five-dynasties-952-wang-jun-quanxian",
+    "id": 3000982,
     "year": 952,
     "date": "广顺二年",
     "title": "王峻专权与后周初政",
@@ -3683,17 +3683,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000982,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001422,
       7001343,
       7001384
-    ]
+    ],
+    "eventSlug": "five-dynasties-952-wang-jun-quanxian"
   },
   {
-    "id": "five-dynasties-953-liu-yan-hunan",
+    "id": 3000983,
     "year": 953,
     "date": "广顺三年",
     "title": "刘言据湖南叛南唐",
@@ -3734,17 +3734,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000983,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001424,
       7001341,
       7001343
-    ]
+    ],
+    "eventSlug": "five-dynasties-953-liu-yan-hunan"
   },
   {
-    "id": "five-dynasties-0954-gaoping",
+    "id": 3000984,
     "year": 954,
     "date": "显德元年三月",
     "title": "高平之战与周世宗整军",
@@ -3798,16 +3798,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000984,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001344
-    ]
+    ],
+    "eventSlug": "five-dynasties-0954-gaoping"
   },
   {
-    "id": "five-dynasties-0955-huainan",
+    "id": 3000985,
     "year": 955,
     "date": "显德二年—五年",
     "title": "后周三征南唐并取得淮南",
@@ -3868,17 +3868,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000985,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001341,
       7001381
-    ]
+    ],
+    "eventSlug": "five-dynasties-0955-huainan"
   },
   {
-    "id": "five-dynasties-0955-zhou-buddhist-suppression",
+    "id": 3000986,
     "year": 955,
     "date": "955年（后周显德二年）",
     "title": "周世宗下诏并省寺院、禁私度僧尼",
@@ -3932,17 +3932,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000986,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001369,
       7001188,
       7001370
-    ]
+    ],
+    "eventSlug": "five-dynasties-0955-zhou-buddhist-suppression"
   },
   {
-    "id": "five-dynasties-955-wang-pu-pingbian-ce",
+    "id": 3000987,
     "year": 955,
     "date": "显德二年",
     "title": "王朴上《平边策》",
@@ -3980,16 +3980,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000987,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001384,
       7001345
-    ]
+    ],
+    "eventSlug": "five-dynasties-955-wang-pu-pingbian-ce"
   },
   {
-    "id": "five-dynasties-956-zhou-reform",
+    "id": 3000988,
     "year": 956,
     "date": "显德三年",
     "title": "周世宗改革继续",
@@ -4041,17 +4041,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000988,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001384,
       7001385
-    ]
+    ],
+    "eventSlug": "five-dynasties-956-zhou-reform"
   },
   {
-    "id": "five-dynasties-958-zhou-north",
+    "id": 3000989,
     "year": 958,
     "date": "显德五年",
     "title": "后周北伐准备",
@@ -4105,17 +4105,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000989,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001352,
       7001371
-    ]
+    ],
+    "eventSlug": "five-dynasties-958-zhou-north"
   },
   {
-    "id": "five-dynasties-958-zhou-tongzhen-tianfu",
+    "id": 3000990,
     "year": 958,
     "date": "显德五年",
     "title": "周世宗均定田赋",
@@ -4154,16 +4154,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000990,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001384
-    ]
+    ],
+    "eventSlug": "five-dynasties-958-zhou-tongzhen-tianfu"
   },
   {
-    "id": "five-dynasties-0959-shizong-death",
+    "id": 3000991,
     "year": 959,
     "date": "显德六年六月",
     "title": "周世宗去世，幼主即位",
@@ -4217,16 +4217,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000991,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001352
-    ]
+    ],
+    "eventSlug": "five-dynasties-0959-shizong-death"
   },
   {
-    "id": "five-dynasties-0959-zhou-captures-yingmo",
+    "id": 3000992,
     "year": 959,
     "date": "959年（后周显德六年）",
     "title": "周世宗北伐夺取瀛州、莫州",
@@ -4287,7 +4287,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000992,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
@@ -4295,10 +4294,11 @@
       7001371,
       7001352,
       7001345
-    ]
+    ],
+    "eventSlug": "five-dynasties-0959-zhou-captures-yingmo"
   },
   {
-    "id": "five-dynasties-961-li-yu-nantang",
+    "id": 3000993,
     "year": 961,
     "date": "建隆二年",
     "title": "李煜即位为南唐后主",
@@ -4338,16 +4338,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000993,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001348,
       7001341
-    ]
+    ],
+    "eventSlug": "five-dynasties-961-li-yu-nantang"
   },
   {
-    "id": "five-dynasties-962-liu-jiyuan-beihan",
+    "id": 3000994,
     "year": 962,
     "date": "建隆三年",
     "title": "北汉刘钧去世刘继恩即位",
@@ -4387,17 +4387,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000994,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001430,
       7001351,
       7001432
-    ]
+    ],
+    "eventSlug": "five-dynasties-962-liu-jiyuan-beihan"
   },
   {
-    "id": "five-dynasties-964-song-zhaiqiu",
+    "id": 3000995,
     "year": 964,
     "date": "乾德二年",
     "title": "宋太祖筹划灭蜀",
@@ -4438,17 +4438,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000995,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001352,
       7001335,
       7001434
-    ]
+    ],
+    "eventSlug": "five-dynasties-964-song-zhaiqiu"
   },
   {
-    "id": "five-dynasties-966-song-liubu-guangzhuang",
+    "id": 3000996,
     "year": 966,
     "date": "乾德四年",
     "title": "宋太祖造《宋刑统》",
@@ -4486,16 +4486,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000996,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001352,
       7001435
-    ]
+    ],
+    "eventSlug": "five-dynasties-966-song-liubu-guangzhuang"
   },
   {
-    "id": "five-dynasties-0971-southern-han",
+    "id": 3000997,
     "year": 971,
     "date": "开宝四年二月四日（971年）",
     "title": "南汉灭亡，岭南归宋",
@@ -4556,16 +4556,16 @@
       "five-dynasties",
       "song"
     ],
-    "eventId": 3000997,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001352,
       7001349
-    ]
+    ],
+    "eventSlug": "five-dynasties-0971-southern-han"
   },
   {
-    "id": "five-dynasties-974-song-nanping-nanhan",
+    "id": 3000998,
     "year": 974,
     "date": "开宝七年",
     "title": "宋太祖伐南汉",
@@ -4607,17 +4607,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000998,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001352,
       7001439,
       7001349
-    ]
+    ],
+    "eventSlug": "five-dynasties-974-song-nanping-nanhan"
   },
   {
-    "id": "five-dynasties-977-song-taizong-beihan",
+    "id": 3000999,
     "year": 977,
     "date": "太平兴国二年",
     "title": "宋太宗平北汉之议",
@@ -4657,16 +4657,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000999,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001353,
       7001351
-    ]
+    ],
+    "eventSlug": "five-dynasties-977-song-taizong-beihan"
   },
   {
-    "id": "five-dynasties-0978-wuyue",
+    "id": 3001000,
     "year": 978,
     "date": "宋太平兴国三年（978年）五月",
     "title": "钱俶纳土，吴越并入宋朝",
@@ -4726,16 +4726,16 @@
       "five-dynasties",
       "song"
     ],
-    "eventId": 3001000,
     "dynastyId": 1000011,
     "periodId": 2000046,
     "peopleIds": [
       7001350,
       7001353
-    ]
+    ],
+    "eventSlug": "five-dynasties-0978-wuyue"
   },
   {
-    "id": "five-dynasties-0957-shouzhou-surrender",
+    "id": 3001001,
     "year": 957,
     "date": "显德四年（957）",
     "title": "后周攻克寿州，刘仁赡出降",
@@ -4789,16 +4789,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001001,
     "dynastyId": 1000011,
     "periodId": 2000045,
     "peopleIds": [
       7001345,
       7001381
-    ]
+    ],
+    "eventSlug": "five-dynasties-0957-shouzhou-surrender"
   },
   {
-    "id": "five-dynasties-0915-weibo-returns-jin",
+    "id": 3001002,
     "year": 915,
     "date": "贞明元年（915）",
     "title": "李存勖入主魏博，河北重镇归晋",
@@ -4852,12 +4852,12 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001002,
     "dynastyId": 1000011,
     "periodId": 2000041,
     "peopleIds": [
       7001326,
       7001327
-    ]
+    ],
+    "eventSlug": "five-dynasties-0915-weibo-returns-jin"
   }
 ]

@@ -14,7 +14,7 @@ const decisions = await readJson(process.env.EVENT_IDENTITY_DECISIONS_FILE || pa
 const reviewRegistry = await readJson(process.env.EVENT_IDENTITY_REVIEW_REGISTRY_FILE || path.join(SITE_ROOT, 'scripts', 'event-identity-review-epochs.json'));
 const events = [];
 for (const dynasty of manifest.dynasties) {
-  const root = path.join(DATA_ROOT, dynasty.id);
+  const root = path.join(DATA_ROOT, dynasty.slug);
   const [summaries, details, processes] = await Promise.all([
     readJson(path.join(root, 'events.json')),
     readJson(path.join(root, 'details.json')),
@@ -42,12 +42,12 @@ for (let leftIndex = 0; leftIndex < events.length; leftIndex += 1) {
     if (!comparison.candidate) continue;
     const pairKey = [left.id, right.id].sort().join('::');
     const decision = (decisions.distinctRelations || []).find((item) =>
-      (item.leftId === left.id && item.rightId === right.id)
-      || (item.leftId === right.id && item.rightId === left.id));
+      (item.leftId === left.eventSlug && item.rightId === right.eventSlug)
+      || (item.leftId === right.eventSlug && item.rightId === left.eventSlug));
     if (decision && distinctDecisionMatches(
       decision,
-      decision.leftId === left.id ? left : right,
-      decision.leftId === left.id ? right : left
+      decision.leftId === left.eventSlug ? left : right,
+      decision.leftId === left.eventSlug ? right : left
     )) continue;
     candidates.push({
       pairKey,
@@ -61,8 +61,8 @@ for (let leftIndex = 0; leftIndex < events.length; leftIndex += 1) {
 }
 
 for (const decision of decisions.distinctRelations || []) {
-  const left = events.find((event) => event.id === decision.leftId);
-  const right = events.find((event) => event.id === decision.rightId);
+  const left = events.find((event) => event.eventSlug === decision.leftId);
+  const right = events.find((event) => event.eventSlug === decision.rightId);
   if (!left || !right || !distinctDecisionMatches(decision, left, right)) {
     staleRelations.push({ leftId: decision.leftId, rightId: decision.rightId, relation: decision.relation });
   }

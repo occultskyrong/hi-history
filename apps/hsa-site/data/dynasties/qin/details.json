@@ -1,26 +1,368 @@
 {
-  "qin--221-move-wealthy": {
-    "id": "qin--221-move-wealthy",
+  "3000191": {
+    "id": 5000229,
+    "chronology": [
+      {
+        "marker": "秦昭襄王五十六年",
+        "title": "昭襄王去世",
+        "text": "秦昭襄王去世，太子安国君继位为孝文王，并为先王服丧。"
+      },
+      {
+        "marker": "秦孝文王元年",
+        "title": "孝文王短期在位",
+        "text": "孝文王正式即位三日后去世，子异人继承王位，是为庄襄王。"
+      },
+      {
+        "marker": "庄襄王元年",
+        "title": "吕不韦入相",
+        "text": "庄襄王任吕不韦为相国，封文信侯，以河南洛阳十万户为食邑。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/史記/卷005"
+      },
+      {
+        "title": "《资治通鉴·卷五》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷005"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000191,
+    "eventSlug": "zhou--250-qin-zhuangxiang-wang"
+  },
+  "3000192": {
+    "id": 5000230,
+    "chronology": [
+      {
+        "marker": "秦庄襄王三年五月",
+        "title": "庄襄王去世",
+        "text": "秦庄襄王在位三年后去世，王位由其子嬴政继承。"
+      },
+      {
+        "marker": "前247年",
+        "title": "嬴政继位",
+        "text": "嬴政十三岁即秦王位，尚未亲政，沿用庄襄王时期的主要官员。"
+      },
+      {
+        "marker": "即位初期",
+        "title": "吕不韦主持政务",
+        "text": "吕不韦仍任相国，受尊称为仲父，继续参与秦国中枢政务。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/史記/卷006"
+      },
+      {
+        "title": "《资治通鉴·卷六》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷006"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000192,
+    "eventSlug": "zhou--240-qin-zheng-ascends"
+  },
+  "3000193": {
+    "id": 5000231,
+    "chronology": [
+      {
+        "marker": "秦王政九年四月",
+        "title": "秦王举行冠礼",
+        "text": "秦王政到雍城蕲年宫举行冠礼，嫪毐一党准备趁其离开咸阳发动兵变。"
+      },
+      {
+        "marker": "前238年",
+        "title": "盗玺调兵",
+        "text": "嫪毐盗用秦王玺和太后玺，调动县卒、宫卫和属官，向蕲年宫方向发兵。"
+      },
+      {
+        "marker": "交战后",
+        "title": "秦军平乱",
+        "text": "秦王命昌平君、昌文君攻击叛军，嫪毐败走后被捕，参加叛乱者按参与程度分别受罚。"
+      },
+      {
+        "marker": "同年九月",
+        "title": "嫪毐被处死",
+        "text": "秦廷车裂嫪毐并灭其宗族，嫪毐门客也被流放或夺爵。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/史記/卷006"
+      },
+      {
+        "title": "《资治通鉴·卷六》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷006"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000193,
+    "eventSlug": "zhou--230-lao-ai-rebellion"
+  },
+  "3000194": {
+    "id": 5000232,
+    "chronology": [
+      {
+        "marker": "秦王政十年",
+        "title": "免去相国",
+        "text": "嫪毐案处理后，秦王免去吕不韦相国职务，命其离开咸阳迁居河南封地。"
+      },
+      {
+        "marker": "迁居期间",
+        "title": "宾客仍然往来",
+        "text": "吕不韦迁居河南后，诸侯宾客和使者仍持续前往拜访，秦王因此疑虑。"
+      },
+      {
+        "marker": "秦王政十二年",
+        "title": "命迁蜀地",
+        "text": "秦王写信责问吕不韦与秦国的功劳和亲属关系，命他与家属迁往蜀地。"
+      },
+      {
+        "marker": "接诏后",
+        "title": "饮鸩自杀",
+        "text": "吕不韦担心继续获罪，在迁徙前饮鸩自杀。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·吕不韦列传》",
+        "url": "https://zh.wikisource.org/zh-hans/史記/卷085"
+      },
+      {
+        "title": "《资治通鉴·卷六》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷006"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000194,
+    "eventSlug": "zhou--220-lu-wei-exiled"
+  },
+  "3000195": {
+    "id": 5000216,
+    "chronology": [
+      {
+        "marker": "秦王政十七年（前230年） · 起点",
+        "title": "内史腾攻韩",
+        "text": "秦王政命内史腾率军进攻韩国，秦军由南阳方向继续推进。"
+      },
+      {
+        "marker": "秦王政十七年（前230年） · 第2步",
+        "title": "韩王献地",
+        "text": "韩王安向秦献出南阳地区，但韩国并未因此保全王廷。"
+      },
+      {
+        "marker": "秦王政十七年（前230年） · 第3步",
+        "title": "韩王被俘",
+        "text": "秦军继续进攻并俘获韩王安，韩国成为六国中最先失去王廷的国家。"
+      },
+      {
+        "marker": "秦王政十七年（前230年） · 落点",
+        "title": "设置颍川郡",
+        "text": "秦廷在原韩国地区设置颍川郡，由秦任命的郡县官吏管理。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷六》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7006"
+      }
+    ],
+    "disputes": [
+      "颍川郡设置的具体时点与初始辖域，传世材料没有完整列明。"
+    ],
+    "eventId": 3000195,
+    "eventSlug": "qin--230-han-destroyed"
+  },
+  "3000196": {
+    "id": 5000217,
+    "chronology": [
+      {
+        "marker": "秦王政十九年（前228年） · 起点",
+        "title": "秦军攻赵",
+        "text": "王翦、杨端和统率秦军继续攻赵，兵锋指向赵都邯郸。"
+      },
+      {
+        "marker": "秦王政十九年（前228年） · 第2步",
+        "title": "邯郸失守",
+        "text": "秦军攻取邯郸，赵王迁被俘，赵国本土的王廷停止运作。"
+      },
+      {
+        "marker": "秦王政十九年（前228年） · 第3步",
+        "title": "公子嘉奔代",
+        "text": "赵公子嘉脱离邯郸，向北逃到代地并自立为代王。"
+      },
+      {
+        "marker": "秦王政十九年（前228年） · 落点",
+        "title": "秦接收赵地",
+        "text": "秦军接收赵国本土，代地的赵系残余政权留待后续处置。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·赵世家》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7043"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "赵国本土在前228年失守，代王嘉仍维持赵系残余政权，二者不是同一时间终结。"
+    ],
+    "eventId": 3000196,
+    "eventSlug": "qin--228-zhao-destroyed"
+  },
+  "3000197": {
+    "id": 5000218,
+    "chronology": [
+      {
+        "marker": "秦王政二十二年（前225年） · 起点",
+        "title": "王贲攻魏",
+        "text": "秦将王贲率军进攻魏国，把兵力集中到魏都大梁周边。"
+      },
+      {
+        "marker": "秦王政二十二年（前225年） · 第2步",
+        "title": "引水灌城",
+        "text": "秦军开掘河沟，把水引向大梁城，以长期水攻破坏城防。"
+      },
+      {
+        "marker": "秦王政二十二年（前225年） · 第3步",
+        "title": "城坏出降",
+        "text": "围攻延续三个月后，大梁城墙受损，魏王假向秦军投降。"
+      },
+      {
+        "marker": "秦王政二十二年（前225年） · 落点",
+        "title": "魏国灭亡",
+        "text": "魏国王廷停止运作，秦军接收魏地并转入郡县治理。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "引水来源、城坏月份及魏王假投降后的结局，在传世记载中存在差异。"
+    ],
+    "eventId": 3000197,
+    "eventSlug": "qin--225-wei-destroyed"
+  },
+  "3000198": {
+    "id": 5000219,
+    "chronology": [
+      {
+        "marker": "秦王政二十四年（前223年） · 起点",
+        "title": "李信攻楚失利",
+        "text": "秦将李信、蒙恬先率军攻楚，遭楚军反击后败退。"
+      },
+      {
+        "marker": "秦王政二十四年（前223年） · 第2步",
+        "title": "改用王翦",
+        "text": "秦王政请王翦复出，依其建议调集大军，再次向楚地推进。"
+      },
+      {
+        "marker": "秦王政二十四年（前223年） · 第3步",
+        "title": "击破楚军",
+        "text": "王翦、蒙武率军与楚军交战，攻破楚军主力并继续深入。"
+      },
+      {
+        "marker": "秦王政二十四年（前223年） · 落点",
+        "title": "俘楚王负刍",
+        "text": "前223年秦军俘获楚王负刍，楚国王廷终结，楚地进入秦军控制。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·楚世家》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7040"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "李信失利、王翦出兵和楚王被俘分属不同阶段；兵力数字与项燕结局需依各卷记载区分。"
+    ],
+    "eventId": 3000198,
+    "eventSlug": "qin--223-chu-destroyed"
+  },
+  "3000199": {
+    "id": 5000220,
+    "chronology": [
+      {
+        "marker": "秦王政二十五年（前222年） · 起点",
+        "title": "燕都失守",
+        "text": "前226年秦军攻取燕都蓟，燕王喜率王廷残部向东北退却。"
+      },
+      {
+        "marker": "秦王政二十五年（前222年） · 第2步",
+        "title": "退守辽东",
+        "text": "燕王喜在辽东维持燕国残余政权，秦燕对抗并未随燕都失陷立即结束。"
+      },
+      {
+        "marker": "秦王政二十五年（前222年） · 第3步",
+        "title": "王贲进军",
+        "text": "前222年王贲率秦军向辽东推进，攻取燕王所在地区。"
+      },
+      {
+        "marker": "秦王政二十五年（前222年） · 落点",
+        "title": "燕王被俘",
+        "text": "燕王喜被秦军俘获，燕国王统结束，燕地纳入秦的控制。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·燕召公世家》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7034"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "燕都失陷在前226年，燕王被俘在前222年，两个节点不能合写为同一日发生。"
+    ],
+    "eventId": 3000199,
+    "eventSlug": "qin--222-yan-destroyed"
+  },
+  "3000200": {
+    "id": 5000222,
     "chronology": [
       {
         "marker": "秦始皇二十六年（前221年） · 起点",
-        "title": "下令迁徙",
-        "text": "六国兼并完成后，秦始皇命各地把豪富之家迁往都城咸阳。"
+        "title": "颁布收兵命令",
+        "text": "秦廷在统一后下令各郡县收缴民间和旧诸侯地区留存的兵器。"
       },
       {
         "marker": "秦始皇二十六年（前221年） · 第2步",
-        "title": "清点迁户",
-        "text": "郡县官府依据户籍和财产情况清点迁徙对象，史书记为十二万户。"
+        "title": "运抵咸阳",
+        "text": "各地收缴的兵器被集中运送到都城咸阳。"
       },
       {
         "marker": "秦始皇二十六年（前221年） · 第3步",
-        "title": "押送至咸阳",
-        "text": "被指定的家庭离开原居地，由官府组织前往咸阳地区。"
+        "title": "销毁兵器",
+        "text": "秦廷熔毁运抵都城的兵器，使其不再作为原有武器使用。"
       },
       {
         "marker": "秦始皇二十六年（前221年） · 落点",
-        "title": "登记安置",
-        "text": "咸阳官署接收迁户并纳入秦法、赋役和户籍管理。"
+        "title": "铸造金人",
+        "text": "熔得的金属被铸成十二金人，陈置在咸阳宫廷区域。"
       }
     ],
     "evidence": [
@@ -34,53 +376,13 @@
       }
     ],
     "disputes": [
-      "十二万户的统计口径和地域覆盖范围不明，不能据此写成六国全部人口迁移。"
+      "金人的位置、重量和实际收缴范围在记载中有差异，后世传说不作为过程事实。"
     ],
-    "detailId": 5000191,
-    "eventId": 3000203
+    "eventId": 3000200,
+    "eventSlug": "qin--221-collect-weapons"
   },
-  "qin--221-unification": {
-    "id": "qin--221-unification",
-    "chronology": [
-      {
-        "marker": "约公元前221年 · 起点",
-        "title": "齐国投降",
-        "text": "齐王建投降，秦军接收齐地，秦对六国的兼并完成。"
-      },
-      {
-        "marker": "约公元前221年 · 第2步",
-        "title": "群臣议尊号",
-        "text": "王绾、李斯等在咸阳讨论新君主应采用的尊号，并向秦王政上议。"
-      },
-      {
-        "marker": "约公元前221年 · 第3步",
-        "title": "采用皇帝称号",
-        "text": "秦王政取三皇五帝称谓中的“皇帝”二字，自称始皇帝。"
-      },
-      {
-        "marker": "约公元前221年 · 落点",
-        "title": "颁行新称号",
-        "text": "秦廷把皇帝、制、诏、朕等新称号用于统一政权的正式命令。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "齐国投降、帝号议定和统一制度施行并非同一时刻完成。"
-    ],
-    "detailId": 5000192,
-    "eventId": 3000205
-  },
-  "qin--221-commandery": {
-    "id": "qin--221-commandery",
+  "3000201": {
+    "id": 5000193,
     "chronology": [
       {
         "marker": "约公元前221年 · 起点",
@@ -116,11 +418,211 @@
     "disputes": [
       "郡县推广是持续的行政过程，不能写成议论当天全国所有地方制度同时完成。"
     ],
-    "detailId": 5000193,
-    "eventId": 3000201
+    "eventId": 3000201,
+    "eventSlug": "qin--221-commandery"
   },
-  "qin--220-shihuangdi-longxi-tour": {
-    "id": "qin--220-shihuangdi-longxi-tour",
+  "3000202": {
+    "id": 5000226,
+    "chronology": [
+      {
+        "marker": "秦始皇二十六年（前221年） · 起点",
+        "title": "确定秦制尺度",
+        "text": "六国兼并完成后，秦廷决定以既有秦制度量衡作为统一标准。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 第2步",
+        "title": "颁布统一诏令",
+        "text": "始皇诏书下达各郡县，要求行政和交易使用统一尺度。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 第3步",
+        "title": "制作标准器具",
+        "text": "官府制作或校验量器、衡器，并在器物上刻写统一诏文。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 落点",
+        "title": "郡县执行",
+        "text": "地方官署按中央标准办理仓储、赋税、工程和市场计量。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "统一诏令不能证明各地旧制和异制在同一年全部消失。"
+    ],
+    "eventId": 3000202,
+    "eventSlug": "qin--221-measures-weights"
+  },
+  "3000203": {
+    "id": 5000191,
+    "chronology": [
+      {
+        "marker": "秦始皇二十六年（前221年） · 起点",
+        "title": "下令迁徙",
+        "text": "六国兼并完成后，秦始皇命各地把豪富之家迁往都城咸阳。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 第2步",
+        "title": "清点迁户",
+        "text": "郡县官府依据户籍和财产情况清点迁徙对象，史书记为十二万户。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 第3步",
+        "title": "押送至咸阳",
+        "text": "被指定的家庭离开原居地，由官府组织前往咸阳地区。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 落点",
+        "title": "登记安置",
+        "text": "咸阳官署接收迁户并纳入秦法、赋役和户籍管理。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "十二万户的统计口径和地域覆盖范围不明，不能据此写成六国全部人口迁移。"
+    ],
+    "eventId": 3000203,
+    "eventSlug": "qin--221-move-wealthy"
+  },
+  "3000204": {
+    "id": 5000221,
+    "chronology": [
+      {
+        "marker": "秦王政二十六年（前221年） · 起点",
+        "title": "王贲南下",
+        "text": "王贲率秦军从已经占领的燕地向南推进，越过齐国西部防线。"
+      },
+      {
+        "marker": "秦王政二十六年（前221年） · 第2步",
+        "title": "进逼临淄",
+        "text": "秦军直抵齐都临淄附近，齐军没有形成有效抵抗。"
+      },
+      {
+        "marker": "秦王政二十六年（前221年） · 第3步",
+        "title": "齐王投降",
+        "text": "齐王建向秦军投降，齐国王廷停止运作，秦军接收齐地。"
+      },
+      {
+        "marker": "秦王政二十六年（前221年） · 落点",
+        "title": "迁往共地",
+        "text": "齐王建被迁置于共地，六国兼并在政治上收束。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·田敬仲完世家》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7046"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "齐王建被迁后的生活和死亡细节在后世记载中存在异文。"
+    ],
+    "eventId": 3000204,
+    "eventSlug": "qin--221-qi-surrender"
+  },
+  "3000205": {
+    "id": 5000192,
+    "chronology": [
+      {
+        "marker": "约公元前221年 · 起点",
+        "title": "齐国投降",
+        "text": "齐王建投降，秦军接收齐地，秦对六国的兼并完成。"
+      },
+      {
+        "marker": "约公元前221年 · 第2步",
+        "title": "群臣议尊号",
+        "text": "王绾、李斯等在咸阳讨论新君主应采用的尊号，并向秦王政上议。"
+      },
+      {
+        "marker": "约公元前221年 · 第3步",
+        "title": "采用皇帝称号",
+        "text": "秦王政取三皇五帝称谓中的“皇帝”二字，自称始皇帝。"
+      },
+      {
+        "marker": "约公元前221年 · 落点",
+        "title": "颁行新称号",
+        "text": "秦廷把皇帝、制、诏、朕等新称号用于统一政权的正式命令。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "齐国投降、帝号议定和统一制度施行并非同一时刻完成。"
+    ],
+    "eventId": 3000205,
+    "eventSlug": "qin--221-unification"
+  },
+  "3000206": {
+    "id": 5000227,
+    "chronology": [
+      {
+        "marker": "秦始皇二十六年（前221年） · 起点",
+        "title": "确定书写规范",
+        "text": "秦廷要求统一政令、文书使用与秦文字体系相符的写法。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 第2步",
+        "title": "李斯作篇",
+        "text": "丞相李斯编写《仓颉篇》，整理供学习使用的字词。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 第3步",
+        "title": "赵高胡毋敬作篇",
+        "text": "赵高编《爰历篇》，胡毋敬编《博学篇》，共同形成识字范本。"
+      },
+      {
+        "marker": "秦始皇二十六年（前221年） · 落点",
+        "title": "用于行政教育",
+        "text": "这些篇章进入基层识字和官府文书实践，统一规范逐步推广。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "统一文字不等于地方异体字立即消失，规范、书体演变与实际传播应分别讨论。"
+    ],
+    "eventId": 3000206,
+    "eventSlug": "qin--221-writing"
+  },
+  "3000207": {
+    "id": 5000194,
     "chronology": [
       {
         "marker": "秦始皇二十七年（前220年） · 起点",
@@ -156,51 +658,11 @@
     "disputes": [
       "甘泉道路的具体走向、施工规模和完工时间，现存本纪没有完整交代。"
     ],
-    "detailId": 5000194,
-    "eventId": 3000207
+    "eventId": 3000207,
+    "eventSlug": "qin--220-shihuangdi-longxi-tour"
   },
-  "qin-0219-langye-inscription": {
-    "id": "qin-0219-langye-inscription",
-    "chronology": [
-      {
-        "marker": "前219年 · 起点",
-        "title": "进入齐地",
-        "text": "秦始皇车驾经邹峄、泰山继续向东，进入原齐国沿海地区。"
-      },
-      {
-        "marker": "前219年 · 第2步",
-        "title": "停留琅邪",
-        "text": "车驾抵达琅邪并停留三个月，朝廷在当地部署营建。"
-      },
-      {
-        "marker": "前219年 · 第3步",
-        "title": "迁户免役",
-        "text": "秦廷迁三万户居住琅邪台下，并免除这些迁户十二年赋役。"
-      },
-      {
-        "marker": "前219年 · 落点",
-        "title": "筑台刻石",
-        "text": "官府营建琅邪台并树立刻石，以文字记述统一后秦廷施行的政令。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "迁户来源、琅邪台工程范围和刻文形成过程在传世材料中没有完整记录。"
-    ],
-    "detailId": 5000195,
-    "eventId": 3000210
-  },
-  "qin--219-taishan-fengshan": {
-    "id": "qin--219-taishan-fengshan",
+  "3000208": {
+    "id": 5000196,
     "chronology": [
       {
         "marker": "秦始皇二十八年（前219年） · 起点",
@@ -236,11 +698,11 @@
     "disputes": [
       "封、禅的具体礼节及儒生议论在本纪与后世礼制解释之间应分层处理。"
     ],
-    "detailId": 5000196,
-    "eventId": 3000208
+    "eventId": 3000208,
+    "eventSlug": "qin--219-taishan-fengshan"
   },
-  "qin--219-xufu-sea-expedition": {
-    "id": "qin--219-xufu-sea-expedition",
+  "3000209": {
+    "id": 5000197,
     "chronology": [
       {
         "marker": "秦始皇二十八年（前219年）东巡后 · 起点",
@@ -276,11 +738,51 @@
     "disputes": [
       "徐巿后续航向、是否到达日本及相关地方传说不能写成本次航行的确定过程。"
     ],
-    "detailId": 5000197,
-    "eventId": 3000209
+    "eventId": 3000209,
+    "eventSlug": "qin--219-xufu-sea-expedition"
   },
-  "qin-0218-bolangsha-assassination-attempt": {
-    "id": "qin-0218-bolangsha-assassination-attempt",
+  "3000210": {
+    "id": 5000195,
+    "chronology": [
+      {
+        "marker": "前219年 · 起点",
+        "title": "进入齐地",
+        "text": "秦始皇车驾经邹峄、泰山继续向东，进入原齐国沿海地区。"
+      },
+      {
+        "marker": "前219年 · 第2步",
+        "title": "停留琅邪",
+        "text": "车驾抵达琅邪并停留三个月，朝廷在当地部署营建。"
+      },
+      {
+        "marker": "前219年 · 第3步",
+        "title": "迁户免役",
+        "text": "秦廷迁三万户居住琅邪台下，并免除这些迁户十二年赋役。"
+      },
+      {
+        "marker": "前219年 · 落点",
+        "title": "筑台刻石",
+        "text": "官府营建琅邪台并树立刻石，以文字记述统一后秦廷施行的政令。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "迁户来源、琅邪台工程范围和刻文形成过程在传世材料中没有完整记录。"
+    ],
+    "eventId": 3000210,
+    "eventSlug": "qin-0219-langye-inscription"
+  },
+  "3000211": {
+    "id": 5000198,
     "chronology": [
       {
         "marker": "秦始皇二十九年（前218年） · 起点",
@@ -316,11 +818,11 @@
     "disputes": [
       "力士姓名、铁椎重量及伏击细节存在异文，不能据后世演义补充。"
     ],
-    "detailId": 5000198,
-    "eventId": 3000211
+    "eventId": 3000211,
+    "eventSlug": "qin-0218-bolangsha-assassination-attempt"
   },
-  "qin--216-self-report-fields": {
-    "id": "qin--216-self-report-fields",
+  "3000212": {
+    "id": 5000199,
     "chronology": [
       {
         "marker": "秦始皇三十一年（前216年） · 起点",
@@ -356,11 +858,11 @@
     "disputes": [
       "自实田的丈量方法、税率和各地执行差异不能从本纪一句记载直接推定。"
     ],
-    "detailId": 5000199,
-    "eventId": 3000212
+    "eventId": 3000212,
+    "eventSlug": "qin--216-self-report-fields"
   },
-  "qin--215-jieshi-inscription": {
-    "id": "qin--215-jieshi-inscription",
+  "3000213": {
+    "id": 5000200,
     "chronology": [
       {
         "marker": "秦始皇三十二年（前215年） · 起点",
@@ -396,11 +898,11 @@
     "disputes": [
       "刻石、卢生奏报和北击命令按本纪叙事相继出现，不能据后世说法改写其因果。"
     ],
-    "detailId": 5000200,
-    "eventId": 3000213
+    "eventId": 3000213,
+    "eventSlug": "qin--215-jieshi-inscription"
   },
-  "qin--215-meng-tian-north": {
-    "id": "qin--215-meng-tian-north",
+  "3000214": {
+    "id": 5000201,
     "chronology": [
       {
         "marker": "约公元前215年 · 起点",
@@ -436,11 +938,51 @@
     "disputes": [
       "传世文献中的“胡”与“匈奴”范围并不完全相同，战事年代和河套范围也有不同考证。"
     ],
-    "detailId": 5000201,
-    "eventId": 3000214
+    "eventId": 3000214,
+    "eventSlug": "qin--215-meng-tian-north"
   },
-  "qin--214-lingqu-lingnan": {
-    "id": "qin--214-lingqu-lingnan",
+  "3000215": {
+    "id": 5000223,
+    "chronology": [
+      {
+        "marker": "秦始皇三十三年（前214年） · 起点",
+        "title": "秦军占据河套",
+        "text": "秦军北进后取得黄河河套及其以南地区，边防线随之向北推进。"
+      },
+      {
+        "marker": "秦始皇三十三年（前214年） · 第2步",
+        "title": "连接旧边墙",
+        "text": "蒙恬主持连接并修缮秦、赵、燕先前修筑的北方边墙。"
+      },
+      {
+        "marker": "秦始皇三十三年（前214年） · 第3步",
+        "title": "组织施工驻守",
+        "text": "军队与征发劳力承担修筑任务，沿线同时配置驻军。"
+      },
+      {
+        "marker": "秦始皇三十三年（前214年） · 落点",
+        "title": "设置郡县",
+        "text": "秦廷在北方新占地区设置郡县，使边墙、驻军和地方行政共同运作。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·蒙恬列传》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7088"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "秦代工程以连接、修缮旧墙为主；边墙起止、里数和役夫数字在记载中有差异。"
+    ],
+    "eventId": 3000215,
+    "eventSlug": "qin--214-great-wall"
+  },
+  "3000216": {
+    "id": 5000202,
     "chronology": [
       {
         "marker": "约公元前214年 · 起点",
@@ -476,37 +1018,37 @@
     "disputes": [
       "灵渠开凿年代、史禄身份以及三郡设置时间应分别依据文献，不把后世扩建规模投射到秦代。"
     ],
-    "detailId": 5000202,
-    "eventId": 3000216
+    "eventId": 3000216,
+    "eventSlug": "qin--214-lingqu-lingnan"
   },
-  "qin-0212-meng-tian-zhidao": {
-    "id": "qin-0212-meng-tian-zhidao",
+  "3000217": {
+    "id": 5000228,
     "chronology": [
       {
-        "marker": "前212年 · 起点",
-        "title": "下令修路",
-        "text": "秦廷命蒙恬主持从九原通往云阳的道路工程，以缩短关中与北方之间的交通。"
+        "marker": "秦始皇三十三年（前214年） · 起点",
+        "title": "征发军队",
+        "text": "秦廷征发逃亡者、赘婿和商人等人员，编组南征部队。"
       },
       {
-        "marker": "前212年 · 第2步",
-        "title": "开山填谷",
-        "text": "施工沿山脊和谷地推进，需要开凿山体、填平低地，并组织大量劳力。"
+        "marker": "秦始皇三十三年（前214年） · 第2步",
+        "title": "进入陆梁地",
+        "text": "秦军向岭南陆梁地区推进，与当地越人部众交战并占据部分地区。"
       },
       {
-        "marker": "前212年 · 第3步",
-        "title": "持续施工",
-        "text": "直道工程延续数年，《史记》记蒙恬死时道路仍有部分没有贯通。"
+        "marker": "秦始皇三十三年（前214年） · 第3步",
+        "title": "设置三郡",
+        "text": "秦廷在南方设置桂林、象、南海三郡，任命郡县官吏。"
       },
       {
-        "marker": "前212年 · 落点",
-        "title": "连接南北",
-        "text": "已成路段承担北方驻军、粮秣运输和皇帝车驾往来的交通功能。"
+        "marker": "秦始皇三十三年（前214年） · 落点",
+        "title": "部署驻军",
+        "text": "军队留驻新设郡县，水陆交通和补给由灵渠等工程另行承担。"
       }
     ],
     "evidence": [
       {
-        "title": "《史记·蒙恬列传》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7088"
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
       },
       {
         "title": "《资治通鉴·卷七》",
@@ -514,13 +1056,53 @@
       }
     ],
     "disputes": [
-      "直道具体终点、全长和完工时间存在不同考证，不能与全国驰道统称为一条道路。"
+      "三郡辖域、秦军有效控制范围与越人反抗过程不能由本纪简句全部推定。"
     ],
-    "detailId": 5000203,
-    "eventId": 3000220
+    "eventId": 3000217,
+    "eventSlug": "qin--214-south-expansion"
   },
-  "qin--212-fangshi-investigation": {
-    "id": "qin--212-fangshi-investigation",
+  "3000218": {
+    "id": 5000224,
+    "chronology": [
+      {
+        "marker": "秦始皇三十四年（前213年） · 起点",
+        "title": "淳于越议分封",
+        "text": "博士淳于越在咸阳宴会上援引古制，主张分封宗室以辅佐皇帝。"
+      },
+      {
+        "marker": "秦始皇三十四年（前213年） · 第2步",
+        "title": "李斯上书反对",
+        "text": "丞相李斯反对以古非今，建议限制私学、民间议政和私藏部分典籍。"
+      },
+      {
+        "marker": "秦始皇三十四年（前213年） · 第3步",
+        "title": "始皇下令",
+        "text": "秦始皇批准李斯建议，命郡县收缴民间《诗》《书》以及非博士官所藏百家语。"
+      },
+      {
+        "marker": "秦始皇三十四年（前213年） · 落点",
+        "title": "列明例外",
+        "text": "医药、卜筮、种树等实用书籍不在禁毁范围，欲学法令者以吏为师。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "禁毁对象、博士官藏书与民间藏书范围必须依诏令区分，焚书令与次年的方士案不是同一事件。"
+    ],
+    "eventId": 3000218,
+    "eventSlug": "qin--213-park-land-restriction"
+  },
+  "3000219": {
+    "id": 5000204,
     "chronology": [
       {
         "marker": "秦始皇三十五年（前212年） · 起点",
@@ -556,11 +1138,51 @@
     "disputes": [
       "原文称“诸生”而非全部儒生；人数、罪名和“坑儒”称呼须区分原文与后世概括。"
     ],
-    "detailId": 5000204,
-    "eventId": 3000219
+    "eventId": 3000219,
+    "eventSlug": "qin--212-fangshi-investigation"
   },
-  "qin-0212-xianyang-palace-expansion": {
-    "id": "qin-0212-xianyang-palace-expansion",
+  "3000220": {
+    "id": 5000203,
+    "chronology": [
+      {
+        "marker": "前212年 · 起点",
+        "title": "下令修路",
+        "text": "秦廷命蒙恬主持从九原通往云阳的道路工程，以缩短关中与北方之间的交通。"
+      },
+      {
+        "marker": "前212年 · 第2步",
+        "title": "开山填谷",
+        "text": "施工沿山脊和谷地推进，需要开凿山体、填平低地，并组织大量劳力。"
+      },
+      {
+        "marker": "前212年 · 第3步",
+        "title": "持续施工",
+        "text": "直道工程延续数年，《史记》记蒙恬死时道路仍有部分没有贯通。"
+      },
+      {
+        "marker": "前212年 · 落点",
+        "title": "连接南北",
+        "text": "已成路段承担北方驻军、粮秣运输和皇帝车驾往来的交通功能。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·蒙恬列传》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7088"
+      },
+      {
+        "title": "《资治通鉴·卷七》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
+      }
+    ],
+    "disputes": [
+      "直道具体终点、全长和完工时间存在不同考证，不能与全国驰道统称为一条道路。"
+    ],
+    "eventId": 3000220,
+    "eventSlug": "qin-0212-meng-tian-zhidao"
+  },
+  "3000221": {
+    "id": 5000205,
     "chronology": [
       {
         "marker": "秦始皇三十五年（前212年） · 起点",
@@ -596,11 +1218,11 @@
     "disputes": [
       "秦代原文主要称朝宫前殿；工程规模、阿房名称和焚毁说应与后世文学叙述区分。"
     ],
-    "detailId": 5000205,
-    "eventId": 3000221
+    "eventId": 3000221,
+    "eventSlug": "qin-0212-xianyang-palace-expansion"
   },
-  "qin--211-dongjun-meteor-stone": {
-    "id": "qin--211-dongjun-meteor-stone",
+  "3000222": {
+    "id": 5000206,
     "chronology": [
       {
         "marker": "秦始皇三十六年（前211年） · 起点",
@@ -636,11 +1258,11 @@
     "disputes": [
       "刻字者身份及迁徙与陨石案之间的行政联系只能按本纪顺序陈述。"
     ],
-    "detailId": 5000206,
-    "eventId": 3000222
+    "eventId": 3000222,
+    "eventSlug": "qin--211-dongjun-meteor-stone"
   },
-  "qin--210-first-emperor-death": {
-    "id": "qin--210-first-emperor-death",
+  "3000223": {
+    "id": 5000207,
     "chronology": [
       {
         "marker": "约公元前210年 · 起点",
@@ -676,11 +1298,51 @@
     "disputes": [
       "诏书是否伪造、始皇病因以及扶苏和蒙恬死亡过程均来自传世叙事，应保留史料层次。"
     ],
-    "detailId": 5000207,
-    "eventId": 3000223
+    "eventId": 3000223,
+    "eventSlug": "qin--210-first-emperor-death"
   },
-  "qin--209-chen-sheng": {
-    "id": "qin--209-chen-sheng",
+  "3000224": {
+    "id": 5000225,
+    "chronology": [
+      {
+        "marker": "秦始皇三十七年（前210年） · 起点",
+        "title": "修筑驰道",
+        "text": "统一后秦廷以咸阳为中心修筑驰道，把都城与东方、南方郡县连接起来。"
+      },
+      {
+        "marker": "秦始皇三十七年（前210年） · 第2步",
+        "title": "制定道路规范",
+        "text": "传世记载称驰道规定道路宽度、车轨和沿线植树，用于车驾与官方交通。"
+      },
+      {
+        "marker": "秦始皇三十七年（前210年） · 第3步",
+        "title": "修筑直道",
+        "text": "蒙恬另主持九原至云阳的直道工程，连接关中与北方边防。"
+      },
+      {
+        "marker": "秦始皇三十七年（前210年） · 落点",
+        "title": "道路投入使用",
+        "text": "不同路段陆续承担皇帝巡行、军队调动、驿传和粮秣运输。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《汉书·地理志》",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7031"
+      }
+    ],
+    "disputes": [
+      "前210年只是排序锚点，并非所有道路同年开工；现代测绘里程不能写成秦代原始数字。"
+    ],
+    "eventId": 3000224,
+    "eventSlug": "qin--210-shiqui-road"
+  },
+  "3000225": {
+    "id": 5000208,
     "chronology": [
       {
         "marker": "约公元前209年 · 起点",
@@ -716,51 +1378,11 @@
     "disputes": [
       "鱼书、篝火等动员细节来自《史记》叙事，雨期与秦法是否必然处死误期者另有讨论。"
     ],
-    "detailId": 5000208,
-    "eventId": 3000225
+    "eventId": 3000225,
+    "eventSlug": "qin--209-chen-sheng"
   },
-  "qin-0208-zhao-gao-executes-li-si": {
-    "id": "qin-0208-zhao-gao-executes-li-si",
-    "chronology": [
-      {
-        "marker": "前208年 · 起点",
-        "title": "赵高诬告",
-        "text": "赵高向秦二世指称李斯及其子李由与反秦势力相通、图谋反叛。"
-      },
-      {
-        "marker": "前208年 · 第2步",
-        "title": "收捕审讯",
-        "text": "秦廷收捕李斯宗族宾客，赵高主持治狱，对李斯反复拷问。"
-      },
-      {
-        "marker": "前208年 · 第3步",
-        "title": "假御史验供",
-        "text": "赵高派门客假扮御史多次讯问，使李斯不敢在真正使者到来时翻供。"
-      },
-      {
-        "marker": "前208年 · 落点",
-        "title": "腰斩咸阳",
-        "text": "秦二世二年七月，李斯被腰斩于咸阳市，赵高随后担任中丞相。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·李斯列传》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7087"
-      },
-      {
-        "title": "《资治通鉴·卷八》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7008"
-      }
-    ],
-    "disputes": [
-      "操纵供辞的细节主要见《史记·李斯列传》，后世戏剧化描写不作为独立证据。"
-    ],
-    "detailId": 5000209,
-    "eventId": 3000227
-  },
-  "qin--208-zhanghan-counter": {
-    "id": "qin--208-zhanghan-counter",
+  "3000226": {
+    "id": 5000210,
     "chronology": [
       {
         "marker": "约公元前208年 · 起点",
@@ -796,37 +1418,37 @@
     "disputes": [
       "周文败退、陈胜败亡与章邯后续各战不是一次战斗，不能写成秦军一役消灭所有反秦力量。"
     ],
-    "detailId": 5000210,
-    "eventId": 3000226
+    "eventId": 3000226,
+    "eventSlug": "qin--208-zhanghan-counter"
   },
-  "qin-0207-zhao-gao-kills-er-shi": {
-    "id": "qin-0207-zhao-gao-kills-er-shi",
+  "3000227": {
+    "id": 5000209,
     "chronology": [
       {
-        "marker": "秦二世三年八月（前207年） · 起点",
-        "title": "赵高谋划宫变",
-        "text": "关东战局恶化后，赵高担心秦二世追究，安排女婿阎乐率兵入宫。"
+        "marker": "前208年 · 起点",
+        "title": "赵高诬告",
+        "text": "赵高向秦二世指称李斯及其子李由与反秦势力相通、图谋反叛。"
       },
       {
-        "marker": "秦二世三年八月（前207年） · 第2步",
-        "title": "阎乐入望夷宫",
-        "text": "阎乐带领吏卒攻入望夷宫，控制秦二世身边人员。"
+        "marker": "前208年 · 第2步",
+        "title": "收捕审讯",
+        "text": "秦廷收捕李斯宗族宾客，赵高主持治狱，对李斯反复拷问。"
       },
       {
-        "marker": "秦二世三年八月（前207年） · 第3步",
-        "title": "胡亥被迫自杀",
-        "text": "胡亥请求降为郡王、万户侯乃至平民都未获允许，最终被迫自杀。"
+        "marker": "前208年 · 第3步",
+        "title": "假御史验供",
+        "text": "赵高派门客假扮御史多次讯问，使李斯不敢在真正使者到来时翻供。"
       },
       {
-        "marker": "秦二世三年八月（前207年） · 落点",
-        "title": "改立子婴",
-        "text": "赵高取消皇帝称号，拥立子婴以秦王身份继承咸阳政权。"
+        "marker": "前208年 · 落点",
+        "title": "腰斩咸阳",
+        "text": "秦二世二年七月，李斯被腰斩于咸阳市，赵高随后担任中丞相。"
       }
     ],
     "evidence": [
       {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+        "title": "《史记·李斯列传》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7087"
       },
       {
         "title": "《资治通鉴·卷八》",
@@ -834,13 +1456,13 @@
       }
     ],
     "disputes": [
-      "阎乐所带兵力、入宫日期及胡亥对答在两书中有细节差异。"
+      "操纵供辞的细节主要见《史记·李斯列传》，后世戏剧化描写不作为独立证据。"
     ],
-    "detailId": 5000211,
-    "eventId": 3000230
+    "eventId": 3000227,
+    "eventSlug": "qin-0208-zhao-gao-executes-li-si"
   },
-  "qin--207-julu": {
-    "id": "qin--207-julu",
+  "3000228": {
+    "id": 5000212,
     "chronology": [
       {
         "marker": "约公元前207年 · 起点",
@@ -876,11 +1498,11 @@
     "disputes": [
       "王离军败不等于章邯所部在同一战斗中全部覆灭，章邯军仍延续到后续降楚。"
     ],
-    "detailId": 5000212,
-    "eventId": 3000228
+    "eventId": 3000228,
+    "eventSlug": "qin--207-julu"
   },
-  "qin--207-ziying": {
-    "id": "qin--207-ziying",
+  "3000229": {
+    "id": 5000213,
     "chronology": [
       {
         "marker": "约公元前207年 · 起点",
@@ -916,11 +1538,51 @@
     "disputes": [
       "子婴身份、即位日数和诛杀赵高的具体仪式在不同传世记载中有差异。"
     ],
-    "detailId": 5000213,
-    "eventId": 3000229
+    "eventId": 3000229,
+    "eventSlug": "qin--207-ziying"
   },
-  "qin--206-liubang-guanzhong": {
-    "id": "qin--206-liubang-guanzhong",
+  "3000230": {
+    "id": 5000211,
+    "chronology": [
+      {
+        "marker": "秦二世三年八月（前207年） · 起点",
+        "title": "赵高谋划宫变",
+        "text": "关东战局恶化后，赵高担心秦二世追究，安排女婿阎乐率兵入宫。"
+      },
+      {
+        "marker": "秦二世三年八月（前207年） · 第2步",
+        "title": "阎乐入望夷宫",
+        "text": "阎乐带领吏卒攻入望夷宫，控制秦二世身边人员。"
+      },
+      {
+        "marker": "秦二世三年八月（前207年） · 第3步",
+        "title": "胡亥被迫自杀",
+        "text": "胡亥请求降为郡王、万户侯乃至平民都未获允许，最终被迫自杀。"
+      },
+      {
+        "marker": "秦二世三年八月（前207年） · 落点",
+        "title": "改立子婴",
+        "text": "赵高取消皇帝称号，拥立子婴以秦王身份继承咸阳政权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·秦始皇本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴·卷八》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7008"
+      }
+    ],
+    "disputes": [
+      "阎乐所带兵力、入宫日期及胡亥对答在两书中有细节差异。"
+    ],
+    "eventId": 3000230,
+    "eventSlug": "qin-0207-zhao-gao-kills-er-shi"
+  },
+  "3000231": {
+    "id": 5000214,
     "chronology": [
       {
         "marker": "约公元前206年 · 起点",
@@ -960,11 +1622,11 @@
     "disputes": [
       "子婴投降与刘邦约法的日序在编年整理中需依不同文本核对，不能并入项羽入关后的处置。"
     ],
-    "detailId": 5000214,
-    "eventId": 3000231
+    "eventId": 3000231,
+    "eventSlug": "qin--206-liubang-guanzhong"
   },
-  "qin--206-xiangyu-enfeoffment": {
-    "id": "qin--206-xiangyu-enfeoffment",
+  "3000232": {
+    "id": 5000215,
     "chronology": [
       {
         "marker": "约公元前206年 · 起点",
@@ -1000,673 +1662,11 @@
     "disputes": [
       "宫室焚毁范围、子婴被杀时间及十八王封地应分别核对，不能压缩成同一日发生。"
     ],
-    "detailId": 5000215,
-    "eventId": 3000232
+    "eventId": 3000232,
+    "eventSlug": "qin--206-xiangyu-enfeoffment"
   },
-  "qin--230-han-destroyed": {
-    "id": "qin--230-han-destroyed",
-    "chronology": [
-      {
-        "marker": "秦王政十七年（前230年） · 起点",
-        "title": "内史腾攻韩",
-        "text": "秦王政命内史腾率军进攻韩国，秦军由南阳方向继续推进。"
-      },
-      {
-        "marker": "秦王政十七年（前230年） · 第2步",
-        "title": "韩王献地",
-        "text": "韩王安向秦献出南阳地区，但韩国并未因此保全王廷。"
-      },
-      {
-        "marker": "秦王政十七年（前230年） · 第3步",
-        "title": "韩王被俘",
-        "text": "秦军继续进攻并俘获韩王安，韩国成为六国中最先失去王廷的国家。"
-      },
-      {
-        "marker": "秦王政十七年（前230年） · 落点",
-        "title": "设置颍川郡",
-        "text": "秦廷在原韩国地区设置颍川郡，由秦任命的郡县官吏管理。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷六》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7006"
-      }
-    ],
-    "disputes": [
-      "颍川郡设置的具体时点与初始辖域，传世材料没有完整列明。"
-    ],
-    "detailId": 5000216,
-    "eventId": 3000195
-  },
-  "qin--228-zhao-destroyed": {
-    "id": "qin--228-zhao-destroyed",
-    "chronology": [
-      {
-        "marker": "秦王政十九年（前228年） · 起点",
-        "title": "秦军攻赵",
-        "text": "王翦、杨端和统率秦军继续攻赵，兵锋指向赵都邯郸。"
-      },
-      {
-        "marker": "秦王政十九年（前228年） · 第2步",
-        "title": "邯郸失守",
-        "text": "秦军攻取邯郸，赵王迁被俘，赵国本土的王廷停止运作。"
-      },
-      {
-        "marker": "秦王政十九年（前228年） · 第3步",
-        "title": "公子嘉奔代",
-        "text": "赵公子嘉脱离邯郸，向北逃到代地并自立为代王。"
-      },
-      {
-        "marker": "秦王政十九年（前228年） · 落点",
-        "title": "秦接收赵地",
-        "text": "秦军接收赵国本土，代地的赵系残余政权留待后续处置。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·赵世家》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7043"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "赵国本土在前228年失守，代王嘉仍维持赵系残余政权，二者不是同一时间终结。"
-    ],
-    "detailId": 5000217,
-    "eventId": 3000196
-  },
-  "qin--225-wei-destroyed": {
-    "id": "qin--225-wei-destroyed",
-    "chronology": [
-      {
-        "marker": "秦王政二十二年（前225年） · 起点",
-        "title": "王贲攻魏",
-        "text": "秦将王贲率军进攻魏国，把兵力集中到魏都大梁周边。"
-      },
-      {
-        "marker": "秦王政二十二年（前225年） · 第2步",
-        "title": "引水灌城",
-        "text": "秦军开掘河沟，把水引向大梁城，以长期水攻破坏城防。"
-      },
-      {
-        "marker": "秦王政二十二年（前225年） · 第3步",
-        "title": "城坏出降",
-        "text": "围攻延续三个月后，大梁城墙受损，魏王假向秦军投降。"
-      },
-      {
-        "marker": "秦王政二十二年（前225年） · 落点",
-        "title": "魏国灭亡",
-        "text": "魏国王廷停止运作，秦军接收魏地并转入郡县治理。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "引水来源、城坏月份及魏王假投降后的结局，在传世记载中存在差异。"
-    ],
-    "detailId": 5000218,
-    "eventId": 3000197
-  },
-  "qin--223-chu-destroyed": {
-    "id": "qin--223-chu-destroyed",
-    "chronology": [
-      {
-        "marker": "秦王政二十四年（前223年） · 起点",
-        "title": "李信攻楚失利",
-        "text": "秦将李信、蒙恬先率军攻楚，遭楚军反击后败退。"
-      },
-      {
-        "marker": "秦王政二十四年（前223年） · 第2步",
-        "title": "改用王翦",
-        "text": "秦王政请王翦复出，依其建议调集大军，再次向楚地推进。"
-      },
-      {
-        "marker": "秦王政二十四年（前223年） · 第3步",
-        "title": "击破楚军",
-        "text": "王翦、蒙武率军与楚军交战，攻破楚军主力并继续深入。"
-      },
-      {
-        "marker": "秦王政二十四年（前223年） · 落点",
-        "title": "俘楚王负刍",
-        "text": "前223年秦军俘获楚王负刍，楚国王廷终结，楚地进入秦军控制。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·楚世家》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7040"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "李信失利、王翦出兵和楚王被俘分属不同阶段；兵力数字与项燕结局需依各卷记载区分。"
-    ],
-    "detailId": 5000219,
-    "eventId": 3000198
-  },
-  "qin--222-yan-destroyed": {
-    "id": "qin--222-yan-destroyed",
-    "chronology": [
-      {
-        "marker": "秦王政二十五年（前222年） · 起点",
-        "title": "燕都失守",
-        "text": "前226年秦军攻取燕都蓟，燕王喜率王廷残部向东北退却。"
-      },
-      {
-        "marker": "秦王政二十五年（前222年） · 第2步",
-        "title": "退守辽东",
-        "text": "燕王喜在辽东维持燕国残余政权，秦燕对抗并未随燕都失陷立即结束。"
-      },
-      {
-        "marker": "秦王政二十五年（前222年） · 第3步",
-        "title": "王贲进军",
-        "text": "前222年王贲率秦军向辽东推进，攻取燕王所在地区。"
-      },
-      {
-        "marker": "秦王政二十五年（前222年） · 落点",
-        "title": "燕王被俘",
-        "text": "燕王喜被秦军俘获，燕国王统结束，燕地纳入秦的控制。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·燕召公世家》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7034"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "燕都失陷在前226年，燕王被俘在前222年，两个节点不能合写为同一日发生。"
-    ],
-    "detailId": 5000220,
-    "eventId": 3000199
-  },
-  "qin--221-qi-surrender": {
-    "id": "qin--221-qi-surrender",
-    "chronology": [
-      {
-        "marker": "秦王政二十六年（前221年） · 起点",
-        "title": "王贲南下",
-        "text": "王贲率秦军从已经占领的燕地向南推进，越过齐国西部防线。"
-      },
-      {
-        "marker": "秦王政二十六年（前221年） · 第2步",
-        "title": "进逼临淄",
-        "text": "秦军直抵齐都临淄附近，齐军没有形成有效抵抗。"
-      },
-      {
-        "marker": "秦王政二十六年（前221年） · 第3步",
-        "title": "齐王投降",
-        "text": "齐王建向秦军投降，齐国王廷停止运作，秦军接收齐地。"
-      },
-      {
-        "marker": "秦王政二十六年（前221年） · 落点",
-        "title": "迁往共地",
-        "text": "齐王建被迁置于共地，六国兼并在政治上收束。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·田敬仲完世家》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7046"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "齐王建被迁后的生活和死亡细节在后世记载中存在异文。"
-    ],
-    "detailId": 5000221,
-    "eventId": 3000204
-  },
-  "qin--221-collect-weapons": {
-    "id": "qin--221-collect-weapons",
-    "chronology": [
-      {
-        "marker": "秦始皇二十六年（前221年） · 起点",
-        "title": "颁布收兵命令",
-        "text": "秦廷在统一后下令各郡县收缴民间和旧诸侯地区留存的兵器。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 第2步",
-        "title": "运抵咸阳",
-        "text": "各地收缴的兵器被集中运送到都城咸阳。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 第3步",
-        "title": "销毁兵器",
-        "text": "秦廷熔毁运抵都城的兵器，使其不再作为原有武器使用。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 落点",
-        "title": "铸造金人",
-        "text": "熔得的金属被铸成十二金人，陈置在咸阳宫廷区域。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "金人的位置、重量和实际收缴范围在记载中有差异，后世传说不作为过程事实。"
-    ],
-    "detailId": 5000222,
-    "eventId": 3000200
-  },
-  "qin--214-great-wall": {
-    "id": "qin--214-great-wall",
-    "chronology": [
-      {
-        "marker": "秦始皇三十三年（前214年） · 起点",
-        "title": "秦军占据河套",
-        "text": "秦军北进后取得黄河河套及其以南地区，边防线随之向北推进。"
-      },
-      {
-        "marker": "秦始皇三十三年（前214年） · 第2步",
-        "title": "连接旧边墙",
-        "text": "蒙恬主持连接并修缮秦、赵、燕先前修筑的北方边墙。"
-      },
-      {
-        "marker": "秦始皇三十三年（前214年） · 第3步",
-        "title": "组织施工驻守",
-        "text": "军队与征发劳力承担修筑任务，沿线同时配置驻军。"
-      },
-      {
-        "marker": "秦始皇三十三年（前214年） · 落点",
-        "title": "设置郡县",
-        "text": "秦廷在北方新占地区设置郡县，使边墙、驻军和地方行政共同运作。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·蒙恬列传》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7088"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "秦代工程以连接、修缮旧墙为主；边墙起止、里数和役夫数字在记载中有差异。"
-    ],
-    "detailId": 5000223,
-    "eventId": 3000215
-  },
-  "qin--213-park-land-restriction": {
-    "id": "qin--213-park-land-restriction",
-    "chronology": [
-      {
-        "marker": "秦始皇三十四年（前213年） · 起点",
-        "title": "淳于越议分封",
-        "text": "博士淳于越在咸阳宴会上援引古制，主张分封宗室以辅佐皇帝。"
-      },
-      {
-        "marker": "秦始皇三十四年（前213年） · 第2步",
-        "title": "李斯上书反对",
-        "text": "丞相李斯反对以古非今，建议限制私学、民间议政和私藏部分典籍。"
-      },
-      {
-        "marker": "秦始皇三十四年（前213年） · 第3步",
-        "title": "始皇下令",
-        "text": "秦始皇批准李斯建议，命郡县收缴民间《诗》《书》以及非博士官所藏百家语。"
-      },
-      {
-        "marker": "秦始皇三十四年（前213年） · 落点",
-        "title": "列明例外",
-        "text": "医药、卜筮、种树等实用书籍不在禁毁范围，欲学法令者以吏为师。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "禁毁对象、博士官藏书与民间藏书范围必须依诏令区分，焚书令与次年的方士案不是同一事件。"
-    ],
-    "detailId": 5000224,
-    "eventId": 3000218
-  },
-  "qin--210-shiqui-road": {
-    "id": "qin--210-shiqui-road",
-    "chronology": [
-      {
-        "marker": "秦始皇三十七年（前210年） · 起点",
-        "title": "修筑驰道",
-        "text": "统一后秦廷以咸阳为中心修筑驰道，把都城与东方、南方郡县连接起来。"
-      },
-      {
-        "marker": "秦始皇三十七年（前210年） · 第2步",
-        "title": "制定道路规范",
-        "text": "传世记载称驰道规定道路宽度、车轨和沿线植树，用于车驾与官方交通。"
-      },
-      {
-        "marker": "秦始皇三十七年（前210年） · 第3步",
-        "title": "修筑直道",
-        "text": "蒙恬另主持九原至云阳的直道工程，连接关中与北方边防。"
-      },
-      {
-        "marker": "秦始皇三十七年（前210年） · 落点",
-        "title": "道路投入使用",
-        "text": "不同路段陆续承担皇帝巡行、军队调动、驿传和粮秣运输。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《汉书·地理志》",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7031"
-      }
-    ],
-    "disputes": [
-      "前210年只是排序锚点，并非所有道路同年开工；现代测绘里程不能写成秦代原始数字。"
-    ],
-    "detailId": 5000225,
-    "eventId": 3000224
-  },
-  "qin--221-measures-weights": {
-    "id": "qin--221-measures-weights",
-    "chronology": [
-      {
-        "marker": "秦始皇二十六年（前221年） · 起点",
-        "title": "确定秦制尺度",
-        "text": "六国兼并完成后，秦廷决定以既有秦制度量衡作为统一标准。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 第2步",
-        "title": "颁布统一诏令",
-        "text": "始皇诏书下达各郡县，要求行政和交易使用统一尺度。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 第3步",
-        "title": "制作标准器具",
-        "text": "官府制作或校验量器、衡器，并在器物上刻写统一诏文。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 落点",
-        "title": "郡县执行",
-        "text": "地方官署按中央标准办理仓储、赋税、工程和市场计量。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "统一诏令不能证明各地旧制和异制在同一年全部消失。"
-    ],
-    "detailId": 5000226,
-    "eventId": 3000202
-  },
-  "qin--221-writing": {
-    "id": "qin--221-writing",
-    "chronology": [
-      {
-        "marker": "秦始皇二十六年（前221年） · 起点",
-        "title": "确定书写规范",
-        "text": "秦廷要求统一政令、文书使用与秦文字体系相符的写法。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 第2步",
-        "title": "李斯作篇",
-        "text": "丞相李斯编写《仓颉篇》，整理供学习使用的字词。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 第3步",
-        "title": "赵高胡毋敬作篇",
-        "text": "赵高编《爰历篇》，胡毋敬编《博学篇》，共同形成识字范本。"
-      },
-      {
-        "marker": "秦始皇二十六年（前221年） · 落点",
-        "title": "用于行政教育",
-        "text": "这些篇章进入基层识字和官府文书实践，统一规范逐步推广。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "统一文字不等于地方异体字立即消失，规范、书体演变与实际传播应分别讨论。"
-    ],
-    "detailId": 5000227,
-    "eventId": 3000206
-  },
-  "qin--214-south-expansion": {
-    "id": "qin--214-south-expansion",
-    "chronology": [
-      {
-        "marker": "秦始皇三十三年（前214年） · 起点",
-        "title": "征发军队",
-        "text": "秦廷征发逃亡者、赘婿和商人等人员，编组南征部队。"
-      },
-      {
-        "marker": "秦始皇三十三年（前214年） · 第2步",
-        "title": "进入陆梁地",
-        "text": "秦军向岭南陆梁地区推进，与当地越人部众交战并占据部分地区。"
-      },
-      {
-        "marker": "秦始皇三十三年（前214年） · 第3步",
-        "title": "设置三郡",
-        "text": "秦廷在南方设置桂林、象、南海三郡，任命郡县官吏。"
-      },
-      {
-        "marker": "秦始皇三十三年（前214年） · 落点",
-        "title": "部署驻军",
-        "text": "军队留驻新设郡县，水陆交通和补给由灵渠等工程另行承担。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴·卷七》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7007"
-      }
-    ],
-    "disputes": [
-      "三郡辖域、秦军有效控制范围与越人反抗过程不能由本纪简句全部推定。"
-    ],
-    "detailId": 5000228,
-    "eventId": 3000217
-  },
-  "zhou--250-qin-zhuangxiang-wang": {
-    "id": "zhou--250-qin-zhuangxiang-wang",
-    "chronology": [
-      {
-        "marker": "秦昭襄王五十六年",
-        "title": "昭襄王去世",
-        "text": "秦昭襄王去世，太子安国君继位为孝文王，并为先王服丧。"
-      },
-      {
-        "marker": "秦孝文王元年",
-        "title": "孝文王短期在位",
-        "text": "孝文王正式即位三日后去世，子异人继承王位，是为庄襄王。"
-      },
-      {
-        "marker": "庄襄王元年",
-        "title": "吕不韦入相",
-        "text": "庄襄王任吕不韦为相国，封文信侯，以河南洛阳十万户为食邑。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/史記/卷005"
-      },
-      {
-        "title": "《资治通鉴·卷五》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷005"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000229,
-    "eventId": 3000191
-  },
-  "zhou--240-qin-zheng-ascends": {
-    "id": "zhou--240-qin-zheng-ascends",
-    "chronology": [
-      {
-        "marker": "秦庄襄王三年五月",
-        "title": "庄襄王去世",
-        "text": "秦庄襄王在位三年后去世，王位由其子嬴政继承。"
-      },
-      {
-        "marker": "前247年",
-        "title": "嬴政继位",
-        "text": "嬴政十三岁即秦王位，尚未亲政，沿用庄襄王时期的主要官员。"
-      },
-      {
-        "marker": "即位初期",
-        "title": "吕不韦主持政务",
-        "text": "吕不韦仍任相国，受尊称为仲父，继续参与秦国中枢政务。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/史記/卷006"
-      },
-      {
-        "title": "《资治通鉴·卷六》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷006"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000230,
-    "eventId": 3000192
-  },
-  "zhou--230-lao-ai-rebellion": {
-    "id": "zhou--230-lao-ai-rebellion",
-    "chronology": [
-      {
-        "marker": "秦王政九年四月",
-        "title": "秦王举行冠礼",
-        "text": "秦王政到雍城蕲年宫举行冠礼，嫪毐一党准备趁其离开咸阳发动兵变。"
-      },
-      {
-        "marker": "前238年",
-        "title": "盗玺调兵",
-        "text": "嫪毐盗用秦王玺和太后玺，调动县卒、宫卫和属官，向蕲年宫方向发兵。"
-      },
-      {
-        "marker": "交战后",
-        "title": "秦军平乱",
-        "text": "秦王命昌平君、昌文君攻击叛军，嫪毐败走后被捕，参加叛乱者按参与程度分别受罚。"
-      },
-      {
-        "marker": "同年九月",
-        "title": "嫪毐被处死",
-        "text": "秦廷车裂嫪毐并灭其宗族，嫪毐门客也被流放或夺爵。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·秦始皇本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/史記/卷006"
-      },
-      {
-        "title": "《资治通鉴·卷六》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷006"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000231,
-    "eventId": 3000193
-  },
-  "zhou--220-lu-wei-exiled": {
-    "id": "zhou--220-lu-wei-exiled",
-    "chronology": [
-      {
-        "marker": "秦王政十年",
-        "title": "免去相国",
-        "text": "嫪毐案处理后，秦王免去吕不韦相国职务，命其离开咸阳迁居河南封地。"
-      },
-      {
-        "marker": "迁居期间",
-        "title": "宾客仍然往来",
-        "text": "吕不韦迁居河南后，诸侯宾客和使者仍持续前往拜访，秦王因此疑虑。"
-      },
-      {
-        "marker": "秦王政十二年",
-        "title": "命迁蜀地",
-        "text": "秦王写信责问吕不韦与秦国的功劳和亲属关系，命他与家属迁往蜀地。"
-      },
-      {
-        "marker": "接诏后",
-        "title": "饮鸩自杀",
-        "text": "吕不韦担心继续获罪，在迁徙前饮鸩自杀。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·吕不韦列传》",
-        "url": "https://zh.wikisource.org/zh-hans/史記/卷085"
-      },
-      {
-        "title": "《资治通鉴·卷六》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷006"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000232,
-    "eventId": 3000194
-  },
-  "qin--237-li-si-jian-zhu-ke-shu": {
-    "id": "qin--237-li-si-jian-zhu-ke-shu",
+  "3000233": {
+    "id": 5000233,
     "chronology": [
       {
         "marker": "秦王政十年（前237年）·起点",
@@ -1702,11 +1702,11 @@
     "disputes": [
       "《谏逐客书》的写作契机在传世记载中归为郑国渠事，但部分学者对其具体年代与李斯当时所任官职存在异说。"
     ],
-    "detailId": 5000233,
-    "eventId": 3000233
+    "eventId": 3000233,
+    "eventSlug": "qin--237-li-si-jian-zhu-ke-shu"
   },
-  "qin--209-xiang-yu-ju-bing": {
-    "id": "qin--209-xiang-yu-ju-bing",
+  "3000234": {
+    "id": 5000234,
     "chronology": [
       {
         "marker": "秦二世元年七月（前209年）·起点",
@@ -1742,11 +1742,11 @@
     "disputes": [
       "项羽、项梁起兵的具体月份与殷通之死细节在《史记》与后世叙述间有差异，但会稽举兵事在秦二世元年为共识。"
     ],
-    "detailId": 5000234,
-    "eventId": 3000234
+    "eventId": 3000234,
+    "eventSlug": "qin--209-xiang-yu-ju-bing"
   },
-  "qin--209-liu-bang-qi-bing": {
-    "id": "qin--209-liu-bang-qi-bing",
+  "3000235": {
+    "id": 5000235,
     "chronology": [
       {
         "marker": "秦二世元年（前209年）·起点",
@@ -1782,11 +1782,11 @@
     "disputes": [
       "刘邦起兵的具体月份与沛令、萧曹出逃等细节在《史记》各篇与后世叙述间略有差异，但沛中起兵在秦二世元年为共识。"
     ],
-    "detailId": 5000235,
-    "eventId": 3000235
+    "eventId": 3000235,
+    "eventSlug": "qin--209-liu-bang-qi-bing"
   },
-  "qin--208-wu-guang-killed": {
-    "id": "qin--208-wu-guang-killed",
+  "3000236": {
+    "id": 5000236,
     "chronology": [
       {
         "marker": "秦二世二年（前208年）·起点",
@@ -1822,7 +1822,7 @@
     "disputes": [
       "田臧杀吴广后受陈王授印、及敖仓兵败的具体时序在《史记》与《资治通鉴》记载中略有出入，但吴广死于部将内讧为共识。"
     ],
-    "detailId": 5000236,
-    "eventId": 3000236
+    "eventId": 3000236,
+    "eventSlug": "qin--208-wu-guang-killed"
   }
 }

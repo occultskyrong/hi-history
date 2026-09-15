@@ -1,6 +1,6 @@
 [
   {
-    "id": "shang--1620-tang-enfeoff-ally",
+    "id": 3000019,
     "year": -1620,
     "date": "传统年表排序锚点（约前1620，非精确纪年）",
     "title": "成汤初征葛伯",
@@ -52,15 +52,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000019,
     "dynastyId": 1000002,
     "periodId": 2000004,
     "peopleIds": [
       7000028
-    ]
+    ],
+    "eventSlug": "shang--1620-tang-enfeoff-ally"
   },
   {
-    "id": "shang--1615-yiyin-joins-tang",
+    "id": 3000020,
     "year": -1615,
     "date": "传统年表排序锚点（约前1615，非精确纪年）",
     "title": "成汤聘用伊尹",
@@ -111,16 +111,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000020,
     "dynastyId": 1000002,
     "periodId": 2000004,
     "peopleIds": [
       7000028,
       7000017
-    ]
+    ],
+    "eventSlug": "shang--1615-yiyin-joins-tang"
   },
   {
-    "id": "shang--1600-tang-conquest",
+    "id": 3000021,
     "year": -1600,
     "date": "传统年表排序锚点（约前1600，非精确纪年）",
     "title": "成汤伐夏与建立商朝",
@@ -175,17 +175,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000021,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000028,
       7000009,
       7000017
-    ]
+    ],
+    "eventSlug": "shang--1600-tang-conquest"
   },
   {
-    "id": "shang--1575-waibing-zhongren",
+    "id": 3000022,
     "year": -1575,
     "date": "传统年表排序锚点（约前1575，非精确纪年）",
     "title": "外丙、仲壬相继即位",
@@ -239,7 +239,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000022,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
@@ -248,10 +247,11 @@
       7000030,
       7000017,
       7000018
-    ]
+    ],
+    "eventSlug": "shang--1575-waibing-zhongren"
   },
   {
-    "id": "shang--1570-yiyin-exile-taijia",
+    "id": 3000023,
     "year": -1570,
     "date": "传统年表排序锚点（约前1570，非精确纪年）",
     "title": "伊尹放太甲与归政",
@@ -304,16 +304,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000023,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000017,
       7000018
-    ]
+    ],
+    "eventSlug": "shang--1570-yiyin-exile-taijia"
   },
   {
-    "id": "shang--1550-woding-yiyin-death",
+    "id": 3000024,
     "year": -1550,
     "date": "传统年表排序锚点（约前1550，非精确纪年）",
     "title": "沃丁时期伊尹去世并葬亳",
@@ -351,16 +351,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000024,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000031,
       7000017
-    ]
+    ],
+    "eventSlug": "shang--1550-woding-yiyin-death"
   },
   {
-    "id": "shang--1500-taiwu-revival",
+    "id": 3000025,
     "year": -1500,
     "date": "传统年表排序锚点（约前1500，非精确纪年）",
     "title": "太戊任用伊陟与巫咸",
@@ -399,16 +399,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000025,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000019,
       7000035
-    ]
+    ],
+    "eventSlug": "shang--1500-taiwu-revival"
   },
   {
-    "id": "shang-1500-zhongding-relocates-ao",
+    "id": 3000026,
     "year": -1500,
     "date": "约前15世纪中叶（仲丁元年）",
     "title": "仲丁迁都隞或嚣",
@@ -459,15 +459,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000026,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000026
-    ]
+    ],
+    "eventSlug": "shang-1500-zhongding-relocates-ao"
   },
   {
-    "id": "shang-1480-hedanjia-relocates-xiang",
+    "id": 3000027,
     "year": -1480,
     "date": "约前15世纪中叶（河亶甲元年）",
     "title": "河亶甲迁居于相",
@@ -517,15 +517,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000027,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000027
-    ]
+    ],
+    "eventSlug": "shang-1480-hedanjia-relocates-xiang"
   },
   {
-    "id": "shang--1430-zuding-yangjia",
+    "id": 3000028,
     "year": -1430,
     "date": "传统年表排序锚点（约前1430，非精确纪年）",
     "title": "祖丁、南庚、阳甲相继即位",
@@ -561,16 +561,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000028,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000037,
       7000038
-    ]
+    ],
+    "eventSlug": "shang--1430-zuding-yangjia"
   },
   {
-    "id": "shang--1350-zuyi-migration",
+    "id": 3000029,
     "year": -1350,
     "date": "传统年表排序锚点（约前1350，非精确纪年）",
     "title": "祖乙时期迁都异说",
@@ -623,15 +623,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000029,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000020
-    ]
+    ],
+    "eventSlug": "shang--1350-zuyi-migration"
   },
   {
-    "id": "shang--1330-zuyi-wuxian",
+    "id": 3000030,
     "year": -1330,
     "date": "传统年表排序锚点（约前1330，非精确纪年）",
     "title": "祖乙任用巫贤",
@@ -682,16 +682,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000030,
     "dynastyId": 1000002,
     "periodId": 2000005,
     "peopleIds": [
       7000020,
       7000032
-    ]
+    ],
+    "eventSlug": "shang--1330-zuyi-wuxian"
   },
   {
-    "id": "shang--1300-pangeng-yin",
+    "id": 3000031,
     "year": -1300,
     "date": "传统年表排序锚点（约前1300，非精确纪年）",
     "title": "盘庚迁殷与诰谕臣民",
@@ -743,15 +743,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000031,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000021
-    ]
+    ],
+    "eventSlug": "shang--1300-pangeng-yin"
   },
   {
-    "id": "shang--1270-wuding-guifang",
+    "id": 3000032,
     "year": -1270,
     "date": "传统年表排序锚点（约前1270，非精确纪年）",
     "title": "武丁伐鬼方",
@@ -800,15 +800,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000032,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000022
-    ]
+    ],
+    "eventSlug": "shang--1270-wuding-guifang"
   },
   {
-    "id": "shang--1260-xiaoxin-xiaoyi",
+    "id": 3000033,
     "year": -1260,
     "date": "传统年表排序锚点（约前1260，非精确纪年）",
     "title": "小辛、小乙相继即位",
@@ -843,17 +843,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000033,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000033,
       7000034,
       7000022
-    ]
+    ],
+    "eventSlug": "shang--1260-xiaoxin-xiaoyi"
   },
   {
-    "id": "shang--1250-wuding-enthroned",
+    "id": 3000034,
     "year": -1250,
     "date": "传统年表排序锚点（约前1250，非精确纪年）",
     "title": "武丁求得傅说并任相",
@@ -904,15 +904,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000034,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000022
-    ]
+    ],
+    "eventSlug": "shang--1250-wuding-enthroned"
   },
   {
-    "id": "shang--1230-fuhao-campaigns",
+    "id": 3000035,
     "year": -1230,
     "date": "传统年表排序锚点（约前1230，非精确纪年）",
     "title": "妇好参与武丁时期征伐",
@@ -964,16 +964,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000035,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000023,
       7000022
-    ]
+    ],
+    "eventSlug": "shang--1230-fuhao-campaigns"
   },
   {
-    "id": "shang--1120-jizi-weizi",
+    "id": 3000036,
     "year": -1120,
     "date": "传统年表排序锚点（约前1120，非精确纪年）",
     "title": "微子出走及箕子、比干事迹",
@@ -1023,17 +1023,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000036,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000042,
       7000041,
       7000040
-    ]
+    ],
+    "eventSlug": "shang--1120-jizi-weizi"
   },
   {
-    "id": "shang--1100-renfang-campaign",
+    "id": 3000037,
     "year": -1100,
     "date": "传统年表排序锚点（约前1100，非精确纪年）",
     "title": "商末征人方与东夷记载",
@@ -1085,15 +1085,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000037,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000024
-    ]
+    ],
+    "eventSlug": "shang--1100-renfang-campaign"
   },
   {
-    "id": "shang--1046-muye",
+    "id": 3000038,
     "year": -1046,
     "date": "约公元前1046年",
     "title": "牧野之战与商王帝辛之死",
@@ -1145,16 +1145,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000038,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000025,
       7000024
-    ]
+    ],
+    "eventSlug": "shang--1046-muye"
   },
   {
-    "id": "shang--1240-wuding-qiang-campaign",
+    "id": 3000039,
     "year": -1240,
     "date": "约前1240年（武丁时期，非精确纪年）",
     "title": "武丁伐羌方",
@@ -1206,15 +1206,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "eventId": 3000039,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000022
-    ]
+    ],
+    "eventSlug": "shang--1240-wuding-qiang-campaign"
   },
   {
-    "id": "shang--1080-di-xin-wine-pool",
+    "id": 3000040,
     "year": -1080,
     "date": "约前1080年（帝辛时期，非精确纪年）",
     "title": "帝辛作酒池肉林",
@@ -1266,11 +1266,11 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "eventId": 3000040,
     "dynastyId": 1000002,
     "periodId": 2000006,
     "peopleIds": [
       7000024
-    ]
+    ],
+    "eventSlug": "shang--1080-di-xin-wine-pool"
   }
 ]

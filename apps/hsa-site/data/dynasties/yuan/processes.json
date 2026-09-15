@@ -1,5 +1,5 @@
 {
-  "yuan-1351-red-turban": {
+  "3001318": {
     "eventId": 3001318,
     "title": "红巾军战争展开：河工压力、颍州起兵与宋政权建立",
     "span": "至正四年—十八年（1344—1358）",
@@ -7,7 +7,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "yuan-red-01",
+        "id": 4000205,
         "phase": "灾害与起兵",
         "date": "1344—1351年初",
         "title": "黄河灾害、河工征发与民间组织网络汇合",
@@ -84,10 +84,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000205
+        "subEventSlug": "yuan-red-01"
       },
       {
-        "id": "yuan-red-02",
+        "id": 4000206,
         "phase": "灾害与起兵",
         "date": "1351年五月",
         "title": "韩山童被捕杀，刘福通在颍州起兵",
@@ -158,10 +158,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000206
+        "subEventSlug": "yuan-red-02"
       },
       {
-        "id": "yuan-red-03",
+        "id": 4000207,
         "phase": "扩散与反攻",
         "date": "1351年夏秋",
         "title": "红巾诸部沿淮河扩散，多支集团并非统一指挥",
@@ -233,10 +233,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000207
+        "subEventSlug": "yuan-red-03"
       },
       {
-        "id": "yuan-red-04",
+        "id": 4000208,
         "phase": "扩散与反攻",
         "date": "1352—1354年",
         "title": "元军反攻夺回部分城镇，起事集团转入持久战",
@@ -310,10 +310,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000208
+        "subEventSlug": "yuan-red-04"
       },
       {
-        "id": "yuan-red-05",
+        "id": 4000209,
         "phase": "建政与北伐",
         "date": "1355年二月",
         "title": "刘福通拥立韩林儿，建立国号宋与龙凤年号",
@@ -383,10 +383,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000209
+        "subEventSlug": "yuan-red-05"
       },
       {
-        "id": "yuan-red-06",
+        "id": 4000210,
         "phase": "建政与北伐",
         "date": "1355—1358年",
         "title": "多路北伐与汴梁争夺，早期扩张转入分化",
@@ -461,9 +461,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000210
+        "subEventSlug": "yuan-red-06"
       }
     ],
-    "processId": 6000033
+    "eventSlug": "yuan-1351-red-turban",
+    "id": 6000033
   }
 }

@@ -11,11 +11,11 @@ const DATA_ROOT = dataRootArgument >= 0
 const DIMENSIONS = ['politicalChange', 'economicImpact', 'militaryScale', 'socialStructure', 'ideologicalCultural', 'internationalRelations', 'territorialSovereignty', 'institutionalLegacy', 'historicalTurningPoint'];
 const PRIMARY_RELATIONS = ['direct-causation', 'structural-incubation', 'path-dependency', 'convergent-causation', 'missed-opportunity'];
 const SCORE_EVIDENCE_LEVELS = ['adequate', 'strong'];
-const EVENT_FIELDS = new Set(['id', 'eventId', 'dynastyId', 'periodId', 'year', 'date', 'temporal', 'afterEventIds', 'title', 'summary', 'people', 'peopleIds', 'places', 'topics', 'sourceCount', 'major', 'kind', 'processCount', 'regimeIds', 'impactScore']);
-const DETAIL_FIELDS = new Set(['id', 'detailId', 'eventId', 'chronology', 'evidence', 'disputes', 'originalQuote']);
+const EVENT_FIELDS = new Set(['id', 'eventSlug', 'dynastyId', 'periodId', 'year', 'date', 'temporal', 'afterEventIds', 'title', 'summary', 'people', 'peopleIds', 'places', 'topics', 'sourceCount', 'major', 'kind', 'processCount', 'regimeIds', 'impactScore']);
+const DETAIL_FIELDS = new Set(['id', 'eventSlug', 'eventId', 'chronology', 'evidence', 'disputes', 'originalQuote']);
 const CHRONOLOGY_FIELDS = new Set(['marker', 'title', 'text']);
-const PROCESS_FIELDS = new Set(['eventId', 'processId', 'title', 'span', 'overview', 'granularity', 'subevents']);
-const SUBEVENT_FIELDS = new Set(['id', 'subEventId', 'parentEventId', 'sequence', 'phase', 'date', 'temporal', 'afterEventIds', 'title', 'narrative', 'places', 'actorActions', 'certainty', 'evidence', 'disputes', 'summary', 'consequence', 'transition']);
+const PROCESS_FIELDS = new Set(['id', 'eventSlug', 'eventId', 'title', 'span', 'overview', 'granularity', 'subevents']);
+const SUBEVENT_FIELDS = new Set(['id', 'subEventSlug', 'parentEventId', 'sequence', 'phase', 'date', 'temporal', 'afterEventIds', 'title', 'narrative', 'places', 'actorActions', 'certainty', 'evidence', 'disputes', 'summary', 'consequence', 'transition']);
 const ACTION_FIELDS = new Set(['personId', 'personSlug', 'personName', 'role', 'action', 'result', 'target']);
 const PERSON_PROCESS_ACTION_FIELDS = new Set(['processId', 'processTitle', 'subEventId', 'date', 'title', 'role', 'action', 'result']);
 const EVIDENCE_FIELDS = new Set(['title', 'url']);
@@ -116,7 +116,7 @@ function validateTemporal(record, label, topLevel = false, certaintyText = '', d
 
 function validateGraph(records, validIds, label) {
   // ADR-0002：afterEventIds 已改为整型主键，图索引一律以整型主键为键。
-  const graphKey = (record) => record.eventId ?? record.subEventId ?? record.id;
+  const graphKey = (record) => record.id;
   const byIdForGraph = new Map(records.map((record) => [graphKey(record), record]));
   for (const record of records) {
     const selfKey = graphKey(record);
@@ -201,7 +201,7 @@ for (const dynasty of manifest.dynasties) {
     if (period.relation === 'continuation' && period.start <= dynasty.officialRange.end) fail(`${periodLabel}: 延续时期不得进入正式区间`);
     if (index > 0 && dynasty.periods[index - 1].end + 1 !== period.start) fail(`${periodLabel}: 时期必须连续且不得重叠`);
   }
-  const root = path.join(DATA_ROOT, dynasty.id);
+  const root = path.join(DATA_ROOT, dynasty.slug);
   const [events, details, processes, people] = await Promise.all([
     readJson(path.join(root, 'events.json')),
     readJson(path.join(root, 'details.json')),
@@ -209,12 +209,12 @@ for (const dynasty of manifest.dynasties) {
     readJson(path.join(root, 'people.json'))
   ]);
   const dynastyIds = new Set(events.map((event) => event.id));
-  for (const eventId of Object.keys(details)) if (!dynastyIds.has(eventId)) fail(`${dynasty.id}/${eventId}: details.json 存在无对应事件的详情`);
-  for (const eventId of Object.keys(processes)) if (!dynastyIds.has(eventId)) fail(`${dynasty.id}/${eventId}: processes.json 存在无对应事件的过程`);
+  for (const eventId of Object.keys(details)) if (!dynastyIds.has(Number(eventId))) fail(`${dynasty.id}/${eventId}: details.json 存在无对应事件的详情`);
+  for (const eventId of Object.keys(processes)) if (!dynastyIds.has(Number(eventId))) fail(`${dynasty.id}/${eventId}: processes.json 存在无对应事件的过程`);
   for (const event of events) {
     const label = `${dynasty.id}/${event.id}`;
     validateAllowedFields(event, EVENT_FIELDS, label);
-    if (!isNonEmptyString(event.id) || !isNonEmptyString(event.date) || !isNonEmptyString(event.title) || !isNonEmptyString(event.summary)) fail(`${label}: id/date/title/summary 必须是非空字符串`);
+    if (!Number.isInteger(event.id) || !isNonEmptyString(event.date) || !isNonEmptyString(event.title) || !isNonEmptyString(event.summary)) fail(`${label}: id/date/title/summary 非法（id 必须是整型，date/title/summary 必须是非空字符串）`);
     if (globalIds.has(event.id)) fail(`${label}: 全站重复 ID`);
     globalIds.add(event.id);
     authoritativeEvents.set(event.id, event);
@@ -238,7 +238,7 @@ for (const dynasty of manifest.dynasties) {
     else {
       const detail = details[event.id];
       validateAllowedFields(detail, DETAIL_FIELDS, `${label}/detail`);
-      if (detail.id !== event.id) fail(`${label}: detail.id 与事件 ID 不一致`);
+      if (detail.eventId !== event.id) fail(`${label}: detail.eventId 与事件 ID 不一致`);
       if (!Array.isArray(detail.chronology)) fail(`${label}: detail.chronology 必须是数组`);
       validateEvidence(detail.evidence, `${label}/detail`);
       validateStringArray(detail.disputes, `${label}/detail.disputes`);
@@ -262,10 +262,10 @@ for (const dynasty of manifest.dynasties) {
     const periodMatches = dynasty.periods.filter((period) => event.year >= period.start && event.year <= period.end);
     if (periodMatches.length !== 1) fail(`${label}: 必须且只能落入一个时期，实际 ${periodMatches.length}`);
   }
-  validateGraph(events, new Set(events.map((event) => event.eventId)), dynasty.id);
+  validateGraph(events, new Set(events.map((event) => event.id)), dynasty.slug);
   if (dynasty.counts?.events !== events.length || dynasty.counts?.details !== Object.keys(details).length || dynasty.counts?.processes !== Object.keys(processes).length || dynasty.counts?.people !== Object.keys(people).length) fail(`${dynasty.id}: manifest counts 与分片实数不一致`);
 
-  const eventIdBySlug = new Map(events.map((event) => [event.id, event.eventId]));
+  const eventIdBySlug = new Map(events.map((event) => [String(event.id), event.id]));
   for (const [eventId, process] of Object.entries(processes)) {
     processCount += 1;
     validateAllowedFields(process, PROCESS_FIELDS, `${dynasty.id}/${eventId}/process`);
@@ -287,7 +287,7 @@ for (const dynasty of manifest.dynasties) {
       globalSubeventIds.add(subevent.id);
       if (subevent.parentEventId !== process.eventId) fail(`${dynasty.id}/${eventId}/${subevent.id}: parentEventId 必须等于所属过程的整型 eventId`);
       if (!Number.isInteger(subevent.sequence) || subevent.sequence < 1) fail(`${dynasty.id}/${eventId}/${subevent.id}: sequence 必须是正整数`);
-      if (!isNonEmptyString(subevent.id) || !isNonEmptyString(subevent.phase) || !isNonEmptyString(subevent.date) || !isNonEmptyString(subevent.title) || !isNonEmptyString(subevent.narrative)) fail(`${dynasty.id}/${eventId}/${subevent.id}: 子事件必填文本字段缺失`);
+      if (!Number.isInteger(subevent.id) || !isNonEmptyString(subevent.phase) || !isNonEmptyString(subevent.date) || !isNonEmptyString(subevent.title) || !isNonEmptyString(subevent.narrative)) fail(`${dynasty.id}/${eventId}/${subevent.id}: 子事件必填文本字段缺失`);
       validateUniqueStringArray(subevent.places, `${dynasty.id}/${eventId}/${subevent.id}: places`);
       if (!['confirmed', 'probable', 'contested'].includes(subevent.certainty)) fail(`${dynasty.id}/${eventId}/${subevent.id}: certainty 非法`);
       validateStringArray(subevent.disputes, `${dynasty.id}/${eventId}/${subevent.id}: disputes`);
@@ -310,7 +310,7 @@ for (const dynasty of manifest.dynasties) {
         if (comparison !== null && comparison > 0) fail(`${dynasty.id}/${eventId}: 可比日期与 sequence 冲突：${subevents[leftIndex].id} -> ${subevents[rightIndex].id}`);
       }
     }
-    validateGraph(subevents, new Set(subevents.map((subevent) => subevent.subEventId)), `${dynasty.id}/${eventId}/subevents`);
+    validateGraph(subevents, new Set(subevents.map((subevent) => subevent.id)), `${dynasty.id}/${eventId}/subevents`);
     subEventCount += subevents.length;
   }
   eventCount += events.length;
@@ -340,7 +340,7 @@ function validatePeopleStories(people, label) {
 }
 
 for (const dynasty of manifest.dynasties) {
-  validatePeopleStories(await readJson(path.join(DATA_ROOT, dynasty.id, 'people.json')), dynasty.id);
+  validatePeopleStories(await readJson(path.join(DATA_ROOT, dynasty.slug, 'people.json')), dynasty.slug);
 }
 const sharedPeople = await readJson(path.join(DATA_ROOT, 'shared', 'people.json'));
 validatePeopleStories(sharedPeople, 'shared');

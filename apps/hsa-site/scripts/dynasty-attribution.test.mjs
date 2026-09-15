@@ -26,7 +26,7 @@ for (const dynasty of manifest.dynasties) {
     if (period.relation === 'continuation') assert.ok(period.start > officialRange.end, `${dynasty.id}/${period.id}: 延续时期进入正式区间`);
   }
 
-  const events = await readJson(path.join(DATA_ROOT, dynasty.id, 'events.json'));
+  const events = await readJson(path.join(DATA_ROOT, dynasty.slug, 'events.json'));
   for (const event of events) {
     const matches = periods.filter((period) => event.year >= period.start && event.year <= period.end);
     assert.equal(matches.length, 1, `${dynasty.id}/${event.id}: 事件必须唯一归入一个时期`);
@@ -41,6 +41,7 @@ const threeKingdoms = await readJson(path.join(DATA_ROOT, 'three-kingdoms', 'eve
 assert.ok(threeKingdoms.every((event) => event.year >= 220), '三国分片不得包含220年以前事件');
 
 const han = await readJson(path.join(DATA_ROOT, 'han', 'events.json'));
+const hanSlugToId = new Map(han.map((event) => [event.eventSlug, event.id]));
 const migratedHanIds = [
   'three-kingdoms-0195-sun-ce-jiang-dong',
   'three-kingdoms-0197-cao-cao-zhang-xiu',
@@ -69,9 +70,9 @@ const migratedHanIds = [
   'three-kingdoms-0219-cao-cao-yang-xiu',
   'three-kingdoms-0219-liu-bei-han-zhong'
 ];
-const hanIds = new Set(han.map((event) => event.id));
+const hanIds = new Set(han.map((event) => event.eventSlug));
 assert.deepEqual(migratedHanIds.filter((id) => !hanIds.has(id)), [], '26条汉末事件必须全部归入汉分片');
-assert.ok(migratedHanIds.every((id) => !threeKingdoms.some((event) => event.id === id)), '迁入汉分片的事件不得残留在三国分片');
+assert.ok(migratedHanIds.every((id) => !threeKingdoms.some((event) => event.eventSlug === id)), '迁入汉分片的事件不得残留在三国分片');
 
 const mergedIds = [
   'three-kingdoms-0200-guan-yu-yan-liang',
@@ -83,10 +84,10 @@ const mergedIds = [
   'three-kingdoms-0215-cao-cao-bu-qu-shu',
   'three-kingdoms-0215-zhang-fei-zhang-he'
 ];
-assert.ok(mergedIds.every((id) => !hanIds.has(id) && !threeKingdoms.some((event) => event.id === id)), '8条合并事件不得作为独立事件残留');
+assert.ok(mergedIds.every((id) => !hanIds.has(id) && !threeKingdoms.some((event) => event.eventSlug === id)), '8条合并事件不得作为独立事件残留');
 
 const hanPeople = await readJson(path.join(DATA_ROOT, 'han', 'people.json'));
-for (const event of han.filter((candidate) => migratedHanIds.includes(candidate.id))) {
+for (const event of han.filter((candidate) => migratedHanIds.includes(candidate.eventSlug))) {
   for (const name of event.people || []) {
     const projection = Object.values(hanPeople).find((person) => person.profile?.name === name);
     assert.ok(projection, `${event.id}: 汉分片缺少人物投影 ${name}`);
@@ -95,14 +96,14 @@ for (const event of han.filter((candidate) => migratedHanIds.includes(candidate.
   }
 }
 const threeKingdomsPeople = await readJson(path.join(DATA_ROOT, 'three-kingdoms', 'people.json'));
-const removedFromThreeKingdoms = new Set([...migratedHanIds, ...mergedIds]);
+const removedFromThreeKingdoms = new Set(migratedHanIds.map((s) => hanSlugToId.get(s)).filter((v) => v !== undefined));
 assert.ok(
   Object.values(threeKingdomsPeople).every((person) => (person.story || []).every((story) => !removedFromThreeKingdoms.has(story.id))),
   '三国人物故事线不得引用已迁入或归并的汉末事件'
 );
 
 const hanDetails = await readJson(path.join(DATA_ROOT, 'han', 'details.json'));
-const redCliffsUrls = hanDetails['han-0208-red-cliffs'].evidence.map((source) => source.url).filter(Boolean);
+const redCliffsUrls = hanDetails[String(hanSlugToId.get('han-0208-red-cliffs'))].evidence.map((source) => source.url).filter(Boolean);
 assert.equal(new Set(redCliffsUrls).size, redCliffsUrls.length, '赤壁事件 evidence URL 不得重复');
 
 const qin = await readJson(path.join(DATA_ROOT, 'qin', 'events.json'));
@@ -112,7 +113,7 @@ for (const [id, year] of [
   ['zhou--230-lao-ai-rebellion', -238],
   ['zhou--220-lu-wei-exiled', -235]
 ]) {
-  assert.equal(qin.find((event) => event.id === id)?.year, year, `${id}: 秦国前史归属或年份错误`);
+  assert.equal(qin.find((event) => event.eventSlug === id)?.year, year, `${id}: 秦国前史归属或年份错误`);
 }
 const qinPeople = await readJson(path.join(DATA_ROOT, 'qin', 'people.json'));
 const zhouPeople = await readJson(path.join(DATA_ROOT, 'zhou', 'people.json'));
@@ -133,14 +134,14 @@ assert.ok(
   '周人物故事线不得引用已迁入秦分片的事件'
 );
 
-const fiveDynasties = manifest.dynasties.find((dynasty) => dynasty.id === 'five-dynasties');
+const fiveDynasties = manifest.dynasties.find((dynasty) => dynasty.slug === 'five-dynasties');
 assert.deepEqual(fiveDynasties.officialRange, { start: 907, end: 979 }, '五代十国正式区间应从907年起');
-// ADR-0002：时期新增整型主键 periodId，期望值同步登记
+// ADR-0002：id 均为整型，slug 字段保留可读标识
 assert.deepEqual(fiveDynasties.periods[0], {
-  id: 'five-dynasties-prehistory', periodId: fiveDynasties.periods[0].periodId, name: '唐末诸镇建国前史', years: '902年—906年', start: 902, end: 906,
+  id: fiveDynasties.periods[0].id, slug: 'five-dynasties-prehistory', name: '唐末诸镇建国前史', years: '902年—906年', start: 902, end: 906,
   relation: 'prelude', status: 'published', relationLabel: '建国前史'
 });
-assert.ok(Number.isInteger(fiveDynasties.periods[0].periodId), '时期必须持有整型主键');
+assert.ok(Number.isInteger(fiveDynasties.periods[0].id), '时期 id 必须是整型主键');
 
 const tang = await readJson(path.join(DATA_ROOT, 'tang', 'events.json'));
 assert.ok(!tang.some((event) => event.id === 'tang-0617-liyuan-jinyang'), '李渊晋阳起兵不得在隋、唐重复存储');

@@ -1,6 +1,6 @@
 [
   {
-    "id": "three-kingdoms-0220-cao-cao-zhi-si",
+    "id": 3000410,
     "year": 220,
     "date": "建安二十五年正月（220年）",
     "title": "曹操薨于洛阳",
@@ -53,16 +53,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000410,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000638,
       7000643
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0220-cao-cao-zhi-si"
   },
   {
-    "id": "three-kingdoms-0220-wei",
+    "id": 3000411,
     "year": 220,
     "date": "220年",
     "title": "曹丕代汉建魏",
@@ -114,15 +114,15 @@
       3000410
     ],
     "kind": "point",
-    "eventId": 3000411,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000643
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0220-wei"
   },
   {
-    "id": "three-kingdoms-0221-shu",
+    "id": 3000412,
     "year": 221,
     "date": "221年",
     "title": "刘备称帝建汉",
@@ -172,15 +172,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000412,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000644
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0221-shu"
   },
   {
-    "id": "three-kingdoms-0222-cao-pi-fa-wu",
+    "id": 3000413,
     "year": 222,
     "date": "黄初三年（222年）",
     "title": "曹丕三路伐吴",
@@ -245,7 +245,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000413,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -260,10 +259,11 @@
       7000646,
       7000637,
       7000647
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0222-cao-pi-fa-wu"
   },
   {
-    "id": "three-kingdoms-0222-jiangling-zhu-ran",
+    "id": 3000414,
     "year": 222,
     "date": "222年（魏黄初三年、吴黄武元年）",
     "title": "魏军围江陵与朱然坚守",
@@ -322,7 +322,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000414,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -332,10 +331,11 @@
       7000565,
       7000649,
       7000539
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0222-jiangling-zhu-ran"
   },
   {
-    "id": "three-kingdoms-0222-yiling",
+    "id": 3000415,
     "year": 222,
     "date": "222年",
     "title": "夷陵之战",
@@ -387,16 +387,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000415,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000644,
       7000539
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0222-yiling"
   },
   {
-    "id": "three-kingdoms-0222-zheng-quan-baidi",
+    "id": 3000416,
     "year": 222,
     "date": "222年十月至十二月（魏黄初三年、蜀汉章武二年、吴黄武元年）",
     "title": "孙权遣郑泉聘白帝恢复吴蜀通使",
@@ -453,7 +453,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000416,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -461,10 +460,11 @@
       7000619,
       7000644,
       7000620
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0222-zheng-quan-baidi"
   },
   {
-    "id": "three-kingdoms-0223-baidi",
+    "id": 3000417,
     "year": 223,
     "date": "223年",
     "title": "刘备去世与诸葛亮辅政",
@@ -522,7 +522,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000417,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -530,10 +529,11 @@
       7000645,
       7000546,
       7000648
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0223-baidi"
   },
   {
-    "id": "three-kingdoms-0224-guangling-defense",
+    "id": 3000418,
     "year": 224,
     "date": "224年九月（吴黄武三年）",
     "title": "曹丕广陵伐吴与孙权江防",
@@ -591,7 +591,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000418,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -599,10 +598,11 @@
       7000649,
       7000621,
       7000622
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0224-guangling-defense"
   },
   {
-    "id": "three-kingdoms-0225-zhuge-liang-southern-campaign",
+    "id": 3000419,
     "year": 225,
     "date": "公元225年（蜀汉建兴三年）",
     "title": "诸葛亮南征与南中安置",
@@ -662,7 +662,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000419,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -672,10 +671,11 @@
       7000555,
       7000556,
       7000557
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0225-zhuge-liang-southern-campaign"
   },
   {
-    "id": "three-kingdoms-0226-mingdi",
+    "id": 3000420,
     "year": 226,
     "date": "226年",
     "title": "魏明帝即位",
@@ -726,16 +726,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000420,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000643,
       7000540
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0226-mingdi"
   },
   {
-    "id": "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial",
+    "id": 3000421,
     "year": 227,
     "date": "公元227年（蜀汉建兴五年）",
     "title": "诸葛亮北驻汉中与上《出师表》",
@@ -801,7 +801,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000421,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -813,10 +812,11 @@
       7000561,
       7000562,
       7000563
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial"
   },
   {
-    "id": "three-kingdoms-0228-jieting-defeat-and-command-accountability",
+    "id": 3000422,
     "year": 228,
     "date": "蜀汉建兴六年（228年）春",
     "title": "街亭失守与诸葛亮自贬",
@@ -877,7 +877,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000422,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -888,10 +887,11 @@
       7000567,
       7000568,
       7000546
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0228-jieting-defeat-and-command-accountability"
   },
   {
-    "id": "three-kingdoms-0228-shiting-lu-xun",
+    "id": 3000423,
     "year": 228,
     "date": "228年（魏太和二年、吴黄武七年）",
     "title": "陆逊石亭击破曹休",
@@ -950,7 +950,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000423,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
@@ -960,10 +959,11 @@
       7000649,
       7000625,
       7000626
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0228-shiting-lu-xun"
   },
   {
-    "id": "three-kingdoms-0229-jianye-capital",
+    "id": 3000424,
     "year": 229,
     "date": "229年九月（吴黄龙元年）",
     "title": "孙权迁都建业",
@@ -1019,17 +1019,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000424,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000649,
       7000539,
       7000627
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0229-jianye-capital"
   },
   {
-    "id": "three-kingdoms-0229-sun-quan-cheng-di",
+    "id": 3000425,
     "year": 229,
     "date": "黄龙元年（229年）",
     "title": "孙权称帝与吴蜀盟约",
@@ -1084,17 +1084,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000425,
     "dynastyId": 1000006,
     "periodId": 2000022,
     "peopleIds": [
       7000649,
       7000627,
       7000645
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0229-sun-quan-cheng-di"
   },
   {
-    "id": "three-kingdoms-0230-yizhou-voyage",
+    "id": 3000426,
     "year": 230,
     "date": "230年",
     "title": "孙权遣卫温诸葛直航海求夷洲",
@@ -1151,17 +1151,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000426,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
       7000649,
       7000607,
       7000608
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0230-yizhou-voyage"
   },
   {
-    "id": "three-kingdoms-0231-qishan-campaign-and-zhanghe-death",
+    "id": 3000427,
     "year": 231,
     "date": "公元231年（蜀汉建兴九年）",
     "title": "祁山之役与张郃阵亡",
@@ -1223,7 +1223,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000427,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1235,10 +1234,11 @@
       7000571,
       7000572,
       7000573
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0231-qishan-campaign-and-zhanghe-death"
   },
   {
-    "id": "three-kingdoms-0233-gongsun-yuan-betrayal",
+    "id": 3000428,
     "year": 233,
     "date": "233年三月（吴嘉禾二年）",
     "title": "孙权册封公孙渊反遭辽东背叛",
@@ -1298,7 +1298,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000428,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1309,10 +1308,11 @@
       7000631,
       7000632,
       7000633
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0233-gongsun-yuan-betrayal"
   },
   {
-    "id": "three-kingdoms-0234-hefei-new-city",
+    "id": 3000429,
     "year": 234,
     "date": "234年五月（魏青龙二年）",
     "title": "孙权攻合肥新城与满宠守城",
@@ -1371,7 +1371,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000429,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1381,10 +1380,11 @@
       7000635,
       7000645,
       7000541
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0234-hefei-new-city"
   },
   {
-    "id": "three-kingdoms-0234-wuzhang",
+    "id": 3000430,
     "year": 234,
     "date": "234年",
     "title": "五丈原对峙与诸葛亮去世",
@@ -1441,7 +1441,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000430,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1451,10 +1450,11 @@
       7000549,
       7000561,
       7000569
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0234-wuzhang"
   },
   {
-    "id": "three-kingdoms-0238-gongsun-yuan-fu-wang",
+    "id": 3000431,
     "year": 238,
     "date": "景初二年（238年）",
     "title": "司马懿灭公孙渊",
@@ -1514,7 +1514,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000431,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1523,10 +1522,11 @@
       7000651,
       7000652,
       7000653
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0238-gongsun-yuan-fu-wang"
   },
   {
-    "id": "three-kingdoms-0239-caofang-accession",
+    "id": 3000432,
     "year": 239,
     "date": "239年",
     "title": "魏明帝曹叡崩与曹芳即位",
@@ -1582,7 +1582,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000432,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1590,10 +1589,11 @@
       7000598,
       7000542,
       7000541
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0239-caofang-accession"
   },
   {
-    "id": "three-kingdoms-0241-shaopi-wang-ling",
+    "id": 3000433,
     "year": 241,
     "date": "241年四月（吴赤乌四年）",
     "title": "全琮芍陂战王凌与诸葛恪攻六安",
@@ -1654,7 +1654,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000433,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1665,10 +1664,11 @@
       7000636,
       7000616,
       7000637
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0241-shaopi-wang-ling"
   },
   {
-    "id": "three-kingdoms-0244-xingshi-defense",
+    "id": 3000434,
     "year": 244,
     "date": "公元244年（蜀汉延熙七年、魏正始五年）",
     "title": "兴势之战与蜀汉守汉中",
@@ -1729,7 +1729,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000434,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1740,10 +1739,11 @@
       7000561,
       7000576,
       7000541
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0244-xingshi-defense"
   },
   {
-    "id": "three-kingdoms-0245-second-palace-dispute-and-lu-xun-death",
+    "id": 3000435,
     "year": 245,
     "date": "公元245年（吴赤乌八年、魏正始六年）",
     "title": "二宫之争扩大与陆逊去世",
@@ -1806,7 +1806,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000435,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1820,10 +1819,11 @@
       7000582,
       7000583,
       7000551
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0245-second-palace-dispute-and-lu-xun-death"
   },
   {
-    "id": "three-kingdoms-0246-jiangwan-feiyi",
+    "id": 3000436,
     "year": 246,
     "date": "246年（蜀汉延熙九年）",
     "title": "蒋琬病卒与费祎接掌辅政",
@@ -1880,7 +1880,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000436,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1888,10 +1887,11 @@
       7000561,
       7000546,
       7000549
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0246-jiangwan-feiyi"
   },
   {
-    "id": "three-kingdoms-0247-jiangwei-longxi-campaign",
+    "id": 3000437,
     "year": 247,
     "date": "247年",
     "title": "姜维出兵陇西与羌胡部落归附",
@@ -1948,7 +1948,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000437,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -1956,10 +1955,11 @@
       7000572,
       7000603,
       7000615
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0247-jiangwei-longxi-campaign"
   },
   {
-    "id": "three-kingdoms-0249-gao-ping-ling-zhi-bian",
+    "id": 3000438,
     "year": 249,
     "date": "正始十年正月（249年）",
     "title": "高平陵之变与司马懿夺权",
@@ -2026,7 +2026,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000438,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2043,10 +2042,11 @@
       7000658,
       7000659,
       7000660
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0249-gao-ping-ling-zhi-bian"
   },
   {
-    "id": "three-kingdoms-0251-wang-ling-rebellion",
+    "id": 3000439,
     "year": 251,
     "date": "251年",
     "title": "司马懿平定王凌淮南起兵",
@@ -2108,7 +2108,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000439,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2119,10 +2118,11 @@
       7000598,
       7000661,
       7000662
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0251-wang-ling-rebellion"
   },
   {
-    "id": "three-kingdoms-0252-dongxing-battle",
+    "id": 3000440,
     "year": 252,
     "date": "公元252年冬（吴建兴元年、魏嘉平四年）",
     "title": "东兴之战",
@@ -2188,7 +2188,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000440,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2203,10 +2202,11 @@
       7000592,
       7000593,
       7000594
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0252-dongxing-battle"
   },
   {
-    "id": "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command",
+    "id": 3000441,
     "year": 253,
     "date": "公元253年（蜀汉延熙十六年、魏嘉平五年）",
     "title": "费祎遇刺与姜维扩军北出",
@@ -2265,7 +2265,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000441,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2274,10 +2273,11 @@
       7000596,
       7000549,
       7000597
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command"
   },
   {
-    "id": "three-kingdoms-0254-sima-shi-deposes-cao-fang",
+    "id": 3000442,
     "year": 254,
     "date": "公元254年秋（魏正元元年）",
     "title": "司马师废魏帝曹芳、迎立曹髦",
@@ -2339,7 +2339,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000442,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2351,10 +2350,11 @@
       7000601,
       7000574,
       7000602
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0254-sima-shi-deposes-cao-fang"
   },
   {
-    "id": "three-kingdoms-0255-rebellion",
+    "id": 3000443,
     "year": 255,
     "date": "255年",
     "title": "毌丘俭文钦起兵",
@@ -2414,7 +2414,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000443,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2425,10 +2424,11 @@
       7000590,
       7000589,
       7000665
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0255-rebellion"
   },
   {
-    "id": "three-kingdoms-0255-taoxi-battle-and-didao-siege",
+    "id": 3000444,
     "year": 255,
     "date": "公元255年（蜀汉延熙十八年、魏正元二年）",
     "title": "洮西之战与围狄道",
@@ -2487,7 +2487,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000444,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2496,10 +2495,11 @@
       7000604,
       7000597,
       7000605
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0255-taoxi-battle-and-didao-siege"
   },
   {
-    "id": "three-kingdoms-0256-dangu-defeat",
+    "id": 3000445,
     "year": 256,
     "date": "公元256年（蜀汉延熙十九年、魏甘露元年）",
     "title": "段谷之战与姜维引咎自贬",
@@ -2558,17 +2558,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000445,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
       7000549,
       7000606,
       7000605
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0256-dangu-defeat"
   },
   {
-    "id": "three-kingdoms-0257-zhuge-dan-shouchun",
+    "id": 3000446,
     "year": 257,
     "date": "257年",
     "title": "诸葛诞据寿春起兵反司马昭",
@@ -2628,7 +2628,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000446,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2638,10 +2637,11 @@
       7000613,
       7000614,
       7000663
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0257-zhuge-dan-shouchun"
   },
   {
-    "id": "three-kingdoms-0258-zhuge-dan-bai-wang",
+    "id": 3000447,
     "year": 258,
     "date": "甘露三年（258年）",
     "title": "诸葛诞败亡与淮南三叛终结",
@@ -2700,7 +2700,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000447,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2710,10 +2709,11 @@
       7000663,
       7000666,
       7000667
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0258-zhuge-dan-bai-wang"
   },
   {
-    "id": "three-kingdoms-0260-cao-mao-zhi-si",
+    "id": 3000448,
     "year": 260,
     "date": "甘露五年（260年）",
     "title": "曹髦被杀与司马昭专权",
@@ -2772,7 +2772,6 @@
       "权臣",
       "继承"
     ],
-    "eventId": 3000448,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2784,10 +2783,11 @@
       7000604,
       7000671,
       7000672
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0260-cao-mao-zhi-si"
   },
   {
-    "id": "three-kingdoms-0263-shu-han-mie-wang",
+    "id": 3000449,
     "year": 263,
     "date": "景元四年（263年）",
     "title": "魏灭蜀汉与邓艾偷渡阴平",
@@ -2853,7 +2853,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000449,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
@@ -2865,10 +2864,11 @@
       7000546,
       7000675,
       7000544
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0263-shu-han-mie-wang"
   },
   {
-    "id": "three-kingdoms-0264-sunhao",
+    "id": 3000450,
     "year": 264,
     "date": "264年",
     "title": "孙皓即位",
@@ -2918,15 +2918,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000450,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
       7000547
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0264-sunhao"
   },
   {
-    "id": "three-kingdoms-0264-zhong-hui-zhi-luan",
+    "id": 3000451,
     "year": 264,
     "date": "咸熙元年（264年）",
     "title": "钟会之乱与姜维殉国",
@@ -2982,7 +2982,6 @@
       "兵变",
       "灭蜀余波"
     ],
-    "eventId": 3000451,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
@@ -2990,10 +2989,11 @@
       7000549,
       7000544,
       7000668
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0264-zhong-hui-zhi-luan"
   },
   {
-    "id": "three-kingdoms-0265-sima-yan-dai-wei",
+    "id": 3000452,
     "year": 265,
     "date": "咸熙二年（265年）",
     "title": "司马炎代魏建晋",
@@ -3050,17 +3050,17 @@
       "three-kingdoms",
       "jin-sixteen-kingdoms"
     ],
-    "eventId": 3000452,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
       7000550,
       7000544,
       7000672
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0265-sima-yan-dai-wei"
   },
   {
-    "id": "three-kingdoms-0272-xi-ling-zhi-zhan",
+    "id": 3000453,
     "year": 272,
     "date": "泰始八年（272年）",
     "title": "陆抗平定西陵之叛",
@@ -3124,7 +3124,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000453,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
@@ -3135,10 +3134,11 @@
       7000681,
       7000679,
       7000680
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0272-xi-ling-zhi-zhan"
   },
   {
-    "id": "three-kingdoms-0279-jin-fa-wu",
+    "id": 3000454,
     "year": 279,
     "date": "咸宁五年（279年）",
     "title": "晋武帝六路伐吴",
@@ -3204,7 +3204,6 @@
     "regimeIds": [
       "three-kingdoms"
     ],
-    "eventId": 3000454,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
@@ -3216,10 +3215,11 @@
       7000685,
       7000686,
       7000687
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0279-jin-fa-wu"
   },
   {
-    "id": "three-kingdoms-0280-wu-mie-wang",
+    "id": 3000455,
     "year": 280,
     "date": "太康元年（280年）",
     "title": "孙皓降晋与三国终结",
@@ -3275,7 +3275,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000455,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
@@ -3284,10 +3283,11 @@
       7000688,
       7000689,
       7000550
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0280-wu-mie-wang"
   },
   {
-    "id": "three-kingdoms-0269-yanghu-jingzhou",
+    "id": 3000456,
     "year": 269,
     "date": "泰始五年（269年）",
     "temporal": {
@@ -3340,16 +3340,16 @@
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     },
-    "eventId": 3000456,
     "dynastyId": 1000006,
     "periodId": 2000024,
     "peopleIds": [
       7000677,
       7000550
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0269-yanghu-jingzhou"
   },
   {
-    "id": "three-kingdoms-0237-gongsun-yuan-yan",
+    "id": 3000457,
     "year": 237,
     "date": "景初元年（237年）",
     "temporal": {
@@ -3402,12 +3402,12 @@
       "primaryRelation": "path-dependency",
       "evidence": "adequate"
     },
-    "eventId": 3000457,
     "dynastyId": 1000006,
     "periodId": 2000023,
     "peopleIds": [
       7000628,
       7000540
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0237-gongsun-yuan-yan"
   }
 ]

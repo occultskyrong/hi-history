@@ -1,6 +1,6 @@
 {
-  "southern-northern-dynasties-0420-liusong": {
-    "id": "southern-northern-dynasties-0420-liusong",
+  "3000590": {
+    "id": 5000590,
     "chronology": [
       {
         "marker": "420年 · 起点",
@@ -33,11 +33,184 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000590,
-    "eventId": 3000590
+    "eventId": 3000590,
+    "eventSlug": "southern-northern-dynasties-0420-liusong"
   },
-  "southern-northern-dynasties-0429-northern-wei-strikes-rouran": {
-    "id": "southern-northern-dynasties-0429-northern-wei-strikes-rouran",
+  "3000591": {
+    "id": 5000623,
+    "chronology": [
+      {
+        "marker": "422年 · 起点",
+        "title": "宋武帝刘裕死后，北魏明元帝拓跋嗣趁机南攻，夺取河南虎牢、滑台",
+        "text": "宋武帝刘裕死后，北魏明元帝拓跋嗣趁机南攻，夺取河南虎牢、滑台等地"
+      },
+      {
+        "marker": "422年 · 第2步",
+        "title": "宋魏之间开始长期的军事对峙，元嘉之治面临北方压力。",
+        "text": "宋魏之间开始长期的军事对峙，元嘉之治面临北方压力。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏攻宋河南，宋魏对峙形成检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏攻宋河南，宋魏对峙形成检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000591,
+    "eventSlug": "southern-northern-dynasties-0422-wei-invades-song"
+  },
+  "3000592": {
+    "id": 5000673,
+    "chronology": [
+      {
+        "marker": "南朝宋永初三年（422年）",
+        "title": "背景",
+        "text": "在南朝宋永初三年（422年）之前，相关各方已在政治、军事或社会层面出现变化，构成了宋武帝刘裕崩，少帝刘义符即位的历史背景。"
+      },
+      {
+        "marker": "南朝宋永初三年（422年）",
+        "title": "经过",
+        "text": "宋武帝刘裕崩于建康，皇太子刘义符即位为少帝；顾命大臣徐羡之、傅亮、谢晦、檀道济等辅政，刘宋进入多事之秋。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝宋永初三年（422年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000592,
+    "eventSlug": "southern-northern-dynasties-0422-wudi-dies"
+  },
+  "3000593": {
+    "id": 5000624,
+    "chronology": [
+      {
+        "marker": "424年 · 起点",
+        "title": "徐羡之、傅亮等废杀少帝刘义符，迎立宜都王刘义隆为宋文帝",
+        "text": "徐羡之、傅亮等废杀少帝刘义符，迎立宜都王刘义隆为宋文帝"
+      },
+      {
+        "marker": "424年 · 第2步",
+        "title": "文帝即位后诛除徐羡之等权臣，亲掌朝政，开启元嘉之治。",
+        "text": "文帝即位后诛除徐羡之等权臣，亲掌朝政，开启元嘉之治。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宋文帝即位与徐羡之废立检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宋文帝即位与徐羡之废立检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000593,
+    "eventSlug": "southern-northern-dynasties-0424-wen-di-accession"
+  },
+  "3000594": {
+    "id": 5000625,
+    "chronology": [
+      {
+        "marker": "426年 · 起点",
+        "title": "北魏太武帝拓跋焘亲征胡夏，攻破统万城，夏主赫连昌出逃后被俘",
+        "text": "北魏太武帝拓跋焘亲征胡夏，攻破统万城，夏主赫连昌出逃后被俘"
+      },
+      {
+        "marker": "426年 · 第2步",
+        "title": "胡夏残余势力由其弟赫连定维持。",
+        "text": "胡夏残余势力由其弟赫连定维持。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏灭胡夏，取统万检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏灭胡夏，取统万检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000594,
+    "eventSlug": "southern-northern-dynasties-0426-taiwei-destroys-xia"
+  },
+  "3000595": {
+    "id": 5000626,
+    "chronology": [
+      {
+        "marker": "428年 · 起点",
+        "title": "北魏在灭夏之后继续南进，攻掠宋淮北州郡",
+        "text": "北魏在灭夏之后继续南进，攻掠宋淮北州郡"
+      },
+      {
+        "marker": "428年 · 第2步",
+        "title": "宋文帝遣军抵御，双方在淮北展开拉锯战。",
+        "text": "宋文帝遣军抵御，双方在淮北展开拉锯战。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏攻宋淮北检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏攻宋淮北检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000595,
+    "eventSlug": "southern-northern-dynasties-0428-taiwei-attacks-song"
+  },
+  "3000596": {
+    "id": 5000674,
+    "chronology": [
+      {
+        "marker": "南朝宋元嘉五年（428年）",
+        "title": "背景",
+        "text": "在南朝宋元嘉五年（428年）之前，相关各方已在政治、军事或社会层面出现变化，构成了谢灵运出为永嘉太守，山水诗风始兴的历史背景。"
+      },
+      {
+        "marker": "南朝宋元嘉五年（428年）",
+        "title": "经过",
+        "text": "谢灵运因构陷罢职，出为永嘉太守；他在永嘉期间创作大量山水诗，开中国山水诗派先河。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000596,
+    "eventSlug": "southern-northern-dynasties-0428-xie-lingyun-exile"
+  },
+  "3000597": {
+    "id": 5000591,
     "chronology": [
       {
         "marker": "分道出师",
@@ -71,11 +244,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000591,
-    "eventId": 3000597
+    "eventId": 3000597,
+    "eventSlug": "southern-northern-dynasties-0429-northern-wei-strikes-rouran"
   },
-  "southern-northern-dynasties-0430-yuanchu-northern-expedition": {
-    "id": "southern-northern-dynasties-0430-yuanchu-northern-expedition",
+  "3000598": {
+    "id": 5000592,
     "chronology": [
       {
         "marker": "受命北进",
@@ -109,11 +282,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000592,
-    "eventId": 3000598
+    "eventId": 3000598,
+    "eventSlug": "southern-northern-dynasties-0430-yuanchu-northern-expedition"
   },
-  "southern-northern-dynasties-0439-north-unified": {
-    "id": "southern-northern-dynasties-0439-north-unified",
+  "3000599": {
+    "id": 5000627,
+    "chronology": [
+      {
+        "marker": "430年 · 起点",
+        "title": "宋文帝趁北魏与柔然交战，遣彦之等北伐争夺河南",
+        "text": "宋文帝趁北魏与柔然交战，遣彦之等北伐争夺河南"
+      },
+      {
+        "marker": "430年 · 第2步",
+        "title": "北魏采取战略后退策略，入冬反攻，宋军大败，滑台、虎牢等要地重",
+        "text": "北魏采取战略后退策略，入冬反攻，宋军大败，滑台、虎牢等要地重新失守。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宋文帝元嘉北伐失败检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宋文帝元嘉北伐失败检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000599,
+    "eventSlug": "southern-northern-dynasties-0430-yuanjia-northern"
+  },
+  "3000600": {
+    "id": 5000675,
+    "chronology": [
+      {
+        "marker": "南朝宋元嘉十五年（438年）",
+        "title": "背景",
+        "text": "在南朝宋元嘉十五年（438年）之前，相关各方已在政治、军事或社会层面出现变化，构成了宋文帝立四学，玄史文学并立的历史背景。"
+      },
+      {
+        "marker": "南朝宋元嘉十五年（438年）",
+        "title": "经过",
+        "text": "宋文帝在建康设立玄学、史学、文学、儒学四学，分别由何尚之、何承天、谢元、雷次宗主持；此举推动刘宋学术文化的繁荣。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000600,
+    "eventSlug": "southern-northern-dynasties-0438-four-academies"
+  },
+  "3000601": {
+    "id": 5000593,
     "chronology": [
       {
         "marker": "太延五年六月",
@@ -155,11 +384,100 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000593,
-    "eventId": 3000601
+    "eventId": 3000601,
+    "eventSlug": "southern-northern-dynasties-0439-north-unified"
   },
-  "southern-northern-dynasties-0450-song-wei-huatai-campaign": {
-    "id": "southern-northern-dynasties-0450-song-wei-huatai-campaign",
+  "3000602": {
+    "id": 5000676,
+    "chronology": [
+      {
+        "marker": "南朝宋元嘉二十二年（445年）",
+        "title": "背景",
+        "text": "在南朝宋元嘉二十二年（445年）之前，相关各方已在政治、军事或社会层面出现变化，构成了盖吴起义于杏城，北魏关中震动的历史背景。"
+      },
+      {
+        "marker": "南朝宋元嘉二十二年（445年）",
+        "title": "经过",
+        "text": "盖吴在杏城（今陕西黄陵）起兵反魏，自称天台王，连结南朝；北魏太武帝亲征平之，此事加速了太武帝灭佛决策。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝宋元嘉二十二年（445年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000602,
+    "eventSlug": "southern-northern-dynasties-0445-gai-wu-rebellion"
+  },
+  "3000603": {
+    "id": 5000628,
+    "chronology": [
+      {
+        "marker": "445年 · 起点",
+        "title": "北魏在统一河西后继续经营西域，遣使招抚西域诸国",
+        "text": "北魏在统一河西后继续经营西域，遣使招抚西域诸国"
+      },
+      {
+        "marker": "445年 · 第2步",
+        "title": "北魏控制了从河西走廊到西域的交通通道，加强了与中亚诸国的联系",
+        "text": "北魏控制了从河西走廊到西域的交通通道，加强了与中亚诸国的联系。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏控制西域通道检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏控制西域通道检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000603,
+    "eventSlug": "southern-northern-dynasties-0445-taiwei-dunhuang"
+  },
+  "3000604": {
+    "id": 5000629,
+    "chronology": [
+      {
+        "marker": "446年 · 起点",
+        "title": "太武帝在长安寺院中发现兵器、酿酒具及州郡富人寄存财物，加之崔",
+        "text": "太武帝在长安寺院中发现兵器、酿酒具及州郡富人寄存财物，加之崔浩、寇谦之等人的影响，遂下诏诛杀沙门、毁佛像佛经"
+      },
+      {
+        "marker": "446年 · 第2步",
+        "title": "此次灭佛使佛教遭受沉重打击，至文成帝即位后才逐渐恢复。",
+        "text": "此次灭佛使佛教遭受沉重打击，至文成帝即位后才逐渐恢复。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏太武帝灭佛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏太武帝灭佛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000604,
+    "eventSlug": "southern-northern-dynasties-0446-taiwei-buddhist-persecution"
+  },
+  "3000605": {
+    "id": 5000594,
     "chronology": [
       {
         "marker": "宋军分路",
@@ -193,11 +511,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000594,
-    "eventId": 3000605
+    "eventId": 3000605,
+    "eventSlug": "southern-northern-dynasties-0450-song-wei-huatai-campaign"
   },
-  "southern-northern-dynasties-0453-liu-shao-regicide": {
-    "id": "southern-northern-dynasties-0453-liu-shao-regicide",
+  "3000606": {
+    "id": 5000630,
+    "chronology": [
+      {
+        "marker": "451年 · 起点",
+        "title": "北魏太武帝亲率大军南侵，长驱直进至长江北岸瓜步山，建屋设籍，",
+        "text": "北魏太武帝亲率大军南侵，长驱直进至长江北岸瓜步山，建屋设籍，声言渡江"
+      },
+      {
+        "marker": "451年 · 第2步",
+        "title": "宋文帝大恐，内外戒严",
+        "text": "宋文帝大恐，内外戒严"
+      },
+      {
+        "marker": "451年 · 落点",
+        "title": "魏军因缺乏水师且疫病流行，不久北撤。",
+        "text": "魏军因缺乏水师且疫病流行，不久北撤。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏南征至瓜步，宋境震动检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏南征至瓜步，宋境震动检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000606,
+    "eventSlug": "southern-northern-dynasties-0451-song-wei-war"
+  },
+  "3000607": {
+    "id": 5000595,
     "chronology": [
       {
         "marker": "巫蛊事发",
@@ -231,11 +582,156 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000595,
-    "eventId": 3000607
+    "eventId": 3000607,
+    "eventSlug": "southern-northern-dynasties-0453-liu-shao-regicide"
   },
-  "southern-northern-dynasties-0465-liu-ziye-assassination": {
-    "id": "southern-northern-dynasties-0465-liu-ziye-assassination",
+  "3000608": {
+    "id": 5000677,
+    "chronology": [
+      {
+        "marker": "南朝宋孝建元年（454年）",
+        "title": "背景",
+        "text": "在南朝宋孝建元年（454年）之前，相关各方已在政治、军事或社会层面出现变化，构成了刘劭被杀，刘骏入建康为孝武帝的历史背景。"
+      },
+      {
+        "marker": "南朝宋孝建元年（454年）",
+        "title": "经过",
+        "text": "武陵王刘骏举兵东下，刘劭败亡；刘骏入建康即皇帝位，是为宋孝武帝，开启孝建新政。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝宋孝建元年（454年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000608,
+    "eventSlug": "southern-northern-dynasties-0454-xiaowu-accession"
+  },
+  "3000609": {
+    "id": 5000631,
+    "chronology": [
+      {
+        "marker": "455年 · 起点",
+        "title": "孝武帝刘骏猜忌竟陵王刘诞，刘诞在广陵起兵反叛",
+        "text": "孝武帝刘骏猜忌竟陵王刘诞，刘诞在广陵起兵反叛"
+      },
+      {
+        "marker": "455年 · 第2步",
+        "title": "孝武帝遣沈庆之率军讨伐，广陵城破，刘诞被杀。",
+        "text": "孝武帝遣沈庆之率军讨伐，广陵城破，刘诞被杀。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 刘宋竟陵王刘诞据广陵反检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 刘宋竟陵王刘诞据广陵反检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000609,
+    "eventSlug": "southern-northern-dynasties-0455-shenyoung-fanyin"
+  },
+  "3000610": {
+    "id": 5000678,
+    "chronology": [
+      {
+        "marker": "南朝宋孝建三年（458年）",
+        "title": "背景",
+        "text": "在南朝宋孝建三年（458年）之前，相关各方已在政治、军事或社会层面出现变化，构成了刘宋铸四铢钱，试图整顿货币的历史背景。"
+      },
+      {
+        "marker": "南朝宋孝建三年（458年）",
+        "title": "经过",
+        "text": "宋孝武帝下令铸造四铢钱，试图整顿因币制混乱而衰退的商品经济；然盗铸盛行，私铸薄小钱充斥市场。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000610,
+    "eventSlug": "southern-northern-dynasties-0458-song-coinage"
+  },
+  "3000611": {
+    "id": 5000632,
+    "chronology": [
+      {
+        "marker": "460年 · 起点",
+        "title": "宋孝武帝统治后期，赋役繁重、刑法严酷，徐州一带发生民变",
+        "text": "宋孝武帝统治后期，赋役繁重、刑法严酷，徐州一带发生民变"
+      },
+      {
+        "marker": "460年 · 第2步",
+        "title": "刘宋内政动荡加剧，为后续的宗室内乱埋下隐患。",
+        "text": "刘宋内政动荡加剧，为后续的宗室内乱埋下隐患。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 徐州民变与宋内政不稳检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 徐州民变与宋内政不稳检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000611,
+    "eventSlug": "southern-northern-dynasties-0460-xue-andeng-rebellion"
+  },
+  "3000612": {
+    "id": 5000679,
+    "chronology": [
+      {
+        "marker": "南朝宋大明五年（461年）",
+        "title": "背景",
+        "text": "在南朝宋大明五年（461年）之前，相关各方已在政治、军事或社会层面出现变化，构成了宋孝武帝拆毁淫祠，整顿民间信仰的历史背景。"
+      },
+      {
+        "marker": "南朝宋大明五年（461年）",
+        "title": "经过",
+        "text": "宋孝武帝下诏拆毁不在祀典的淫祠一百二十余所，同时保留有功于民的贤哲祠庙，试图以官方礼制规范民间信仰。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000612,
+    "eventSlug": "southern-northern-dynasties-0461-shrines-destroyed"
+  },
+  "3000613": {
+    "id": 5000596,
     "chronology": [
       {
         "marker": "465年前",
@@ -269,11 +765,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000596,
-    "eventId": 3000613
+    "eventId": 3000613,
+    "eventSlug": "southern-northern-dynasties-0465-liu-ziye-assassination"
   },
-  "southern-northern-dynasties-0466-liu-zixun-defeat": {
-    "id": "southern-northern-dynasties-0466-liu-zixun-defeat",
+  "3000614": {
+    "id": 5000597,
     "chronology": [
       {
         "marker": "466年：缘起",
@@ -307,11 +803,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000597,
-    "eventId": 3000614
+    "eventId": 3000614,
+    "eventSlug": "southern-northern-dynasties-0466-liu-zixun-defeat"
   },
-  "southern-northern-dynasties-0471-xianwen-abdicates": {
-    "id": "southern-northern-dynasties-0471-xianwen-abdicates",
+  "3000615": {
+    "id": 5000633,
+    "chronology": [
+      {
+        "marker": "467年 · 起点",
+        "title": "晋安王子勋之乱后，宋廷内政混乱，北魏趁机攻取淮北四州（青、冀",
+        "text": "晋安王子勋之乱后，宋廷内政混乱，北魏趁机攻取淮北四州（青、冀、徐、兖）"
+      },
+      {
+        "marker": "467年 · 第2步",
+        "title": "刘宋从此失去淮河以北全部领土，南北分界线退至淮河。",
+        "text": "刘宋从此失去淮河以北全部领土，南北分界线退至淮河。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宋明帝失淮北四州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宋明帝失淮北四州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000615,
+    "eventSlug": "southern-northern-dynasties-0467-song-yu-fanyin"
+  },
+  "3000616": {
+    "id": 5000680,
+    "chronology": [
+      {
+        "marker": "南朝宋泰始五年（469年）",
+        "title": "背景",
+        "text": "在南朝宋泰始五年（469年）之前，相关各方已在政治、军事或社会层面出现变化，构成了萧道成平定薛安都之乱，威望日隆的历史背景。"
+      },
+      {
+        "marker": "南朝宋泰始五年（469年）",
+        "title": "经过",
+        "text": "萧道成率军平定青州刺史薛安都之乱，收抚降众，威望日增；他借此扩展势力，在禁军中安插亲信。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000616,
+    "eventSlug": "southern-northern-dynasties-0469-xiao-daocheng-uprising"
+  },
+  "3000617": {
+    "id": 5000634,
+    "chronology": [
+      {
+        "marker": "470年 · 起点",
+        "title": "宋明帝刘彧去世，长子刘昱即位为后废帝",
+        "text": "宋明帝刘彧去世，长子刘昱即位为后废帝"
+      },
+      {
+        "marker": "470年 · 第2步",
+        "title": "刘昱生性暴虐，朝政更加混乱，萧道成逐步掌握禁军，为代宋建齐铺",
+        "text": "刘昱生性暴虐，朝政更加混乱，萧道成逐步掌握禁军，为代宋建齐铺路。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宋明帝刘彧去世与刘昱即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宋明帝刘彧去世与刘昱即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000617,
+    "eventSlug": "southern-northern-dynasties-0470-song-yu-decline"
+  },
+  "3000618": {
+    "id": 5000598,
     "chronology": [
       {
         "marker": "471年：缘起",
@@ -345,11 +925,128 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000598,
-    "eventId": 3000618
+    "eventId": 3000618,
+    "eventSlug": "southern-northern-dynasties-0471-xianwen-abdicates"
   },
-  "southern-northern-dynasties-0479-nanqi": {
-    "id": "southern-northern-dynasties-0479-nanqi",
+  "3000619": {
+    "id": 5000707,
+    "chronology": [
+      {
+        "marker": "南朝宋泰始八年（472年）",
+        "title": "背景",
+        "text": "在南朝宋泰始八年（472年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北魏献文帝兴建佛寺，佛教在代北复兴的历史背景。"
+      },
+      {
+        "marker": "南朝宋泰始八年（472年）",
+        "title": "经过",
+        "text": "北魏献文帝拓跋弘在位期间，下令在平城等地兴建佛寺，佛教在太武帝灭佛后逐渐恢复；献文帝本人亦好佛理。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000619,
+    "eventSlug": "southern-northern-dynasties-0472-xianwen-buddhist-patronage"
+  },
+  "3000620": {
+    "id": 5000681,
+    "chronology": [
+      {
+        "marker": "南朝宋元徽二年（474年）",
+        "title": "背景",
+        "text": "在南朝宋元徽二年（474年）之前，相关各方已在政治、军事或社会层面出现变化，构成了桂阳王刘休范举兵反于寻阳的历史背景。"
+      },
+      {
+        "marker": "南朝宋元徽二年（474年）",
+        "title": "经过",
+        "text": "桂阳王刘休范在寻阳起兵，率军东下直指建康；萧道成率军拒之于新亭、朱雀航等地，最终平定叛乱。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝宋元徽二年（474年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000620,
+    "eventSlug": "southern-northern-dynasties-0474-guiyang-rebellion"
+  },
+  "3000621": {
+    "id": 5000635,
+    "chronology": [
+      {
+        "marker": "476年 · 起点",
+        "title": "北魏冯太后因献文帝拓跋弘有意传位皇子拓跋宏，遂将其毒杀",
+        "text": "北魏冯太后因献文帝拓跋弘有意传位皇子拓跋宏，遂将其毒杀"
+      },
+      {
+        "marker": "476年 · 第2步",
+        "title": "冯太后以太皇太后身份临朝称制，继续掌控北魏朝政。",
+        "text": "冯太后以太皇太后身份临朝称制，继续掌控北魏朝政。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏冯太后毒死献文帝检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏冯太后毒死献文帝检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000621,
+    "eventSlug": "southern-northern-dynasties-0476-feng-xianwen-dies"
+  },
+  "3000622": {
+    "id": 5000636,
+    "chronology": [
+      {
+        "marker": "477年 · 起点",
+        "title": "萧道成与左右谋杀后废帝刘昱，迎立安成王刘准为宋顺帝",
+        "text": "萧道成与左右谋杀后废帝刘昱，迎立安成王刘准为宋顺帝"
+      },
+      {
+        "marker": "477年 · 第2步",
+        "title": "萧道成由此独揽朝政，为其后篡宋建齐铺平了道路。",
+        "text": "萧道成独揽朝政，为其后篡宋建齐铺平了道路。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 萧道成废刘昱并立刘准检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 萧道成废刘昱并立刘准检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000622,
+    "eventSlug": "southern-northern-dynasties-0477-xiao-daocheng-coup"
+  },
+  "3000623": {
+    "id": 5000599,
     "chronology": [
       {
         "marker": "479年 · 起点",
@@ -378,11 +1075,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000599,
-    "eventId": 3000623
+    "eventId": 3000623,
+    "eventSlug": "southern-northern-dynasties-0479-nanqi"
   },
-  "southern-northern-dynasties-0485-equal-field-order": {
-    "id": "southern-northern-dynasties-0485-equal-field-order",
+  "3000624": {
+    "id": 5000682,
+    "chronology": [
+      {
+        "marker": "南朝齐建元四年（482年）",
+        "title": "背景",
+        "text": "在南朝齐建元四年（482年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北魏孝文帝立太子拓跋宏的历史背景。"
+      },
+      {
+        "marker": "南朝齐建元四年（482年）",
+        "title": "经过",
+        "text": "北魏孝文帝立长子拓跋宏为太子，亲自选择师傅教导；冯太后参与监护，为日后孝文帝亲政做准备。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000624,
+    "eventSlug": "southern-northern-dynasties-0482-xiaowen-crown-prince"
+  },
+  "3000625": {
+    "id": 5000637,
+    "chronology": [
+      {
+        "marker": "484年 · 起点",
+        "title": "北魏孝文帝颁行俸禄制，规定百官按品级领取俸禄，同时严禁官员在",
+        "text": "北魏孝文帝颁行俸禄制，规定百官按品级领取俸禄，同时严禁官员在俸禄之外贪赃"
+      },
+      {
+        "marker": "484年 · 第2步",
+        "title": "此举整顿了北魏吏治，减少了地方官员对百姓的盘剥。",
+        "text": "此举整顿了北魏吏治，减少了地方官员对百姓的盘剥。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏实行俸禄制检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏实行俸禄制检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000625,
+    "eventSlug": "southern-northern-dynasties-0484-salary-reform"
+  },
+  "3000626": {
+    "id": 5000600,
     "chronology": [
       {
         "marker": "485年：缘起",
@@ -416,11 +1169,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000600,
-    "eventId": 3000626
+    "eventId": 3000626,
+    "eventSlug": "southern-northern-dynasties-0485-equal-field-order"
   },
-  "southern-northern-dynasties-0486-three-chiefs-system": {
-    "id": "southern-northern-dynasties-0486-three-chiefs-system",
+  "3000627": {
+    "id": 5000601,
     "chronology": [
       {
         "marker": "486年：缘起",
@@ -454,11 +1207,105 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000601,
-    "eventId": 3000627
+    "eventId": 3000627,
+    "eventSlug": "southern-northern-dynasties-0486-three-chiefs-system"
   },
-  "southern-northern-dynasties-0493-luoyang": {
-    "id": "southern-northern-dynasties-0493-luoyang",
+  "3000628": {
+    "id": 5000683,
+    "chronology": [
+      {
+        "marker": "南朝齐永明六年（488年）",
+        "title": "背景",
+        "text": "在南朝齐永明六年（488年）之前，相关各方已在政治、军事或社会层面出现变化，构成了南齐武帝萧赜崩，孙萧昭业即位的历史背景。"
+      },
+      {
+        "marker": "南朝齐永明六年（488年）",
+        "title": "经过",
+        "text": "南齐武帝萧赜崩于建康，皇太孙萧昭业即位；武帝遗诏令萧鸾、萧子良等辅政，朝政渐趋混乱。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝齐永明六年（488年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000628,
+    "eventSlug": "southern-northern-dynasties-0488-qi-wudi-dies"
+  },
+  "3000629": {
+    "id": 5000638,
+    "chronology": [
+      {
+        "marker": "490年 · 起点",
+        "title": "北魏冯太皇太后去世，孝文帝拓跋宏开始亲政",
+        "text": "北魏冯太皇太后去世，孝文帝拓跋宏开始亲政"
+      },
+      {
+        "marker": "490年 · 第2步",
+        "title": "孝文帝随即开始全面推行汉化改革，迁都洛阳、改姓氏、易服制等一",
+        "text": "孝文帝随即开始全面推行汉化改革，迁都洛阳、改姓氏、易服制等一系列措施在此后数年间相继实施。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 冯太后去世，孝文帝亲政检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 冯太后去世，孝文帝亲政检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000629,
+    "eventSlug": "southern-northern-dynasties-0490-feng-huang-death"
+  },
+  "3000630": {
+    "id": 5000684,
+    "chronology": [
+      {
+        "marker": "南朝齐建武元年（493年）",
+        "title": "背景",
+        "text": "在南朝齐建武元年（493年）之前，相关各方已在政治、军事或社会层面出现变化，构成了萧鸾篡位，是为齐明帝的历史背景。"
+      },
+      {
+        "marker": "南朝齐建武元年（493年）",
+        "title": "经过",
+        "text": "萧鸾先废郁林王萧昭业，旋废海陵王萧昭文，继而篡即帝位；他在位期间大肆诛杀齐高帝、武帝子孙。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝齐建武元年（493年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000630,
+    "eventSlug": "southern-northern-dynasties-0493-luan-usurps"
+  },
+  "3000631": {
+    "id": 5000602,
     "chronology": [
       {
         "marker": "493年 · 起点",
@@ -487,11 +1334,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000602,
-    "eventId": 3000631
+    "eventId": 3000631,
+    "eventSlug": "southern-northern-dynasties-0493-luoyang"
   },
-  "southern-northern-dynasties-0494-xiaowen-surname-reform": {
-    "id": "southern-northern-dynasties-0494-xiaowen-surname-reform",
+  "3000632": {
+    "id": 5000603,
     "chronology": [
       {
         "marker": "493年",
@@ -525,11 +1372,217 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000603,
-    "eventId": 3000632
+    "eventId": 3000632,
+    "eventSlug": "southern-northern-dynasties-0494-xiaowen-surname-reform"
   },
-  "southern-northern-dynasties-0502-liang": {
-    "id": "southern-northern-dynasties-0502-liang",
+  "3000633": {
+    "id": 5000639,
+    "chronology": [
+      {
+        "marker": "495年 · 起点",
+        "title": "北魏孝文帝下诏禁止在朝堂使用鲜卑语，要求改说汉话",
+        "text": "北魏孝文帝下诏禁止在朝堂使用鲜卑语，要求改说汉话"
+      },
+      {
+        "marker": "495年 · 第2步",
+        "title": "同时禁穿鲜卑服装，改着汉式衣冠",
+        "text": "同时禁穿鲜卑服装，改着汉式衣冠"
+      },
+      {
+        "marker": "495年 · 落点",
+        "title": "此举在鲜卑贵族中引起强烈争议。",
+        "text": "此举在鲜卑贵族中引起强烈争议。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 孝文帝禁胡语胡服检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 孝文帝禁胡语胡服检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000633,
+    "eventSlug": "southern-northern-dynasties-0495-xiaowen-language"
+  },
+  "3000634": {
+    "id": 5000640,
+    "chronology": [
+      {
+        "marker": "496年 · 起点",
+        "title": "孝文帝将鲜卑贵族姓氏改为汉姓（如拓跋改元、独孤改刘等），并依",
+        "text": "孝文帝将鲜卑贵族姓氏改为汉姓（如拓跋改元、独孤改刘等），并依据官品和世代确定姓族等级"
+      },
+      {
+        "marker": "496年 · 第2步",
+        "title": "此举加速了鲜卑上层与汉人士族的融合。",
+        "text": "此举加速了鲜卑上层与汉人士族的融合。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 孝文帝定姓族与鲜卑姓改汉姓检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 孝文帝定姓族与鲜卑姓改汉姓检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000634,
+    "eventSlug": "southern-northern-dynasties-0496-xiaowen-surnames"
+  },
+  "3000635": {
+    "id": 5000641,
+    "chronology": [
+      {
+        "marker": "497年 · 起点",
+        "title": "孝文帝太子元恂不喜洛阳炎热，私逃平城谋反，被孝文帝发现后废为",
+        "text": "孝文帝太子元恂不喜洛阳炎热，私逃平城谋反，被孝文帝发现后废为庶人"
+      },
+      {
+        "marker": "497年 · 第2步",
+        "title": "元恂后被赐死，反映了汉化改革在鲜卑旧贵族中遭遇的阻力。",
+        "text": "元恂后被赐死，反映了汉化改革在鲜卑旧贵族中遭遇的阻力。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 太子元恂谋反被废检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 太子元恂谋反被废检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000635,
+    "eventSlug": "southern-northern-dynasties-0497-xiaowen-crown-prince"
+  },
+  "3000636": {
+    "id": 5000708,
+    "chronology": [
+      {
+        "marker": "南朝齐永元元年（498年）",
+        "title": "背景",
+        "text": "在南朝齐永元元年（498年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北魏孝文帝南伐，至宛城、新野而还的历史背景。"
+      },
+      {
+        "marker": "南朝齐永元元年（498年）",
+        "title": "经过",
+        "text": "北魏孝文帝以南齐萧宝卷暴虐为由，率军南伐，攻取宛城、新野等地；旋因齐帝被杀、齐和帝立，魏军北撤。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000636,
+    "eventSlug": "southern-northern-dynasties-0498-xiaowen-southern-expedition"
+  },
+  "3000637": {
+    "id": 5000642,
+    "chronology": [
+      {
+        "marker": "499年 · 起点",
+        "title": "孝文帝拓跋宏在南伐途中病逝于谷塘原，太子元恪即位为宣武帝",
+        "text": "孝文帝拓跋宏在南伐途中病逝于谷塘原，太子元恪即位为宣武帝"
+      },
+      {
+        "marker": "499年 · 第2步",
+        "title": "孝文帝的汉化改革由其继承者继续推进，但政治已开始趋于保守。",
+        "text": "孝文帝的汉化改革由其继承者继续推进，但政治已开始趋于保守。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 孝文帝崩，宣武帝即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 孝文帝崩，宣武帝即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000637,
+    "eventSlug": "southern-northern-dynasties-0499-xiaowen-dies"
+  },
+  "3000638": {
+    "id": 5000643,
+    "chronology": [
+      {
+        "marker": "500年 · 起点",
+        "title": "北魏宣武帝元恪即位后，宠信外戚高肇，排斥宗室",
+        "text": "北魏宣武帝元恪即位后，宠信外戚高肇，排斥宗室"
+      },
+      {
+        "marker": "500年 · 第2步",
+        "title": "朝政保守化，对南朝军事由攻势转为守势，北魏政治开始走下坡路。",
+        "text": "朝政保守化，对南朝军事由攻势转为守势，北魏政治开始走下坡路。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏宣武帝即位与朝政保守化检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏宣武帝即位与朝政保守化检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000638,
+    "eventSlug": "southern-northern-dynasties-0500-xuanwu-accession"
+  },
+  "3000639": {
+    "id": 5000685,
+    "chronology": [
+      {
+        "marker": "南朝齐中兴元年（501年）",
+        "title": "背景",
+        "text": "在南朝齐中兴元年（501年）之前，相关各方已在政治、军事或社会层面出现变化，构成了萧衍起兵襄阳，围建康的历史背景。"
+      },
+      {
+        "marker": "南朝齐中兴元年（501年）",
+        "title": "经过",
+        "text": "萧衍在襄阳举兵东下，攻克郢州、江州等，进围建康；城内发生政变，东昏侯萧宝卷被杀。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝齐中兴元年（501年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000639,
+    "eventSlug": "southern-northern-dynasties-0501-xiao-yan-siege"
+  },
+  "3000640": {
+    "id": 5000604,
     "chronology": [
       {
         "marker": "502年 · 起点",
@@ -558,11 +1611,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000604,
-    "eventId": 3000640
+    "eventId": 3000640,
+    "eventSlug": "southern-northern-dynasties-0502-liang"
   },
-  "southern-northern-dynasties-0506-zhongli-siege-relief": {
-    "id": "southern-northern-dynasties-0506-zhongli-siege-relief",
+  "3000641": {
+    "id": 5000644,
+    "chronology": [
+      {
+        "marker": "503年 · 起点",
+        "title": "北魏遣军攻取梁汉中地区，梁军败退",
+        "text": "北魏遣军攻取梁汉中地区，梁军败退"
+      },
+      {
+        "marker": "503年 · 第2步",
+        "title": "汉中入魏，梁州北部边防压力增大。",
+        "text": "汉中入魏，梁州北部边防压力增大。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏攻梁汉中检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏攻梁汉中检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000641,
+    "eventSlug": "southern-northern-dynasties-0503-peishu-yansong"
+  },
+  "3000642": {
+    "id": 5000709,
+    "chronology": [
+      {
+        "marker": "南朝梁天监三年（504年）",
+        "title": "背景",
+        "text": "在南朝梁天监三年（504年）之前，相关各方已在政治、军事或社会层面出现变化，构成了梁武帝倡导文学，昭明太子萧统生的历史背景。"
+      },
+      {
+        "marker": "南朝梁天监三年（504年）",
+        "title": "经过",
+        "text": "梁武帝萧衍大力倡导文学，置学士，招文学之士；昭明太子萧统于是年出生，后主持编纂《文选》。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000642,
+    "eventSlug": "southern-northern-dynasties-0504-liang-literature"
+  },
+  "3000643": {
+    "id": 5000645,
+    "chronology": [
+      {
+        "marker": "505年 · 起点",
+        "title": "梁武帝萧衍命临川王萧宏统兵北伐，进屯洛口",
+        "text": "梁武帝萧衍命临川王萧宏统兵北伐，进屯洛口"
+      },
+      {
+        "marker": "505年 · 第2步",
+        "title": "梁军因萧宏怯懦指挥无方，夜遇暴风雨，惊溃而还。",
+        "text": "梁军因萧宏怯懦指挥无方，夜遇暴风雨，惊溃而还。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 梁武帝北伐检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 梁武帝北伐检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000643,
+    "eventSlug": "southern-northern-dynasties-0505-liang-counterattack"
+  },
+  "3000644": {
+    "id": 5000605,
     "chronology": [
       {
         "marker": "魏军围城",
@@ -596,11 +1733,123 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000605,
-    "eventId": 3000644
+    "eventId": 3000644,
+    "eventSlug": "southern-northern-dynasties-0506-zhongli-siege-relief"
   },
-  "southern-northern-dynasties-0515-xiaoming-accession": {
-    "id": "southern-northern-dynasties-0515-xiaoming-accession",
+  "3000645": {
+    "id": 5000686,
+    "chronology": [
+      {
+        "marker": "南朝梁天监七年（508年）",
+        "title": "背景",
+        "text": "在南朝梁天监七年（508年）之前，相关各方已在政治、军事或社会层面出现变化，构成了梁武帝置五经博士，兴儒学的历史背景。"
+      },
+      {
+        "marker": "南朝梁天监七年（508年）",
+        "title": "经过",
+        "text": "梁武帝下诏置五经博士，广开学馆，讲授儒家经典；又遣博士至州郡立学，推动梁朝儒学教育的制度化。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000645,
+    "eventSlug": "southern-northern-dynasties-0508-liang-five-classics"
+  },
+  "3000646": {
+    "id": 5000687,
+    "chronology": [
+      {
+        "marker": "南朝梁天监九年（510年）",
+        "title": "背景",
+        "text": "在南朝梁天监九年（510年）之前，相关各方已在政治、军事或社会层面出现变化，构成了云冈石窟主体工程告成，北魏佛教艺术极盛的历史背景。"
+      },
+      {
+        "marker": "南朝梁天监九年（510年）",
+        "title": "经过",
+        "text": "北魏平城云冈石窟自文成帝开凿以来，经数十年的大规模营建，主体窟龛基本完成；昙曜五窟等造像气势恢宏，代表北魏佛教艺术最高水平。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000646,
+    "eventSlug": "southern-northern-dynasties-0510-yungang-completion"
+  },
+  "3000647": {
+    "id": 5000646,
+    "chronology": [
+      {
+        "marker": "513年 · 起点",
+        "title": "北魏中山王元英围钟离，梁遣豫州刺史韦睿与曹景宗等率军救援",
+        "text": "北魏中山王元英围钟离，梁遣豫州刺史韦睿与曹景宗等率军救援"
+      },
+      {
+        "marker": "513年 · 第2步",
+        "title": "韦睿利用淮水暴涨，以火攻烧毁魏军浮桥，魏军大溃，钟围得解。",
+        "text": "韦睿利用淮水暴涨，以火攻烧毁魏军浮桥，魏军大溃，钟围得解。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 韦睿救钟离检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 韦睿救钟离检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000647,
+    "eventSlug": "southern-northern-dynasties-0513-liang-zhongli"
+  },
+  "3000648": {
+    "id": 5000688,
+    "chronology": [
+      {
+        "marker": "南朝梁天监十四年（515年）",
+        "title": "背景",
+        "text": "在南朝梁天监十四年（515年）之前，相关各方已在政治、军事或社会层面出现变化，构成了沙门法庆起兵于冀州，称大乘的历史背景。"
+      },
+      {
+        "marker": "南朝梁天监十四年（515年）",
+        "title": "经过",
+        "text": "沙门法庆在冀州起兵，号大乘，以「新佛出世，除去众魔」为号召，聚众数万；北魏遣军平之，法庆被杀。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000648,
+    "eventSlug": "southern-northern-dynasties-0515-faqing-rebellion"
+  },
+  "3000649": {
+    "id": 5000606,
     "chronology": [
       {
         "marker": "515年：缘起",
@@ -634,11 +1883,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000606,
-    "eventId": 3000649
+    "eventId": 3000649,
+    "eventSlug": "southern-northern-dynasties-0515-xiaoming-accession"
   },
-  "southern-northern-dynasties-0523-six-garrisons": {
-    "id": "southern-northern-dynasties-0523-six-garrisons",
+  "3000650": {
+    "id": 5000647,
+    "chronology": [
+      {
+        "marker": "516年 · 起点",
+        "title": "北魏宣武帝时期，宦官刘腾与元怿（宣武帝弟）争权，刘腾设计陷害",
+        "text": "北魏宣武帝时期，宦官刘腾与元怿（宣武帝弟）争权，刘腾设计陷害元怿致死"
+      },
+      {
+        "marker": "516年 · 第2步",
+        "title": "朝政日益腐败，统治集团内部矛盾加深。",
+        "text": "朝政日益腐败，统治集团内部矛盾加深。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北魏朝政腐败，元怿被诛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北魏朝政腐败，元怿被诛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000650,
+    "eventSlug": "southern-northern-dynasties-0516-shizong-yuanke"
+  },
+  "3000651": {
+    "id": 5000648,
+    "chronology": [
+      {
+        "marker": "518年 · 起点",
+        "title": "北魏张仲瑀上疏建议改革选官、限制武人仕途，引起羽林军和虎贲军",
+        "text": "北魏张仲瑀上疏建议改革选官、限制武人仕途，引起羽林军和虎贲军武人的强烈不满"
+      },
+      {
+        "marker": "518年 · 第2步",
+        "title": "武人烧死张仲瑀父兄，官府竟不敢深究。",
+        "text": "武人烧死张仲瑀父兄，官府竟不敢深究。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 张仲瑀上疏引发羽林军暴动检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 张仲瑀上疏引发羽林军暴动检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000651,
+    "eventSlug": "southern-northern-dynasties-0518-zhang-zhongyu"
+  },
+  "3000652": {
+    "id": 5000649,
+    "chronology": [
+      {
+        "marker": "520年 · 起点",
+        "title": "北魏领军元叉与宦官刘腾发动政变，囚禁胡太后于北宫，杀元怿",
+        "text": "北魏领军元叉与宦官刘腾发动政变，囚禁胡太后于北宫，杀元怿"
+      },
+      {
+        "marker": "520年 · 第2步",
+        "title": "此后元叉与刘腾共专朝政，北魏政治更加昏暗。",
+        "text": "此后元叉与刘腾共专朝政，北魏政治更加昏暗。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 元叉发动政变囚禁胡太后检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 元叉发动政变囚禁胡太后检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000652,
+    "eventSlug": "southern-northern-dynasties-0520-yuan-cha-coup"
+  },
+  "3000653": {
+    "id": 5000607,
     "chronology": [
       {
         "marker": "523年 · 起点",
@@ -667,11 +2000,151 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000607,
-    "eventId": 3000653
+    "eventId": 3000653,
+    "eventSlug": "southern-northern-dynasties-0523-six-garrisons"
   },
-  "southern-northern-dynasties-0528-heyin": {
-    "id": "southern-northern-dynasties-0528-heyin",
+  "3000654": {
+    "id": 5000650,
+    "chronology": [
+      {
+        "marker": "524年 · 起点",
+        "title": "北魏胡太后趁刘腾已死，联合高阳王元雍等发动政变，诛杀元叉，重",
+        "text": "北魏胡太后趁刘腾已死，联合高阳王元雍等发动政变，诛杀元叉，重新临朝听政"
+      },
+      {
+        "marker": "524年 · 第2步",
+        "title": "胡太后复辟后政治更加荒淫腐败，国力日衰。",
+        "text": "胡太后复辟后政治更加荒淫腐败，国力日衰。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 胡太后复辟，元叉被诛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 胡太后复辟，元叉被诛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000654,
+    "eventSlug": "southern-northern-dynasties-0524-hu-tai-returns"
+  },
+  "3000655": {
+    "id": 5000651,
+    "chronology": [
+      {
+        "marker": "525年 · 起点",
+        "title": "杜洛周在上谷起兵",
+        "text": "六镇起义失败后，柔玄镇民杜周率流民在上谷（今河北怀来）起兵，随后与鲜于修礼等部汇合，攻掠河北诸郡。"
+      },
+      {
+        "marker": "525年 · 落点",
+        "title": "杜洛周在上谷起兵",
+        "text": "六镇起义失败后，柔玄镇民杜周率流民在上谷（今河北怀来）起兵，随后与鲜于修礼等部汇合，攻掠河北诸郡。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 杜洛周在上谷起兵检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 杜洛周在上谷起兵检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000655,
+    "eventSlug": "southern-northern-dynasties-0525-dulu-zhou-rebellion"
+  },
+  "3000656": {
+    "id": 5000652,
+    "chronology": [
+      {
+        "marker": "526年 · 起点",
+        "title": "尔朱荣崛起于秀容",
+        "text": "契胡首领尔朱荣在秀容（山西朔州）拥有部落武装，趁六镇起义后的混乱扩张势力，成为北方重要的军事力量。"
+      },
+      {
+        "marker": "526年 · 落点",
+        "title": "尔朱荣崛起于秀容",
+        "text": "契胡首领尔朱荣在秀容（山西朔州）拥有部落武装，趁六镇起义后的混乱扩张势力，成为北方重要的军事力量。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 尔朱荣崛起于秀容检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 尔朱荣崛起于秀容检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000656,
+    "eventSlug": "southern-northern-dynasties-0526-erzhu-rong-power"
+  },
+  "3000657": {
+    "id": 5000689,
+    "chronology": [
+      {
+        "marker": "南朝梁普通七年（526年）",
+        "title": "背景",
+        "text": "在南朝梁普通七年（526年）之前，相关各方已在政治、军事或社会层面出现变化，构成了梁武帝舍身同泰寺，皇太子赎为皇帝的历史背景。"
+      },
+      {
+        "marker": "南朝梁普通七年（526年）",
+        "title": "经过",
+        "text": "梁武帝萧衍至同泰寺舍身，三日还宫；此举反映武帝对佛教的虔诚，也开启了南朝帝王舍身佛寺的先例。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000657,
+    "eventSlug": "southern-northern-dynasties-0526-xiao-yan-she-shen"
+  },
+  "3000658": {
+    "id": 5000653,
+    "chronology": [
+      {
+        "marker": "527年 · 起点",
+        "title": "梁朝边境告急与六镇余波",
+        "text": "杜洛周、葛荣等部在河北持续攻掠，梁朝虽未直接卷入北方战乱，但大量北方流民南徙给梁朝边防和安置带来压力。"
+      },
+      {
+        "marker": "527年 · 落点",
+        "title": "梁朝边境告急与六镇余波",
+        "text": "杜洛周、葛荣等部在河北持续攻掠，梁朝虽未直接卷入北方战乱，但大量北方流民南徙给梁朝边防和安置带来压力。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 梁朝边境告急与六镇余波检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 梁朝边境告急与六镇余波检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000658,
+    "eventSlug": "southern-northern-dynasties-0527-liang-civil-conflict"
+  },
+  "3000659": {
+    "id": 5000608,
     "chronology": [
       {
         "marker": "528年 · 起点",
@@ -700,11 +2173,72 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000608,
-    "eventId": 3000659
+    "eventId": 3000659,
+    "eventSlug": "southern-northern-dynasties-0528-heyin"
   },
-  "southern-northern-dynasties-0531-gao-huan-xindu-uprising": {
-    "id": "southern-northern-dynasties-0531-gao-huan-xindu-uprising",
+  "3000660": {
+    "id": 5000690,
+    "chronology": [
+      {
+        "marker": "南朝梁中大通元年（529年）",
+        "title": "背景",
+        "text": "在南朝梁中大通元年（529年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈庆之送元颢入洛阳，梁军一度克复中原的历史背景。"
+      },
+      {
+        "marker": "南朝梁中大通元年（529年）",
+        "title": "经过",
+        "text": "梁将陈庆之趁北魏内乱，率军护送魏北海王元颢北归，连取数十城，一度入据洛阳；后尔朱荣反攻，元颢败死，陈庆之化装南归。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝梁中大通元年（529年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000660,
+    "eventSlug": "southern-northern-dynasties-0529-erzhu-zhongshan"
+  },
+  "3000661": {
+    "id": 5000654,
+    "chronology": [
+      {
+        "marker": "530年 · 起点",
+        "title": "北魏孝庄帝元子攸诱尔朱荣、元天穆入宫，亲手将荣杀死于明光殿",
+        "text": "北魏孝庄帝元子攸诱尔朱荣、元天穆入宫，亲手将荣杀死于明光殿"
+      },
+      {
+        "marker": "530年 · 第2步",
+        "title": "尔朱荣余部尔朱世隆、尔朱兆等攻入洛阳，杀孝庄帝。",
+        "text": "尔朱荣余部尔朱世隆、尔朱兆等攻入洛阳，杀孝庄帝。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 孝庄帝诛杀尔朱荣检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 孝庄帝诛杀尔朱荣检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000661,
+    "eventSlug": "southern-northern-dynasties-0530-zhuangdi-kills-erzhu"
+  },
+  "3000662": {
+    "id": 5000609,
     "chronology": [
       {
         "marker": "拒绝征召",
@@ -738,11 +2272,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000609,
-    "eventId": 3000662
+    "eventId": 3000662,
+    "eventSlug": "southern-northern-dynasties-0531-gao-huan-xindu-uprising"
   },
-  "southern-northern-dynasties-0534-wei-split": {
-    "id": "southern-northern-dynasties-0534-wei-split",
+  "3000663": {
+    "id": 5000655,
+    "chronology": [
+      {
+        "marker": "532年 · 起点",
+        "title": "高欢击败尔朱氏余党后进入洛阳，立元修为孝武帝，高欢自任大丞相",
+        "text": "高欢击败尔朱氏余党后进入洛阳，立元修为孝武帝，高欢自任大丞相、天柱大将军，掌握东魏实际权力"
+      },
+      {
+        "marker": "532年 · 第2步",
+        "title": "高欢以大本营晋阳遥控朝政。",
+        "text": "高欢以大本营晋阳遥控朝政。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 高欢入洛阳立孝武帝检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 高欢入洛阳立孝武帝检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000663,
+    "eventSlug": "southern-northern-dynasties-0532-gao-huan-enters-luoyang"
+  },
+  "3000664": {
+    "id": 5000656,
+    "chronology": [
+      {
+        "marker": "533年 · 起点",
+        "title": "高欢在韩陵山之战中击败尔朱氏联军，尔朱兆自杀，尔朱世隆被杀",
+        "text": "高欢在韩陵山之战中击败尔朱氏联军，尔朱兆自杀，尔朱世隆被杀"
+      },
+      {
+        "marker": "533年 · 第2步",
+        "title": "尔朱氏势力彻底覆灭，高欢完全掌控东魏朝政。",
+        "text": "尔朱氏势力彻底覆灭，高欢完全掌控东魏朝政。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 高欢灭尔朱氏势力检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 高欢灭尔朱氏势力检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000664,
+    "eventSlug": "southern-northern-dynasties-0533-ermin-sima-shouji"
+  },
+  "3000665": {
+    "id": 5000610,
     "chronology": [
       {
         "marker": "534年 · 起点",
@@ -771,11 +2361,273 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000610,
-    "eventId": 3000665
+    "eventId": 3000665,
+    "eventSlug": "southern-northern-dynasties-0534-wei-split"
   },
-  "southern-northern-dynasties-0548-hou-jing-rebellion-from-shouyang": {
-    "id": "southern-northern-dynasties-0548-hou-jing-rebellion-from-shouyang",
+  "3000666": {
+    "id": 5000691,
+    "chronology": [
+      {
+        "marker": "南朝梁大同元年（535年）",
+        "title": "背景",
+        "text": "在南朝梁大同元年（535年）之前，相关各方已在政治、军事或社会层面出现变化，构成了西魏宇文泰行府兵制，整顿关陇军事的历史背景。"
+      },
+      {
+        "marker": "南朝梁大同元年（535年）",
+        "title": "经过",
+        "text": "宇文泰在关中建立府兵系统，以八柱国、十二大将军、二十四开府为核心架构，将关陇豪强和部族武装整合为统一的军事体系；此制成为北周、隋、唐兵制的基础。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝梁大同元年（535年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000666,
+    "eventSlug": "southern-northern-dynasties-0535-west-wei-equal-field"
+  },
+  "3000667": {
+    "id": 5000657,
+    "chronology": [
+      {
+        "marker": "535年 · 起点",
+        "title": "宇文泰在长安拥立元宝炬为西魏文帝，自任丞相、都督中外诸军事",
+        "text": "宇文泰在长安拥立元宝炬为西魏文帝，自任丞相、都督中外诸军事"
+      },
+      {
+        "marker": "535年 · 第2步",
+        "title": "西魏建立，与东魏形成对峙，宇文泰在关中实行改革，奠定北周基础",
+        "text": "西魏建立，与东魏形成对峙，宇文泰在关中实行改革，奠定北周基础。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宇文泰立文帝，西魏建立检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宇文泰立文帝，西魏建立检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000667,
+    "eventSlug": "southern-northern-dynasties-0535-yuwentai-founds-west"
+  },
+  "3000668": {
+    "id": 5000692,
+    "chronology": [
+      {
+        "marker": "南朝梁大同二年（536年）",
+        "title": "背景",
+        "text": "在南朝梁大同二年（536年）之前，相关各方已在政治、军事或社会层面出现变化，构成了苏绰为西魏作六条诏书，治心身敦教化的历史背景。"
+      },
+      {
+        "marker": "南朝梁大同二年（536年）",
+        "title": "经过",
+        "text": "宇文泰令度支尚书苏绰作六条诏书：治心身、敦教化、尽地利、擢贤良、恤狱讼、均赋役；作为地方官员施政的准则，奠定了西魏北周治理关陇的基本方针。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000668,
+    "eventSlug": "southern-northern-dynasties-0536-su-chuo-six-articles"
+  },
+  "3000669": {
+    "id": 5000658,
+    "chronology": [
+      {
+        "marker": "537年 · 起点",
+        "title": "东魏高欢率大军西征，西魏宇文泰在沙苑设伏，以少胜多大破东魏军",
+        "text": "东魏高欢率大军西征，西魏宇文泰在沙苑设伏，以少胜多大破东魏军"
+      },
+      {
+        "marker": "537年 · 第2步",
+        "title": "此役使西魏关中根据地得以巩固，东魏此后对西魏改为守势。",
+        "text": "此役使西魏关中根据地得以巩固，东魏此后对西魏改为守势。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 沙苑之战西魏破东魏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 沙苑之战西魏破东魏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000669,
+    "eventSlug": "southern-northern-dynasties-0537-shayuan-battle"
+  },
+  "3000670": {
+    "id": 5000659,
+    "chronology": [
+      {
+        "marker": "538年 · 起点",
+        "title": "东魏高敖曹、侯景等与西魏军大战于河桥、邙山一带，东魏军获胜",
+        "text": "东魏高敖曹、侯景等与西魏军大战于河桥、邙山一带，东魏军获胜"
+      },
+      {
+        "marker": "538年 · 第2步",
+        "title": "此役后双方进入相持阶段。",
+        "text": "此役后双方进入相持阶段。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 河桥之战东魏攻西魏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 河桥之战东魏攻西魏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000670,
+    "eventSlug": "southern-northern-dynasties-0538-heqiao-battle"
+  },
+  "3000671": {
+    "id": 5000660,
+    "chronology": [
+      {
+        "marker": "543年 · 起点",
+        "title": "东魏高欢与西魏宇文泰大战于邙山，东魏军先胜后败，双方伤亡惨重",
+        "text": "东魏高欢与西魏宇文泰大战于邙山，东魏军先胜后败，双方伤亡惨重"
+      },
+      {
+        "marker": "543年 · 第2步",
+        "title": "西魏府兵精锐损失较大，此后数年无力大规模东进。",
+        "text": "西魏府兵精锐损失较大，此后数年无力大规模东进。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 邙山之战东魏重创西魏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 邙山之战东魏重创西魏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000671,
+    "eventSlug": "southern-northern-dynasties-0543-mangshan-battle"
+  },
+  "3000672": {
+    "id": 5000693,
+    "chronology": [
+      {
+        "marker": "南朝梁大同十年（544年）",
+        "title": "背景",
+        "text": "在南朝梁大同十年（544年）之前，相关各方已在政治、军事或社会层面出现变化，构成了东魏高欢与宇文泰邙山大战后，东西对峙定型的历史背景。"
+      },
+      {
+        "marker": "南朝梁大同十年（544年）",
+        "title": "经过",
+        "text": "沙苑、河桥、邙山诸战后，东西魏均无力吞并对方，双方在黄河、函谷关一线形成长期对峙；各自巩固内部，积蓄力量。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000672,
+    "eventSlug": "southern-northern-dynasties-0544-yuwen-tai-dies"
+  },
+  "3000673": {
+    "id": 5000661,
+    "chronology": [
+      {
+        "marker": "546年 · 起点",
+        "title": "高欢长子高澄继掌东魏朝政，加强对鲜卑贵族的控制，整肃吏治",
+        "text": "高欢长子高澄继掌东魏朝政，加强对鲜卑贵族的控制，整肃吏治"
+      },
+      {
+        "marker": "546年 · 第2步",
+        "title": "高澄在政治上较其父更为严厉，立威揽权。",
+        "text": "高澄在政治上较其父更为严厉，立威揽权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 高澄掌东魏朝政检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 高澄掌东魏朝政检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000673,
+    "eventSlug": "southern-northern-dynasties-0546-gao-cheng-seizes"
+  },
+  "3000674": {
+    "id": 5000710,
+    "chronology": [
+      {
+        "marker": "南朝梁太清元年（547年）",
+        "title": "背景",
+        "text": "在南朝梁太清元年（547年）之前，相关各方已在政治、军事或社会层面出现变化，构成了侯景叛东魏西奔梁，梁朝接纳之的历史背景。"
+      },
+      {
+        "marker": "南朝梁太清元年（547年）",
+        "title": "经过",
+        "text": "东魏侯景与高澄争权失败，以河南十三州降梁；梁武帝萧衍接纳侯景，封河南王，派军北上接应，埋下侯景之乱伏笔。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝梁太清元年（547年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000674,
+    "eventSlug": "southern-northern-dynasties-0547-hou-jing-defects"
+  },
+  "3000675": {
+    "id": 5000611,
     "chronology": [
       {
         "marker": "议和生惧",
@@ -809,11 +2661,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000611,
-    "eventId": 3000675
+    "eventId": 3000675,
+    "eventSlug": "southern-northern-dynasties-0548-hou-jing-rebellion-from-shouyang"
   },
-  "southern-northern-dynasties-0549-hou-jing-siege-jiankang": {
-    "id": "southern-northern-dynasties-0549-hou-jing-siege-jiankang",
+  "3000676": {
+    "id": 5000612,
     "chronology": [
       {
         "marker": "548年末",
@@ -847,11 +2699,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000612,
-    "eventId": 3000676
+    "eventId": 3000676,
+    "eventSlug": "southern-northern-dynasties-0549-hou-jing-siege-jiankang"
   },
-  "southern-northern-dynasties-0550-northern-qi": {
-    "id": "southern-northern-dynasties-0550-northern-qi",
+  "3000677": {
+    "id": 5000613,
     "chronology": [
       {
         "marker": "550年 · 起点",
@@ -880,11 +2732,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000613,
-    "eventId": 3000677
+    "eventId": 3000677,
+    "eventSlug": "southern-northern-dynasties-0550-northern-qi"
   },
-  "southern-northern-dynasties-0554-jiangling": {
-    "id": "southern-northern-dynasties-0554-jiangling",
+  "3000678": {
+    "id": 5000662,
+    "chronology": [
+      {
+        "marker": "552年 · 起点",
+        "title": "北周实际掌权者宇文护因北周孝闵帝宇文觉密谋除己，遂将其废黜并",
+        "text": "北周实际掌权者宇文护因北周孝闵帝宇文觉密谋除己，遂将其废黜并杀害"
+      },
+      {
+        "marker": "552年 · 第2步",
+        "title": "宇文护另立宇文毓为北周明帝，继续专权。",
+        "text": "宇文护另立宇文毓为北周明帝，继续专权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宇文护弑宇文觉检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宇文护弑宇文觉检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000678,
+    "eventSlug": "southern-northern-dynasties-0552-yuwen-jue-killed"
+  },
+  "3000679": {
+    "id": 5000694,
+    "chronology": [
+      {
+        "marker": "南朝梁承圣二年（553年）",
+        "title": "背景",
+        "text": "在南朝梁承圣二年（553年）之前，相关各方已在政治、军事或社会层面出现变化，构成了杨忠破江陵后，西魏尽取汉东之地的历史背景。"
+      },
+      {
+        "marker": "南朝梁承圣二年（553年）",
+        "title": "经过",
+        "text": "西魏攻陷江陵后，杨忠等率军扩展，汉东郡县多降于西魏；西魏疆域向东扩展，与北齐、南梁残余势力接壤。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000679,
+    "eventSlug": "southern-northern-dynasties-0553-longmen-elephants"
+  },
+  "3000680": {
+    "id": 5000614,
     "chronology": [
       {
         "marker": "554年 · 起点",
@@ -913,11 +2821,72 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000614,
-    "eventId": 3000680
+    "eventId": 3000680,
+    "eventSlug": "southern-northern-dynasties-0554-jiangling"
   },
-  "southern-northern-dynasties-0557-chen": {
-    "id": "southern-northern-dynasties-0557-chen",
+  "3000681": {
+    "id": 5000695,
+    "chronology": [
+      {
+        "marker": "南朝梁承圣四年（555年）",
+        "title": "背景",
+        "text": "在南朝梁承圣四年（555年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈霸先杀王僧辩，立梁敬帝的历史背景。"
+      },
+      {
+        "marker": "南朝梁承圣四年（555年）",
+        "title": "经过",
+        "text": "陈霸先因王僧辩迎北齐兵入境之事，发兵袭杀王僧辩；立萧方智为帝（梁敬帝），自为尚书令，掌握朝廷实权。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "南朝梁承圣四年（555年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000681,
+    "eventSlug": "southern-northern-dynasties-0555-chen-baoxian-rises"
+  },
+  "3000682": {
+    "id": 5000663,
+    "chronology": [
+      {
+        "marker": "556年 · 起点",
+        "title": "宇文护毒杀北周明帝宇文毓，立宇文邕为北周武帝",
+        "text": "宇文护毒杀北周明帝宇文毓，立宇文邕为北周武帝"
+      },
+      {
+        "marker": "556年 · 第2步",
+        "title": "宇文邕最初隐忍不发，积蓄力量，等待时机铲除宇文护。",
+        "text": "宇文邕最初隐忍不发，积蓄力量，等待时机铲除宇文护。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宇文护废宇文毓立宇文邕检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宇文护废宇文毓立宇文邕检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000682,
+    "eventSlug": "southern-northern-dynasties-0556-yuwenhu-zhaowudi"
+  },
+  "3000683": {
+    "id": 5000615,
     "chronology": [
       {
         "marker": "557年 · 起点",
@@ -946,11 +2915,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000615,
-    "eventId": 3000683
+    "eventId": 3000683,
+    "eventSlug": "southern-northern-dynasties-0557-chen"
   },
-  "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju": {
-    "id": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju",
+  "3000684": {
+    "id": 5000617,
+    "chronology": [
+      {
+        "marker": "557年 · 起点",
+        "title": "宇文泰去世后宇文护控制西魏朝廷",
+        "text": "宇文泰去世后宇文护控制西魏朝廷。"
+      },
+      {
+        "marker": "557年 · 第2步",
+        "title": "魏恭帝禅位给宇文觉",
+        "text": "魏恭帝禅位给宇文觉。"
+      },
+      {
+        "marker": "557年 · 落点",
+        "title": "北周建立 宇文护长期掌握实际权力",
+        "text": "北周建立，宇文护长期掌握实际权力。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 宇文觉建立北周检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 宇文觉建立北周检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000684,
+    "eventSlug": "southern-northern-dynasties-0557-northern-zhou"
+  },
+  "3000685": {
+    "id": 5000616,
     "chronology": [
       {
         "marker": "557年：缘起",
@@ -984,44 +2986,291 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000616,
-    "eventId": 3000685
+    "eventId": 3000685,
+    "eventSlug": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju"
   },
-  "southern-northern-dynasties-0557-northern-zhou": {
-    "id": "southern-northern-dynasties-0557-northern-zhou",
+  "3000686": {
+    "id": 5000696,
     "chronology": [
       {
-        "marker": "557年 · 起点",
-        "title": "宇文泰去世后宇文护控制西魏朝廷",
-        "text": "宇文泰去世后宇文护控制西魏朝廷。"
+        "marker": "南朝陈天嘉元年之前（约558年）",
+        "title": "背景",
+        "text": "在南朝陈天嘉元年之前（约558年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北齐文宣帝高洋开凿晋阳天龙山石窟的历史背景。"
       },
       {
-        "marker": "557年 · 第2步",
-        "title": "魏恭帝禅位给宇文觉",
-        "text": "魏恭帝禅位给宇文觉。"
-      },
-      {
-        "marker": "557年 · 落点",
-        "title": "北周建立 宇文护长期掌握实际权力",
-        "text": "北周建立，宇文护长期掌握实际权力。"
+        "marker": "南朝陈天嘉元年之前（约558年）",
+        "title": "经过",
+        "text": "北齐文宣帝高洋在晋阳天龙山开凿石窟，天龙山石窟融合东西魏造像风格，成为北齐佛教艺术代表。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
       }
     ],
     "evidence": [
       {
-        "title": "《南史》《北史》 · 宇文觉建立北周检索入口",
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000686,
+    "eventSlug": "southern-northern-dynasties-0558-qi-art"
+  },
+  "3000687": {
+    "id": 5000664,
+    "chronology": [
+      {
+        "marker": "559年 · 起点",
+        "title": "陈霸先去世后，其侄陈蒨即位为陈文帝",
+        "text": "陈霸先去世后，其侄陈蒨即位为陈文帝"
+      },
+      {
+        "marker": "559年 · 第2步",
+        "title": "同年北周武帝宇文邕开始考虑灭佛问题，为后来的大规模灭佛作准备",
+        "text": "同年北周武帝宇文邕开始考虑灭佛问题，为后来的大规模灭佛作准备。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 陈文帝即位与北周灭佛检索入口",
         "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
       },
       {
-        "title": "《资治通鉴·南北朝纪》 · 宇文觉建立北周检索入口",
+        "title": "《资治通鉴·南北朝纪》 · 陈文帝即位与北周灭佛检索入口",
         "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
       }
     ],
     "disputes": [],
-    "detailId": 5000617,
-    "eventId": 3000684
+    "eventId": 3000687,
+    "eventSlug": "southern-northern-dynasties-0559-chenwendi-dies"
   },
-  "southern-northern-dynasties-0573-huainan": {
-    "id": "southern-northern-dynasties-0573-huainan",
+  "3000688": {
+    "id": 5000665,
+    "chronology": [
+      {
+        "marker": "560年 · 起点",
+        "title": "陈朝文帝陈蒨遣使北周通好，双方建立使节往来",
+        "text": "陈朝文帝陈蒨遣使北周通好，双方建立使节往来"
+      },
+      {
+        "marker": "560年 · 第2步",
+        "title": "陈朝借通好之势稳定北方边境，集中力量平定内部割据势力。",
+        "text": "陈朝借通好之势稳定北方边境，集中力量平定内部割据势力。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 陈朝与北周通好检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 陈朝与北周通好检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000688,
+    "eventSlug": "southern-northern-dynasties-0560-yuwenhu-sends-envoy"
+  },
+  "3000689": {
+    "id": 5000697,
+    "chronology": [
+      {
+        "marker": "南朝陈天嘉三年（562年）",
+        "title": "背景",
+        "text": "在南朝陈天嘉三年（562年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北齐武成帝高湛宠信和士开，政治昏暗的历史背景。"
+      },
+      {
+        "marker": "南朝陈天嘉三年（562年）",
+        "title": "经过",
+        "text": "北齐武成帝高湛昏聩不理朝政，宠信和士开、陆令萱等佞臣；北齐政治日趋腐败，国力开始衰退。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000689,
+    "eventSlug": "southern-northern-dynasties-0562-yuyi-arts"
+  },
+  "3000690": {
+    "id": 5000698,
+    "chronology": [
+      {
+        "marker": "南朝陈天嘉四年（563年）",
+        "title": "背景",
+        "text": "在南朝陈天嘉四年（563年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北齐开凿响堂山石窟，佛教艺术鼎盛的历史背景。"
+      },
+      {
+        "marker": "南朝陈天嘉四年（563年）",
+        "title": "经过",
+        "text": "北齐在邺城西南开凿南北响堂山石窟，融合了中原与西域的佛教造像风格，成为北朝晚期佛教艺术的重要遗存。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000690,
+    "eventSlug": "southern-northern-dynasties-0563-wenxuan-buddhist-art"
+  },
+  "3000691": {
+    "id": 5000666,
+    "chronology": [
+      {
+        "marker": "564年 · 起点",
+        "title": "北周武帝宇文邕在含仁殿设伏，杀宇文护于禁中",
+        "text": "北周武帝宇文邕在含仁殿设伏，杀宇文护于禁中"
+      },
+      {
+        "marker": "564年 · 第2步",
+        "title": "宇文邕此后亲掌朝政，推行改革，为后来灭北齐、统一北方奠定基础",
+        "text": "宇文邕此后亲掌朝政，推行改革，为后来灭北齐、统一北方奠定基础。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北周武帝诛杀宇文护检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北周武帝诛杀宇文护检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000691,
+    "eventSlug": "southern-northern-dynasties-0564-yuwenhu-killed"
+  },
+  "3000692": {
+    "id": 5000699,
+    "chronology": [
+      {
+        "marker": "南朝陈天嘉六年（565年）",
+        "title": "背景",
+        "text": "在南朝陈天嘉六年（565年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北周武帝即位初期推行抑佛政策准备的历史背景。"
+      },
+      {
+        "marker": "南朝陈天嘉六年（565年）",
+        "title": "经过",
+        "text": "北周武帝宇文邕即位后，为充实国力，开始讨论释道二教利弊；虽尚未大规模行动，但已为后来的灭佛作思想和政治准备。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000692,
+    "eventSlug": "southern-northern-dynasties-0565-yuwen-yong-reforms"
+  },
+  "3000693": {
+    "id": 5000700,
+    "chronology": [
+      {
+        "marker": "南朝陈太建元年之前（568年）",
+        "title": "背景",
+        "text": "在南朝陈太建元年之前（568年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北周武帝宇文邕推行均田府兵之制的历史背景。"
+      },
+      {
+        "marker": "南朝陈太建元年之前（568年）",
+        "title": "经过",
+        "text": "北周武帝在宇文护被诛后亲政，继续推行均田制和府兵制，吸收汉人入伍，扩大兵源和财政收入，为灭北齐做准备。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000693,
+    "eventSlug": "southern-northern-dynasties-0568-zhou-unification-prep"
+  },
+  "3000694": {
+    "id": 5000701,
+    "chronology": [
+      {
+        "marker": "南朝陈太建二年（570年）",
+        "title": "背景",
+        "text": "在南朝陈太建二年（570年）之前，相关各方已在政治、军事或社会层面出现变化，构成了杨坚女杨丽华被选为北周太子妃的历史背景。"
+      },
+      {
+        "marker": "南朝陈太建二年（570年）",
+        "title": "经过",
+        "text": "杨坚之女杨丽华被选为北周太子宇文赟之妃，杨坚成为皇亲国戚；他在关陇贵族网络中的地位进一步巩固。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000694,
+    "eventSlug": "southern-northern-dynasties-0570-yang-jian-marriage"
+  },
+  "3000695": {
+    "id": 5000667,
+    "chronology": [
+      {
+        "marker": "572年 · 起点",
+        "title": "北周武帝宇文邕下诏禁断佛道二教，命沙门、道士还俗，没收寺院财",
+        "text": "北周武帝宇文邕下诏禁断佛道二教，命沙门、道士还俗，没收寺院财产"
+      },
+      {
+        "marker": "572年 · 第2步",
+        "title": "此次灭佛涉及关陇、河北等地，使北周获得大量劳动力和财政收入。",
+        "text": "此次灭佛涉及关陇、河北等地，使北周获得大量劳动力和财政收入。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北周武帝大规模灭佛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北周武帝大规模灭佛检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000695,
+    "eventSlug": "southern-northern-dynasties-0572-yuwen-buddhist-persecution"
+  },
+  "3000696": {
+    "id": 5000618,
     "chronology": [
       {
         "marker": "573年 · 起点",
@@ -1050,11 +3299,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000618,
-    "eventId": 3000696
+    "eventId": 3000696,
+    "eventSlug": "southern-northern-dynasties-0573-huainan"
   },
-  "southern-northern-dynasties-0577-zhou-qi": {
-    "id": "southern-northern-dynasties-0577-zhou-qi",
+  "3000697": {
+    "id": 5000668,
+    "chronology": [
+      {
+        "marker": "574年 · 起点",
+        "title": "北齐后主高纬宠信陆令萱、和士开等，穷奢极欲，委政佞臣，屠戮宗",
+        "text": "北齐后主高纬宠信陆令萱、和士开等，穷奢极欲，委政佞臣，屠戮宗室忠良"
+      },
+      {
+        "marker": "574年 · 第2步",
+        "title": "北齐政治走向极端腐败，国力迅速衰退。",
+        "text": "北齐政治走向极端腐败，国力迅速衰退。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北齐后主高纬荒政检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北齐后主高纬荒政检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000697,
+    "eventSlug": "southern-northern-dynasties-0574-qi-di-zhi"
+  },
+  "3000698": {
+    "id": 5000702,
+    "chronology": [
+      {
+        "marker": "南朝陈太建六年（574年）",
+        "title": "背景",
+        "text": "在南朝陈太建六年（574年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北周韦孝宽献平齐三策的历史背景。"
+      },
+      {
+        "marker": "南朝陈太建六年（574年）",
+        "title": "经过",
+        "text": "北周名将韦孝宽上陈平齐三策：一为乘隙袭取，二为观望待变，三为长期蚕食；周武帝采纳部分建议，为伐齐制定方略。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000698,
+    "eventSlug": "southern-northern-dynasties-0574-qi-fall-prep"
+  },
+  "3000699": {
+    "id": 5000669,
+    "chronology": [
+      {
+        "marker": "576年 · 起点",
+        "title": "北周武帝宇文邕率军东征，进攻平阳（临汾）",
+        "text": "北周武帝宇文邕率军东征，进攻平阳（临汾）"
+      },
+      {
+        "marker": "576年 · 第2步",
+        "title": "北齐后主高纬率援军至，周军小挫后反攻，大破齐军，进克晋阳。",
+        "text": "北齐后主高纬率援军至，周军小挫后反攻，大破齐军，进克晋阳。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北周伐北齐检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北周伐北齐检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000699,
+    "eventSlug": "southern-northern-dynasties-0576-zhou-conquers-qi-prep"
+  },
+  "3000700": {
+    "id": 5000619,
     "chronology": [
       {
         "marker": "577年 · 起点",
@@ -1083,11 +3416,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000619,
-    "eventId": 3000700
+    "eventId": 3000700,
+    "eventSlug": "southern-northern-dynasties-0577-zhou-qi"
   },
-  "southern-northern-dynasties-0580-yuchi-jiong-rebellion": {
-    "id": "southern-northern-dynasties-0580-yuchi-jiong-rebellion",
+  "3000701": {
+    "id": 5000670,
+    "chronology": [
+      {
+        "marker": "578年 · 起点",
+        "title": "北周武帝宇文邕在北伐突厥途中病亡，太子宇文赟即位为北周宣帝",
+        "text": "北周武帝宇文邕在北伐突厥途中病亡，太子宇文赟即位为北周宣帝"
+      },
+      {
+        "marker": "578年 · 第2步",
+        "title": "宣帝荒淫残暴，不理朝政，北周政治急剧恶化。",
+        "text": "宣帝荒淫残暴，不理朝政，北周政治急剧恶化。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 北周武帝去世与宣帝即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 北周武帝去世与宣帝即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000701,
+    "eventSlug": "southern-northern-dynasties-0578-zhouchandi-dies"
+  },
+  "3000702": {
+    "id": 5000671,
+    "chronology": [
+      {
+        "marker": "579年 · 起点",
+        "title": "北周宣帝宇文赟传位于静帝宇文阐后，宣帝不久病死",
+        "text": "北周宣帝宇文赟传位于静帝宇文阐后，宣帝不久病死"
+      },
+      {
+        "marker": "579年 · 第2步",
+        "title": "杨坚在刘昉、郑译等人帮助下被引入总知中外兵马事，开始掌握北周",
+        "text": "杨坚在刘昉、郑译等人帮助下被引入总知中外兵马事，开始掌握北周实权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 杨坚辅政北周检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 杨坚辅政北周检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000702,
+    "eventSlug": "southern-northern-dynasties-0579-yong-jian-quan"
+  },
+  "3000703": {
+    "id": 5000703,
+    "chronology": [
+      {
+        "marker": "南朝陈太建十二年（580年）",
+        "title": "背景",
+        "text": "在南朝陈太建十二年（580年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈宣帝陈顼去世，陈朝走向衰落的历史背景。"
+      },
+      {
+        "marker": "南朝陈太建十二年（580年）",
+        "title": "经过",
+        "text": "陈宣帝陈顼去世，太子陈叔宝即位；陈朝在内政和边防上开始走下坡路，与隋朝的实力差距日益扩大。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000703,
+    "eventSlug": "southern-northern-dynasties-0580-chen-xuan-di-dies"
+  },
+  "3000704": {
+    "id": 5000620,
     "chronology": [
       {
         "marker": "辅政易权",
@@ -1121,11 +3538,123 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000620,
-    "eventId": 3000704
+    "eventId": 3000704,
+    "eventSlug": "southern-northern-dynasties-0580-yuchi-jiong-rebellion"
   },
-  "southern-northern-dynasties-0588-sui-south": {
-    "id": "southern-northern-dynasties-0588-sui-south",
+  "3000705": {
+    "id": 5000672,
+    "chronology": [
+      {
+        "marker": "582年 · 起点",
+        "title": "陈宣帝陈顼去世，后主陈叔宝即位",
+        "text": "陈宣帝陈顼去世，后主陈叔宝即位"
+      },
+      {
+        "marker": "582年 · 第2步",
+        "title": "同年隋朝已建立，隋文帝杨坚继续巩固统治，北方统一南方的条件日",
+        "text": "同年隋朝已建立，隋文帝杨坚继续巩固统治，北方统一南方的条件日趋成熟。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《南史》《北史》 · 陈朝后主即位与隋文帝登基次年检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
+      },
+      {
+        "title": "《资治通鉴·南北朝纪》 · 陈朝后主即位与隋文帝登基次年检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000705,
+    "eventSlug": "southern-northern-dynasties-0582-yangdi-buddhist-edict"
+  },
+  "3000706": {
+    "id": 5000704,
+    "chronology": [
+      {
+        "marker": "南朝陈太建十五年（583年）",
+        "title": "背景",
+        "text": "在南朝陈太建十五年（583年）之前，相关各方已在政治、军事或社会层面出现变化，构成了隋文帝继续推行新律令与州县改革的历史背景。"
+      },
+      {
+        "marker": "南朝陈太建十五年（583年）",
+        "title": "经过",
+        "text": "隋文帝在统一北方后继续推行开皇律令，改革地方行政，裁并州县，加强中央集权；为日后南伐陈朝奠定制度基础。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000706,
+    "eventSlug": "southern-northern-dynasties-0583-sui-reforms"
+  },
+  "3000707": {
+    "id": 5000705,
+    "chronology": [
+      {
+        "marker": "南朝陈至德三年（585年）",
+        "title": "背景",
+        "text": "在南朝陈至德三年（585年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈朝加强江防，以备隋军南下的历史背景。"
+      },
+      {
+        "marker": "南朝陈至德三年（585年）",
+        "title": "经过",
+        "text": "陈后主陈叔宝在隋军压境之际，沿江部署守军，增修战船；然朝政腐败，边备松弛，难以有效抵御隋军。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000707,
+    "eventSlug": "southern-northern-dynasties-0585-chen-defense"
+  },
+  "3000708": {
+    "id": 5000706,
+    "chronology": [
+      {
+        "marker": "南朝陈至德四年（586年）",
+        "title": "背景",
+        "text": "在南朝陈至德四年（586年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈后主集文学之士于后宫，艳诗之风盛行的历史背景。"
+      },
+      {
+        "marker": "南朝陈至德四年（586年）",
+        "title": "经过",
+        "text": "陈后主陈叔宝集江总、孔范等文学之士于后宫，饮宴赋诗，创作大量宫体诗；文学繁荣与政治腐败形成鲜明对比。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋书》",
+        "url": "https://zh.wikisource.org/zh-hans/宋書"
+      },
+      {
+        "title": "《资治通鉴》",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000708,
+    "eventSlug": "southern-northern-dynasties-0586-chen-literature"
+  },
+  "3000709": {
+    "id": 5000621,
     "chronology": [
       {
         "marker": "588年 · 起点",
@@ -1154,11 +3683,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000621,
-    "eventId": 3000709
+    "eventId": 3000709,
+    "eventSlug": "southern-northern-dynasties-0588-sui-south"
   },
-  "southern-northern-dynasties-0589-chen-fall": {
-    "id": "southern-northern-dynasties-0589-chen-fall",
+  "3000710": {
+    "id": 5000622,
     "chronology": [
       {
         "marker": "589年 · 起点",
@@ -1187,2536 +3716,7 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000622,
-    "eventId": 3000710
-  },
-  "southern-northern-dynasties-0422-wei-invades-song": {
-    "id": "southern-northern-dynasties-0422-wei-invades-song",
-    "chronology": [
-      {
-        "marker": "422年 · 起点",
-        "title": "宋武帝刘裕死后，北魏明元帝拓跋嗣趁机南攻，夺取河南虎牢、滑台",
-        "text": "宋武帝刘裕死后，北魏明元帝拓跋嗣趁机南攻，夺取河南虎牢、滑台等地"
-      },
-      {
-        "marker": "422年 · 第2步",
-        "title": "宋魏之间开始长期的军事对峙，元嘉之治面临北方压力。",
-        "text": "宋魏之间开始长期的军事对峙，元嘉之治面临北方压力。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏攻宋河南，宋魏对峙形成检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏攻宋河南，宋魏对峙形成检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000623,
-    "eventId": 3000591
-  },
-  "southern-northern-dynasties-0424-wen-di-accession": {
-    "id": "southern-northern-dynasties-0424-wen-di-accession",
-    "chronology": [
-      {
-        "marker": "424年 · 起点",
-        "title": "徐羡之、傅亮等废杀少帝刘义符，迎立宜都王刘义隆为宋文帝",
-        "text": "徐羡之、傅亮等废杀少帝刘义符，迎立宜都王刘义隆为宋文帝"
-      },
-      {
-        "marker": "424年 · 第2步",
-        "title": "文帝即位后诛除徐羡之等权臣，亲掌朝政，开启元嘉之治。",
-        "text": "文帝即位后诛除徐羡之等权臣，亲掌朝政，开启元嘉之治。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宋文帝即位与徐羡之废立检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宋文帝即位与徐羡之废立检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000624,
-    "eventId": 3000593
-  },
-  "southern-northern-dynasties-0426-taiwei-destroys-xia": {
-    "id": "southern-northern-dynasties-0426-taiwei-destroys-xia",
-    "chronology": [
-      {
-        "marker": "426年 · 起点",
-        "title": "北魏太武帝拓跋焘亲征胡夏，攻破统万城，夏主赫连昌出逃后被俘",
-        "text": "北魏太武帝拓跋焘亲征胡夏，攻破统万城，夏主赫连昌出逃后被俘"
-      },
-      {
-        "marker": "426年 · 第2步",
-        "title": "胡夏残余势力由其弟赫连定维持。",
-        "text": "胡夏残余势力由其弟赫连定维持。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏灭胡夏，取统万检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏灭胡夏，取统万检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000625,
-    "eventId": 3000594
-  },
-  "southern-northern-dynasties-0428-taiwei-attacks-song": {
-    "id": "southern-northern-dynasties-0428-taiwei-attacks-song",
-    "chronology": [
-      {
-        "marker": "428年 · 起点",
-        "title": "北魏在灭夏之后继续南进，攻掠宋淮北州郡",
-        "text": "北魏在灭夏之后继续南进，攻掠宋淮北州郡"
-      },
-      {
-        "marker": "428年 · 第2步",
-        "title": "宋文帝遣军抵御，双方在淮北展开拉锯战。",
-        "text": "宋文帝遣军抵御，双方在淮北展开拉锯战。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏攻宋淮北检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏攻宋淮北检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000626,
-    "eventId": 3000595
-  },
-  "southern-northern-dynasties-0430-yuanjia-northern": {
-    "id": "southern-northern-dynasties-0430-yuanjia-northern",
-    "chronology": [
-      {
-        "marker": "430年 · 起点",
-        "title": "宋文帝趁北魏与柔然交战，遣彦之等北伐争夺河南",
-        "text": "宋文帝趁北魏与柔然交战，遣彦之等北伐争夺河南"
-      },
-      {
-        "marker": "430年 · 第2步",
-        "title": "北魏采取战略后退策略，入冬反攻，宋军大败，滑台、虎牢等要地重",
-        "text": "北魏采取战略后退策略，入冬反攻，宋军大败，滑台、虎牢等要地重新失守。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宋文帝元嘉北伐失败检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宋文帝元嘉北伐失败检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000627,
-    "eventId": 3000599
-  },
-  "southern-northern-dynasties-0445-taiwei-dunhuang": {
-    "id": "southern-northern-dynasties-0445-taiwei-dunhuang",
-    "chronology": [
-      {
-        "marker": "445年 · 起点",
-        "title": "北魏在统一河西后继续经营西域，遣使招抚西域诸国",
-        "text": "北魏在统一河西后继续经营西域，遣使招抚西域诸国"
-      },
-      {
-        "marker": "445年 · 第2步",
-        "title": "北魏控制了从河西走廊到西域的交通通道，加强了与中亚诸国的联系",
-        "text": "北魏控制了从河西走廊到西域的交通通道，加强了与中亚诸国的联系。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏控制西域通道检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏控制西域通道检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000628,
-    "eventId": 3000603
-  },
-  "southern-northern-dynasties-0446-taiwei-buddhist-persecution": {
-    "id": "southern-northern-dynasties-0446-taiwei-buddhist-persecution",
-    "chronology": [
-      {
-        "marker": "446年 · 起点",
-        "title": "太武帝在长安寺院中发现兵器、酿酒具及州郡富人寄存财物，加之崔",
-        "text": "太武帝在长安寺院中发现兵器、酿酒具及州郡富人寄存财物，加之崔浩、寇谦之等人的影响，遂下诏诛杀沙门、毁佛像佛经"
-      },
-      {
-        "marker": "446年 · 第2步",
-        "title": "此次灭佛使佛教遭受沉重打击，至文成帝即位后才逐渐恢复。",
-        "text": "此次灭佛使佛教遭受沉重打击，至文成帝即位后才逐渐恢复。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏太武帝灭佛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏太武帝灭佛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000629,
-    "eventId": 3000604
-  },
-  "southern-northern-dynasties-0451-song-wei-war": {
-    "id": "southern-northern-dynasties-0451-song-wei-war",
-    "chronology": [
-      {
-        "marker": "451年 · 起点",
-        "title": "北魏太武帝亲率大军南侵，长驱直进至长江北岸瓜步山，建屋设籍，",
-        "text": "北魏太武帝亲率大军南侵，长驱直进至长江北岸瓜步山，建屋设籍，声言渡江"
-      },
-      {
-        "marker": "451年 · 第2步",
-        "title": "宋文帝大恐，内外戒严",
-        "text": "宋文帝大恐，内外戒严"
-      },
-      {
-        "marker": "451年 · 落点",
-        "title": "魏军因缺乏水师且疫病流行，不久北撤。",
-        "text": "魏军因缺乏水师且疫病流行，不久北撤。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏南征至瓜步，宋境震动检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏南征至瓜步，宋境震动检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000630,
-    "eventId": 3000606
-  },
-  "southern-northern-dynasties-0455-shenyoung-fanyin": {
-    "id": "southern-northern-dynasties-0455-shenyoung-fanyin",
-    "chronology": [
-      {
-        "marker": "455年 · 起点",
-        "title": "孝武帝刘骏猜忌竟陵王刘诞，刘诞在广陵起兵反叛",
-        "text": "孝武帝刘骏猜忌竟陵王刘诞，刘诞在广陵起兵反叛"
-      },
-      {
-        "marker": "455年 · 第2步",
-        "title": "孝武帝遣沈庆之率军讨伐，广陵城破，刘诞被杀。",
-        "text": "孝武帝遣沈庆之率军讨伐，广陵城破，刘诞被杀。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 刘宋竟陵王刘诞据广陵反检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 刘宋竟陵王刘诞据广陵反检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000631,
-    "eventId": 3000609
-  },
-  "southern-northern-dynasties-0460-xue-andeng-rebellion": {
-    "id": "southern-northern-dynasties-0460-xue-andeng-rebellion",
-    "chronology": [
-      {
-        "marker": "460年 · 起点",
-        "title": "宋孝武帝统治后期，赋役繁重、刑法严酷，徐州一带发生民变",
-        "text": "宋孝武帝统治后期，赋役繁重、刑法严酷，徐州一带发生民变"
-      },
-      {
-        "marker": "460年 · 第2步",
-        "title": "刘宋内政动荡加剧，为后续的宗室内乱埋下隐患。",
-        "text": "刘宋内政动荡加剧，为后续的宗室内乱埋下隐患。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 徐州民变与宋内政不稳检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 徐州民变与宋内政不稳检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000632,
-    "eventId": 3000611
-  },
-  "southern-northern-dynasties-0467-song-yu-fanyin": {
-    "id": "southern-northern-dynasties-0467-song-yu-fanyin",
-    "chronology": [
-      {
-        "marker": "467年 · 起点",
-        "title": "晋安王子勋之乱后，宋廷内政混乱，北魏趁机攻取淮北四州（青、冀",
-        "text": "晋安王子勋之乱后，宋廷内政混乱，北魏趁机攻取淮北四州（青、冀、徐、兖）"
-      },
-      {
-        "marker": "467年 · 第2步",
-        "title": "刘宋从此失去淮河以北全部领土，南北分界线退至淮河。",
-        "text": "刘宋从此失去淮河以北全部领土，南北分界线退至淮河。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宋明帝失淮北四州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宋明帝失淮北四州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000633,
-    "eventId": 3000615
-  },
-  "southern-northern-dynasties-0470-song-yu-decline": {
-    "id": "southern-northern-dynasties-0470-song-yu-decline",
-    "chronology": [
-      {
-        "marker": "470年 · 起点",
-        "title": "宋明帝刘彧去世，长子刘昱即位为后废帝",
-        "text": "宋明帝刘彧去世，长子刘昱即位为后废帝"
-      },
-      {
-        "marker": "470年 · 第2步",
-        "title": "刘昱生性暴虐，朝政更加混乱，萧道成逐步掌握禁军，为代宋建齐铺",
-        "text": "刘昱生性暴虐，朝政更加混乱，萧道成逐步掌握禁军，为代宋建齐铺路。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宋明帝刘彧去世与刘昱即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宋明帝刘彧去世与刘昱即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000634,
-    "eventId": 3000617
-  },
-  "southern-northern-dynasties-0476-feng-xianwen-dies": {
-    "id": "southern-northern-dynasties-0476-feng-xianwen-dies",
-    "chronology": [
-      {
-        "marker": "476年 · 起点",
-        "title": "北魏冯太后因献文帝拓跋弘有意传位皇子拓跋宏，遂将其毒杀",
-        "text": "北魏冯太后因献文帝拓跋弘有意传位皇子拓跋宏，遂将其毒杀"
-      },
-      {
-        "marker": "476年 · 第2步",
-        "title": "冯太后以太皇太后身份临朝称制，继续掌控北魏朝政。",
-        "text": "冯太后以太皇太后身份临朝称制，继续掌控北魏朝政。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏冯太后毒死献文帝检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏冯太后毒死献文帝检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000635,
-    "eventId": 3000621
-  },
-  "southern-northern-dynasties-0477-xiao-daocheng-coup": {
-    "id": "southern-northern-dynasties-0477-xiao-daocheng-coup",
-    "chronology": [
-      {
-        "marker": "477年 · 起点",
-        "title": "萧道成与左右谋杀后废帝刘昱，迎立安成王刘准为宋顺帝",
-        "text": "萧道成与左右谋杀后废帝刘昱，迎立安成王刘准为宋顺帝"
-      },
-      {
-        "marker": "477年 · 第2步",
-        "title": "萧道成由此独揽朝政，为其后篡宋建齐铺平了道路。",
-        "text": "萧道成独揽朝政，为其后篡宋建齐铺平了道路。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 萧道成废刘昱并立刘准检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 萧道成废刘昱并立刘准检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000636,
-    "eventId": 3000622
-  },
-  "southern-northern-dynasties-0484-salary-reform": {
-    "id": "southern-northern-dynasties-0484-salary-reform",
-    "chronology": [
-      {
-        "marker": "484年 · 起点",
-        "title": "北魏孝文帝颁行俸禄制，规定百官按品级领取俸禄，同时严禁官员在",
-        "text": "北魏孝文帝颁行俸禄制，规定百官按品级领取俸禄，同时严禁官员在俸禄之外贪赃"
-      },
-      {
-        "marker": "484年 · 第2步",
-        "title": "此举整顿了北魏吏治，减少了地方官员对百姓的盘剥。",
-        "text": "此举整顿了北魏吏治，减少了地方官员对百姓的盘剥。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏实行俸禄制检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏实行俸禄制检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000637,
-    "eventId": 3000625
-  },
-  "southern-northern-dynasties-0490-feng-huang-death": {
-    "id": "southern-northern-dynasties-0490-feng-huang-death",
-    "chronology": [
-      {
-        "marker": "490年 · 起点",
-        "title": "北魏冯太皇太后去世，孝文帝拓跋宏开始亲政",
-        "text": "北魏冯太皇太后去世，孝文帝拓跋宏开始亲政"
-      },
-      {
-        "marker": "490年 · 第2步",
-        "title": "孝文帝随即开始全面推行汉化改革，迁都洛阳、改姓氏、易服制等一",
-        "text": "孝文帝随即开始全面推行汉化改革，迁都洛阳、改姓氏、易服制等一系列措施在此后数年间相继实施。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 冯太后去世，孝文帝亲政检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 冯太后去世，孝文帝亲政检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000638,
-    "eventId": 3000629
-  },
-  "southern-northern-dynasties-0495-xiaowen-language": {
-    "id": "southern-northern-dynasties-0495-xiaowen-language",
-    "chronology": [
-      {
-        "marker": "495年 · 起点",
-        "title": "北魏孝文帝下诏禁止在朝堂使用鲜卑语，要求改说汉话",
-        "text": "北魏孝文帝下诏禁止在朝堂使用鲜卑语，要求改说汉话"
-      },
-      {
-        "marker": "495年 · 第2步",
-        "title": "同时禁穿鲜卑服装，改着汉式衣冠",
-        "text": "同时禁穿鲜卑服装，改着汉式衣冠"
-      },
-      {
-        "marker": "495年 · 落点",
-        "title": "此举在鲜卑贵族中引起强烈争议。",
-        "text": "此举在鲜卑贵族中引起强烈争议。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 孝文帝禁胡语胡服检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 孝文帝禁胡语胡服检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000639,
-    "eventId": 3000633
-  },
-  "southern-northern-dynasties-0496-xiaowen-surnames": {
-    "id": "southern-northern-dynasties-0496-xiaowen-surnames",
-    "chronology": [
-      {
-        "marker": "496年 · 起点",
-        "title": "孝文帝将鲜卑贵族姓氏改为汉姓（如拓跋改元、独孤改刘等），并依",
-        "text": "孝文帝将鲜卑贵族姓氏改为汉姓（如拓跋改元、独孤改刘等），并依据官品和世代确定姓族等级"
-      },
-      {
-        "marker": "496年 · 第2步",
-        "title": "此举加速了鲜卑上层与汉人士族的融合。",
-        "text": "此举加速了鲜卑上层与汉人士族的融合。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 孝文帝定姓族与鲜卑姓改汉姓检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 孝文帝定姓族与鲜卑姓改汉姓检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000640,
-    "eventId": 3000634
-  },
-  "southern-northern-dynasties-0497-xiaowen-crown-prince": {
-    "id": "southern-northern-dynasties-0497-xiaowen-crown-prince",
-    "chronology": [
-      {
-        "marker": "497年 · 起点",
-        "title": "孝文帝太子元恂不喜洛阳炎热，私逃平城谋反，被孝文帝发现后废为",
-        "text": "孝文帝太子元恂不喜洛阳炎热，私逃平城谋反，被孝文帝发现后废为庶人"
-      },
-      {
-        "marker": "497年 · 第2步",
-        "title": "元恂后被赐死，反映了汉化改革在鲜卑旧贵族中遭遇的阻力。",
-        "text": "元恂后被赐死，反映了汉化改革在鲜卑旧贵族中遭遇的阻力。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 太子元恂谋反被废检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 太子元恂谋反被废检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000641,
-    "eventId": 3000635
-  },
-  "southern-northern-dynasties-0499-xiaowen-dies": {
-    "id": "southern-northern-dynasties-0499-xiaowen-dies",
-    "chronology": [
-      {
-        "marker": "499年 · 起点",
-        "title": "孝文帝拓跋宏在南伐途中病逝于谷塘原，太子元恪即位为宣武帝",
-        "text": "孝文帝拓跋宏在南伐途中病逝于谷塘原，太子元恪即位为宣武帝"
-      },
-      {
-        "marker": "499年 · 第2步",
-        "title": "孝文帝的汉化改革由其继承者继续推进，但政治已开始趋于保守。",
-        "text": "孝文帝的汉化改革由其继承者继续推进，但政治已开始趋于保守。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 孝文帝崩，宣武帝即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 孝文帝崩，宣武帝即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000642,
-    "eventId": 3000637
-  },
-  "southern-northern-dynasties-0500-xuanwu-accession": {
-    "id": "southern-northern-dynasties-0500-xuanwu-accession",
-    "chronology": [
-      {
-        "marker": "500年 · 起点",
-        "title": "北魏宣武帝元恪即位后，宠信外戚高肇，排斥宗室",
-        "text": "北魏宣武帝元恪即位后，宠信外戚高肇，排斥宗室"
-      },
-      {
-        "marker": "500年 · 第2步",
-        "title": "朝政保守化，对南朝军事由攻势转为守势，北魏政治开始走下坡路。",
-        "text": "朝政保守化，对南朝军事由攻势转为守势，北魏政治开始走下坡路。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏宣武帝即位与朝政保守化检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏宣武帝即位与朝政保守化检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000643,
-    "eventId": 3000638
-  },
-  "southern-northern-dynasties-0503-peishu-yansong": {
-    "id": "southern-northern-dynasties-0503-peishu-yansong",
-    "chronology": [
-      {
-        "marker": "503年 · 起点",
-        "title": "北魏遣军攻取梁汉中地区，梁军败退",
-        "text": "北魏遣军攻取梁汉中地区，梁军败退"
-      },
-      {
-        "marker": "503年 · 第2步",
-        "title": "汉中入魏，梁州北部边防压力增大。",
-        "text": "汉中入魏，梁州北部边防压力增大。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏攻梁汉中检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏攻梁汉中检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000644,
-    "eventId": 3000641
-  },
-  "southern-northern-dynasties-0505-liang-counterattack": {
-    "id": "southern-northern-dynasties-0505-liang-counterattack",
-    "chronology": [
-      {
-        "marker": "505年 · 起点",
-        "title": "梁武帝萧衍命临川王萧宏统兵北伐，进屯洛口",
-        "text": "梁武帝萧衍命临川王萧宏统兵北伐，进屯洛口"
-      },
-      {
-        "marker": "505年 · 第2步",
-        "title": "梁军因萧宏怯懦指挥无方，夜遇暴风雨，惊溃而还。",
-        "text": "梁军因萧宏怯懦指挥无方，夜遇暴风雨，惊溃而还。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 梁武帝北伐检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 梁武帝北伐检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000645,
-    "eventId": 3000643
-  },
-  "southern-northern-dynasties-0513-liang-zhongli": {
-    "id": "southern-northern-dynasties-0513-liang-zhongli",
-    "chronology": [
-      {
-        "marker": "513年 · 起点",
-        "title": "北魏中山王元英围钟离，梁遣豫州刺史韦睿与曹景宗等率军救援",
-        "text": "北魏中山王元英围钟离，梁遣豫州刺史韦睿与曹景宗等率军救援"
-      },
-      {
-        "marker": "513年 · 第2步",
-        "title": "韦睿利用淮水暴涨，以火攻烧毁魏军浮桥，魏军大溃，钟围得解。",
-        "text": "韦睿利用淮水暴涨，以火攻烧毁魏军浮桥，魏军大溃，钟围得解。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 韦睿救钟离检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 韦睿救钟离检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000646,
-    "eventId": 3000647
-  },
-  "southern-northern-dynasties-0516-shizong-yuanke": {
-    "id": "southern-northern-dynasties-0516-shizong-yuanke",
-    "chronology": [
-      {
-        "marker": "516年 · 起点",
-        "title": "北魏宣武帝时期，宦官刘腾与元怿（宣武帝弟）争权，刘腾设计陷害",
-        "text": "北魏宣武帝时期，宦官刘腾与元怿（宣武帝弟）争权，刘腾设计陷害元怿致死"
-      },
-      {
-        "marker": "516年 · 第2步",
-        "title": "朝政日益腐败，统治集团内部矛盾加深。",
-        "text": "朝政日益腐败，统治集团内部矛盾加深。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北魏朝政腐败，元怿被诛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北魏朝政腐败，元怿被诛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000647,
-    "eventId": 3000650
-  },
-  "southern-northern-dynasties-0518-zhang-zhongyu": {
-    "id": "southern-northern-dynasties-0518-zhang-zhongyu",
-    "chronology": [
-      {
-        "marker": "518年 · 起点",
-        "title": "北魏张仲瑀上疏建议改革选官、限制武人仕途，引起羽林军和虎贲军",
-        "text": "北魏张仲瑀上疏建议改革选官、限制武人仕途，引起羽林军和虎贲军武人的强烈不满"
-      },
-      {
-        "marker": "518年 · 第2步",
-        "title": "武人烧死张仲瑀父兄，官府竟不敢深究。",
-        "text": "武人烧死张仲瑀父兄，官府竟不敢深究。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 张仲瑀上疏引发羽林军暴动检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 张仲瑀上疏引发羽林军暴动检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000648,
-    "eventId": 3000651
-  },
-  "southern-northern-dynasties-0520-yuan-cha-coup": {
-    "id": "southern-northern-dynasties-0520-yuan-cha-coup",
-    "chronology": [
-      {
-        "marker": "520年 · 起点",
-        "title": "北魏领军元叉与宦官刘腾发动政变，囚禁胡太后于北宫，杀元怿",
-        "text": "北魏领军元叉与宦官刘腾发动政变，囚禁胡太后于北宫，杀元怿"
-      },
-      {
-        "marker": "520年 · 第2步",
-        "title": "此后元叉与刘腾共专朝政，北魏政治更加昏暗。",
-        "text": "此后元叉与刘腾共专朝政，北魏政治更加昏暗。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 元叉发动政变囚禁胡太后检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 元叉发动政变囚禁胡太后检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000649,
-    "eventId": 3000652
-  },
-  "southern-northern-dynasties-0524-hu-tai-returns": {
-    "id": "southern-northern-dynasties-0524-hu-tai-returns",
-    "chronology": [
-      {
-        "marker": "524年 · 起点",
-        "title": "北魏胡太后趁刘腾已死，联合高阳王元雍等发动政变，诛杀元叉，重",
-        "text": "北魏胡太后趁刘腾已死，联合高阳王元雍等发动政变，诛杀元叉，重新临朝听政"
-      },
-      {
-        "marker": "524年 · 第2步",
-        "title": "胡太后复辟后政治更加荒淫腐败，国力日衰。",
-        "text": "胡太后复辟后政治更加荒淫腐败，国力日衰。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 胡太后复辟，元叉被诛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 胡太后复辟，元叉被诛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000650,
-    "eventId": 3000654
-  },
-  "southern-northern-dynasties-0525-dulu-zhou-rebellion": {
-    "id": "southern-northern-dynasties-0525-dulu-zhou-rebellion",
-    "chronology": [
-      {
-        "marker": "525年 · 起点",
-        "title": "杜洛周在上谷起兵",
-        "text": "六镇起义失败后，柔玄镇民杜周率流民在上谷（今河北怀来）起兵，随后与鲜于修礼等部汇合，攻掠河北诸郡。"
-      },
-      {
-        "marker": "525年 · 落点",
-        "title": "杜洛周在上谷起兵",
-        "text": "六镇起义失败后，柔玄镇民杜周率流民在上谷（今河北怀来）起兵，随后与鲜于修礼等部汇合，攻掠河北诸郡。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 杜洛周在上谷起兵检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 杜洛周在上谷起兵检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000651,
-    "eventId": 3000655
-  },
-  "southern-northern-dynasties-0526-erzhu-rong-power": {
-    "id": "southern-northern-dynasties-0526-erzhu-rong-power",
-    "chronology": [
-      {
-        "marker": "526年 · 起点",
-        "title": "尔朱荣崛起于秀容",
-        "text": "契胡首领尔朱荣在秀容（山西朔州）拥有部落武装，趁六镇起义后的混乱扩张势力，成为北方重要的军事力量。"
-      },
-      {
-        "marker": "526年 · 落点",
-        "title": "尔朱荣崛起于秀容",
-        "text": "契胡首领尔朱荣在秀容（山西朔州）拥有部落武装，趁六镇起义后的混乱扩张势力，成为北方重要的军事力量。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 尔朱荣崛起于秀容检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 尔朱荣崛起于秀容检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000652,
-    "eventId": 3000656
-  },
-  "southern-northern-dynasties-0527-liang-civil-conflict": {
-    "id": "southern-northern-dynasties-0527-liang-civil-conflict",
-    "chronology": [
-      {
-        "marker": "527年 · 起点",
-        "title": "梁朝边境告急与六镇余波",
-        "text": "杜洛周、葛荣等部在河北持续攻掠，梁朝虽未直接卷入北方战乱，但大量北方流民南徙给梁朝边防和安置带来压力。"
-      },
-      {
-        "marker": "527年 · 落点",
-        "title": "梁朝边境告急与六镇余波",
-        "text": "杜洛周、葛荣等部在河北持续攻掠，梁朝虽未直接卷入北方战乱，但大量北方流民南徙给梁朝边防和安置带来压力。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 梁朝边境告急与六镇余波检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 梁朝边境告急与六镇余波检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000653,
-    "eventId": 3000658
-  },
-  "southern-northern-dynasties-0530-zhuangdi-kills-erzhu": {
-    "id": "southern-northern-dynasties-0530-zhuangdi-kills-erzhu",
-    "chronology": [
-      {
-        "marker": "530年 · 起点",
-        "title": "北魏孝庄帝元子攸诱尔朱荣、元天穆入宫，亲手将荣杀死于明光殿",
-        "text": "北魏孝庄帝元子攸诱尔朱荣、元天穆入宫，亲手将荣杀死于明光殿"
-      },
-      {
-        "marker": "530年 · 第2步",
-        "title": "尔朱荣余部尔朱世隆、尔朱兆等攻入洛阳，杀孝庄帝。",
-        "text": "尔朱荣余部尔朱世隆、尔朱兆等攻入洛阳，杀孝庄帝。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 孝庄帝诛杀尔朱荣检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 孝庄帝诛杀尔朱荣检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000654,
-    "eventId": 3000661
-  },
-  "southern-northern-dynasties-0532-gao-huan-enters-luoyang": {
-    "id": "southern-northern-dynasties-0532-gao-huan-enters-luoyang",
-    "chronology": [
-      {
-        "marker": "532年 · 起点",
-        "title": "高欢击败尔朱氏余党后进入洛阳，立元修为孝武帝，高欢自任大丞相",
-        "text": "高欢击败尔朱氏余党后进入洛阳，立元修为孝武帝，高欢自任大丞相、天柱大将军，掌握东魏实际权力"
-      },
-      {
-        "marker": "532年 · 第2步",
-        "title": "高欢以大本营晋阳遥控朝政。",
-        "text": "高欢以大本营晋阳遥控朝政。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 高欢入洛阳立孝武帝检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 高欢入洛阳立孝武帝检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000655,
-    "eventId": 3000663
-  },
-  "southern-northern-dynasties-0533-ermin-sima-shouji": {
-    "id": "southern-northern-dynasties-0533-ermin-sima-shouji",
-    "chronology": [
-      {
-        "marker": "533年 · 起点",
-        "title": "高欢在韩陵山之战中击败尔朱氏联军，尔朱兆自杀，尔朱世隆被杀",
-        "text": "高欢在韩陵山之战中击败尔朱氏联军，尔朱兆自杀，尔朱世隆被杀"
-      },
-      {
-        "marker": "533年 · 第2步",
-        "title": "尔朱氏势力彻底覆灭，高欢完全掌控东魏朝政。",
-        "text": "尔朱氏势力彻底覆灭，高欢完全掌控东魏朝政。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 高欢灭尔朱氏势力检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 高欢灭尔朱氏势力检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000656,
-    "eventId": 3000664
-  },
-  "southern-northern-dynasties-0535-yuwentai-founds-west": {
-    "id": "southern-northern-dynasties-0535-yuwentai-founds-west",
-    "chronology": [
-      {
-        "marker": "535年 · 起点",
-        "title": "宇文泰在长安拥立元宝炬为西魏文帝，自任丞相、都督中外诸军事",
-        "text": "宇文泰在长安拥立元宝炬为西魏文帝，自任丞相、都督中外诸军事"
-      },
-      {
-        "marker": "535年 · 第2步",
-        "title": "西魏建立，与东魏形成对峙，宇文泰在关中实行改革，奠定北周基础",
-        "text": "西魏建立，与东魏形成对峙，宇文泰在关中实行改革，奠定北周基础。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宇文泰立文帝，西魏建立检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宇文泰立文帝，西魏建立检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000657,
-    "eventId": 3000667
-  },
-  "southern-northern-dynasties-0537-shayuan-battle": {
-    "id": "southern-northern-dynasties-0537-shayuan-battle",
-    "chronology": [
-      {
-        "marker": "537年 · 起点",
-        "title": "东魏高欢率大军西征，西魏宇文泰在沙苑设伏，以少胜多大破东魏军",
-        "text": "东魏高欢率大军西征，西魏宇文泰在沙苑设伏，以少胜多大破东魏军"
-      },
-      {
-        "marker": "537年 · 第2步",
-        "title": "此役使西魏关中根据地得以巩固，东魏此后对西魏改为守势。",
-        "text": "此役使西魏关中根据地得以巩固，东魏此后对西魏改为守势。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 沙苑之战西魏破东魏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 沙苑之战西魏破东魏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000658,
-    "eventId": 3000669
-  },
-  "southern-northern-dynasties-0538-heqiao-battle": {
-    "id": "southern-northern-dynasties-0538-heqiao-battle",
-    "chronology": [
-      {
-        "marker": "538年 · 起点",
-        "title": "东魏高敖曹、侯景等与西魏军大战于河桥、邙山一带，东魏军获胜",
-        "text": "东魏高敖曹、侯景等与西魏军大战于河桥、邙山一带，东魏军获胜"
-      },
-      {
-        "marker": "538年 · 第2步",
-        "title": "此役后双方进入相持阶段。",
-        "text": "此役后双方进入相持阶段。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 河桥之战东魏攻西魏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 河桥之战东魏攻西魏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000659,
-    "eventId": 3000670
-  },
-  "southern-northern-dynasties-0543-mangshan-battle": {
-    "id": "southern-northern-dynasties-0543-mangshan-battle",
-    "chronology": [
-      {
-        "marker": "543年 · 起点",
-        "title": "东魏高欢与西魏宇文泰大战于邙山，东魏军先胜后败，双方伤亡惨重",
-        "text": "东魏高欢与西魏宇文泰大战于邙山，东魏军先胜后败，双方伤亡惨重"
-      },
-      {
-        "marker": "543年 · 第2步",
-        "title": "西魏府兵精锐损失较大，此后数年无力大规模东进。",
-        "text": "西魏府兵精锐损失较大，此后数年无力大规模东进。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 邙山之战东魏重创西魏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 邙山之战东魏重创西魏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000660,
-    "eventId": 3000671
-  },
-  "southern-northern-dynasties-0546-gao-cheng-seizes": {
-    "id": "southern-northern-dynasties-0546-gao-cheng-seizes",
-    "chronology": [
-      {
-        "marker": "546年 · 起点",
-        "title": "高欢长子高澄继掌东魏朝政，加强对鲜卑贵族的控制，整肃吏治",
-        "text": "高欢长子高澄继掌东魏朝政，加强对鲜卑贵族的控制，整肃吏治"
-      },
-      {
-        "marker": "546年 · 第2步",
-        "title": "高澄在政治上较其父更为严厉，立威揽权。",
-        "text": "高澄在政治上较其父更为严厉，立威揽权。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 高澄掌东魏朝政检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 高澄掌东魏朝政检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000661,
-    "eventId": 3000673
-  },
-  "southern-northern-dynasties-0552-yuwen-jue-killed": {
-    "id": "southern-northern-dynasties-0552-yuwen-jue-killed",
-    "chronology": [
-      {
-        "marker": "552年 · 起点",
-        "title": "北周实际掌权者宇文护因北周孝闵帝宇文觉密谋除己，遂将其废黜并",
-        "text": "北周实际掌权者宇文护因北周孝闵帝宇文觉密谋除己，遂将其废黜并杀害"
-      },
-      {
-        "marker": "552年 · 第2步",
-        "title": "宇文护另立宇文毓为北周明帝，继续专权。",
-        "text": "宇文护另立宇文毓为北周明帝，继续专权。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宇文护弑宇文觉检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宇文护弑宇文觉检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000662,
-    "eventId": 3000678
-  },
-  "southern-northern-dynasties-0556-yuwenhu-zhaowudi": {
-    "id": "southern-northern-dynasties-0556-yuwenhu-zhaowudi",
-    "chronology": [
-      {
-        "marker": "556年 · 起点",
-        "title": "宇文护毒杀北周明帝宇文毓，立宇文邕为北周武帝",
-        "text": "宇文护毒杀北周明帝宇文毓，立宇文邕为北周武帝"
-      },
-      {
-        "marker": "556年 · 第2步",
-        "title": "宇文邕最初隐忍不发，积蓄力量，等待时机铲除宇文护。",
-        "text": "宇文邕最初隐忍不发，积蓄力量，等待时机铲除宇文护。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 宇文护废宇文毓立宇文邕检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 宇文护废宇文毓立宇文邕检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000663,
-    "eventId": 3000682
-  },
-  "southern-northern-dynasties-0559-chenwendi-dies": {
-    "id": "southern-northern-dynasties-0559-chenwendi-dies",
-    "chronology": [
-      {
-        "marker": "559年 · 起点",
-        "title": "陈霸先去世后，其侄陈蒨即位为陈文帝",
-        "text": "陈霸先去世后，其侄陈蒨即位为陈文帝"
-      },
-      {
-        "marker": "559年 · 第2步",
-        "title": "同年北周武帝宇文邕开始考虑灭佛问题，为后来的大规模灭佛作准备",
-        "text": "同年北周武帝宇文邕开始考虑灭佛问题，为后来的大规模灭佛作准备。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 陈文帝即位与北周灭佛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 陈文帝即位与北周灭佛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000664,
-    "eventId": 3000687
-  },
-  "southern-northern-dynasties-0560-yuwenhu-sends-envoy": {
-    "id": "southern-northern-dynasties-0560-yuwenhu-sends-envoy",
-    "chronology": [
-      {
-        "marker": "560年 · 起点",
-        "title": "陈朝文帝陈蒨遣使北周通好，双方建立使节往来",
-        "text": "陈朝文帝陈蒨遣使北周通好，双方建立使节往来"
-      },
-      {
-        "marker": "560年 · 第2步",
-        "title": "陈朝借通好之势稳定北方边境，集中力量平定内部割据势力。",
-        "text": "陈朝借通好之势稳定北方边境，集中力量平定内部割据势力。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 陈朝与北周通好检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 陈朝与北周通好检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000665,
-    "eventId": 3000688
-  },
-  "southern-northern-dynasties-0564-yuwenhu-killed": {
-    "id": "southern-northern-dynasties-0564-yuwenhu-killed",
-    "chronology": [
-      {
-        "marker": "564年 · 起点",
-        "title": "北周武帝宇文邕在含仁殿设伏，杀宇文护于禁中",
-        "text": "北周武帝宇文邕在含仁殿设伏，杀宇文护于禁中"
-      },
-      {
-        "marker": "564年 · 第2步",
-        "title": "宇文邕此后亲掌朝政，推行改革，为后来灭北齐、统一北方奠定基础",
-        "text": "宇文邕此后亲掌朝政，推行改革，为后来灭北齐、统一北方奠定基础。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北周武帝诛杀宇文护检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北周武帝诛杀宇文护检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000666,
-    "eventId": 3000691
-  },
-  "southern-northern-dynasties-0572-yuwen-buddhist-persecution": {
-    "id": "southern-northern-dynasties-0572-yuwen-buddhist-persecution",
-    "chronology": [
-      {
-        "marker": "572年 · 起点",
-        "title": "北周武帝宇文邕下诏禁断佛道二教，命沙门、道士还俗，没收寺院财",
-        "text": "北周武帝宇文邕下诏禁断佛道二教，命沙门、道士还俗，没收寺院财产"
-      },
-      {
-        "marker": "572年 · 第2步",
-        "title": "此次灭佛涉及关陇、河北等地，使北周获得大量劳动力和财政收入。",
-        "text": "此次灭佛涉及关陇、河北等地，使北周获得大量劳动力和财政收入。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北周武帝大规模灭佛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北周武帝大规模灭佛检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000667,
-    "eventId": 3000695
-  },
-  "southern-northern-dynasties-0574-qi-di-zhi": {
-    "id": "southern-northern-dynasties-0574-qi-di-zhi",
-    "chronology": [
-      {
-        "marker": "574年 · 起点",
-        "title": "北齐后主高纬宠信陆令萱、和士开等，穷奢极欲，委政佞臣，屠戮宗",
-        "text": "北齐后主高纬宠信陆令萱、和士开等，穷奢极欲，委政佞臣，屠戮宗室忠良"
-      },
-      {
-        "marker": "574年 · 第2步",
-        "title": "北齐政治走向极端腐败，国力迅速衰退。",
-        "text": "北齐政治走向极端腐败，国力迅速衰退。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北齐后主高纬荒政检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北齐后主高纬荒政检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000668,
-    "eventId": 3000697
-  },
-  "southern-northern-dynasties-0576-zhou-conquers-qi-prep": {
-    "id": "southern-northern-dynasties-0576-zhou-conquers-qi-prep",
-    "chronology": [
-      {
-        "marker": "576年 · 起点",
-        "title": "北周武帝宇文邕率军东征，进攻平阳（临汾）",
-        "text": "北周武帝宇文邕率军东征，进攻平阳（临汾）"
-      },
-      {
-        "marker": "576年 · 第2步",
-        "title": "北齐后主高纬率援军至，周军小挫后反攻，大破齐军，进克晋阳。",
-        "text": "北齐后主高纬率援军至，周军小挫后反攻，大破齐军，进克晋阳。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北周伐北齐检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北周伐北齐检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000669,
-    "eventId": 3000699
-  },
-  "southern-northern-dynasties-0578-zhouchandi-dies": {
-    "id": "southern-northern-dynasties-0578-zhouchandi-dies",
-    "chronology": [
-      {
-        "marker": "578年 · 起点",
-        "title": "北周武帝宇文邕在北伐突厥途中病亡，太子宇文赟即位为北周宣帝",
-        "text": "北周武帝宇文邕在北伐突厥途中病亡，太子宇文赟即位为北周宣帝"
-      },
-      {
-        "marker": "578年 · 第2步",
-        "title": "宣帝荒淫残暴，不理朝政，北周政治急剧恶化。",
-        "text": "宣帝荒淫残暴，不理朝政，北周政治急剧恶化。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 北周武帝去世与宣帝即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 北周武帝去世与宣帝即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000670,
-    "eventId": 3000701
-  },
-  "southern-northern-dynasties-0579-yong-jian-quan": {
-    "id": "southern-northern-dynasties-0579-yong-jian-quan",
-    "chronology": [
-      {
-        "marker": "579年 · 起点",
-        "title": "北周宣帝宇文赟传位于静帝宇文阐后，宣帝不久病死",
-        "text": "北周宣帝宇文赟传位于静帝宇文阐后，宣帝不久病死"
-      },
-      {
-        "marker": "579年 · 第2步",
-        "title": "杨坚在刘昉、郑译等人帮助下被引入总知中外兵马事，开始掌握北周",
-        "text": "杨坚在刘昉、郑译等人帮助下被引入总知中外兵马事，开始掌握北周实权。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 杨坚辅政北周检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 杨坚辅政北周检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000671,
-    "eventId": 3000702
-  },
-  "southern-northern-dynasties-0582-yangdi-buddhist-edict": {
-    "id": "southern-northern-dynasties-0582-yangdi-buddhist-edict",
-    "chronology": [
-      {
-        "marker": "582年 · 起点",
-        "title": "陈宣帝陈顼去世，后主陈叔宝即位",
-        "text": "陈宣帝陈顼去世，后主陈叔宝即位"
-      },
-      {
-        "marker": "582年 · 第2步",
-        "title": "同年隋朝已建立，隋文帝杨坚继续巩固统治，北方统一南方的条件日",
-        "text": "同年隋朝已建立，隋文帝杨坚继续巩固统治，北方统一南方的条件日趋成熟。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《南史》《北史》 · 陈朝后主即位与隋文帝登基次年检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8D%97%E5%8F%B2"
-      },
-      {
-        "title": "《资治通鉴·南北朝纪》 · 陈朝后主即位与隋文帝登基次年检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000672,
-    "eventId": 3000705
-  },
-  "southern-northern-dynasties-0422-wudi-dies": {
-    "id": "southern-northern-dynasties-0422-wudi-dies",
-    "chronology": [
-      {
-        "marker": "南朝宋永初三年（422年）",
-        "title": "背景",
-        "text": "在南朝宋永初三年（422年）之前，相关各方已在政治、军事或社会层面出现变化，构成了宋武帝刘裕崩，少帝刘义符即位的历史背景。"
-      },
-      {
-        "marker": "南朝宋永初三年（422年）",
-        "title": "经过",
-        "text": "宋武帝刘裕崩于建康，皇太子刘义符即位为少帝；顾命大臣徐羡之、傅亮、谢晦、檀道济等辅政，刘宋进入多事之秋。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝宋永初三年（422年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000673,
-    "eventId": 3000592
-  },
-  "southern-northern-dynasties-0428-xie-lingyun-exile": {
-    "id": "southern-northern-dynasties-0428-xie-lingyun-exile",
-    "chronology": [
-      {
-        "marker": "南朝宋元嘉五年（428年）",
-        "title": "背景",
-        "text": "在南朝宋元嘉五年（428年）之前，相关各方已在政治、军事或社会层面出现变化，构成了谢灵运出为永嘉太守，山水诗风始兴的历史背景。"
-      },
-      {
-        "marker": "南朝宋元嘉五年（428年）",
-        "title": "经过",
-        "text": "谢灵运因构陷罢职，出为永嘉太守；他在永嘉期间创作大量山水诗，开中国山水诗派先河。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000674,
-    "eventId": 3000596
-  },
-  "southern-northern-dynasties-0438-four-academies": {
-    "id": "southern-northern-dynasties-0438-four-academies",
-    "chronology": [
-      {
-        "marker": "南朝宋元嘉十五年（438年）",
-        "title": "背景",
-        "text": "在南朝宋元嘉十五年（438年）之前，相关各方已在政治、军事或社会层面出现变化，构成了宋文帝立四学，玄史文学并立的历史背景。"
-      },
-      {
-        "marker": "南朝宋元嘉十五年（438年）",
-        "title": "经过",
-        "text": "宋文帝在建康设立玄学、史学、文学、儒学四学，分别由何尚之、何承天、谢元、雷次宗主持；此举推动刘宋学术文化的繁荣。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000675,
-    "eventId": 3000600
-  },
-  "southern-northern-dynasties-0445-gai-wu-rebellion": {
-    "id": "southern-northern-dynasties-0445-gai-wu-rebellion",
-    "chronology": [
-      {
-        "marker": "南朝宋元嘉二十二年（445年）",
-        "title": "背景",
-        "text": "在南朝宋元嘉二十二年（445年）之前，相关各方已在政治、军事或社会层面出现变化，构成了盖吴起义于杏城，北魏关中震动的历史背景。"
-      },
-      {
-        "marker": "南朝宋元嘉二十二年（445年）",
-        "title": "经过",
-        "text": "盖吴在杏城（今陕西黄陵）起兵反魏，自称天台王，连结南朝；北魏太武帝亲征平之，此事加速了太武帝灭佛决策。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝宋元嘉二十二年（445年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000676,
-    "eventId": 3000602
-  },
-  "southern-northern-dynasties-0454-xiaowu-accession": {
-    "id": "southern-northern-dynasties-0454-xiaowu-accession",
-    "chronology": [
-      {
-        "marker": "南朝宋孝建元年（454年）",
-        "title": "背景",
-        "text": "在南朝宋孝建元年（454年）之前，相关各方已在政治、军事或社会层面出现变化，构成了刘劭被杀，刘骏入建康为孝武帝的历史背景。"
-      },
-      {
-        "marker": "南朝宋孝建元年（454年）",
-        "title": "经过",
-        "text": "武陵王刘骏举兵东下，刘劭败亡；刘骏入建康即皇帝位，是为宋孝武帝，开启孝建新政。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝宋孝建元年（454年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000677,
-    "eventId": 3000608
-  },
-  "southern-northern-dynasties-0458-song-coinage": {
-    "id": "southern-northern-dynasties-0458-song-coinage",
-    "chronology": [
-      {
-        "marker": "南朝宋孝建三年（458年）",
-        "title": "背景",
-        "text": "在南朝宋孝建三年（458年）之前，相关各方已在政治、军事或社会层面出现变化，构成了刘宋铸四铢钱，试图整顿货币的历史背景。"
-      },
-      {
-        "marker": "南朝宋孝建三年（458年）",
-        "title": "经过",
-        "text": "宋孝武帝下令铸造四铢钱，试图整顿因币制混乱而衰退的商品经济；然盗铸盛行，私铸薄小钱充斥市场。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000678,
-    "eventId": 3000610
-  },
-  "southern-northern-dynasties-0461-shrines-destroyed": {
-    "id": "southern-northern-dynasties-0461-shrines-destroyed",
-    "chronology": [
-      {
-        "marker": "南朝宋大明五年（461年）",
-        "title": "背景",
-        "text": "在南朝宋大明五年（461年）之前，相关各方已在政治、军事或社会层面出现变化，构成了宋孝武帝拆毁淫祠，整顿民间信仰的历史背景。"
-      },
-      {
-        "marker": "南朝宋大明五年（461年）",
-        "title": "经过",
-        "text": "宋孝武帝下诏拆毁不在祀典的淫祠一百二十余所，同时保留有功于民的贤哲祠庙，试图以官方礼制规范民间信仰。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000679,
-    "eventId": 3000612
-  },
-  "southern-northern-dynasties-0469-xiao-daocheng-uprising": {
-    "id": "southern-northern-dynasties-0469-xiao-daocheng-uprising",
-    "chronology": [
-      {
-        "marker": "南朝宋泰始五年（469年）",
-        "title": "背景",
-        "text": "在南朝宋泰始五年（469年）之前，相关各方已在政治、军事或社会层面出现变化，构成了萧道成平定薛安都之乱，威望日隆的历史背景。"
-      },
-      {
-        "marker": "南朝宋泰始五年（469年）",
-        "title": "经过",
-        "text": "萧道成率军平定青州刺史薛安都之乱，收抚降众，威望日增；他借此扩展势力，在禁军中安插亲信。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000680,
-    "eventId": 3000616
-  },
-  "southern-northern-dynasties-0474-guiyang-rebellion": {
-    "id": "southern-northern-dynasties-0474-guiyang-rebellion",
-    "chronology": [
-      {
-        "marker": "南朝宋元徽二年（474年）",
-        "title": "背景",
-        "text": "在南朝宋元徽二年（474年）之前，相关各方已在政治、军事或社会层面出现变化，构成了桂阳王刘休范举兵反于寻阳的历史背景。"
-      },
-      {
-        "marker": "南朝宋元徽二年（474年）",
-        "title": "经过",
-        "text": "桂阳王刘休范在寻阳起兵，率军东下直指建康；萧道成率军拒之于新亭、朱雀航等地，最终平定叛乱。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝宋元徽二年（474年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000681,
-    "eventId": 3000620
-  },
-  "southern-northern-dynasties-0482-xiaowen-crown-prince": {
-    "id": "southern-northern-dynasties-0482-xiaowen-crown-prince",
-    "chronology": [
-      {
-        "marker": "南朝齐建元四年（482年）",
-        "title": "背景",
-        "text": "在南朝齐建元四年（482年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北魏孝文帝立太子拓跋宏的历史背景。"
-      },
-      {
-        "marker": "南朝齐建元四年（482年）",
-        "title": "经过",
-        "text": "北魏孝文帝立长子拓跋宏为太子，亲自选择师傅教导；冯太后参与监护，为日后孝文帝亲政做准备。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000682,
-    "eventId": 3000624
-  },
-  "southern-northern-dynasties-0488-qi-wudi-dies": {
-    "id": "southern-northern-dynasties-0488-qi-wudi-dies",
-    "chronology": [
-      {
-        "marker": "南朝齐永明六年（488年）",
-        "title": "背景",
-        "text": "在南朝齐永明六年（488年）之前，相关各方已在政治、军事或社会层面出现变化，构成了南齐武帝萧赜崩，孙萧昭业即位的历史背景。"
-      },
-      {
-        "marker": "南朝齐永明六年（488年）",
-        "title": "经过",
-        "text": "南齐武帝萧赜崩于建康，皇太孙萧昭业即位；武帝遗诏令萧鸾、萧子良等辅政，朝政渐趋混乱。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝齐永明六年（488年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000683,
-    "eventId": 3000628
-  },
-  "southern-northern-dynasties-0493-luan-usurps": {
-    "id": "southern-northern-dynasties-0493-luan-usurps",
-    "chronology": [
-      {
-        "marker": "南朝齐建武元年（493年）",
-        "title": "背景",
-        "text": "在南朝齐建武元年（493年）之前，相关各方已在政治、军事或社会层面出现变化，构成了萧鸾篡位，是为齐明帝的历史背景。"
-      },
-      {
-        "marker": "南朝齐建武元年（493年）",
-        "title": "经过",
-        "text": "萧鸾先废郁林王萧昭业，旋废海陵王萧昭文，继而篡即帝位；他在位期间大肆诛杀齐高帝、武帝子孙。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝齐建武元年（493年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000684,
-    "eventId": 3000630
-  },
-  "southern-northern-dynasties-0501-xiao-yan-siege": {
-    "id": "southern-northern-dynasties-0501-xiao-yan-siege",
-    "chronology": [
-      {
-        "marker": "南朝齐中兴元年（501年）",
-        "title": "背景",
-        "text": "在南朝齐中兴元年（501年）之前，相关各方已在政治、军事或社会层面出现变化，构成了萧衍起兵襄阳，围建康的历史背景。"
-      },
-      {
-        "marker": "南朝齐中兴元年（501年）",
-        "title": "经过",
-        "text": "萧衍在襄阳举兵东下，攻克郢州、江州等，进围建康；城内发生政变，东昏侯萧宝卷被杀。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝齐中兴元年（501年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000685,
-    "eventId": 3000639
-  },
-  "southern-northern-dynasties-0508-liang-five-classics": {
-    "id": "southern-northern-dynasties-0508-liang-five-classics",
-    "chronology": [
-      {
-        "marker": "南朝梁天监七年（508年）",
-        "title": "背景",
-        "text": "在南朝梁天监七年（508年）之前，相关各方已在政治、军事或社会层面出现变化，构成了梁武帝置五经博士，兴儒学的历史背景。"
-      },
-      {
-        "marker": "南朝梁天监七年（508年）",
-        "title": "经过",
-        "text": "梁武帝下诏置五经博士，广开学馆，讲授儒家经典；又遣博士至州郡立学，推动梁朝儒学教育的制度化。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000686,
-    "eventId": 3000645
-  },
-  "southern-northern-dynasties-0510-yungang-completion": {
-    "id": "southern-northern-dynasties-0510-yungang-completion",
-    "chronology": [
-      {
-        "marker": "南朝梁天监九年（510年）",
-        "title": "背景",
-        "text": "在南朝梁天监九年（510年）之前，相关各方已在政治、军事或社会层面出现变化，构成了云冈石窟主体工程告成，北魏佛教艺术极盛的历史背景。"
-      },
-      {
-        "marker": "南朝梁天监九年（510年）",
-        "title": "经过",
-        "text": "北魏平城云冈石窟自文成帝开凿以来，经数十年的大规模营建，主体窟龛基本完成；昙曜五窟等造像气势恢宏，代表北魏佛教艺术最高水平。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000687,
-    "eventId": 3000646
-  },
-  "southern-northern-dynasties-0515-faqing-rebellion": {
-    "id": "southern-northern-dynasties-0515-faqing-rebellion",
-    "chronology": [
-      {
-        "marker": "南朝梁天监十四年（515年）",
-        "title": "背景",
-        "text": "在南朝梁天监十四年（515年）之前，相关各方已在政治、军事或社会层面出现变化，构成了沙门法庆起兵于冀州，称大乘的历史背景。"
-      },
-      {
-        "marker": "南朝梁天监十四年（515年）",
-        "title": "经过",
-        "text": "沙门法庆在冀州起兵，号大乘，以「新佛出世，除去众魔」为号召，聚众数万；北魏遣军平之，法庆被杀。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000688,
-    "eventId": 3000648
-  },
-  "southern-northern-dynasties-0526-xiao-yan-she-shen": {
-    "id": "southern-northern-dynasties-0526-xiao-yan-she-shen",
-    "chronology": [
-      {
-        "marker": "南朝梁普通七年（526年）",
-        "title": "背景",
-        "text": "在南朝梁普通七年（526年）之前，相关各方已在政治、军事或社会层面出现变化，构成了梁武帝舍身同泰寺，皇太子赎为皇帝的历史背景。"
-      },
-      {
-        "marker": "南朝梁普通七年（526年）",
-        "title": "经过",
-        "text": "梁武帝萧衍至同泰寺舍身，三日还宫；此举反映武帝对佛教的虔诚，也开启了南朝帝王舍身佛寺的先例。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000689,
-    "eventId": 3000657
-  },
-  "southern-northern-dynasties-0529-erzhu-zhongshan": {
-    "id": "southern-northern-dynasties-0529-erzhu-zhongshan",
-    "chronology": [
-      {
-        "marker": "南朝梁中大通元年（529年）",
-        "title": "背景",
-        "text": "在南朝梁中大通元年（529年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈庆之送元颢入洛阳，梁军一度克复中原的历史背景。"
-      },
-      {
-        "marker": "南朝梁中大通元年（529年）",
-        "title": "经过",
-        "text": "梁将陈庆之趁北魏内乱，率军护送魏北海王元颢北归，连取数十城，一度入据洛阳；后尔朱荣反攻，元颢败死，陈庆之化装南归。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝梁中大通元年（529年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000690,
-    "eventId": 3000660
-  },
-  "southern-northern-dynasties-0535-west-wei-equal-field": {
-    "id": "southern-northern-dynasties-0535-west-wei-equal-field",
-    "chronology": [
-      {
-        "marker": "南朝梁大同元年（535年）",
-        "title": "背景",
-        "text": "在南朝梁大同元年（535年）之前，相关各方已在政治、军事或社会层面出现变化，构成了西魏宇文泰行府兵制，整顿关陇军事的历史背景。"
-      },
-      {
-        "marker": "南朝梁大同元年（535年）",
-        "title": "经过",
-        "text": "宇文泰在关中建立府兵系统，以八柱国、十二大将军、二十四开府为核心架构，将关陇豪强和部族武装整合为统一的军事体系；此制成为北周、隋、唐兵制的基础。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝梁大同元年（535年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000691,
-    "eventId": 3000666
-  },
-  "southern-northern-dynasties-0536-su-chuo-six-articles": {
-    "id": "southern-northern-dynasties-0536-su-chuo-six-articles",
-    "chronology": [
-      {
-        "marker": "南朝梁大同二年（536年）",
-        "title": "背景",
-        "text": "在南朝梁大同二年（536年）之前，相关各方已在政治、军事或社会层面出现变化，构成了苏绰为西魏作六条诏书，治心身敦教化的历史背景。"
-      },
-      {
-        "marker": "南朝梁大同二年（536年）",
-        "title": "经过",
-        "text": "宇文泰令度支尚书苏绰作六条诏书：治心身、敦教化、尽地利、擢贤良、恤狱讼、均赋役；作为地方官员施政的准则，奠定了西魏北周治理关陇的基本方针。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000692,
-    "eventId": 3000668
-  },
-  "southern-northern-dynasties-0544-yuwen-tai-dies": {
-    "id": "southern-northern-dynasties-0544-yuwen-tai-dies",
-    "chronology": [
-      {
-        "marker": "南朝梁大同十年（544年）",
-        "title": "背景",
-        "text": "在南朝梁大同十年（544年）之前，相关各方已在政治、军事或社会层面出现变化，构成了东魏高欢与宇文泰邙山大战后，东西对峙定型的历史背景。"
-      },
-      {
-        "marker": "南朝梁大同十年（544年）",
-        "title": "经过",
-        "text": "沙苑、河桥、邙山诸战后，东西魏均无力吞并对方，双方在黄河、函谷关一线形成长期对峙；各自巩固内部，积蓄力量。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000693,
-    "eventId": 3000672
-  },
-  "southern-northern-dynasties-0553-longmen-elephants": {
-    "id": "southern-northern-dynasties-0553-longmen-elephants",
-    "chronology": [
-      {
-        "marker": "南朝梁承圣二年（553年）",
-        "title": "背景",
-        "text": "在南朝梁承圣二年（553年）之前，相关各方已在政治、军事或社会层面出现变化，构成了杨忠破江陵后，西魏尽取汉东之地的历史背景。"
-      },
-      {
-        "marker": "南朝梁承圣二年（553年）",
-        "title": "经过",
-        "text": "西魏攻陷江陵后，杨忠等率军扩展，汉东郡县多降于西魏；西魏疆域向东扩展，与北齐、南梁残余势力接壤。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000694,
-    "eventId": 3000679
-  },
-  "southern-northern-dynasties-0555-chen-baoxian-rises": {
-    "id": "southern-northern-dynasties-0555-chen-baoxian-rises",
-    "chronology": [
-      {
-        "marker": "南朝梁承圣四年（555年）",
-        "title": "背景",
-        "text": "在南朝梁承圣四年（555年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈霸先杀王僧辩，立梁敬帝的历史背景。"
-      },
-      {
-        "marker": "南朝梁承圣四年（555年）",
-        "title": "经过",
-        "text": "陈霸先因王僧辩迎北齐兵入境之事，发兵袭杀王僧辩；立萧方智为帝（梁敬帝），自为尚书令，掌握朝廷实权。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝梁承圣四年（555年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000695,
-    "eventId": 3000681
-  },
-  "southern-northern-dynasties-0558-qi-art": {
-    "id": "southern-northern-dynasties-0558-qi-art",
-    "chronology": [
-      {
-        "marker": "南朝陈天嘉元年之前（约558年）",
-        "title": "背景",
-        "text": "在南朝陈天嘉元年之前（约558年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北齐文宣帝高洋开凿晋阳天龙山石窟的历史背景。"
-      },
-      {
-        "marker": "南朝陈天嘉元年之前（约558年）",
-        "title": "经过",
-        "text": "北齐文宣帝高洋在晋阳天龙山开凿石窟，天龙山石窟融合东西魏造像风格，成为北齐佛教艺术代表。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000696,
-    "eventId": 3000686
-  },
-  "southern-northern-dynasties-0562-yuyi-arts": {
-    "id": "southern-northern-dynasties-0562-yuyi-arts",
-    "chronology": [
-      {
-        "marker": "南朝陈天嘉三年（562年）",
-        "title": "背景",
-        "text": "在南朝陈天嘉三年（562年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北齐武成帝高湛宠信和士开，政治昏暗的历史背景。"
-      },
-      {
-        "marker": "南朝陈天嘉三年（562年）",
-        "title": "经过",
-        "text": "北齐武成帝高湛昏聩不理朝政，宠信和士开、陆令萱等佞臣；北齐政治日趋腐败，国力开始衰退。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000697,
-    "eventId": 3000689
-  },
-  "southern-northern-dynasties-0563-wenxuan-buddhist-art": {
-    "id": "southern-northern-dynasties-0563-wenxuan-buddhist-art",
-    "chronology": [
-      {
-        "marker": "南朝陈天嘉四年（563年）",
-        "title": "背景",
-        "text": "在南朝陈天嘉四年（563年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北齐开凿响堂山石窟，佛教艺术鼎盛的历史背景。"
-      },
-      {
-        "marker": "南朝陈天嘉四年（563年）",
-        "title": "经过",
-        "text": "北齐在邺城西南开凿南北响堂山石窟，融合了中原与西域的佛教造像风格，成为北朝晚期佛教艺术的重要遗存。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000698,
-    "eventId": 3000690
-  },
-  "southern-northern-dynasties-0565-yuwen-yong-reforms": {
-    "id": "southern-northern-dynasties-0565-yuwen-yong-reforms",
-    "chronology": [
-      {
-        "marker": "南朝陈天嘉六年（565年）",
-        "title": "背景",
-        "text": "在南朝陈天嘉六年（565年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北周武帝即位初期推行抑佛政策准备的历史背景。"
-      },
-      {
-        "marker": "南朝陈天嘉六年（565年）",
-        "title": "经过",
-        "text": "北周武帝宇文邕即位后，为充实国力，开始讨论释道二教利弊；虽尚未大规模行动，但已为后来的灭佛作思想和政治准备。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000699,
-    "eventId": 3000692
-  },
-  "southern-northern-dynasties-0568-zhou-unification-prep": {
-    "id": "southern-northern-dynasties-0568-zhou-unification-prep",
-    "chronology": [
-      {
-        "marker": "南朝陈太建元年之前（568年）",
-        "title": "背景",
-        "text": "在南朝陈太建元年之前（568年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北周武帝宇文邕推行均田府兵之制的历史背景。"
-      },
-      {
-        "marker": "南朝陈太建元年之前（568年）",
-        "title": "经过",
-        "text": "北周武帝在宇文护被诛后亲政，继续推行均田制和府兵制，吸收汉人入伍，扩大兵源和财政收入，为灭北齐做准备。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000700,
-    "eventId": 3000693
-  },
-  "southern-northern-dynasties-0570-yang-jian-marriage": {
-    "id": "southern-northern-dynasties-0570-yang-jian-marriage",
-    "chronology": [
-      {
-        "marker": "南朝陈太建二年（570年）",
-        "title": "背景",
-        "text": "在南朝陈太建二年（570年）之前，相关各方已在政治、军事或社会层面出现变化，构成了杨坚女杨丽华被选为北周太子妃的历史背景。"
-      },
-      {
-        "marker": "南朝陈太建二年（570年）",
-        "title": "经过",
-        "text": "杨坚之女杨丽华被选为北周太子宇文赟之妃，杨坚成为皇亲国戚；他在关陇贵族网络中的地位进一步巩固。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000701,
-    "eventId": 3000694
-  },
-  "southern-northern-dynasties-0574-qi-fall-prep": {
-    "id": "southern-northern-dynasties-0574-qi-fall-prep",
-    "chronology": [
-      {
-        "marker": "南朝陈太建六年（574年）",
-        "title": "背景",
-        "text": "在南朝陈太建六年（574年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北周韦孝宽献平齐三策的历史背景。"
-      },
-      {
-        "marker": "南朝陈太建六年（574年）",
-        "title": "经过",
-        "text": "北周名将韦孝宽上陈平齐三策：一为乘隙袭取，二为观望待变，三为长期蚕食；周武帝采纳部分建议，为伐齐制定方略。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000702,
-    "eventId": 3000698
-  },
-  "southern-northern-dynasties-0580-chen-xuan-di-dies": {
-    "id": "southern-northern-dynasties-0580-chen-xuan-di-dies",
-    "chronology": [
-      {
-        "marker": "南朝陈太建十二年（580年）",
-        "title": "背景",
-        "text": "在南朝陈太建十二年（580年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈宣帝陈顼去世，陈朝走向衰落的历史背景。"
-      },
-      {
-        "marker": "南朝陈太建十二年（580年）",
-        "title": "经过",
-        "text": "陈宣帝陈顼去世，太子陈叔宝即位；陈朝在内政和边防上开始走下坡路，与隋朝的实力差距日益扩大。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000703,
-    "eventId": 3000703
-  },
-  "southern-northern-dynasties-0583-sui-reforms": {
-    "id": "southern-northern-dynasties-0583-sui-reforms",
-    "chronology": [
-      {
-        "marker": "南朝陈太建十五年（583年）",
-        "title": "背景",
-        "text": "在南朝陈太建十五年（583年）之前，相关各方已在政治、军事或社会层面出现变化，构成了隋文帝继续推行新律令与州县改革的历史背景。"
-      },
-      {
-        "marker": "南朝陈太建十五年（583年）",
-        "title": "经过",
-        "text": "隋文帝在统一北方后继续推行开皇律令，改革地方行政，裁并州县，加强中央集权；为日后南伐陈朝奠定制度基础。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000704,
-    "eventId": 3000706
-  },
-  "southern-northern-dynasties-0585-chen-defense": {
-    "id": "southern-northern-dynasties-0585-chen-defense",
-    "chronology": [
-      {
-        "marker": "南朝陈至德三年（585年）",
-        "title": "背景",
-        "text": "在南朝陈至德三年（585年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈朝加强江防，以备隋军南下的历史背景。"
-      },
-      {
-        "marker": "南朝陈至德三年（585年）",
-        "title": "经过",
-        "text": "陈后主陈叔宝在隋军压境之际，沿江部署守军，增修战船；然朝政腐败，边备松弛，难以有效抵御隋军。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000705,
-    "eventId": 3000707
-  },
-  "southern-northern-dynasties-0586-chen-literature": {
-    "id": "southern-northern-dynasties-0586-chen-literature",
-    "chronology": [
-      {
-        "marker": "南朝陈至德四年（586年）",
-        "title": "背景",
-        "text": "在南朝陈至德四年（586年）之前，相关各方已在政治、军事或社会层面出现变化，构成了陈后主集文学之士于后宫，艳诗之风盛行的历史背景。"
-      },
-      {
-        "marker": "南朝陈至德四年（586年）",
-        "title": "经过",
-        "text": "陈后主陈叔宝集江总、孔范等文学之士于后宫，饮宴赋诗，创作大量宫体诗；文学繁荣与政治腐败形成鲜明对比。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000706,
-    "eventId": 3000708
-  },
-  "southern-northern-dynasties-0472-xianwen-buddhist-patronage": {
-    "id": "southern-northern-dynasties-0472-xianwen-buddhist-patronage",
-    "chronology": [
-      {
-        "marker": "南朝宋泰始八年（472年）",
-        "title": "背景",
-        "text": "在南朝宋泰始八年（472年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北魏献文帝兴建佛寺，佛教在代北复兴的历史背景。"
-      },
-      {
-        "marker": "南朝宋泰始八年（472年）",
-        "title": "经过",
-        "text": "北魏献文帝拓跋弘在位期间，下令在平城等地兴建佛寺，佛教在太武帝灭佛后逐渐恢复；献文帝本人亦好佛理。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000707,
-    "eventId": 3000619
-  },
-  "southern-northern-dynasties-0498-xiaowen-southern-expedition": {
-    "id": "southern-northern-dynasties-0498-xiaowen-southern-expedition",
-    "chronology": [
-      {
-        "marker": "南朝齐永元元年（498年）",
-        "title": "背景",
-        "text": "在南朝齐永元元年（498年）之前，相关各方已在政治、军事或社会层面出现变化，构成了北魏孝文帝南伐，至宛城、新野而还的历史背景。"
-      },
-      {
-        "marker": "南朝齐永元元年（498年）",
-        "title": "经过",
-        "text": "北魏孝文帝以南齐萧宝卷暴虐为由，率军南伐，攻取宛城、新野等地；旋因齐帝被杀、齐和帝立，魏军北撤。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000708,
-    "eventId": 3000636
-  },
-  "southern-northern-dynasties-0504-liang-literature": {
-    "id": "southern-northern-dynasties-0504-liang-literature",
-    "chronology": [
-      {
-        "marker": "南朝梁天监三年（504年）",
-        "title": "背景",
-        "text": "在南朝梁天监三年（504年）之前，相关各方已在政治、军事或社会层面出现变化，构成了梁武帝倡导文学，昭明太子萧统生的历史背景。"
-      },
-      {
-        "marker": "南朝梁天监三年（504年）",
-        "title": "经过",
-        "text": "梁武帝萧衍大力倡导文学，置学士，招文学之士；昭明太子萧统于是年出生，后主持编纂《文选》。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000709,
-    "eventId": 3000642
-  },
-  "southern-northern-dynasties-0547-hou-jing-defects": {
-    "id": "southern-northern-dynasties-0547-hou-jing-defects",
-    "chronology": [
-      {
-        "marker": "南朝梁太清元年（547年）",
-        "title": "背景",
-        "text": "在南朝梁太清元年（547年）之前，相关各方已在政治、军事或社会层面出现变化，构成了侯景叛东魏西奔梁，梁朝接纳之的历史背景。"
-      },
-      {
-        "marker": "南朝梁太清元年（547年）",
-        "title": "经过",
-        "text": "东魏侯景与高澄争权失败，以河南十三州降梁；梁武帝萧衍接纳侯景，封河南王，派军北上接应，埋下侯景之乱伏笔。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "南朝梁太清元年（547年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋书》",
-        "url": "https://zh.wikisource.org/zh-hans/宋書"
-      },
-      {
-        "title": "《资治通鉴》",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000710,
-    "eventId": 3000674
+    "eventId": 3000710,
+    "eventSlug": "southern-northern-dynasties-0589-chen-fall"
   }
 }

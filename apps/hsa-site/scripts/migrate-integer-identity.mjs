@@ -37,6 +37,29 @@ const nextId = (kind) => {
   return id;
 };
 
+// 预扫描已有传记的整型主键，把号段推进到段尾：新增人物时追加发号而不重排已有主键（幂等且并发合并安全）
+// id 字段即整型主键；同时兼容旧形态中保留的 xxId 冗余字段
+if (existsSync(BIOS)) {
+  const readSafe = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return null; } };
+  for (const entry of readdirSync(BIOS, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const base = path.join(BIOS, entry.name);
+    const bump = (file, fields, kind) => {
+      const data = readSafe(path.join(base, file));
+      if (!data) return;
+      for (const item of Array.isArray(data) ? data : [data]) {
+        const value = fields.map((f) => item?.[f]).find((v) => Number.isInteger(v));
+        if (value !== undefined && value > SEG[kind] && value < SEG[kind] + 100_000) seq[kind] = Math.max(seq[kind], value - SEG[kind]);
+      }
+    };
+    bump('life-entries.json', ['id', 'lifeEntryId'], 'lifeEntry');
+    bump('claims.json', ['id', 'claimId'], 'claim');
+    bump('citations.json', ['id', 'citationId'], 'citation');
+    bump('sources.json', ['id', 'sourceId'], 'source');
+    bump('biography.json', ['biographyId'], 'biography');
+  }
+}
+
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const writeJson = (p, value) => {
   if (CHECK_ONLY) return;
@@ -318,33 +341,46 @@ if (existsSync(BIOS)) {
     const sources = existsSync(files.sources) ? readJson(files.sources) : [];
 
     const lifeEntryIds = new Map();
+    // 追加式分配：id 字段直接写整型主键（ADR-0002 修订：所有 id 均为数字，不保留 slug），删除冗余的 xxId 字段
     for (const entry of lifeEntries) {
-      const id = nextId('lifeEntry');
-      lifeEntryIds.set(entry.id, id);
-      entry.lifeEntryId = id;
+      const intId = Number.isInteger(entry.lifeEntryId) ? entry.lifeEntryId
+        : (Number.isInteger(entry.id) ? entry.id : nextId('lifeEntry'));
+      lifeEntryIds.set(entry.id, intId);
+      lifeEntryIds.set(intId, intId);
+      entry.id = intId;
+      delete entry.lifeEntryId;
     }
     const claimIds = new Map();
     for (const claim of claims) {
-      const id = nextId('claim');
-      claimIds.set(claim.id, id);
-      claim.claimId = id;
+      const intId = Number.isInteger(claim.claimId) ? claim.claimId
+        : (Number.isInteger(claim.id) ? claim.id : nextId('claim'));
+      claimIds.set(claim.id, intId);
+      claimIds.set(intId, intId);
+      claim.id = intId;
+      delete claim.claimId;
     }
     const citationIds = new Map();
     for (const citation of citations) {
-      const id = nextId('citation');
-      citationIds.set(citation.id, id);
-      citation.citationId = id;
+      const intId = Number.isInteger(citation.citationId) ? citation.citationId
+        : (Number.isInteger(citation.id) ? citation.id : nextId('citation'));
+      citationIds.set(citation.id, intId);
+      citationIds.set(intId, intId);
+      citation.id = intId;
+      delete citation.citationId;
     }
     const sourceIds = new Map();
     for (const source of sources) {
-      const id = nextId('source');
-      sourceIds.set(source.id, id);
-      source.sourceId = id;
+      const intId = Number.isInteger(source.sourceId) ? source.sourceId
+        : (Number.isInteger(source.id) ? source.id : nextId('source'));
+      sourceIds.set(source.id, intId);
+      sourceIds.set(intId, intId);
+      source.id = intId;
+      delete source.sourceId;
     }
 
-    bio.biographyId = nextId('biography');
-    // 人物 slug 以目录登记为准，避免复用上一轮写入的整型值
-    const personSlug = bioIndexByPath.get(`biographies/${dir}/biography.json`)?.personId ?? (Number.isInteger(bio.personId) ? bio.personSlug : bio.personId);
+    bio.biographyId = Number.isInteger(bio.biographyId) ? bio.biographyId : nextId('biography');
+    // 目录名即人物 slug；index.json 的 personId 已是整型，slug 从目录名取
+    const personSlug = dir;
     const personInt = personBySlug[personSlug];
     bio.personSlug = personSlug;
     bio.personId = personInt === undefined ? null : personInt;
@@ -366,9 +402,8 @@ if (existsSync(BIOS)) {
       if (Array.isArray(entry.relatedEventIds)) entry.relatedEventIds = entry.relatedEventIds.map((s) => map.event[s] ?? s);
       if (Array.isArray(entry.relatedSubEventIds)) entry.relatedSubEventIds = entry.relatedSubEventIds.map((s) => map.subEvent[s] ?? s);
       if (entry.personId !== undefined) {
-        const toPersonInt = (value) => (Number.isInteger(value) ? value : personBySlug[value] ?? value);
-        entry.personSlug = entry.personSlug ?? entry.personId;
-        entry.personId = toPersonInt(entry.personId);
+        entry.personSlug = personSlug;
+        entry.personId = personInt;
       }
     }
     for (const claim of claims) {

@@ -130,7 +130,7 @@ const details = new Map();
 const processes = new Map();
 
 for (const dynasty of manifest.dynasties) {
-  const root = path.join(DATA_ROOT, dynasty.id);
+  const root = path.join(DATA_ROOT, dynasty.slug);
   const [shardEvents, shardDetails, shardProcesses] = await Promise.all([
     readJson(path.join(root, 'events.json')),
     readJson(path.join(root, 'details.json')),
@@ -138,19 +138,19 @@ for (const dynasty of manifest.dynasties) {
   ]);
   for (const event of shardEvents) {
     events.push({ ...event, detail: shardDetails[event.id], process: shardProcesses[event.id] });
-    details.set(event.id, shardDetails[event.id]);
-    if (shardProcesses[event.id]) processes.set(event.id, shardProcesses[event.id]);
+    details.set(event.eventSlug, shardDetails[event.id]);
+    if (shardProcesses[event.id]) processes.set(event.eventSlug, shardProcesses[event.id]);
   }
 }
 
-const eventById = new Map(events.map((event) => [event.id, event]));
+const eventById = new Map(events.map((event) => [event.eventSlug, event]));
 assert.equal(eventById.size, events.length, '事件 ID 必须全站唯一');
 const actualBirthday70 = eventById.get('qing-1780-乾隆帝七旬万寿');
 const actualBirthday80 = eventById.get('qing-1790-乾隆帝八旬万寿');
 assert.equal(compareEventIdentity(actualBirthday70, actualBirthday80).candidate, true, '乾隆七旬与八旬万寿实际数据必须进入远距人工复核');
 assert.ok(
-  decisions.distinctRelations.some((decision) => decision.leftId === actualBirthday70.id
-    && decision.rightId === actualBirthday80.id
+  decisions.distinctRelations.some((decision) => decision.leftId === actualBirthday70.eventSlug
+    && decision.rightId === actualBirthday80.eventSlug
     && decision.relation === 'different-occurrence'
     && distinctDecisionMatches(decision, actualBirthday70, actualBirthday80)),
   '乾隆七旬与八旬万寿必须以当前双方指纹登记为不同庆典'
@@ -217,15 +217,15 @@ for (const name of ['道光帝', '咸丰帝']) {
   const person = Object.values(qingPeople).find((record) => record.profile?.name === name);
   assert.ok(person, `缺少人物页：${name}`);
   assert.ok(
-    person.story?.some((item) => item.id === 'qing-1850-daoguang-death-xianfeng-accession'),
+    person.story?.some((item) => item.id === eventById.get('qing-1850-daoguang-death-xianfeng-accession')?.id),
     `${name}人物页缺少1850年皇位交接事件投影`
   );
 }
 const yanYun936 = eventById.get('liao-0936-sixteen-prefectures');
 const yanYun938 = eventById.get('liao-938-sixteen-prefecture');
 assert.ok(
-  decisions.distinctRelations.some((decision) => decision.leftId === yanYun936.id
-    && decision.rightId === yanYun938.id
+  decisions.distinctRelations.some((decision) => decision.leftId === yanYun936.eventSlug
+    && decision.rightId === yanYun938.eventSlug
     && decision.relation === 'same-process-stage'
     && distinctDecisionMatches(decision, yanYun936, yanYun938)),
   '燕云的援立约定与行政接收必须以当前指纹登记为不同阶段'
@@ -273,7 +273,7 @@ const candidateDir = await mkdtemp(path.join(tmpdir(), 'hsa-identity-candidate-'
 try {
   const fixtureDecisions = structuredClone(decisions);
   fixtureDecisions.distinctRelations = fixtureDecisions.distinctRelations.filter((decision) => !(
-    decision.leftId === actualBirthday70.id && decision.rightId === actualBirthday80.id
+    decision.leftId === actualBirthday70.eventSlug && decision.rightId === actualBirthday80.eventSlug
   ));
   const fixtureRegistry = {
     currentEpoch: CURRENT_IDENTITY_REVIEW_EPOCH,

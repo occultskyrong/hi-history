@@ -1,5 +1,5 @@
 {
-  "five-dynasties-0907-later-liang": {
+  "3000925": {
     "eventId": 3000925,
     "title": "朱温代唐：后梁建立与多中心格局公开化",
     "span": "天祐四年—开平元年（907）",
@@ -7,7 +7,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0907-later-liang-01",
+        "id": 4000101,
         "parentEventId": 3000925,
         "sequence": 1,
         "phase": "中枢控制",
@@ -56,10 +56,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000101
+        "subEventSlug": "five-dynasties-0907-later-liang-01"
       },
       {
-        "id": "five-dynasties-0907-later-liang-02",
+        "id": 4000102,
         "parentEventId": 3000925,
         "sequence": 2,
         "phase": "中枢控制",
@@ -109,10 +109,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000102
+        "subEventSlug": "five-dynasties-0907-later-liang-02"
       },
       {
-        "id": "five-dynasties-0907-later-liang-03",
+        "id": 4000103,
         "parentEventId": 3000925,
         "sequence": 3,
         "phase": "受禅建国",
@@ -160,10 +160,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000103
+        "subEventSlug": "five-dynasties-0907-later-liang-03"
       },
       {
-        "id": "five-dynasties-0907-later-liang-04",
+        "id": 4000104,
         "parentEventId": 3000925,
         "sequence": 4,
         "phase": "受禅建国",
@@ -212,10 +212,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000104
+        "subEventSlug": "five-dynasties-0907-later-liang-04"
       },
       {
-        "id": "five-dynasties-0907-later-liang-05",
+        "id": 4000105,
         "parentEventId": 3000925,
         "sequence": 5,
         "phase": "并行政权与战争",
@@ -265,10 +265,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000105
+        "subEventSlug": "five-dynasties-0907-later-liang-05"
       },
       {
-        "id": "five-dynasties-0907-later-liang-06",
+        "id": 4000106,
         "parentEventId": 3000925,
         "sequence": 6,
         "phase": "并行政权与战争",
@@ -317,12 +317,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000106
+        "subEventSlug": "five-dynasties-0907-later-liang-06"
       }
     ],
-    "processId": 6000017
+    "eventSlug": "five-dynasties-0907-later-liang",
+    "id": 6000017
   },
-  "five-dynasties-0923-later-tang": {
+  "3000944": {
     "eventId": 3000944,
     "title": "李存勖称帝灭梁：后唐取得中原",
     "span": "同光元年（923）",
@@ -330,7 +331,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0923-later-tang-01",
+        "id": 4000107,
         "parentEventId": 3000944,
         "sequence": 1,
         "phase": "称帝前的军政准备",
@@ -379,10 +380,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000107
+        "subEventSlug": "five-dynasties-0923-later-tang-01"
       },
       {
-        "id": "five-dynasties-0923-later-tang-02",
+        "id": 4000108,
         "parentEventId": 3000944,
         "sequence": 2,
         "phase": "河东积累",
@@ -432,10 +433,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000108
+        "subEventSlug": "five-dynasties-0923-later-tang-02"
       },
       {
-        "id": "five-dynasties-0923-later-tang-03",
+        "id": 4000109,
         "parentEventId": 3000944,
         "sequence": 3,
         "phase": "灭梁攻势",
@@ -486,10 +487,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000109
+        "subEventSlug": "five-dynasties-0923-later-tang-03"
       },
       {
-        "id": "five-dynasties-0923-later-tang-04",
+        "id": 4000110,
         "parentEventId": 3000944,
         "sequence": 4,
         "phase": "灭梁攻势",
@@ -537,10 +538,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000110
+        "subEventSlug": "five-dynasties-0923-later-tang-04"
       },
       {
-        "id": "five-dynasties-0923-later-tang-05",
+        "id": 4000111,
         "parentEventId": 3000944,
         "sequence": 5,
         "phase": "接收中原",
@@ -598,10 +599,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000111
+        "subEventSlug": "five-dynasties-0923-later-tang-05"
       },
       {
-        "id": "five-dynasties-0923-later-tang-06",
+        "id": 4000112,
         "parentEventId": 3000944,
         "sequence": 6,
         "phase": "接收中原",
@@ -650,12 +651,404 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000112
+        "subEventSlug": "five-dynasties-0923-later-tang-06"
       }
     ],
-    "processId": 6000018
+    "eventSlug": "five-dynasties-0923-later-tang",
+    "id": 6000018
   },
-  "five-dynasties-0936-later-jin": {
+  "3000949": {
+    "eventId": 3000949,
+    "title": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
+    "span": "同光四年二月至四月（926）",
+    "overview": "926年二月至四月，邺都赵在礼部发生兵变，李嗣源受乱军拥戴并南下；郭从谦在洛阳兴教门起兵，李存勖中流矢身亡；李嗣源入洛阳、监国并在庄宗灵柩前即位，改元天成。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000146,
+        "phase": "邺都兵变",
+        "date": "同光四年二月至三月（926）",
+        "title": "赵在礼起兵，李嗣源奉诏讨魏",
+        "summary": "赵在礼据魏州反，李存勖命李嗣源率军讨伐，邺都军士随后发动兵变。",
+        "narrative": "同光四年二月，赵在礼据魏州反，李存勖先遣元行钦攻讨，元行钦退保卫州。三月六日，李嗣源率军抵邺都，赵在礼登楼谢罪并出牲饩劳军，李嗣源驻城西南，约定九日攻城。三月八日夜，从马直军张破败等杀都将、焚营，乱军逼近李嗣源军营，李嗣源被安重诲、霍彦威劝随乱军越濠入城。",
+        "places": [
+          "邺都",
+          "卫州",
+          "魏县"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001326,
+            "personName": "李存勖",
+            "role": "后唐庄宗",
+            "action": "先遣元行钦攻魏，继而命李嗣源率军讨伐赵在礼。",
+            "result": "李嗣源三月抵达邺都，赵在礼登楼谢罪。",
+            "target": "邺都叛军",
+            "personSlug": "li-cunxu"
+          },
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "后唐大将",
+            "action": "率军驻邺都城西南，约定九日攻城。",
+            "result": "张破败等夜间杀都将、焚营，乱军将其拥入邺城。",
+            "target": "邺都驻军",
+            "personSlug": "li-siyuan"
+          }
+        ],
+        "consequence": "邺都兵变使李嗣源与乱军暂时合兵，庄宗的北伐军令中断。",
+        "transition": "李嗣源从邺都出至魏县，率部南下并转向汴州。",
+        "disputes": [],
+        "parentEventId": 3000949,
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《旧五代史》卷三十五·唐明宗纪",
+            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735"
+          },
+          {
+            "title": "《新五代史》卷六·唐本纪第六",
+            "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%代%E5%8F%B2/%E5%8D%B706"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 2,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "five-xingjiao-01"
+      },
+      {
+        "id": 4000147,
+        "phase": "南下汴州",
+        "date": "同光四年三月（926）",
+        "title": "李嗣源自魏县南下至汴州",
+        "summary": "李嗣源离开邺都后收集兵马和军资，三月率部到达汴州。",
+        "narrative": "李嗣源离开邺都后到魏县，部下不足百人；镇州兵五千闻其出城后归附。李嗣源行至相州取得官马二千匹，渡白皋河时取山东上供绢帛赏军，三月二十六日到汴州。庄宗率军至荥泽，前锋姚彦温率八百骑归李嗣源，房知温、杜晏球等随后来会。",
+        "places": [
+          "邺都",
+          "相州",
+          "汴州方向"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "后唐大将",
+            "action": "率部从魏县南下，经相州取官马并渡白皋河。",
+            "result": "三月二十六日抵达汴州，姚彦温、房知温、杜晏球等来归。",
+            "target": "汴州",
+            "personSlug": "li-siyuan"
+          },
+          {
+            "personId": 7001326,
+            "personName": "李存勖",
+            "role": "后唐庄宗",
+            "action": "率军至荥泽，并遣姚彦温率八百骑为前锋。",
+            "result": "姚彦温率部归李嗣源，庄宗军队继续向汴州推进。",
+            "target": "荥泽",
+            "personSlug": "li-cunxu"
+          }
+        ],
+        "consequence": "李嗣源取得汴州和归附军队，庄宗军队失去前锋姚彦温。",
+        "transition": "李嗣源继续向洛阳方向推进，庄宗军队在洛阳准备守御。",
+        "disputes": [],
+        "parentEventId": 3000949,
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《旧五代史》卷三十五·唐明宗纪",
+            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735"
+          },
+          {
+            "title": "《新五代史》卷六·唐本纪第六",
+            "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B706"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "five-xingjiao-02"
+      },
+      {
+        "id": 4000148,
+        "phase": "兴教门兵变",
+        "date": "同光四年四月（926）",
+        "title": "郭从谦攻兴教门，庄宗身亡",
+        "summary": "郭从谦率从马直军攻兴教门，李存勖率近卫抵抗，中流矢后在洛阳去世。",
+        "narrative": "四月丁亥朔，郭从谦率从马直军自营中起兵，与黄甲两军攻兴教门。李存勖带诸王和近卫骑兵出击，乱兵焚兴教门并缘城而入；朱守殷奉召不至，李彦卿、何福进、王全斌等十余人仍在力战。李存勖被流矢射中，善友扶至绛霄廊下，抽矢后去世，宫人、诸王和近臣四散，洛阳诸军开始焚掠。",
+        "places": [
+          "汴州",
+          "洛阳",
+          "黄河"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "后唐大将",
+            "action": "率军由汴州向洛阳推进，等待都城军情。",
+            "result": "李存勖死后，李嗣源成为能够接收洛阳的最高军事实力。",
+            "target": "洛阳",
+            "personSlug": "li-siyuan"
+          },
+          {
+            "personId": 7001326,
+            "personName": "李存勖",
+            "role": "后唐庄宗",
+            "action": "带诸王和近卫骑兵抵抗兴教门乱兵。",
+            "result": "李存勖中流矢身亡，洛阳宫城和官署失去最高统帅。",
+            "target": "兴教门",
+            "personSlug": "li-cunxu"
+          }
+        ],
+        "consequence": "李存勖死亡，洛阳诸军焚掠，后唐中央出现皇位与官署真空。",
+        "transition": "李嗣源从罂子谷赶赴洛阳，接收宫城并处理庄宗遗骸。",
+        "disputes": [],
+        "parentEventId": 3000949,
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《旧五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
+          },
+          {
+            "title": "《新五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/新五代史"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "five-xingjiao-03"
+      },
+      {
+        "id": 4000149,
+        "phase": "兴教门与权力转换",
+        "date": "926年四月",
+        "title": "郭从谦发动兴教门之变，李存勖中箭身亡",
+        "summary": "洛阳军将在兴教门发动兵变，李存勖亲自率近卫抵抗并受伤死亡，后唐中央在一天内失去皇帝和有效指挥。",
+        "narrative": "兴教门交战是前线危机进入宫城的结果。李存勖依靠有限近卫抵抗，但多数军队没有形成稳定勤王行动；皇帝死亡后，宫城与官署陷入权力真空，旧朝廷无法另立继承人继续对抗李嗣源。",
+        "places": [
+          "洛阳",
+          "兴教门",
+          "宫城"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001326,
+            "personName": "李存勖",
+            "role": "后唐庄宗",
+            "action": "亲自率近卫抵抗宫门兵变，受伤后死亡。",
+            "result": "庄宗政权失去最高统帅，洛阳中央迅速瓦解。",
+            "target": "兵变军",
+            "personSlug": "li-cunxu"
+          },
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "南下中的后唐大将",
+            "action": "继续率军逼近洛阳，并等待都城权力变化。",
+            "result": "庄宗死亡使其从外部对手变成最有实力的接收者。",
+            "target": "洛阳中枢",
+            "personSlug": "li-siyuan"
+          }
+        ],
+        "consequence": "皇帝死亡切断庄宗朝指挥链，李嗣源进入洛阳几乎不再面对同等对手。",
+        "transition": "李嗣源接收官署和军队后，需要通过监国、即位等程序把军事优势转成皇权。",
+        "disputes": [
+          "庄宗具体死因、尸体处置和宫内细节有戏剧化叙述，保留兵变、抵抗与死亡主干。"
+        ],
+        "parentEventId": 3000949,
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《旧五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
+          },
+          {
+            "title": "《新五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/新五代史"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "five-xingjiao-04"
+      },
+      {
+        "id": 4000150,
+        "phase": "兴教门与权力转换",
+        "date": "926年四月",
+        "title": "李嗣源进入洛阳，接收官署与禁军",
+        "summary": "庄宗死后，李嗣源进入洛阳并控制宫城、官署和主要军队；旧臣在维持后唐国号与接受新主之间重新站队。",
+        "narrative": "进入都城只是权力转换的军事环节。李嗣源需要处理庄宗旧臣、宫禁安全、军队赏赐和地方承认，避免邺都兵变演变成各地割据。官僚系统继续运作，为新政权提供了比另起国号更低成本的接收路径。",
+        "places": [
+          "洛阳",
+          "宫城"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "后唐大将、权力接收者",
+            "action": "进入洛阳并接管宫城、官署与禁军，安抚旧臣。",
+            "result": "后唐中央没有长期停摆，军政资源转入李嗣源控制。",
+            "target": "庄宗旧臣与禁军",
+            "personSlug": "li-siyuan"
+          },
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "军政重组主持者",
+            "action": "保留后唐国号和主要官署，重新确认官员与军镇职权。",
+            "result": "旧制度获得连续运行，新主不必另建全部中央机构。",
+            "target": "后唐官僚体系",
+            "personSlug": "li-siyuan"
+          }
+        ],
+        "consequence": "李嗣源掌握即位所需的都城、军队和官僚资源。",
+        "transition": "接收完成后，李嗣源通过正式即位确认新统治，进入明宗时期。",
+        "disputes": [],
+        "parentEventId": 3000949,
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《旧五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
+          },
+          {
+            "title": "《新五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/新五代史"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 926,
+            "month": 4,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "five-xingjiao-05"
+      },
+      {
+        "id": 4000151,
+        "phase": "兴教门与权力转换",
+        "date": "926年四月以后",
+        "title": "李嗣源即位，后唐由庄宗朝转入明宗朝",
+        "summary": "李嗣源在洛阳即位为明宗，继续使用后唐国号并重新安排军镇和朝臣，邺都兵变由军事危机收束为皇位转换。",
+        "narrative": "李嗣源进入洛阳后即皇帝位，改元天成，继续使用后唐国号和中央官署。他重新任命宰相、枢密使和各镇节度使，并赦免、安置参与邺都兵变的部分将士。",
+        "places": [
+          "洛阳",
+          "邺都"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "后唐明宗",
+            "action": "在洛阳即皇帝位并重新任命朝臣、军镇。",
+            "result": "后唐中央完成权力交接，进入明宗统治。",
+            "target": "后唐官僚与军镇",
+            "personSlug": "li-siyuan"
+          },
+          {
+            "personId": 7001327,
+            "personName": "李嗣源",
+            "role": "新朝最高统帅",
+            "action": "重新安排参与兵变的军队和地方将领，防止拥立联盟立即分裂。",
+            "result": "政变被转化为可以继续运作的中央军政秩序。",
+            "target": "兵变军与地方军镇",
+            "personSlug": "li-siyuan"
+          }
+        ],
+        "consequence": "李嗣源在洛阳建立明宗朝廷，参与兵变的军队和地方将领分别受到任命、赦免或调动。",
+        "transition": "明宗朝随后调整财政、军镇和朝臣人事。",
+        "disputes": [
+          "李嗣源即位程序与对庄宗法统的解释存在政治修辞。"
+        ],
+        "parentEventId": 3000949,
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《旧五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
+          },
+          {
+            "title": "《新五代史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/新五代史"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "five-xingjiao-06"
+      }
+    ],
+    "eventSlug": "five-dynasties-0926-xingjiao",
+    "id": 6000024
+  },
+  "3000959": {
     "eventId": 3000959,
     "title": "石敬瑭反唐与契丹援立后晋",
     "span": "清泰三年三月至天福元年十二月（936）",
@@ -663,7 +1056,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0936-later-jin-01",
+        "id": 4000113,
         "parentEventId": 3000959,
         "sequence": 1,
         "phase": "军镇冲突",
@@ -725,10 +1118,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000113
+        "subEventSlug": "five-dynasties-0936-later-jin-01"
       },
       {
-        "id": "five-dynasties-0936-later-jin-02",
+        "id": 4000114,
         "parentEventId": 3000959,
         "sequence": 2,
         "phase": "军镇冲突",
@@ -785,10 +1178,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000114
+        "subEventSlug": "five-dynasties-0936-later-jin-02"
       },
       {
-        "id": "five-dynasties-0936-later-jin-03",
+        "id": 4000115,
         "parentEventId": 3000959,
         "sequence": 3,
         "phase": "契丹援助",
@@ -845,10 +1238,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000115
+        "subEventSlug": "five-dynasties-0936-later-jin-03"
       },
       {
-        "id": "five-dynasties-0936-later-jin-04",
+        "id": 4000116,
         "parentEventId": 3000959,
         "sequence": 4,
         "phase": "契丹援助",
@@ -896,10 +1289,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000116
+        "subEventSlug": "five-dynasties-0936-later-jin-04"
       },
       {
-        "id": "five-dynasties-0936-later-jin-05",
+        "id": 4000117,
         "parentEventId": 3000959,
         "sequence": 5,
         "phase": "后晋建国与代唐",
@@ -956,10 +1349,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000117
+        "subEventSlug": "five-dynasties-0936-later-jin-05"
       },
       {
-        "id": "five-dynasties-0936-later-jin-06",
+        "id": 4000118,
         "parentEventId": 3000959,
         "sequence": 6,
         "phase": "后晋建国与代唐",
@@ -1016,12 +1409,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000118
+        "subEventSlug": "five-dynasties-0936-later-jin-06"
       }
     ],
-    "processId": 6000019
+    "eventSlug": "five-dynasties-0936-later-jin",
+    "id": 6000019
   },
-  "five-dynasties-0947-khitan-kaifeng": {
+  "3000972": {
     "eventId": 3000972,
     "title": "契丹灭后晋并进入开封",
     "span": "开运四年（947）",
@@ -1029,7 +1423,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0947-khitan-kaifeng-01",
+        "id": 4000119,
         "parentEventId": 3000972,
         "sequence": 1,
         "phase": "外交破裂",
@@ -1093,10 +1487,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000119
+        "subEventSlug": "five-dynasties-0947-khitan-kaifeng-01"
       },
       {
-        "id": "five-dynasties-0947-khitan-kaifeng-02",
+        "id": 4000120,
         "parentEventId": 3000972,
         "sequence": 2,
         "phase": "外交破裂",
@@ -1153,10 +1547,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000120
+        "subEventSlug": "five-dynasties-0947-khitan-kaifeng-02"
       },
       {
-        "id": "five-dynasties-0947-khitan-kaifeng-03",
+        "id": 4000121,
         "parentEventId": 3000972,
         "sequence": 3,
         "phase": "辽军南下与入汴",
@@ -1212,10 +1606,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000121
+        "subEventSlug": "five-dynasties-0947-khitan-kaifeng-03"
       },
       {
-        "id": "five-dynasties-0947-khitan-kaifeng-04",
+        "id": 4000122,
         "parentEventId": 3000972,
         "sequence": 4,
         "phase": "辽军南下与入汴",
@@ -1263,10 +1657,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000122
+        "subEventSlug": "five-dynasties-0947-khitan-kaifeng-04"
       },
       {
-        "id": "five-dynasties-0947-khitan-kaifeng-05",
+        "id": 4000123,
         "parentEventId": 3000972,
         "sequence": 5,
         "phase": "占领压力与北撤",
@@ -1317,10 +1711,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000123
+        "subEventSlug": "five-dynasties-0947-khitan-kaifeng-05"
       },
       {
-        "id": "five-dynasties-0947-khitan-kaifeng-06",
+        "id": 4000124,
         "parentEventId": 3000972,
         "sequence": 6,
         "phase": "占领压力与北撤",
@@ -1371,12 +1765,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000124
+        "subEventSlug": "five-dynasties-0947-khitan-kaifeng-06"
       }
     ],
-    "processId": 6000020
+    "eventSlug": "five-dynasties-0947-khitan-kaifeng",
+    "id": 6000020
   },
-  "five-dynasties-0951-later-zhou": {
+  "3000980": {
     "eventId": 3000980,
     "title": "后周与北汉同时立国：后汉覆亡后的并行政权",
     "span": "广顺元年（951）",
@@ -1384,7 +1779,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0951-later-zhou-01",
+        "id": 4000125,
         "parentEventId": 3000980,
         "sequence": 1,
         "phase": "后汉崩解",
@@ -1434,10 +1829,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000125
+        "subEventSlug": "five-dynasties-0951-later-zhou-01"
       },
       {
-        "id": "five-dynasties-0951-later-zhou-02",
+        "id": 4000126,
         "parentEventId": 3000980,
         "sequence": 2,
         "phase": "后汉崩解",
@@ -1485,10 +1880,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000126
+        "subEventSlug": "five-dynasties-0951-later-zhou-02"
       },
       {
-        "id": "five-dynasties-0951-later-zhou-03",
+        "id": 4000127,
         "parentEventId": 3000980,
         "sequence": 3,
         "phase": "后周与北汉建国",
@@ -1535,10 +1930,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000127
+        "subEventSlug": "five-dynasties-0951-later-zhou-03"
       },
       {
-        "id": "five-dynasties-0951-later-zhou-04",
+        "id": 4000128,
         "parentEventId": 3000980,
         "sequence": 4,
         "phase": "后周与北汉建国",
@@ -1588,10 +1983,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000128
+        "subEventSlug": "five-dynasties-0951-later-zhou-04"
       },
       {
-        "id": "five-dynasties-0951-later-zhou-05",
+        "id": 4000129,
         "parentEventId": 3000980,
         "sequence": 5,
         "phase": "并行政权对峙",
@@ -1650,10 +2045,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000129
+        "subEventSlug": "five-dynasties-0951-later-zhou-05"
       },
       {
-        "id": "five-dynasties-0951-later-zhou-06",
+        "id": 4000130,
         "parentEventId": 3000980,
         "sequence": 6,
         "phase": "并行政权对峙",
@@ -1710,12 +2105,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000130
+        "subEventSlug": "five-dynasties-0951-later-zhou-06"
       }
     ],
-    "processId": 6000021
+    "eventSlug": "five-dynasties-0951-later-zhou",
+    "id": 6000021
   },
-  "five-dynasties-0955-huainan": {
+  "3000985": {
     "eventId": 3000985,
     "title": "后周三征南唐：淮南从前线变为战略通道",
     "span": "显德二年—显德五年（955—958）",
@@ -1723,7 +2119,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0955-huainan-01",
+        "id": 4000131,
         "parentEventId": 3000985,
         "sequence": 1,
         "phase": "整军与南征",
@@ -1785,10 +2181,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000131
+        "subEventSlug": "five-dynasties-0955-huainan-01"
       },
       {
-        "id": "five-dynasties-0955-huainan-02",
+        "id": 4000132,
         "parentEventId": 3000985,
         "sequence": 2,
         "phase": "整军与南征",
@@ -1847,10 +2243,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000132
+        "subEventSlug": "five-dynasties-0955-huainan-02"
       },
       {
-        "id": "five-dynasties-0955-huainan-03",
+        "id": 4000133,
         "parentEventId": 3000985,
         "sequence": 3,
         "phase": "淮南推进",
@@ -1907,10 +2303,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000133
+        "subEventSlug": "five-dynasties-0955-huainan-03"
       },
       {
-        "id": "five-dynasties-0955-huainan-04",
+        "id": 4000134,
         "parentEventId": 3000985,
         "sequence": 4,
         "phase": "淮南推进",
@@ -1969,10 +2365,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000134
+        "subEventSlug": "five-dynasties-0955-huainan-04"
       },
       {
-        "id": "five-dynasties-0955-huainan-05",
+        "id": 4000135,
         "parentEventId": 3000985,
         "sequence": 5,
         "phase": "南唐退守与接收",
@@ -2031,10 +2427,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000135
+        "subEventSlug": "five-dynasties-0955-huainan-05"
       },
       {
-        "id": "five-dynasties-0955-huainan-06",
+        "id": 4000136,
         "parentEventId": 3000985,
         "sequence": 6,
         "phase": "南唐退守与接收",
@@ -2083,10 +2479,10 @@
           "certainty": "probable"
         },
         "afterEventIds": [],
-        "subEventId": 4000136
+        "subEventSlug": "five-dynasties-0955-huainan-06"
       },
       {
-        "id": "five-dynasties-0955-huainan-07",
+        "id": 4000137,
         "parentEventId": 3000985,
         "sequence": 7,
         "phase": "南唐退守与接收",
@@ -2148,10 +2544,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000137
+        "subEventSlug": "five-dynasties-0955-huainan-07"
       },
       {
-        "id": "five-dynasties-0955-huainan-08",
+        "id": 4000138,
         "parentEventId": 3000985,
         "sequence": 8,
         "phase": "南唐退守与接收",
@@ -2191,12 +2587,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000138
+        "subEventSlug": "five-dynasties-0955-huainan-08"
       }
     ],
-    "processId": 6000022
+    "eventSlug": "five-dynasties-0955-huainan",
+    "id": 6000022
   },
-  "five-dynasties-0978-wuyue": {
+  "3001000": {
     "eventId": 3001000,
     "title": "钱俶纳土：吴越并入宋朝",
     "span": "太平兴国三年（978）",
@@ -2204,7 +2601,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "five-dynasties-0978-wuyue-01",
+        "id": 4000139,
         "parentEventId": 3001000,
         "sequence": 1,
         "phase": "南唐覆亡后的包围",
@@ -2261,10 +2658,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000139
+        "subEventSlug": "five-dynasties-0978-wuyue-01"
       },
       {
-        "id": "five-dynasties-0978-wuyue-02",
+        "id": 4000140,
         "parentEventId": 3001000,
         "sequence": 2,
         "phase": "南唐覆亡后的包围",
@@ -2313,10 +2710,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000140
+        "subEventSlug": "five-dynasties-0978-wuyue-02"
       },
       {
-        "id": "five-dynasties-0978-wuyue-03",
+        "id": 4000141,
         "parentEventId": 3001000,
         "sequence": 3,
         "phase": "入朝与纳土",
@@ -2372,10 +2769,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000141
+        "subEventSlug": "five-dynasties-0978-wuyue-03"
       },
       {
-        "id": "five-dynasties-0978-wuyue-04",
+        "id": 4000142,
         "parentEventId": 3001000,
         "sequence": 4,
         "phase": "入朝与纳土",
@@ -2424,10 +2821,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000142
+        "subEventSlug": "five-dynasties-0978-wuyue-04"
       },
       {
-        "id": "five-dynasties-0978-wuyue-05",
+        "id": 4000143,
         "parentEventId": 3001000,
         "sequence": 5,
         "phase": "州县接收与安置",
@@ -2484,10 +2881,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000143
+        "subEventSlug": "five-dynasties-0978-wuyue-05"
       },
       {
-        "id": "five-dynasties-0978-wuyue-06",
+        "id": 4000144,
         "parentEventId": 3001000,
         "sequence": 6,
         "phase": "州县接收与安置",
@@ -2543,10 +2940,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000144
+        "subEventSlug": "five-dynasties-0978-wuyue-06"
       },
       {
-        "id": "five-dynasties-0978-wuyue-07",
+        "id": 4000145,
         "parentEventId": 3001000,
         "sequence": 7,
         "phase": "州县接收与安置",
@@ -2597,399 +2994,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000145
+        "subEventSlug": "five-dynasties-0978-wuyue-07"
       }
     ],
-    "processId": 6000023
-  },
-  "five-dynasties-0926-xingjiao": {
-    "eventId": 3000949,
-    "title": "兴教门之变：邺都兵变、庄宗遇害与明宗即位",
-    "span": "同光四年二月至四月（926）",
-    "overview": "926年二月至四月，邺都赵在礼部发生兵变，李嗣源受乱军拥戴并南下；郭从谦在洛阳兴教门起兵，李存勖中流矢身亡；李嗣源入洛阳、监国并在庄宗灵柩前即位，改元天成。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "five-xingjiao-01",
-        "phase": "邺都兵变",
-        "date": "同光四年二月至三月（926）",
-        "title": "赵在礼起兵，李嗣源奉诏讨魏",
-        "summary": "赵在礼据魏州反，李存勖命李嗣源率军讨伐，邺都军士随后发动兵变。",
-        "narrative": "同光四年二月，赵在礼据魏州反，李存勖先遣元行钦攻讨，元行钦退保卫州。三月六日，李嗣源率军抵邺都，赵在礼登楼谢罪并出牲饩劳军，李嗣源驻城西南，约定九日攻城。三月八日夜，从马直军张破败等杀都将、焚营，乱军逼近李嗣源军营，李嗣源被安重诲、霍彦威劝随乱军越濠入城。",
-        "places": [
-          "邺都",
-          "卫州",
-          "魏县"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001326,
-            "personName": "李存勖",
-            "role": "后唐庄宗",
-            "action": "先遣元行钦攻魏，继而命李嗣源率军讨伐赵在礼。",
-            "result": "李嗣源三月抵达邺都，赵在礼登楼谢罪。",
-            "target": "邺都叛军",
-            "personSlug": "li-cunxu"
-          },
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "后唐大将",
-            "action": "率军驻邺都城西南，约定九日攻城。",
-            "result": "张破败等夜间杀都将、焚营，乱军将其拥入邺城。",
-            "target": "邺都驻军",
-            "personSlug": "li-siyuan"
-          }
-        ],
-        "consequence": "邺都兵变使李嗣源与乱军暂时合兵，庄宗的北伐军令中断。",
-        "transition": "李嗣源从邺都出至魏县，率部南下并转向汴州。",
-        "disputes": [],
-        "parentEventId": 3000949,
-        "sequence": 1,
-        "evidence": [
-          {
-            "title": "《旧五代史》卷三十五·唐明宗纪",
-            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735"
-          },
-          {
-            "title": "《新五代史》卷六·唐本纪第六",
-            "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%代%E5%8F%B2/%E5%8D%B706"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 926,
-            "month": 2,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000146
-      },
-      {
-        "id": "five-xingjiao-02",
-        "phase": "南下汴州",
-        "date": "同光四年三月（926）",
-        "title": "李嗣源自魏县南下至汴州",
-        "summary": "李嗣源离开邺都后收集兵马和军资，三月率部到达汴州。",
-        "narrative": "李嗣源离开邺都后到魏县，部下不足百人；镇州兵五千闻其出城后归附。李嗣源行至相州取得官马二千匹，渡白皋河时取山东上供绢帛赏军，三月二十六日到汴州。庄宗率军至荥泽，前锋姚彦温率八百骑归李嗣源，房知温、杜晏球等随后来会。",
-        "places": [
-          "邺都",
-          "相州",
-          "汴州方向"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "后唐大将",
-            "action": "率部从魏县南下，经相州取官马并渡白皋河。",
-            "result": "三月二十六日抵达汴州，姚彦温、房知温、杜晏球等来归。",
-            "target": "汴州",
-            "personSlug": "li-siyuan"
-          },
-          {
-            "personId": 7001326,
-            "personName": "李存勖",
-            "role": "后唐庄宗",
-            "action": "率军至荥泽，并遣姚彦温率八百骑为前锋。",
-            "result": "姚彦温率部归李嗣源，庄宗军队继续向汴州推进。",
-            "target": "荥泽",
-            "personSlug": "li-cunxu"
-          }
-        ],
-        "consequence": "李嗣源取得汴州和归附军队，庄宗军队失去前锋姚彦温。",
-        "transition": "李嗣源继续向洛阳方向推进，庄宗军队在洛阳准备守御。",
-        "disputes": [],
-        "parentEventId": 3000949,
-        "sequence": 2,
-        "evidence": [
-          {
-            "title": "《旧五代史》卷三十五·唐明宗纪",
-            "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735"
-          },
-          {
-            "title": "《新五代史》卷六·唐本纪第六",
-            "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B706"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 926,
-            "month": 3,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000147
-      },
-      {
-        "id": "five-xingjiao-03",
-        "phase": "兴教门兵变",
-        "date": "同光四年四月（926）",
-        "title": "郭从谦攻兴教门，庄宗身亡",
-        "summary": "郭从谦率从马直军攻兴教门，李存勖率近卫抵抗，中流矢后在洛阳去世。",
-        "narrative": "四月丁亥朔，郭从谦率从马直军自营中起兵，与黄甲两军攻兴教门。李存勖带诸王和近卫骑兵出击，乱兵焚兴教门并缘城而入；朱守殷奉召不至，李彦卿、何福进、王全斌等十余人仍在力战。李存勖被流矢射中，善友扶至绛霄廊下，抽矢后去世，宫人、诸王和近臣四散，洛阳诸军开始焚掠。",
-        "places": [
-          "汴州",
-          "洛阳",
-          "黄河"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "后唐大将",
-            "action": "率军由汴州向洛阳推进，等待都城军情。",
-            "result": "李存勖死后，李嗣源成为能够接收洛阳的最高军事实力。",
-            "target": "洛阳",
-            "personSlug": "li-siyuan"
-          },
-          {
-            "personId": 7001326,
-            "personName": "李存勖",
-            "role": "后唐庄宗",
-            "action": "带诸王和近卫骑兵抵抗兴教门乱兵。",
-            "result": "李存勖中流矢身亡，洛阳宫城和官署失去最高统帅。",
-            "target": "兴教门",
-            "personSlug": "li-cunxu"
-          }
-        ],
-        "consequence": "李存勖死亡，洛阳诸军焚掠，后唐中央出现皇位与官署真空。",
-        "transition": "李嗣源从罂子谷赶赴洛阳，接收宫城并处理庄宗遗骸。",
-        "disputes": [],
-        "parentEventId": 3000949,
-        "sequence": 3,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 926,
-            "month": 3,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000148
-      },
-      {
-        "id": "five-xingjiao-04",
-        "phase": "兴教门与权力转换",
-        "date": "926年四月",
-        "title": "郭从谦发动兴教门之变，李存勖中箭身亡",
-        "summary": "洛阳军将在兴教门发动兵变，李存勖亲自率近卫抵抗并受伤死亡，后唐中央在一天内失去皇帝和有效指挥。",
-        "narrative": "兴教门交战是前线危机进入宫城的结果。李存勖依靠有限近卫抵抗，但多数军队没有形成稳定勤王行动；皇帝死亡后，宫城与官署陷入权力真空，旧朝廷无法另立继承人继续对抗李嗣源。",
-        "places": [
-          "洛阳",
-          "兴教门",
-          "宫城"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001326,
-            "personName": "李存勖",
-            "role": "后唐庄宗",
-            "action": "亲自率近卫抵抗宫门兵变，受伤后死亡。",
-            "result": "庄宗政权失去最高统帅，洛阳中央迅速瓦解。",
-            "target": "兵变军",
-            "personSlug": "li-cunxu"
-          },
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "南下中的后唐大将",
-            "action": "继续率军逼近洛阳，并等待都城权力变化。",
-            "result": "庄宗死亡使其从外部对手变成最有实力的接收者。",
-            "target": "洛阳中枢",
-            "personSlug": "li-siyuan"
-          }
-        ],
-        "consequence": "皇帝死亡切断庄宗朝指挥链，李嗣源进入洛阳几乎不再面对同等对手。",
-        "transition": "李嗣源接收官署和军队后，需要通过监国、即位等程序把军事优势转成皇权。",
-        "disputes": [
-          "庄宗具体死因、尸体处置和宫内细节有戏剧化叙述，保留兵变、抵抗与死亡主干。"
-        ],
-        "parentEventId": 3000949,
-        "sequence": 4,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 926,
-            "month": 4,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000149
-      },
-      {
-        "id": "five-xingjiao-05",
-        "phase": "兴教门与权力转换",
-        "date": "926年四月",
-        "title": "李嗣源进入洛阳，接收官署与禁军",
-        "summary": "庄宗死后，李嗣源进入洛阳并控制宫城、官署和主要军队；旧臣在维持后唐国号与接受新主之间重新站队。",
-        "narrative": "进入都城只是权力转换的军事环节。李嗣源需要处理庄宗旧臣、宫禁安全、军队赏赐和地方承认，避免邺都兵变演变成各地割据。官僚系统继续运作，为新政权提供了比另起国号更低成本的接收路径。",
-        "places": [
-          "洛阳",
-          "宫城"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "后唐大将、权力接收者",
-            "action": "进入洛阳并接管宫城、官署与禁军，安抚旧臣。",
-            "result": "后唐中央没有长期停摆，军政资源转入李嗣源控制。",
-            "target": "庄宗旧臣与禁军",
-            "personSlug": "li-siyuan"
-          },
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "军政重组主持者",
-            "action": "保留后唐国号和主要官署，重新确认官员与军镇职权。",
-            "result": "旧制度获得连续运行，新主不必另建全部中央机构。",
-            "target": "后唐官僚体系",
-            "personSlug": "li-siyuan"
-          }
-        ],
-        "consequence": "李嗣源掌握即位所需的都城、军队和官僚资源。",
-        "transition": "接收完成后，李嗣源通过正式即位确认新统治，进入明宗时期。",
-        "disputes": [],
-        "parentEventId": 3000949,
-        "sequence": 5,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 926,
-            "month": 4,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000150
-      },
-      {
-        "id": "five-xingjiao-06",
-        "phase": "兴教门与权力转换",
-        "date": "926年四月以后",
-        "title": "李嗣源即位，后唐由庄宗朝转入明宗朝",
-        "summary": "李嗣源在洛阳即位为明宗，继续使用后唐国号并重新安排军镇和朝臣，邺都兵变由军事危机收束为皇位转换。",
-        "narrative": "李嗣源进入洛阳后即皇帝位，改元天成，继续使用后唐国号和中央官署。他重新任命宰相、枢密使和各镇节度使，并赦免、安置参与邺都兵变的部分将士。",
-        "places": [
-          "洛阳",
-          "邺都"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "后唐明宗",
-            "action": "在洛阳即皇帝位并重新任命朝臣、军镇。",
-            "result": "后唐中央完成权力交接，进入明宗统治。",
-            "target": "后唐官僚与军镇",
-            "personSlug": "li-siyuan"
-          },
-          {
-            "personId": 7001327,
-            "personName": "李嗣源",
-            "role": "新朝最高统帅",
-            "action": "重新安排参与兵变的军队和地方将领，防止拥立联盟立即分裂。",
-            "result": "政变被转化为可以继续运作的中央军政秩序。",
-            "target": "兵变军与地方军镇",
-            "personSlug": "li-siyuan"
-          }
-        ],
-        "consequence": "李嗣源在洛阳建立明宗朝廷，参与兵变的军队和地方将领分别受到任命、赦免或调动。",
-        "transition": "明宗朝随后调整财政、军镇和朝臣人事。",
-        "disputes": [
-          "李嗣源即位程序与对庄宗法统的解释存在政治修辞。"
-        ],
-        "parentEventId": 3000949,
-        "sequence": 6,
-        "evidence": [
-          {
-            "title": "《旧五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/舊五代史"
-          },
-          {
-            "title": "《新五代史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/新五代史"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000151
-      }
-    ],
-    "processId": 6000024
+    "eventSlug": "five-dynasties-0978-wuyue",
+    "id": 6000023
   }
 }

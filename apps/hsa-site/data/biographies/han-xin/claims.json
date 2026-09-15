@@ -1,0 +1,616 @@
+[
+  {
+    "id": 8200342,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信为淮阴人，出身平民，家贫不能自振。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300341,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记》卷九十二《淮阴侯列传》开篇即载“韩信者，淮阴人也”，叙其“贫无行，不得推择为吏，又不能治生商贾”。本轮仅据维基文库转录，未与善本影印校勘，且为单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200343,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信少时受南昌亭长妻厌弃、漂母饭食之恩，又受淮阴屠中少年胯下之辱。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300341,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》详载亭长妻“晨炊蓐食”、漂母“饭信，竟漂数十日”、少年“出胯下”三事。单源直接记载，未核善本，支持有限；已检范围未见异说。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200344,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信初从项梁，项梁败后属项羽为郎中，数献策而不见用。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300342,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》：“项梁渡淮，信杖剑从之，居戏下，无所知名。项梁败，又属项羽，羽以为郎中。数以策干项羽，羽不用。”单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200345,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信亡楚归汉，初为连敖，坐法当斩，为滕公（夏侯婴）所释，荐为治粟都尉。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300343,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载其“亡楚归汉，未得知名，为连敖……坐法当斩……滕公奇其言，壮其貌，释而不斩……言于上，上拜以为治粟都尉”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200346,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信因未得重用而亡走，萧何不及禀报即追之；萧何力荐韩信，刘邦遂设坛具礼拜为大将。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300344,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载“何闻信亡，不及以语上，自追之”“王必欲拜之，择良日，斋戒，设坛场，具礼，乃可耳”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200347,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "拜将后，韩信为刘邦分析项羽之失与三秦可图之势，献还定三秦之策。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300345,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》记韩信“登坛既毕，上坐，王曰‘将军何以教寡人计策？’”因陈羽之短与三秦可定之计。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200348,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "汉王用韩信之策，自陈仓出，还定三秦。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300346,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》叙“汉王举兵东出陈仓，定三秦”。按文献学与后世评书演绎，“明修栈道、暗度陈仓”为后出文学增饰，本传未载其细节，此处仅据本传记其大略。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200349,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "汉王二年，魏王豹叛汉，刘邦拜韩信为左丞相击魏；韩信以木罂缻自夏阳渡河袭安邑，俘魏豹，置其地为河东郡。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300347,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300348,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》与《汉书·韩彭英卢吴传》俱载“木罂缻渡军袭安邑”“虏魏王豹，定魏为河东郡”。二史同源承袭关系未充分核定，不构成完全独立互证，现有支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200350,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "汉高帝三年十月，韩信、张耳击赵，背水列阵，遣奇兵拔赵帜，斩陈余、禽赵王歇。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300349,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》详载井陉之战“背水为阵”“拔赵帜，立汉赤帜”“斩成安君泜水上，禽赵王歇”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200351,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "破赵后，韩信请立张耳为赵王以镇抚赵地，刘邦许之。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300350,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》：“信闻汉王患之，遣张耳与信徇赵地，因请立张耳为赵王，以镇抚其国。汉王许之。”单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200352,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信用李左车之策，按甲休兵、镇抚赵地，遣使招降燕国，燕从风而靡。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300351,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载李左车说信“北首燕、代，东向齐”，信“从其策，发使使燕，燕从风而靡”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200353,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "齐王已受郦食其游说撤备，韩信听蒯通之说仍渡河袭历下破齐；齐王田广以为郦食其卖己，烹之。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300352,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载蒯通说信“宁有诏止将军乎”，信“遂渡河袭齐”“田广以郦生卖己，乃烹之”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200354,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信定齐后遣使请立为假齐王以镇齐地；刘邦在张良、陈平暗示下立其为真齐王，征其兵击楚。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300353,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载信使请“为假王”，张良、陈平“蹑汉王足”，汉王“乃遣张良往立信为齐王”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200355,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "楚遣龙且救齐，韩信于潍水壅沙囊、半渡击之，决囊水淹楚军，斩龙且。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300354,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载“信乃夜令人为万余囊，盛沙，壅水上流……决壅囊，水大至，龙且军大半不得渡，即急击，杀龙且”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200356,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "汉五年，诸侯会兵垓下围项羽；韩信将三十万为前锋，大破楚军，项羽自刎乌江。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300355,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300356,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》与《资治通鉴》卷十二俱载垓下之围与“信将三十万自当之”“项羽自刎乌江”。通鉴承史记叙事，独立性有限；现有支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200357,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "天下定后，刘邦袭夺韩信军，徙封其为楚王，都下邳。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300357,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》：“项羽已破，天下定，汉王袭夺齐王信军，徙信为楚王，都下邳。”单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200358,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "有人告韩信反，刘邦用陈平计伪游云梦、会诸侯于陈，执韩信；至洛阳赦为淮阴侯。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300358,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载“人有上书告楚王信反……高祖以陈平计，天子巡狩会诸侯，南方有云梦……信谒高祖于陈，上令武士缚信，载后车……赦信罪，以为淮阴侯”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200359,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信徙为淮阴侯后称病不朝，与刘邦论将兵，自称“多多益善”。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300359,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载“上尝从容与信言诸将能不……信曰‘臣多多而益善耳’”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200360,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "汉十一年，陈豨反，韩信被指与其通谋；吕后与萧何诈召，斩韩信于长乐钟室，夷三族。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300360,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300361,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [
+      8200361
+    ],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "contested",
+      "reason": "《史记》《汉书》俱载其被诛经过，然二史同源，独立性有限；且本传所叙‘谋反’之辞，后世多疑为见杀之借口（见异说 clm-hx-death-controversy）。本命题仅就‘被诛于长乐钟室、夷三族’这一结果与‘被指谋反’的文献记载作支持判定，对‘是否真谋反’不作确断。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200361,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "另有说法认为韩信并未真正谋反，其死乃功高震主、吕后与萧何构陷所致。",
+    "kind": "tradition",
+    "evidence": [
+      {
+        "citationId": 8300362,
+        "relation": "mention"
+      }
+    ],
+    "alternativeClaimIds": [
+      8200360
+    ],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "contested",
+      "reason": "《史记·淮阴侯列传》太史公曰‘假令韩信学道谦让……于汉家勋可以比周、召、太公之徒’，隐含对其冤抑之叹；后世多以‘未有实反证而见杀’立说。此属传说/后世评价层面的异说，非本传确载之事实，与 clm-hx-death 互不相容，故标 contested。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200362,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "韩信死后，高祖闻蒯通曾教信反，捕蒯通，蒯通以“各为其主”对，高祖释之。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300362,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》载高祖“诏齐捕蒯通”，蒯通对曰“跖之狗吠尧，尧非不仁，狗固吠非其主”，高祖“乃释蒯通之罪”。单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200363,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "太史公司马迁读韩信传而感慨其冤，并记曾亲至淮阴访其故里遗事。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300362,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·淮阴侯列传》太史公曰“吾如淮阴，淮阴人为余言，韩信虽为布衣时，其志与众异”。单源直接记载，属作者亲历与评语，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200364,
+    "subjectIds": [
+      7000279
+    ],
+    "statement": "刘邦尝论张良、萧何、韩信“此三者，皆人杰也”，后世因并称“汉初三杰”。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300363,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《史记·高祖本纪》载刘邦曰“夫运筹策帷帐之中，决胜于千里之外，吾不如子房；镇国家……吾不如萧何；连百万之军，战必胜，攻必取，吾不如韩信。此三者，皆人杰也”。“汉初三杰”之并称本于此，单源直接记载，支持有限。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-compiler",
+        "reviewedAt": "2026-09-15T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

@@ -1,6 +1,6 @@
 [
   {
-    "id": "xia--2080-yu-flood-control",
+    "id": 3000001,
     "year": -2080,
     "date": "传统年表排序锚点（约前2080，非精确纪年）",
     "title": "禹主持治水",
@@ -52,15 +52,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000001,
     "dynastyId": 1000001,
     "periodId": 2000001,
     "peopleIds": [
       7000001
-    ]
+    ],
+    "eventSlug": "xia--2080-yu-flood-control"
   },
   {
-    "id": "xia--2070-yu-founding",
+    "id": 3000002,
     "year": -2070,
     "date": "传统年表排序锚点（约前2070，非精确纪年）",
     "title": "禹受禅与夏的建立",
@@ -111,15 +111,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000002,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000001
-    ]
+    ],
+    "eventSlug": "xia--2070-yu-founding"
   },
   {
-    "id": "xia--2060-qi-succession",
+    "id": 3000003,
     "year": -2060,
     "date": "传统年表排序锚点（约前2060，非精确纪年）",
     "title": "启继位与世袭转折",
@@ -169,15 +169,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000003,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000002
-    ]
+    ],
+    "eventSlug": "xia--2060-qi-succession"
   },
   {
-    "id": "xia--2050-battle-gan",
+    "id": 3000004,
     "year": -2050,
     "date": "传统年表排序锚点（约前2050，非精确纪年）",
     "title": "甘之战",
@@ -227,15 +227,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000004,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000002
-    ]
+    ],
+    "eventSlug": "xia--2050-battle-gan"
   },
   {
-    "id": "xia--1970-taikang-loss",
+    "id": 3000005,
     "year": -1970,
     "date": "传统年表排序锚点（约前1970，非精确纪年）",
     "title": "太康失国",
@@ -286,16 +286,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000005,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000003,
       7000004
-    ]
+    ],
+    "eventSlug": "xia--1970-taikang-loss"
   },
   {
-    "id": "xia--1960-zhongkang-xihe",
+    "id": 3000006,
     "year": -1960,
     "date": "传统年表排序锚点（约前1960，非精确纪年）",
     "title": "胤侯奉命征羲和",
@@ -347,16 +347,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000006,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000011,
       7000012
-    ]
+    ],
+    "eventSlug": "xia--1960-zhongkang-xihe"
   },
   {
-    "id": "xia--1950-houyi-regency",
+    "id": 3000007,
     "year": -1950,
     "date": "传统年表排序锚点（约前1950，非精确纪年）",
     "title": "后羿代夏",
@@ -405,15 +405,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000007,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000004
-    ]
+    ],
+    "eventSlug": "xia--1950-houyi-regency"
   },
   {
-    "id": "xia--1930-xiang-exile",
+    "id": 3000008,
     "year": -1930,
     "date": "传统年表排序锚点（约前1930，非精确纪年）",
     "title": "相流亡与依附夷人",
@@ -466,16 +466,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000008,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000013,
       7000014
-    ]
+    ],
+    "eventSlug": "xia--1930-xiang-exile"
   },
   {
-    "id": "xia--1900-hanzhuo-usurpation",
+    "id": 3000009,
     "year": -1900,
     "date": "传统年表排序锚点（约前1900，非精确纪年）",
     "title": "寒浞夺取政权",
@@ -526,16 +526,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000009,
     "dynastyId": 1000001,
     "periodId": 2000002,
     "peopleIds": [
       7000005,
       7000006
-    ]
+    ],
+    "eventSlug": "xia--1900-hanzhuo-usurpation"
   },
   {
-    "id": "xia--1890-shaokang-exile-before",
+    "id": 3000010,
     "year": -1890,
     "date": "传统年表排序锚点（约前1890，非精确纪年）",
     "title": "少康由有仍奔有虞",
@@ -587,16 +587,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000010,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000006,
       7000015
-    ]
+    ],
+    "eventSlug": "xia--1890-shaokang-exile-before"
   },
   {
-    "id": "xia--1880-shaokang-restoration",
+    "id": 3000011,
     "year": -1880,
     "date": "传统年表排序锚点（约前1880，非精确纪年）",
     "title": "少康复国",
@@ -647,15 +647,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000011,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000006
-    ]
+    ],
+    "eventSlug": "xia--1880-shaokang-restoration"
   },
   {
-    "id": "xia--1850-zhu-succession",
+    "id": 3000012,
     "year": -1850,
     "date": "传统年表排序锚点（约前1850，非精确纪年）",
     "title": "杼继位",
@@ -705,15 +705,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000012,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000007
-    ]
+    ],
+    "eventSlug": "xia--1850-zhu-succession"
   },
   {
-    "id": "xia--1680-kongjia-rule",
+    "id": 3000013,
     "year": -1680,
     "date": "传统年表排序锚点（约前1680，非精确纪年）",
     "title": "孔甲好方鬼神，诸侯畔夏",
@@ -749,15 +749,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000013,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000008
-    ]
+    ],
+    "eventSlug": "xia--1680-kongjia-rule"
   },
   {
-    "id": "xia--1620-jie-crisis",
+    "id": 3000014,
     "year": -1620,
     "date": "传统年表排序锚点（约前1620，非精确纪年）",
     "title": "桀在位与诸侯离心",
@@ -809,16 +809,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000014,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000009,
       7000010
-    ]
+    ],
+    "eventSlug": "xia--1620-jie-crisis"
   },
   {
-    "id": "xia--1610-tang-wei-gu-kunwu",
+    "id": 3000015,
     "year": -1610,
     "date": "传统年表排序锚点（约前1610，非精确纪年）",
     "title": "汤伐韦、顾与昆吾",
@@ -872,17 +872,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000015,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000010,
       7000016,
       7000009
-    ]
+    ],
+    "eventSlug": "xia--1610-tang-wei-gu-kunwu"
   },
   {
-    "id": "xia--1600-mingtiao",
+    "id": 3000016,
     "year": -1600,
     "date": "传统年表排序锚点（约前1600，非精确纪年）",
     "title": "鸣条之战与夏亡",
@@ -933,16 +933,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000016,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000009,
       7000010
-    ]
+    ],
+    "eventSlug": "xia--1600-mingtiao"
   },
   {
-    "id": "xia--1840-zhu-east-sea-campaign",
+    "id": 3000017,
     "year": -1840,
     "date": "约前1840年（夏杼时期，非精确纪年）",
     "title": "杼征东海",
@@ -994,15 +994,15 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "eventId": 3000017,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000007
-    ]
+    ],
+    "eventSlug": "xia--1840-zhu-east-sea-campaign"
   },
   {
-    "id": "xia--1630-jie-attacks-youshi",
+    "id": 3000018,
     "year": -1630,
     "date": "约前1630年（夏桀时期，非精确纪年）",
     "title": "桀征有施氏",
@@ -1054,11 +1054,11 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "eventId": 3000018,
     "dynastyId": 1000001,
     "periodId": 2000003,
     "peopleIds": [
       7000009
-    ]
+    ],
+    "eventSlug": "xia--1630-jie-attacks-youshi"
   }
 ]

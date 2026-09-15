@@ -1,6 +1,129 @@
 {
-  "jin-sixteen-kingdoms-0276-yanghu-petition-wu": {
-    "id": "jin-sixteen-kingdoms-0276-yanghu-petition-wu",
+  "3000458": {
+    "id": 5000561,
+    "chronology": [
+      {
+        "marker": "泰始三年",
+        "title": "司马衷受册为皇太子",
+        "text": "晋武帝册立皇子司马衷为皇太子，使其取得东宫储君的法定名分。"
+      },
+      {
+        "marker": "册立后",
+        "title": "东宫官属随之设置",
+        "text": "朝廷以少傅、少师等官辅导东宫，太子属官开始围绕储君处理礼仪与日常事务。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷三·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷03"
+      },
+      {
+        "title": "《资治通鉴》卷79·晋纪一",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷79"
+      }
+    ],
+    "disputes": [
+      "晋武帝立太子的具体年代，或在267年前后。"
+    ],
+    "eventId": 3000458,
+    "eventSlug": "jin-sixteen-kingdoms-0267-si-ma-zhong-tai-zi"
+  },
+  "3000459": {
+    "id": 5000560,
+    "chronology": [
+      {
+        "marker": "泰始四年",
+        "title": "宗室受封为王",
+        "text": "晋武帝按郡县与户数分封宗室诸王，封国等级随食邑多寡而异。"
+      },
+      {
+        "marker": "封国设置",
+        "title": "王国配置属官与食邑",
+        "text": "受封诸王在封国中设置相应属官，并以封国户口供给王府，这一制度使宗室力量分布于州郡。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷十四·志第四·地理上",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷14"
+      },
+      {
+        "title": "《资治通鉴》卷79·晋纪一",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷79"
+      }
+    ],
+    "disputes": [
+      "晋武帝分封宗室的具体年代，或在268年前后。"
+    ],
+    "eventId": 3000459,
+    "eventSlug": "jin-sixteen-kingdoms-0268-fen-feng-zong-shi"
+  },
+  "3000460": {
+    "id": 5000522,
+    "chronology": [
+      {
+        "marker": "泰始九年十月",
+        "title": "羊祜受征南大将军之任",
+        "text": "晋廷任汝阴王司马骏为征西大将军，羊祜为征南大将军，两人皆得开府。羊祜仍以荆州方向为军政职责所在。"
+      },
+      {
+        "marker": "上疏时",
+        "title": "羊祜提出多路攻吴方案",
+        "text": "羊祜列举梁、益军水陆俱下、荆楚军进临江陵、平南及豫州军指向夏口、徐扬青兖军会秣陵等部署，并以孙吴沿江设防、内外离散作为论据。"
+      },
+      {
+        "marker": "朝议",
+        "title": "朝臣对出兵意见不一",
+        "text": "武帝对羊祜的建议表示赞同；贾充、荀勖、冯紞认为不宜伐吴，度支尚书杜预与中书令张华支持羊祜所议。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷34·列传第四·羊祜",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷034"
+      },
+      {
+        "title": "《资治通鉴》卷80·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷80"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000460,
+    "eventSlug": "jin-sixteen-kingdoms-0273-yang-hu-bu-shu"
+  },
+  "3000461": {
+    "id": 5000562,
+    "chronology": [
+      {
+        "marker": "咸宁二年",
+        "title": "武帝下诏征求政见",
+        "text": "晋武帝诏令王公、官吏直至平民均可诣阙陈述得失，要求朝廷听取不同身份者的意见。"
+      },
+      {
+        "marker": "诏令所及",
+        "title": "有关官司受理进言",
+        "text": "诏文以政务未能周悉为由开启陈言渠道，参与者得就用人、法令和地方事务向京师提出意见。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷三·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷03"
+      },
+      {
+        "title": "《资治通鉴》卷80·晋纪二",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷80"
+      }
+    ],
+    "disputes": [
+      "晋武帝伐吴准备的具体年代，或在276年前后。"
+    ],
+    "eventId": 3000461,
+    "eventSlug": "jin-sixteen-kingdoms-0276-fa-wu-zhun-bei"
+  },
+  "3000462": {
+    "id": 5000458,
     "chronology": [
       {
         "marker": "边镇经营",
@@ -34,11 +157,41 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000458,
-    "eventId": 3000462
+    "eventId": 3000462,
+    "eventSlug": "jin-sixteen-kingdoms-0276-yanghu-petition-wu"
   },
-  "jin-sixteen-kingdoms-0279-ma-long-liangzhou": {
-    "id": "jin-sixteen-kingdoms-0279-ma-long-liangzhou",
+  "3000463": {
+    "id": 5000523,
+    "chronology": [
+      {
+        "marker": "太康年间",
+        "title": "王恺、石崇相互竞饰",
+        "text": "王恺用麦屑和脂膏煮食，又以紫丝作四十里步障；石崇改用蜡烛作炊，以锦作五十里步障相对。二人又比较牛车、宾客供馔等物。"
+      },
+      {
+        "marker": "珊瑚树之争",
+        "title": "石崇以大珊瑚相偿",
+        "text": "武帝把一株高二尺的珊瑚树赐给王恺，王恺持以示石崇；石崇以铁如意击碎后，命人取出六七株三四尺高的珊瑚树，让王恺取作赔偿。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷33·列传第三·石崇",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷033"
+      },
+      {
+        "title": "《世说新语》汰侈篇·王恺、石崇争豪",
+        "url": "https://zh.wikisource.org/zh-hans/世說新語/汰侈"
+      }
+    ],
+    "disputes": [
+      "《晋书》与《世说新语》均载争豪事例，未在该事下标注具体年、月；本条以太康七年为暂定排序锚点。"
+    ],
+    "eventId": 3000463,
+    "eventSlug": "jin-sixteen-kingdoms-0277-wang-kang-contest"
+  },
+  "3000464": {
+    "id": 5000459,
     "chronology": [
       {
         "marker": "咸宁五年正月（279年）",
@@ -72,11 +225,71 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000459,
-    "eventId": 3000464
+    "eventId": 3000464,
+    "eventSlug": "jin-sixteen-kingdoms-0279-ma-long-liangzhou"
   },
-  "jin-sixteen-kingdoms-0280-unification": {
-    "id": "jin-sixteen-kingdoms-0280-unification",
+  "3000465": {
+    "id": 5000563,
+    "chronology": [
+      {
+        "marker": "太康元年正月",
+        "title": "杜预攻取江陵",
+        "text": "杜预督荆州军进攻江陵，吴将孙歆战败被杀，晋军控制荆州要地。"
+      },
+      {
+        "marker": "东进阶段",
+        "title": "王濬水师入建业",
+        "text": "王濬率益州水师破吴军江防，顺流至建业；孙皓遣使奉表请降，吴廷交出印绶。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷三十四·杜预传",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷34"
+      },
+      {
+        "title": "《资治通鉴》卷八十一·晋纪三",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷81"
+      }
+    ],
+    "disputes": [
+      "杜预灭吴的具体经过，各书记载侧重不同。"
+    ],
+    "eventId": 3000465,
+    "eventSlug": "jin-sixteen-kingdoms-0280-du-yu-mie-wu"
+  },
+  "3000466": {
+    "id": 5000585,
+    "chronology": [
+      {
+        "marker": "太康元年",
+        "title": "孙皓降服，吴国归于西晋",
+        "text": "晋军进入建业后，孙皓遣使请降，吴国君臣交出玺绶，西晋完成对孙吴的征服。"
+      },
+      {
+        "marker": "战后接收",
+        "title": "吴地州郡改隶晋廷",
+        "text": "晋廷接收江南州郡、官吏和户籍，将原吴地纳入西晋的郡县、赋役与军政体系。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷三·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷03"
+      },
+      {
+        "title": "《资治通鉴》卷八十一·晋纪三",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷81"
+      }
+    ],
+    "disputes": [
+      "太康之治的具体年代，或在280年前后。"
+    ],
+    "eventId": 3000466,
+    "eventSlug": "jin-sixteen-kingdoms-0280-tai-kang-zhi-zhi"
+  },
+  "3000467": {
+    "id": 5000460,
     "chronology": [
       {
         "marker": "太康元年正月",
@@ -100,11 +313,137 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000460,
-    "eventId": 3000467
+    "eventId": 3000467,
+    "eventSlug": "jin-sixteen-kingdoms-0280-unification"
   },
-  "jin-sixteen-kingdoms-0291-eight-princes": {
-    "id": "jin-sixteen-kingdoms-0291-eight-princes",
+  "3000468": {
+    "id": 5000524,
+    "chronology": [
+      {
+        "marker": "请降前",
+        "title": "慕容廆与晋、扶余相继冲突",
+        "text": "慕容廆因欲报涉归与宇文部的旧怨，上表请求讨伐宇文，武帝未许；他随后入寇辽西，在肥如为幽州军所败，又东伐扶余，攻破其城并驱人口而还。"
+      },
+      {
+        "marker": "太康十年四月至五月",
+        "title": "慕容廆遣使请降",
+        "text": "慕容廆对部众说慕容部世代奉中国，不应同晋争衡，遂遣使请降。晋廷在五月拜他为鲜卑都督，承认其统领本部的名义。"
+      },
+      {
+        "marker": "受拜后",
+        "title": "何龛府中改服戎衣",
+        "text": "慕容廆以士大夫礼服到东夷校尉何龛府谒见，何龛命军士严阵接待；慕容廆因而改穿戎衣入府，何龛得知缘由后加以敬重。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷108·载记第八·慕容廆",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷108"
+      },
+      {
+        "title": "《资治通鉴》卷82·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000468,
+    "eventSlug": "jin-sixteen-kingdoms-0281-murong-ba-surrender"
+  },
+  "3000469": {
+    "id": 5000525,
+    "chronology": [
+      {
+        "marker": "泰始八年四月",
+        "title": "王濬平张弘，受任益州刺史",
+        "text": "益州牙门张弘杀刺史皇甫晏后，广汉太守王濬发兵讨斩张弘，朝廷任王濬为益州刺史。王濬整饬当地军政，蛮夷部落多来归附。"
+      },
+      {
+        "marker": "王濬将被征还时",
+        "title": "羊祜请留王濬治水军",
+        "text": "王濬一度被征为大司农，羊祜密表认为伐吴须借长江上游，遂使王濬复任益州刺史，兼龙骧将军、监益梁诸军事，主持水军筹备。"
+      },
+      {
+        "marker": "造舰期间",
+        "title": "何攀主持大造舟舰器仗",
+        "text": "晋廷命王濬罢屯田兵造舟舰；何攀建议召集诸郡兵合万人，并负责造舰器仗。大舰以木为城、设楼橹和四门，甲板可以驰马；建平太守吾彦见木屑顺流而下，建议孙皓增兵并自设铁锁横江。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷34·列传第四·羊祜",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷034"
+      },
+      {
+        "title": "《资治通鉴》卷79·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷79"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000469,
+    "eventSlug": "jin-sixteen-kingdoms-0288-wang-jun-shipbuilding"
+  },
+  "3000470": {
+    "id": 5000587,
+    "chronology": [
+      {
+        "marker": "太熙元年四月",
+        "title": "晋武帝去世",
+        "text": "晋武帝司马炎在洛阳崩逝，皇太子司马衷奉丧即位，朝廷改元永熙。"
+      },
+      {
+        "marker": "遗诏施行",
+        "title": "杨骏受命辅政",
+        "text": "遗诏以杨骏为太傅、都督中外诸军事，负责禁军与中外政务；杨氏皇太后居宫，辅政诏令由杨骏掌握。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷4·相关记载",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷004"
+      },
+      {
+        "title": "《资治通鉴》卷82·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
+      },
+      {
+        "title": "《晋书》卷3·相关记载",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷003"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000470,
+    "eventSlug": "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei"
+  },
+  "3000471": {
+    "id": 5000586,
+    "chronology": [
+      {
+        "marker": "惠帝即位后",
+        "title": "杨骏领中外军事",
+        "text": "杨骏以太傅、都督中外诸军事辅政，宫门宿卫和中外军政奏报均经其处置。"
+      },
+      {
+        "marker": "辅政期间",
+        "title": "宗室被排出中枢",
+        "text": "杨骏以诏令使汝南王司马亮出镇，朝廷中反对杨氏的宗室和大臣失去在洛阳议政的机会。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷40·相关记载",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷040"
+      },
+      {
+        "title": "《资治通鉴》卷82·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000471,
+    "eventSlug": "jin-sixteen-kingdoms-0290-yang-jun-zhuan-quan"
+  },
+  "3000472": {
+    "id": 5000461,
     "chronology": [
       {
         "marker": "元康元年三月",
@@ -128,11 +467,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000461,
-    "eventId": 3000472
+    "eventId": 3000472,
+    "eventSlug": "jin-sixteen-kingdoms-0291-eight-princes"
   },
-  "jin-sixteen-kingdoms-0291-sima-wei-liang-guan": {
-    "id": "jin-sixteen-kingdoms-0291-sima-wei-liang-guan",
+  "3000473": {
+    "id": 5000462,
     "chronology": [
       {
         "marker": "291年六月初",
@@ -166,11 +505,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000462,
-    "eventId": 3000473
+    "eventId": 3000473,
+    "eventSlug": "jin-sixteen-kingdoms-0291-sima-wei-liang-guan"
   },
-  "jin-sixteen-kingdoms-0291-yang-jun-execution": {
-    "id": "jin-sixteen-kingdoms-0291-yang-jun-execution",
+  "3000474": {
+    "id": 5000463,
     "chronology": [
       {
         "marker": "291年三月辛卯",
@@ -204,49 +543,72 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000463,
-    "eventId": 3000474
+    "eventId": 3000474,
+    "eventSlug": "jin-sixteen-kingdoms-0291-yang-jun-execution"
   },
-  "jin-sixteen-kingdoms-0296-yang-maosou-occupies-chouchi": {
-    "id": "jin-sixteen-kingdoms-0296-yang-maosou-occupies-chouchi",
+  "3000475": {
+    "id": 5000526,
     "chronology": [
       {
-        "marker": "避乱离略阳",
-        "title": "齐万年之乱波及关中，杨茂搜率略阳部落向仇池转移",
-        "text": "元康六年关中兵乱扩展，杨茂搜没有留在略阳等待局势平复，而是带领所属部落转向仇池。这一人数也解释了他到达后能够立即形成相对稳定的守备与生活共同体。"
+        "marker": "元康九年正月",
+        "title": "孟观擒齐万年",
+        "text": "孟观在中亭击破氐人部众，擒获齐万年。江统在此后以关陇地区的氐、羌问题为题，撰成《徙戎论》。"
       },
       {
-        "marker": "据守山地",
-        "title": "杨茂搜回到仇池后占据山地险要，安顿人户并建立防守",
-        "text": "仇池山地有险阻、平地和水草资源，适合避乱部众据守。杨茂搜率部到达后以当地为保聚中心，使来自略阳的人户能够集中而不必分散依附关中各军；据守这一动作将流动的部落转换为有明确地理边界的政治据点。"
+        "marker": "论中追述",
+        "title": "江统列举内迁氐羌的旧例",
+        "text": "江统追述东汉曾把羌人迁入冯翊、河东，曹魏又徙武都氐入秦州；他认为这些内迁与关中氐羌、汉人杂处的局面有关。"
       },
       {
-        "marker": "自号贤王",
-        "title": "杨茂搜以辅国将军、右贤王自号，为仇池部众确立统属名义",
-        "text": "杨茂搜在仇池自号辅国将军、右贤王，同时使用军职与部族首领的称谓。称号并非单纯礼仪装饰，它为部众内部的号令、守卫和接纳避乱者提供统一名义。"
-      },
-      {
-        "marker": "收纳避乱者",
-        "title": "关中避乱人众继续归入仇池，杨茂搜据点的家户和兵众随之增加",
-        "text": "关中战乱持续时，仇池的险要与杨茂搜既有部众吸引更多避乱者进入。"
+        "marker": "所陈措施",
+        "title": "江统提出分区迁徙和给粮方案",
+        "text": "江统主张迁冯翊、北地、新平、安定诸羌至先零、罕幵、析支，迁扶风、始平、京兆诸氐至阴平、武都；行旅所需粮食由官府供给，并令各部依附本种安置。"
       }
     ],
     "evidence": [
       {
-        "title": "《资治通鉴》卷八十二，元康六年杨茂搜率部落还保仇池",
-        "url": "https://zh.wikisource.org/zh-hant/資治通鑑_(四部叢刊本)/卷第八十二"
+        "title": "《晋书》卷56·列传第二十六·江统",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷056"
       },
       {
-        "title": "《宋书》卷九十八氐胡传，杨茂搜据仇池及杨氏世系",
-        "url": "https://zh.wikisource.org/wiki/宋書/卷98"
+        "title": "《资治通鉴》卷83·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷83"
       }
     ],
     "disputes": [],
-    "detailId": 5000464,
-    "eventId": 3000478
+    "eventId": 3000475,
+    "eventSlug": "jin-sixteen-kingdoms-0292-jiang-tong-yilun"
   },
-  "jin-sixteen-kingdoms-0296-qi-wannian-jingyang": {
-    "id": "jin-sixteen-kingdoms-0296-qi-wannian-jingyang",
+  "3000476": {
+    "id": 5000527,
+    "chronology": [
+      {
+        "marker": "元康四年五月",
+        "title": "郝散在上党起兵",
+        "text": "匈奴人郝散聚众反晋，杀害上党郡的长吏，朝廷将此事列为元康四年五月的变乱。"
+      },
+      {
+        "marker": "元康四年八月",
+        "title": "郝散率部归降后被杀",
+        "text": "郝散率领部众归降，冯翊都尉在受降后杀死郝散，起事至此结束。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷4·帝纪第四·惠帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷004"
+      },
+      {
+        "title": "《资治通鉴》卷82·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000476,
+    "eventSlug": "jin-sixteen-kingdoms-0294-hao-san-rebellion"
+  },
+  "3000477": {
+    "id": 5000465,
     "chronology": [
       {
         "marker": "元康六年（296年）夏",
@@ -280,11 +642,110 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000465,
-    "eventId": 3000477
+    "eventId": 3000477,
+    "eventSlug": "jin-sixteen-kingdoms-0296-qi-wannian-jingyang"
   },
-  "jin-sixteen-kingdoms-0300-crown-prince": {
-    "id": "jin-sixteen-kingdoms-0300-crown-prince",
+  "3000478": {
+    "id": 5000464,
+    "chronology": [
+      {
+        "marker": "避乱离略阳",
+        "title": "齐万年之乱波及关中，杨茂搜率略阳部落向仇池转移",
+        "text": "元康六年关中兵乱扩展，杨茂搜没有留在略阳等待局势平复，而是带领所属部落转向仇池。这一人数也解释了他到达后能够立即形成相对稳定的守备与生活共同体。"
+      },
+      {
+        "marker": "据守山地",
+        "title": "杨茂搜回到仇池后占据山地险要，安顿人户并建立防守",
+        "text": "仇池山地有险阻、平地和水草资源，适合避乱部众据守。杨茂搜率部到达后以当地为保聚中心，使来自略阳的人户能够集中而不必分散依附关中各军；据守这一动作将流动的部落转换为有明确地理边界的政治据点。"
+      },
+      {
+        "marker": "自号贤王",
+        "title": "杨茂搜以辅国将军、右贤王自号，为仇池部众确立统属名义",
+        "text": "杨茂搜在仇池自号辅国将军、右贤王，同时使用军职与部族首领的称谓。称号并非单纯礼仪装饰，它为部众内部的号令、守卫和接纳避乱者提供统一名义。"
+      },
+      {
+        "marker": "收纳避乱者",
+        "title": "关中避乱人众继续归入仇池，杨茂搜据点的家户和兵众随之增加",
+        "text": "关中战乱持续时，仇池的险要与杨茂搜既有部众吸引更多避乱者进入。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《资治通鉴》卷八十二，元康六年杨茂搜率部落还保仇池",
+        "url": "https://zh.wikisource.org/zh-hant/資治通鑑_(四部叢刊本)/卷第八十二"
+      },
+      {
+        "title": "《宋书》卷九十八氐胡传，杨茂搜据仇池及杨氏世系",
+        "url": "https://zh.wikisource.org/wiki/宋書/卷98"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000478,
+    "eventSlug": "jin-sixteen-kingdoms-0296-yang-maosou-occupies-chouchi"
+  },
+  "3000479": {
+    "id": 5000528,
+    "chronology": [
+      {
+        "marker": "元康九年十二月",
+        "title": "贾后诱太子醉酒并伪造文书",
+        "text": "太子长子司马虨病重，司马遹为其求封王未获准。贾后诈称惠帝有病召太子入朝，命婢女陈舞以帝命劝饮三升酒；潘岳起草文字，承福持纸笔逼醉中的太子抄写。"
+      },
+      {
+        "marker": "式干殿议废",
+        "title": "张华、裴𬱟反对仓促处置",
+        "text": "惠帝在式干殿召公卿，黄门令董猛出示文书并称应赐死。张华请详审，裴𬱟要求核验传书者、比对笔迹；贾后遂改请废太子为庶人。"
+      },
+      {
+        "marker": "废立施行",
+        "title": "司马遹离东宫，家属同幽金墉",
+        "text": "尚书和郁等持节至东宫，司马遹改服后自承华门步出，乘粗犊车离宫；东武公司马澹以兵仗护送王妃王氏及三子虨、臧、尚同至金墉城。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷53·列传第二十三·愍怀太子",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷053"
+      },
+      {
+        "title": "《资治通鉴》卷83·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷83"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000479,
+    "eventSlug": "jin-sixteen-kingdoms-0299-crown-prince-deposed"
+  },
+  "3000480": {
+    "id": 5000559,
+    "chronology": [
+      {
+        "marker": "永康元年四月",
+        "title": "司马伦发动宫变",
+        "text": "赵王司马伦与孙秀调禁军入宫，废贾南风为庶人，迁置金墉城；贾后随后被赐死。"
+      },
+      {
+        "marker": "宫变后",
+        "title": "司马伦总摄朝政",
+        "text": "司马伦自为相国，孙秀掌机要；贾谧等贾后党羽被诛，宗室诸王开始各自集结军队。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·相关记载",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷84·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷84"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000480,
+    "eventSlug": "jin-sixteen-kingdoms-0300-ba-wang-zhi-luan"
+  },
+  "3000481": {
+    "id": 5000466,
     "chronology": [
       {
         "marker": "永康元年三月",
@@ -308,11 +769,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000466,
-    "eventId": 3000481
+    "eventId": 3000481,
+    "eventSlug": "jin-sixteen-kingdoms-0300-crown-prince"
   },
-  "jin-sixteen-kingdoms-0301-li-te-refugees": {
-    "id": "jin-sixteen-kingdoms-0301-li-te-refugees",
+  "3000482": {
+    "id": 5000467,
     "chronology": [
       {
         "marker": "流民入蜀",
@@ -346,11 +807,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000467,
-    "eventId": 3000482
+    "eventId": 3000482,
+    "eventSlug": "jin-sixteen-kingdoms-0301-li-te-refugees"
   },
-  "jin-sixteen-kingdoms-0301-sima-lun-usurpation": {
-    "id": "jin-sixteen-kingdoms-0301-sima-lun-usurpation",
+  "3000483": {
+    "id": 5000468,
     "chronology": [
       {
         "marker": "永宁元年正月乙丑（301年）",
@@ -384,11 +845,72 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000468,
-    "eventId": 3000483
+    "eventId": 3000483,
+    "eventSlug": "jin-sixteen-kingdoms-0301-sima-lun-usurpation"
   },
-  "jin-sixteen-kingdoms-0303-li-te-death": {
-    "id": "jin-sixteen-kingdoms-0303-li-te-death",
+  "3000484": {
+    "id": 5000579,
+    "chronology": [
+      {
+        "marker": "太安元年",
+        "title": "司马颙、张方进逼洛阳",
+        "text": "河间王司马颙命张方率军东向，军队围攻洛阳并与长沙王司马乂所部交战。"
+      },
+      {
+        "marker": "洛阳失守后",
+        "title": "惠帝被迁往长安",
+        "text": "张方控制洛阳后迫使晋惠帝西行，帝车驾入长安；司马颙以关中军队干预朝廷诏令与官员任免。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·相关记载",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷85·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000484,
+    "eventSlug": "jin-sixteen-kingdoms-0302-si-ma-ying-zhuan-quan"
+  },
+  "3000485": {
+    "id": 5000529,
+    "chronology": [
+      {
+        "marker": "永宁元年三月",
+        "title": "司马冏在许昌传檄讨伦",
+        "text": "齐王司马冏与豫州刺史何勖、龙骧将军董艾起兵，传檄征镇州郡，称孙秀迷误赵王司马伦，命不从者以军法处置。"
+      },
+      {
+        "marker": "诸王调兵",
+        "title": "司马颖进军，司马颙转令张方回师",
+        "text": "司马颖命王彦、李毅、赵骧、石超等为前锋，军至朝歌，远近响应；司马颙原遣张方赴司马伦军，张方至华阴后，司马颙因两军兵势改命李含追还张方。"
+      },
+      {
+        "marker": "永宁元年四月",
+        "title": "洛阳军变，惠帝复位",
+        "text": "赵军败报传至洛阳后，左卫将军王舆与陵公漼率营兵七百余人自南掖门入宫，杀孙秀等；司马伦下诏迎惠帝自金墉城还端门，百官入殿谢罪。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·列传第二十九·齐王冏、河间王颙",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷84·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷84"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000485,
+    "eventSlug": "jin-sixteen-kingdoms-0302-sima-jiong-coalition"
+  },
+  "3000486": {
+    "id": 5000469,
     "chronology": [
       {
         "marker": "301—302年",
@@ -422,11 +944,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000469,
-    "eventId": 3000486
+    "eventId": 3000486,
+    "eventSlug": "jin-sixteen-kingdoms-0303-li-te-death"
   },
-  "jin-sixteen-kingdoms-0304-cheng-han": {
-    "id": "jin-sixteen-kingdoms-0304-cheng-han",
+  "3000487": {
+    "id": 5000581,
+    "chronology": [
+      {
+        "marker": "太安二年",
+        "title": "李流在蜀地去世",
+        "text": "李流在蜀地部众中去世，其部将和流民集团推李雄继领军民，继续据守蜀地。"
+      },
+      {
+        "marker": "继领后",
+        "title": "李雄整合旧部",
+        "text": "李雄接收李流所部兵众和营垒，并以成都平原为依托同西晋地方军队周旋，成汉势力继续存在。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷120·相关记载",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷120"
+      },
+      {
+        "title": "《资治通鉴》卷85·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000487,
+    "eventSlug": "jin-sixteen-kingdoms-0303-liu-liu-zu"
+  },
+  "3000488": {
+    "id": 5000470,
     "chronology": [
       {
         "marker": "继承部众",
@@ -455,11 +1005,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000470,
-    "eventId": 3000488
+    "eventId": 3000488,
+    "eventSlug": "jin-sixteen-kingdoms-0304-cheng-han"
   },
-  "jin-sixteen-kingdoms-0304-liuyuan": {
-    "id": "jin-sixteen-kingdoms-0304-liuyuan",
+  "3000489": {
+    "id": 5000471,
     "chronology": [
       {
         "marker": "永兴元年",
@@ -483,49 +1033,161 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000471,
-    "eventId": 3000489
+    "eventId": 3000489,
+    "eventSlug": "jin-sixteen-kingdoms-0304-liuyuan"
   },
-  "jin-sixteen-kingdoms-0306-sima-yue-returns-hui": {
-    "id": "jin-sixteen-kingdoms-0306-sima-yue-returns-hui",
+  "3000490": {
+    "id": 5000580,
     "chronology": [
       {
-        "marker": "光熙元年正月—三月（306年）",
-        "title": "司马越派祁弘宋冑西迎惠帝",
-        "text": "司马越在洛阳周边取得优势后，决定结束惠帝被留长安的状态，派祁弘、宋冑、司马纂率军西进。河间王司马颙和成都王司马颖听见军势逼近，分别退向南山、关中道路；迎驾队伍没有完整车马。"
+        "marker": "太安二年八月至十月",
+        "title": "司马乂守卫洛阳",
+        "text": "司马乂与司马颖军多次交战，斩获六七万人；张方在洛阳近郊筑垒，并决千金堨，使城中水碓停转、粮价上涨。"
       },
       {
-        "marker": "306年春",
-        "title": "鲜卑骑兵攻破关中阻力抵达长安",
-        "text": "祁弘所部鲜卑骑兵沿路推进，击败阻挡者并进入长安，城内百姓遭到掳掠。司马越的迎驾军队取得了对京师的控制，却也以军纪失序给长安留下了明显的战争代价；关中百姓被迫承受兵乱。"
-      },
-      {
-        "marker": "五月己亥",
-        "title": "祁弘等奉惠帝乘牛车东返",
-        "text": "祁弘、宋冑等在长安奉迎惠帝，五月己亥护送他向洛阳出发。皇帝乘牛车，行宫以草席为藉，公卿和随从跋涉相从，迎驾过程显出西晋经过多年内战后的疲敝；牛车沿旧驿道东行，随行仪仗极简。"
-      },
-      {
-        "marker": "306年六月",
-        "title": "惠帝入旧殿谒太庙恢复洛阳朝廷",
-        "text": "惠帝抵达洛阳后升旧殿、谒太庙，羊皇后得到恢复，朝廷重新在洛阳运行。司马越借迎驾获得对皇帝行止和京师名义的控制，宗室军队主导皇权的格局却没有因此消失；洛阳旧臣重新入朝。"
+        "marker": "永兴元年正月丙寅",
+        "title": "张方处死司马乂",
+        "text": "潘滔向司马越建议密告张方，张方从金墉城取出司马乂，押到军营后将其炙杀；司马乂死时二十八岁。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书·帝纪第四·惠帝纪》",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷004"
+        "title": "《晋书》卷59·列传第二十九·长沙厉王乂",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
       },
       {
-        "title": "《资治通鉴·卷八十六》",
-        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷086"
+        "title": "《资治通鉴》卷85·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
       }
     ],
     "disputes": [],
-    "detailId": 5000472,
-    "eventId": 3000498
+    "eventId": 3000490,
+    "eventSlug": "jin-sixteen-kingdoms-0304-si-ma-yi-sha"
   },
-  "jin-sixteen-kingdoms-0306-huai-emperor-accession": {
-    "id": "jin-sixteen-kingdoms-0306-huai-emperor-accession",
+  "3000491": {
+    "id": 5000564,
+    "chronology": [
+      {
+        "marker": "司马颖入洛后",
+        "title": "石超控制京城门户",
+        "text": "司马颖派石超等率五万人分屯洛阳十二城门，撤换原有宫廷宿卫；卢志留在邺城，参与丞相府署事。"
+      },
+      {
+        "marker": "永兴元年七月至八月",
+        "title": "东海王越起兵",
+        "text": "东海王司马越与陈眕、上官巳等起兵讨司马颖，率军北进至安阳；司马颖命石超率军在荡阴迎战，越军被击败。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·列传第二十九·成都王颖",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷85·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000491,
+    "eventSlug": "jin-sixteen-kingdoms-0304-si-ma-ying-zhuan-quan"
+  },
+  "3000492": {
+    "id": 5000530,
+    "chronology": [
+      {
+        "marker": "永兴元年十一月乙未",
+        "title": "张方以谒庙为名劫出惠帝",
+        "text": "张方请求惠帝谒庙未获准，遂率兵入殿，以所乘车辆迎帝。惠帝逃入后园竹中，军士将他带出并迫其登车；张方称将以死力防备不虞，迎帝入己垒。"
+      },
+      {
+        "marker": "驻垒期间",
+        "title": "军士掠夺府藏，卢志劝止焚宫",
+        "text": "张方命车载宫人和宝物，军士在后宫掳掠，并分取府藏器物，魏晋旧藏几被取尽。张方欲焚宗庙、宫室，卢志以董卓焚洛阳为戒，张方才停止。"
+      },
+      {
+        "marker": "三日后",
+        "title": "车驾西至长安，改驻征西府",
+        "text": "惠帝在张方军垒停留三日后，与司马颖、豫章王司马炽等被挟西行。司马颙率官属步骑三万人在霸上迎见，惠帝入长安后以征西府为宫。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·列传第二十九·河间王颙",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷85·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000492,
+    "eventSlug": "jin-sixteen-kingdoms-0304-zhang-fang-abduction"
+  },
+  "3000493": {
+    "id": 5000588,
+    "chronology": [
+      {
+        "marker": "起兵前",
+        "title": "陈敏因平石冰受任",
+        "text": "陈敏在寿春率运兵与石冰交战，又和周玘在建康合击，石冰北走后被张统杀死；朝廷因此任命陈敏为广陵相。"
+      },
+      {
+        "marker": "据有江东后",
+        "title": "陈敏拉拢江东士族",
+        "text": "陈敏任顾荣为右将军、贺循为丹阳内史、周玘为安丰太守，并向江东四十余名士族授将军、郡守等职；贺循、周玘称疾不赴任。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷100·列传第七十·陈敏",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷100"
+      },
+      {
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000493,
+    "eventSlug": "jin-sixteen-kingdoms-0305-chen-min-qi-bing"
+  },
+  "3000494": {
+    "id": 5000531,
+    "chronology": [
+      {
+        "marker": "永兴二年七月",
+        "title": "司马越传檄山东，受领徐州",
+        "text": "东海中尉刘洽以张方劫迁车驾劝司马越起兵。司马越传檄山东征、镇、州、郡，称将奉迎天子还旧都；东平王司马楙把徐州交给司马越，司马越以司空领徐州都督。"
+      },
+      {
+        "marker": "诸侯推戴后",
+        "title": "司马越集结兵众，遣司马睿留守",
+        "text": "范阳王司马虓、王浚等推司马越为盟主，司马越自行选置刺史以下，朝士多往归附。八月，他任琅邪王司马睿为平东将军、监徐州诸军事，留守下邳。"
+      },
+      {
+        "marker": "西进受阻",
+        "title": "刘乔拒越命，司马越军滞萧县",
+        "text": "司马越率甲士三万西屯萧县，司马虓屯荥阳；他承制改任刘乔为冀州刺史、令司马虓领豫州，刘乔不受命，遣长子刘祐在灵壁拒击，使司马越军不能前进。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·列传第二十九·东海孝献王越",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000494,
+    "eventSlug": "jin-sixteen-kingdoms-0305-sima-yue-rise"
+  },
+  "3000495": {
+    "id": 5000473,
     "chronology": [
       {
         "marker": "光熙元年十一月庚午（传统纪年306年，公历约307年1月）",
@@ -559,11 +1221,278 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000473,
-    "eventId": 3000495
+    "eventId": 3000495,
+    "eventSlug": "jin-sixteen-kingdoms-0306-huai-emperor-accession"
   },
-  "jin-sixteen-kingdoms-0311-yongjia": {
-    "id": "jin-sixteen-kingdoms-0311-yongjia",
+  "3000496": {
+    "id": 5000566,
+    "chronology": [
+      {
+        "marker": "光熙元年",
+        "title": "范长生入成都",
+        "text": "范长生来到成都，李雄亲至门前迎接，持版请其入坐，拜为丞相，尊称范贤。"
+      },
+      {
+        "marker": "称帝后",
+        "title": "阎式请求建立官制",
+        "text": "尚书令阎式上疏，要求考察汉、晋旧制以确定百官制度；李雄接受该建议，命群臣依次厘定官职班位。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷121·载记第二十一·李雄",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷121"
+      },
+      {
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000496,
+    "eventSlug": "jin-sixteen-kingdoms-0306-li-xiong-cheng-di"
+  },
+  "3000497": {
+    "id": 5000565,
+    "chronology": [
+      {
+        "marker": "西迎车驾前",
+        "title": "司马越劝河间王送帝",
+        "text": "司马越遣缪播、缪胤前往长安，劝司马颙送惠帝还洛阳；张方主张依托关中形势挟帝自守，司马颙一度未能决断。"
+      },
+      {
+        "marker": "光熙元年五月至六月",
+        "title": "祁弘攻入长安",
+        "text": "祁弘先后击破彭随、刁默于湖，又败马瞻、郭伟于霸水；司马颙逃入太白山，祁弘奉惠帝东还，六月抵达洛阳。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·列传第二十九·东海孝献王越",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000497,
+    "eventSlug": "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan"
+  },
+  "3000498": {
+    "id": 5000472,
+    "chronology": [
+      {
+        "marker": "光熙元年正月—三月（306年）",
+        "title": "司马越派祁弘宋冑西迎惠帝",
+        "text": "司马越在洛阳周边取得优势后，决定结束惠帝被留长安的状态，派祁弘、宋冑、司马纂率军西进。河间王司马颙和成都王司马颖听见军势逼近，分别退向南山、关中道路；迎驾队伍没有完整车马。"
+      },
+      {
+        "marker": "306年春",
+        "title": "鲜卑骑兵攻破关中阻力抵达长安",
+        "text": "祁弘所部鲜卑骑兵沿路推进，击败阻挡者并进入长安，城内百姓遭到掳掠。司马越的迎驾军队取得了对京师的控制，却也以军纪失序给长安留下了明显的战争代价；关中百姓被迫承受兵乱。"
+      },
+      {
+        "marker": "五月己亥",
+        "title": "祁弘等奉惠帝乘牛车东返",
+        "text": "祁弘、宋冑等在长安奉迎惠帝，五月己亥护送他向洛阳出发。皇帝乘牛车，行宫以草席为藉，公卿和随从跋涉相从，迎驾过程显出西晋经过多年内战后的疲敝；牛车沿旧驿道东行，随行仪仗极简。"
+      },
+      {
+        "marker": "306年六月",
+        "title": "惠帝入旧殿谒太庙恢复洛阳朝廷",
+        "text": "惠帝抵达洛阳后升旧殿、谒太庙，羊皇后得到恢复，朝廷重新在洛阳运行。司马越借迎驾获得对皇帝行止和京师名义的控制，宗室军队主导皇权的格局却没有因此消失；洛阳旧臣重新入朝。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书·帝纪第四·惠帝纪》",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷004"
+      },
+      {
+        "title": "《资治通鉴·卷八十六》",
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷086"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000498,
+    "eventSlug": "jin-sixteen-kingdoms-0306-sima-yue-returns-hui"
+  },
+  "3000499": {
+    "id": 5000532,
+    "chronology": [
+      {
+        "marker": "诱杀前",
+        "title": "刘暾密召曹嶷，书信为石勒所获",
+        "text": "王弥听从刘暾建议，写信召曹嶷军会合，并邀石勒同向青州；刘暾到东阿时被石勒游骑擒获，石勒得其书信后杀死刘暾。王弥部将徐邈、高梁辄又各率部离去，王弥兵力渐弱。"
+      },
+      {
+        "marker": "蓬关附近",
+        "title": "石勒以援兵取得王弥信任",
+        "text": "石勒正与乞活陈午相攻，王弥则同刘瑞相持。王弥请援后，石勒转而击杀刘瑞；王弥以为石勒仍亲附自己，不再怀疑。"
+      },
+      {
+        "marker": "永嘉五年十月",
+        "title": "己吾宴中杀王弥",
+        "text": "石勒请王弥在己吾宴饮，王弥长史张嵩劝止未被采纳。酒酣时石勒亲手杀王弥，合并其部众，并向刘聪上表称王弥叛逆。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷104·载记第四·石勒",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷104"
+      },
+      {
+        "title": "《资治通鉴》卷87·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000499,
+    "eventSlug": "jin-sixteen-kingdoms-0307-shi-le-kills-wang-mi"
+  },
+  "3000500": {
+    "id": 5000568,
+    "chronology": [
+      {
+        "marker": "起兵前",
+        "title": "王弥成为青州群盗首领",
+        "text": "王弥曾在刘柏根军中任长史。刘柏根被杀后，王弥聚徒于海渚，遭苟纯击败，转入长广山继续聚集部众。"
+      },
+      {
+        "marker": "归附刘渊后",
+        "title": "王弥取得汉军官号",
+        "text": "王弥渡河到平阳后，刘渊派侍中兼御史大夫郊迎，授王弥司隶校尉、侍中、特进；王弥随后随刘曜攻河内。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷100·列传第七十·王弥",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷100"
+      },
+      {
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000500,
+    "eventSlug": "jin-sixteen-kingdoms-0307-wang-mi-qi-bing"
+  },
+  "3000501": {
+    "id": 5000567,
+    "chronology": [
+      {
+        "marker": "称帝前",
+        "title": "刘渊攻取河东、平阳",
+        "text": "刘殷、王育建议刘渊分遣将领进攻，刘渊进入河东，攻下蒲阪、平阳等地；河东、平阳所属县垒多归附。"
+      },
+      {
+        "marker": "永嘉二年后",
+        "title": "宣于修建议迁都",
+        "text": "汉太史令宣于修称平阳有帝都气象，建议迁都；刘渊迁居平阳，并以汾水所得玉玺改年河瑞。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷101·载记第一·刘元海",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷101"
+      },
+      {
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000501,
+    "eventSlug": "jin-sixteen-kingdoms-0308-liu-yuan-cheng-di"
+  },
+  "3000502": {
+    "id": 5000589,
+    "chronology": [
+      {
+        "marker": "十月",
+        "title": "贾胤夜袭汉军营垒",
+        "text": "刘聪军抵西明门后，护军贾胤夜袭汉军营垒，在大夏门斩杀征虏将军呼延颢；刘聪军一度南屯洛水。"
+      },
+      {
+        "marker": "攻城受挫后",
+        "title": "孙询击杀呼延朗",
+        "text": "东海王越命孙询、丘光、楼褒率帐下精兵三千，从宣阳门袭击留军，斩冠军将军呼延朗；刘厉因惧罪投水而死。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷101·载记第一·刘元海",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷101"
+      },
+      {
+        "title": "《资治通鉴》卷87·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000502,
+    "eventSlug": "jin-sixteen-kingdoms-0309-wang-mi-luo-yang"
+  },
+  "3000503": {
+    "id": 5000533,
+    "chronology": [
+      {
+        "marker": "永嘉四年七月",
+        "title": "刘渊安排顾命",
+        "text": "刘渊病重时授刘聪大司马、大单于、录尚书事，又命刘欢乐、刘洋、刘延年等受遗诏辅政；刘渊死后，刘和继位。"
+      },
+      {
+        "marker": "刘和即位后",
+        "title": "刘锐等发动内讧",
+        "text": "刘和命刘锐、马景攻刘聪，又命呼延攸分攻刘裕、刘隆、刘乂；刘聪先破西明门，继在光极西室杀刘和，并处死刘锐、呼延攸、刘乘。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷102·载记第二·刘聪",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷102"
+      },
+      {
+        "title": "《资治通鉴》卷87·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000503,
+    "eventSlug": "jin-sixteen-kingdoms-0310-liu-cong-succeeds"
+  },
+  "3000504": {
+    "id": 5000582,
+    "chronology": [
+      {
+        "marker": "永嘉五年三月",
+        "title": "司马越病卒于项",
+        "text": "司马越与苟晞交恶，又因朝臣反对而忧愤成疾；临终把后事托付王衍，朝廷隐匿死讯，由王衍等护送灵柩东归。"
+      },
+      {
+        "marker": "永嘉五年四月",
+        "title": "石勒截击送葬军",
+        "text": "石勒轻骑追至苦县宁平城，晋军溃散；王衍、襄阳王司马范等被俘，石勒命人破棺焚烧司马越遗体。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷59·列传第二十九·东海孝献王越",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+      },
+      {
+        "title": "《资治通鉴》卷87·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000504,
+    "eventSlug": "jin-sixteen-kingdoms-0311-si-ma-yue-zu"
+  },
+  "3000505": {
+    "id": 5000474,
     "chronology": [
       {
         "marker": "六月癸未至丁酉",
@@ -587,176 +1516,77 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000474,
-    "eventId": 3000505
+    "eventId": 3000505,
+    "eventSlug": "jin-sixteen-kingdoms-0311-yongjia"
   },
-  "jin-sixteen-kingdoms-0314-liu-yao-chang-an": {
-    "id": "jin-sixteen-kingdoms-0314-liu-yao-chang-an",
+  "3000506": {
+    "id": 5000534,
     "chronology": [
       {
-        "marker": "建兴二年五月（314年）",
-        "title": "刘曜赵染分屯渭汭新丰攻长安",
-        "text": "前赵中山王刘曜与赵染率军逼近关中，刘曜屯在渭汭，赵染屯于新丰，长安外围同时面对两支进攻。晋廷令索綝率军出拒，关中守军必须在援兵不足时阻止前赵合围，长安城门昼夜巡查。"
+        "marker": "永嘉六年",
+        "title": "王浚遣王昌、段氏兵攻襄国",
+        "text": "王浚命督护王昌统诸军，并令辽西公段疾陆眷、段匹䃅、文鸯及段末柸等率部众五万人攻石勒。段疾陆眷军驻渚阳，继而营造攻具，准备攻襄国北城。"
       },
       {
-        "marker": "314年六月",
-        "title": "索綝在城西击败轻骑赵染",
-        "text": "赵染轻视索綝，率数百轻骑迎击并声称要擒获晋将后才进食，结果在长安城西交战中败退。赵染悔恨没有听取鲁徽劝告，前赵的第一次迅速突入被索綝的出城反击打断，败骑退回新丰。"
+        "marker": "攻城时",
+        "title": "石勒凿突门袭击段末柸营",
+        "text": "张宾、孔苌建议石勒示弱，同时在北城凿二十余突门，待段军攻城后直击段末柸营。孔苌率锐卒出击，段末柸退入营门时被俘，段军遂撤回渚阳。"
       },
       {
-        "marker": "314年夏秋",
-        "title": "麴允退守后夜袭殷凯营地",
-        "text": "刘曜、赵染又与殷凯率数万兵向长安推进，麴允在冯翊迎战失利后收兵。夜间麴允转而袭击殷凯营地，殷凯败死，麴允由被动退却恢复局部主动，长安没有当场陷落，晋军重新闭守城门。"
-      },
-      {
-        "marker": "314年冬",
-        "title": "刘曜奉召退屯蒲坂而晋廷续守关中",
-        "text": "殷凯败亡后，刘曜未能在当年攻下长安，刘聪召他退屯蒲坂。麴允和索綝继续守护长安及其周边小城，晋愍帝朝廷暂时保住关中名义，但前赵对长安的军事压力仍持续存在，关中警报未停。"
+        "marker": "战后",
+        "title": "段疾陆眷赎末柸，与石勒结盟",
+        "text": "段疾陆眷用铠马二百五十匹及金银赎回段末柸，又以三弟为质；石勒遣石虎与段疾陆眷在渚阳结盟，并放还段末柸。王昌所部不能独留，返回蓟城。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书·帝纪第五·愍帝纪》",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷005"
+        "title": "《晋书》卷39·列传第九·王浚",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷039"
       },
       {
-        "title": "《资治通鉴·卷八十九》",
-        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷089"
+        "title": "《资治通鉴》卷88·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷88"
       }
     ],
     "disputes": [],
-    "detailId": 5000475,
-    "eventId": 3000509
+    "eventId": 3000506,
+    "eventSlug": "jin-sixteen-kingdoms-0312-wang-jun-fails-zhouyou"
   },
-  "jin-sixteen-kingdoms-0316-changan": {
-    "id": "jin-sixteen-kingdoms-0316-changan",
+  "3000507": {
+    "id": 5000535,
     "chronology": [
       {
-        "marker": "建兴四年八月",
-        "title": "刘曜围逼长安",
-        "text": "刘曜进至长安近郊，焦嵩、竺恢、宋哲等率援军而不敢前进；刘曜攻下外城，麹允、索綝退守小城。"
+        "marker": "永嘉元年",
+        "title": "司马越表刘琨镇并州",
+        "text": "司马越采纳刘舆建议，上表任刘琨为并州刺史；刘琨受振威将军、领匈奴中郎将之职，负责北面防务。"
       },
       {
-        "marker": "十一月乙未至辛丑",
-        "title": "愍帝出降并被押解",
-        "text": "愍帝乘羊车、肉袒衔璧、舆榇出东门向刘曜投降；刘曜受璧后把愍帝与群臣送至平阳，麹允入狱后自杀。"
+        "marker": "九月末",
+        "title": "刘琨经壶口关入州并请援",
+        "text": "刘琨在赴任途中上表称道路被胡寇阻断、流民离散，又请朝廷给并州谷五百万斛、绢五百万匹、绵五百万斤；朝廷批准了这一请求。"
+      },
+      {
+        "marker": "抵晋阳后",
+        "title": "收集流民，修复州治",
+        "text": "刘琨在上党募得兵士后转战抵晋阳，见府寺焚毁、城野萧条，便收葬遗骸、修建府署和市狱。他又秘密离间刘元海部中杂胡，万余落来降。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书》卷5·帝纪第五·愍帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷005"
-      },
-      {
-        "title": "《资治通鉴》卷89·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷89"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000476,
-    "eventId": 3000511
-  },
-  "jin-sixteen-kingdoms-0317-eastern-jin": {
-    "id": "jin-sixteen-kingdoms-0317-eastern-jin",
-    "chronology": [
-      {
-        "marker": "建武元年二月",
-        "title": "宋哲传达愍帝遗诏",
-        "text": "平东将军宋哲至建康，传称愍帝命司马睿统摄万机；司马睿随后素服出次，举哀三日。"
-      },
-      {
-        "marker": "即晋王后",
-        "title": "建康朝廷任命官员",
-        "text": "司马睿任西阳王司马羕为太保、王敦为大将军，任王导为骠骑将军兼都督中外诸军事；刁协任尚书左仆射。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷6·帝纪第六·元帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷006"
-      },
-      {
-        "title": "《资治通鉴》卷90·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000477,
-    "eventId": 3000512
-  },
-  "jin-sixteen-kingdoms-0317-zu-ti-qiao": {
-    "id": "jin-sixteen-kingdoms-0317-zu-ti-qiao",
-    "chronology": [
-      {
-        "marker": "建武元年（317年）春",
-        "title": "祖逖受命渡江募兵经营豫州",
-        "text": "元帝任祖逖为奋威将军、豫州刺史，只给粮禀和布匹而不发足铠仗，准许他自募部曲。祖逖带着流徙亲党渡江，在江阴起炉铸造兵器，集得两千余人后向淮泗推进；江左军号首次在北岸立足。"
-      },
-      {
-        "marker": "317年夏",
-        "title": "祖逖分化张平部众进入谯地",
-        "text": "谯地坞主张平、樊雅各有数百人，名义上接受晋廷职号却互不信任。祖逖诱使董瞻等人取张平并献首，借坞堡内部的矛盾削弱了谯城外围的组织，随后把进兵目标转向樊雅；张平旧部随即失去首领。"
-      },
-      {
-        "marker": "谯城攻守期间",
-        "title": "樊雅夜袭祖逖营垒被董昭击退",
-        "text": "樊雅派人夜袭祖逖营垒，突入后直逼中军，祖逖命左右拒守，督护董昭与来袭者交战并将其击退。祖逖又向陈川求援，陈川派李头率众到来，使樊雅难以凭孤城长期抵抗；谯城攻守转为双方争夺。"
-      },
-      {
-        "marker": "317年下半年",
-        "title": "祖逖攻克谯城并挡住石虎围攻",
-        "text": "祖逖在陈川援军配合下攻克谯城，获得豫州北部的实际据点；石虎随后率后赵兵来围，祖逖依靠城防和援军守住成果。谯城把渡江北伐、流民坞堡和晋军官号连成可持续的据守位置。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书·列传第三十二·祖逖传》",
+        "title": "《晋书》卷62·列传第三十二·刘琨",
         "url": "https://zh.wikisource.org/zh-hans/晉書/卷062"
       },
       {
-        "title": "《资治通鉴·卷九十》",
-        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷090"
+        "title": "《资治通鉴》卷86·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
       }
     ],
     "disputes": [],
-    "detailId": 5000478,
-    "eventId": 3000513
+    "eventId": 3000507,
+    "eventSlug": "jin-sixteen-kingdoms-0313-liu-kun-bingzhou"
   },
-  "jin-sixteen-kingdoms-0319-later-zhao": {
-    "id": "jin-sixteen-kingdoms-0319-later-zhao",
-    "chronology": [
-      {
-        "marker": "控制襄国",
-        "title": "石勒形成独立军政中心",
-        "text": "石勒在襄国聚集部众并掌握河北郡县，其军令、征发与任官已经不再只是汉赵一支外出部队的临时安排。"
-      },
-      {
-        "marker": "赵国分立",
-        "title": "刘曜与石勒关系决裂",
-        "text": "刘曜在关中建都后与石勒之间的名义从属无法维持，两方各有将领、城邑与财政来源。"
-      },
-      {
-        "marker": "称王设官",
-        "title": "石勒在襄国称赵王",
-        "text": "石勒以赵王名义设置官属并统率所部，襄国成为后赵政治中心；此后北方战争不再仅是晋与汉赵的对抗，也包含两赵相争。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷105·石勒载记上",
-        "url": "https://zh.wikisource.org/zh-hans/晋书/卷105"
-      },
-      {
-        "title": "《资治通鉴》卷089·晋纪十一",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷089"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000479,
-    "eventId": 3000517
-  },
-  "jin-sixteen-kingdoms-0320-zuti-northern-expedition": {
-    "id": "jin-sixteen-kingdoms-0320-zuti-northern-expedition",
+  "3000508": {
+    "id": 5000480,
     "chronology": [
       {
         "marker": "请师北伐",
@@ -790,11 +1620,331 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000480,
-    "eventId": 3000508
+    "eventId": 3000508,
+    "eventSlug": "jin-sixteen-kingdoms-0320-zuti-northern-expedition"
   },
-  "jin-sixteen-kingdoms-0322-wangdun": {
-    "id": "jin-sixteen-kingdoms-0322-wangdun",
+  "3000509": {
+    "id": 5000475,
+    "chronology": [
+      {
+        "marker": "建兴二年五月（314年）",
+        "title": "刘曜赵染分屯渭汭新丰攻长安",
+        "text": "前赵中山王刘曜与赵染率军逼近关中，刘曜屯在渭汭，赵染屯于新丰，长安外围同时面对两支进攻。晋廷令索綝率军出拒，关中守军必须在援兵不足时阻止前赵合围，长安城门昼夜巡查。"
+      },
+      {
+        "marker": "314年六月",
+        "title": "索綝在城西击败轻骑赵染",
+        "text": "赵染轻视索綝，率数百轻骑迎击并声称要擒获晋将后才进食，结果在长安城西交战中败退。赵染悔恨没有听取鲁徽劝告，前赵的第一次迅速突入被索綝的出城反击打断，败骑退回新丰。"
+      },
+      {
+        "marker": "314年夏秋",
+        "title": "麴允退守后夜袭殷凯营地",
+        "text": "刘曜、赵染又与殷凯率数万兵向长安推进，麴允在冯翊迎战失利后收兵。夜间麴允转而袭击殷凯营地，殷凯败死，麴允由被动退却恢复局部主动，长安没有当场陷落，晋军重新闭守城门。"
+      },
+      {
+        "marker": "314年冬",
+        "title": "刘曜奉召退屯蒲坂而晋廷续守关中",
+        "text": "殷凯败亡后，刘曜未能在当年攻下长安，刘聪召他退屯蒲坂。麴允和索綝继续守护长安及其周边小城，晋愍帝朝廷暂时保住关中名义，但前赵对长安的军事压力仍持续存在，关中警报未停。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书·帝纪第五·愍帝纪》",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷005"
+      },
+      {
+        "title": "《资治通鉴·卷八十九》",
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷089"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000509,
+    "eventSlug": "jin-sixteen-kingdoms-0314-liu-yao-chang-an"
+  },
+  "3000510": {
+    "id": 5000536,
+    "chronology": [
+      {
+        "marker": "永嘉六年九月辛巳",
+        "title": "贾匹等奉司马邺为皇太子",
+        "text": "贾匹、卫将军梁芬和京兆太守梁综在长安奉秦王司马邺为皇太子；众人登坛告类，建立宗庙、社稷并颁行大赦。"
+      },
+      {
+        "marker": "行台建置",
+        "title": "阎鼎总摄百揆，贾匹、司马保受任",
+        "text": "朝廷以阎鼎为太子詹事、总摄百揆，贾匹为征西大将军，秦州刺史南阳王司马保为大司马；司空荀籓督摄远近，荀组领司隶校尉、行豫州刺史。"
+      },
+      {
+        "marker": "此前入关",
+        "title": "司马邺经密县、蓝田至长安",
+        "text": "洛阳陷落后，司马邺自荥阳密县南趋许、颍。阎鼎与荀籓、荀组等奉其向长安，途经蓝田时兵士已多亡散；贾匹遣州兵迎卫，司马邺方得抵达长安。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷5·帝纪第五·愍帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷005"
+      },
+      {
+        "title": "《资治通鉴》卷88·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷88"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000510,
+    "eventSlug": "jin-sixteen-kingdoms-0315-simayi-changan"
+  },
+  "3000511": {
+    "id": 5000476,
+    "chronology": [
+      {
+        "marker": "建兴四年八月",
+        "title": "刘曜围逼长安",
+        "text": "刘曜进至长安近郊，焦嵩、竺恢、宋哲等率援军而不敢前进；刘曜攻下外城，麹允、索綝退守小城。"
+      },
+      {
+        "marker": "十一月乙未至辛丑",
+        "title": "愍帝出降并被押解",
+        "text": "愍帝乘羊车、肉袒衔璧、舆榇出东门向刘曜投降；刘曜受璧后把愍帝与群臣送至平阳，麹允入狱后自杀。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷5·帝纪第五·愍帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷005"
+      },
+      {
+        "title": "《资治通鉴》卷89·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷89"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000511,
+    "eventSlug": "jin-sixteen-kingdoms-0316-changan"
+  },
+  "3000512": {
+    "id": 5000477,
+    "chronology": [
+      {
+        "marker": "建武元年二月",
+        "title": "宋哲传达愍帝遗诏",
+        "text": "平东将军宋哲至建康，传称愍帝命司马睿统摄万机；司马睿随后素服出次，举哀三日。"
+      },
+      {
+        "marker": "即晋王后",
+        "title": "建康朝廷任命官员",
+        "text": "司马睿任西阳王司马羕为太保、王敦为大将军，任王导为骠骑将军兼都督中外诸军事；刁协任尚书左仆射。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷6·帝纪第六·元帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷006"
+      },
+      {
+        "title": "《资治通鉴》卷90·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000512,
+    "eventSlug": "jin-sixteen-kingdoms-0317-eastern-jin"
+  },
+  "3000513": {
+    "id": 5000478,
+    "chronology": [
+      {
+        "marker": "建武元年（317年）春",
+        "title": "祖逖受命渡江募兵经营豫州",
+        "text": "元帝任祖逖为奋威将军、豫州刺史，只给粮禀和布匹而不发足铠仗，准许他自募部曲。祖逖带着流徙亲党渡江，在江阴起炉铸造兵器，集得两千余人后向淮泗推进；江左军号首次在北岸立足。"
+      },
+      {
+        "marker": "317年夏",
+        "title": "祖逖分化张平部众进入谯地",
+        "text": "谯地坞主张平、樊雅各有数百人，名义上接受晋廷职号却互不信任。祖逖诱使董瞻等人取张平并献首，借坞堡内部的矛盾削弱了谯城外围的组织，随后把进兵目标转向樊雅；张平旧部随即失去首领。"
+      },
+      {
+        "marker": "谯城攻守期间",
+        "title": "樊雅夜袭祖逖营垒被董昭击退",
+        "text": "樊雅派人夜袭祖逖营垒，突入后直逼中军，祖逖命左右拒守，督护董昭与来袭者交战并将其击退。祖逖又向陈川求援，陈川派李头率众到来，使樊雅难以凭孤城长期抵抗；谯城攻守转为双方争夺。"
+      },
+      {
+        "marker": "317年下半年",
+        "title": "祖逖攻克谯城并挡住石虎围攻",
+        "text": "祖逖在陈川援军配合下攻克谯城，获得豫州北部的实际据点；石虎随后率后赵兵来围，祖逖依靠城防和援军守住成果。谯城把渡江北伐、流民坞堡和晋军官号连成可持续的据守位置。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书·列传第三十二·祖逖传》",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷062"
+      },
+      {
+        "title": "《资治通鉴·卷九十》",
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷090"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000513,
+    "eventSlug": "jin-sixteen-kingdoms-0317-zu-ti-qiao"
+  },
+  "3000514": {
+    "id": 5000537,
+    "chronology": [
+      {
+        "marker": "太兴元年十月",
+        "title": "刘曜至赤壁受尊号",
+        "text": "靳准杀刘粲、焚宗庙后，刘曜从长安东赴平阳。刘曜到赤壁时，呼延晏自平阳来会，朱纪、范隆等共同上尊号；刘曜即皇帝位，赦境内而将靳准一门排除在赦例外，改元光初。"
+      },
+      {
+        "marker": "平阳降汉后",
+        "title": "刘曜处置靳氏并徙都长安",
+        "text": "靳明遣卜泰奉传国六玺投降，平阳士女一万五千人归附刘曜。刘曜杀靳明及靳氏男女，迎母胡氏丧葬于粟邑，随后迁都长安，营建宫殿。"
+      },
+      {
+        "marker": "建置新朝",
+        "title": "立后、太子，改国号赵",
+        "text": "刘曜立妻羊氏为皇后，立子刘熙为皇太子，封诸子为王；又修缮宗庙、社稷和南北郊，以水承晋金行，宣布国号为赵。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷103·载记第三·刘曜",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷103"
+      },
+      {
+        "title": "《资治通鉴》卷90·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000514,
+    "eventSlug": "jin-sixteen-kingdoms-0318-liu-yao-succeeds"
+  },
+  "3000515": {
+    "id": 5000583,
+    "chronology": [
+      {
+        "marker": "大兴元年三月癸丑",
+        "title": "愍帝崩问传至建康",
+        "text": "愍帝死讯传到建康后，司马睿斩衰居庐；百僚上尊号，纪瞻劝其承继晋统。"
+      },
+      {
+        "marker": "大兴元年三月丙辰",
+        "title": "司马睿即皇帝位",
+        "text": "司马睿在建康即皇帝位，颁大赦并改元太兴；庚午立司马绍为皇太子。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷6·帝纪第六·大兴元年",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷006"
+      },
+      {
+        "title": "《资治通鉴》卷90·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000515,
+    "eventSlug": "jin-sixteen-kingdoms-0318-si-ma-rui-cheng-di"
+  },
+  "3000516": {
+    "id": 5000584,
+    "chronology": [
+      {
+        "marker": "大兴元年三月后",
+        "title": "王导进骠骑大将军",
+        "text": "司马睿即位时命王导升御床同坐，王导辞谢；朝廷随即进王导为骠骑大将军、仪同三司。"
+      },
+      {
+        "marker": "大兴元年四月后",
+        "title": "王导参与中枢奏事",
+        "text": "王导加开府仪同三司，后又进侍中、司空、假节、录尚书、领中书监；他举羊鉴镇抚河南，并自请因军败受贬。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷65·列传第三十五·王导",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷065"
+      },
+      {
+        "title": "《资治通鉴》卷90·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000516,
+    "eventSlug": "jin-sixteen-kingdoms-0318-wang-dao-fu-zheng"
+  },
+  "3000517": {
+    "id": 5000479,
+    "chronology": [
+      {
+        "marker": "控制襄国",
+        "title": "石勒形成独立军政中心",
+        "text": "石勒在襄国聚集部众并掌握河北郡县，其军令、征发与任官已经不再只是汉赵一支外出部队的临时安排。"
+      },
+      {
+        "marker": "赵国分立",
+        "title": "刘曜与石勒关系决裂",
+        "text": "刘曜在关中建都后与石勒之间的名义从属无法维持，两方各有将领、城邑与财政来源。"
+      },
+      {
+        "marker": "称王设官",
+        "title": "石勒在襄国称赵王",
+        "text": "石勒以赵王名义设置官属并统率所部，襄国成为后赵政治中心；此后北方战争不再仅是晋与汉赵的对抗，也包含两赵相争。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷105·石勒载记上",
+        "url": "https://zh.wikisource.org/zh-hans/晋书/卷105"
+      },
+      {
+        "title": "《资治通鉴》卷089·晋纪十一",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷089"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000517,
+    "eventSlug": "jin-sixteen-kingdoms-0319-later-zhao"
+  },
+  "3000518": {
+    "id": 5000538,
+    "chronology": [
+      {
+        "marker": "太兴四年七月",
+        "title": "朝廷任戴渊都督六州",
+        "text": "尚书仆射戴渊受征西将军、都督司兖豫并雍冀六州诸军事、司州刺史之任，驻合肥；刘隗受镇北将军、都督青徐幽平四州诸军事，驻淮阴。"
+      },
+      {
+        "marker": "九月壬寅",
+        "title": "祖逖病卒于雍丘",
+        "text": "祖逖认为戴渊虽有才望却不熟悉河南经营，又得知王敦与刘隗、刁协构隙，料想北伐难以完成，忧愤发病，卒于雍丘。谯、梁百姓为他立祠。"
+      },
+      {
+        "marker": "十月壬午",
+        "title": "祖约受命继领旧众",
+        "text": "朝廷以祖逖之弟祖约为平西将军、豫州刺史，令其统领祖逖原有军众；祖逖此前在雍丘营缮武牢城，并令祖济、张敞、周闳等筑垒，工程尚未完成。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷62·列传第三十二·祖逖",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷062"
+      },
+      {
+        "title": "《资治通鉴》卷91·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000518,
+    "eventSlug": "jin-sixteen-kingdoms-0321-zu-ti-death"
+  },
+  "3000519": {
+    "id": 5000481,
     "chronology": [
       {
         "marker": "永昌元年正月戊辰",
@@ -818,11 +1968,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000481,
-    "eventId": 3000519
+    "eventId": 3000519,
+    "eventSlug": "jin-sixteen-kingdoms-0322-wangdun"
   },
-  "jin-sixteen-kingdoms-0324-wang-dun-suppression": {
-    "id": "jin-sixteen-kingdoms-0324-wang-dun-suppression",
+  "3000520": {
+    "id": 5000482,
     "chronology": [
       {
         "marker": "太宁二年春（324年）",
@@ -856,11 +2006,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000482,
-    "eventId": 3000520
+    "eventId": 3000520,
+    "eventSlug": "jin-sixteen-kingdoms-0324-wang-dun-suppression"
   },
-  "jin-sixteen-kingdoms-0327-sujun": {
-    "id": "jin-sixteen-kingdoms-0327-sujun",
+  "3000521": {
+    "id": 5000539,
+    "chronology": [
+      {
+        "marker": "太宁三年三月",
+        "title": "司马衍被立为皇太子",
+        "text": "晋明帝立长子司马衍为皇太子。明帝病重时，召西阳王司马羕、王导、卞壶、郗鉴、庾亮、陆晔、温峤等受遗诏，辅导皇太子并轮流入殿宿卫。"
+      },
+      {
+        "marker": "闰月己丑后",
+        "title": "司马衍即皇帝位",
+        "text": "晋明帝崩后，司马衍即皇帝位，时年五岁；朝廷颁大赦、增文武官位二等，并尊明帝皇后庾氏为皇太后。王导因病未至受玺，卞壶责其后，王导乘舆入朝。"
+      },
+      {
+        "marker": "九月癸卯",
+        "title": "庾太后临朝称制",
+        "text": "群臣以皇帝年幼，请庾太后依汉和熹皇后旧例临朝。庾太后数次辞让后同意临朝称制，任王导录尚书事，庾亮、卞壶同参辅政。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷7·帝纪第七·成帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷007"
+      },
+      {
+        "title": "《资治通鉴》卷93·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷93"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000521,
+    "eventSlug": "jin-sixteen-kingdoms-0325-simayan-accession"
+  },
+  "3000522": {
+    "id": 5000483,
     "chronology": [
       {
         "marker": "咸和二年",
@@ -884,11 +2067,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000483,
-    "eventId": 3000522
+    "eventId": 3000522,
+    "eventSlug": "jin-sixteen-kingdoms-0327-sujun"
   },
-  "jin-sixteen-kingdoms-0329-shi-le-captures-liu-yao": {
-    "id": "jin-sixteen-kingdoms-0329-shi-le-captures-liu-yao",
+  "3000523": {
+    "id": 5000540,
+    "chronology": [
+      {
+        "marker": "咸和二年",
+        "title": "石勒遣石虎进攻代国",
+        "text": "石勒派石虎率骑兵五千侵入代国边部。纥那亲自出战于句注陉以北，兵败后将居处迁往大宁。"
+      },
+      {
+        "marker": "战后",
+        "title": "纥那向贺兰部索取翳槐",
+        "text": "代烈帝翳槐居于其舅家贺兰部，纥那遣使索取；贺兰部大人蔼头拥护翳槐而未交出。"
+      },
+      {
+        "marker": "合兵攻贺兰",
+        "title": "纥那未能夺取翳槐",
+        "text": "纥那因而会同宇文部进攻贺兰部，宇文部兵败，纥那回到大宁。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《魏书》卷1·序纪",
+        "url": "https://zh.wikisource.org/zh-hans/魏書/卷1"
+      },
+      {
+        "title": "《资治通鉴》卷93·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷93"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000523,
+    "eventSlug": "jin-sixteen-kingdoms-0328-shi-hu-defeats-su-jun"
+  },
+  "3000524": {
+    "id": 5000484,
     "chronology": [
       {
         "marker": "328年末",
@@ -922,11 +2138,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000484,
-    "eventId": 3000524
+    "eventId": 3000524,
+    "eventSlug": "jin-sixteen-kingdoms-0329-shi-le-captures-liu-yao"
   },
-  "jin-sixteen-kingdoms-0329-su-jun-remnants": {
-    "id": "jin-sixteen-kingdoms-0329-su-jun-remnants",
+  "3000525": {
+    "id": 5000485,
     "chronology": [
       {
         "marker": "咸和四年二月初（329年）",
@@ -960,11 +2176,72 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000485,
-    "eventId": 3000525
+    "eventId": 3000525,
+    "eventSlug": "jin-sixteen-kingdoms-0329-su-jun-remnants"
   },
-  "jin-sixteen-kingdoms-0337-former-yan": {
-    "id": "jin-sixteen-kingdoms-0337-former-yan",
+  "3000526": {
+    "id": 5000541,
+    "chronology": [
+      {
+        "marker": "咸和五年二月",
+        "title": "石勒称大赵天王，行皇帝事",
+        "text": "后赵群臣请石勒即皇帝位，石勒先称大赵天王。石勒立刘氏为王后、世子石弘为太子，封石宏为秦王；石虎受太尉、尚书令，进爵为王。"
+      },
+      {
+        "marker": "朝廷建置",
+        "title": "石勒安排尚书与中书官属",
+        "text": "石勒任郭敖为尚书左仆射，程遐为右仆射并领吏部尚书，夔安、郭殷、李凤、裴宪等为尚书，徐光为中书令、领秘书监。"
+      },
+      {
+        "marker": "九月",
+        "title": "石勒正式即皇帝位并改元",
+        "text": "群臣再次请正尊号，石勒即皇帝位，颁行大赦，改元建平。石勒立刘氏为皇后、石弘为皇太子，并自襄国迁都临漳。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷105·载记第五·石勒下",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷105"
+      },
+      {
+        "title": "《资治通鉴》卷94·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷94"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000526,
+    "eventSlug": "jin-sixteen-kingdoms-0330-shi-le-dies"
+  },
+  "3000527": {
+    "id": 5000542,
+    "chronology": [
+      {
+        "marker": "咸康元年十一月前",
+        "title": "石虎废石弘，自居摄赵天王",
+        "text": "石虎命郭殷持节入宫，废赵主石弘为海阳王；随后幽禁石弘、程太后及石宏、石恢，群臣至魏台劝进，石虎自称居摄赵天王。"
+      },
+      {
+        "marker": "九月",
+        "title": "后赵迁都邺城",
+        "text": "石虎下令迁都邺城并大赦。石虎此前已以夔安领左仆射、郭殷为右仆射，迁都后这些中枢官署随朝廷在邺城运作。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷106·载记第六·石季龙上",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷106"
+      },
+      {
+        "title": "《资治通鉴》卷95·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷95"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000527,
+    "eventSlug": "jin-sixteen-kingdoms-0335-shi-hu-moves-capital"
+  },
+  "3000528": {
+    "id": 5000486,
     "chronology": [
       {
         "marker": "继承辽东",
@@ -993,11 +2270,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000486,
-    "eventId": 3000528
+    "eventId": 3000528,
+    "eventSlug": "jin-sixteen-kingdoms-0337-former-yan"
   },
-  "jin-sixteen-kingdoms-0338-dai-shiyijian": {
-    "id": "jin-sixteen-kingdoms-0338-dai-shiyijian",
+  "3000529": {
+    "id": 5000487,
     "chronology": [
       {
         "marker": "翳槐去世",
@@ -1031,11 +2308,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000487,
-    "eventId": 3000529
+    "eventId": 3000529,
+    "eventSlug": "jin-sixteen-kingdoms-0338-dai-shiyijian"
   },
-  "jin-sixteen-kingdoms-0347-cheng-han-fall": {
-    "id": "jin-sixteen-kingdoms-0347-cheng-han-fall",
+  "3000530": {
+    "id": 5000543,
+    "chronology": [
+      {
+        "marker": "咸康七年正月",
+        "title": "营建龙城",
+        "text": "慕容皝命阳裕、唐柱等在柳城以北、龙山以西筑城，设置宗庙和宫阙，命名为龙城。"
+      },
+      {
+        "marker": "咸康七年",
+        "title": "高句丽战事",
+        "text": "慕容皝迁都龙城后率军由南陕进攻高句丽，另遣慕容翰、慕容垂为前锋；高句丽王钊在木底战败，慕容翰进入丸都。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷109·载记第九·慕容皝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷109"
+      },
+      {
+        "title": "《资治通鉴》卷96·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷96"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000530,
+    "eventSlug": "jin-sixteen-kingdoms-0342-murong-jun-dies"
+  },
+  "3000531": {
+    "id": 5000488,
     "chronology": [
       {
         "marker": "东晋出师",
@@ -1064,11 +2369,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000488,
-    "eventId": 3000531
+    "eventId": 3000531,
+    "eventSlug": "jin-sixteen-kingdoms-0347-cheng-han-fall"
   },
-  "jin-sixteen-kingdoms-0350-ran-min-foundation": {
-    "id": "jin-sixteen-kingdoms-0350-ran-min-foundation",
+  "3000532": {
+    "id": 5000544,
+    "chronology": [
+      {
+        "marker": "永和五年",
+        "title": "石虎立石世为太子",
+        "text": "石虎因年高多疾，听从张豺建议立齐公石世为皇太子，立刘氏为皇后；又任太常条攸为太傅、光禄勋杜嘏为少傅，辅导石世。"
+      },
+      {
+        "marker": "石虎死后",
+        "title": "石世即位，张豺与刘太后辅政",
+        "text": "石虎死后，石世继位，张豺以太保、都督中外诸军事与刘太后临朝。石遵自关中率兵东向，冉闵、李农开城接应，石世朝廷的军队溃散。"
+      },
+      {
+        "marker": "邺城政变",
+        "title": "石遵杀张豺，废石世自立",
+        "text": "石遵入邺后杀张豺，废石世为谯王，旋又杀石世与刘太后；石遵即位，任冉闵为中外诸军事、录尚书事，与李农同辅政。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷107·载记第七·石虎下、石世、石遵",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷107"
+      },
+      {
+        "title": "《资治通鉴》卷98·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷98"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000532,
+    "eventSlug": "jin-sixteen-kingdoms-0348-shi-hu-death"
+  },
+  "3000533": {
+    "id": 5000489,
     "chronology": [
       {
         "marker": "349年",
@@ -1102,11 +2440,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000489,
-    "eventId": 3000533
+    "eventId": 3000533,
+    "eventSlug": "jin-sixteen-kingdoms-0350-ran-min-foundation"
   },
-  "jin-sixteen-kingdoms-0351-later-zhao-fall": {
-    "id": "jin-sixteen-kingdoms-0351-later-zhao-fall",
+  "3000534": {
+    "id": 5000490,
     "chronology": [
       {
         "marker": "继承危机",
@@ -1135,11 +2473,100 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000490,
-    "eventId": 3000534
+    "eventId": 3000534,
+    "eventSlug": "jin-sixteen-kingdoms-0351-later-zhao-fall"
   },
-  "jin-sixteen-kingdoms-0354-huan-wen-bashang": {
-    "id": "jin-sixteen-kingdoms-0354-huan-wen-bashang",
+  "3000535": {
+    "id": 5000545,
+    "chronology": [
+      {
+        "marker": "永和六年正月",
+        "title": "苻洪称三秦王",
+        "text": "苻洪击退姚襄所部后，自称大都督、大将军、大单于、三秦王，改姓苻氏，并任雷弱儿、梁楞、鱼遵等为将佐。"
+      },
+      {
+        "marker": "永和六年",
+        "title": "麻秋毒杀苻洪",
+        "text": "麻秋劝苻洪先取关中，后在宴中鸩杀苻洪；苻健收捕并斩麻秋，接领苻洪部众，去除三秦王等称号。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷112·载记第十二·苻洪",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷112"
+      },
+      {
+        "title": "《资治通鉴》卷98·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷98"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000535,
+    "eventSlug": "jin-sixteen-kingdoms-0352-fu-hong-founds-qin"
+  },
+  "3000536": {
+    "id": 5000546,
+    "chronology": [
+      {
+        "marker": "永和五年",
+        "title": "邺城军变",
+        "text": "孙伏都、刘铢等率羯士起兵未成，冉闵、李农攻斩其众，并将石鉴拘于御龙观；邺城胡、羯相继出城。"
+      },
+      {
+        "marker": "石鉴被废后",
+        "title": "冉闵发布杀胡命令",
+        "text": "冉闵命赵人以胡首送凤阳门，一日杀数万；其后废杀石鉴，诛石虎三十八孙，自称皇帝，改国号魏、年号永兴。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷107·载记第七·石鉴",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷107"
+      },
+      {
+        "title": "《资治通鉴》卷98·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷98"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000536,
+    "eventSlug": "jin-sixteen-kingdoms-0352-yan-min-kills-hu"
+  },
+  "3000537": {
+    "id": 5000547,
+    "chronology": [
+      {
+        "marker": "永和八年",
+        "title": "苻健在长安即皇帝位",
+        "text": "苻健在长安太极前殿即皇帝位，朝廷将诸公进为王，并把大单于之号授予苻健之子苻苌。"
+      },
+      {
+        "marker": "宜秋之战",
+        "title": "苻健攻灭张琚",
+        "text": "杜洪驻宜秋时为部将张琚所杀，张琚自立为秦王。苻健率步骑二万攻宜秋，斩张琚。"
+      },
+      {
+        "marker": "东向用兵",
+        "title": "苻雄、苻菁与谢尚战于颍水",
+        "text": "苻健遣苻雄、苻菁东出掠取关东，并援许昌的张遇；二人与东晋镇西将军谢尚交战于颍水，俘张遇部众后返长安。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷112·载记第十二·苻健",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷112"
+      },
+      {
+        "title": "《资治通鉴》卷99·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷99"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000537,
+    "eventSlug": "jin-sixteen-kingdoms-0353-fu-jian-emperor"
+  },
+  "3000538": {
+    "id": 5000491,
     "chronology": [
       {
         "marker": "354年春",
@@ -1173,11 +2600,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000491,
-    "eventId": 3000538
+    "eventId": 3000538,
+    "eventSlug": "jin-sixteen-kingdoms-0354-huan-wen-bashang"
   },
-  "jin-sixteen-kingdoms-0356-huanwen-recovers-luoyang": {
-    "id": "jin-sixteen-kingdoms-0356-huanwen-recovers-luoyang",
+  "3000539": {
+    "id": 5000548,
+    "chronology": [
+      {
+        "marker": "升平元年",
+        "title": "姚襄集结部众据黄落",
+        "text": "姚襄派姚兰、王钦卢联络鄜城、定阳、北地、芹川诸羌胡，得众二万七千人，进据黄落，修筑深沟高垒。"
+      },
+      {
+        "marker": "前秦进兵",
+        "title": "邓羌诱姚襄出战",
+        "text": "苻生派苻黄眉、苻坚、邓羌率步骑一万五千人进讨。邓羌以骑兵三千驻姚襄营垒前，佯退引姚襄尽锐追击。"
+      },
+      {
+        "marker": "三原之战",
+        "title": "姚襄被夹击战死",
+        "text": "姚襄追至三原后，邓羌回骑抵抗，苻黄眉与苻坚军继至夹击，姚襄战死，前秦俘获其部众；姚苌率诸弟归降前秦。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷116·载记第十六·姚襄",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷116"
+      },
+      {
+        "title": "《资治通鉴》卷100·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷100"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000539,
+    "eventSlug": "jin-sixteen-kingdoms-0355-yao-xiang-killed"
+  },
+  "3000540": {
+    "id": 5000492,
     "chronology": [
       {
         "marker": "356年：缘起",
@@ -1211,11 +2671,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000492,
-    "eventId": 3000540
+    "eventId": 3000540,
+    "eventSlug": "jin-sixteen-kingdoms-0356-huanwen-recovers-luoyang"
   },
-  "jin-sixteen-kingdoms-0357-fujian-accession": {
-    "id": "jin-sixteen-kingdoms-0357-fujian-accession",
+  "3000541": {
+    "id": 5000493,
     "chronology": [
       {
         "marker": "357年：缘起",
@@ -1249,11 +2709,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000493,
-    "eventId": 3000541
+    "eventId": 3000541,
+    "eventSlug": "jin-sixteen-kingdoms-0357-fujian-accession"
   },
-  "jin-sixteen-kingdoms-0360-murongjun-death": {
-    "id": "jin-sixteen-kingdoms-0360-murongjun-death",
+  "3000542": {
+    "id": 5000494,
     "chronology": [
       {
         "marker": "360年：缘起",
@@ -1287,11 +2747,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000494,
-    "eventId": 3000542
+    "eventId": 3000542,
+    "eventSlug": "jin-sixteen-kingdoms-0360-murongjun-death"
   },
-  "jin-sixteen-kingdoms-0365-aidi-death-simayi-accession": {
-    "id": "jin-sixteen-kingdoms-0365-aidi-death-simayi-accession",
+  "3000543": {
+    "id": 5000549,
+    "chronology": [
+      {
+        "marker": "出仕前",
+        "title": "谢安居会稽，多次不应征辟",
+        "text": "谢安少有声名，前后征辟都未受命，寓居会稽，以游山水、读文籍自遣；弟谢万被废后，谢安转而有仕进的意愿。"
+      },
+      {
+        "marker": "太和元年",
+        "title": "桓温请谢安为司马",
+        "text": "征西大将军桓温延请谢安为司马，谢安应召赴任。桓温见谢安后十分欣喜，以礼相待。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷79·列传第四十九·谢安",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷079"
+      },
+      {
+        "title": "《资治通鉴》卷101·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷101"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000543,
+    "eventSlug": "jin-sixteen-kingdoms-0363-xie-an-rises"
+  },
+  "3000544": {
+    "id": 5000495,
     "chronology": [
       {
         "marker": "365年：缘起",
@@ -1325,11 +2813,63 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000495,
-    "eventId": 3000544
+    "eventId": 3000544,
+    "eventSlug": "jin-sixteen-kingdoms-0365-aidi-death-simayi-accession"
   },
-  "jin-sixteen-kingdoms-0369-fangtou-battle": {
-    "id": "jin-sixteen-kingdoms-0369-fangtou-battle",
+  "3000545": {
+    "id": 5000550,
+    "chronology": [
+      {
+        "marker": "太和元年",
+        "title": "张天锡自号凉州牧",
+        "text": "张玄靓死后，前凉国人拥立张天锡；张天锡自号大将军、校尉、凉州牧、西平公。"
+      },
+      {
+        "marker": "奉章入晋后",
+        "title": "东晋授予官爵",
+        "text": "张天锡遣司马纶骞持章入晋，并将御史俞归送还京师；东晋诏授张天锡大将军、都督陇右关中诸军事、护羌校尉、凉州刺史、西平公。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷86·列传第五十六·张天锡",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷086"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000545,
+    "eventSlug": "jin-sixteen-kingdoms-0366-zhang-tiansi-surrenders"
+  },
+  "3000546": {
+    "id": 5000551,
+    "chronology": [
+      {
+        "marker": "太和二年五月",
+        "title": "慕容恪临终举荐慕容垂",
+        "text": "慕容恪病重时向燕主慕容暐表示，慕容垂兼具文武之才，应任大政；他又警告若不用慕容垂，前秦与东晋将伺机进攻。慕容恪随即去世。"
+      },
+      {
+        "marker": "慕容评主持任命",
+        "title": "慕容冲任大司马，慕容垂改任车骑将军",
+        "text": "太傅慕容评未采纳慕容恪的任用建议，任中山王慕容冲为大司马；原任荆州刺史的慕容垂被召为侍中、车骑大将军、仪同三司。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷123·载记第二十三·慕容垂",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷123"
+      },
+      {
+        "title": "《资治通鉴》卷101·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷101"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000546,
+    "eventSlug": "jin-sixteen-kingdoms-0367-murong-chui-xiangyang"
+  },
+  "3000547": {
+    "id": 5000496,
     "chronology": [
       {
         "marker": "369年：缘起",
@@ -1363,11 +2903,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000496,
-    "eventId": 3000547
+    "eventId": 3000547,
+    "eventSlug": "jin-sixteen-kingdoms-0369-fangtou-battle"
   },
-  "jin-sixteen-kingdoms-0370-former-yan-fall": {
-    "id": "jin-sixteen-kingdoms-0370-former-yan-fall",
+  "3000548": {
+    "id": 5000497,
     "chronology": [
       {
         "marker": "前秦东进",
@@ -1396,11 +2936,138 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000497,
-    "eventId": 3000548
+    "eventId": 3000548,
+    "eventSlug": "jin-sixteen-kingdoms-0370-former-yan-fall"
   },
-  "jin-sixteen-kingdoms-0376-former-liang-fall": {
-    "id": "jin-sixteen-kingdoms-0376-former-liang-fall",
+  "3000549": {
+    "id": 5000552,
+    "chronology": [
+      {
+        "marker": "宁康三年",
+        "title": "王猛病卒",
+        "text": "前秦丞相王猛病重时，上疏推荐苻融、苻宏等人，要求苻坚亲近有才能的宗室和大臣；王猛不久去世，苻坚亲临哀悼。"
+      },
+      {
+        "marker": "丧后任命",
+        "title": "苻融受录尚书事",
+        "text": "苻坚追赠王猛为武侯，任阳平公苻融为车骑大将军、录尚书事，负责中枢事务。"
+      },
+      {
+        "marker": "次年二月",
+        "title": "苻坚下诏追念王猛",
+        "text": "苻坚称自从王猛去世后须发中白，担忧政教荒废，命侍臣分巡郡县，询问民间疾苦。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷114·载记第十四·苻坚下、王猛",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷114"
+      },
+      {
+        "title": "《资治通鉴》卷104·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷104"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000549,
+    "eventSlug": "jin-sixteen-kingdoms-0371-wang-meng-death"
+  },
+  "3000550": {
+    "id": 5000553,
+    "chronology": [
+      {
+        "marker": "宁康元年三月至七月",
+        "title": "桓温病重还姑孰",
+        "text": "桓温在建康停留十四日后还姑孰，病势加重；他多次催促朝廷授九锡，谢安、王坦之延缓相关文书。"
+      },
+      {
+        "marker": "宁康元年七月己亥",
+        "title": "桓冲接领部众",
+        "text": "桓温死后，桓冲先拘录桓熙、桓济，再赴治丧；朝廷令桓冲都督扬、豫、江三州诸军事，镇姑孰。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷98·列传第六十八·桓温",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷098"
+      },
+      {
+        "title": "《资治通鉴》卷103·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷103"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000550,
+    "eventSlug": "jin-sixteen-kingdoms-0373-huan-wen-death"
+  },
+  "3000551": {
+    "id": 5000554,
+    "chronology": [
+      {
+        "marker": "咸安三年",
+        "title": "杨安攻克仇池",
+        "text": "苻坚命杨安率兵进攻仇池，仇池首领杨纂出战失败，杨安攻入其城；杨纂逃往汉中，杨安继续进军。"
+      },
+      {
+        "marker": "梁州战事",
+        "title": "邓羌等攻取汉中与西城",
+        "text": "苻坚派邓羌、苟池等进军梁州，攻取汉中。东晋梁州刺史杨亮退守西城，前秦军队继而攻克该城。"
+      },
+      {
+        "marker": "益州易主",
+        "title": "周仲孙弃成都，前秦置守",
+        "text": "益州刺史周仲孙听闻梁州失守后弃成都南走，前秦军入成都，任梁成等治理梁、益地区。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷113·载记第十三·苻坚上",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷113"
+      },
+      {
+        "title": "《资治通鉴》卷103·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷103"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000551,
+    "eventSlug": "jin-sixteen-kingdoms-0374-fu-jian-conquers-shu"
+  },
+  "3000552": {
+    "id": 5000555,
+    "chronology": [
+      {
+        "marker": "太元元年",
+        "title": "前秦军北进代国",
+        "text": "苻坚命幽州刺史苻洛等北伐代国，前秦军自北方诸道进军，代国各部因继承与部众归属发生内讧。"
+      },
+      {
+        "marker": "代国内乱",
+        "title": "拓跋寔君杀拓跋什翼犍",
+        "text": "拓跋寔君因与诸部冲突，杀死代王拓跋什翼犍；代国主将与部众随即离散，无法组织统一抵抗。"
+      },
+      {
+        "marker": "盛乐陷落后",
+        "title": "前秦接收代国旧地",
+        "text": "苻洛进入盛乐，收取代国宗室和部众。苻坚将代地分置郡县、迁徙部众，原代国的政权建置被撤除。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷113·载记第十三·苻坚上",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷113"
+      },
+      {
+        "title": "《资治通鉴》卷104·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷104"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000552,
+    "eventSlug": "jin-sixteen-kingdoms-0375-fu-jian-destroys-dai"
+  },
+  "3000553": {
+    "id": 5000498,
     "chronology": [
       {
         "marker": "前秦进军",
@@ -1429,11 +3096,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000498,
-    "eventId": 3000553
+    "eventId": 3000553,
+    "eventSlug": "jin-sixteen-kingdoms-0376-former-liang-fall"
   },
-  "jin-sixteen-kingdoms-0383-feishui": {
-    "id": "jin-sixteen-kingdoms-0383-feishui",
+  "3000554": {
+    "id": 5000556,
+    "chronology": [
+      {
+        "marker": "太元二年十月",
+        "title": "谢玄受任江北诸军事",
+        "text": "东晋任征西司马、南郡相谢玄为兖州刺史、广陵相，监江北诸军事；桓冲因前秦强盛，调整荆州军镇部署。"
+      },
+      {
+        "marker": "招募军士",
+        "title": "谢玄以刘牢之为参军",
+        "text": "朝廷求能镇御北方的文武将领，谢安举荐谢玄。谢玄招募骁勇之士，任彭城人刘牢之为参军，令他常率精锐充当前锋。"
+      },
+      {
+        "marker": "军队称号",
+        "title": "京口新军被称为北府兵",
+        "text": "谢玄所统精锐在当时被称为北府兵，前秦方面畏惮其战力；谢玄随后率军救援彭城、三阿等地。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷79·列传第四十九·谢安、谢玄",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷079"
+      },
+      {
+        "title": "《资治通鉴》卷104·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷104"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000554,
+    "eventSlug": "jin-sixteen-kingdoms-0377-xie-xuan-beifu"
+  },
+  "3000555": {
+    "id": 5000499,
     "chronology": [
       {
         "marker": "太元八年秋",
@@ -1462,11 +3162,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000499,
-    "eventId": 3000555
+    "eventId": 3000555,
+    "eventSlug": "jin-sixteen-kingdoms-0383-feishui"
   },
-  "jin-sixteen-kingdoms-0384-later-yan": {
-    "id": "jin-sixteen-kingdoms-0384-later-yan",
+  "3000556": {
+    "id": 5000500,
     "chronology": [
       {
         "marker": "太元八年末",
@@ -1490,11 +3190,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000500,
-    "eventId": 3000556
+    "eventId": 3000556,
+    "eventSlug": "jin-sixteen-kingdoms-0384-later-yan"
   },
-  "jin-sixteen-kingdoms-0384-western-yan-murong-hong": {
-    "id": "jin-sixteen-kingdoms-0384-western-yan-murong-hong",
+  "3000557": {
+    "id": 5000570,
+    "chronology": [
+      {
+        "marker": "淝水战后",
+        "title": "苻坚收兵返长安",
+        "text": "苻坚在淮北脱险后收集离散军众，到洛阳时部众十余万；他准许慕容垂持诏书北往安集燕、岱，又派李蛮、闵亮、尹国率三千人随行。"
+      },
+      {
+        "marker": "太元八年末至九年初",
+        "title": "慕容垂部脱离前秦",
+        "text": "慕容垂到安阳后得知苻丕与苻飞龙谋图其父子，遂在河内募兵；夜间命慕容宝、慕容隆夹击，杀苻飞龙所部，随后济河并联络慕容农、慕容楷。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷114·载记第十四·苻坚",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷114"
+      },
+      {
+        "title": "《资治通鉴》卷105·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷105"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000557,
+    "eventSlug": "jin-sixteen-kingdoms-0384-qin-wa-jie"
+  },
+  "3000558": {
+    "id": 5000569,
+    "chronology": [
+      {
+        "marker": "太元十年末",
+        "title": "诸部请推拓跋珪为主",
+        "text": "拓跋珪的从曾祖纥罗、叔父拓跋建及诸部大人请求贺兰讷推拓跋珪为主；此前拓跋珪曾避刘显，依附贺兰部并逐渐聚集旧部。"
+      },
+      {
+        "marker": "太元十一年正月、二月",
+        "title": "牛川即位后到盛乐",
+        "text": "拓跋珪在牛川郊天建元，授张兖左长史、许谦右司马，并令奚牧为治民长；二月到定襄盛乐，先行安集部众、劝课农事。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《魏书》卷2·太祖纪",
+        "url": "https://zh.wikisource.org/zh-hans/魏書/卷2"
+      },
+      {
+        "title": "《资治通鉴》卷106·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷106"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000558,
+    "eventSlug": "jin-sixteen-kingdoms-0384-tuo-ba-gui-sheng-le"
+  },
+  "3000559": {
+    "id": 5000501,
     "chronology": [
       {
         "marker": "淝水之后",
@@ -1528,11 +3284,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000501,
-    "eventId": 3000559
+    "eventId": 3000559,
+    "eventSlug": "jin-sixteen-kingdoms-0384-western-yan-murong-hong"
   },
-  "jin-sixteen-kingdoms-0385-western-qin": {
-    "id": "jin-sixteen-kingdoms-0385-western-qin",
+  "3000560": {
+    "id": 5000503,
+    "chronology": [
+      {
+        "marker": "慕容泓起兵后",
+        "title": "姚苌在华泽战败出走",
+        "text": "苻坚命巨鹿公苻睿与姚苌讨慕容泓；姚苌主张驱使鲜卑出关，苻睿不从而在华泽战死。姚苌遣赵都、姜协谢罪，苻坚杀二人，姚苌遂逃往渭北马牧。"
+      },
+      {
+        "marker": "太元九年",
+        "title": "姚苌建立军府",
+        "text": "尹纬、尹详、庞演等率羌豪户口归附后，姚苌设置左右长史、左右司马与从事中郎、参军；他又以子姚崇为质同慕容冲通和，进屯北地积粟。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷116·载记第十六·姚苌",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷116"
+      },
+      {
+        "title": "《资治通鉴》卷105·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷105"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000560,
+    "eventSlug": "jin-sixteen-kingdoms-0385-later-qin"
+  },
+  "3000561": {
+    "id": 5000502,
     "chronology": [
       {
         "marker": "前秦失控",
@@ -1561,39 +3345,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000502,
-    "eventId": 3000561
+    "eventId": 3000561,
+    "eventSlug": "jin-sixteen-kingdoms-0385-western-qin"
   },
-  "jin-sixteen-kingdoms-0385-later-qin": {
-    "id": "jin-sixteen-kingdoms-0385-later-qin",
+  "3000562": {
+    "id": 5000571,
     "chronology": [
       {
-        "marker": "慕容泓起兵后",
-        "title": "姚苌在华泽战败出走",
-        "text": "苻坚命巨鹿公苻睿与姚苌讨慕容泓；姚苌主张驱使鲜卑出关，苻睿不从而在华泽战死。姚苌遣赵都、姜协谢罪，苻坚杀二人，姚苌遂逃往渭北马牧。"
+        "marker": "太元十年五月",
+        "title": "苻坚离开长安",
+        "text": "西燕慕容冲围攻长安，前秦左将军杨定被擒；苻坚以谶语为由，命太子苻宏留守，带张夫人、中山公苻诜及二女出城，向州郡征集兵粮。"
       },
       {
-        "marker": "太元九年",
-        "title": "姚苌建立军府",
-        "text": "尹纬、尹详、庞演等率羌豪户口归附后，姚苌设置左右长史、左右司马与从事中郎、参军；他又以子姚崇为质同慕容冲通和，进屯北地积粟。"
+        "marker": "五将山至新平",
+        "title": "吴忠围捕苻坚",
+        "text": "姚苌遣骁骑将军吴忠率骑围五将山，吴忠将苻坚押送新平并幽于别室；姚苌又遣尹纬求传国玺与禅代，苻坚拒绝后被缢于佛寺。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书》卷116·载记第十六·姚苌",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷116"
+        "title": "《晋书》卷114·载记第十四·苻坚",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷114"
       },
       {
-        "title": "《资治通鉴》卷105·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷105"
+        "title": "《资治通鉴》卷106·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷106"
       }
     ],
     "disputes": [],
-    "detailId": 5000503,
-    "eventId": 3000560
+    "eventId": 3000562,
+    "eventSlug": "jin-sixteen-kingdoms-0385-yao-chang-fu-jian"
   },
-  "jin-sixteen-kingdoms-0386-later-liang": {
-    "id": "jin-sixteen-kingdoms-0386-later-liang",
+  "3000563": {
+    "id": 5000504,
     "chronology": [
       {
         "marker": "西征归军",
@@ -1622,11 +3406,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000504,
-    "eventId": 3000563
+    "eventId": 3000563,
+    "eventSlug": "jin-sixteen-kingdoms-0386-later-liang"
   },
-  "jin-sixteen-kingdoms-0386-northern-wei": {
-    "id": "jin-sixteen-kingdoms-0386-northern-wei",
+  "3000564": {
+    "id": 5000505,
     "chronology": [
       {
         "marker": "登国元年四月",
@@ -1650,11 +3434,110 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000505,
-    "eventId": 3000564
+    "eventId": 3000564,
+    "eventSlug": "jin-sixteen-kingdoms-0386-northern-wei"
   },
-  "jin-sixteen-kingdoms-0397-southern-liang": {
-    "id": "jin-sixteen-kingdoms-0397-southern-liang",
+  "3000565": {
+    "id": 5000573,
+    "chronology": [
+      {
+        "marker": "登国十年七月至十月",
+        "title": "后燕军自五原撤退",
+        "text": "慕容宝率军至五原造舟收谷，魏军九月临河设告津，并使元虔、元仪、元遵分兵断后、塞路。十月辛未，慕容宝烧船夜退。"
+      },
+      {
+        "marker": "登国十年十一月",
+        "title": "魏军夜袭参合陂",
+        "text": "河冰合后，拓跋珪留辎重、率精骑渡河急追；魏军至参合陂西，夜分诸将潜进。丙戌日出时自高处攻燕营，慕容宝等单骑逃脱。"
+      },
+      {
+        "marker": "战后",
+        "title": "俘获后燕将吏",
+        "text": "魏军俘获鲁阳王倭奴、桂林王慕容道成、济阴公尹国等文武将吏数千人，取得器甲、粮货；拓跋珪十二月回到云中盛乐。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《魏书》卷2·太祖纪",
+        "url": "https://zh.wikisource.org/zh-hans/魏書/卷2"
+      },
+      {
+        "title": "《资治通鉴》卷108·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷108"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000565,
+    "eventSlug": "jin-sixteen-kingdoms-0395-muong-chui-po-wei"
+  },
+  "3000566": {
+    "id": 5000574,
+    "chronology": [
+      {
+        "marker": "太元二十一年三月",
+        "title": "后燕军袭取平城",
+        "text": "慕容垂留慕容德守中山，越青岭、经天门凿山通道直指云中；陈留公拓跋虔守平城，闰月出战失利而死，后燕军收其部落。"
+      },
+      {
+        "marker": "参合陂至沮阳",
+        "title": "慕容垂病重去世",
+        "text": "慕容垂经过参合陂时见前岁战死者遗骸，设祭后呕血发病；军至平城十日后筑燕昌城而还，四月癸未卒于上谷沮阳。"
+      },
+      {
+        "marker": "四月",
+        "title": "慕容宝在中山继位",
+        "text": "后燕军秘不发丧，至中山后才发丧并上谥；太子慕容宝于壬寅即位，改元永康。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《魏书》卷2·太祖纪",
+        "url": "https://zh.wikisource.org/zh-hans/魏書/卷2"
+      },
+      {
+        "title": "《资治通鉴》卷108·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷108"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000566,
+    "eventSlug": "jin-sixteen-kingdoms-0396-muong-chui-zu"
+  },
+  "3000567": {
+    "id": 5000557,
+    "chronology": [
+      {
+        "marker": "太元二十一年九月庚申",
+        "title": "孝武帝崩",
+        "text": "晋孝武帝司马曜在宫中去世，太子司马德宗继承皇位；朝廷颁行大赦。"
+      },
+      {
+        "marker": "即位后",
+        "title": "司马道子受任摄政",
+        "text": "朝廷任司徒、会稽王司马道子为太傅，摄理朝政，负责年少皇帝即位后的中枢事务。"
+      },
+      {
+        "marker": "十月甲申",
+        "title": "葬孝武帝于隆平陵",
+        "text": "朝廷将孝武帝葬于隆平陵，皇位继承与丧葬仪式在建康完成。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷10·帝纪第十·安帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷010"
+      },
+      {
+        "title": "《资治通鉴》卷108·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷108"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000567,
+    "eventSlug": "jin-sixteen-kingdoms-0396-xiao-zhaowen-dies"
+  },
+  "3000568": {
+    "id": 5000506,
     "chronology": [
       {
         "marker": "河湟聚众",
@@ -1683,11 +3566,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000506,
-    "eventId": 3000568
+    "eventId": 3000568,
+    "eventSlug": "jin-sixteen-kingdoms-0397-southern-liang"
   },
-  "jin-sixteen-kingdoms-0398-southern-yan": {
-    "id": "jin-sixteen-kingdoms-0398-southern-yan",
+  "3000569": {
+    "id": 5000507,
     "chronology": [
       {
         "marker": "据守滑台",
@@ -1716,11 +3599,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000507,
-    "eventId": 3000569
+    "eventId": 3000569,
+    "eventSlug": "jin-sixteen-kingdoms-0398-southern-yan"
   },
-  "jin-sixteen-kingdoms-0399-sunen": {
-    "id": "jin-sixteen-kingdoms-0399-sunen",
+  "3000570": {
+    "id": 5000508,
     "chronology": [
       {
         "marker": "起兵前",
@@ -1749,11 +3632,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000508,
-    "eventId": 3000570
+    "eventId": 3000570,
+    "eventSlug": "jin-sixteen-kingdoms-0399-sunen"
   },
-  "jin-sixteen-kingdoms-0400-western-liang": {
-    "id": "jin-sixteen-kingdoms-0400-western-liang",
+  "3000571": {
+    "id": 5000509,
     "chronology": [
       {
         "marker": "敦煌自保",
@@ -1782,11 +3665,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000509,
-    "eventId": 3000571
+    "eventId": 3000571,
+    "eventSlug": "jin-sixteen-kingdoms-0400-western-liang"
   },
-  "jin-sixteen-kingdoms-0401-northern-liang": {
-    "id": "jin-sixteen-kingdoms-0401-northern-liang",
+  "3000572": {
+    "id": 5000510,
     "chronology": [
       {
         "marker": "段业失势",
@@ -1815,11 +3698,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000510,
-    "eventId": 3000572
+    "eventId": 3000572,
+    "eventSlug": "jin-sixteen-kingdoms-0401-northern-liang"
   },
-  "jin-sixteen-kingdoms-0403-huanxuan": {
-    "id": "jin-sixteen-kingdoms-0403-huanxuan",
+  "3000573": {
+    "id": 5000511,
     "chronology": [
       {
         "marker": "元兴二年九月至十月",
@@ -1848,11 +3731,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000511,
-    "eventId": 3000573
+    "eventId": 3000573,
+    "eventSlug": "jin-sixteen-kingdoms-0403-huanxuan"
   },
-  "jin-sixteen-kingdoms-0403-later-liang-fall": {
-    "id": "jin-sixteen-kingdoms-0403-later-liang-fall",
+  "3000574": {
+    "id": 5000512,
     "chronology": [
       {
         "marker": "后凉内乱",
@@ -1881,11 +3764,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000512,
-    "eventId": 3000574
+    "eventId": 3000574,
+    "eventSlug": "jin-sixteen-kingdoms-0403-later-liang-fall"
   },
-  "jin-sixteen-kingdoms-0405-qiao-zong-seizes-yizhou": {
-    "id": "jin-sixteen-kingdoms-0405-qiao-zong-seizes-yizhou",
+  "3000575": {
+    "id": 5000558,
+    "chronology": [
+      {
+        "marker": "元兴三年二月",
+        "title": "刘裕在京口举义兵",
+        "text": "刘裕率刘毅、何无忌等举义兵，先后杀死桓玄所署徐州刺史桓修、青州刺史桓弘，义军随即渡江。"
+      },
+      {
+        "marker": "三月",
+        "title": "桓玄军溃，刘裕设置留台",
+        "text": "刘裕在江乘斩桓玄将吴甫之、在罗落斩皇甫敷，桓玄军溃逃。刘裕设置留台，王谧推举刘裕行镇军将军、徐州刺史。"
+      },
+      {
+        "marker": "五月",
+        "title": "桓玄被杀，安帝复辟",
+        "text": "刘毅在峥嵘洲击破桓玄军，督护冯迁在貊盘洲杀桓玄。晋安帝回到江陵，颁诏赦免被迫依附桓玄者。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷10·帝纪第十·安帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷010"
+      },
+      {
+        "title": "《资治通鉴》卷112·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷112"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000575,
+    "eventSlug": "jin-sixteen-kingdoms-0404-liuxing-luxun"
+  },
+  "3000576": {
+    "id": 5000513,
     "chronology": [
       {
         "marker": "涪水出兵",
@@ -1919,11 +3835,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000513,
-    "eventId": 3000576
+    "eventId": 3000576,
+    "eventSlug": "jin-sixteen-kingdoms-0405-qiao-zong-seizes-yizhou"
   },
-  "jin-sixteen-kingdoms-0407-northern-yan-gaoyun": {
-    "id": "jin-sixteen-kingdoms-0407-northern-yan-gaoyun",
+  "3000577": {
+    "id": 5000515,
+    "chronology": [
+      {
+        "marker": "脱离后秦",
+        "title": "赫连勃勃聚集铁弗部众",
+        "text": "赫连勃勃原与后秦保持君臣关系，却在边地拥有独立骑兵与部落基础；双方矛盾公开化后，他开始以本部力量夺取城邑和人口。"
+      },
+      {
+        "marker": "袭击边郡",
+        "title": "夏军取得朔方周边据点",
+        "text": "赫连勃勃军在朔方一带行动，利用骑兵机动性攻击后秦守备；城邑、牧地和归附人口为其建立稳定统治提供直接资源。"
+      },
+      {
+        "marker": "称天王",
+        "title": "以大夏名义自立",
+        "text": "赫连勃勃称天王、大单于并用夏国号，表明其不再承认后秦管辖；统万城的营建则使这一骑兵政权获得固定的政治与军事中心。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷130·赫连勃勃载记",
+        "url": "https://zh.wikisource.org/zh-hans/晋书/卷130"
+      },
+      {
+        "title": "《资治通鉴》卷114·晋纪三十六",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷114"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000577,
+    "eventSlug": "jin-sixteen-kingdoms-0407-hu-xia"
+  },
+  "3000578": {
+    "id": 5000514,
     "chronology": [
       {
         "marker": "龙城失控",
@@ -1957,1877 +3906,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000514,
-    "eventId": 3000578
+    "eventId": 3000578,
+    "eventSlug": "jin-sixteen-kingdoms-0407-northern-yan-gaoyun"
   },
-  "jin-sixteen-kingdoms-0407-hu-xia": {
-    "id": "jin-sixteen-kingdoms-0407-hu-xia",
-    "chronology": [
-      {
-        "marker": "脱离后秦",
-        "title": "赫连勃勃聚集铁弗部众",
-        "text": "赫连勃勃原与后秦保持君臣关系，却在边地拥有独立骑兵与部落基础；双方矛盾公开化后，他开始以本部力量夺取城邑和人口。"
-      },
-      {
-        "marker": "袭击边郡",
-        "title": "夏军取得朔方周边据点",
-        "text": "赫连勃勃军在朔方一带行动，利用骑兵机动性攻击后秦守备；城邑、牧地和归附人口为其建立稳定统治提供直接资源。"
-      },
-      {
-        "marker": "称天王",
-        "title": "以大夏名义自立",
-        "text": "赫连勃勃称天王、大单于并用夏国号，表明其不再承认后秦管辖；统万城的营建则使这一骑兵政权获得固定的政治与军事中心。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷130·赫连勃勃载记",
-        "url": "https://zh.wikisource.org/zh-hans/晋书/卷130"
-      },
-      {
-        "title": "《资治通鉴》卷114·晋纪三十六",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷114"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000515,
-    "eventId": 3000577
-  },
-  "jin-sixteen-kingdoms-0410-southern-yan-fall": {
-    "id": "jin-sixteen-kingdoms-0410-southern-yan-fall",
-    "chronology": [
-      {
-        "marker": "东晋北伐",
-        "title": "刘裕渡河进入齐地",
-        "text": "刘裕率北府军北上，以南燕侵扰沿海为直接背景推进齐地；晋军在渡河后分路攻取城邑，使广固与外部援助逐渐隔绝。"
-      },
-      {
-        "marker": "围困广固",
-        "title": "慕容超求援不成",
-        "text": "广固遭晋军长期围攻，慕容超试图联络外援却未能改变战局；城内防务和粮食压力不断增加，南燕控制齐地的能力随之下降。"
-      },
-      {
-        "marker": "接收齐地",
-        "title": "刘裕克城俘慕容超",
-        "text": "晋军攻入广固，慕容超被俘并押往建康；东晋官军接收齐地城邑和行政资源，南燕的君主与都城同时失去。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷129·慕容超载记",
-        "url": "https://zh.wikisource.org/zh-hans/晋书/卷129"
-      },
-      {
-        "title": "《资治通鉴》卷115·晋纪三十七",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷115"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000516,
-    "eventId": 3000580
-  },
-  "jin-sixteen-kingdoms-0414-southern-liang-fall": {
-    "id": "jin-sixteen-kingdoms-0414-southern-liang-fall",
-    "chronology": [
-      {
-        "marker": "南凉衰弱",
-        "title": "秃发傉檀失去外围支撑",
-        "text": "南凉长期在北凉和西秦之间作战，迁徙与征发损耗了部众；乐都周边虽仍是中心，却难以从外部获得足以抵御西秦进攻的援军。"
-      },
-      {
-        "marker": "西秦攻城",
-        "title": "乞伏炽磐进取乐都",
-        "text": "乞伏炽磐统军攻向乐都，南凉守军无法阻断攻势；河湟交通和城邑控制权因此向西秦转移，傉檀的政治选择日益受限。"
-      },
-      {
-        "marker": "傉檀出降",
-        "title": "西秦接收南凉残部",
-        "text": "秃发傉檀率宗族与残余军民出降，西秦接收南凉所余城邑；此后秃发氏未再以独立王号统治河湟，南凉政权结束。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷126·秃发傉檀载记",
-        "url": "https://zh.wikisource.org/zh-hans/晋书/卷126"
-      },
-      {
-        "title": "《资治通鉴》卷117·宋纪一",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷117"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000517,
-    "eventId": 3000582
-  },
-  "jin-sixteen-kingdoms-0421-western-liang-fall": {
-    "id": "jin-sixteen-kingdoms-0421-western-liang-fall",
-    "chronology": [
-      {
-        "marker": "凉国对峙",
-        "title": "西凉与北凉争夺绿洲城邑",
-        "text": "西凉控制敦煌、酒泉等地，北凉则据有更东面的军政资源；双方围绕河西道路、粮仓与城防长期对抗，西凉在兵力上逐渐处于劣势。"
-      },
-      {
-        "marker": "李歆战败",
-        "title": "北凉突破酒泉防务",
-        "text": "李歆出兵与北凉交战失利，酒泉周边守备无法独立维持；一旦城外机动兵力损失，西凉都城与补给通道便同时暴露。"
-      },
-      {
-        "marker": "北凉接收",
-        "title": "沮渠蒙逊取得酒泉",
-        "text": "沮渠蒙逊进入酒泉并接收西凉所辖城邑，李氏政权失去独立中心；西凉自李暠起经营的河西西部区域转入北凉控制。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷129·李歆载记",
-        "url": "https://zh.wikisource.org/zh-hans/晋书/卷129"
-      },
-      {
-        "title": "《资治通鉴》卷119·宋纪一",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷119"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000518,
-    "eventId": 3000585
-  },
-  "jin-sixteen-kingdoms-0431-western-qin-fall": {
-    "id": "jin-sixteen-kingdoms-0431-western-qin-fall",
-    "chronology": [
-      {
-        "marker": "元嘉八年正月",
-        "title": "赫连定击败姚献并围攻南安",
-        "text": "胡夏先击败西秦将领姚献，再命赫连韦伐率众围困南安；城内粮食耗尽并出现人相食，西秦已无法依靠河湟旧地补充守军和粮饷。"
-      },
-      {
-        "marker": "南安失守",
-        "title": "乞伏暮末载棺出降",
-        "text": "出连辅政、乞伏延祚等官员越城投向胡夏后，乞伏暮末已无力维持防线，只得载棺出城投降，并与沮渠兴国一同被送往上邽。"
-      },
-      {
-        "marker": "元嘉八年六月",
-        "title": "赫连定杀乞伏暮末及宗族",
-        "text": "乞伏暮末出降后不再拥有军队与城邑，赫连定又在六月杀死他及宗族五百人；乞伏氏没有再建立独立政权，西秦正式终结。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷4上·世祖纪第四上",
-        "url": "https://zh.wikisource.org/zh-hans/魏书/卷4上"
-      },
-      {
-        "title": "《资治通鉴》卷122·宋纪四",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷122"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000519,
-    "eventId": 3000588
-  },
-  "jin-sixteen-kingdoms-0431-hu-xia-fall": {
-    "id": "jin-sixteen-kingdoms-0431-hu-xia-fall",
-    "chronology": [
-      {
-        "marker": "夏国失都",
-        "title": "赫连昌被俘后政权残破",
-        "text": "北魏此前攻取胡夏关键城邑并俘获赫连昌，赫连定只能依靠残余部众继续行动；统万与长安相继失去使夏国缺乏稳定的行政中心。"
-      },
-      {
-        "marker": "元嘉八年六月",
-        "title": "赫连定裹挟秦民渡河攻凉",
-        "text": "赫连定杀乞伏暮末后，裹挟秦地军民十余万，从治城渡过黄河，准备夺取北凉沮渠蒙逊控制的河西地盘作为新的立足点。"
-      },
-      {
-        "marker": "黄河半渡",
-        "title": "吐谷浑骑兵截击并俘赫连定",
-        "text": "慕璝命慕利延、拾虔率三万骑兵乘胡夏军半渡发动截击，赫连定被俘；其后慕璝把他送交北魏，赫连氏再无独立军政中心。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷4上·世祖纪第四上",
-        "url": "https://zh.wikisource.org/zh-hans/魏书/卷4上"
-      },
-      {
-        "title": "《资治通鉴》卷122·宋纪四",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷122"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000520,
-    "eventId": 3000587
-  },
-  "jin-sixteen-kingdoms-0436-northern-yan-fall": {
-    "id": "jin-sixteen-kingdoms-0436-northern-yan-fall",
-    "chronology": [
-      {
-        "marker": "北魏东征",
-        "title": "拓跋焘命军进逼和龙",
-        "text": "北魏在北方诸国相继归并后转向辽西，军队沿通向和龙的道路推进；北燕既缺乏强大外援，也无法以周边城邑形成纵深防御。"
-      },
-      {
-        "marker": "冯弘出走",
-        "title": "北燕君主投奔高句丽",
-        "text": "冯弘面对北魏军压迫放弃和龙，带领宗族与亲近者东走高句丽；君主离开都城。"
-      },
-      {
-        "marker": "接收和龙",
-        "title": "北魏占领北燕都城",
-        "text": "北魏军进入和龙并接收城内资源与旧地，冯氏不再拥有可恢复统治的本土；北燕的国号和独立军政体系至此消失。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷4下·世祖纪第四下",
-        "url": "https://zh.wikisource.org/zh-hans/魏书/卷4下"
-      },
-      {
-        "title": "《资治通鉴》卷124·宋纪六",
-        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷124"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000521,
-    "eventId": 3000589
-  },
-  "jin-sixteen-kingdoms-0273-yang-hu-bu-shu": {
-    "id": "jin-sixteen-kingdoms-0273-yang-hu-bu-shu",
-    "chronology": [
-      {
-        "marker": "泰始九年十月",
-        "title": "羊祜受征南大将军之任",
-        "text": "晋廷任汝阴王司马骏为征西大将军，羊祜为征南大将军，两人皆得开府。羊祜仍以荆州方向为军政职责所在。"
-      },
-      {
-        "marker": "上疏时",
-        "title": "羊祜提出多路攻吴方案",
-        "text": "羊祜列举梁、益军水陆俱下、荆楚军进临江陵、平南及豫州军指向夏口、徐扬青兖军会秣陵等部署，并以孙吴沿江设防、内外离散作为论据。"
-      },
-      {
-        "marker": "朝议",
-        "title": "朝臣对出兵意见不一",
-        "text": "武帝对羊祜的建议表示赞同；贾充、荀勖、冯紞认为不宜伐吴，度支尚书杜预与中书令张华支持羊祜所议。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷34·列传第四·羊祜",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷034"
-      },
-      {
-        "title": "《资治通鉴》卷80·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷80"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000522,
-    "eventId": 3000460
-  },
-  "jin-sixteen-kingdoms-0277-wang-kang-contest": {
-    "id": "jin-sixteen-kingdoms-0277-wang-kang-contest",
-    "chronology": [
-      {
-        "marker": "太康年间",
-        "title": "王恺、石崇相互竞饰",
-        "text": "王恺用麦屑和脂膏煮食，又以紫丝作四十里步障；石崇改用蜡烛作炊，以锦作五十里步障相对。二人又比较牛车、宾客供馔等物。"
-      },
-      {
-        "marker": "珊瑚树之争",
-        "title": "石崇以大珊瑚相偿",
-        "text": "武帝把一株高二尺的珊瑚树赐给王恺，王恺持以示石崇；石崇以铁如意击碎后，命人取出六七株三四尺高的珊瑚树，让王恺取作赔偿。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷33·列传第三·石崇",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷033"
-      },
-      {
-        "title": "《世说新语》汰侈篇·王恺、石崇争豪",
-        "url": "https://zh.wikisource.org/zh-hans/世說新語/汰侈"
-      }
-    ],
-    "disputes": [
-      "《晋书》与《世说新语》均载争豪事例，未在该事下标注具体年、月；本条以太康七年为暂定排序锚点。"
-    ],
-    "detailId": 5000523,
-    "eventId": 3000463
-  },
-  "jin-sixteen-kingdoms-0281-murong-ba-surrender": {
-    "id": "jin-sixteen-kingdoms-0281-murong-ba-surrender",
-    "chronology": [
-      {
-        "marker": "请降前",
-        "title": "慕容廆与晋、扶余相继冲突",
-        "text": "慕容廆因欲报涉归与宇文部的旧怨，上表请求讨伐宇文，武帝未许；他随后入寇辽西，在肥如为幽州军所败，又东伐扶余，攻破其城并驱人口而还。"
-      },
-      {
-        "marker": "太康十年四月至五月",
-        "title": "慕容廆遣使请降",
-        "text": "慕容廆对部众说慕容部世代奉中国，不应同晋争衡，遂遣使请降。晋廷在五月拜他为鲜卑都督，承认其统领本部的名义。"
-      },
-      {
-        "marker": "受拜后",
-        "title": "何龛府中改服戎衣",
-        "text": "慕容廆以士大夫礼服到东夷校尉何龛府谒见，何龛命军士严阵接待；慕容廆因而改穿戎衣入府，何龛得知缘由后加以敬重。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷108·载记第八·慕容廆",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷108"
-      },
-      {
-        "title": "《资治通鉴》卷82·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000524,
-    "eventId": 3000468
-  },
-  "jin-sixteen-kingdoms-0288-wang-jun-shipbuilding": {
-    "id": "jin-sixteen-kingdoms-0288-wang-jun-shipbuilding",
-    "chronology": [
-      {
-        "marker": "泰始八年四月",
-        "title": "王濬平张弘，受任益州刺史",
-        "text": "益州牙门张弘杀刺史皇甫晏后，广汉太守王濬发兵讨斩张弘，朝廷任王濬为益州刺史。王濬整饬当地军政，蛮夷部落多来归附。"
-      },
-      {
-        "marker": "王濬将被征还时",
-        "title": "羊祜请留王濬治水军",
-        "text": "王濬一度被征为大司农，羊祜密表认为伐吴须借长江上游，遂使王濬复任益州刺史，兼龙骧将军、监益梁诸军事，主持水军筹备。"
-      },
-      {
-        "marker": "造舰期间",
-        "title": "何攀主持大造舟舰器仗",
-        "text": "晋廷命王濬罢屯田兵造舟舰；何攀建议召集诸郡兵合万人，并负责造舰器仗。大舰以木为城、设楼橹和四门，甲板可以驰马；建平太守吾彦见木屑顺流而下，建议孙皓增兵并自设铁锁横江。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷34·列传第四·羊祜",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷034"
-      },
-      {
-        "title": "《资治通鉴》卷79·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷79"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000525,
-    "eventId": 3000469
-  },
-  "jin-sixteen-kingdoms-0292-jiang-tong-yilun": {
-    "id": "jin-sixteen-kingdoms-0292-jiang-tong-yilun",
-    "chronology": [
-      {
-        "marker": "元康九年正月",
-        "title": "孟观擒齐万年",
-        "text": "孟观在中亭击破氐人部众，擒获齐万年。江统在此后以关陇地区的氐、羌问题为题，撰成《徙戎论》。"
-      },
-      {
-        "marker": "论中追述",
-        "title": "江统列举内迁氐羌的旧例",
-        "text": "江统追述东汉曾把羌人迁入冯翊、河东，曹魏又徙武都氐入秦州；他认为这些内迁与关中氐羌、汉人杂处的局面有关。"
-      },
-      {
-        "marker": "所陈措施",
-        "title": "江统提出分区迁徙和给粮方案",
-        "text": "江统主张迁冯翊、北地、新平、安定诸羌至先零、罕幵、析支，迁扶风、始平、京兆诸氐至阴平、武都；行旅所需粮食由官府供给，并令各部依附本种安置。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷56·列传第二十六·江统",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷056"
-      },
-      {
-        "title": "《资治通鉴》卷83·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷83"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000526,
-    "eventId": 3000475
-  },
-  "jin-sixteen-kingdoms-0294-hao-san-rebellion": {
-    "id": "jin-sixteen-kingdoms-0294-hao-san-rebellion",
-    "chronology": [
-      {
-        "marker": "元康四年五月",
-        "title": "郝散在上党起兵",
-        "text": "匈奴人郝散聚众反晋，杀害上党郡的长吏，朝廷将此事列为元康四年五月的变乱。"
-      },
-      {
-        "marker": "元康四年八月",
-        "title": "郝散率部归降后被杀",
-        "text": "郝散率领部众归降，冯翊都尉在受降后杀死郝散，起事至此结束。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷4·帝纪第四·惠帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷004"
-      },
-      {
-        "title": "《资治通鉴》卷82·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000527,
-    "eventId": 3000476
-  },
-  "jin-sixteen-kingdoms-0299-crown-prince-deposed": {
-    "id": "jin-sixteen-kingdoms-0299-crown-prince-deposed",
-    "chronology": [
-      {
-        "marker": "元康九年十二月",
-        "title": "贾后诱太子醉酒并伪造文书",
-        "text": "太子长子司马虨病重，司马遹为其求封王未获准。贾后诈称惠帝有病召太子入朝，命婢女陈舞以帝命劝饮三升酒；潘岳起草文字，承福持纸笔逼醉中的太子抄写。"
-      },
-      {
-        "marker": "式干殿议废",
-        "title": "张华、裴𬱟反对仓促处置",
-        "text": "惠帝在式干殿召公卿，黄门令董猛出示文书并称应赐死。张华请详审，裴𬱟要求核验传书者、比对笔迹；贾后遂改请废太子为庶人。"
-      },
-      {
-        "marker": "废立施行",
-        "title": "司马遹离东宫，家属同幽金墉",
-        "text": "尚书和郁等持节至东宫，司马遹改服后自承华门步出，乘粗犊车离宫；东武公司马澹以兵仗护送王妃王氏及三子虨、臧、尚同至金墉城。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷53·列传第二十三·愍怀太子",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷053"
-      },
-      {
-        "title": "《资治通鉴》卷83·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷83"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000528,
-    "eventId": 3000479
-  },
-  "jin-sixteen-kingdoms-0302-sima-jiong-coalition": {
-    "id": "jin-sixteen-kingdoms-0302-sima-jiong-coalition",
-    "chronology": [
-      {
-        "marker": "永宁元年三月",
-        "title": "司马冏在许昌传檄讨伦",
-        "text": "齐王司马冏与豫州刺史何勖、龙骧将军董艾起兵，传檄征镇州郡，称孙秀迷误赵王司马伦，命不从者以军法处置。"
-      },
-      {
-        "marker": "诸王调兵",
-        "title": "司马颖进军，司马颙转令张方回师",
-        "text": "司马颖命王彦、李毅、赵骧、石超等为前锋，军至朝歌，远近响应；司马颙原遣张方赴司马伦军，张方至华阴后，司马颙因两军兵势改命李含追还张方。"
-      },
-      {
-        "marker": "永宁元年四月",
-        "title": "洛阳军变，惠帝复位",
-        "text": "赵军败报传至洛阳后，左卫将军王舆与陵公漼率营兵七百余人自南掖门入宫，杀孙秀等；司马伦下诏迎惠帝自金墉城还端门，百官入殿谢罪。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·列传第二十九·齐王冏、河间王颙",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷84·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷84"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000529,
-    "eventId": 3000485
-  },
-  "jin-sixteen-kingdoms-0304-zhang-fang-abduction": {
-    "id": "jin-sixteen-kingdoms-0304-zhang-fang-abduction",
-    "chronology": [
-      {
-        "marker": "永兴元年十一月乙未",
-        "title": "张方以谒庙为名劫出惠帝",
-        "text": "张方请求惠帝谒庙未获准，遂率兵入殿，以所乘车辆迎帝。惠帝逃入后园竹中，军士将他带出并迫其登车；张方称将以死力防备不虞，迎帝入己垒。"
-      },
-      {
-        "marker": "驻垒期间",
-        "title": "军士掠夺府藏，卢志劝止焚宫",
-        "text": "张方命车载宫人和宝物，军士在后宫掳掠，并分取府藏器物，魏晋旧藏几被取尽。张方欲焚宗庙、宫室，卢志以董卓焚洛阳为戒，张方才停止。"
-      },
-      {
-        "marker": "三日后",
-        "title": "车驾西至长安，改驻征西府",
-        "text": "惠帝在张方军垒停留三日后，与司马颖、豫章王司马炽等被挟西行。司马颙率官属步骑三万人在霸上迎见，惠帝入长安后以征西府为宫。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·列传第二十九·河间王颙",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷85·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000530,
-    "eventId": 3000492
-  },
-  "jin-sixteen-kingdoms-0305-sima-yue-rise": {
-    "id": "jin-sixteen-kingdoms-0305-sima-yue-rise",
-    "chronology": [
-      {
-        "marker": "永兴二年七月",
-        "title": "司马越传檄山东，受领徐州",
-        "text": "东海中尉刘洽以张方劫迁车驾劝司马越起兵。司马越传檄山东征、镇、州、郡，称将奉迎天子还旧都；东平王司马楙把徐州交给司马越，司马越以司空领徐州都督。"
-      },
-      {
-        "marker": "诸侯推戴后",
-        "title": "司马越集结兵众，遣司马睿留守",
-        "text": "范阳王司马虓、王浚等推司马越为盟主，司马越自行选置刺史以下，朝士多往归附。八月，他任琅邪王司马睿为平东将军、监徐州诸军事，留守下邳。"
-      },
-      {
-        "marker": "西进受阻",
-        "title": "刘乔拒越命，司马越军滞萧县",
-        "text": "司马越率甲士三万西屯萧县，司马虓屯荥阳；他承制改任刘乔为冀州刺史、令司马虓领豫州，刘乔不受命，遣长子刘祐在灵壁拒击，使司马越军不能前进。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·列传第二十九·东海孝献王越",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000531,
-    "eventId": 3000494
-  },
-  "jin-sixteen-kingdoms-0307-shi-le-kills-wang-mi": {
-    "id": "jin-sixteen-kingdoms-0307-shi-le-kills-wang-mi",
-    "chronology": [
-      {
-        "marker": "诱杀前",
-        "title": "刘暾密召曹嶷，书信为石勒所获",
-        "text": "王弥听从刘暾建议，写信召曹嶷军会合，并邀石勒同向青州；刘暾到东阿时被石勒游骑擒获，石勒得其书信后杀死刘暾。王弥部将徐邈、高梁辄又各率部离去，王弥兵力渐弱。"
-      },
-      {
-        "marker": "蓬关附近",
-        "title": "石勒以援兵取得王弥信任",
-        "text": "石勒正与乞活陈午相攻，王弥则同刘瑞相持。王弥请援后，石勒转而击杀刘瑞；王弥以为石勒仍亲附自己，不再怀疑。"
-      },
-      {
-        "marker": "永嘉五年十月",
-        "title": "己吾宴中杀王弥",
-        "text": "石勒请王弥在己吾宴饮，王弥长史张嵩劝止未被采纳。酒酣时石勒亲手杀王弥，合并其部众，并向刘聪上表称王弥叛逆。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷104·载记第四·石勒",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷104"
-      },
-      {
-        "title": "《资治通鉴》卷87·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000532,
-    "eventId": 3000499
-  },
-  "jin-sixteen-kingdoms-0310-liu-cong-succeeds": {
-    "id": "jin-sixteen-kingdoms-0310-liu-cong-succeeds",
-    "chronology": [
-      {
-        "marker": "永嘉四年七月",
-        "title": "刘渊安排顾命",
-        "text": "刘渊病重时授刘聪大司马、大单于、录尚书事，又命刘欢乐、刘洋、刘延年等受遗诏辅政；刘渊死后，刘和继位。"
-      },
-      {
-        "marker": "刘和即位后",
-        "title": "刘锐等发动内讧",
-        "text": "刘和命刘锐、马景攻刘聪，又命呼延攸分攻刘裕、刘隆、刘乂；刘聪先破西明门，继在光极西室杀刘和，并处死刘锐、呼延攸、刘乘。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷102·载记第二·刘聪",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷102"
-      },
-      {
-        "title": "《资治通鉴》卷87·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000533,
-    "eventId": 3000503
-  },
-  "jin-sixteen-kingdoms-0312-wang-jun-fails-zhouyou": {
-    "id": "jin-sixteen-kingdoms-0312-wang-jun-fails-zhouyou",
-    "chronology": [
-      {
-        "marker": "永嘉六年",
-        "title": "王浚遣王昌、段氏兵攻襄国",
-        "text": "王浚命督护王昌统诸军，并令辽西公段疾陆眷、段匹䃅、文鸯及段末柸等率部众五万人攻石勒。段疾陆眷军驻渚阳，继而营造攻具，准备攻襄国北城。"
-      },
-      {
-        "marker": "攻城时",
-        "title": "石勒凿突门袭击段末柸营",
-        "text": "张宾、孔苌建议石勒示弱，同时在北城凿二十余突门，待段军攻城后直击段末柸营。孔苌率锐卒出击，段末柸退入营门时被俘，段军遂撤回渚阳。"
-      },
-      {
-        "marker": "战后",
-        "title": "段疾陆眷赎末柸，与石勒结盟",
-        "text": "段疾陆眷用铠马二百五十匹及金银赎回段末柸，又以三弟为质；石勒遣石虎与段疾陆眷在渚阳结盟，并放还段末柸。王昌所部不能独留，返回蓟城。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷39·列传第九·王浚",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷039"
-      },
-      {
-        "title": "《资治通鉴》卷88·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷88"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000534,
-    "eventId": 3000506
-  },
-  "jin-sixteen-kingdoms-0313-liu-kun-bingzhou": {
-    "id": "jin-sixteen-kingdoms-0313-liu-kun-bingzhou",
-    "chronology": [
-      {
-        "marker": "永嘉元年",
-        "title": "司马越表刘琨镇并州",
-        "text": "司马越采纳刘舆建议，上表任刘琨为并州刺史；刘琨受振威将军、领匈奴中郎将之职，负责北面防务。"
-      },
-      {
-        "marker": "九月末",
-        "title": "刘琨经壶口关入州并请援",
-        "text": "刘琨在赴任途中上表称道路被胡寇阻断、流民离散，又请朝廷给并州谷五百万斛、绢五百万匹、绵五百万斤；朝廷批准了这一请求。"
-      },
-      {
-        "marker": "抵晋阳后",
-        "title": "收集流民，修复州治",
-        "text": "刘琨在上党募得兵士后转战抵晋阳，见府寺焚毁、城野萧条，便收葬遗骸、修建府署和市狱。他又秘密离间刘元海部中杂胡，万余落来降。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷62·列传第三十二·刘琨",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷062"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000535,
-    "eventId": 3000507
-  },
-  "jin-sixteen-kingdoms-0315-simayi-changan": {
-    "id": "jin-sixteen-kingdoms-0315-simayi-changan",
-    "chronology": [
-      {
-        "marker": "永嘉六年九月辛巳",
-        "title": "贾匹等奉司马邺为皇太子",
-        "text": "贾匹、卫将军梁芬和京兆太守梁综在长安奉秦王司马邺为皇太子；众人登坛告类，建立宗庙、社稷并颁行大赦。"
-      },
-      {
-        "marker": "行台建置",
-        "title": "阎鼎总摄百揆，贾匹、司马保受任",
-        "text": "朝廷以阎鼎为太子詹事、总摄百揆，贾匹为征西大将军，秦州刺史南阳王司马保为大司马；司空荀籓督摄远近，荀组领司隶校尉、行豫州刺史。"
-      },
-      {
-        "marker": "此前入关",
-        "title": "司马邺经密县、蓝田至长安",
-        "text": "洛阳陷落后，司马邺自荥阳密县南趋许、颍。阎鼎与荀籓、荀组等奉其向长安，途经蓝田时兵士已多亡散；贾匹遣州兵迎卫，司马邺方得抵达长安。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷5·帝纪第五·愍帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷005"
-      },
-      {
-        "title": "《资治通鉴》卷88·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷88"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000536,
-    "eventId": 3000510
-  },
-  "jin-sixteen-kingdoms-0318-liu-yao-succeeds": {
-    "id": "jin-sixteen-kingdoms-0318-liu-yao-succeeds",
-    "chronology": [
-      {
-        "marker": "太兴元年十月",
-        "title": "刘曜至赤壁受尊号",
-        "text": "靳准杀刘粲、焚宗庙后，刘曜从长安东赴平阳。刘曜到赤壁时，呼延晏自平阳来会，朱纪、范隆等共同上尊号；刘曜即皇帝位，赦境内而将靳准一门排除在赦例外，改元光初。"
-      },
-      {
-        "marker": "平阳降汉后",
-        "title": "刘曜处置靳氏并徙都长安",
-        "text": "靳明遣卜泰奉传国六玺投降，平阳士女一万五千人归附刘曜。刘曜杀靳明及靳氏男女，迎母胡氏丧葬于粟邑，随后迁都长安，营建宫殿。"
-      },
-      {
-        "marker": "建置新朝",
-        "title": "立后、太子，改国号赵",
-        "text": "刘曜立妻羊氏为皇后，立子刘熙为皇太子，封诸子为王；又修缮宗庙、社稷和南北郊，以水承晋金行，宣布国号为赵。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷103·载记第三·刘曜",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷103"
-      },
-      {
-        "title": "《资治通鉴》卷90·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000537,
-    "eventId": 3000514
-  },
-  "jin-sixteen-kingdoms-0321-zu-ti-death": {
-    "id": "jin-sixteen-kingdoms-0321-zu-ti-death",
-    "chronology": [
-      {
-        "marker": "太兴四年七月",
-        "title": "朝廷任戴渊都督六州",
-        "text": "尚书仆射戴渊受征西将军、都督司兖豫并雍冀六州诸军事、司州刺史之任，驻合肥；刘隗受镇北将军、都督青徐幽平四州诸军事，驻淮阴。"
-      },
-      {
-        "marker": "九月壬寅",
-        "title": "祖逖病卒于雍丘",
-        "text": "祖逖认为戴渊虽有才望却不熟悉河南经营，又得知王敦与刘隗、刁协构隙，料想北伐难以完成，忧愤发病，卒于雍丘。谯、梁百姓为他立祠。"
-      },
-      {
-        "marker": "十月壬午",
-        "title": "祖约受命继领旧众",
-        "text": "朝廷以祖逖之弟祖约为平西将军、豫州刺史，令其统领祖逖原有军众；祖逖此前在雍丘营缮武牢城，并令祖济、张敞、周闳等筑垒，工程尚未完成。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷62·列传第三十二·祖逖",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷062"
-      },
-      {
-        "title": "《资治通鉴》卷91·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000538,
-    "eventId": 3000518
-  },
-  "jin-sixteen-kingdoms-0325-simayan-accession": {
-    "id": "jin-sixteen-kingdoms-0325-simayan-accession",
-    "chronology": [
-      {
-        "marker": "太宁三年三月",
-        "title": "司马衍被立为皇太子",
-        "text": "晋明帝立长子司马衍为皇太子。明帝病重时，召西阳王司马羕、王导、卞壶、郗鉴、庾亮、陆晔、温峤等受遗诏，辅导皇太子并轮流入殿宿卫。"
-      },
-      {
-        "marker": "闰月己丑后",
-        "title": "司马衍即皇帝位",
-        "text": "晋明帝崩后，司马衍即皇帝位，时年五岁；朝廷颁大赦、增文武官位二等，并尊明帝皇后庾氏为皇太后。王导因病未至受玺，卞壶责其后，王导乘舆入朝。"
-      },
-      {
-        "marker": "九月癸卯",
-        "title": "庾太后临朝称制",
-        "text": "群臣以皇帝年幼，请庾太后依汉和熹皇后旧例临朝。庾太后数次辞让后同意临朝称制，任王导录尚书事，庾亮、卞壶同参辅政。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷7·帝纪第七·成帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷007"
-      },
-      {
-        "title": "《资治通鉴》卷93·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷93"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000539,
-    "eventId": 3000521
-  },
-  "jin-sixteen-kingdoms-0328-shi-hu-defeats-su-jun": {
-    "id": "jin-sixteen-kingdoms-0328-shi-hu-defeats-su-jun",
-    "chronology": [
-      {
-        "marker": "咸和二年",
-        "title": "石勒遣石虎进攻代国",
-        "text": "石勒派石虎率骑兵五千侵入代国边部。纥那亲自出战于句注陉以北，兵败后将居处迁往大宁。"
-      },
-      {
-        "marker": "战后",
-        "title": "纥那向贺兰部索取翳槐",
-        "text": "代烈帝翳槐居于其舅家贺兰部，纥那遣使索取；贺兰部大人蔼头拥护翳槐而未交出。"
-      },
-      {
-        "marker": "合兵攻贺兰",
-        "title": "纥那未能夺取翳槐",
-        "text": "纥那因而会同宇文部进攻贺兰部，宇文部兵败，纥那回到大宁。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷1·序纪",
-        "url": "https://zh.wikisource.org/zh-hans/魏書/卷1"
-      },
-      {
-        "title": "《资治通鉴》卷93·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷93"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000540,
-    "eventId": 3000523
-  },
-  "jin-sixteen-kingdoms-0330-shi-le-dies": {
-    "id": "jin-sixteen-kingdoms-0330-shi-le-dies",
-    "chronology": [
-      {
-        "marker": "咸和五年二月",
-        "title": "石勒称大赵天王，行皇帝事",
-        "text": "后赵群臣请石勒即皇帝位，石勒先称大赵天王。石勒立刘氏为王后、世子石弘为太子，封石宏为秦王；石虎受太尉、尚书令，进爵为王。"
-      },
-      {
-        "marker": "朝廷建置",
-        "title": "石勒安排尚书与中书官属",
-        "text": "石勒任郭敖为尚书左仆射，程遐为右仆射并领吏部尚书，夔安、郭殷、李凤、裴宪等为尚书，徐光为中书令、领秘书监。"
-      },
-      {
-        "marker": "九月",
-        "title": "石勒正式即皇帝位并改元",
-        "text": "群臣再次请正尊号，石勒即皇帝位，颁行大赦，改元建平。石勒立刘氏为皇后、石弘为皇太子，并自襄国迁都临漳。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷105·载记第五·石勒下",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷105"
-      },
-      {
-        "title": "《资治通鉴》卷94·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷94"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000541,
-    "eventId": 3000526
-  },
-  "jin-sixteen-kingdoms-0335-shi-hu-moves-capital": {
-    "id": "jin-sixteen-kingdoms-0335-shi-hu-moves-capital",
-    "chronology": [
-      {
-        "marker": "咸康元年十一月前",
-        "title": "石虎废石弘，自居摄赵天王",
-        "text": "石虎命郭殷持节入宫，废赵主石弘为海阳王；随后幽禁石弘、程太后及石宏、石恢，群臣至魏台劝进，石虎自称居摄赵天王。"
-      },
-      {
-        "marker": "九月",
-        "title": "后赵迁都邺城",
-        "text": "石虎下令迁都邺城并大赦。石虎此前已以夔安领左仆射、郭殷为右仆射，迁都后这些中枢官署随朝廷在邺城运作。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷106·载记第六·石季龙上",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷106"
-      },
-      {
-        "title": "《资治通鉴》卷95·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷95"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000542,
-    "eventId": 3000527
-  },
-  "jin-sixteen-kingdoms-0342-murong-jun-dies": {
-    "id": "jin-sixteen-kingdoms-0342-murong-jun-dies",
-    "chronology": [
-      {
-        "marker": "咸康七年正月",
-        "title": "营建龙城",
-        "text": "慕容皝命阳裕、唐柱等在柳城以北、龙山以西筑城，设置宗庙和宫阙，命名为龙城。"
-      },
-      {
-        "marker": "咸康七年",
-        "title": "高句丽战事",
-        "text": "慕容皝迁都龙城后率军由南陕进攻高句丽，另遣慕容翰、慕容垂为前锋；高句丽王钊在木底战败，慕容翰进入丸都。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷109·载记第九·慕容皝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷109"
-      },
-      {
-        "title": "《资治通鉴》卷96·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷96"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000543,
-    "eventId": 3000530
-  },
-  "jin-sixteen-kingdoms-0348-shi-hu-death": {
-    "id": "jin-sixteen-kingdoms-0348-shi-hu-death",
-    "chronology": [
-      {
-        "marker": "永和五年",
-        "title": "石虎立石世为太子",
-        "text": "石虎因年高多疾，听从张豺建议立齐公石世为皇太子，立刘氏为皇后；又任太常条攸为太傅、光禄勋杜嘏为少傅，辅导石世。"
-      },
-      {
-        "marker": "石虎死后",
-        "title": "石世即位，张豺与刘太后辅政",
-        "text": "石虎死后，石世继位，张豺以太保、都督中外诸军事与刘太后临朝。石遵自关中率兵东向，冉闵、李农开城接应，石世朝廷的军队溃散。"
-      },
-      {
-        "marker": "邺城政变",
-        "title": "石遵杀张豺，废石世自立",
-        "text": "石遵入邺后杀张豺，废石世为谯王，旋又杀石世与刘太后；石遵即位，任冉闵为中外诸军事、录尚书事，与李农同辅政。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷107·载记第七·石虎下、石世、石遵",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷107"
-      },
-      {
-        "title": "《资治通鉴》卷98·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷98"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000544,
-    "eventId": 3000532
-  },
-  "jin-sixteen-kingdoms-0352-fu-hong-founds-qin": {
-    "id": "jin-sixteen-kingdoms-0352-fu-hong-founds-qin",
-    "chronology": [
-      {
-        "marker": "永和六年正月",
-        "title": "苻洪称三秦王",
-        "text": "苻洪击退姚襄所部后，自称大都督、大将军、大单于、三秦王，改姓苻氏，并任雷弱儿、梁楞、鱼遵等为将佐。"
-      },
-      {
-        "marker": "永和六年",
-        "title": "麻秋毒杀苻洪",
-        "text": "麻秋劝苻洪先取关中，后在宴中鸩杀苻洪；苻健收捕并斩麻秋，接领苻洪部众，去除三秦王等称号。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷112·载记第十二·苻洪",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷112"
-      },
-      {
-        "title": "《资治通鉴》卷98·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷98"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000545,
-    "eventId": 3000535
-  },
-  "jin-sixteen-kingdoms-0352-yan-min-kills-hu": {
-    "id": "jin-sixteen-kingdoms-0352-yan-min-kills-hu",
-    "chronology": [
-      {
-        "marker": "永和五年",
-        "title": "邺城军变",
-        "text": "孙伏都、刘铢等率羯士起兵未成，冉闵、李农攻斩其众，并将石鉴拘于御龙观；邺城胡、羯相继出城。"
-      },
-      {
-        "marker": "石鉴被废后",
-        "title": "冉闵发布杀胡命令",
-        "text": "冉闵命赵人以胡首送凤阳门，一日杀数万；其后废杀石鉴，诛石虎三十八孙，自称皇帝，改国号魏、年号永兴。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷107·载记第七·石鉴",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷107"
-      },
-      {
-        "title": "《资治通鉴》卷98·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷98"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000546,
-    "eventId": 3000536
-  },
-  "jin-sixteen-kingdoms-0353-fu-jian-emperor": {
-    "id": "jin-sixteen-kingdoms-0353-fu-jian-emperor",
-    "chronology": [
-      {
-        "marker": "永和八年",
-        "title": "苻健在长安即皇帝位",
-        "text": "苻健在长安太极前殿即皇帝位，朝廷将诸公进为王，并把大单于之号授予苻健之子苻苌。"
-      },
-      {
-        "marker": "宜秋之战",
-        "title": "苻健攻灭张琚",
-        "text": "杜洪驻宜秋时为部将张琚所杀，张琚自立为秦王。苻健率步骑二万攻宜秋，斩张琚。"
-      },
-      {
-        "marker": "东向用兵",
-        "title": "苻雄、苻菁与谢尚战于颍水",
-        "text": "苻健遣苻雄、苻菁东出掠取关东，并援许昌的张遇；二人与东晋镇西将军谢尚交战于颍水，俘张遇部众后返长安。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷112·载记第十二·苻健",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷112"
-      },
-      {
-        "title": "《资治通鉴》卷99·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷99"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000547,
-    "eventId": 3000537
-  },
-  "jin-sixteen-kingdoms-0355-yao-xiang-killed": {
-    "id": "jin-sixteen-kingdoms-0355-yao-xiang-killed",
-    "chronology": [
-      {
-        "marker": "升平元年",
-        "title": "姚襄集结部众据黄落",
-        "text": "姚襄派姚兰、王钦卢联络鄜城、定阳、北地、芹川诸羌胡，得众二万七千人，进据黄落，修筑深沟高垒。"
-      },
-      {
-        "marker": "前秦进兵",
-        "title": "邓羌诱姚襄出战",
-        "text": "苻生派苻黄眉、苻坚、邓羌率步骑一万五千人进讨。邓羌以骑兵三千驻姚襄营垒前，佯退引姚襄尽锐追击。"
-      },
-      {
-        "marker": "三原之战",
-        "title": "姚襄被夹击战死",
-        "text": "姚襄追至三原后，邓羌回骑抵抗，苻黄眉与苻坚军继至夹击，姚襄战死，前秦俘获其部众；姚苌率诸弟归降前秦。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷116·载记第十六·姚襄",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷116"
-      },
-      {
-        "title": "《资治通鉴》卷100·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷100"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000548,
-    "eventId": 3000539
-  },
-  "jin-sixteen-kingdoms-0363-xie-an-rises": {
-    "id": "jin-sixteen-kingdoms-0363-xie-an-rises",
-    "chronology": [
-      {
-        "marker": "出仕前",
-        "title": "谢安居会稽，多次不应征辟",
-        "text": "谢安少有声名，前后征辟都未受命，寓居会稽，以游山水、读文籍自遣；弟谢万被废后，谢安转而有仕进的意愿。"
-      },
-      {
-        "marker": "太和元年",
-        "title": "桓温请谢安为司马",
-        "text": "征西大将军桓温延请谢安为司马，谢安应召赴任。桓温见谢安后十分欣喜，以礼相待。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷79·列传第四十九·谢安",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷079"
-      },
-      {
-        "title": "《资治通鉴》卷101·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷101"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000549,
-    "eventId": 3000543
-  },
-  "jin-sixteen-kingdoms-0366-zhang-tiansi-surrenders": {
-    "id": "jin-sixteen-kingdoms-0366-zhang-tiansi-surrenders",
-    "chronology": [
-      {
-        "marker": "太和元年",
-        "title": "张天锡自号凉州牧",
-        "text": "张玄靓死后，前凉国人拥立张天锡；张天锡自号大将军、校尉、凉州牧、西平公。"
-      },
-      {
-        "marker": "奉章入晋后",
-        "title": "东晋授予官爵",
-        "text": "张天锡遣司马纶骞持章入晋，并将御史俞归送还京师；东晋诏授张天锡大将军、都督陇右关中诸军事、护羌校尉、凉州刺史、西平公。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷86·列传第五十六·张天锡",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷086"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000550,
-    "eventId": 3000545
-  },
-  "jin-sixteen-kingdoms-0367-murong-chui-xiangyang": {
-    "id": "jin-sixteen-kingdoms-0367-murong-chui-xiangyang",
-    "chronology": [
-      {
-        "marker": "太和二年五月",
-        "title": "慕容恪临终举荐慕容垂",
-        "text": "慕容恪病重时向燕主慕容暐表示，慕容垂兼具文武之才，应任大政；他又警告若不用慕容垂，前秦与东晋将伺机进攻。慕容恪随即去世。"
-      },
-      {
-        "marker": "慕容评主持任命",
-        "title": "慕容冲任大司马，慕容垂改任车骑将军",
-        "text": "太傅慕容评未采纳慕容恪的任用建议，任中山王慕容冲为大司马；原任荆州刺史的慕容垂被召为侍中、车骑大将军、仪同三司。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷123·载记第二十三·慕容垂",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷123"
-      },
-      {
-        "title": "《资治通鉴》卷101·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷101"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000551,
-    "eventId": 3000546
-  },
-  "jin-sixteen-kingdoms-0371-wang-meng-death": {
-    "id": "jin-sixteen-kingdoms-0371-wang-meng-death",
-    "chronology": [
-      {
-        "marker": "宁康三年",
-        "title": "王猛病卒",
-        "text": "前秦丞相王猛病重时，上疏推荐苻融、苻宏等人，要求苻坚亲近有才能的宗室和大臣；王猛不久去世，苻坚亲临哀悼。"
-      },
-      {
-        "marker": "丧后任命",
-        "title": "苻融受录尚书事",
-        "text": "苻坚追赠王猛为武侯，任阳平公苻融为车骑大将军、录尚书事，负责中枢事务。"
-      },
-      {
-        "marker": "次年二月",
-        "title": "苻坚下诏追念王猛",
-        "text": "苻坚称自从王猛去世后须发中白，担忧政教荒废，命侍臣分巡郡县，询问民间疾苦。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷114·载记第十四·苻坚下、王猛",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷114"
-      },
-      {
-        "title": "《资治通鉴》卷104·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷104"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000552,
-    "eventId": 3000549
-  },
-  "jin-sixteen-kingdoms-0373-huan-wen-death": {
-    "id": "jin-sixteen-kingdoms-0373-huan-wen-death",
-    "chronology": [
-      {
-        "marker": "宁康元年三月至七月",
-        "title": "桓温病重还姑孰",
-        "text": "桓温在建康停留十四日后还姑孰，病势加重；他多次催促朝廷授九锡，谢安、王坦之延缓相关文书。"
-      },
-      {
-        "marker": "宁康元年七月己亥",
-        "title": "桓冲接领部众",
-        "text": "桓温死后，桓冲先拘录桓熙、桓济，再赴治丧；朝廷令桓冲都督扬、豫、江三州诸军事，镇姑孰。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷98·列传第六十八·桓温",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷098"
-      },
-      {
-        "title": "《资治通鉴》卷103·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷103"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000553,
-    "eventId": 3000550
-  },
-  "jin-sixteen-kingdoms-0374-fu-jian-conquers-shu": {
-    "id": "jin-sixteen-kingdoms-0374-fu-jian-conquers-shu",
-    "chronology": [
-      {
-        "marker": "咸安三年",
-        "title": "杨安攻克仇池",
-        "text": "苻坚命杨安率兵进攻仇池，仇池首领杨纂出战失败，杨安攻入其城；杨纂逃往汉中，杨安继续进军。"
-      },
-      {
-        "marker": "梁州战事",
-        "title": "邓羌等攻取汉中与西城",
-        "text": "苻坚派邓羌、苟池等进军梁州，攻取汉中。东晋梁州刺史杨亮退守西城，前秦军队继而攻克该城。"
-      },
-      {
-        "marker": "益州易主",
-        "title": "周仲孙弃成都，前秦置守",
-        "text": "益州刺史周仲孙听闻梁州失守后弃成都南走，前秦军入成都，任梁成等治理梁、益地区。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷113·载记第十三·苻坚上",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷113"
-      },
-      {
-        "title": "《资治通鉴》卷103·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷103"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000554,
-    "eventId": 3000551
-  },
-  "jin-sixteen-kingdoms-0375-fu-jian-destroys-dai": {
-    "id": "jin-sixteen-kingdoms-0375-fu-jian-destroys-dai",
-    "chronology": [
-      {
-        "marker": "太元元年",
-        "title": "前秦军北进代国",
-        "text": "苻坚命幽州刺史苻洛等北伐代国，前秦军自北方诸道进军，代国各部因继承与部众归属发生内讧。"
-      },
-      {
-        "marker": "代国内乱",
-        "title": "拓跋寔君杀拓跋什翼犍",
-        "text": "拓跋寔君因与诸部冲突，杀死代王拓跋什翼犍；代国主将与部众随即离散，无法组织统一抵抗。"
-      },
-      {
-        "marker": "盛乐陷落后",
-        "title": "前秦接收代国旧地",
-        "text": "苻洛进入盛乐，收取代国宗室和部众。苻坚将代地分置郡县、迁徙部众，原代国的政权建置被撤除。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷113·载记第十三·苻坚上",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷113"
-      },
-      {
-        "title": "《资治通鉴》卷104·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷104"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000555,
-    "eventId": 3000552
-  },
-  "jin-sixteen-kingdoms-0377-xie-xuan-beifu": {
-    "id": "jin-sixteen-kingdoms-0377-xie-xuan-beifu",
-    "chronology": [
-      {
-        "marker": "太元二年十月",
-        "title": "谢玄受任江北诸军事",
-        "text": "东晋任征西司马、南郡相谢玄为兖州刺史、广陵相，监江北诸军事；桓冲因前秦强盛，调整荆州军镇部署。"
-      },
-      {
-        "marker": "招募军士",
-        "title": "谢玄以刘牢之为参军",
-        "text": "朝廷求能镇御北方的文武将领，谢安举荐谢玄。谢玄招募骁勇之士，任彭城人刘牢之为参军，令他常率精锐充当前锋。"
-      },
-      {
-        "marker": "军队称号",
-        "title": "京口新军被称为北府兵",
-        "text": "谢玄所统精锐在当时被称为北府兵，前秦方面畏惮其战力；谢玄随后率军救援彭城、三阿等地。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷79·列传第四十九·谢安、谢玄",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷079"
-      },
-      {
-        "title": "《资治通鉴》卷104·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷104"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000556,
-    "eventId": 3000554
-  },
-  "jin-sixteen-kingdoms-0396-xiao-zhaowen-dies": {
-    "id": "jin-sixteen-kingdoms-0396-xiao-zhaowen-dies",
-    "chronology": [
-      {
-        "marker": "太元二十一年九月庚申",
-        "title": "孝武帝崩",
-        "text": "晋孝武帝司马曜在宫中去世，太子司马德宗继承皇位；朝廷颁行大赦。"
-      },
-      {
-        "marker": "即位后",
-        "title": "司马道子受任摄政",
-        "text": "朝廷任司徒、会稽王司马道子为太傅，摄理朝政，负责年少皇帝即位后的中枢事务。"
-      },
-      {
-        "marker": "十月甲申",
-        "title": "葬孝武帝于隆平陵",
-        "text": "朝廷将孝武帝葬于隆平陵，皇位继承与丧葬仪式在建康完成。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷10·帝纪第十·安帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷010"
-      },
-      {
-        "title": "《资治通鉴》卷108·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷108"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000557,
-    "eventId": 3000567
-  },
-  "jin-sixteen-kingdoms-0404-liuxing-luxun": {
-    "id": "jin-sixteen-kingdoms-0404-liuxing-luxun",
-    "chronology": [
-      {
-        "marker": "元兴三年二月",
-        "title": "刘裕在京口举义兵",
-        "text": "刘裕率刘毅、何无忌等举义兵，先后杀死桓玄所署徐州刺史桓修、青州刺史桓弘，义军随即渡江。"
-      },
-      {
-        "marker": "三月",
-        "title": "桓玄军溃，刘裕设置留台",
-        "text": "刘裕在江乘斩桓玄将吴甫之、在罗落斩皇甫敷，桓玄军溃逃。刘裕设置留台，王谧推举刘裕行镇军将军、徐州刺史。"
-      },
-      {
-        "marker": "五月",
-        "title": "桓玄被杀，安帝复辟",
-        "text": "刘毅在峥嵘洲击破桓玄军，督护冯迁在貊盘洲杀桓玄。晋安帝回到江陵，颁诏赦免被迫依附桓玄者。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷10·帝纪第十·安帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷010"
-      },
-      {
-        "title": "《资治通鉴》卷112·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷112"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000558,
-    "eventId": 3000575
-  },
-  "jin-sixteen-kingdoms-0300-ba-wang-zhi-luan": {
-    "id": "jin-sixteen-kingdoms-0300-ba-wang-zhi-luan",
-    "chronology": [
-      {
-        "marker": "永康元年四月",
-        "title": "司马伦发动宫变",
-        "text": "赵王司马伦与孙秀调禁军入宫，废贾南风为庶人，迁置金墉城；贾后随后被赐死。"
-      },
-      {
-        "marker": "宫变后",
-        "title": "司马伦总摄朝政",
-        "text": "司马伦自为相国，孙秀掌机要；贾谧等贾后党羽被诛，宗室诸王开始各自集结军队。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·相关记载",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷84·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷84"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000559,
-    "eventId": 3000480
-  },
-  "jin-sixteen-kingdoms-0268-fen-feng-zong-shi": {
-    "id": "jin-sixteen-kingdoms-0268-fen-feng-zong-shi",
-    "chronology": [
-      {
-        "marker": "泰始四年",
-        "title": "宗室受封为王",
-        "text": "晋武帝按郡县与户数分封宗室诸王，封国等级随食邑多寡而异。"
-      },
-      {
-        "marker": "封国设置",
-        "title": "王国配置属官与食邑",
-        "text": "受封诸王在封国中设置相应属官，并以封国户口供给王府，这一制度使宗室力量分布于州郡。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷十四·志第四·地理上",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷14"
-      },
-      {
-        "title": "《资治通鉴》卷79·晋纪一",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷79"
-      }
-    ],
-    "disputes": [
-      "晋武帝分封宗室的具体年代，或在268年前后。"
-    ],
-    "detailId": 5000560,
-    "eventId": 3000459
-  },
-  "jin-sixteen-kingdoms-0267-si-ma-zhong-tai-zi": {
-    "id": "jin-sixteen-kingdoms-0267-si-ma-zhong-tai-zi",
-    "chronology": [
-      {
-        "marker": "泰始三年",
-        "title": "司马衷受册为皇太子",
-        "text": "晋武帝册立皇子司马衷为皇太子，使其取得东宫储君的法定名分。"
-      },
-      {
-        "marker": "册立后",
-        "title": "东宫官属随之设置",
-        "text": "朝廷以少傅、少师等官辅导东宫，太子属官开始围绕储君处理礼仪与日常事务。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷三·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷03"
-      },
-      {
-        "title": "《资治通鉴》卷79·晋纪一",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷79"
-      }
-    ],
-    "disputes": [
-      "晋武帝立太子的具体年代，或在267年前后。"
-    ],
-    "detailId": 5000561,
-    "eventId": 3000458
-  },
-  "jin-sixteen-kingdoms-0276-fa-wu-zhun-bei": {
-    "id": "jin-sixteen-kingdoms-0276-fa-wu-zhun-bei",
-    "chronology": [
-      {
-        "marker": "咸宁二年",
-        "title": "武帝下诏征求政见",
-        "text": "晋武帝诏令王公、官吏直至平民均可诣阙陈述得失，要求朝廷听取不同身份者的意见。"
-      },
-      {
-        "marker": "诏令所及",
-        "title": "有关官司受理进言",
-        "text": "诏文以政务未能周悉为由开启陈言渠道，参与者得就用人、法令和地方事务向京师提出意见。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷三·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷03"
-      },
-      {
-        "title": "《资治通鉴》卷80·晋纪二",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷80"
-      }
-    ],
-    "disputes": [
-      "晋武帝伐吴准备的具体年代，或在276年前后。"
-    ],
-    "detailId": 5000562,
-    "eventId": 3000461
-  },
-  "jin-sixteen-kingdoms-0280-du-yu-mie-wu": {
-    "id": "jin-sixteen-kingdoms-0280-du-yu-mie-wu",
-    "chronology": [
-      {
-        "marker": "太康元年正月",
-        "title": "杜预攻取江陵",
-        "text": "杜预督荆州军进攻江陵，吴将孙歆战败被杀，晋军控制荆州要地。"
-      },
-      {
-        "marker": "东进阶段",
-        "title": "王濬水师入建业",
-        "text": "王濬率益州水师破吴军江防，顺流至建业；孙皓遣使奉表请降，吴廷交出印绶。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷三十四·杜预传",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷34"
-      },
-      {
-        "title": "《资治通鉴》卷八十一·晋纪三",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷81"
-      }
-    ],
-    "disputes": [
-      "杜预灭吴的具体经过，各书记载侧重不同。"
-    ],
-    "detailId": 5000563,
-    "eventId": 3000465
-  },
-  "jin-sixteen-kingdoms-0304-si-ma-ying-zhuan-quan": {
-    "id": "jin-sixteen-kingdoms-0304-si-ma-ying-zhuan-quan",
-    "chronology": [
-      {
-        "marker": "司马颖入洛后",
-        "title": "石超控制京城门户",
-        "text": "司马颖派石超等率五万人分屯洛阳十二城门，撤换原有宫廷宿卫；卢志留在邺城，参与丞相府署事。"
-      },
-      {
-        "marker": "永兴元年七月至八月",
-        "title": "东海王越起兵",
-        "text": "东海王司马越与陈眕、上官巳等起兵讨司马颖，率军北进至安阳；司马颖命石超率军在荡阴迎战，越军被击败。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·列传第二十九·成都王颖",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷85·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000564,
-    "eventId": 3000491
-  },
-  "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan": {
-    "id": "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan",
-    "chronology": [
-      {
-        "marker": "西迎车驾前",
-        "title": "司马越劝河间王送帝",
-        "text": "司马越遣缪播、缪胤前往长安，劝司马颙送惠帝还洛阳；张方主张依托关中形势挟帝自守，司马颙一度未能决断。"
-      },
-      {
-        "marker": "光熙元年五月至六月",
-        "title": "祁弘攻入长安",
-        "text": "祁弘先后击破彭随、刁默于湖，又败马瞻、郭伟于霸水；司马颙逃入太白山，祁弘奉惠帝东还，六月抵达洛阳。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·列传第二十九·东海孝献王越",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000565,
-    "eventId": 3000497
-  },
-  "jin-sixteen-kingdoms-0306-li-xiong-cheng-di": {
-    "id": "jin-sixteen-kingdoms-0306-li-xiong-cheng-di",
-    "chronology": [
-      {
-        "marker": "光熙元年",
-        "title": "范长生入成都",
-        "text": "范长生来到成都，李雄亲至门前迎接，持版请其入坐，拜为丞相，尊称范贤。"
-      },
-      {
-        "marker": "称帝后",
-        "title": "阎式请求建立官制",
-        "text": "尚书令阎式上疏，要求考察汉、晋旧制以确定百官制度；李雄接受该建议，命群臣依次厘定官职班位。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷121·载记第二十一·李雄",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷121"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000566,
-    "eventId": 3000496
-  },
-  "jin-sixteen-kingdoms-0308-liu-yuan-cheng-di": {
-    "id": "jin-sixteen-kingdoms-0308-liu-yuan-cheng-di",
-    "chronology": [
-      {
-        "marker": "称帝前",
-        "title": "刘渊攻取河东、平阳",
-        "text": "刘殷、王育建议刘渊分遣将领进攻，刘渊进入河东，攻下蒲阪、平阳等地；河东、平阳所属县垒多归附。"
-      },
-      {
-        "marker": "永嘉二年后",
-        "title": "宣于修建议迁都",
-        "text": "汉太史令宣于修称平阳有帝都气象，建议迁都；刘渊迁居平阳，并以汾水所得玉玺改年河瑞。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷101·载记第一·刘元海",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷101"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000567,
-    "eventId": 3000501
-  },
-  "jin-sixteen-kingdoms-0307-wang-mi-qi-bing": {
-    "id": "jin-sixteen-kingdoms-0307-wang-mi-qi-bing",
-    "chronology": [
-      {
-        "marker": "起兵前",
-        "title": "王弥成为青州群盗首领",
-        "text": "王弥曾在刘柏根军中任长史。刘柏根被杀后，王弥聚徒于海渚，遭苟纯击败，转入长广山继续聚集部众。"
-      },
-      {
-        "marker": "归附刘渊后",
-        "title": "王弥取得汉军官号",
-        "text": "王弥渡河到平阳后，刘渊派侍中兼御史大夫郊迎，授王弥司隶校尉、侍中、特进；王弥随后随刘曜攻河内。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷100·列传第七十·王弥",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷100"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000568,
-    "eventId": 3000500
-  },
-  "jin-sixteen-kingdoms-0384-tuo-ba-gui-sheng-le": {
-    "id": "jin-sixteen-kingdoms-0384-tuo-ba-gui-sheng-le",
-    "chronology": [
-      {
-        "marker": "太元十年末",
-        "title": "诸部请推拓跋珪为主",
-        "text": "拓跋珪的从曾祖纥罗、叔父拓跋建及诸部大人请求贺兰讷推拓跋珪为主；此前拓跋珪曾避刘显，依附贺兰部并逐渐聚集旧部。"
-      },
-      {
-        "marker": "太元十一年正月、二月",
-        "title": "牛川即位后到盛乐",
-        "text": "拓跋珪在牛川郊天建元，授张兖左长史、许谦右司马，并令奚牧为治民长；二月到定襄盛乐，先行安集部众、劝课农事。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷2·太祖纪",
-        "url": "https://zh.wikisource.org/zh-hans/魏書/卷2"
-      },
-      {
-        "title": "《资治通鉴》卷106·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷106"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000569,
-    "eventId": 3000558
-  },
-  "jin-sixteen-kingdoms-0384-qin-wa-jie": {
-    "id": "jin-sixteen-kingdoms-0384-qin-wa-jie",
-    "chronology": [
-      {
-        "marker": "淝水战后",
-        "title": "苻坚收兵返长安",
-        "text": "苻坚在淮北脱险后收集离散军众，到洛阳时部众十余万；他准许慕容垂持诏书北往安集燕、岱，又派李蛮、闵亮、尹国率三千人随行。"
-      },
-      {
-        "marker": "太元八年末至九年初",
-        "title": "慕容垂部脱离前秦",
-        "text": "慕容垂到安阳后得知苻丕与苻飞龙谋图其父子，遂在河内募兵；夜间命慕容宝、慕容隆夹击，杀苻飞龙所部，随后济河并联络慕容农、慕容楷。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷114·载记第十四·苻坚",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷114"
-      },
-      {
-        "title": "《资治通鉴》卷105·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷105"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000570,
-    "eventId": 3000557
-  },
-  "jin-sixteen-kingdoms-0385-yao-chang-fu-jian": {
-    "id": "jin-sixteen-kingdoms-0385-yao-chang-fu-jian",
-    "chronology": [
-      {
-        "marker": "太元十年五月",
-        "title": "苻坚离开长安",
-        "text": "西燕慕容冲围攻长安，前秦左将军杨定被擒；苻坚以谶语为由，命太子苻宏留守，带张夫人、中山公苻诜及二女出城，向州郡征集兵粮。"
-      },
-      {
-        "marker": "五将山至新平",
-        "title": "吴忠围捕苻坚",
-        "text": "姚苌遣骁骑将军吴忠率骑围五将山，吴忠将苻坚押送新平并幽于别室；姚苌又遣尹纬求传国玺与禅代，苻坚拒绝后被缢于佛寺。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷114·载记第十四·苻坚",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷114"
-      },
-      {
-        "title": "《资治通鉴》卷106·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷106"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000571,
-    "eventId": 3000562
-  },
-  "jin-sixteen-kingdoms-0417-liu-yu-later-qin": {
-    "id": "jin-sixteen-kingdoms-0417-liu-yu-later-qin",
-    "chronology": [
-      {
-        "marker": "义熙十三年三月至五月",
-        "title": "晋军攻取潼关",
-        "text": "王镇恶在潼关击败姚绍所部；刘裕军继续西进，五月控制潼关，使后秦关东援军不能由此东出。"
-      },
-      {
-        "marker": "七月",
-        "title": "王镇恶经渭水抵渭桥",
-        "text": "王镇恶以水军沿渭水趋长安，姚泓令姚丕在渭桥拒战。晋军击破姚丕，王镇恶从平朔门进入长安，城中军民相继归附。"
-      },
-      {
-        "marker": "长安失守当日",
-        "title": "姚泓率百官请降",
-        "text": "姚泓携妻子、群臣到晋军前请降，晋军收受其官属与府库。刘裕随后进入长安，命将士不得侵扰城中百姓。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷10·帝纪第十·安帝",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷010"
-      },
-      {
-        "title": "《资治通鉴》卷118·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷118"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000572,
-    "eventId": 3000584
-  },
-  "jin-sixteen-kingdoms-0395-muong-chui-po-wei": {
-    "id": "jin-sixteen-kingdoms-0395-muong-chui-po-wei",
-    "chronology": [
-      {
-        "marker": "登国十年七月至十月",
-        "title": "后燕军自五原撤退",
-        "text": "慕容宝率军至五原造舟收谷，魏军九月临河设告津，并使元虔、元仪、元遵分兵断后、塞路。十月辛未，慕容宝烧船夜退。"
-      },
-      {
-        "marker": "登国十年十一月",
-        "title": "魏军夜袭参合陂",
-        "text": "河冰合后，拓跋珪留辎重、率精骑渡河急追；魏军至参合陂西，夜分诸将潜进。丙戌日出时自高处攻燕营，慕容宝等单骑逃脱。"
-      },
-      {
-        "marker": "战后",
-        "title": "俘获后燕将吏",
-        "text": "魏军俘获鲁阳王倭奴、桂林王慕容道成、济阴公尹国等文武将吏数千人，取得器甲、粮货；拓跋珪十二月回到云中盛乐。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷2·太祖纪",
-        "url": "https://zh.wikisource.org/zh-hans/魏書/卷2"
-      },
-      {
-        "title": "《资治通鉴》卷108·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷108"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000573,
-    "eventId": 3000565
-  },
-  "jin-sixteen-kingdoms-0396-muong-chui-zu": {
-    "id": "jin-sixteen-kingdoms-0396-muong-chui-zu",
-    "chronology": [
-      {
-        "marker": "太元二十一年三月",
-        "title": "后燕军袭取平城",
-        "text": "慕容垂留慕容德守中山，越青岭、经天门凿山通道直指云中；陈留公拓跋虔守平城，闰月出战失利而死，后燕军收其部落。"
-      },
-      {
-        "marker": "参合陂至沮阳",
-        "title": "慕容垂病重去世",
-        "text": "慕容垂经过参合陂时见前岁战死者遗骸，设祭后呕血发病；军至平城十日后筑燕昌城而还，四月癸未卒于上谷沮阳。"
-      },
-      {
-        "marker": "四月",
-        "title": "慕容宝在中山继位",
-        "text": "后燕军秘不发丧，至中山后才发丧并上谥；太子慕容宝于壬寅即位，改元永康。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《魏书》卷2·太祖纪",
-        "url": "https://zh.wikisource.org/zh-hans/魏書/卷2"
-      },
-      {
-        "title": "《资治通鉴》卷108·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷108"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000574,
-    "eventId": 3000566
-  },
-  "jin-sixteen-kingdoms-0409-liu-yu-nan-yan": {
-    "id": "jin-sixteen-kingdoms-0409-liu-yu-nan-yan",
+  "3000579": {
+    "id": 5000575,
     "chronology": [
       {
         "marker": "义熙五年四月至五月",
@@ -3856,11 +3939,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000575,
-    "eventId": 3000579
+    "eventId": 3000579,
+    "eventSlug": "jin-sixteen-kingdoms-0409-liu-yu-nan-yan"
   },
-  "jin-sixteen-kingdoms-0413-liu-yi-qiao-shu": {
-    "id": "jin-sixteen-kingdoms-0413-liu-yi-qiao-shu",
+  "3000580": {
+    "id": 5000516,
+    "chronology": [
+      {
+        "marker": "东晋北伐",
+        "title": "刘裕渡河进入齐地",
+        "text": "刘裕率北府军北上，以南燕侵扰沿海为直接背景推进齐地；晋军在渡河后分路攻取城邑，使广固与外部援助逐渐隔绝。"
+      },
+      {
+        "marker": "围困广固",
+        "title": "慕容超求援不成",
+        "text": "广固遭晋军长期围攻，慕容超试图联络外援却未能改变战局；城内防务和粮食压力不断增加，南燕控制齐地的能力随之下降。"
+      },
+      {
+        "marker": "接收齐地",
+        "title": "刘裕克城俘慕容超",
+        "text": "晋军攻入广固，慕容超被俘并押往建康；东晋官军接收齐地城邑和行政资源，南燕的君主与都城同时失去。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷129·慕容超载记",
+        "url": "https://zh.wikisource.org/zh-hans/晋书/卷129"
+      },
+      {
+        "title": "《资治通鉴》卷115·晋纪三十七",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷115"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000580,
+    "eventSlug": "jin-sixteen-kingdoms-0410-southern-yan-fall"
+  },
+  "3000581": {
+    "id": 5000576,
     "chronology": [
       {
         "marker": "义熙八年十二月",
@@ -3889,11 +4005,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000576,
-    "eventId": 3000581
+    "eventId": 3000581,
+    "eventSlug": "jin-sixteen-kingdoms-0413-liu-yi-qiao-shu"
   },
-  "jin-sixteen-kingdoms-0416-liu-yu-later-qin-bei-fa": {
-    "id": "jin-sixteen-kingdoms-0416-liu-yu-later-qin-bei-fa",
+  "3000582": {
+    "id": 5000517,
+    "chronology": [
+      {
+        "marker": "南凉衰弱",
+        "title": "秃发傉檀失去外围支撑",
+        "text": "南凉长期在北凉和西秦之间作战，迁徙与征发损耗了部众；乐都周边虽仍是中心，却难以从外部获得足以抵御西秦进攻的援军。"
+      },
+      {
+        "marker": "西秦攻城",
+        "title": "乞伏炽磐进取乐都",
+        "text": "乞伏炽磐统军攻向乐都，南凉守军无法阻断攻势；河湟交通和城邑控制权因此向西秦转移，傉檀的政治选择日益受限。"
+      },
+      {
+        "marker": "傉檀出降",
+        "title": "西秦接收南凉残部",
+        "text": "秃发傉檀率宗族与残余军民出降，西秦接收南凉所余城邑；此后秃发氏未再以独立王号统治河湟，南凉政权结束。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷126·秃发傉檀载记",
+        "url": "https://zh.wikisource.org/zh-hans/晋书/卷126"
+      },
+      {
+        "title": "《资治通鉴》卷117·宋纪一",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷117"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000582,
+    "eventSlug": "jin-sixteen-kingdoms-0414-southern-liang-fall"
+  },
+  "3000583": {
+    "id": 5000577,
     "chronology": [
       {
         "marker": "义熙十二年二月",
@@ -3922,11 +4071,77 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000577,
-    "eventId": 3000583
+    "eventId": 3000583,
+    "eventSlug": "jin-sixteen-kingdoms-0416-liu-yu-later-qin-bei-fa"
   },
-  "jin-sixteen-kingdoms-0427-bei-wei-xia": {
-    "id": "jin-sixteen-kingdoms-0427-bei-wei-xia",
+  "3000584": {
+    "id": 5000572,
+    "chronology": [
+      {
+        "marker": "义熙十三年三月至五月",
+        "title": "晋军攻取潼关",
+        "text": "王镇恶在潼关击败姚绍所部；刘裕军继续西进，五月控制潼关，使后秦关东援军不能由此东出。"
+      },
+      {
+        "marker": "七月",
+        "title": "王镇恶经渭水抵渭桥",
+        "text": "王镇恶以水军沿渭水趋长安，姚泓令姚丕在渭桥拒战。晋军击破姚丕，王镇恶从平朔门进入长安，城中军民相继归附。"
+      },
+      {
+        "marker": "长安失守当日",
+        "title": "姚泓率百官请降",
+        "text": "姚泓携妻子、群臣到晋军前请降，晋军收受其官属与府库。刘裕随后进入长安，命将士不得侵扰城中百姓。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷10·帝纪第十·安帝",
+        "url": "https://zh.wikisource.org/zh-hans/晉書/卷010"
+      },
+      {
+        "title": "《资治通鉴》卷118·晋纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷118"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000584,
+    "eventSlug": "jin-sixteen-kingdoms-0417-liu-yu-later-qin"
+  },
+  "3000585": {
+    "id": 5000518,
+    "chronology": [
+      {
+        "marker": "凉国对峙",
+        "title": "西凉与北凉争夺绿洲城邑",
+        "text": "西凉控制敦煌、酒泉等地，北凉则据有更东面的军政资源；双方围绕河西道路、粮仓与城防长期对抗，西凉在兵力上逐渐处于劣势。"
+      },
+      {
+        "marker": "李歆战败",
+        "title": "北凉突破酒泉防务",
+        "text": "李歆出兵与北凉交战失利，酒泉周边守备无法独立维持；一旦城外机动兵力损失，西凉都城与补给通道便同时暴露。"
+      },
+      {
+        "marker": "北凉接收",
+        "title": "沮渠蒙逊取得酒泉",
+        "text": "沮渠蒙逊进入酒泉并接收西凉所辖城邑，李氏政权失去独立中心；西凉自李暠起经营的河西西部区域转入北凉控制。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《晋书》卷129·李歆载记",
+        "url": "https://zh.wikisource.org/zh-hans/晋书/卷129"
+      },
+      {
+        "title": "《资治通鉴》卷119·宋纪一",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷119"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000585,
+    "eventSlug": "jin-sixteen-kingdoms-0421-western-liang-fall"
+  },
+  "3000586": {
+    "id": 5000578,
     "chronology": [
       {
         "marker": "太延三年四月",
@@ -3955,321 +4170,106 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000578,
-    "eventId": 3000586
+    "eventId": 3000586,
+    "eventSlug": "jin-sixteen-kingdoms-0427-bei-wei-xia"
   },
-  "jin-sixteen-kingdoms-0302-si-ma-ying-zhuan-quan": {
-    "id": "jin-sixteen-kingdoms-0302-si-ma-ying-zhuan-quan",
+  "3000587": {
+    "id": 5000520,
     "chronology": [
       {
-        "marker": "太安元年",
-        "title": "司马颙、张方进逼洛阳",
-        "text": "河间王司马颙命张方率军东向，军队围攻洛阳并与长沙王司马乂所部交战。"
+        "marker": "夏国失都",
+        "title": "赫连昌被俘后政权残破",
+        "text": "北魏此前攻取胡夏关键城邑并俘获赫连昌，赫连定只能依靠残余部众继续行动；统万与长安相继失去使夏国缺乏稳定的行政中心。"
       },
       {
-        "marker": "洛阳失守后",
-        "title": "惠帝被迁往长安",
-        "text": "张方控制洛阳后迫使晋惠帝西行，帝车驾入长安；司马颙以关中军队干预朝廷诏令与官员任免。"
+        "marker": "元嘉八年六月",
+        "title": "赫连定裹挟秦民渡河攻凉",
+        "text": "赫连定杀乞伏暮末后，裹挟秦地军民十余万，从治城渡过黄河，准备夺取北凉沮渠蒙逊控制的河西地盘作为新的立足点。"
+      },
+      {
+        "marker": "黄河半渡",
+        "title": "吐谷浑骑兵截击并俘赫连定",
+        "text": "慕璝命慕利延、拾虔率三万骑兵乘胡夏军半渡发动截击，赫连定被俘；其后慕璝把他送交北魏，赫连氏再无独立军政中心。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书》卷59·相关记载",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+        "title": "《魏书》卷4上·世祖纪第四上",
+        "url": "https://zh.wikisource.org/zh-hans/魏书/卷4上"
       },
       {
-        "title": "《资治通鉴》卷85·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+        "title": "《资治通鉴》卷122·宋纪四",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷122"
       }
     ],
     "disputes": [],
-    "detailId": 5000579,
-    "eventId": 3000484
+    "eventId": 3000587,
+    "eventSlug": "jin-sixteen-kingdoms-0431-hu-xia-fall"
   },
-  "jin-sixteen-kingdoms-0304-si-ma-yi-sha": {
-    "id": "jin-sixteen-kingdoms-0304-si-ma-yi-sha",
+  "3000588": {
+    "id": 5000519,
     "chronology": [
       {
-        "marker": "太安二年八月至十月",
-        "title": "司马乂守卫洛阳",
-        "text": "司马乂与司马颖军多次交战，斩获六七万人；张方在洛阳近郊筑垒，并决千金堨，使城中水碓停转、粮价上涨。"
+        "marker": "元嘉八年正月",
+        "title": "赫连定击败姚献并围攻南安",
+        "text": "胡夏先击败西秦将领姚献，再命赫连韦伐率众围困南安；城内粮食耗尽并出现人相食，西秦已无法依靠河湟旧地补充守军和粮饷。"
       },
       {
-        "marker": "永兴元年正月丙寅",
-        "title": "张方处死司马乂",
-        "text": "潘滔向司马越建议密告张方，张方从金墉城取出司马乂，押到军营后将其炙杀；司马乂死时二十八岁。"
+        "marker": "南安失守",
+        "title": "乞伏暮末载棺出降",
+        "text": "出连辅政、乞伏延祚等官员越城投向胡夏后，乞伏暮末已无力维持防线，只得载棺出城投降，并与沮渠兴国一同被送往上邽。"
+      },
+      {
+        "marker": "元嘉八年六月",
+        "title": "赫连定杀乞伏暮末及宗族",
+        "text": "乞伏暮末出降后不再拥有军队与城邑，赫连定又在六月杀死他及宗族五百人；乞伏氏没有再建立独立政权，西秦正式终结。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书》卷59·列传第二十九·长沙厉王乂",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
+        "title": "《魏书》卷4上·世祖纪第四上",
+        "url": "https://zh.wikisource.org/zh-hans/魏书/卷4上"
       },
       {
-        "title": "《资治通鉴》卷85·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+        "title": "《资治通鉴》卷122·宋纪四",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷122"
       }
     ],
     "disputes": [],
-    "detailId": 5000580,
-    "eventId": 3000490
+    "eventId": 3000588,
+    "eventSlug": "jin-sixteen-kingdoms-0431-western-qin-fall"
   },
-  "jin-sixteen-kingdoms-0303-liu-liu-zu": {
-    "id": "jin-sixteen-kingdoms-0303-liu-liu-zu",
+  "3000589": {
+    "id": 5000521,
     "chronology": [
       {
-        "marker": "太安二年",
-        "title": "李流在蜀地去世",
-        "text": "李流在蜀地部众中去世，其部将和流民集团推李雄继领军民，继续据守蜀地。"
+        "marker": "北魏东征",
+        "title": "拓跋焘命军进逼和龙",
+        "text": "北魏在北方诸国相继归并后转向辽西，军队沿通向和龙的道路推进；北燕既缺乏强大外援，也无法以周边城邑形成纵深防御。"
       },
       {
-        "marker": "继领后",
-        "title": "李雄整合旧部",
-        "text": "李雄接收李流所部兵众和营垒，并以成都平原为依托同西晋地方军队周旋，成汉势力继续存在。"
+        "marker": "冯弘出走",
+        "title": "北燕君主投奔高句丽",
+        "text": "冯弘面对北魏军压迫放弃和龙，带领宗族与亲近者东走高句丽；君主离开都城。"
+      },
+      {
+        "marker": "接收和龙",
+        "title": "北魏占领北燕都城",
+        "text": "北魏军进入和龙并接收城内资源与旧地，冯氏不再拥有可恢复统治的本土；北燕的国号和独立军政体系至此消失。"
       }
     ],
     "evidence": [
       {
-        "title": "《晋书》卷120·相关记载",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷120"
+        "title": "《魏书》卷4下·世祖纪第四下",
+        "url": "https://zh.wikisource.org/zh-hans/魏书/卷4下"
       },
       {
-        "title": "《资治通鉴》卷85·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷85"
+        "title": "《资治通鉴》卷124·宋纪六",
+        "url": "https://zh.wikisource.org/zh-hans/资治通鉴/卷124"
       }
     ],
     "disputes": [],
-    "detailId": 5000581,
-    "eventId": 3000487
-  },
-  "jin-sixteen-kingdoms-0311-si-ma-yue-zu": {
-    "id": "jin-sixteen-kingdoms-0311-si-ma-yue-zu",
-    "chronology": [
-      {
-        "marker": "永嘉五年三月",
-        "title": "司马越病卒于项",
-        "text": "司马越与苟晞交恶，又因朝臣反对而忧愤成疾；临终把后事托付王衍，朝廷隐匿死讯，由王衍等护送灵柩东归。"
-      },
-      {
-        "marker": "永嘉五年四月",
-        "title": "石勒截击送葬军",
-        "text": "石勒轻骑追至苦县宁平城，晋军溃散；王衍、襄阳王司马范等被俘，石勒命人破棺焚烧司马越遗体。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷59·列传第二十九·东海孝献王越",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷059"
-      },
-      {
-        "title": "《资治通鉴》卷87·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000582,
-    "eventId": 3000504
-  },
-  "jin-sixteen-kingdoms-0318-si-ma-rui-cheng-di": {
-    "id": "jin-sixteen-kingdoms-0318-si-ma-rui-cheng-di",
-    "chronology": [
-      {
-        "marker": "大兴元年三月癸丑",
-        "title": "愍帝崩问传至建康",
-        "text": "愍帝死讯传到建康后，司马睿斩衰居庐；百僚上尊号，纪瞻劝其承继晋统。"
-      },
-      {
-        "marker": "大兴元年三月丙辰",
-        "title": "司马睿即皇帝位",
-        "text": "司马睿在建康即皇帝位，颁大赦并改元太兴；庚午立司马绍为皇太子。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷6·帝纪第六·大兴元年",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷006"
-      },
-      {
-        "title": "《资治通鉴》卷90·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000583,
-    "eventId": 3000515
-  },
-  "jin-sixteen-kingdoms-0318-wang-dao-fu-zheng": {
-    "id": "jin-sixteen-kingdoms-0318-wang-dao-fu-zheng",
-    "chronology": [
-      {
-        "marker": "大兴元年三月后",
-        "title": "王导进骠骑大将军",
-        "text": "司马睿即位时命王导升御床同坐，王导辞谢；朝廷随即进王导为骠骑大将军、仪同三司。"
-      },
-      {
-        "marker": "大兴元年四月后",
-        "title": "王导参与中枢奏事",
-        "text": "王导加开府仪同三司，后又进侍中、司空、假节、录尚书、领中书监；他举羊鉴镇抚河南，并自请因军败受贬。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷65·列传第三十五·王导",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷065"
-      },
-      {
-        "title": "《资治通鉴》卷90·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷90"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000584,
-    "eventId": 3000516
-  },
-  "jin-sixteen-kingdoms-0280-tai-kang-zhi-zhi": {
-    "id": "jin-sixteen-kingdoms-0280-tai-kang-zhi-zhi",
-    "chronology": [
-      {
-        "marker": "太康元年",
-        "title": "孙皓降服，吴国归于西晋",
-        "text": "晋军进入建业后，孙皓遣使请降，吴国君臣交出玺绶，西晋完成对孙吴的征服。"
-      },
-      {
-        "marker": "战后接收",
-        "title": "吴地州郡改隶晋廷",
-        "text": "晋廷接收江南州郡、官吏和户籍，将原吴地纳入西晋的郡县、赋役与军政体系。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷三·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷03"
-      },
-      {
-        "title": "《资治通鉴》卷八十一·晋纪三",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷81"
-      }
-    ],
-    "disputes": [
-      "太康之治的具体年代，或在280年前后。"
-    ],
-    "detailId": 5000585,
-    "eventId": 3000466
-  },
-  "jin-sixteen-kingdoms-0290-yang-jun-zhuan-quan": {
-    "id": "jin-sixteen-kingdoms-0290-yang-jun-zhuan-quan",
-    "chronology": [
-      {
-        "marker": "惠帝即位后",
-        "title": "杨骏领中外军事",
-        "text": "杨骏以太傅、都督中外诸军事辅政，宫门宿卫和中外军政奏报均经其处置。"
-      },
-      {
-        "marker": "辅政期间",
-        "title": "宗室被排出中枢",
-        "text": "杨骏以诏令使汝南王司马亮出镇，朝廷中反对杨氏的宗室和大臣失去在洛阳议政的机会。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷40·相关记载",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷040"
-      },
-      {
-        "title": "《资治通鉴》卷82·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000586,
-    "eventId": 3000471
-  },
-  "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei": {
-    "id": "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei",
-    "chronology": [
-      {
-        "marker": "太熙元年四月",
-        "title": "晋武帝去世",
-        "text": "晋武帝司马炎在洛阳崩逝，皇太子司马衷奉丧即位，朝廷改元永熙。"
-      },
-      {
-        "marker": "遗诏施行",
-        "title": "杨骏受命辅政",
-        "text": "遗诏以杨骏为太傅、都督中外诸军事，负责禁军与中外政务；杨氏皇太后居宫，辅政诏令由杨骏掌握。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷4·相关记载",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷004"
-      },
-      {
-        "title": "《资治通鉴》卷82·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷82"
-      },
-      {
-        "title": "《晋书》卷3·相关记载",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷003"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000587,
-    "eventId": 3000470
-  },
-  "jin-sixteen-kingdoms-0305-chen-min-qi-bing": {
-    "id": "jin-sixteen-kingdoms-0305-chen-min-qi-bing",
-    "chronology": [
-      {
-        "marker": "起兵前",
-        "title": "陈敏因平石冰受任",
-        "text": "陈敏在寿春率运兵与石冰交战，又和周玘在建康合击，石冰北走后被张统杀死；朝廷因此任命陈敏为广陵相。"
-      },
-      {
-        "marker": "据有江东后",
-        "title": "陈敏拉拢江东士族",
-        "text": "陈敏任顾荣为右将军、贺循为丹阳内史、周玘为安丰太守，并向江东四十余名士族授将军、郡守等职；贺循、周玘称疾不赴任。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷100·列传第七十·陈敏",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷100"
-      },
-      {
-        "title": "《资治通鉴》卷86·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷86"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000588,
-    "eventId": 3000493
-  },
-  "jin-sixteen-kingdoms-0309-wang-mi-luo-yang": {
-    "id": "jin-sixteen-kingdoms-0309-wang-mi-luo-yang",
-    "chronology": [
-      {
-        "marker": "十月",
-        "title": "贾胤夜袭汉军营垒",
-        "text": "刘聪军抵西明门后，护军贾胤夜袭汉军营垒，在大夏门斩杀征虏将军呼延颢；刘聪军一度南屯洛水。"
-      },
-      {
-        "marker": "攻城受挫后",
-        "title": "孙询击杀呼延朗",
-        "text": "东海王越命孙询、丘光、楼褒率帐下精兵三千，从宣阳门袭击留军，斩冠军将军呼延朗；刘厉因惧罪投水而死。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《晋书》卷101·载记第一·刘元海",
-        "url": "https://zh.wikisource.org/zh-hans/晉書/卷101"
-      },
-      {
-        "title": "《资治通鉴》卷87·晋纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷87"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000589,
-    "eventId": 3000502
+    "eventId": 3000589,
+    "eventSlug": "jin-sixteen-kingdoms-0436-northern-yan-fall"
   }
 }

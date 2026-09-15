@@ -1,0 +1,370 @@
+[
+  {
+    "id": 8100376,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "生于888年，为朱温第三子",
+    "dateLabel": "唐僖宗文德元年（888年）",
+    "temporal": {
+      "start": {
+        "year": 888,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朱友贞生于唐僖宗文德元年（888年），为后梁太祖朱温之子；其母为张氏（后追谥元贞皇后）。",
+        "claimIds": [
+          8200391,
+          8200392
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100377,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "受封均王，镇守东都开封",
+    "dateLabel": "太祖在位期间（约907—912），具体年份不详",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100376
+    ],
+    "paragraphs": [
+      {
+        "text": "朱温在位时，朱友贞受封均王，居于东都开封（汴州），领开封尹等职，为宗室中受倚重之子弟。",
+        "claimIds": [
+          8200393
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100378,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "梁太祖被弑，朱友珪自立",
+    "dateLabel": "乾化二年（912年）",
+    "temporal": {
+      "start": {
+        "year": 912,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100377
+    ],
+    "paragraphs": [
+      {
+        "text": "乾化二年（912年）六月，后梁太祖朱温被其子朱友珪所弑；朱友珪旋入洛阳自立为帝。",
+        "claimIds": [
+          8200394,
+          8200395
+        ]
+      },
+      {
+        "text": "时朱友贞以均王镇守东都开封，未与此次宫变。",
+        "claimIds": [
+          8200393
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100379,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "起兵讨朱友珪，即后梁帝位",
+    "dateLabel": "乾化三年（913年）",
+    "temporal": {
+      "start": {
+        "year": 913,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100378
+    ],
+    "paragraphs": [
+      {
+        "text": "乾化三年（913年），朱友贞联结驸马都尉赵岩、袁象先及大将杨师厚等，自东都开封起兵讨朱友珪；禁军入宫，朱友珪与其妻张氏自杀。朱友贞入洛阳即皇帝位，复称乾化年号，后于贞明元年（915年）改元。",
+        "claimIds": [
+          8200396
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100380,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "魏博兵变，河北重镇归晋",
+    "dateLabel": "贞明元年（915年）",
+    "temporal": {
+      "start": {
+        "year": 915,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100379
+    ],
+    "paragraphs": [
+      {
+        "text": "贞明元年（915年），梁廷为削弱天雄军（魏博），将其分为魏、博两镇并更易主帅，魏州将士因之兵变，推小校张彦为首降于晋王李存勖；河北重镇魏博自此归晋，梁在河北的防线大为动摇。",
+        "claimIds": [
+          8200397
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3001002
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100381,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "胡柳陂之战，梁军受挫",
+    "dateLabel": "贞明四年（918年）",
+    "temporal": {
+      "start": {
+        "year": 918,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100380
+    ],
+    "paragraphs": [
+      {
+        "text": "贞明四年（918年），晋王李存勖率大军渡河攻梁，与梁将贺瑰军战于胡柳陂（今山东鄄城西北）；晋军虽破梁军，然大将周德威战死，伤亡甚重，未能乘势灭梁。",
+        "claimIds": [
+          8200398
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000939
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100382,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "梁晋夹河相持于德胜",
+    "dateLabel": "贞明五年至龙德年间（919—921）",
+    "temporal": {
+      "start": {
+        "year": 919,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100381
+    ],
+    "paragraphs": [
+      {
+        "text": "贞明五年（919年）起，晋军于德胜渡夹河筑城，与梁将王彦章等反复争夺，梁晋沿黄河长期对峙；此后数年（龙德年间）战线胶着，梁师屡失锐气而未能扭转河北之颓势。",
+        "claimIds": [
+          8200399
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000941
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100383,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "宠信外戚，疑忌宿将",
+    "dateLabel": "在位期间（913—923）",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100379
+    ],
+    "paragraphs": [
+      {
+        "text": "朱友贞在位，宠信赵岩、张汉杰等外戚，委以枢要；又多疑忌宿将，屡更统帅，如大将刘鄩以见疑赐死，临敌常以段凝等庸懦者居方面，军政渐失其纲。",
+        "claimIds": [
+          8200400
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100384,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "起用王彦章拒唐，中都败没",
+    "dateLabel": "龙德三年（923年）",
+    "temporal": {
+      "start": {
+        "year": 923,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100382
+    ],
+    "paragraphs": [
+      {
+        "text": "龙德三年（923年），晋王李存勖称帝建后唐、改元同光，大举南侵；朱友贞起用老将王彦章为北面招讨使，王彦章连破德胜诸寨，然进至中都（今山东汶上）兵败被擒，不屈遇害，梁之屏障遂破。",
+        "claimIds": [
+          8200401
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000944
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100385,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "开封陷落前命皇甫麟杀己，后梁亡",
+    "dateLabel": "同光元年十月（923年）",
+    "temporal": {
+      "start": {
+        "year": 923,
+        "month": 10,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100384
+    ],
+    "paragraphs": [
+      {
+        "text": "同光元年（923年）十月，后唐军奇取郓州、破中都、直趋开封；朱友贞知事不可为，召控鹤都将皇甫麟，令其断己首，皇甫麟先杀帝而后自刎。朱友贞时年三十六，后梁灭亡。",
+        "claimIds": [
+          8200402
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000944
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100386,
+    "personId": 7001328,
+    "personSlug": "zhu-you-zhen",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "后唐收葬，后世称末帝",
+    "dateLabel": "同光元年（923年）后",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100385
+    ],
+    "paragraphs": [
+      {
+        "text": "后唐庄宗李存勖入开封后，命收朱友贞之尸安葬；朱友贞以亡国之君，后世称“末帝”，未立庙号。",
+        "claimIds": [
+          8200403
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

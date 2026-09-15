@@ -1,6 +1,6 @@
 [
   {
-    "id": "sui-0581-establishment",
+    "id": 3000711,
     "year": 581,
     "date": "开皇元年·二月",
     "title": "杨坚受禅，隋朝建立",
@@ -58,16 +58,16 @@
       "sui",
       "southern-northern-dynasties"
     ],
-    "eventId": 3000711,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001008
-    ]
+    ],
+    "eventSlug": "sui-0581-establishment"
   },
   {
-    "id": "sui-0582-embassy-to-tujue",
+    "id": 3000712,
     "year": 582,
     "date": "隋开皇二年（582年）",
     "title": "隋文帝与突厥和亲",
@@ -120,16 +120,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000712,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001040
-    ]
+    ],
+    "eventSlug": "sui-0582-embassy-to-tujue"
   },
   {
-    "id": "sui-0583-kaihuang-law",
+    "id": 3000713,
     "year": 583,
     "date": "开皇初年·约开皇三年",
     "title": "开皇律令修订，北方制度重新整饬",
@@ -181,16 +181,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000713,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001009
-    ]
+    ],
+    "eventSlug": "sui-0583-kaihuang-law"
   },
   {
-    "id": "sui-0584-guangtong-canal",
+    "id": 3000714,
     "year": 584,
     "date": "开皇四年",
     "title": "宇文恺开凿广通渠，转运关中粮食",
@@ -245,16 +245,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000714,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001012
-    ]
+    ],
+    "eventSlug": "sui-0584-guangtong-canal"
   },
   {
-    "id": "sui-0585-yicang-system",
+    "id": 3000715,
     "year": 585,
     "date": "585年（隋开皇五年五月）",
     "title": "长孙平建议置义仓，隋文帝下诏施行",
@@ -309,16 +309,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000715,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001030,
       7001031
-    ]
+    ],
+    "eventSlug": "sui-0585-yicang-system"
   },
   {
-    "id": "sui-0585-yulin-tuyuhun",
+    "id": 3000716,
     "year": 585,
     "date": "隋开皇五年（585年）",
     "title": "隋文帝定输籍法",
@@ -370,16 +370,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000716,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001009
-    ]
+    ],
+    "eventSlug": "sui-0585-yulin-tuyuhun"
   },
   {
-    "id": "sui-0586-palace-huizu",
+    "id": 3000717,
     "year": 586,
     "date": "隋开皇六年（586年）",
     "title": "隋文帝大兴土木营建新都",
@@ -432,16 +432,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000717,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001012
-    ]
+    ],
+    "eventSlug": "sui-0586-palace-huizu"
   },
   {
-    "id": "sui-0587-western-liang",
+    "id": 3000718,
     "year": 587,
     "date": "开皇七年",
     "title": "隋废西梁，接收江陵",
@@ -499,16 +499,16 @@
       "sui",
       "southern-northern-dynasties"
     ],
-    "eventId": 3000718,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7000911
-    ]
+    ],
+    "eventSlug": "sui-0587-western-liang"
   },
   {
-    "id": "sui-0587-yulin-tuyuhun-first",
+    "id": 3000719,
     "year": 587,
     "date": "隋开皇七年（587年）",
     "title": "隋文帝与突厥和亲，北方稍安",
@@ -548,17 +548,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000719,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001020,
       7001022
-    ]
+    ],
+    "eventSlug": "sui-0587-yulin-tuyuhun-first"
   },
   {
-    "id": "sui-0588-chen-di-captured-detail",
+    "id": 3000720,
     "year": 588,
     "date": "隋开皇八年（588年）三月至十月",
     "title": "隋文帝下诏伐陈并部署九路大军",
@@ -623,7 +623,6 @@
       "sui",
       "southern-northern-dynasties"
     ],
-    "eventId": 3000720,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
@@ -632,10 +631,11 @@
       7001017,
       7001009,
       7001011
-    ]
+    ],
+    "eventSlug": "sui-0588-chen-di-captured-detail"
   },
   {
-    "id": "sui-0589-unification-chen",
+    "id": 3000721,
     "year": 588,
     "date": "开皇九年·正月至二月",
     "title": "隋灭陈，南北再次统一",
@@ -696,7 +696,6 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000721,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
@@ -704,10 +703,11 @@
       7001039,
       7001009,
       7001011
-    ]
+    ],
+    "eventSlug": "sui-0589-unification-chen"
   },
   {
-    "id": "sui-0589-chen-di-captured",
+    "id": 3000722,
     "year": 589,
     "date": "隋开皇九年（589年）",
     "title": "陈后主被擒入长安",
@@ -761,17 +761,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000722,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001011,
       7001038,
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0589-chen-di-captured"
   },
   {
-    "id": "sui-0590-jiangnan-rebellions",
+    "id": 3000723,
     "year": 590,
     "date": "开皇十年十一月",
     "title": "杨素分路平定江南州县反叛",
@@ -828,7 +828,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000723,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
@@ -836,10 +835,11 @@
       7001017,
       7001018,
       7001019
-    ]
+    ],
+    "eventSlug": "sui-0590-jiangnan-rebellions"
   },
   {
-    "id": "sui-0590-jiangnan-settlement",
+    "id": 3000724,
     "year": 590,
     "date": "隋开皇十年（590年）",
     "title": "江南平定后隋朝推行南北一体化政策",
@@ -893,16 +893,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000724,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001017
-    ]
+    ],
+    "eventSlug": "sui-0590-jiangnan-settlement"
   },
   {
-    "id": "sui-0591-yitong-china",
+    "id": 3000725,
     "year": 591,
     "date": "隋开皇十一年（591年）",
     "title": "隋朝统一后南北制度融合",
@@ -954,15 +954,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000725,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038
-    ]
+    ],
+    "eventSlug": "sui-0591-yitong-china"
   },
   {
-    "id": "sui-0592-census-increase",
+    "id": 3000726,
     "year": 592,
     "date": "隋开皇十二年（592年）",
     "title": "隋朝户籍大增，国力鼎盛",
@@ -1013,15 +1013,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000726,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038
-    ]
+    ],
+    "eventSlug": "sui-0592-census-increase"
   },
   {
-    "id": "sui-0593-jiangnan-culture",
+    "id": 3000727,
     "year": 593,
     "date": "隋开皇十三年（593年）",
     "title": "隋朝禁绝南朝艳乐，推行礼乐改革",
@@ -1075,15 +1075,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000727,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038
-    ]
+    ],
+    "eventSlug": "sui-0593-jiangnan-culture"
   },
   {
-    "id": "sui-0594-supply-register",
+    "id": 3000728,
     "year": 594,
     "date": "开皇十四年（594）前后",
     "title": "大索貌阅与输籍法，户籍财政进一步整顿",
@@ -1136,16 +1136,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000728,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001009
-    ]
+    ],
+    "eventSlug": "sui-0594-supply-register"
   },
   {
-    "id": "sui-0595-renshou-palace-completion",
+    "id": 3000729,
     "year": 595,
     "date": "595年",
     "title": "隋文帝幸仁寿宫与离宫政治",
@@ -1200,17 +1200,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000729,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001017,
       7001023
-    ]
+    ],
+    "eventSlug": "sui-0595-renshou-palace-completion"
   },
   {
-    "id": "sui-0596-feng-di-dies",
+    "id": 3000730,
     "year": 596,
     "date": "隋开皇十六年（596年）",
     "title": "隋文帝加强中央集权削弱门阀",
@@ -1261,15 +1261,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000730,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038
-    ]
+    ],
+    "eventSlug": "sui-0596-feng-di-dies"
   },
   {
-    "id": "sui-0597-wendi-paranoia",
+    "id": 3000731,
     "year": 597,
     "date": "隋开皇十七年（597年）",
     "title": "隋文帝猜忌日深，功臣虞庆则史万岁被杀",
@@ -1325,17 +1325,17 @@
     "regimeIds": [
       "sui"
     ],
-    "eventId": 3000731,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001041,
       7001042
-    ]
+    ],
+    "eventSlug": "sui-0597-wendi-paranoia"
   },
   {
-    "id": "sui-0598-goguryeo",
+    "id": 3000732,
     "year": 598,
     "date": "开皇十八年",
     "title": "隋第一次征高句丽失利",
@@ -1388,16 +1388,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000732,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001014
-    ]
+    ],
+    "eventSlug": "sui-0598-goguryeo"
   },
   {
-    "id": "sui-0599-qimin-tujue",
+    "id": 3000733,
     "year": 599,
     "date": "开皇十九年冬",
     "title": "隋朝接纳突利，扶立启民可汗",
@@ -1455,7 +1455,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000733,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
@@ -1464,10 +1463,11 @@
       7001020,
       7001021,
       7001022
-    ]
+    ],
+    "eventSlug": "sui-0599-qimin-tujue"
   },
   {
-    "id": "sui-0600-yangyong-deposed",
+    "id": 3000734,
     "year": 600,
     "date": "开皇二十年十一月",
     "title": "杨坚废杨勇，立杨广为太子",
@@ -1524,7 +1524,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000734,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
@@ -1533,10 +1532,11 @@
       7001039,
       7001023,
       7001017
-    ]
+    ],
+    "eventSlug": "sui-0600-yangyong-deposed"
   },
   {
-    "id": "sui-0601-gaoli-tension",
+    "id": 3000735,
     "year": 601,
     "date": "隋仁寿元年（601年）",
     "title": "高句丽王高元朝隋后归国整军备战",
@@ -1591,16 +1591,16 @@
     "regimeIds": [
       "sui"
     ],
-    "eventId": 3000735,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001043,
       7001038
-    ]
+    ],
+    "eventSlug": "sui-0601-gaoli-tension"
   },
   {
-    "id": "sui-0602-yong-dethroned-preliminary",
+    "id": 3000736,
     "year": 602,
     "date": "隋仁寿二年（602年）",
     "title": "独孤皇后去世与宫廷权力变化",
@@ -1653,17 +1653,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000736,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001038,
       7001023,
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0602-yong-dethroned-preliminary"
   },
   {
-    "id": "sui-0603-yang-yong-death",
+    "id": 3000737,
     "year": 603,
     "date": "隋仁寿三年（603年）",
     "title": "废太子杨勇被杨广矫诏赐死",
@@ -1717,17 +1717,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000737,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001010,
       7001039,
       7001038
-    ]
+    ],
+    "eventSlug": "sui-0603-yang-yong-death"
   },
   {
-    "id": "sui-0604-yangdi-succession",
+    "id": 3000738,
     "year": 604,
     "date": "仁寿四年·七月",
     "title": "杨广即位，隋进入炀帝时期",
@@ -1780,17 +1780,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000738,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001038,
       7001010
-    ]
+    ],
+    "eventSlug": "sui-0604-yangdi-succession"
   },
   {
-    "id": "sui-0605-grand-canal",
+    "id": 3000739,
     "year": 604,
     "date": "大业元年起",
     "title": "通济渠等运河工程展开",
@@ -1851,16 +1851,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000739,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001012
-    ]
+    ],
+    "eventSlug": "sui-0605-grand-canal"
   },
   {
-    "id": "sui-0605-dongdu",
+    "id": 3000740,
     "year": 605,
     "date": "大业元年",
     "title": "营建东都洛阳",
@@ -1913,16 +1913,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000740,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001012
-    ]
+    ],
+    "eventSlug": "sui-0605-dongdu"
   },
   {
-    "id": "sui-0606-yangdi-expedition-tuyuhun-second",
+    "id": 3000741,
     "year": 606,
     "date": "隋大业二年（606年）",
     "title": "隋炀帝在洛阳大会各国使臣",
@@ -1974,16 +1974,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000741,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001034
-    ]
+    ],
+    "eventSlug": "sui-0606-yangdi-expedition-tuyuhun-second"
   },
   {
-    "id": "sui-0607-jun-county-reform",
+    "id": 3000742,
     "year": 607,
     "date": "大业三年",
     "title": "隋炀帝改州为郡，调整地方官名",
@@ -2036,15 +2036,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000742,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0607-jun-county-reform"
   },
   {
-    "id": "sui-0607-yulin-qimin-audience",
+    "id": 3000743,
     "year": 607,
     "date": "607年",
     "title": "隋炀帝巡幸榆林与启民可汗迎谒",
@@ -2101,17 +2101,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000743,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001036,
       7001020,
       7001037
-    ]
+    ],
+    "eventSlug": "sui-0607-yulin-qimin-audience"
   },
   {
-    "id": "sui-0608-tuyuhun",
+    "id": 3000744,
     "year": 608,
     "date": "大业四年",
     "title": "隋军进攻吐谷浑，河湟与西域通道重组",
@@ -2164,16 +2164,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000744,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001013
-    ]
+    ],
+    "eventSlug": "sui-0608-tuyuhun"
   },
   {
-    "id": "sui-0609-liuqiu-contact",
+    "id": 3000745,
     "year": 609,
     "date": "隋大业五年（609年）",
     "title": "隋炀帝遣朱宽入海求访异俗，抵达流求",
@@ -2226,15 +2226,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000745,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0609-liuqiu-contact"
   },
   {
-    "id": "sui-0609-yangdi-hexi-tour",
+    "id": 3000746,
     "year": 609,
     "date": "609年",
     "title": "隋炀帝西巡河西与吐谷浑归附",
@@ -2292,7 +2292,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000746,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
@@ -2300,10 +2299,11 @@
       7001033,
       7001034,
       7001035
-    ]
+    ],
+    "eventSlug": "sui-0609-yangdi-hexi-tour"
   },
   {
-    "id": "sui-0610-dongdu-grand-canal",
+    "id": 3000747,
     "year": 610,
     "date": "隋大业六年（610年）",
     "title": "通济渠邗沟全部贯通",
@@ -2357,16 +2357,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000747,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001012
-    ]
+    ],
+    "eventSlug": "sui-0610-dongdu-grand-canal"
   },
   {
-    "id": "sui-0610-liuqiu-expedition",
+    "id": 3000748,
     "year": 610,
     "date": "大业六年春",
     "title": "陈棱率舟师至流求，掠还俘获",
@@ -2422,17 +2422,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000748,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001024,
       7001025
-    ]
+    ],
+    "eventSlug": "sui-0610-liuqiu-expedition"
   },
   {
-    "id": "sui-0611-wangbo-uprising",
+    "id": 3000749,
     "year": 611,
     "date": "大业七年春",
     "title": "王薄据长白山起兵，作《无向辽东浪死歌》",
@@ -2487,16 +2487,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000749,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001026
-    ]
+    ],
+    "eventSlug": "sui-0611-wangbo-uprising"
   },
   {
-    "id": "sui-0612-gaoli-first",
+    "id": 3000750,
     "year": 611,
     "date": "大业八年",
     "title": "第一次征高句丽，隋军围辽东而退",
@@ -2555,16 +2555,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000750,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001014
-    ]
+    ],
+    "eventSlug": "sui-0612-gaoli-first"
   },
   {
-    "id": "sui-0612-yang-xuangan-second",
+    "id": 3000751,
     "year": 612,
     "date": "隋大业八年（612年）",
     "title": "隋军征高句丽惨败于萨水",
@@ -2618,16 +2618,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000751,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001044
-    ]
+    ],
+    "eventSlug": "sui-0612-yang-xuangan-second"
   },
   {
-    "id": "sui-0613-yangxuangan",
+    "id": 3000752,
     "year": 613,
     "date": "大业九年",
     "title": "杨玄感起兵，隋军征高句丽期间爆发内乱",
@@ -2682,16 +2682,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000752,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001015,
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0613-yangxuangan"
   },
   {
-    "id": "sui-0614-gaoli-third-peace",
+    "id": 3000753,
     "year": 614,
     "date": "隋大业十年（614年）",
     "title": "第三次征高句丽以和议收场",
@@ -2750,16 +2750,16 @@
     "regimeIds": [
       "sui"
     ],
-    "eventId": 3000753,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001014
-    ]
+    ],
+    "eventSlug": "sui-0614-gaoli-third-peace"
   },
   {
-    "id": "sui-0615-yanmen-siege",
+    "id": 3000754,
     "year": 615,
     "date": "大业十一年八月",
     "title": "始毕可汗围雁门，隋炀帝突围南返",
@@ -2815,7 +2815,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000754,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
@@ -2823,10 +2822,11 @@
       7001027,
       7001028,
       7001029
-    ]
+    ],
+    "eventSlug": "sui-0615-yanmen-siege"
   },
   {
-    "id": "sui-0616-wagang",
+    "id": 3000755,
     "year": 616,
     "date": "大业十二年",
     "title": "瓦岗军壮大，隋末群雄格局成形",
@@ -2880,16 +2880,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000755,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001005,
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0616-wagang"
   },
   {
-    "id": "sui-0618-jiangdu-coup",
+    "id": 3000756,
     "year": 616,
     "date": "大业十四年·三月",
     "title": "江都政变，宇文化及弑杀杨广",
@@ -2947,16 +2947,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000756,
     "dynastyId": 1000009,
     "periodId": 2000032,
     "peopleIds": [
       7001039,
       7001016
-    ]
+    ],
+    "eventSlug": "sui-0618-jiangdu-coup"
   },
   {
-    "id": "sui-0617-changan",
+    "id": 3000757,
     "year": 617,
     "date": "义宁元年十一月",
     "title": "李渊攻入长安，拥立杨侑",
@@ -3009,16 +3009,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000757,
     "dynastyId": 1000009,
     "periodId": 2000033,
     "peopleIds": [
       7001002,
       7001003
-    ]
+    ],
+    "eventSlug": "sui-0617-changan"
   },
   {
-    "id": "sui-0617-liyuan-jinyang",
+    "id": 3000758,
     "year": 617,
     "date": "大业十三年",
     "title": "李渊晋阳起兵，向长安推进",
@@ -3078,7 +3078,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000758,
     "dynastyId": 1000009,
     "periodId": 2000033,
     "peopleIds": [
@@ -3087,10 +3086,11 @@
       7001046,
       7001061,
       7001050
-    ]
+    ],
+    "eventSlug": "sui-0617-liyuan-jinyang"
   },
   {
-    "id": "sui-0617-wagang-luokou",
+    "id": 3000759,
     "year": 617,
     "date": "大业十三年春",
     "title": "瓦岗军夺取洛口仓，李密称魏公",
@@ -3147,16 +3147,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000759,
     "dynastyId": 1000009,
     "periodId": 2000033,
     "peopleIds": [
       7001005,
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0617-wagang-luokou"
   },
   {
-    "id": "sui-0618-luoyang-court",
+    "id": 3000760,
     "year": 618,
     "date": "义宁二年至皇泰元年",
     "title": "洛阳隋廷延续，王世充控制东都",
@@ -3208,16 +3208,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000760,
     "dynastyId": 1000009,
     "periodId": 2000033,
     "peopleIds": [
       7001004,
       7001006
-    ]
+    ],
+    "eventSlug": "sui-0618-luoyang-court"
   },
   {
-    "id": "sui-0618-yuwen-north",
+    "id": 3000761,
     "year": 618,
     "date": "大业十四年夏秋",
     "title": "宇文化及挟江都军北上，隋末力量再分流",
@@ -3270,16 +3270,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000761,
     "dynastyId": 1000009,
     "periodId": 2000033,
     "peopleIds": [
       7001016,
       7001039
-    ]
+    ],
+    "eventSlug": "sui-0618-yuwen-north"
   },
   {
-    "id": "sui-0581-lihou-lichu",
+    "id": 3000762,
     "year": 581,
     "date": "开皇元年（581年）",
     "temporal": {
@@ -3332,16 +3332,16 @@
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     },
-    "eventId": 3000762,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001023,
       7001010
-    ]
+    ],
+    "eventSlug": "sui-0581-lihou-lichu"
   },
   {
-    "id": "sui-0601-qimin-kehan-ru-sui",
+    "id": 3000763,
     "year": 601,
     "date": "仁寿元年（601年）",
     "temporal": {
@@ -3394,12 +3394,12 @@
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     },
-    "eventId": 3000763,
     "dynastyId": 1000009,
     "periodId": 2000031,
     "peopleIds": [
       7001020,
       7001022
-    ]
+    ],
+    "eventSlug": "sui-0601-qimin-kehan-ru-sui"
   }
 ]

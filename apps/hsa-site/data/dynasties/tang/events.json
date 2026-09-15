@@ -1,6 +1,6 @@
 [
   {
-    "id": "tang-0618-establishment",
+    "id": 3000764,
     "year": 618,
     "date": "武德元年 · 五月",
     "title": "李渊受禅，唐朝建立",
@@ -57,7 +57,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000764,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -67,10 +66,11 @@
       7001047,
       7001046,
       7001048
-    ]
+    ],
+    "eventSlug": "tang-0618-establishment"
   },
   {
-    "id": "tang-0618-gao-kaidao-proclaims-yan",
+    "id": 3000765,
     "regimeIds": [
       "yan-gaokaidao"
     ],
@@ -133,7 +133,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000765,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -141,10 +140,11 @@
       7001158,
       7001159,
       7001160
-    ]
+    ],
+    "eventSlug": "tang-0618-gao-kaidao-proclaims-yan"
   },
   {
-    "id": "tang-0618-li-mi",
+    "id": 3000766,
     "year": 618,
     "date": "武德元年 · 十二月",
     "title": "李密归唐后出关，被盛彦师截杀",
@@ -199,7 +199,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000766,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -207,10 +206,11 @@
       7001054,
       7001006,
       7001055
-    ]
+    ],
+    "eventSlug": "tang-0618-li-mi"
   },
   {
-    "id": "tang-0618-qianshuiyuan",
+    "id": 3000767,
     "year": 618,
     "date": "武德元年 · 七月",
     "title": "浅水原初战，唐军败退",
@@ -264,7 +264,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000767,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -272,10 +271,11 @@
       7001046,
       7001050,
       7001051
-    ]
+    ],
+    "eventSlug": "tang-0618-qianshuiyuan"
   },
   {
-    "id": "tang-0618-xue-rengao",
+    "id": 3000768,
     "year": 618,
     "date": "武德元年 · 十一月",
     "title": "薛仁杲降，陇右战事暂定",
@@ -328,17 +328,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000768,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001052,
       7001046,
       7001053
-    ]
+    ],
+    "eventSlug": "tang-0618-xue-rengao"
   },
   {
-    "id": "tang-0619-baibi",
+    "id": 3000769,
     "year": 619,
     "date": "武德二年 · 十一月—620年春",
     "title": "唐军进驻柏壁，切断宋金刚补给",
@@ -397,17 +397,17 @@
     },
     "afterEventIds": [],
     "major": false,
-    "eventId": 3000769,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001046,
       7001060,
       7001062
-    ]
+    ],
+    "eventSlug": "tang-0619-baibi"
   },
   {
-    "id": "tang-0619-li-gui",
+    "id": 3000770,
     "year": 619,
     "date": "武德二年 · 四月",
     "title": "李轨被执，河西归唐",
@@ -460,17 +460,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000770,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001056,
       7001057,
       7001058
-    ]
+    ],
+    "eventSlug": "tang-0619-li-gui"
   },
   {
-    "id": "tang-0619-li-zitong-proclaims-wu",
+    "id": 3000771,
     "regimeIds": [
       "wu-lizitong"
     ],
@@ -536,7 +536,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000771,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -548,10 +547,11 @@
       7001164,
       7001165,
       7001166
-    ]
+    ],
+    "eventSlug": "tang-0619-li-zitong-proclaims-wu"
   },
   {
-    "id": "tang-0619-liu-wuzhou",
+    "id": 3000772,
     "year": 619,
     "date": "武德二年 · 五月—九月",
     "title": "刘武周南下，唐失晋阳与晋南",
@@ -606,7 +606,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000772,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -614,10 +613,11 @@
       7001060,
       7001061,
       7001048
-    ]
+    ],
+    "eventSlug": "tang-0619-liu-wuzhou"
   },
   {
-    "id": "tang-0619-wang-shichong",
+    "id": 3000773,
     "year": 619,
     "date": "武德二年 · 四月",
     "title": "王世充废杨侗，在洛阳称帝",
@@ -669,16 +669,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000773,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001006,
       7001004
-    ]
+    ],
+    "eventSlug": "tang-0619-wang-shichong"
   },
   {
-    "id": "tang-0620-hedong",
+    "id": 3000774,
     "year": 620,
     "date": "武德三年 · 四月",
     "title": "宋金刚北撤，唐收复河东",
@@ -732,7 +732,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000774,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -740,10 +739,11 @@
       7001059,
       7001046,
       7001062
-    ]
+    ],
+    "eventSlug": "tang-0620-hedong"
   },
   {
-    "id": "tang-0620-liu-wuzhou-defeat",
+    "id": 3000775,
     "year": 620,
     "date": "唐武德三年（620年）",
     "title": "刘武周败亡，突厥杀之",
@@ -799,17 +799,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000775,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001059,
       7001060,
       7001046
-    ]
+    ],
+    "eventSlug": "tang-0620-liu-wuzhou-defeat"
   },
   {
-    "id": "tang-0620-luoyang",
+    "id": 3000776,
     "year": 620,
     "date": "武德三年 · 七月—十二月",
     "title": "李世民东征，包围洛阳",
@@ -862,17 +862,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000776,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001046,
       7001006,
       7001063
-    ]
+    ],
+    "eventSlug": "tang-0620-luoyang"
   },
   {
-    "id": "tang-0621-dou-jiande",
+    "id": 3000777,
     "year": 621,
     "date": "武德四年 · 二月—三月",
     "title": "窦建德西援洛阳，李世民转守虎牢",
@@ -926,7 +926,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000777,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -934,10 +933,11 @@
       7001046,
       7001063,
       7001048
-    ]
+    ],
+    "eventSlug": "tang-0621-dou-jiande"
   },
   {
-    "id": "tang-0621-hulao",
+    "id": 3000778,
     "year": 621,
     "date": "武德四年 · 五月",
     "title": "虎牢之战，窦建德被俘",
@@ -993,7 +993,6 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000778,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -1002,10 +1001,11 @@
       7001006,
       7001065,
       7001066
-    ]
+    ],
+    "eventSlug": "tang-0621-hulao"
   },
   {
-    "id": "tang-0621-liu-heita-first",
+    "id": 3000779,
     "year": 621,
     "date": "武德四年七月—武德五年正月",
     "title": "刘黑闼首次起兵，河北州县再度易手",
@@ -1057,16 +1057,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000779,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001068,
       7001064
-    ]
+    ],
+    "eventSlug": "tang-0621-liu-heita-first"
   },
   {
-    "id": "tang-0621-xiao-xian",
+    "id": 3000780,
     "year": 621,
     "date": "武德四年 · 九月—十月",
     "title": "李靖顺江东进，萧铣在江陵投降",
@@ -1120,17 +1120,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000780,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001069,
       7001070,
       7001071
-    ]
+    ],
+    "eventSlug": "tang-0621-xiao-xian"
   },
   {
-    "id": "tang-0621-zheng-xia-end",
+    "id": 3000781,
     "year": 621,
     "date": "武德四年 · 五月—七月",
     "title": "王世充降唐，郑与夏政权结束",
@@ -1183,17 +1183,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000781,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001006,
       7001064,
       7001067
-    ]
+    ],
+    "eventSlug": "tang-0621-zheng-xia-end"
   },
   {
-    "id": "tang-0622-li-xia-detail",
+    "id": 3000782,
     "year": 622,
     "date": "唐武德五年（622年）",
     "title": "唐平李子通，吴政权灭亡",
@@ -1248,17 +1248,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000782,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001161,
       7001070,
       7001069
-    ]
+    ],
+    "eventSlug": "tang-0622-li-xia-detail"
   },
   {
-    "id": "tang-0622-lin-shihong-flees-ancheng",
+    "id": 3000783,
     "regimeIds": [
       "chu-linshihong"
     ],
@@ -1321,7 +1321,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000783,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -1330,10 +1329,11 @@
       7001169,
       7001170,
       7001171
-    ]
+    ],
+    "eventSlug": "tang-0622-lin-shihong-flees-ancheng"
   },
   {
-    "id": "tang-0622-liu-heita-end",
+    "id": 3000784,
     "year": 622,
     "date": "武德五年 · 十二月",
     "title": "李建成平定河北，刘黑闼被杀",
@@ -1386,17 +1386,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000784,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001047,
       7001068,
       7001074
-    ]
+    ],
+    "eventSlug": "tang-0622-liu-heita-end"
   },
   {
-    "id": "tang-0622-liu-heita-second",
+    "id": 3000785,
     "year": 622,
     "date": "武德五年 · 六月—十二月",
     "title": "刘黑闼借突厥兵第二次进入河北",
@@ -1451,7 +1451,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000785,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -1459,10 +1458,11 @@
       7001072,
       7001047,
       7001073
-    ]
+    ],
+    "eventSlug": "tang-0622-liu-heita-second"
   },
   {
-    "id": "tang-0622-mingshui",
+    "id": 3000786,
     "year": 622,
     "date": "武德五年 · 三月",
     "title": "洺水决战，刘黑闼败走突厥",
@@ -1514,16 +1514,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000786,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001046,
       7001068
-    ]
+    ],
+    "eventSlug": "tang-0622-mingshui"
   },
   {
-    "id": "tang-0623-fu-gongshi",
+    "id": 3000787,
     "year": 623,
     "date": "武德六年 · 八月",
     "title": "辅公祏据丹阳起兵",
@@ -1577,17 +1577,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000787,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001075,
       7001076,
       7001070
-    ]
+    ],
+    "eventSlug": "tang-0623-fu-gongshi"
   },
   {
-    "id": "tang-0624-danyang",
+    "id": 3000788,
     "year": 624,
     "date": "武德七年 · 三月",
     "title": "唐军攻入丹阳，辅公祏败亡",
@@ -1641,17 +1641,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000788,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001070,
       7001069,
       7001075
-    ]
+    ],
+    "eventSlug": "tang-0624-danyang"
   },
   {
-    "id": "tang-0624-wude-code",
+    "id": 3000789,
     "year": 624,
     "date": "武德七年",
     "title": "《武德律》颁行，律令体系落地",
@@ -1700,13 +1700,13 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000789,
     "dynastyId": 1000010,
     "periodId": 2000034,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "tang-0624-wude-code"
   },
   {
-    "id": "tang-0624-yang-wengan",
+    "id": 3000790,
     "year": 624,
     "date": "武德七年 · 六月",
     "title": "杨文干事件牵动东宫与秦王府",
@@ -1759,7 +1759,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000790,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -1767,10 +1766,11 @@
       7001047,
       7001002,
       7001046
-    ]
+    ],
+    "eventSlug": "tang-0624-yang-wengan"
   },
   {
-    "id": "tang-0625-turks",
+    "id": 3000791,
     "year": 625,
     "date": "武德八年 · 七月—八月",
     "title": "东突厥连续进入河东、关中北部",
@@ -1826,7 +1826,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000791,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -1834,10 +1833,11 @@
       7001007,
       7001046,
       7001048
-    ]
+    ],
+    "eventSlug": "tang-0625-turks"
   },
   {
-    "id": "tang-0626-taizong",
+    "id": 3000792,
     "year": 626,
     "date": "武德九年 · 六月—八月",
     "title": "李世民立为太子并即皇帝位",
@@ -1890,17 +1890,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000792,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001046,
       7001002,
       7001073
-    ]
+    ],
+    "eventSlug": "tang-0626-taizong"
   },
   {
-    "id": "tang-0626-wei-river",
+    "id": 3000793,
     "year": 626,
     "date": "武德九年 · 八月",
     "title": "突厥进抵渭水，便桥会盟",
@@ -1954,17 +1954,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000793,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
       7001046,
       7001078,
       7001007
-    ]
+    ],
+    "eventSlug": "tang-0626-wei-river"
   },
   {
-    "id": "tang-0626-xuanwumen",
+    "id": 3000794,
     "year": 626,
     "date": "武德九年 · 六月初四",
     "title": "玄武门之变",
@@ -2022,7 +2022,6 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "eventId": 3000794,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -2032,10 +2031,11 @@
       7001048,
       7001079,
       7001062
-    ]
+    ],
+    "eventSlug": "tang-0626-xuanwumen"
   },
   {
-    "id": "tang-0630-eastern-tujue",
+    "id": 3000795,
     "year": 626,
     "date": "贞观四年",
     "title": "东突厥败亡，颉利可汗被擒",
@@ -2097,7 +2097,6 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000795,
     "dynastyId": 1000010,
     "periodId": 2000034,
     "peopleIds": [
@@ -2105,10 +2104,11 @@
       7001069,
       7001078,
       7001007
-    ]
+    ],
+    "eventSlug": "tang-0630-eastern-tujue"
   },
   {
-    "id": "tang-0627-wei-zheng-remonstrance",
+    "id": 3000796,
     "year": 627,
     "date": "贞观元年",
     "title": "李世民任魏征谏官，设政事堂问政",
@@ -2165,7 +2165,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000796,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2173,10 +2172,11 @@
       7001073,
       7001113,
       7001114
-    ]
+    ],
+    "eventSlug": "tang-0627-wei-zheng-remonstrance"
   },
   {
-    "id": "tang-0627-zhenguan",
+    "id": 3000797,
     "year": 627,
     "date": "贞观元年至贞观四年（627—630年）",
     "title": "贞观之治：轻徭薄赋与任贤纳谏",
@@ -2238,7 +2238,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000797,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2246,10 +2245,11 @@
       7001073,
       7001113,
       7001114
-    ]
+    ],
+    "eventSlug": "tang-0627-zhenguan"
   },
   {
-    "id": "tang-0628-liang-luoren-kills-shidu",
+    "id": 3000798,
     "regimeIds": [
       "liang-shidu"
     ],
@@ -2315,7 +2315,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000798,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2327,10 +2326,11 @@
       7001177,
       7001078,
       7001178
-    ]
+    ],
+    "eventSlug": "tang-0628-liang-luoren-kills-shidu"
   },
   {
-    "id": "tang-0630-turkic-settle",
+    "id": 3000799,
     "year": 630,
     "date": "贞观四年（630年）",
     "title": "唐廷安置突厥降众于河北",
@@ -2386,7 +2386,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000799,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2394,10 +2393,11 @@
       7001289,
       7001073,
       7001069
-    ]
+    ],
+    "eventSlug": "tang-0630-turkic-settle"
   },
   {
-    "id": "tang-0635-ashina-she-er",
+    "id": 3000800,
     "year": 635,
     "date": "唐贞观九年（635年）",
     "title": "阿史那社尔率众归唐，后成唐名将",
@@ -2451,16 +2451,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000800,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001119,
       7001046
-    ]
+    ],
+    "eventSlug": "tang-0635-ashina-she-er"
   },
   {
-    "id": "tang-0635-tuyuhun",
+    "id": 3000801,
     "year": 635,
     "date": "贞观九年",
     "title": "唐军击破吐谷浑，河湟边防再调整",
@@ -2513,16 +2513,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000801,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001069,
       7001013
-    ]
+    ],
+    "eventSlug": "tang-0635-tuyuhun"
   },
   {
-    "id": "tang-0637-feudal-prefectures",
+    "id": 3000802,
     "year": 637,
     "date": "贞观十一年",
     "title": "李世民分封功臣宗室为世袭刺史",
@@ -2577,17 +2577,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000802,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001046,
       7001079,
       7001073
-    ]
+    ],
+    "eventSlug": "tang-0637-feudal-prefectures"
   },
   {
-    "id": "tang-0638-songzhou-night-counterattack",
+    "id": 3000803,
     "year": 638,
     "date": "贞观十二年九月（638年）",
     "title": "牛进达夜袭松州击退吐蕃",
@@ -2646,7 +2646,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000803,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2654,10 +2653,11 @@
       7001095,
       7001202,
       7001111
-    ]
+    ],
+    "eventSlug": "tang-0638-songzhou-night-counterattack"
   },
   {
-    "id": "tang-0640-gaochang",
+    "id": 3000804,
     "year": 640,
     "date": "贞观十四年",
     "title": "唐灭高昌，西州设置与西域经营展开",
@@ -2711,16 +2711,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000804,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001095,
       7001080
-    ]
+    ],
+    "eventSlug": "tang-0640-gaochang"
   },
   {
-    "id": "tang-0640-xi-duhu",
+    "id": 3000805,
     "year": 640,
     "date": "贞观十四年（640年）",
     "title": "唐置安西都护府于西州",
@@ -2776,17 +2776,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000805,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001095,
       7001203,
       7001080
-    ]
+    ],
+    "eventSlug": "tang-0640-xi-duhu"
   },
   {
-    "id": "tang-0641-wencheng",
+    "id": 3000806,
     "year": 641,
     "date": "贞观十五年正月",
     "title": "文成公主入吐蕃，唐蕃建立婚盟",
@@ -2840,17 +2840,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000806,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001046,
       7001110,
       7001111
-    ]
+    ],
+    "eventSlug": "tang-0641-wencheng"
   },
   {
-    "id": "tang-0643-chengqian-plot",
+    "id": 3000807,
     "year": 643,
     "date": "贞观十七年四月",
     "title": "李承乾谋变败露，李世民改立李治",
@@ -2906,7 +2906,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000807,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2914,10 +2913,11 @@
       7001115,
       7001081,
       7001095
-    ]
+    ],
+    "eventSlug": "tang-0643-chengqian-plot"
   },
   {
-    "id": "tang-0644-yenqi-night-capture",
+    "id": 3000808,
     "year": 644,
     "date": "贞观十八年九月至十月（644年）",
     "title": "郭孝恪夜渡焉耆擒突骑支",
@@ -2978,7 +2978,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000808,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -2988,10 +2987,11 @@
       7001205,
       7001206,
       7001207
-    ]
+    ],
+    "eventSlug": "tang-0644-yenqi-night-capture"
   },
   {
-    "id": "tang-0645-goguryeo-first",
+    "id": 3000809,
     "year": 645,
     "date": "贞观十九年",
     "title": "太宗征高句丽，安市城防守使唐军退兵",
@@ -3044,16 +3044,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000809,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001046,
       7001084
-    ]
+    ],
+    "eventSlug": "tang-0645-goguryeo-first"
   },
   {
-    "id": "tang-0646-xueyantuo-collapse",
+    "id": 3000810,
     "year": 646,
     "date": "贞观二十年",
     "title": "唐军击散薛延陀，夷男部众归附",
@@ -3111,7 +3111,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000810,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -3120,10 +3119,11 @@
       7001117,
       7001118,
       7001119
-    ]
+    ],
+    "eventSlug": "tang-0646-xueyantuo-collapse"
   },
   {
-    "id": "tang-0648-gaozong-crown",
+    "id": 3000811,
     "year": 648,
     "date": "唐贞观二十二年（648年）",
     "title": "唐高宗李治被立为太子，贞观后期继承安排确定",
@@ -3178,7 +3178,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000811,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
@@ -3186,10 +3185,11 @@
       7001081,
       7001079,
       7001122
-    ]
+    ],
+    "eventSlug": "tang-0648-gaozong-crown"
   },
   {
-    "id": "tang-0649-taizong-gaozong",
+    "id": 3000812,
     "year": 649,
     "date": "贞观二十三年",
     "title": "太宗崩，李治即位",
@@ -3241,16 +3241,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000812,
     "dynastyId": 1000010,
     "periodId": 2000035,
     "peopleIds": [
       7001046,
       7001081
-    ]
+    ],
+    "eventSlug": "tang-0649-taizong-gaozong"
   },
   {
-    "id": "tang-0655-wu-zhao-empress",
+    "id": 3000813,
     "year": 655,
     "date": "永徽六年十月",
     "title": "高宗废王皇后，册立武昭仪为皇后",
@@ -3308,7 +3308,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000813,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -3318,10 +3317,11 @@
       7001121,
       7001122,
       7001079
-    ]
+    ],
+    "eventSlug": "tang-0655-wu-zhao-empress"
   },
   {
-    "id": "tang-0655-zhangsun-exiled",
+    "id": 3000814,
     "year": 655,
     "date": "永徽六年—显庆四年（655—659年）",
     "title": "长孙无忌被贬自尽，关陇贵族失势",
@@ -3382,7 +3382,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000814,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -3391,10 +3390,11 @@
       7001290,
       7001086,
       7001081
-    ]
+    ],
+    "eventSlug": "tang-0655-zhangsun-exiled"
   },
   {
-    "id": "tang-0657-western-turkic",
+    "id": 3000815,
     "year": 657,
     "date": "显庆二年",
     "title": "唐军击破西突厥，西域都护体系扩展",
@@ -3447,16 +3447,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000815,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001082,
       7001081
-    ]
+    ],
+    "eventSlug": "tang-0657-western-turkic"
   },
   {
-    "id": "tang-0660-baekje-sabi-capture",
+    "id": 3000816,
     "year": 660,
     "date": "显庆五年七月（660年）",
     "title": "苏定方攻陷百济泗沘",
@@ -3517,7 +3517,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000816,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -3527,10 +3526,11 @@
       7001210,
       7001211,
       7001212
-    ]
+    ],
+    "eventSlug": "tang-0660-baekje-sabi-capture"
   },
   {
-    "id": "tang-0663-baekgang",
+    "id": 3000817,
     "year": 663,
     "date": "龙朔三年八月",
     "title": "白江口之战，百济复国运动失败",
@@ -3584,16 +3584,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000817,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001081,
       7001082
-    ]
+    ],
+    "eventSlug": "tang-0663-baekgang"
   },
   {
-    "id": "tang-0664-wu-regency",
+    "id": 3000818,
     "year": 664,
     "date": "麟德元年（664年）",
     "title": "武则天开始参与朝政，二圣临朝",
@@ -3647,17 +3647,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000818,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001086,
       7001081,
       7001291
-    ]
+    ],
+    "eventSlug": "tang-0664-wu-regency"
   },
   {
-    "id": "tang-0668-goguryeo-end",
+    "id": 3000819,
     "year": 668,
     "date": "总章元年",
     "title": "高句丽中央政权终结",
@@ -3711,16 +3711,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000819,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001083,
       7001084
-    ]
+    ],
+    "eventSlug": "tang-0668-goguryeo-end"
   },
   {
-    "id": "tang-0670-dafeichuan-defeat",
+    "id": 3000820,
     "year": 670,
     "date": "咸亨元年",
     "title": "薛仁贵兵败大非川，唐军失青海前线",
@@ -3777,7 +3777,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000820,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -3785,10 +3784,11 @@
       7001123,
       7001124,
       7001125
-    ]
+    ],
+    "eventSlug": "tang-0670-dafeichuan-defeat"
   },
   {
-    "id": "tang-0675-li-hong",
+    "id": 3000821,
     "year": 675,
     "date": "上元二年（675年）",
     "title": "太子李弘暴卒，时人疑武后鸩杀",
@@ -3842,17 +3842,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000821,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001292,
       7001086,
       7001081
-    ]
+    ],
+    "eventSlug": "tang-0675-li-hong"
   },
   {
-    "id": "tang-0679-pei-xingjian-captures-western-turks",
+    "id": 3000822,
     "year": 679,
     "date": "调露元年九月壬午（679年）",
     "title": "裴行俭擒阿史那都支与李遮匐",
@@ -3912,7 +3912,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000822,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -3921,10 +3920,11 @@
       7001214,
       7001215,
       7001216
-    ]
+    ],
+    "eventSlug": "tang-0679-pei-xingjian-captures-western-turks"
   },
   {
-    "id": "tang-0680-li-xian",
+    "id": 3000823,
     "year": 680,
     "date": "调露二年（680年）",
     "title": "太子李贤被废为庶人",
@@ -3979,7 +3979,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000823,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -3987,10 +3986,11 @@
       7001086,
       7001081,
       7001126
-    ]
+    ],
+    "eventSlug": "tang-0680-li-xian"
   },
   {
-    "id": "tang-0682-second-turkic-restoration",
+    "id": 3000824,
     "year": 682,
     "date": "永淳元年（682年）",
     "title": "骨咄禄据黑沙城复立突厥",
@@ -4045,17 +4045,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000824,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001154,
       7001155,
       7001156
-    ]
+    ],
+    "eventSlug": "tang-0682-second-turkic-restoration"
   },
   {
-    "id": "tang-0683-gaozong-succession",
+    "id": 3000825,
     "year": 683,
     "date": "弘道元年十二月",
     "title": "高宗去世，李显继位而武后临朝",
@@ -4110,17 +4110,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000825,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001081,
       7001126,
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0683-gaozong-succession"
   },
   {
-    "id": "tang-0683-gaozong-testament",
+    "id": 3000826,
     "year": 683,
     "date": "弘道元年（683年）",
     "title": "唐高宗遗诏令军国大事兼取天后进止",
@@ -4175,17 +4175,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000826,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001081,
       7001086,
       7001126
-    ]
+    ],
+    "eventSlug": "tang-0683-gaozong-testament"
   },
   {
-    "id": "tang-0684-xu-jingye",
+    "id": 3000827,
     "year": 684,
     "date": "光宅元年",
     "title": "徐敬业起兵，武后政局遭遇反弹",
@@ -4239,16 +4239,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000827,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001085,
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0684-xu-jingye"
   },
   {
-    "id": "tang-0684-zhongzong-deposed",
+    "id": 3000828,
     "year": 684,
     "date": "嗣圣元年（684年）",
     "title": "武则天废中宗为庐陵王",
@@ -4304,7 +4304,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000828,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -4312,10 +4311,11 @@
       7001086,
       7001223,
       7001133
-    ]
+    ],
+    "eventSlug": "tang-0684-zhongzong-deposed"
   },
   {
-    "id": "tang-0685-wu-cruel",
+    "id": 3000829,
     "year": 685,
     "date": "垂拱元年—天授元年（685—690年）",
     "title": "武则天任用酷吏，大兴告密之风",
@@ -4376,15 +4376,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000829,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0685-wu-cruel"
   },
   {
-    "id": "tang-0689-wei-daijia-yishijiahe-defeat",
+    "id": 3000830,
     "year": 689,
     "date": "永昌元年七月（689年）",
     "title": "韦待价进军寅识迦河败于吐蕃",
@@ -4441,16 +4441,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000830,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001217,
       7001218
-    ]
+    ],
+    "eventSlug": "tang-0689-wei-daijia-yishijiahe-defeat"
   },
   {
-    "id": "tang-0690-wu-bureaucracy",
+    "id": 3000831,
     "year": 690,
     "date": "天授元年—长寿元年（690—692年）",
     "title": "武则天改官制，以周代唐",
@@ -4509,15 +4509,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000831,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0690-wu-bureaucracy"
   },
   {
-    "id": "tang-0690-wuzhou",
+    "id": 3000832,
     "year": 690,
     "date": "天授元年",
     "title": "武则天称帝，国号改为周",
@@ -4569,15 +4569,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000832,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0690-wuzhou"
   },
   {
-    "id": "tang-0691-di-renjie",
+    "id": 3000833,
     "year": 691,
     "date": "天授二年（691年）",
     "title": "狄仁杰拜相，武周良相",
@@ -4630,16 +4630,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000833,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001294,
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0691-di-renjie"
   },
   {
-    "id": "tang-0692-ansi-four-garrisons",
+    "id": 3000834,
     "year": 692,
     "date": "长寿元年",
     "title": "王孝杰收复龟兹，武周复置安西四镇",
@@ -4695,16 +4695,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000834,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001086,
       7001127
-    ]
+    ],
+    "eventSlug": "tang-0692-ansi-four-garrisons"
   },
   {
-    "id": "tang-0692-wu-exam",
+    "id": 3000835,
     "year": 692,
     "date": "长寿元年（692年）",
     "title": "武则天推行殿试与武举",
@@ -4757,15 +4757,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000835,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0692-wu-exam"
   },
   {
-    "id": "tang-0696-khitan-rebellion",
+    "id": 3000836,
     "year": 696,
     "date": "万岁通天元年",
     "title": "李尽忠、孙万荣起兵攻陷营州",
@@ -4824,7 +4824,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000836,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -4834,10 +4833,11 @@
       7001130,
       7001131,
       7001132
-    ]
+    ],
+    "eventSlug": "tang-0696-khitan-rebellion"
   },
   {
-    "id": "tang-0697-zhang-brothers",
+    "id": 3000837,
     "year": 697,
     "date": "圣历元年—长安四年（697—704年）",
     "title": "张昌宗、张易之兄弟贵宠武周",
@@ -4897,7 +4897,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000837,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -4905,10 +4904,11 @@
       7001295,
       7001296,
       7001134
-    ]
+    ],
+    "eventSlug": "tang-0697-zhang-brothers"
   },
   {
-    "id": "tang-0698-balhae-jingguo",
+    "id": 3000838,
     "year": 698,
     "date": "698年",
     "title": "大祚荣据东牟山建震国",
@@ -4960,15 +4960,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000838,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001143
-    ]
+    ],
+    "eventSlug": "tang-0698-balhae-jingguo"
   },
   {
-    "id": "tang-0705-shenlong",
+    "id": 3000839,
     "year": 705,
     "date": "神龙元年",
     "title": "神龙政变，唐朝复国",
@@ -5020,16 +5020,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000839,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
       7001087,
       7001086
-    ]
+    ],
+    "eventSlug": "tang-0705-shenlong"
   },
   {
-    "id": "tang-0705-wei-regency",
+    "id": 3000840,
     "year": 705,
     "date": "神龙元年—景龙四年（705—710年）",
     "title": "韦后专权，与武三思勾结",
@@ -5091,7 +5091,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000840,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -5099,10 +5098,11 @@
       7001221,
       7001224,
       7001126
-    ]
+    ],
+    "eventSlug": "tang-0705-wei-regency"
   },
   {
-    "id": "tang-0705-wu-retire",
+    "id": 3000841,
     "year": 705,
     "date": "神龙元年（705年）",
     "title": "武则天退位，迁上阳宫",
@@ -5159,7 +5159,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000841,
     "dynastyId": 1000010,
     "periodId": 2000036,
     "peopleIds": [
@@ -5168,10 +5167,11 @@
       7001295,
       7001296,
       7001126
-    ]
+    ],
+    "eventSlug": "tang-0705-wu-retire"
   },
   {
-    "id": "tang-0707-li-chongjun-xuanwumen-defeat",
+    "id": 3000842,
     "year": 707,
     "date": "景龙元年七月（707年）",
     "title": "李重俊攻玄武门兵败身死",
@@ -5235,7 +5235,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000842,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -5248,10 +5247,11 @@
       7001224,
       7001225,
       7001226
-    ]
+    ],
+    "eventSlug": "tang-0707-li-chongjun-xuanwumen-defeat"
   },
   {
-    "id": "tang-0710-jincheng-princess-tibet",
+    "id": 3000843,
     "year": 710,
     "date": "景龙四年正月己卯至二月（710年）",
     "title": "金城公主入吐蕃缔结婚盟",
@@ -5310,7 +5310,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000843,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -5318,10 +5317,11 @@
       7001227,
       7001228,
       7001229
-    ]
+    ],
+    "eventSlug": "tang-0710-jincheng-princess-tibet"
   },
   {
-    "id": "tang-0710-taiping-struggle",
+    "id": 3000844,
     "year": 710,
     "date": "景云元年—延和元年（710—712年）",
     "title": "太平公主与李隆基争权",
@@ -5382,7 +5382,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000844,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -5391,10 +5390,11 @@
       7001133,
       7001306,
       7001307
-    ]
+    ],
+    "eventSlug": "tang-0710-taiping-struggle"
   },
   {
-    "id": "tang-0710-tanglong",
+    "id": 3000845,
     "year": 710,
     "date": "景龙四年六月",
     "title": "唐隆政变，韦后集团覆亡",
@@ -5447,16 +5447,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000845,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001088,
       7001112
-    ]
+    ],
+    "eventSlug": "tang-0710-tanglong"
   },
   {
-    "id": "tang-0712-xuanzong-accession",
+    "id": 3000846,
     "year": 712,
     "date": "延和元年八月",
     "title": "睿宗让位李隆基，玄宗即皇帝位",
@@ -5510,16 +5510,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000846,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001133,
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0712-xuanzong-accession"
   },
   {
-    "id": "tang-0713-balhae-investiture",
+    "id": 3000847,
     "year": 713,
     "date": "713年",
     "title": "唐册大祚荣为渤海郡王",
@@ -5574,17 +5574,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000847,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001143,
       7001144,
       7001145
-    ]
+    ],
+    "eventSlug": "tang-0713-balhae-investiture"
   },
   {
-    "id": "tang-0713-elimination-taiping",
+    "id": 3000848,
     "year": 713,
     "date": "713年七月",
     "title": "李隆基诛太平公主巩固玄宗政权",
@@ -5642,7 +5642,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000848,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -5651,10 +5650,11 @@
       7001179,
       7001180,
       7001181
-    ]
+    ],
+    "eventSlug": "tang-0713-elimination-taiping"
   },
   {
-    "id": "tang-0713-kaiyuan-realignment",
+    "id": 3000849,
     "year": 713,
     "date": "开元元年",
     "title": "李隆基整顿政局，开元政治班底形成",
@@ -5706,16 +5706,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000849,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001088,
       7001089
-    ]
+    ],
+    "eventSlug": "tang-0713-kaiyuan-realignment"
   },
   {
-    "id": "tang-0713-yao-chong",
+    "id": 3000850,
     "year": 713,
     "date": "开元元年（713年）",
     "title": "姚崇上十事要说，玄宗许之",
@@ -5769,17 +5769,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000850,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001089,
       7001088,
       7001134
-    ]
+    ],
+    "eventSlug": "tang-0713-yao-chong"
   },
   {
-    "id": "tang-0716-mochuo-death-bilga-succession",
+    "id": 3000851,
     "year": 716,
     "date": "开元四年六月癸酉（716年）",
     "title": "默啜独乐河取胜后遇袭身死",
@@ -5839,7 +5839,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000851,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -5848,10 +5847,11 @@
       7001232,
       7001233,
       7001234
-    ]
+    ],
+    "eventSlug": "tang-0716-mochuo-death-bilga-succession"
   },
   {
-    "id": "tang-0716-song-jing",
+    "id": 3000852,
     "year": 716,
     "date": "开元四年（716年）",
     "title": "宋璟继姚崇为相，守法持正",
@@ -5905,17 +5905,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000852,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001304,
       7001089,
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0716-song-jing"
   },
   {
-    "id": "tang-0721-yuwen-rong",
+    "id": 3000853,
     "year": 721,
     "date": "开元九年（721年）",
     "title": "宇文融括户，检括逃户八十余万",
@@ -5968,17 +5968,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000853,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001297,
       7001088,
       7001134
-    ]
+    ],
+    "eventSlug": "tang-0721-yuwen-rong"
   },
   {
-    "id": "tang-0722-zhang-shuo",
+    "id": 3000854,
     "year": 722,
     "date": "开元十年（722年）",
     "title": "张说改革兵制，募兵代府兵",
@@ -6031,16 +6031,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000854,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001134,
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0722-zhang-shuo"
   },
   {
-    "id": "tang-0725-taishan-fengshan",
+    "id": 3000855,
     "year": 725,
     "date": "开元十三年十月",
     "title": "玄宗封禅泰山，颁赦改元礼仪",
@@ -6095,16 +6095,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000855,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001088,
       7001134
-    ]
+    ],
+    "eventSlug": "tang-0725-taishan-fengshan"
   },
   {
-    "id": "tang-0727-guazhou-changyue-defense",
+    "id": 3000856,
     "year": 727,
     "date": "开元十五年九月丙子（727年）",
     "title": "吐蕃陷瓜州、贾师顺拒守常乐",
@@ -6165,7 +6165,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000856,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -6175,10 +6174,11 @@
       7001238,
       7001239,
       7001240
-    ]
+    ],
+    "eventSlug": "tang-0727-guazhou-changyue-defense"
   },
   {
-    "id": "tang-0729-liyi-shibao-fortress",
+    "id": 3000857,
     "year": 729,
     "date": "开元十七年三月甲寅（729年）",
     "title": "李祎拔石堡城置振武军",
@@ -6235,16 +6235,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000857,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001241,
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0729-liyi-shibao-fortress"
   },
   {
-    "id": "tang-0732-liyi-xiqidan-victory",
+    "id": 3000858,
     "year": 732,
     "date": "开元二十年三月（732年）",
     "title": "李祎会赵含章大破奚契丹",
@@ -6305,7 +6305,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000858,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -6315,10 +6314,11 @@
       7001244,
       7001245,
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0732-liyi-xiqidan-victory"
   },
   {
-    "id": "tang-0736-li-lin-fu",
+    "id": 3000859,
     "year": 736,
     "date": "开元二十四年—天宝十一载（736—752年）",
     "title": "李林甫专权，口蜜腹剑",
@@ -6378,7 +6378,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000859,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -6386,10 +6385,11 @@
       7001088,
       7001136,
       7001091
-    ]
+    ],
+    "eventSlug": "tang-0736-li-lin-fu"
   },
   {
-    "id": "tang-0736-zhang-jiuling",
+    "id": 3000860,
     "year": 736,
     "date": "开元二十四年（736年）",
     "title": "张九龄罢相，李林甫专权",
@@ -6444,17 +6444,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000860,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001298,
       7001299,
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0736-zhang-jiuling"
   },
   {
-    "id": "tang-0738-nanzhao-unification",
+    "id": 3000861,
     "year": 738,
     "date": "738年",
     "title": "皮罗阁统一六诏建立南诏",
@@ -6508,16 +6508,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000861,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001146,
       7001144
-    ]
+    ],
+    "eventSlug": "tang-0738-nanzhao-unification"
   },
   {
-    "id": "tang-0742-an-lushan",
+    "id": 3000862,
     "year": 742,
     "date": "天宝元年至天宝十四载（742—755年）",
     "title": "安禄山得宠，身兼三镇节度使",
@@ -6579,7 +6579,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000862,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -6587,10 +6586,11 @@
       7001088,
       7001300,
       7001299
-    ]
+    ],
+    "eventSlug": "tang-0742-an-lushan"
   },
   {
-    "id": "tang-0742-tianbao-renaming",
+    "id": 3000863,
     "year": 742,
     "date": "天宝元年正月",
     "title": "玄宗改元天宝，改州为郡并易官名",
@@ -6643,15 +6643,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000863,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001088
-    ]
+    ],
+    "eventSlug": "tang-0742-tianbao-renaming"
   },
   {
-    "id": "tang-0745-yang-guifei",
+    "id": 3000864,
     "year": 745,
     "date": "天宝四载（745年）",
     "title": "杨贵妃得宠，杨氏权倾天下",
@@ -6707,17 +6707,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000864,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001300,
       7001088,
       7001136
-    ]
+    ],
+    "eventSlug": "tang-0745-yang-guifei"
   },
   {
-    "id": "tang-0747-pamir-expedition",
+    "id": 3000865,
     "year": 747,
     "date": "天宝六载",
     "title": "高仙芝经营葱岭，唐军推进帕米尔",
@@ -6769,15 +6769,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000865,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001090
-    ]
+    ],
+    "eventSlug": "tang-0747-pamir-expedition"
   },
   {
-    "id": "tang-0750-nanzhao-rebellion",
+    "id": 3000866,
     "year": 750,
     "date": "750年",
     "title": "阁罗凤杀张虔陀并与唐决裂",
@@ -6831,16 +6831,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000866,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001147,
       7001148
-    ]
+    ],
+    "eventSlug": "tang-0750-nanzhao-rebellion"
   },
   {
-    "id": "tang-0751-talas",
+    "id": 3000867,
     "year": 751,
     "date": "天宝十载",
     "title": "怛罗斯战役，唐在中亚前沿受挫",
@@ -6892,15 +6892,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000867,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001090
-    ]
+    ],
+    "eventSlug": "tang-0751-talas"
   },
   {
-    "id": "tang-0752-yang-guo-zhong",
+    "id": 3000868,
     "year": 752,
     "date": "天宝十一载—十五载（752—756年）",
     "title": "杨国忠专权，与安禄山矛盾激化",
@@ -6960,7 +6960,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000868,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -6968,10 +6967,11 @@
       7001091,
       7001088,
       7001300
-    ]
+    ],
+    "eventSlug": "tang-0752-yang-guo-zhong"
   },
   {
-    "id": "tang-0755-anshi-start",
+    "id": 3000869,
     "year": 755,
     "date": "天宝十四载·十一月",
     "title": "安禄山起兵，安史之乱爆发",
@@ -7033,7 +7033,6 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000869,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7041,10 +7040,11 @@
       7001088,
       7001092,
       7001090
-    ]
+    ],
+    "eventSlug": "tang-0755-anshi-start"
   },
   {
-    "id": "tang-0756-mawei",
+    "id": 3000870,
     "year": 756,
     "date": "至德元载（756年）",
     "title": "马嵬坡之变，杨贵妃被杀",
@@ -7102,7 +7102,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000870,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7111,10 +7110,11 @@
       7001136,
       7001308,
       7001092
-    ]
+    ],
+    "eventSlug": "tang-0756-mawei"
   },
   {
-    "id": "tang-0756-suzong",
+    "id": 3000871,
     "year": 756,
     "date": "至德元载（756年）",
     "title": "李亨灵武即位，是为肃宗",
@@ -7170,7 +7170,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000871,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7178,10 +7177,11 @@
       7001088,
       7001309,
       7001310
-    ]
+    ],
+    "eventSlug": "tang-0756-suzong"
   },
   {
-    "id": "tang-0756-tongguan-fall",
+    "id": 3000872,
     "year": 756,
     "date": "天宝十五载六月",
     "title": "哥舒翰出关败于灵宝，潼关失守",
@@ -7239,7 +7239,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000872,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7248,10 +7247,11 @@
       7001136,
       7001137,
       7001091
-    ]
+    ],
+    "eventSlug": "tang-0756-tongguan-fall"
   },
   {
-    "id": "tang-0757-guo-ziyi",
+    "id": 3000873,
     "year": 757,
     "date": "至德二载（757年）",
     "title": "郭子仪收复长安、洛阳",
@@ -7312,7 +7312,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000873,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7320,10 +7319,11 @@
       7001138,
       7001140,
       7001092
-    ]
+    ],
+    "eventSlug": "tang-0757-guo-ziyi"
   },
   {
-    "id": "tang-0757-zhang-xun",
+    "id": 3000874,
     "year": 757,
     "date": "至德二载（757年）",
     "title": "张巡守睢阳，屏障江淮",
@@ -7379,17 +7379,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000874,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001301,
       7001311,
       7001312
-    ]
+    ],
+    "eventSlug": "tang-0757-zhang-xun"
   },
   {
-    "id": "tang-0759-shi-siming-usurpation",
+    "id": 3000875,
     "year": 759,
     "date": "759年",
     "title": "史思明杀安庆绪并自立燕帝",
@@ -7447,7 +7447,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000875,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7455,10 +7454,11 @@
       7001183,
       7001091,
       7001139
-    ]
+    ],
+    "eventSlug": "tang-0759-shi-siming-usurpation"
   },
   {
-    "id": "tang-0759-xiangzhou-nine-commanders-collapse",
+    "id": 3000876,
     "year": 759,
     "date": "乾元二年三月壬申（759年）",
     "title": "郭子仪九节度相州战败退守河阳",
@@ -7520,7 +7520,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000876,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
@@ -7531,10 +7530,11 @@
       7001247,
       7001248,
       7001249
-    ]
+    ],
+    "eventSlug": "tang-0759-xiangzhou-nine-commanders-collapse"
   },
   {
-    "id": "tang-0761-shi-siming",
+    "id": 3000877,
     "year": 761,
     "date": "上元二年（761年）",
     "title": "史朝义杀史思明",
@@ -7590,16 +7590,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000877,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001182,
       7001093
-    ]
+    ],
+    "eventSlug": "tang-0761-shi-siming"
   },
   {
-    "id": "tang-0763-anshi-end",
+    "id": 3000878,
     "year": 763,
     "date": "广德元年",
     "title": "史朝义败亡，安史战争主线结束",
@@ -7653,16 +7653,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000878,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001093,
       7001092
-    ]
+    ],
+    "eventSlug": "tang-0763-anshi-end"
   },
   {
-    "id": "tang-0763-fanzhen",
+    "id": 3000879,
     "year": 763,
     "date": "广德元年（763年）",
     "title": "安史之乱后藩镇割据格局形成",
@@ -7722,16 +7722,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000879,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001302,
       7001141
-    ]
+    ],
+    "eventSlug": "tang-0763-fanzhen"
   },
   {
-    "id": "tang-0763-liu-yan",
+    "id": 3000880,
     "year": 763,
     "date": "广德元年—大历十四年（763—779年）",
     "title": "刘晏改革漕运与盐政",
@@ -7791,17 +7791,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000880,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001303,
       7001141,
       7001094
-    ]
+    ],
+    "eventSlug": "tang-0763-liu-yan"
   },
   {
-    "id": "tang-0763-tubo-changan",
+    "id": 3000881,
     "year": 763,
     "date": "广德元年十月",
     "title": "吐蕃军入长安，代宗出奔陕州",
@@ -7857,17 +7857,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000881,
     "dynastyId": 1000010,
     "periodId": 2000037,
     "peopleIds": [
       7001141,
       7001139,
       7001142
-    ]
+    ],
+    "eventSlug": "tang-0763-tubo-changan"
   },
   {
-    "id": "tang-0780-two-tax",
+    "id": 3000882,
     "year": 780,
     "date": "建中元年",
     "title": "杨炎主持两税法改革",
@@ -7920,16 +7920,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000882,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001094,
       7001096
-    ]
+    ],
+    "eventSlug": "tang-0780-two-tax"
   },
   {
-    "id": "tang-0780-yang-yan-purge",
+    "id": 3000883,
     "year": 780,
     "date": "建中元年（780年）",
     "title": "杨炎被贬，卢杞专权",
@@ -7984,7 +7984,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000883,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -7992,10 +7991,11 @@
       7001314,
       7001303,
       7001150
-    ]
+    ],
+    "eventSlug": "tang-0780-yang-yan-purge"
   },
   {
-    "id": "tang-0783-jingyuan-mutiny",
+    "id": 3000884,
     "year": 783,
     "date": "783年十月",
     "title": "泾原兵变迫使唐德宗出奔奉天",
@@ -8054,7 +8054,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000884,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8063,10 +8062,11 @@
       7001185,
       7001186,
       7001187
-    ]
+    ],
+    "eventSlug": "tang-0783-jingyuan-mutiny"
   },
   {
-    "id": "tang-0784-li-sheng",
+    "id": 3000885,
     "year": 784,
     "date": "兴元元年（784年）",
     "title": "李晟收复长安，朱泚败亡",
@@ -8124,7 +8124,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000885,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8133,10 +8132,11 @@
       7001150,
       7001187,
       7001313
-    ]
+    ],
+    "eventSlug": "tang-0784-li-sheng"
   },
   {
-    "id": "tang-0787-pingliang-oath-ambush",
+    "id": 3000886,
     "year": 787,
     "date": "贞元三年闰五月辛未（787年）",
     "title": "尚结赞平凉劫盟、浑瑊脱身",
@@ -8199,7 +8199,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000886,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8211,10 +8210,11 @@
       7001186,
       7001254,
       7001255
-    ]
+    ],
+    "eventSlug": "tang-0787-pingliang-oath-ambush"
   },
   {
-    "id": "tang-0792-wei-gao-weizhou-capture",
+    "id": 3000887,
     "year": 792,
     "date": "贞元八年九月（792年）",
     "title": "韦皋九月攻维州擒论赞热",
@@ -8272,17 +8272,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000887,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001151,
       7001256,
       7001255
-    ]
+    ],
+    "eventSlug": "tang-0792-wei-gao-weizhou-capture"
   },
   {
-    "id": "tang-0794-nanzhao-tang-alliance",
+    "id": 3000888,
     "year": 794,
     "date": "794年",
     "title": "南诏复与唐和并共击吐蕃",
@@ -8337,17 +8337,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000888,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001149,
       7001150,
       7001151
-    ]
+    ],
+    "eventSlug": "tang-0794-nanzhao-tang-alliance"
   },
   {
-    "id": "tang-0805-yongzhen",
+    "id": 3000889,
     "year": 805,
     "date": "永贞元年",
     "title": "永贞革新失败，顺宗退位",
@@ -8400,16 +8400,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000889,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001097,
       7001098
-    ]
+    ],
+    "eventSlug": "tang-0805-yongzhen"
   },
   {
-    "id": "tang-0805-yuanhe",
+    "id": 3000890,
     "year": 805,
     "date": "永贞元年至元和十五年（805—820年）",
     "title": "元和中兴：宪宗削藩与短暂复兴",
@@ -8472,7 +8472,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000890,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8480,10 +8479,11 @@
       7001099,
       7001100,
       7001258
-    ]
+    ],
+    "eventSlug": "tang-0805-yuanhe"
   },
   {
-    "id": "tang-0808-niu-li",
+    "id": 3000891,
     "year": 808,
     "date": "元和三年—元和十四年（808—819年）",
     "title": "牛李党争开始，牛僧孺、李宗闵与李德裕对立",
@@ -8544,7 +8544,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000891,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8552,10 +8551,11 @@
       7001316,
       7001102,
       7001262
-    ]
+    ],
+    "eventSlug": "tang-0808-niu-li"
   },
   {
-    "id": "tang-0814-wuyuanji-seizes-huai-xi",
+    "id": 3000892,
     "year": 814,
     "date": "元和九年闰八月至九月（814年）",
     "title": "吴元济秘丧自领淮西并焚掠",
@@ -8620,7 +8620,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000892,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8631,10 +8630,11 @@
       7001261,
       7001262,
       7001190
-    ]
+    ],
+    "eventSlug": "tang-0814-wuyuanji-seizes-huai-xi"
   },
   {
-    "id": "tang-0817-pei-du",
+    "id": 3000893,
     "year": 817,
     "date": "元和十二年（817年）",
     "title": "裴度赴淮西督战，李愬雪夜入蔡",
@@ -8693,7 +8693,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000893,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -8701,10 +8700,11 @@
       7001100,
       7001258,
       7001190
-    ]
+    ],
+    "eventSlug": "tang-0817-pei-du"
   },
   {
-    "id": "tang-0819-hanyu-buddha-relic-remonstrance",
+    "id": 3000894,
     "year": 819,
     "date": "819年",
     "title": "韩愈谏迎佛骨被贬潮州",
@@ -8759,17 +8759,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000894,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001189,
       7001190,
       7001191
-    ]
+    ],
+    "eventSlug": "tang-0819-hanyu-buddha-relic-remonstrance"
   },
   {
-    "id": "tang-0820-xianzong-death",
+    "id": 3000895,
     "year": 820,
     "date": "元和十五年（820年）",
     "title": "唐宪宗被宦官陈弘志所杀",
@@ -8825,16 +8825,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000895,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001190,
       7001263
-    ]
+    ],
+    "eventSlug": "tang-0820-xianzong-death"
   },
   {
-    "id": "tang-0821-changqing-reduction",
+    "id": 3000896,
     "year": 821,
     "date": "长庆元年（821年）",
     "title": "长庆销兵，河朔再叛",
@@ -8892,17 +8892,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000896,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001317,
       7001318,
       7001263
-    ]
+    ],
+    "eventSlug": "tang-0821-changqing-reduction"
   },
   {
-    "id": "tang-0821-changqing-tibet-oath",
+    "id": 3000897,
     "year": 821,
     "date": "长庆元年九月至十月（821年）",
     "title": "唐蕃西郊刑牲立盟",
@@ -8960,17 +8960,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000897,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001263,
       7001264,
       7001265
-    ]
+    ],
+    "eventSlug": "tang-0821-changqing-tibet-oath"
   },
   {
-    "id": "tang-0835-sweet-dew-incident",
+    "id": 3000898,
     "year": 835,
     "date": "835年",
     "title": "甘露之变与宦官集团反击",
@@ -9029,7 +9029,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000898,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -9037,10 +9036,11 @@
       7001193,
       7001194,
       7001195
-    ]
+    ],
+    "eventSlug": "tang-0835-sweet-dew-incident"
   },
   {
-    "id": "tang-0840-wuzong-accession",
+    "id": 3000899,
     "year": 840,
     "date": "840年",
     "title": "唐武宗即位与牛李党争再起",
@@ -9095,7 +9095,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000899,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -9103,10 +9102,11 @@
       7001101,
       7001195,
       7001102
-    ]
+    ],
+    "eventSlug": "tang-0840-wuzong-accession"
   },
   {
-    "id": "tang-0842-huichang-buddhism",
+    "id": 3000900,
     "year": 842,
     "date": "会昌二年至会昌五年",
     "title": "会昌毁佛令，国家宗教与财政再调整",
@@ -9160,16 +9160,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000900,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001101,
       7001102
-    ]
+    ],
+    "eventSlug": "tang-0842-huichang-buddhism"
   },
   {
-    "id": "tang-0846-xuanzong-buddhism",
+    "id": 3000901,
     "year": 846,
     "date": "会昌六年—大中元年（846—847年）",
     "title": "宣宗即位，恢复佛教",
@@ -9230,16 +9230,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000901,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001101,
       7001102
-    ]
+    ],
+    "eventSlug": "tang-0846-xuanzong-buddhism"
   },
   {
-    "id": "tang-0846-xuanzong-revival",
+    "id": 3000902,
     "year": 846,
     "date": "大中元年至大中十三年（846—859年）",
     "title": "宣宗大中暂治",
@@ -9299,13 +9299,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000902,
     "dynastyId": 1000010,
     "periodId": 2000038,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "tang-0846-xuanzong-revival"
   },
   {
-    "id": "tang-0851-zhangyichao-eleven-prefectures",
+    "id": 3000903,
     "year": 851,
     "date": "大中五年十月（851年）",
     "title": "张义潮以瓜沙十一州图籍归唐",
@@ -9366,17 +9366,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000903,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001266,
       7001267,
       7001268
-    ]
+    ],
+    "eventSlug": "tang-0851-zhangyichao-eleven-prefectures"
   },
   {
-    "id": "tang-0863-nanzhao-jiaozhi-fall",
+    "id": 3000904,
     "year": 863,
     "date": "咸通四年正月（863年）",
     "title": "南诏陷交趾、蔡袭战死",
@@ -9437,7 +9437,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000904,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -9446,10 +9445,11 @@
       7001271,
       7001272,
       7001273
-    ]
+    ],
+    "eventSlug": "tang-0863-nanzhao-jiaozhi-fall"
   },
   {
-    "id": "tang-0868-pangxun-guilin-mutiny",
+    "id": 3000905,
     "year": 868,
     "date": "868年",
     "title": "庞勋率桂林戍卒兵变北归",
@@ -9505,17 +9505,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000905,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001197,
       7001198,
       7001199
-    ]
+    ],
+    "eventSlug": "tang-0868-pangxun-guilin-mutiny"
   },
   {
-    "id": "tang-0869-pang-xun-defeat",
+    "id": 3000906,
     "year": 869,
     "date": "咸通九年—十年（869—870年）",
     "title": "庞勋兵变平定，唐末民变频起",
@@ -9577,17 +9577,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000906,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001197,
       7001198,
       7001325
-    ]
+    ],
+    "eventSlug": "tang-0869-pang-xun-defeat"
   },
   {
-    "id": "tang-0874-wang-xian-zhi",
+    "id": 3000907,
     "year": 874,
     "date": "乾符元年（874年）",
     "title": "王仙芝起兵于长垣",
@@ -9643,16 +9643,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000907,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001103,
       7001104
-    ]
+    ],
+    "eventSlug": "tang-0874-wang-xian-zhi"
   },
   {
-    "id": "tang-0875-gao-pian",
+    "id": 3000908,
     "year": 875,
     "date": "乾符二年至乾符六年（875—879年）",
     "title": "高骈镇淮南，抵御黄巢",
@@ -9713,7 +9713,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000908,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -9721,10 +9720,11 @@
       7001322,
       7001104,
       7001323
-    ]
+    ],
+    "eventSlug": "tang-0875-gao-pian"
   },
   {
-    "id": "tang-0875-huangchao-uprising",
+    "id": 3000909,
     "year": 875,
     "date": "乾符二年",
     "title": "王仙芝、黄巢起义，晚唐大规模动乱开始",
@@ -9784,16 +9784,16 @@
     },
     "afterEventIds": [],
     "major": false,
-    "eventId": 3000909,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001103,
       7001104
-    ]
+    ],
+    "eventSlug": "tang-0875-huangchao-uprising"
   },
   {
-    "id": "tang-0879-huang-chao-south",
+    "id": 3000910,
     "year": 879,
     "date": "乾符六年（879年）",
     "title": "黄巢渡江南下，进广州",
@@ -9850,16 +9850,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000910,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001104,
       7001321
-    ]
+    ],
+    "eventSlug": "tang-0879-huang-chao-south"
   },
   {
-    "id": "tang-0880-changan",
+    "id": 3000911,
     "year": 879,
     "date": "广明元年",
     "title": "黄巢攻入长安，僖宗出奔",
@@ -9914,16 +9914,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000911,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001104,
       7001105
-    ]
+    ],
+    "eventSlug": "tang-0880-changan"
   },
   {
-    "id": "tang-0881-huang-chao-emper",
+    "id": 3000912,
     "year": 881,
     "date": "广明元年（881年）",
     "title": "黄巢称帝，国号大齐",
@@ -9978,17 +9978,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000912,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001104,
       7001319,
       7001320
-    ]
+    ],
+    "eventSlug": "tang-0881-huang-chao-emper"
   },
   {
-    "id": "tang-0883-huangchao-defeat",
+    "id": 3000913,
     "year": 881,
     "date": "中和三年",
     "title": "黄巢退出长安，起义主力瓦解",
@@ -10048,16 +10048,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000913,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001104,
       7001106
-    ]
+    ],
+    "eventSlug": "tang-0883-huangchao-defeat"
   },
   {
-    "id": "tang-0882-zhuwen-tongzhou-surrender",
+    "id": 3000914,
     "year": 882,
     "date": "中和二年八月至九月（882年）",
     "title": "朱温杀严实举同州降唐",
@@ -10119,7 +10119,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000914,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -10130,10 +10129,11 @@
       7001277,
       7001278,
       7001104
-    ]
+    ],
+    "eventSlug": "tang-0882-zhuwen-tongzhou-surrender"
   },
   {
-    "id": "tang-0884-zhu-wen-rise",
+    "id": 3000915,
     "year": 884,
     "date": "中和四年（884年）",
     "title": "黄巢败亡，朱温崛起",
@@ -10190,7 +10190,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000915,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -10199,10 +10198,11 @@
       7001106,
       7001277,
       7001279
-    ]
+    ],
+    "eventSlug": "tang-0884-zhu-wen-rise"
   },
   {
-    "id": "tang-0901-zhao-zhong-eunuch",
+    "id": 3000916,
     "year": 901,
     "date": "天复元年（901年）",
     "title": "唐昭宗被宦官劫迁凤翔",
@@ -10258,7 +10258,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000916,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -10267,10 +10266,11 @@
       7001324,
       7001201,
       7001107
-    ]
+    ],
+    "eventSlug": "tang-0901-zhao-zhong-eunuch"
   },
   {
-    "id": "tang-0903-zhuwen-massacres-eunuchs",
+    "id": 3000917,
     "year": 903,
     "date": "903年",
     "title": "朱温尽诛宦官并控制唐廷",
@@ -10326,7 +10326,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000917,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -10334,10 +10333,11 @@
       7001153,
       7001200,
       7001201
-    ]
+    ],
+    "eventSlug": "tang-0903-zhuwen-massacres-eunuchs"
   },
   {
-    "id": "tang-0904-zhu-wen-changan",
+    "id": 3000918,
     "year": 904,
     "date": "天祐元年",
     "title": "朱温挟昭宗迁洛，长安政治中心终结",
@@ -10390,16 +10390,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000918,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001107,
       7001108
-    ]
+    ],
+    "eventSlug": "tang-0904-zhu-wen-changan"
   },
   {
-    "id": "tang-0905-baimayi-officials-killed",
+    "id": 3000919,
     "year": 905,
     "date": "天祐二年六月戊子朔（905年）",
     "title": "朱全忠白马驿杀裴枢等朝臣",
@@ -10465,7 +10465,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000919,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -10481,10 +10480,11 @@
       7001287,
       7001288,
       7001109
-    ]
+    ],
+    "eventSlug": "tang-0905-baimayi-officials-killed"
   },
   {
-    "id": "tang-0906-zhu-wen-henan",
+    "id": 3000920,
     "year": 906,
     "date": "天祐三年（906年）",
     "title": "朱温控制河南，置宣武天平护国宣义四镇",
@@ -10540,7 +10540,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000920,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
@@ -10548,10 +10547,11 @@
       7001153,
       7001201,
       7001279
-    ]
+    ],
+    "eventSlug": "tang-0906-zhu-wen-henan"
   },
   {
-    "id": "tang-0907-abdication",
+    "id": 3000921,
     "year": 907,
     "date": "天祐四年",
     "title": "唐哀帝禅让，唐朝灭亡",
@@ -10604,12 +10604,12 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000921,
     "dynastyId": 1000010,
     "periodId": 2000038,
     "peopleIds": [
       7001107,
       7001109
-    ]
+    ],
+    "eventSlug": "tang-0907-abdication"
   }
 ]

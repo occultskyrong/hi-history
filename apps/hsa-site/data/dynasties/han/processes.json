@@ -1,5 +1,5 @@
 {
-  "han--206-founding": {
+  "3000237": {
     "eventId": 3000237,
     "title": "楚汉战争：从十八王分封到汉朝建立",
     "span": "汉元年—五年（前206—前202）",
@@ -7,7 +7,7 @@
     "granularity": "deep",
     "subevents": [
       {
-        "id": "han--206-chuhan-01",
+        "id": 4000001,
         "phase": "分封与西进",
         "date": "前206年正月—四月",
         "title": "项羽分封诸侯，刘邦率部进入汉中",
@@ -68,10 +68,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000001
+        "subEventSlug": "han--206-chuhan-01"
       },
       {
-        "id": "han--206-chuhan-02",
+        "id": 4000002,
         "phase": "分封与西进",
         "date": "前206年春—夏",
         "title": "萧何追还韩信，刘邦拜韩信为大将",
@@ -128,10 +128,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000002
+        "subEventSlug": "han--206-chuhan-02"
       },
       {
-        "id": "han--206-chuhan-03",
+        "id": 4000003,
         "phase": "还定三秦",
         "date": "前206年八月—前205年六月",
         "title": "汉军还定三秦，围废丘至章邯自杀",
@@ -192,10 +192,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000003
+        "subEventSlug": "han--206-chuhan-03"
       },
       {
-        "id": "han--206-chuhan-04",
+        "id": 4000004,
         "phase": "东进与彭城",
         "date": "前205年三月—四月",
         "title": "刘邦联兵东进，进入彭城",
@@ -257,10 +257,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000004
+        "subEventSlug": "han--206-chuhan-04"
       },
       {
-        "id": "han--206-chuhan-05",
+        "id": 4000005,
         "phase": "东进与彭城",
         "date": "前205年四月",
         "title": "项羽回师彭城，汉诸侯联军遭到重创",
@@ -332,10 +332,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000005
+        "subEventSlug": "han--206-chuhan-05"
       },
       {
-        "id": "han--206-chuhan-06",
+        "id": 4000006,
         "phase": "中原相持",
         "date": "前205—前203年",
         "title": "荥阳围困与成皋争夺，汉军重取敖仓粮道",
@@ -408,10 +408,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000006
+        "subEventSlug": "han--206-chuhan-06"
       },
       {
-        "id": "han--206-chuhan-07",
+        "id": 4000007,
         "phase": "北方战线展开",
         "date": "前205—前204年",
         "title": "韩信夏阳渡河破魏，井陉夹击赵军",
@@ -484,10 +484,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000007
+        "subEventSlug": "han--206-chuhan-07"
       },
       {
-        "id": "han--206-chuhan-08",
+        "id": 4000008,
         "phase": "北方战线展开",
         "date": "汉三年末—汉四年（前204—前203年）",
         "title": "韩信袭齐，潍水击杀龙且",
@@ -560,10 +560,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000008
+        "subEventSlug": "han--206-chuhan-08"
       },
       {
-        "id": "han--206-chuhan-09",
+        "id": 4000009,
         "phase": "议和与追击",
         "date": "前203年秋—前202年初",
         "title": "鸿沟议和后，刘邦追楚并约诸军会师",
@@ -630,10 +630,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000009
+        "subEventSlug": "han--206-chuhan-09"
       },
       {
-        "id": "han--206-chuhan-10",
+        "id": 4000010,
         "phase": "垓下与建国",
         "date": "汉五年十二月—二月",
         "title": "垓下战败与项羽死亡，刘邦即皇帝位",
@@ -710,12 +710,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000010
+        "subEventSlug": "han--206-chuhan-10"
       }
     ],
-    "processId": 6000001
+    "eventSlug": "han--206-founding",
+    "id": 6000001
   },
-  "han--202-gaixia": {
+  "3000242": {
     "eventId": 3000242,
     "title": "垓下决战与刘邦称帝：楚汉战争的收束过程",
     "span": "汉高帝四年—五年（前203—前202）",
@@ -723,7 +724,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "han--202-gaixia-process-01",
+        "id": 4000011,
         "phase": "多线合围形成",
         "date": "前203年",
         "title": "广武相持，韩信拒绝离汉",
@@ -795,10 +796,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000011
+        "subEventSlug": "han--202-gaixia-process-01"
       },
       {
-        "id": "han--202-gaixia-process-02",
+        "id": 4000012,
         "phase": "多线合围形成",
         "date": "汉四年九月（前203年）",
         "title": "鸿沟划界与家属归汉，刘邦决定追击",
@@ -855,10 +856,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000012
+        "subEventSlug": "han--202-gaixia-process-02"
       },
       {
-        "id": "han--202-gaixia-process-03",
+        "id": 4000013,
         "phase": "追击与会师",
         "date": "汉五年十月—十一月",
         "title": "固陵受挫后，汉方约定分地并集结诸军",
@@ -928,10 +929,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000013
+        "subEventSlug": "han--202-gaixia-process-03"
       },
       {
-        "id": "han--202-gaixia-process-04",
+        "id": 4000014,
         "phase": "垓下决战",
         "date": "汉五年十二月",
         "title": "垓下交战，项羽率骑乘夜突围",
@@ -1002,10 +1003,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000014
+        "subEventSlug": "han--202-gaixia-process-04"
       },
       {
-        "id": "han--202-gaixia-process-05",
+        "id": 4000015,
         "phase": "垓下决战",
         "date": "汉五年十二月",
         "title": "项羽由东城至乌江，拒渡后自刎",
@@ -1070,10 +1071,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000015
+        "subEventSlug": "han--202-gaixia-process-05"
       },
       {
-        "id": "han--202-gaixia-process-06",
+        "id": 4000016,
         "phase": "帝位转换",
         "date": "汉五年正月—五月（前202年）",
         "title": "诸侯上尊号，刘邦即位并下令罢兵",
@@ -1136,12 +1137,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000016
+        "subEventSlug": "han--202-gaixia-process-06"
       }
     ],
-    "processId": 6000002
+    "eventSlug": "han--202-gaixia",
+    "id": 6000002
   },
-  "han--119-mobei": {
+  "3000286": {
     "eventId": 3000286,
     "title": "漠北大战：远程骑兵会战与战后布置",
     "span": "元狩四年（前119）及其前后准备",
@@ -1149,7 +1151,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "han--119-mobei-process-01",
+        "id": 4000017,
         "phase": "远征筹备",
         "date": "前121—前119年春",
         "title": "汉廷调整出塞方向，匈奴移辎重至漠北",
@@ -1205,10 +1207,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000017
+        "subEventSlug": "han--119-mobei-process-01"
       },
       {
-        "id": "han--119-mobei-process-02",
+        "id": 4000018,
         "phase": "远征筹备",
         "date": "前119年春",
         "title": "卫青、霍去病分路出塞",
@@ -1275,10 +1277,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000018
+        "subEventSlug": "han--119-mobei-process-02"
       },
       {
-        "id": "han--119-mobei-process-03",
+        "id": 4000019,
         "phase": "两路会战",
         "date": "前119年",
         "title": "卫青车阵接战，夜追单于至赵信城",
@@ -1328,10 +1330,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000019
+        "subEventSlug": "han--119-mobei-process-03"
       },
       {
-        "id": "han--119-mobei-process-04",
+        "id": 4000020,
         "phase": "两路会战",
         "date": "前119年",
         "title": "霍去病击匈奴左部，至狼居胥山祭天",
@@ -1391,10 +1393,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000020
+        "subEventSlug": "han--119-mobei-process-04"
       },
       {
-        "id": "han--119-mobei-process-05",
+        "id": 4000021,
         "phase": "返回与重新布防",
         "date": "前119年战后",
         "title": "两军回师，李广自杀与军马损耗上报",
@@ -1465,10 +1467,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000021
+        "subEventSlug": "han--119-mobei-process-05"
       },
       {
-        "id": "han--119-mobei-process-06",
+        "id": 4000022,
         "phase": "返回与重新布防",
         "date": "前119年战后",
         "title": "汉廷封赏将吏，设置大司马",
@@ -1534,9 +1536,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000022
+        "subEventSlug": "han--119-mobei-process-06"
       }
     ],
-    "processId": 6000003
+    "eventSlug": "han--119-mobei",
+    "id": 6000003
   }
 }

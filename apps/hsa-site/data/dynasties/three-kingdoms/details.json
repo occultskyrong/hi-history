@@ -1,6 +1,39 @@
 {
-  "three-kingdoms-0220-wei": {
-    "id": "three-kingdoms-0220-wei",
+  "3000410": {
+    "id": 5000443,
+    "chronology": [
+      {
+        "marker": "建安二十五年正月（220年）",
+        "title": "事件起因",
+        "text": "220年正月，曹操薨于洛阳，年六十六；遗令曰：吾夜半觉小不佳，至明日饮粥汗出，服当归汤。吾在军中持法是也，至于小忿怒，大过失，不当效也。天下尚未安定，未得遵古也。吾有头病，自先著帻；吾死之后，持大服如..."
+      },
+      {
+        "marker": "事件进行中",
+        "title": "关键发展",
+        "text": "存时，勿遗。百官当临殿中者，十五举音，葬毕便除服；其将兵屯戍者，皆不得离屯部；有司各率乃职。敛以时服，葬于邺之西冈上，无藏金玉珍宝。曹操死后曹丕嗣为魏王。"
+      },
+      {
+        "marker": "事件结果",
+        "title": "直接后果",
+        "text": "详见正文"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》卷001·魏书·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
+      },
+      {
+        "title": "《资治通鉴》卷066·汉纪五十八",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000410,
+    "eventSlug": "three-kingdoms-0220-cao-cao-zhi-si"
+  },
+  "3000411": {
+    "id": 5000410,
     "chronology": [
       {
         "marker": "220年 · 起点",
@@ -29,11 +62,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000410,
-    "eventId": 3000411
+    "eventId": 3000411,
+    "eventSlug": "three-kingdoms-0220-wei"
   },
-  "three-kingdoms-0221-shu": {
-    "id": "three-kingdoms-0221-shu",
+  "3000412": {
+    "id": 5000411,
     "chronology": [
       {
         "marker": "221年 · 起点",
@@ -62,44 +95,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000411,
-    "eventId": 3000412
+    "eventId": 3000412,
+    "eventSlug": "three-kingdoms-0221-shu"
   },
-  "three-kingdoms-0222-yiling": {
-    "id": "three-kingdoms-0222-yiling",
+  "3000413": {
+    "id": 5000444,
     "chronology": [
       {
-        "marker": "222年 · 起点",
-        "title": "刘备为夺回荆州沿长江东进 蜀军连营深入吴境",
-        "text": "刘备为夺回荆州沿长江东进，蜀军连营深入吴境。"
+        "marker": "黄初三年（222年）",
+        "title": "事件起因",
+        "text": "222年，曹丕自许昌南征，兵十万余，旌旗数百里；分三路攻吴：曹休、张辽、臧霸出洞口，曹仁出濡须，曹真、夏侯尚、张郃、徐晃围江陵。吴军分路拒守，朱然守江陵，诸葛瑾、潘璋、杨粲救南郡，桓阶以寡敌众。吴将朱..."
       },
       {
-        "marker": "222年 · 第2步",
-        "title": "陆逊避战待蜀军疲惫后发动火攻",
-        "text": "陆逊避战待蜀军疲惫后发动火攻。"
+        "marker": "事件进行中",
+        "title": "关键发展",
+        "text": "然以五千兵坚守江陵六个月，魏军终不能拔。魏军无功而还。"
       },
       {
-        "marker": "222年 · 落点",
-        "title": "蜀军大败退至白帝城",
-        "text": "蜀军大败退至白帝城。"
+        "marker": "事件结果",
+        "title": "直接后果",
+        "text": "详见正文"
       }
     ],
     "evidence": [
       {
-        "title": "《三国志》 · 夷陵之战检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+        "title": "《三国志》卷001·魏书·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
       },
       {
-        "title": "《资治通鉴·魏纪》 · 夷陵之战检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+        "title": "《资治通鉴》卷066·汉纪五十八",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
       }
     ],
     "disputes": [],
-    "detailId": 5000412,
-    "eventId": 3000415
+    "eventId": 3000413,
+    "eventSlug": "three-kingdoms-0222-cao-pi-fa-wu"
   },
-  "three-kingdoms-0222-jiangling-zhu-ran": {
-    "id": "three-kingdoms-0222-jiangling-zhu-ran",
+  "3000414": {
+    "id": 5000413,
     "chronology": [
       {
         "marker": "黄初三年秋（222年）",
@@ -133,11 +166,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000413,
-    "eventId": 3000414
+    "eventId": 3000414,
+    "eventSlug": "three-kingdoms-0222-jiangling-zhu-ran"
   },
-  "three-kingdoms-0222-zheng-quan-baidi": {
-    "id": "three-kingdoms-0222-zheng-quan-baidi",
+  "3000415": {
+    "id": 5000412,
+    "chronology": [
+      {
+        "marker": "222年 · 起点",
+        "title": "刘备为夺回荆州沿长江东进 蜀军连营深入吴境",
+        "text": "刘备为夺回荆州沿长江东进，蜀军连营深入吴境。"
+      },
+      {
+        "marker": "222年 · 第2步",
+        "title": "陆逊避战待蜀军疲惫后发动火攻",
+        "text": "陆逊避战待蜀军疲惫后发动火攻。"
+      },
+      {
+        "marker": "222年 · 落点",
+        "title": "蜀军大败退至白帝城",
+        "text": "蜀军大败退至白帝城。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》 · 夷陵之战检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+      },
+      {
+        "title": "《资治通鉴·魏纪》 · 夷陵之战检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000415,
+    "eventSlug": "three-kingdoms-0222-yiling"
+  },
+  "3000416": {
+    "id": 5000414,
     "chronology": [
       {
         "marker": "222年十月（魏黄初三年、蜀汉章武二年）",
@@ -171,11 +237,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000414,
-    "eventId": 3000416
+    "eventId": 3000416,
+    "eventSlug": "three-kingdoms-0222-zheng-quan-baidi"
   },
-  "three-kingdoms-0223-baidi": {
-    "id": "three-kingdoms-0223-baidi",
+  "3000417": {
+    "id": 5000415,
     "chronology": [
       {
         "marker": "223年 · 起点",
@@ -212,11 +278,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000415,
-    "eventId": 3000417
+    "eventId": 3000417,
+    "eventSlug": "three-kingdoms-0223-baidi"
   },
-  "three-kingdoms-0224-guangling-defense": {
-    "id": "three-kingdoms-0224-guangling-defense",
+  "3000418": {
+    "id": 5000416,
     "chronology": [
       {
         "marker": "黄武三年九月上旬",
@@ -250,11 +316,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000416,
-    "eventId": 3000418
+    "eventId": 3000418,
+    "eventSlug": "three-kingdoms-0224-guangling-defense"
   },
-  "three-kingdoms-0225-zhuge-liang-southern-campaign": {
-    "id": "three-kingdoms-0225-zhuge-liang-southern-campaign",
+  "3000419": {
+    "id": 5000417,
     "chronology": [
       {
         "marker": "决策条件",
@@ -288,11 +354,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000417,
-    "eventId": 3000419
+    "eventId": 3000419,
+    "eventSlug": "three-kingdoms-0225-zhuge-liang-southern-campaign"
   },
-  "three-kingdoms-0226-mingdi": {
-    "id": "three-kingdoms-0226-mingdi",
+  "3000420": {
+    "id": 5000418,
     "chronology": [
       {
         "marker": "226年 · 起点",
@@ -321,11 +387,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000418,
-    "eventId": 3000420
+    "eventId": 3000420,
+    "eventSlug": "three-kingdoms-0226-mingdi"
   },
-  "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial": {
-    "id": "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial",
+  "3000421": {
+    "id": 5000419,
     "chronology": [
       {
         "marker": "前沿设营",
@@ -367,49 +433,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000419,
-    "eventId": 3000421
+    "eventId": 3000421,
+    "eventSlug": "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial"
   },
-  "three-kingdoms-0228-shiting-lu-xun": {
-    "id": "three-kingdoms-0228-shiting-lu-xun",
-    "chronology": [
-      {
-        "marker": "黄武七年春（228年）",
-        "title": "周鲂上表诱使曹休深入",
-        "text": "鄱阳太守周鲂反复写表，故意表现出与孙权不合、愿意转投魏国的姿态。曹休据此判断吴方内部有隙，率军离开原有防线向皖和石亭推进，魏军由试探转为深入，魏军判断吴内有隙。"
-      },
-      {
-        "marker": "石亭交战前",
-        "title": "孙权授陆逊黄钺统领三路吴军",
-        "text": "孙权把陆逊置于大都督位置，授予黄钺，并令朱桓、全琮从不同方向牵制曹休。吴军故意保留诱敌空间，等待魏军行军距离拉长，再让主力集中到石亭一带，黄钺使军令集中；诸军不再各自为战。"
-      },
-      {
-        "marker": "228年秋",
-        "title": "陆逊趁魏军深入发动石亭突击",
-        "text": "曹休进入预定区域后，陆逊率吴军突然出击，朱桓和全琮的部队从侧面施压。魏军原本依赖周鲂降意形成的安全判断被打破，退路、营垒和运粮线同时受到吴军攻击，石亭成为主战场。"
-      },
-      {
-        "marker": "战后至229年",
-        "title": "曹休败退病卒而吴军收束战果",
-        "text": "曹休率残部退回魏境，石亭损失使他背部创伤加重，次年病卒。陆逊没有把部队推向魏境腹地，而是让吴军回到皖口、濡须等处，利用胜利加固江东外围的防守，皖口守军保持警戒。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志·吴书十三·陆逊传》",
-        "url": "https://zh.wikisource.org/wiki/三國志/卷58"
-      },
-      {
-        "title": "《资治通鉴·卷七十一》",
-        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷071"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000420,
-    "eventId": 3000423
-  },
-  "three-kingdoms-0228-jieting-defeat-and-command-accountability": {
-    "id": "three-kingdoms-0228-jieting-defeat-and-command-accountability",
+  "3000422": {
+    "id": 5000421,
     "chronology": [
       {
         "marker": "建兴六年春",
@@ -443,11 +471,49 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000421,
-    "eventId": 3000422
+    "eventId": 3000422,
+    "eventSlug": "three-kingdoms-0228-jieting-defeat-and-command-accountability"
   },
-  "three-kingdoms-0229-jianye-capital": {
-    "id": "three-kingdoms-0229-jianye-capital",
+  "3000423": {
+    "id": 5000420,
+    "chronology": [
+      {
+        "marker": "黄武七年春（228年）",
+        "title": "周鲂上表诱使曹休深入",
+        "text": "鄱阳太守周鲂反复写表，故意表现出与孙权不合、愿意转投魏国的姿态。曹休据此判断吴方内部有隙，率军离开原有防线向皖和石亭推进，魏军由试探转为深入，魏军判断吴内有隙。"
+      },
+      {
+        "marker": "石亭交战前",
+        "title": "孙权授陆逊黄钺统领三路吴军",
+        "text": "孙权把陆逊置于大都督位置，授予黄钺，并令朱桓、全琮从不同方向牵制曹休。吴军故意保留诱敌空间，等待魏军行军距离拉长，再让主力集中到石亭一带，黄钺使军令集中；诸军不再各自为战。"
+      },
+      {
+        "marker": "228年秋",
+        "title": "陆逊趁魏军深入发动石亭突击",
+        "text": "曹休进入预定区域后，陆逊率吴军突然出击，朱桓和全琮的部队从侧面施压。魏军原本依赖周鲂降意形成的安全判断被打破，退路、营垒和运粮线同时受到吴军攻击，石亭成为主战场。"
+      },
+      {
+        "marker": "战后至229年",
+        "title": "曹休败退病卒而吴军收束战果",
+        "text": "曹休率残部退回魏境，石亭损失使他背部创伤加重，次年病卒。陆逊没有把部队推向魏境腹地，而是让吴军回到皖口、濡须等处，利用胜利加固江东外围的防守，皖口守军保持警戒。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志·吴书十三·陆逊传》",
+        "url": "https://zh.wikisource.org/wiki/三國志/卷58"
+      },
+      {
+        "title": "《资治通鉴·卷七十一》",
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷071"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000423,
+    "eventSlug": "three-kingdoms-0228-shiting-lu-xun"
+  },
+  "3000424": {
+    "id": 5000422,
     "chronology": [
       {
         "marker": "黄龙元年（229年）夏",
@@ -481,11 +547,52 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000422,
-    "eventId": 3000424
+    "eventId": 3000424,
+    "eventSlug": "three-kingdoms-0229-jianye-capital"
   },
-  "three-kingdoms-0230-yizhou-voyage": {
-    "id": "three-kingdoms-0230-yizhou-voyage",
+  "3000425": {
+    "id": 5000445,
+    "chronology": [
+      {
+        "marker": "黄龙元年（229年）",
+        "title": "事件起因",
+        "text": "229年，孙权在武昌称帝，改元黄龙，立子登为太子；与蜀汉重新结盟，约定中分天下，豫、青、徐、幽属吴，兖、冀、并、凉属蜀，其司州之土，以函谷关为界。吴蜀盟约使三国鼎立格局正式形成。..."
+      },
+      {
+        "marker": "事件进行中",
+        "title": "关键发展",
+        "text": "229年，孙权在武昌称帝，改元黄龙，立子登为太子；与蜀汉重新结盟，约定中分天下，豫、青、徐、幽属吴，兖、冀、并、凉属蜀，其司州之土，以函谷关为界。吴蜀盟约使三国鼎立格局正式形成。"
+      },
+      {
+        "marker": "事件结果",
+        "title": "直接后果",
+        "text": "详见正文"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》卷001·魏书·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
+      },
+      {
+        "title": "《资治通鉴》卷066·汉纪五十八",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
+      },
+      {
+        "title": "《三国志》 · 孙权称帝建吴检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+      },
+      {
+        "title": "《资治通鉴·魏纪》 · 孙权称帝建吴检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000425,
+    "eventSlug": "three-kingdoms-0229-sun-quan-cheng-di"
+  },
+  "3000426": {
+    "id": 5000423,
     "chronology": [
       {
         "marker": "230年前",
@@ -519,11 +626,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000423,
-    "eventId": 3000426
+    "eventId": 3000426,
+    "eventSlug": "three-kingdoms-0230-yizhou-voyage"
   },
-  "three-kingdoms-0231-qishan-campaign-and-zhanghe-death": {
-    "id": "three-kingdoms-0231-qishan-campaign-and-zhanghe-death",
+  "3000427": {
+    "id": 5000424,
     "chronology": [
       {
         "marker": "木牛运粮",
@@ -557,11 +664,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000424,
-    "eventId": 3000427
+    "eventId": 3000427,
+    "eventSlug": "three-kingdoms-0231-qishan-campaign-and-zhanghe-death"
   },
-  "three-kingdoms-0233-gongsun-yuan-betrayal": {
-    "id": "three-kingdoms-0233-gongsun-yuan-betrayal",
+  "3000428": {
+    "id": 5000425,
     "chronology": [
       {
         "marker": "嘉禾元年至二年初（232—233年）",
@@ -595,44 +702,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000425,
-    "eventId": 3000428
+    "eventId": 3000428,
+    "eventSlug": "three-kingdoms-0233-gongsun-yuan-betrayal"
   },
-  "three-kingdoms-0234-wuzhang": {
-    "id": "three-kingdoms-0234-wuzhang",
-    "chronology": [
-      {
-        "marker": "234年 · 起点",
-        "title": "诸葛亮第五次北伐出斜谷 在五丈原屯田并与司马…",
-        "text": "诸葛亮第五次北伐出斜谷，在五丈原屯田并与司马懿对峙。"
-      },
-      {
-        "marker": "234年 · 第2步",
-        "title": "魏军坚守避免决战",
-        "text": "魏军坚守避免决战。"
-      },
-      {
-        "marker": "234年 · 落点",
-        "title": "诸葛亮病逝后蜀军有序撤退",
-        "text": "诸葛亮病逝后蜀军有序撤退。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》 · 五丈原对峙与诸葛亮去世检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
-      },
-      {
-        "title": "《资治通鉴·魏纪》 · 五丈原对峙与诸葛亮去世检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000426,
-    "eventId": 3000430
-  },
-  "three-kingdoms-0234-hefei-new-city": {
-    "id": "three-kingdoms-0234-hefei-new-city",
+  "3000429": {
+    "id": 5000427,
     "chronology": [
       {
         "marker": "青龙二年五月（234年）",
@@ -666,11 +740,85 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000427,
-    "eventId": 3000429
+    "eventId": 3000429,
+    "eventSlug": "three-kingdoms-0234-hefei-new-city"
   },
-  "three-kingdoms-0239-caofang-accession": {
-    "id": "three-kingdoms-0239-caofang-accession",
+  "3000430": {
+    "id": 5000426,
+    "chronology": [
+      {
+        "marker": "234年 · 起点",
+        "title": "诸葛亮第五次北伐出斜谷 在五丈原屯田并与司马…",
+        "text": "诸葛亮第五次北伐出斜谷，在五丈原屯田并与司马懿对峙。"
+      },
+      {
+        "marker": "234年 · 第2步",
+        "title": "魏军坚守避免决战",
+        "text": "魏军坚守避免决战。"
+      },
+      {
+        "marker": "234年 · 落点",
+        "title": "诸葛亮病逝后蜀军有序撤退",
+        "text": "诸葛亮病逝后蜀军有序撤退。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》 · 五丈原对峙与诸葛亮去世检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+      },
+      {
+        "title": "《资治通鉴·魏纪》 · 五丈原对峙与诸葛亮去世检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000430,
+    "eventSlug": "three-kingdoms-0234-wuzhang"
+  },
+  "3000431": {
+    "id": 5000446,
+    "chronology": [
+      {
+        "marker": "景初二年（238年）",
+        "title": "事件起因",
+        "text": "238年，魏明帝遣司马懿率四万军攻辽东公孙渊；渊遣将军卑衍、杨祚等步骑数万屯辽隧，围堑二十余里；懿乃多张旗帜，欲出其南，衍等尽锐取之；懿潜济水，出其北，直趋襄平；衍等恐，引兵夜走。魏军进围襄平，会霖雨..."
+      },
+      {
+        "marker": "事件进行中",
+        "title": "关键发展",
+        "text": "三十余日，辽水暴长，运船自辽口径至城；雨霁，懿乃起土山地道，为发钩橹城中。渊粮尽，相食，其将杨祚等降。渊与子修将数百骑突围走，魏军追斩之于梁水。辽东、带方、乐浪、玄菟四郡悉平。"
+      },
+      {
+        "marker": "事件结果",
+        "title": "直接后果",
+        "text": "详见正文"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》卷001·魏书·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
+      },
+      {
+        "title": "《资治通鉴》卷066·汉纪五十八",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
+      },
+      {
+        "title": "《三国志》 · 魏灭公孙渊检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+      },
+      {
+        "title": "《资治通鉴·魏纪》 · 魏灭公孙渊检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000431,
+    "eventSlug": "three-kingdoms-0238-gongsun-yuan-fu-wang"
+  },
+  "3000432": {
+    "id": 5000428,
     "chronology": [
       {
         "marker": "239年：缘起",
@@ -704,11 +852,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000428,
-    "eventId": 3000432
+    "eventId": 3000432,
+    "eventSlug": "three-kingdoms-0239-caofang-accession"
   },
-  "three-kingdoms-0241-shaopi-wang-ling": {
-    "id": "three-kingdoms-0241-shaopi-wang-ling",
+  "3000433": {
+    "id": 5000429,
     "chronology": [
       {
         "marker": "赤乌四年四月上旬（241年）",
@@ -742,11 +890,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000429,
-    "eventId": 3000433
+    "eventId": 3000433,
+    "eventSlug": "three-kingdoms-0241-shaopi-wang-ling"
   },
-  "three-kingdoms-0244-xingshi-defense": {
-    "id": "three-kingdoms-0244-xingshi-defense",
+  "3000434": {
+    "id": 5000430,
     "chronology": [
       {
         "marker": "魏军入谷",
@@ -780,11 +928,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000430,
-    "eventId": 3000434
+    "eventId": 3000434,
+    "eventSlug": "three-kingdoms-0244-xingshi-defense"
   },
-  "three-kingdoms-0245-second-palace-dispute-and-lu-xun-death": {
-    "id": "three-kingdoms-0245-second-palace-dispute-and-lu-xun-death",
+  "3000435": {
+    "id": 5000431,
     "chronology": [
       {
         "marker": "两宫成党",
@@ -818,11 +966,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000431,
-    "eventId": 3000435
+    "eventId": 3000435,
+    "eventSlug": "three-kingdoms-0245-second-palace-dispute-and-lu-xun-death"
   },
-  "three-kingdoms-0246-jiangwan-feiyi": {
-    "id": "three-kingdoms-0246-jiangwan-feiyi",
+  "3000436": {
+    "id": 5000432,
     "chronology": [
       {
         "marker": "延熙九年初（246年）",
@@ -856,11 +1004,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000432,
-    "eventId": 3000436
+    "eventId": 3000436,
+    "eventSlug": "three-kingdoms-0246-jiangwan-feiyi"
   },
-  "three-kingdoms-0247-jiangwei-longxi-campaign": {
-    "id": "three-kingdoms-0247-jiangwei-longxi-campaign",
+  "3000437": {
+    "id": 5000433,
     "chronology": [
       {
         "marker": "247年：缘起",
@@ -894,11 +1042,52 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000433,
-    "eventId": 3000437
+    "eventId": 3000437,
+    "eventSlug": "three-kingdoms-0247-jiangwei-longxi-campaign"
   },
-  "three-kingdoms-0251-wang-ling-rebellion": {
-    "id": "three-kingdoms-0251-wang-ling-rebellion",
+  "3000438": {
+    "id": 5000447,
+    "chronology": [
+      {
+        "marker": "正始十年正月（249年）",
+        "title": "事件起因",
+        "text": "249年正月，曹爽与弟曹羲、曹训、曹彦从魏帝曹芳谒高平陵；司马懿与子司马师、司马昭谋诛曹爽；以太后令召司徒高柔行大将军事，据爽营；太仆王观行中领军事，据羲营；司马懿召公卿朝臣，列阵阙下；奏爽兄弟罪恶，..."
+      },
+      {
+        "marker": "事件进行中",
+        "title": "关键发展",
+        "text": "于是收爽、羲、训、彦及何晏、邓飏、丁谧、毕轨、李胜、桓范等，皆伏诛，夷三族。高平陵之变使司马氏掌握魏国实权。"
+      },
+      {
+        "marker": "事件结果",
+        "title": "直接后果",
+        "text": "详见正文"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》卷001·魏书·武帝纪",
+        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
+      },
+      {
+        "title": "《资治通鉴》卷066·汉纪五十八",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
+      },
+      {
+        "title": "《三国志》 · 高平陵之变检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+      },
+      {
+        "title": "《资治通鉴·魏纪》 · 高平陵之变检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000438,
+    "eventSlug": "three-kingdoms-0249-gao-ping-ling-zhi-bian"
+  },
+  "3000439": {
+    "id": 5000434,
     "chronology": [
       {
         "marker": "249—250年",
@@ -940,11 +1129,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000434,
-    "eventId": 3000439
+    "eventId": 3000439,
+    "eventSlug": "three-kingdoms-0251-wang-ling-rebellion"
   },
-  "three-kingdoms-0252-dongxing-battle": {
-    "id": "three-kingdoms-0252-dongxing-battle",
+  "3000440": {
+    "id": 5000435,
     "chronology": [
       {
         "marker": "修堤置城",
@@ -978,11 +1167,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000435,
-    "eventId": 3000440
+    "eventId": 3000440,
+    "eventSlug": "three-kingdoms-0252-dongxing-battle"
   },
-  "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command": {
-    "id": "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command",
+  "3000441": {
+    "id": 5000436,
     "chronology": [
       {
         "marker": "汉寿大会",
@@ -1016,11 +1205,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000436,
-    "eventId": 3000441
+    "eventId": 3000441,
+    "eventSlug": "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command"
   },
-  "three-kingdoms-0254-sima-shi-deposes-cao-fang": {
-    "id": "three-kingdoms-0254-sima-shi-deposes-cao-fang",
+  "3000442": {
+    "id": 5000437,
     "chronology": [
       {
         "marker": "前置清洗",
@@ -1054,11 +1243,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000437,
-    "eventId": 3000442
+    "eventId": 3000442,
+    "eventSlug": "three-kingdoms-0254-sima-shi-deposes-cao-fang"
   },
-  "three-kingdoms-0255-rebellion": {
-    "id": "three-kingdoms-0255-rebellion",
+  "3000443": {
+    "id": 5000438,
     "chronology": [
       {
         "marker": "255年 · 起点",
@@ -1087,11 +1276,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000438,
-    "eventId": 3000443
+    "eventId": 3000443,
+    "eventSlug": "three-kingdoms-0255-rebellion"
   },
-  "three-kingdoms-0255-taoxi-battle-and-didao-siege": {
-    "id": "three-kingdoms-0255-taoxi-battle-and-didao-siege",
+  "3000444": {
+    "id": 5000439,
     "chronology": [
       {
         "marker": "出狄道",
@@ -1125,11 +1314,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000439,
-    "eventId": 3000444
+    "eventId": 3000444,
+    "eventSlug": "three-kingdoms-0255-taoxi-battle-and-didao-siege"
   },
-  "three-kingdoms-0256-dangu-defeat": {
-    "id": "three-kingdoms-0256-dangu-defeat",
+  "3000445": {
+    "id": 5000440,
     "chronology": [
       {
         "marker": "再整军马",
@@ -1163,11 +1352,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000440,
-    "eventId": 3000445
+    "eventId": 3000445,
+    "eventSlug": "three-kingdoms-0256-dangu-defeat"
   },
-  "three-kingdoms-0257-zhuge-dan-shouchun": {
-    "id": "three-kingdoms-0257-zhuge-dan-shouchun",
+  "3000446": {
+    "id": 5000441,
     "chronology": [
       {
         "marker": "257年前",
@@ -1201,233 +1390,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000441,
-    "eventId": 3000446
+    "eventId": 3000446,
+    "eventSlug": "three-kingdoms-0257-zhuge-dan-shouchun"
   },
-  "three-kingdoms-0264-sunhao": {
-    "id": "three-kingdoms-0264-sunhao",
-    "chronology": [
-      {
-        "marker": "264年 · 起点",
-        "title": "吴景帝孙休去世后 群臣在外部压力下选择孙皓继…",
-        "text": "吴景帝孙休去世后，群臣在外部压力下选择孙皓继位。"
-      },
-      {
-        "marker": "264年 · 第2步",
-        "title": "新帝初期实行赈恤 随后统治日趋严酷",
-        "text": "新帝初期实行赈恤，随后统治日趋严酷。"
-      },
-      {
-        "marker": "264年 · 落点",
-        "title": "吴国内部资源与人心持续耗损",
-        "text": "吴国内部资源与人心持续耗损。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》 · 孙皓即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
-      },
-      {
-        "title": "《资治通鉴·魏纪》 · 孙皓即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000442,
-    "eventId": 3000450
-  },
-  "three-kingdoms-0220-cao-cao-zhi-si": {
-    "id": "three-kingdoms-0220-cao-cao-zhi-si",
-    "chronology": [
-      {
-        "marker": "建安二十五年正月（220年）",
-        "title": "事件起因",
-        "text": "220年正月，曹操薨于洛阳，年六十六；遗令曰：吾夜半觉小不佳，至明日饮粥汗出，服当归汤。吾在军中持法是也，至于小忿怒，大过失，不当效也。天下尚未安定，未得遵古也。吾有头病，自先著帻；吾死之后，持大服如..."
-      },
-      {
-        "marker": "事件进行中",
-        "title": "关键发展",
-        "text": "存时，勿遗。百官当临殿中者，十五举音，葬毕便除服；其将兵屯戍者，皆不得离屯部；有司各率乃职。敛以时服，葬于邺之西冈上，无藏金玉珍宝。曹操死后曹丕嗣为魏王。"
-      },
-      {
-        "marker": "事件结果",
-        "title": "直接后果",
-        "text": "详见正文"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》卷001·魏书·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
-      },
-      {
-        "title": "《资治通鉴》卷066·汉纪五十八",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000443,
-    "eventId": 3000410
-  },
-  "three-kingdoms-0222-cao-pi-fa-wu": {
-    "id": "three-kingdoms-0222-cao-pi-fa-wu",
-    "chronology": [
-      {
-        "marker": "黄初三年（222年）",
-        "title": "事件起因",
-        "text": "222年，曹丕自许昌南征，兵十万余，旌旗数百里；分三路攻吴：曹休、张辽、臧霸出洞口，曹仁出濡须，曹真、夏侯尚、张郃、徐晃围江陵。吴军分路拒守，朱然守江陵，诸葛瑾、潘璋、杨粲救南郡，桓阶以寡敌众。吴将朱..."
-      },
-      {
-        "marker": "事件进行中",
-        "title": "关键发展",
-        "text": "然以五千兵坚守江陵六个月，魏军终不能拔。魏军无功而还。"
-      },
-      {
-        "marker": "事件结果",
-        "title": "直接后果",
-        "text": "详见正文"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》卷001·魏书·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
-      },
-      {
-        "title": "《资治通鉴》卷066·汉纪五十八",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000444,
-    "eventId": 3000413
-  },
-  "three-kingdoms-0229-sun-quan-cheng-di": {
-    "id": "three-kingdoms-0229-sun-quan-cheng-di",
-    "chronology": [
-      {
-        "marker": "黄龙元年（229年）",
-        "title": "事件起因",
-        "text": "229年，孙权在武昌称帝，改元黄龙，立子登为太子；与蜀汉重新结盟，约定中分天下，豫、青、徐、幽属吴，兖、冀、并、凉属蜀，其司州之土，以函谷关为界。吴蜀盟约使三国鼎立格局正式形成。..."
-      },
-      {
-        "marker": "事件进行中",
-        "title": "关键发展",
-        "text": "229年，孙权在武昌称帝，改元黄龙，立子登为太子；与蜀汉重新结盟，约定中分天下，豫、青、徐、幽属吴，兖、冀、并、凉属蜀，其司州之土，以函谷关为界。吴蜀盟约使三国鼎立格局正式形成。"
-      },
-      {
-        "marker": "事件结果",
-        "title": "直接后果",
-        "text": "详见正文"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》卷001·魏书·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
-      },
-      {
-        "title": "《资治通鉴》卷066·汉纪五十八",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
-      },
-      {
-        "title": "《三国志》 · 孙权称帝建吴检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
-      },
-      {
-        "title": "《资治通鉴·魏纪》 · 孙权称帝建吴检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000445,
-    "eventId": 3000425
-  },
-  "three-kingdoms-0238-gongsun-yuan-fu-wang": {
-    "id": "three-kingdoms-0238-gongsun-yuan-fu-wang",
-    "chronology": [
-      {
-        "marker": "景初二年（238年）",
-        "title": "事件起因",
-        "text": "238年，魏明帝遣司马懿率四万军攻辽东公孙渊；渊遣将军卑衍、杨祚等步骑数万屯辽隧，围堑二十余里；懿乃多张旗帜，欲出其南，衍等尽锐取之；懿潜济水，出其北，直趋襄平；衍等恐，引兵夜走。魏军进围襄平，会霖雨..."
-      },
-      {
-        "marker": "事件进行中",
-        "title": "关键发展",
-        "text": "三十余日，辽水暴长，运船自辽口径至城；雨霁，懿乃起土山地道，为发钩橹城中。渊粮尽，相食，其将杨祚等降。渊与子修将数百骑突围走，魏军追斩之于梁水。辽东、带方、乐浪、玄菟四郡悉平。"
-      },
-      {
-        "marker": "事件结果",
-        "title": "直接后果",
-        "text": "详见正文"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》卷001·魏书·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
-      },
-      {
-        "title": "《资治通鉴》卷066·汉纪五十八",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
-      },
-      {
-        "title": "《三国志》 · 魏灭公孙渊检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
-      },
-      {
-        "title": "《资治通鉴·魏纪》 · 魏灭公孙渊检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000446,
-    "eventId": 3000431
-  },
-  "three-kingdoms-0249-gao-ping-ling-zhi-bian": {
-    "id": "three-kingdoms-0249-gao-ping-ling-zhi-bian",
-    "chronology": [
-      {
-        "marker": "正始十年正月（249年）",
-        "title": "事件起因",
-        "text": "249年正月，曹爽与弟曹羲、曹训、曹彦从魏帝曹芳谒高平陵；司马懿与子司马师、司马昭谋诛曹爽；以太后令召司徒高柔行大将军事，据爽营；太仆王观行中领军事，据羲营；司马懿召公卿朝臣，列阵阙下；奏爽兄弟罪恶，..."
-      },
-      {
-        "marker": "事件进行中",
-        "title": "关键发展",
-        "text": "于是收爽、羲、训、彦及何晏、邓飏、丁谧、毕轨、李胜、桓范等，皆伏诛，夷三族。高平陵之变使司马氏掌握魏国实权。"
-      },
-      {
-        "marker": "事件结果",
-        "title": "直接后果",
-        "text": "详见正文"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《三国志》卷001·魏书·武帝纪",
-        "url": "https://zh.wikisource.org/zh-hans/三國志/卷001"
-      },
-      {
-        "title": "《资治通鉴》卷066·汉纪五十八",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷066"
-      },
-      {
-        "title": "《三国志》 · 高平陵之变检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
-      },
-      {
-        "title": "《资治通鉴·魏纪》 · 高平陵之变检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000447,
-    "eventId": 3000438
-  },
-  "three-kingdoms-0258-zhuge-dan-bai-wang": {
-    "id": "three-kingdoms-0258-zhuge-dan-bai-wang",
+  "3000447": {
+    "id": 5000448,
     "chronology": [
       {
         "marker": "甘露三年（258年）",
@@ -1464,11 +1431,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000448,
-    "eventId": 3000447
+    "eventId": 3000447,
+    "eventSlug": "three-kingdoms-0258-zhuge-dan-bai-wang"
   },
-  "three-kingdoms-0260-cao-mao-zhi-si": {
-    "id": "three-kingdoms-0260-cao-mao-zhi-si",
+  "3000448": {
+    "id": 5000449,
     "chronology": [
       {
         "marker": "甘露五年（260年）",
@@ -1505,11 +1472,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000449,
-    "eventId": 3000448
+    "eventId": 3000448,
+    "eventSlug": "three-kingdoms-0260-cao-mao-zhi-si"
   },
-  "three-kingdoms-0263-shu-han-mie-wang": {
-    "id": "three-kingdoms-0263-shu-han-mie-wang",
+  "3000449": {
+    "id": 5000450,
     "chronology": [
       {
         "marker": "景元四年（263年）",
@@ -1546,11 +1513,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000450,
-    "eventId": 3000449
+    "eventId": 3000449,
+    "eventSlug": "three-kingdoms-0263-shu-han-mie-wang"
   },
-  "three-kingdoms-0264-zhong-hui-zhi-luan": {
-    "id": "three-kingdoms-0264-zhong-hui-zhi-luan",
+  "3000450": {
+    "id": 5000442,
+    "chronology": [
+      {
+        "marker": "264年 · 起点",
+        "title": "吴景帝孙休去世后 群臣在外部压力下选择孙皓继…",
+        "text": "吴景帝孙休去世后，群臣在外部压力下选择孙皓继位。"
+      },
+      {
+        "marker": "264年 · 第2步",
+        "title": "新帝初期实行赈恤 随后统治日趋严酷",
+        "text": "新帝初期实行赈恤，随后统治日趋严酷。"
+      },
+      {
+        "marker": "264年 · 落点",
+        "title": "吴国内部资源与人心持续耗损",
+        "text": "吴国内部资源与人心持续耗损。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《三国志》 · 孙皓即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%89%E5%9C%8B%E5%BF%97"
+      },
+      {
+        "title": "《资治通鉴·魏纪》 · 孙皓即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000450,
+    "eventSlug": "three-kingdoms-0264-sunhao"
+  },
+  "3000451": {
+    "id": 5000451,
     "chronology": [
       {
         "marker": "咸熙元年（264年）",
@@ -1587,11 +1587,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000451,
-    "eventId": 3000451
+    "eventId": 3000451,
+    "eventSlug": "three-kingdoms-0264-zhong-hui-zhi-luan"
   },
-  "three-kingdoms-0265-sima-yan-dai-wei": {
-    "id": "three-kingdoms-0265-sima-yan-dai-wei",
+  "3000452": {
+    "id": 5000452,
     "chronology": [
       {
         "marker": "咸熙二年（265年）",
@@ -1628,11 +1628,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000452,
-    "eventId": 3000452
+    "eventId": 3000452,
+    "eventSlug": "three-kingdoms-0265-sima-yan-dai-wei"
   },
-  "three-kingdoms-0272-xi-ling-zhi-zhan": {
-    "id": "three-kingdoms-0272-xi-ling-zhi-zhan",
+  "3000453": {
+    "id": 5000453,
     "chronology": [
       {
         "marker": "凤凰元年",
@@ -1666,11 +1666,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000453,
-    "eventId": 3000453
+    "eventId": 3000453,
+    "eventSlug": "three-kingdoms-0272-xi-ling-zhi-zhan"
   },
-  "three-kingdoms-0279-jin-fa-wu": {
-    "id": "three-kingdoms-0279-jin-fa-wu",
+  "3000454": {
+    "id": 5000454,
     "chronology": [
       {
         "marker": "咸宁五年（279年）",
@@ -1707,11 +1707,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000454,
-    "eventId": 3000454
+    "eventId": 3000454,
+    "eventSlug": "three-kingdoms-0279-jin-fa-wu"
   },
-  "three-kingdoms-0280-wu-mie-wang": {
-    "id": "three-kingdoms-0280-wu-mie-wang",
+  "3000455": {
+    "id": 5000455,
     "chronology": [
       {
         "marker": "太康元年（280年）",
@@ -1740,11 +1740,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000455,
-    "eventId": 3000455
+    "eventId": 3000455,
+    "eventSlug": "three-kingdoms-0280-wu-mie-wang"
   },
-  "three-kingdoms-0269-yanghu-jingzhou": {
-    "id": "three-kingdoms-0269-yanghu-jingzhou",
+  "3000456": {
+    "id": 5000456,
     "chronology": [
       {
         "marker": "泰始五年（269）",
@@ -1773,11 +1773,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000456,
-    "eventId": 3000456
+    "eventId": 3000456,
+    "eventSlug": "three-kingdoms-0269-yanghu-jingzhou"
   },
-  "three-kingdoms-0237-gongsun-yuan-yan": {
-    "id": "three-kingdoms-0237-gongsun-yuan-yan",
+  "3000457": {
+    "id": 5000457,
     "chronology": [
       {
         "marker": "景初元年前",
@@ -1806,7 +1806,7 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000457,
-    "eventId": 3000457
+    "eventId": 3000457,
+    "eventSlug": "three-kingdoms-0237-gongsun-yuan-yan"
   }
 }

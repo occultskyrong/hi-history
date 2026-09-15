@@ -1,0 +1,549 @@
+[
+  {
+    "id": 8100201,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "沙陀部将出身，为李克用养子",
+    "dateLabel": "唐咸通八年（867年）",
+    "temporal": {
+      "start": {
+        "year": 867,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李嗣源生于唐咸通八年（867年），出自沙陀部，后为晋王李克用养子，长期在河东军府任职。",
+        "claimIds": [
+          8200201,
+          8200202
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100202,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "早年随李克用、李存勖征战",
+    "dateLabel": "早年（具体年份不详）",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李嗣源早年随李克用、李存勖父子征战，在梁晋战争中累立战功，由部将渐为河东重要将领。",
+        "claimIds": [
+          8200203
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100203,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "随李存勖入主魏博",
+    "dateLabel": "贞明元年（915年）",
+    "temporal": {
+      "start": {
+        "year": 915,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "贞明元年（915年），后梁分魏博为天雄、昭德两镇并迁徙其兵，魏州牙兵拒命；晋王李存勖乘机率李嗣源进入魏州，收抚魏博军，占据河北重镇。",
+        "claimIds": [
+          8200204
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3001002
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100204,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "参与德胜渡争夺战",
+    "dateLabel": "贞明五年（919年）",
+    "temporal": {
+      "start": {
+        "year": 919,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "贞明五年（919年），梁晋两军在黄河德胜渡一带反复争夺渡口，李嗣源参与此次作战。",
+        "claimIds": [
+          8200205
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000941
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100205,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "袭取郓州，助灭后梁",
+    "dateLabel": "同光元年（923年）",
+    "temporal": {
+      "start": {
+        "year": 923,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "同光元年（923年），李存勖在魏州称帝、国号唐；同年李嗣源率精兵袭取郓州，助后唐军攻入开封，朱友贞自杀，后梁灭亡。",
+        "claimIds": [
+          8200206
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000944
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100206,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "邺都兵变中被拥，入洛即位",
+    "dateLabel": "同光四年二月至四月（926年）",
+    "temporal": {
+      "start": {
+        "year": 926,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100205
+    ],
+    "paragraphs": [
+      {
+        "text": "同光四年（926年）二月至四月，邺都军士在赵在礼等率领下兵变，李存勖命李嗣源讨伐；李嗣源被乱军拥入邺城，南下后郭从谦在洛阳兴教门起兵杀李存勖。李嗣源进入洛阳，监国后即位，改元天成。",
+        "claimIds": [
+          8200207
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000949
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100207,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "讨平康延孝之乱",
+    "dateLabel": "同光四年（926年）",
+    "temporal": {
+      "start": {
+        "year": 926,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100206
+    ],
+    "paragraphs": [
+      {
+        "text": "同光四年（926年），后唐灭前蜀后，康延孝因功高不赏据剑州反叛，李存勖派李嗣源讨伐，康延孝兵败被杀。",
+        "claimIds": [
+          8200208
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "five-dynasties-0926-kang-yanxiao-rebellion"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100208,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "天成二年整饬朝政与汴州兵变",
+    "dateLabel": "天成二年（927年）",
+    "temporal": {
+      "start": {
+        "year": 927,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100206
+    ],
+    "paragraphs": [
+      {
+        "text": "天成二年（927年），李嗣源调整朝廷官制、诛杀郭从谦、处置豆卢革等人，并出兵平定朱守殷据汴州拒命的兵变。",
+        "claimIds": [
+          8200209
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000951
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100209,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "甘州回鹘仁裕入朝",
+    "dateLabel": "天成三年（928年）",
+    "temporal": {
+      "start": {
+        "year": 928,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100208
+    ],
+    "paragraphs": [
+      {
+        "text": "天成三年（928年），甘州回鹘首领仁裕亲自入朝，后唐朝廷以舅甥之礼相待。",
+        "claimIds": [
+          8200210
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000952
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100210,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "安重诲出镇河中及被杀",
+    "dateLabel": "长兴元年—二年（930—931年）",
+    "temporal": {
+      "start": {
+        "year": 930,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 931,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100208
+    ],
+    "paragraphs": [
+      {
+        "text": "长兴元年—二年（930—931年），枢密使安重诲出镇河中，后改任护国节度使并遇杀，两个儿子亦被处死。",
+        "claimIds": [
+          8200211
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000953
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100211,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "明宗处置两川孟知祥、董璋",
+    "dateLabel": "长兴元年（930年）",
+    "temporal": {
+      "start": {
+        "year": 930,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100209
+    ],
+    "paragraphs": [
+      {
+        "text": "明宗试图削弱孟知祥、董璋两川势力，孟知祥与董璋一度联兵反唐，随后孟知祥攻杀董璋，吞并东川。",
+        "claimIds": [
+          8200212
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "five-dynasties-0930-meng-zhixiang-dongchuan"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100212,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "赵在礼魏州兵变",
+    "dateLabel": "长兴二年（931年）",
+    "temporal": {
+      "start": {
+        "year": 931,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100209
+    ],
+    "paragraphs": [
+      {
+        "text": "长兴二年（931年），魏州驻军因军赏不匀发生兵变，推赵在礼为首；明宗派元行钦讨伐不克。",
+        "claimIds": [
+          8200213
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "five-dynasties-0931-zhao-yanshou-rebellion"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100213,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "病重与李从荣败亡",
+    "dateLabel": "长兴四年十一月（933年）",
+    "temporal": {
+      "start": {
+        "year": 933,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100212
+    ],
+    "paragraphs": [
+      {
+        "text": "长兴四年（933年）十一月，李嗣源病重，秦王李从荣率牙兵至天津桥，遭禁军击败并被杀。",
+        "claimIds": [
+          8200214
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000956
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100214,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "death-burial",
+    "category": "death-burial",
+    "title": "明宗病逝，李从厚即位",
+    "dateLabel": "长兴四年十一月戊戌（933年）",
+    "temporal": {
+      "start": {
+        "year": 933,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100213
+    ],
+    "paragraphs": [
+      {
+        "text": "长兴四年（933年）十一月戊戌，李嗣源在洛阳雍和殿去世；遗制命宋王李从厚承继，李从厚自邺都入洛即位。",
+        "claimIds": [
+          8200215
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000956
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100215,
+    "personId": 7001327,
+    "personSlug": "li-siyuan",
+    "scope": "posthumous",
+    "category": "other",
+    "title": "身后：李从珂起兵夺位",
+    "dateLabel": "应顺元年（934年）",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100214
+    ],
+    "paragraphs": [
+      {
+        "text": "李嗣源去世后，潞王李从珂在凤翔起兵，李从厚逃至卫州被杀，李从珂进入洛阳即帝位，后唐进入末帝朝。",
+        "claimIds": [
+          8200216
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "five-dynasties-0934-li-congke-raised-king"
+    ],
+    "relatedSubEventIds": []
+  }
+]

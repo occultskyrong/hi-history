@@ -1,14 +1,14 @@
 {
-  "completion-xia--2070-yu-founding-79b9": {
+  "7000001": {
     "profile": {
-      "id": "completion-xia--2070-yu-founding-79b9",
+      "id": 7000001,
       "name": "禹",
       "period": "夏",
       "identity": "夏代传统叙事中的奠基者",
       "bio": "禹在本库夏时间线中参与禹受禅与夏的建立等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在“禹受禅与夏的建立”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000001,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--2070-yu-founding-79b9"
     },
     "detail": {
       "id": "completion-xia--2070-yu-founding-79b9",
@@ -42,7 +42,7 @@
     },
     "story": [
       {
-        "id": "xia--2080-yu-flood-control",
+        "id": 3000001,
         "year": -2080,
         "date": "传统年表排序锚点（约前2080，非精确纪年）",
         "temporal": {
@@ -77,7 +77,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--2070-yu-founding",
+        "id": 3000002,
         "year": -2070,
         "date": "传统年表排序锚点（约前2070，非精确纪年）",
         "temporal": {
@@ -118,16 +118,16 @@
       3000002
     ]
   },
-  "completion-xia--2060-qi-succession-542f": {
+  "7000002": {
     "profile": {
-      "id": "completion-xia--2060-qi-succession-542f",
+      "id": 7000002,
       "name": "启",
       "period": "夏",
       "identity": "夏后氏早期君主",
       "bio": "启在本库夏时间线中参与启继位与世袭转折、甘之战等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“启继位与世袭转折”延伸到“甘之战”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7000002,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--2060-qi-succession-542f"
     },
     "detail": {
       "id": "completion-xia--2060-qi-succession-542f",
@@ -162,7 +162,7 @@
     },
     "story": [
       {
-        "id": "xia--2060-qi-succession",
+        "id": 3000003,
         "year": -2060,
         "date": "传统年表排序锚点（约前2060，非精确纪年）",
         "temporal": {
@@ -195,7 +195,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--2050-battle-gan",
+        "id": 3000004,
         "year": -2050,
         "date": "传统年表排序锚点（约前2050，非精确纪年）",
         "temporal": {
@@ -235,16 +235,16 @@
       3000004
     ]
   },
-  "completion-xia--1970-taikang-loss-592a-5eb7": {
+  "7000003": {
     "profile": {
-      "id": "completion-xia--1970-taikang-loss-592a-5eb7",
+      "id": 7000003,
       "name": "太康",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "太康在本库夏时间线中参与太康失国等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在“太康失国”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000003,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1970-taikang-loss-592a-5eb7"
     },
     "detail": {
       "id": "completion-xia--1970-taikang-loss-592a-5eb7",
@@ -278,7 +278,7 @@
     },
     "story": [
       {
-        "id": "xia--1970-taikang-loss",
+        "id": 3000005,
         "year": -1970,
         "date": "传统年表排序锚点（约前1970，非精确纪年）",
         "temporal": {
@@ -323,16 +323,16 @@
       3000005
     ]
   },
-  "completion-xia--1970-taikang-loss-540e-7fbf": {
+  "7000004": {
     "profile": {
-      "id": "completion-xia--1970-taikang-loss-540e-7fbf",
+      "id": 7000004,
       "name": "后羿",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "后羿在本库夏时间线中参与太康失国、后羿代夏等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“太康失国”延伸到“后羿代夏”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7000004,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1970-taikang-loss-540e-7fbf"
     },
     "detail": {
       "id": "completion-xia--1970-taikang-loss-540e-7fbf",
@@ -367,7 +367,7 @@
     },
     "story": [
       {
-        "id": "xia--1970-taikang-loss",
+        "id": 3000005,
         "year": -1970,
         "date": "传统年表排序锚点（约前1970，非精确纪年）",
         "temporal": {
@@ -401,7 +401,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1950-houyi-regency",
+        "id": 3000007,
         "year": -1950,
         "date": "传统年表排序锚点（约前1950，非精确纪年）",
         "temporal": {
@@ -445,16 +445,16 @@
       3000007
     ]
   },
-  "completion-xia--1900-hanzhuo-usurpation-5bd2-6d5e": {
+  "7000005": {
     "profile": {
-      "id": "completion-xia--1900-hanzhuo-usurpation-5bd2-6d5e",
+      "id": 7000005,
       "name": "寒浞",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "寒浞在本库夏时间线中参与寒浞夺取政权等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在“寒浞夺取政权”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000005,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1900-hanzhuo-usurpation-5bd2-6d5e"
     },
     "detail": {
       "id": "completion-xia--1900-hanzhuo-usurpation-5bd2-6d5e",
@@ -488,7 +488,7 @@
     },
     "story": [
       {
-        "id": "xia--1900-hanzhuo-usurpation",
+        "id": 3000009,
         "year": -1900,
         "date": "传统年表排序锚点（约前1900，非精确纪年）",
         "temporal": {
@@ -533,16 +533,16 @@
       3000009
     ]
   },
-  "completion-xia--1900-hanzhuo-usurpation-5c11-5eb7": {
+  "7000006": {
     "profile": {
-      "id": "completion-xia--1900-hanzhuo-usurpation-5c11-5eb7",
+      "id": 7000006,
       "name": "少康",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "少康在本库夏时间线中参与寒浞夺取政权、少康复国等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“寒浞夺取政权”延伸到“少康复国”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7000006,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1900-hanzhuo-usurpation-5c11-5eb7"
     },
     "detail": {
       "id": "completion-xia--1900-hanzhuo-usurpation-5c11-5eb7",
@@ -577,7 +577,7 @@
     },
     "story": [
       {
-        "id": "xia--1900-hanzhuo-usurpation",
+        "id": 3000009,
         "year": -1900,
         "date": "传统年表排序锚点（约前1900，非精确纪年）",
         "temporal": {
@@ -611,7 +611,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1890-shaokang-exile-before",
+        "id": 3000010,
         "year": -1890,
         "date": "传统年表排序锚点（约前1890，非精确纪年）",
         "temporal": {
@@ -646,7 +646,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1880-shaokang-restoration",
+        "id": 3000011,
         "year": -1880,
         "date": "传统年表排序锚点（约前1880，非精确纪年）",
         "temporal": {
@@ -693,16 +693,16 @@
       3000011
     ]
   },
-  "completion-xia--1850-zhu-succession-677c": {
+  "7000007": {
     "profile": {
-      "id": "completion-xia--1850-zhu-succession-677c",
+      "id": 7000007,
       "name": "杼",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "杼在本库夏时间线中参与杼继位、杼经营东夷等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“杼继位”延伸到“杼经营东夷”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7000007,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1850-zhu-succession-677c"
     },
     "detail": {
       "id": "completion-xia--1850-zhu-succession-677c",
@@ -737,7 +737,7 @@
     },
     "story": [
       {
-        "id": "xia--1850-zhu-succession",
+        "id": 3000012,
         "year": -1850,
         "date": "传统年表排序锚点（约前1850，非精确纪年）",
         "temporal": {
@@ -770,7 +770,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1840-zhu-east-sea-campaign",
+        "id": 3000017,
         "year": -1840,
         "date": "约前1840年（夏杼时期，非精确纪年）",
         "temporal": {
@@ -812,16 +812,16 @@
       3000017
     ]
   },
-  "completion-xia--1680-kongjia-rule-5b54-7532": {
+  "7000008": {
     "profile": {
-      "id": "completion-xia--1680-kongjia-rule-5b54-7532",
+      "id": 7000008,
       "name": "孔甲",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "孔甲在本库夏时间线中参与孔甲时期王权失序等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在“孔甲时期王权失序”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000008,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1680-kongjia-rule-5b54-7532"
     },
     "detail": {
       "id": "completion-xia--1680-kongjia-rule-5b54-7532",
@@ -855,7 +855,7 @@
     },
     "story": [
       {
-        "id": "xia--1680-kongjia-rule",
+        "id": 3000013,
         "year": -1680,
         "date": "传统年表排序锚点（约前1680，非精确纪年）",
         "temporal": {
@@ -894,16 +894,16 @@
       3000013
     ]
   },
-  "completion-xia--1620-jie-crisis-590f-6840": {
+  "7000009": {
     "profile": {
-      "id": "completion-xia--1620-jie-crisis-590f-6840",
+      "id": 7000009,
       "name": "夏桀",
       "period": "夏",
       "identity": "夏时期政治、军事或社会事件参与者",
       "bio": "夏桀在本库夏时间线中参与桀在位与诸侯离心、鸣条之战与夏亡等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“桀在位与诸侯离心”延伸到“鸣条之战与夏亡”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7000009,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1620-jie-crisis-590f-6840"
     },
     "detail": {
       "id": "completion-xia--1620-jie-crisis-590f-6840",
@@ -938,7 +938,7 @@
     },
     "story": [
       {
-        "id": "xia--1630-jie-attacks-youshi",
+        "id": 3000018,
         "year": -1630,
         "date": "约前1630年（夏桀时期，非精确纪年）",
         "temporal": {
@@ -973,7 +973,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1620-jie-crisis",
+        "id": 3000014,
         "year": -1620,
         "date": "传统年表排序锚点（约前1620，非精确纪年）",
         "temporal": {
@@ -1008,7 +1008,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1610-tang-wei-gu-kunwu",
+        "id": 3000015,
         "year": -1610,
         "date": "传统年表排序锚点（约前1610，非精确纪年）",
         "temporal": {
@@ -1045,7 +1045,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1600-mingtiao",
+        "id": 3000016,
         "year": -1600,
         "date": "传统年表排序锚点（约前1600，非精确纪年）",
         "temporal": {
@@ -1093,16 +1093,16 @@
       3000016
     ]
   },
-  "completion-xia--1620-jie-crisis-6210-6c64": {
+  "7000010": {
     "profile": {
-      "id": "completion-xia--1620-jie-crisis-6210-6c64",
+      "id": 7000010,
       "name": "成汤",
       "period": "夏",
       "identity": "商朝建立者",
       "bio": "成汤在本库夏时间线中参与桀在位与诸侯离心、鸣条之战与夏亡、成汤灭夏建商等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“桀在位与诸侯离心”延伸到“亳都与早商统治”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7000010,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1620-jie-crisis-6210-6c64"
     },
     "detail": {
       "id": "completion-xia--1620-jie-crisis-6210-6c64",
@@ -1142,7 +1142,7 @@
     },
     "story": [
       {
-        "id": "xia--1620-jie-crisis",
+        "id": 3000014,
         "year": -1620,
         "date": "传统年表排序锚点（约前1620，非精确纪年）",
         "temporal": {
@@ -1177,7 +1177,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1610-tang-wei-gu-kunwu",
+        "id": 3000015,
         "year": -1610,
         "date": "传统年表排序锚点（约前1610，非精确纪年）",
         "temporal": {
@@ -1214,7 +1214,7 @@
         "kind": "point"
       },
       {
-        "id": "xia--1600-mingtiao",
+        "id": 3000016,
         "year": -1600,
         "date": "传统年表排序锚点（约前1600，非精确纪年）",
         "temporal": {
@@ -1265,16 +1265,16 @@
       3000016
     ]
   },
-  "completion-xia--1960-zhongkang-xihe-c252": {
+  "7000011": {
     "profile": {
-      "id": "completion-xia--1960-zhongkang-xihe-c252",
+      "id": 7000011,
       "name": "仲康",
       "period": "Xia",
       "identity": "Xia时期政治、军事或社会事件参与者",
       "bio": "仲康在本库Xia时间线中参与仲康命羲和掌天象等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在\"仲康命羲和掌天象\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000011,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1960-zhongkang-xihe-c252"
     },
     "detail": {
       "id": "completion-xia--1960-zhongkang-xihe-c252",
@@ -1309,7 +1309,7 @@
     },
     "story": [
       {
-        "id": "xia--1960-zhongkang-xihe",
+        "id": 3000006,
         "year": -1960,
         "date": "传统年表排序锚点（约前1960，非精确纪年）",
         "temporal": {
@@ -1350,16 +1350,16 @@
       3000006
     ]
   },
-  "completion-xia--1960-zhongkang-xihe-a600": {
+  "7000012": {
     "profile": {
-      "id": "completion-xia--1960-zhongkang-xihe-a600",
+      "id": 7000012,
       "name": "羲和",
       "period": "Xia",
       "identity": "Xia时期政治、军事或社会事件参与者",
       "bio": "羲和在本库Xia时间线中参与仲康命羲和掌天象等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在\"仲康命羲和掌天象\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000012,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1960-zhongkang-xihe-a600"
     },
     "detail": {
       "id": "completion-xia--1960-zhongkang-xihe-a600",
@@ -1394,7 +1394,7 @@
     },
     "story": [
       {
-        "id": "xia--1960-zhongkang-xihe",
+        "id": 3000006,
         "year": -1960,
         "date": "传统年表排序锚点（约前1960，非精确纪年）",
         "temporal": {
@@ -1435,16 +1435,16 @@
       3000006
     ]
   },
-  "completion-xia--1930-xiang-exile-07c2": {
+  "7000013": {
     "profile": {
-      "id": "completion-xia--1930-xiang-exile-07c2",
+      "id": 7000013,
       "name": "后相",
       "period": "Xia",
       "identity": "Xia时期政治、军事或社会事件参与者",
       "bio": "后相在本库Xia时间线中参与相流亡与依附夷人等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在\"相流亡与依附夷人\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000013,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1930-xiang-exile-07c2"
     },
     "detail": {
       "id": "completion-xia--1930-xiang-exile-07c2",
@@ -1478,7 +1478,7 @@
     },
     "story": [
       {
-        "id": "xia--1930-xiang-exile",
+        "id": 3000008,
         "year": -1930,
         "date": "传统年表排序锚点（约前1930，非精确纪年）",
         "temporal": {
@@ -1520,16 +1520,16 @@
       3000008
     ]
   },
-  "completion-xia--1930-xiang-exile-12ef": {
+  "7000014": {
     "profile": {
-      "id": "completion-xia--1930-xiang-exile-12ef",
+      "id": 7000014,
       "name": "浇",
       "period": "Xia",
       "identity": "Xia时期政治、军事或社会事件参与者",
       "bio": "浇在本库Xia时间线中参与相流亡与依附夷人等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在\"相流亡与依附夷人\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000014,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1930-xiang-exile-12ef"
     },
     "detail": {
       "id": "completion-xia--1930-xiang-exile-12ef",
@@ -1563,7 +1563,7 @@
     },
     "story": [
       {
-        "id": "xia--1930-xiang-exile",
+        "id": 3000008,
         "year": -1930,
         "date": "传统年表排序锚点（约前1930，非精确纪年）",
         "temporal": {
@@ -1605,16 +1605,16 @@
       3000008
     ]
   },
-  "completion-xia--1890-shaokang-exile-before-1a4b": {
+  "7000015": {
     "profile": {
-      "id": "completion-xia--1890-shaokang-exile-before-1a4b",
+      "id": 7000015,
       "name": "虞思",
       "period": "Xia",
       "identity": "Xia时期政治、军事或社会事件参与者",
       "bio": "虞思在本库Xia时间线中参与少康奔有虞仍为牧正等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在\"少康奔有虞仍为牧正\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000015,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1890-shaokang-exile-before-1a4b"
     },
     "detail": {
       "id": "completion-xia--1890-shaokang-exile-before-1a4b",
@@ -1648,7 +1648,7 @@
     },
     "story": [
       {
-        "id": "xia--1890-shaokang-exile-before",
+        "id": 3000010,
         "year": -1890,
         "date": "传统年表排序锚点（约前1890，非精确纪年）",
         "temporal": {
@@ -1689,16 +1689,16 @@
       3000010
     ]
   },
-  "completion-xia--1610-tang-wei-gu-kunwu-a632": {
+  "7000016": {
     "profile": {
-      "id": "completion-xia--1610-tang-wei-gu-kunwu-a632",
+      "id": 7000016,
       "name": "伊尹",
       "period": "Xia",
       "identity": "Xia时期政治、军事或社会事件参与者",
       "bio": "伊尹在本库Xia时间线中参与汤伐韦、顾与昆吾等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在\"汤伐韦、顾与昆吾\"：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7000016,
-      "dynastyId": 1000001
+      "dynastyId": 1000001,
+      "personSlug": "completion-xia--1610-tang-wei-gu-kunwu-a632"
     },
     "detail": {
       "id": "completion-xia--1610-tang-wei-gu-kunwu-a632",
@@ -1732,7 +1732,7 @@
     },
     "story": [
       {
-        "id": "xia--1610-tang-wei-gu-kunwu",
+        "id": 3000015,
         "year": -1610,
         "date": "传统年表排序锚点（约前1610，非精确纪年）",
         "temporal": {

@@ -53,6 +53,8 @@
 
 **五之二、派生数据内的引用同样整型化**。`Person.story[]` 事件副本的 `afterEventIds`、`PersonRecord.processActions[].processId/subEventId`、`LifeEntry.paragraphs[].claimIds` 都在各自层级承担关联，只改上层会留下半字符串半整型的中间态，一并迁移。
 
+**五之三（修订）、传记主体不保留冗余主键字段**。传记各主体（LifeEntry / Claim / Citation / Source）的 `id` 字段直接写整型主键，**不保留** `lifeEntryId`/`claimId`/`citationId`/`sourceId` 这类与 `id` 同值的冗余字段。迁移脚本的传记部分做追加式分配：已有整型 `id` 保留、只给新对象发号，新增人物不会重排已有主键；产出阶段可用手写 slug 占位，迁移时替换为整型并同步改写引用。外键字段（`evidence[].citationId`、`citation.sourceId`、`paragraphs[].claimIds`、`afterEntryIds`、`alternativeClaimIds`）保留字段名，值指向对方 `id`。
+
 **五之三、迁移脚本必须幂等**。整型主键写入后若再次执行，不得把整型值当作 slug 二次查找（会把原 slug 覆盖成整型并丢失引用边）。所有改写前先判断目标值是否已是整型，是则原样保留。首次实现因缺少该判断导致数据污染，已从版本库还原后重跑。
 
 **五之四、契约版本升至 5**。关联字段类型变更属不兼容变更，按 schema 自身定义递增 `schemaVersion`（4 → 5），同步 `manifest.json`、页面运行时版本门禁、契约回归与朝代归属断言。站点数据版本随之由 `0.68.0` 升为 `0.69.0` 以失效旧缓存，并连带重新绑定两处与数据版本绑定的登记：事件身份复审 epoch 的 `reviewedAtVersion`（事件五要素与 `distinctRelations` 集合未变，只重绑版本，不重开裁决）与内容债务基线的 `baselineFor.version`。
@@ -70,3 +72,14 @@
 313 个悬空姓名意味着部分事件-人物关联暂时缺边，页面应容忍缺失：按 ID 解析不到人物时跳过，不得回退到按姓名匹配。
 
 新增号段须在 ADR 中登记，避免与既有号段冲突。
+
+## 修订（2026-09-15）：id 字段彻底整型化
+
+用户进一步明确：**所有 `id` 字段的值必须是整型数字，没有例外**。据此：
+
+- 所有主体的 `id` 字段直接写整型主键；与 `id` 同值的冗余 `xxId` 字段（主体自身的 `eventId`/`detailId`/`processId`/`subEventId`/`personId`/`dynastyId`/`periodId`）**全部删除**。
+- 需要可读文本的一律移到独立的 `slug` 字段：`eventSlug`、`subEventSlug`、`personSlug`、`Dynasty.slug`、`Period.slug`。这些 slug 仅作外部标识、目录路径与回退，**不参与关联**。
+- 归属与外键字段保留原名、值为整型：`Event.dynastyId/periodId`、`Detail.eventId`、`Process.eventId`、`SubEvent.parentEventId`、`afterEventIds`、`peopleIds`、`storyEventIds` 等。
+- 对象容器（`details.json`/`processes.json`/`people.json`）的键改为 `String(整型 id)`；JS 访问 `obj[intKey]` 会自动转字符串键，无需改读取写法。
+- 朝代/传记目录名保持 slug——目录名是文件路径，不是数据 id。
+- 页面 URL 的 `dynasty`/`period`/`person`/`entry` 参数一律为整型；`view`/`subtab`/`schema`/`year` 属界面枚举或已是整型，保留。

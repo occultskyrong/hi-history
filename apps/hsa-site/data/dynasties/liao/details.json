@@ -1,6 +1,105 @@
 {
-  "liao-0916-founding": {
-    "id": "liao-0916-founding",
+  "3001003": {
+    "id": 5001033,
+    "chronology": [
+      {
+        "marker": "901年",
+        "title": "诸部推举阿保机为夷离堇",
+        "text": "契丹迭剌部以阿保机为夷离堇，令其统领部众出征。"
+      },
+      {
+        "marker": "901—907年",
+        "title": "以军事首领身份经营部众",
+        "text": "阿保机在诸部会盟和对邻部的征讨中扩大所部，汉人、奚人与其他部众亦被编入其控制范围。"
+      },
+      {
+        "marker": "907年",
+        "title": "八部共推为可汗",
+        "text": "遥辇氏可汗制终止后，契丹八部推阿保机为可汗；夷离堇时期形成的部众成为其即位时的直接依托。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷1·太祖上",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷1"
+      },
+      {
+        "title": "《辽史拾遗》卷一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史拾遺/卷一"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001003,
+    "eventSlug": "liao-0901-yelu-abaoji-rise"
+  },
+  "3001004": {
+    "id": 5001034,
+    "chronology": [
+      {
+        "marker": "907年",
+        "title": "八部大人共推阿保机",
+        "text": "契丹八部大人推举阿保机为可汗，阿保机受旗鼓，开始以可汗名义主持军政。"
+      },
+      {
+        "marker": "即位后",
+        "title": "处理轮番继任旧制的争议",
+        "text": "阿保机没有依三年一易的旧例交出旗鼓，诸弟与部众围绕旗鼓归属发生反复争执。"
+      },
+      {
+        "marker": "911年起",
+        "title": "争执转为宗室叛乱",
+        "text": "剌葛等人举兵反对阿保机，冲突由继任制度之争转入武装对抗。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷1·太祖上",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷1"
+      },
+      {
+        "title": "《辽史拾遗》卷一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史拾遺/卷一"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001004,
+    "eventSlug": "liao-0907-yelu-abaoji-khan"
+  },
+  "3001005": {
+    "id": 5001035,
+    "chronology": [
+      {
+        "marker": "911年",
+        "title": "剌葛等人结党起兵",
+        "text": "阿保机诸弟剌葛、迭剌、安端等联合部众反对其继续执掌旗鼓，部内出现兵变。"
+      },
+      {
+        "marker": "911—913年",
+        "title": "阿保机分兵应对",
+        "text": "阿保机以亲军和所部兵众追击、招降叛者；剌葛等人一度奔走于奚与室韦之间。"
+      },
+      {
+        "marker": "平定后",
+        "title": "叛乱者降附或被处置",
+        "text": "阿保机重新取得诸部旗鼓与军政指挥权，叛乱诸弟的部众被纳回其统辖。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷1·太祖上",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷1"
+      },
+      {
+        "title": "《资治通鉴》卷267",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷267"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001005,
+    "eventSlug": "liao-911-yelu-abaoji-brothers-rebellion"
+  },
+  "3001006": {
+    "id": 5001003,
     "chronology": [
       {
         "marker": "神册元年（916）",
@@ -25,11 +124,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001003,
-    "eventId": 3001006
+    "eventId": 3001006,
+    "eventSlug": "liao-0916-founding"
   },
-  "liao-0918-shangjing": {
-    "id": "liao-0918-shangjing",
+  "3001007": {
+    "id": 5001004,
     "chronology": [
       {
         "marker": "神册三年（918）",
@@ -54,11 +153,72 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001004,
-    "eventId": 3001007
+    "eventId": 3001007,
+    "eventSlug": "liao-0918-shangjing"
   },
-  "liao-0926-balhae": {
-    "id": "liao-0926-balhae",
+  "3001008": {
+    "id": 5001036,
+    "chronology": [
+      {
+        "marker": "神册四年（919）",
+        "title": "阿保机出兵奚部",
+        "text": "阿保机出兵攻奚，奚部首领及部众向契丹归附，原有部落被纳入契丹控制。"
+      },
+      {
+        "marker": "归附后",
+        "title": "设置管理奚部的官属",
+        "text": "辽廷以奚王府及相关官属统辖奚部，奚人仍保留其部族编制并承担军役。"
+      },
+      {
+        "marker": "此后",
+        "title": "奚部参与辽军行动",
+        "text": "奚部首领和部众见于辽代征伐与京道建置的记载，成为辽朝北部与燕云地区的组成部分。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷2·太祖下",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷2"
+      },
+      {
+        "title": "《资治通鉴》卷269",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷269"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001008,
+    "eventSlug": "liao-919-yelu-abaoji-conquer-xi"
+  },
+  "3001009": {
+    "id": 5001024,
+    "chronology": [
+      {
+        "marker": "神册五年春正月",
+        "title": "始制契丹大字",
+        "text": "《辽史》记神册五年春正月乙丑“始制契丹大字”，将制字行动系于920年。"
+      },
+      {
+        "marker": "同年九月",
+        "title": "大字完成并颁行",
+        "text": "同卷九月壬寅条记“大字成，诏颁行之”；制成与颁行均发生在神册五年。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷2·太祖下",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷2"
+      },
+      {
+        "title": "《钦定续通志》卷四百十七·列传",
+        "url": "https://zh.wikisource.org/zh-hans/欽定續通志_(四庫全書本)/卷417"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001009,
+    "eventSlug": "liao-0920-khitan-law"
+  },
+  "3001010": {
+    "id": 5001005,
     "chronology": [
       {
         "marker": "926年正月",
@@ -91,11 +251,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001005,
-    "eventId": 3001010
+    "eventId": 3001010,
+    "eventSlug": "liao-0926-balhae"
   },
-  "liao-0927-taizong-accession": {
-    "id": "liao-0927-taizong-accession",
+  "3001011": {
+    "id": 5001006,
     "chronology": [
       {
         "marker": "太祖崩逝",
@@ -129,11 +289,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001006,
-    "eventId": 3001011
+    "eventId": 3001011,
+    "eventSlug": "liao-0927-taizong-accession"
   },
-  "liao-0936-sixteen-prefectures": {
-    "id": "liao-0936-sixteen-prefectures",
+  "3001012": {
+    "id": 5001007,
     "chronology": [
       {
         "marker": "936年夏",
@@ -158,11 +318,107 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001007,
-    "eventId": 3001012
+    "eventId": 3001012,
+    "eventSlug": "liao-0936-sixteen-prefectures"
   },
-  "liao-0951-shizong-assassinated-muzong-accession": {
-    "id": "liao-0951-shizong-assassinated-muzong-accession",
+  "3001013": {
+    "id": 5001025,
+    "chronology": [
+      {
+        "marker": "会同元年（938）",
+        "title": "后晋履行割地约定",
+        "text": "石敬瑭遣使将幽、蓟、瀛、莫等十六州交与契丹，辽朝开始在燕云设置南京道及州府官属。"
+      },
+      {
+        "marker": "交接后",
+        "title": "辽廷接收州县和户口",
+        "text": "辽廷以原有州县为基础任命官员，并在南京析津府等地设置行政、军政机构。"
+      },
+      {
+        "marker": "其后",
+        "title": "后晋继续岁输财物",
+        "text": "后晋按约向契丹输送帛与岁贡，燕云州县则脱离后晋的直接管辖。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷4·太宗下",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷4"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001013,
+    "eventSlug": "liao-938-sixteen-prefecture"
+  },
+  "3001014": {
+    "id": 5001037,
+    "chronology": [
+      {
+        "marker": "会同元年（938）",
+        "title": "升幽州为南京析津府",
+        "text": "辽太宗将幽州升为南京析津府，作为辽朝五京体系中的南方京城。"
+      },
+      {
+        "marker": "接收燕云后",
+        "title": "设置南京道官属",
+        "text": "辽廷在燕云州县设置管理汉地的官属，原有州县户口、赋役与军事据点被纳入辽朝行政。"
+      },
+      {
+        "marker": "五京体系内",
+        "title": "南京与上京分担职能",
+        "text": "上京仍为皇帝朝会和礼仪重地，南京承担辽朝在燕云及中原方向的军政事务。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷4·太宗下",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷4"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001014,
+    "eventSlug": "liao-938-yelu-deguang-yanjing"
+  },
+  "3001015": {
+    "id": 5001026,
+    "chronology": [
+      {
+        "marker": "947年正月",
+        "title": "耶律德光进入开封",
+        "text": "辽军灭后晋后进入开封，耶律德光接受后晋官员朝见，改国号为大辽、改元大同，并任命官员接管部分州县。"
+      },
+      {
+        "marker": "入城后",
+        "title": "征发激起州镇离叛",
+        "text": "辽军向中原州县征取粮草和牲畜，各地节度使、军民相继拒绝辽廷调遣，开封以外的道路与州镇难以稳定控制。"
+      },
+      {
+        "marker": "947年春",
+        "title": "辽军离开开封北返",
+        "text": "耶律德光决定率主力从开封北还，中原没有留下能够统辖诸镇的常设军队，后晋旧地转入刘知远等势力争夺。"
+      },
+      {
+        "marker": "北返途中",
+        "title": "耶律德光病逝",
+        "text": "耶律德光行至栾城一带病逝，随军诸将此后拥立耶律阮；北返军继续撤离，中原州县不再受辽廷直接控制。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷4·太宗纪下",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷4"
+      },
+      {
+        "title": "《资治通鉴》卷286·后汉纪一",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷286"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001015,
+    "eventSlug": "liao-947-liao-rule-china"
+  },
+  "3001016": {
+    "id": 5001008,
     "chronology": [
       {
         "marker": "回师驻营",
@@ -196,11 +452,127 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001008,
-    "eventId": 3001016
+    "eventId": 3001016,
+    "eventSlug": "liao-0951-shizong-assassinated-muzong-accession"
   },
-  "liao-0979-youzhou-retreat-gaoliang": {
-    "id": "liao-0979-youzhou-retreat-gaoliang",
+  "3001017": {
+    "id": 5001038,
+    "chronology": [
+      {
+        "marker": "947年春",
+        "title": "北返军中拥立耶律阮",
+        "text": "辽太宗去世后，耶律安抟等在北返军中推举耶律阮即位，耶律阮以天禄为年号。"
+      },
+      {
+        "marker": "上京方面",
+        "title": "述律后另立李胡",
+        "text": "述律后在上京支持李胡争位；两方分别控制部分宫帐、宗室和军队，北返军与上京之间形成对峙。"
+      },
+      {
+        "marker": "火神淀会盟",
+        "title": "李胡交出部众",
+        "text": "经耶律屋质等调停，李胡交出所部，述律后被迁置；耶律阮取得上京方面的承认。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷5·世宗",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷5"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001017,
+    "eventSlug": "liao-951-yelu-shizong-accession"
+  },
+  "3001018": {
+    "id": 5001039,
+    "chronology": [
+      {
+        "marker": "天禄五年春夏",
+        "title": "后周建立，北汉向辽求援",
+        "text": "郭威建立后周后，北汉刘崇遣使向辽请求援助与册封；辽廷遣使册刘崇为大汉神武皇帝。"
+      },
+      {
+        "marker": "同年九月",
+        "title": "世宗亲率军南伐",
+        "text": "耶律阮自将南伐军南下，至归化州祥古山，在行宫祭让国皇帝，军队驻营待进。"
+      },
+      {
+        "marker": "行营夜变",
+        "title": "察割杀害世宗",
+        "text": "群臣饮酒后，察割在行营发动政变，耶律阮遇害；南伐军失去统帅，军事行动随即中断。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷5·世宗",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷5"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001018,
+    "eventSlug": "liao-952-yelu-shizong-campaign"
+  },
+  "3001019": {
+    "id": 5001027,
+    "chronology": [
+      {
+        "marker": "应历九年（959）",
+        "title": "穆宗驻跸黑山",
+        "text": "辽穆宗在黑山一带行宫驻跸，近侍小哥、盥人花哥等在夜间发动袭击。"
+      },
+      {
+        "marker": "行宫内",
+        "title": "近侍杀害穆宗",
+        "text": "穆宗死于近侍之手，行宫卫从与宗室随即推举耶律贤承继帝位。"
+      },
+      {
+        "marker": "继位",
+        "title": "耶律贤即位为景宗",
+        "text": "耶律贤即皇帝位，改元保宁，朝廷开始重新安排宫帐和中枢官员。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷7·穆宗下",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷7"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001019,
+    "eventSlug": "liao-959-muzong-death"
+  },
+  "3001020": {
+    "id": 5001028,
+    "chronology": [
+      {
+        "marker": "保宁元年（969）",
+        "title": "景宗亲政与任官",
+        "text": "辽景宗耶律贤即位后，任用耶律屋质、郭袭等处理朝政，宫帐与汉官系统继续并行。"
+      },
+      {
+        "marker": "保宁年间",
+        "title": "整顿官员赏罚",
+        "text": "本纪记有任命宰相、枢密使与地方官的措施，朝廷以诏令处理州县和军队事务。"
+      },
+      {
+        "marker": "其后",
+        "title": "萧绰参与宫廷决策",
+        "text": "景宗后期，皇后萧绰在宫廷中参与政务；其后圣宗年幼即位时由她临朝。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷8·景宗上",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷8"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001020,
+    "eventSlug": "liao-969-jingzong-rule"
+  },
+  "3001021": {
+    "id": 5001009,
     "chronology": [
       {
         "marker": "979年五月：宋军围幽州",
@@ -246,11 +618,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001009,
-    "eventId": 3001021
+    "eventId": 3001021,
+    "eventSlug": "liao-0979-youzhou-retreat-gaoliang"
   },
-  "liao-0982-shengzong-accession-xiao-regency": {
-    "id": "liao-0982-shengzong-accession-xiao-regency",
+  "3001022": {
+    "id": 5001010,
     "chronology": [
       {
         "marker": "景宗崩逝",
@@ -284,11 +656,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001010,
-    "eventId": 3001022
+    "eventId": 3001022,
+    "eventSlug": "liao-0982-shengzong-accession-xiao-regency"
   },
-  "liao-0986-yongxi-northern-expedition": {
-    "id": "liao-0986-yongxi-northern-expedition",
+  "3001023": {
+    "id": 5001011,
     "chronology": [
       {
         "marker": "宋军分路",
@@ -334,11 +706,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001011,
-    "eventId": 3001023
+    "eventId": 3001023,
+    "eventSlug": "liao-0986-yongxi-northern-expedition"
   },
-  "liao-1004-chanyuan": {
-    "id": "liao-1004-chanyuan",
+  "3001024": {
+    "id": 5001012,
     "chronology": [
       {
         "marker": "统和二十二年（1004）",
@@ -363,11 +735,40 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001012,
-    "eventId": 3001024
+    "eventId": 3001024,
+    "eventSlug": "liao-1004-chanyuan"
   },
-  "liao-1042-fubi-northern-mission": {
-    "id": "liao-1042-fubi-northern-mission",
+  "3001025": {
+    "id": 5001029,
+    "chronology": [
+      {
+        "marker": "景福元年（1031）",
+        "title": "耶律宗真即位",
+        "text": "辽圣宗去世后，皇太子耶律宗真即帝位，是为辽兴宗，改元景福。"
+      },
+      {
+        "marker": "即位初年",
+        "title": "萧耨斤临朝",
+        "text": "兴宗生母萧耨斤掌握宫廷政务，皇后萧菩萨哥及其亲属与其发生冲突，朝廷出现任免和处置。"
+      },
+      {
+        "marker": "重熙元年（1032）",
+        "title": "兴宗改元重熙",
+        "text": "兴宗次年改元重熙；此后逐步亲政，朝廷继续处理与宋、西夏和高丽的使节、边务。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷18·兴宗一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷18"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001025,
+    "eventSlug": "liao-1031-xingzong-rule"
+  },
+  "3001026": {
+    "id": 5001013,
     "chronology": [
       {
         "marker": "1042年春：辽使提出增币",
@@ -405,11 +806,139 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001013,
-    "eventId": 3001026
+    "eventId": 3001026,
+    "eventSlug": "liao-1042-fubi-northern-mission"
   },
-  "liao-1077-yixin-frames-heir": {
-    "id": "liao-1077-yixin-frames-heir",
+  "3001027": {
+    "id": 5001040,
+    "chronology": [
+      {
+        "marker": "重熙十三年（1044）",
+        "title": "辽军出兵西夏",
+        "text": "辽兴宗以西夏边务为由调集诸道兵，命萧惠等率军向西夏边境推进。"
+      },
+      {
+        "marker": "贺兰山附近",
+        "title": "辽军遭遇西夏抵抗",
+        "text": "辽军深入后遭西夏军阻击，前军与粮运受到牵制，双方在边地多次交战。"
+      },
+      {
+        "marker": "战后交涉",
+        "title": "西夏遣使求和",
+        "text": "西夏遣使向辽廷请和，辽军撤回；两国此后仍围绕贡赐、边界和册封往来。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷19·兴宗纪",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷19"
+      },
+      {
+        "title": "《西夏纪》卷十二·辽兴宗伐夏",
+        "url": "https://zh.wikisource.org/zh-hans/西夏紀/12"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001027,
+    "eventSlug": "liao-1044-yelu-xingzong-xixia"
+  },
+  "3001028": {
+    "id": 5001041,
+    "chronology": [
+      {
+        "marker": "清宁元年（1055）",
+        "title": "兴宗去世，道宗即位",
+        "text": "辽兴宗去世后，耶律洪基即皇帝位，改元清宁，朝廷举行即位与丧葬相关礼仪。"
+      },
+      {
+        "marker": "中枢任官",
+        "title": "北南枢密与宰相分掌事务",
+        "text": "道宗继续任命北南枢密、宰相及宫帐官员，处理京道、军队和使节往来。"
+      },
+      {
+        "marker": "即位后",
+        "title": "宋、高丽、西夏使节入朝",
+        "text": "辽廷接待邻国使节并处理册封、贡赐与边境事务，新君继承既有的对外关系与行政体系。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷21·道宗一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷21"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001028,
+    "eventSlug": "liao-1055-yelu-daozong-accession"
+  },
+  "3001029": {
+    "id": 5001042,
+    "chronology": [
+      {
+        "marker": "清宁九年（1063）",
+        "title": "重元父子袭击行宫",
+        "text": "辽道宗在滦河秋猎时，皇太叔耶律重元与其子涅鲁古率部袭击行宫。"
+      },
+      {
+        "marker": "交战中",
+        "title": "涅鲁古被杀",
+        "text": "耶律仁先等领兵迎战，涅鲁古在战斗中被杀，叛军随之离散。"
+      },
+      {
+        "marker": "战后",
+        "title": "重元逃亡自尽",
+        "text": "耶律重元逃走后自尽；辽廷对参与叛乱的宗室与部众分别处置。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷22·道宗纪",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷22"
+      },
+      {
+        "title": "《宋史》卷13·英宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷013"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001029,
+    "eventSlug": "liao-1063-yelu-daozong-zhongyuan-rebellion"
+  },
+  "3001030": {
+    "id": 5001043,
+    "chronology": [
+      {
+        "marker": "太康元年（1075）",
+        "title": "乙辛罗织皇后罪名",
+        "text": "耶律乙辛使人诬告皇后萧观音与伶人赵惟一有私，道宗据告发赐皇后死。"
+      },
+      {
+        "marker": "皇后死后",
+        "title": "乙辛继续控制东宫事务",
+        "text": "乙辛及其党羽在朝中掌握近侍与枢密相关职权，太子耶律濬的处境随之恶化。"
+      },
+      {
+        "marker": "太康三年（1077）",
+        "title": "太子濬被杀",
+        "text": "耶律濬被乙辛党羽诬陷而死，东宫旧属多受牵连。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷71·后妃",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷71"
+      },
+      {
+        "title": "《焚椒录》",
+        "url": "https://zh.wikisource.org/zh-hans/焚椒錄"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001030,
+    "eventSlug": "liao-1075-yelu-daozong-empress-frame"
+  },
+  "3001031": {
+    "id": 5001014,
     "chronology": [
       {
         "marker": "乙辛居枢密",
@@ -443,11 +972,69 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001014,
-    "eventId": 3001031
+    "eventId": 3001031,
+    "eventSlug": "liao-1077-yixin-frames-heir"
   },
-  "liao-1114-aguda": {
-    "id": "liao-1114-aguda",
+  "3001032": {
+    "id": 5001030,
+    "chronology": [
+      {
+        "marker": "天庆二年春",
+        "title": "天祚帝至混同江钓鱼",
+        "text": "辽廷依旧例召千里内女真首领到行在，举行头鱼宴并命诸首领依次歌舞。"
+      },
+      {
+        "marker": "宴席中",
+        "title": "阿骨打辞不奉舞",
+        "text": "轮到阿骨打时，他站立直视，以不能为辞；天祚帝多次命令，阿骨打仍未起舞。"
+      },
+      {
+        "marker": "宴后",
+        "title": "萧奉先劝止杀阿骨打",
+        "text": "天祚帝欲以阿骨打跋扈为由杀之，萧奉先称其无大过而劝止；阿骨打返回本部后开始加紧聚众。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷27·天祚帝一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷27"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001032,
+    "eventSlug": "liao-1112-tianzuo-rule"
+  },
+  "3001033": {
+    "id": 5001044,
+    "chronology": [
+      {
+        "marker": "乾统元年（1101）",
+        "title": "耶律延禧即位",
+        "text": "辽道宗去世后，皇孙耶律延禧即帝位，是为天祚帝，改元乾统。"
+      },
+      {
+        "marker": "乾统年间",
+        "title": "中枢与边将继续分掌事务",
+        "text": "天祚帝任命枢密、节度等官员处理上京、南京和东北边务，女真各部的贡纳、使节和军务由边将经办。"
+      },
+      {
+        "marker": "天庆元年（1111）",
+        "title": "改元天庆",
+        "text": "天祚帝改元天庆；东北边境的女真部众与辽廷往来、冲突的记载逐渐增多。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷27·天祚帝一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷27"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001033,
+    "eventSlug": "liao-1112-yelu-tianzuo-accession"
+  },
+  "3001034": {
+    "id": 5001015,
     "chronology": [
       {
         "marker": "天庆四年",
@@ -476,11 +1063,69 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001015,
-    "eventId": 3001034
+    "eventId": 3001034,
+    "eventSlug": "liao-1114-aguda"
   },
-  "liao-1122-yelu-chun-northern-liao": {
-    "id": "liao-1122-yelu-chun-northern-liao",
+  "3001035": {
+    "id": 5001031,
+    "chronology": [
+      {
+        "marker": "收国元年（1115）",
+        "title": "阿骨打建金后继续攻辽",
+        "text": "阿骨打称帝建金后，女真军继续向辽东北州县进攻，辽廷调集军队应战。"
+      },
+      {
+        "marker": "出河店一带",
+        "title": "辽军主力失利",
+        "text": "辽军与金军在出河店交战失利，金军趁势扩展对辽东州县的攻势。"
+      },
+      {
+        "marker": "战后",
+        "title": "辽廷改任将帅再战",
+        "text": "天祚帝更换统军将领并调发诸军，金辽战争由边部冲突扩大为两国持续作战。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷27·天祚帝一",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷27"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001035,
+    "eventSlug": "liao-1115-jin-attack"
+  },
+  "3001036": {
+    "id": 5001032,
+    "chronology": [
+      {
+        "marker": "保大二年（1122）",
+        "title": "金军逼近辽南京",
+        "text": "金军越过燕山一线，辽廷守将与南京军民分别应战或降附，天祚帝离开南京西走。"
+      },
+      {
+        "marker": "南京局势",
+        "title": "耶律淳被拥立",
+        "text": "辽南京群臣拥立耶律淳为帝，形成北辽；其政权继续在燕京一带组织守备。"
+      },
+      {
+        "marker": "同年",
+        "title": "金军控制南京地区",
+        "text": "金军进入南京及周边州县，辽廷在燕云的常设行政与军政机构遭到瓦解。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《辽史》卷30·天祚帝四",
+        "url": "https://zh.wikisource.org/zh-hans/遼史/卷30"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001036,
+    "eventSlug": "liao-1122-nanjing-fall"
+  },
+  "3001037": {
+    "id": 5001016,
     "chronology": [
       {
         "marker": "保大二年",
@@ -509,11 +1154,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001016,
-    "eventId": 3001037
+    "eventId": 3001037,
+    "eventSlug": "liao-1122-yelu-chun-northern-liao"
   },
-  "liao-1124-western-liao-westward": {
-    "id": "liao-1124-western-liao-westward",
+  "3001038": {
+    "id": 5001017,
     "chronology": [
       {
         "marker": "辽末危机",
@@ -542,11 +1187,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001017,
-    "eventId": 3001038
+    "eventId": 3001038,
+    "eventSlug": "liao-1124-western-liao-westward"
   },
-  "liao-1125-fall": {
-    "id": "liao-1125-fall",
+  "3001039": {
+    "id": 5001018,
     "chronology": [
       {
         "marker": "保大五年正月",
@@ -579,11 +1224,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001018,
-    "eventId": 3001039
+    "eventId": 3001039,
+    "eventSlug": "liao-1125-fall"
   },
-  "liao-1132-western-liao-gurkhan": {
-    "id": "liao-1132-western-liao-gurkhan",
+  "3001040": {
+    "id": 5001019,
     "chronology": [
       {
         "marker": "进入西域",
@@ -612,11 +1257,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001019,
-    "eventId": 3001040
+    "eventId": 3001040,
+    "eventSlug": "liao-1132-western-liao-gurkhan"
   },
-  "liao-1134-western-liao-balashagun": {
-    "id": "liao-1134-western-liao-balashagun",
+  "3001041": {
+    "id": 5001020,
     "chronology": [
       {
         "marker": "喀喇汗内争",
@@ -645,11 +1290,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001020,
-    "eventId": 3001041
+    "eventId": 3001041,
+    "eventSlug": "liao-1134-western-liao-balashagun"
   },
-  "liao-1137-western-liao-khujand": {
-    "id": "liao-1137-western-liao-khujand",
+  "3001042": {
+    "id": 5001021,
     "chronology": [
       {
         "marker": "河中对峙",
@@ -678,11 +1323,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001021,
-    "eventId": 3001042
+    "eventId": 3001042,
+    "eventSlug": "liao-1137-western-liao-khujand"
   },
-  "liao-1141-western-liao-qatwan": {
-    "id": "liao-1141-western-liao-qatwan",
+  "3001043": {
+    "id": 5001022,
     "chronology": [
       {
         "marker": "塞尔柱援军",
@@ -711,11 +1356,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001022,
-    "eventId": 3001043
+    "eventId": 3001043,
+    "eventSlug": "liao-1141-western-liao-qatwan"
   },
-  "liao-1211-western-liao-kuchlug": {
-    "id": "liao-1211-western-liao-kuchlug",
+  "3001044": {
+    "id": 5001023,
     "chronology": [
       {
         "marker": "蒙古击败乃蛮",
@@ -744,656 +1389,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001023,
-    "eventId": 3001044
+    "eventId": 3001044,
+    "eventSlug": "liao-1211-western-liao-kuchlug"
   },
-  "liao-0920-khitan-law": {
-    "id": "liao-0920-khitan-law",
-    "chronology": [
-      {
-        "marker": "神册五年春正月",
-        "title": "始制契丹大字",
-        "text": "《辽史》记神册五年春正月乙丑“始制契丹大字”，将制字行动系于920年。"
-      },
-      {
-        "marker": "同年九月",
-        "title": "大字完成并颁行",
-        "text": "同卷九月壬寅条记“大字成，诏颁行之”；制成与颁行均发生在神册五年。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷2·太祖下",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷2"
-      },
-      {
-        "title": "《钦定续通志》卷四百十七·列传",
-        "url": "https://zh.wikisource.org/zh-hans/欽定續通志_(四庫全書本)/卷417"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001024,
-    "eventId": 3001009
-  },
-  "liao-938-sixteen-prefecture": {
-    "id": "liao-938-sixteen-prefecture",
-    "chronology": [
-      {
-        "marker": "会同元年（938）",
-        "title": "后晋履行割地约定",
-        "text": "石敬瑭遣使将幽、蓟、瀛、莫等十六州交与契丹，辽朝开始在燕云设置南京道及州府官属。"
-      },
-      {
-        "marker": "交接后",
-        "title": "辽廷接收州县和户口",
-        "text": "辽廷以原有州县为基础任命官员，并在南京析津府等地设置行政、军政机构。"
-      },
-      {
-        "marker": "其后",
-        "title": "后晋继续岁输财物",
-        "text": "后晋按约向契丹输送帛与岁贡，燕云州县则脱离后晋的直接管辖。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷4·太宗下",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷4"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001025,
-    "eventId": 3001013
-  },
-  "liao-947-liao-rule-china": {
-    "id": "liao-947-liao-rule-china",
-    "chronology": [
-      {
-        "marker": "947年正月",
-        "title": "耶律德光进入开封",
-        "text": "辽军灭后晋后进入开封，耶律德光接受后晋官员朝见，改国号为大辽、改元大同，并任命官员接管部分州县。"
-      },
-      {
-        "marker": "入城后",
-        "title": "征发激起州镇离叛",
-        "text": "辽军向中原州县征取粮草和牲畜，各地节度使、军民相继拒绝辽廷调遣，开封以外的道路与州镇难以稳定控制。"
-      },
-      {
-        "marker": "947年春",
-        "title": "辽军离开开封北返",
-        "text": "耶律德光决定率主力从开封北还，中原没有留下能够统辖诸镇的常设军队，后晋旧地转入刘知远等势力争夺。"
-      },
-      {
-        "marker": "北返途中",
-        "title": "耶律德光病逝",
-        "text": "耶律德光行至栾城一带病逝，随军诸将此后拥立耶律阮；北返军继续撤离，中原州县不再受辽廷直接控制。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷4·太宗纪下",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷4"
-      },
-      {
-        "title": "《资治通鉴》卷286·后汉纪一",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷286"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001026,
-    "eventId": 3001015
-  },
-  "liao-959-muzong-death": {
-    "id": "liao-959-muzong-death",
-    "chronology": [
-      {
-        "marker": "应历九年（959）",
-        "title": "穆宗驻跸黑山",
-        "text": "辽穆宗在黑山一带行宫驻跸，近侍小哥、盥人花哥等在夜间发动袭击。"
-      },
-      {
-        "marker": "行宫内",
-        "title": "近侍杀害穆宗",
-        "text": "穆宗死于近侍之手，行宫卫从与宗室随即推举耶律贤承继帝位。"
-      },
-      {
-        "marker": "继位",
-        "title": "耶律贤即位为景宗",
-        "text": "耶律贤即皇帝位，改元保宁，朝廷开始重新安排宫帐和中枢官员。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷7·穆宗下",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷7"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001027,
-    "eventId": 3001019
-  },
-  "liao-969-jingzong-rule": {
-    "id": "liao-969-jingzong-rule",
-    "chronology": [
-      {
-        "marker": "保宁元年（969）",
-        "title": "景宗亲政与任官",
-        "text": "辽景宗耶律贤即位后，任用耶律屋质、郭袭等处理朝政，宫帐与汉官系统继续并行。"
-      },
-      {
-        "marker": "保宁年间",
-        "title": "整顿官员赏罚",
-        "text": "本纪记有任命宰相、枢密使与地方官的措施，朝廷以诏令处理州县和军队事务。"
-      },
-      {
-        "marker": "其后",
-        "title": "萧绰参与宫廷决策",
-        "text": "景宗后期，皇后萧绰在宫廷中参与政务；其后圣宗年幼即位时由她临朝。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷8·景宗上",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷8"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001028,
-    "eventId": 3001020
-  },
-  "liao-1031-xingzong-rule": {
-    "id": "liao-1031-xingzong-rule",
-    "chronology": [
-      {
-        "marker": "景福元年（1031）",
-        "title": "耶律宗真即位",
-        "text": "辽圣宗去世后，皇太子耶律宗真即帝位，是为辽兴宗，改元景福。"
-      },
-      {
-        "marker": "即位初年",
-        "title": "萧耨斤临朝",
-        "text": "兴宗生母萧耨斤掌握宫廷政务，皇后萧菩萨哥及其亲属与其发生冲突，朝廷出现任免和处置。"
-      },
-      {
-        "marker": "重熙元年（1032）",
-        "title": "兴宗改元重熙",
-        "text": "兴宗次年改元重熙；此后逐步亲政，朝廷继续处理与宋、西夏和高丽的使节、边务。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷18·兴宗一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷18"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001029,
-    "eventId": 3001025
-  },
-  "liao-1112-tianzuo-rule": {
-    "id": "liao-1112-tianzuo-rule",
-    "chronology": [
-      {
-        "marker": "天庆二年春",
-        "title": "天祚帝至混同江钓鱼",
-        "text": "辽廷依旧例召千里内女真首领到行在，举行头鱼宴并命诸首领依次歌舞。"
-      },
-      {
-        "marker": "宴席中",
-        "title": "阿骨打辞不奉舞",
-        "text": "轮到阿骨打时，他站立直视，以不能为辞；天祚帝多次命令，阿骨打仍未起舞。"
-      },
-      {
-        "marker": "宴后",
-        "title": "萧奉先劝止杀阿骨打",
-        "text": "天祚帝欲以阿骨打跋扈为由杀之，萧奉先称其无大过而劝止；阿骨打返回本部后开始加紧聚众。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷27·天祚帝一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷27"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001030,
-    "eventId": 3001032
-  },
-  "liao-1115-jin-attack": {
-    "id": "liao-1115-jin-attack",
-    "chronology": [
-      {
-        "marker": "收国元年（1115）",
-        "title": "阿骨打建金后继续攻辽",
-        "text": "阿骨打称帝建金后，女真军继续向辽东北州县进攻，辽廷调集军队应战。"
-      },
-      {
-        "marker": "出河店一带",
-        "title": "辽军主力失利",
-        "text": "辽军与金军在出河店交战失利，金军趁势扩展对辽东州县的攻势。"
-      },
-      {
-        "marker": "战后",
-        "title": "辽廷改任将帅再战",
-        "text": "天祚帝更换统军将领并调发诸军，金辽战争由边部冲突扩大为两国持续作战。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷27·天祚帝一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷27"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001031,
-    "eventId": 3001035
-  },
-  "liao-1122-nanjing-fall": {
-    "id": "liao-1122-nanjing-fall",
-    "chronology": [
-      {
-        "marker": "保大二年（1122）",
-        "title": "金军逼近辽南京",
-        "text": "金军越过燕山一线，辽廷守将与南京军民分别应战或降附，天祚帝离开南京西走。"
-      },
-      {
-        "marker": "南京局势",
-        "title": "耶律淳被拥立",
-        "text": "辽南京群臣拥立耶律淳为帝，形成北辽；其政权继续在燕京一带组织守备。"
-      },
-      {
-        "marker": "同年",
-        "title": "金军控制南京地区",
-        "text": "金军进入南京及周边州县，辽廷在燕云的常设行政与军政机构遭到瓦解。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷30·天祚帝四",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷30"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001032,
-    "eventId": 3001036
-  },
-  "liao-0901-yelu-abaoji-rise": {
-    "id": "liao-0901-yelu-abaoji-rise",
-    "chronology": [
-      {
-        "marker": "901年",
-        "title": "诸部推举阿保机为夷离堇",
-        "text": "契丹迭剌部以阿保机为夷离堇，令其统领部众出征。"
-      },
-      {
-        "marker": "901—907年",
-        "title": "以军事首领身份经营部众",
-        "text": "阿保机在诸部会盟和对邻部的征讨中扩大所部，汉人、奚人与其他部众亦被编入其控制范围。"
-      },
-      {
-        "marker": "907年",
-        "title": "八部共推为可汗",
-        "text": "遥辇氏可汗制终止后，契丹八部推阿保机为可汗；夷离堇时期形成的部众成为其即位时的直接依托。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷1·太祖上",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷1"
-      },
-      {
-        "title": "《辽史拾遗》卷一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史拾遺/卷一"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001033,
-    "eventId": 3001003
-  },
-  "liao-0907-yelu-abaoji-khan": {
-    "id": "liao-0907-yelu-abaoji-khan",
-    "chronology": [
-      {
-        "marker": "907年",
-        "title": "八部大人共推阿保机",
-        "text": "契丹八部大人推举阿保机为可汗，阿保机受旗鼓，开始以可汗名义主持军政。"
-      },
-      {
-        "marker": "即位后",
-        "title": "处理轮番继任旧制的争议",
-        "text": "阿保机没有依三年一易的旧例交出旗鼓，诸弟与部众围绕旗鼓归属发生反复争执。"
-      },
-      {
-        "marker": "911年起",
-        "title": "争执转为宗室叛乱",
-        "text": "剌葛等人举兵反对阿保机，冲突由继任制度之争转入武装对抗。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷1·太祖上",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷1"
-      },
-      {
-        "title": "《辽史拾遗》卷一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史拾遺/卷一"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001034,
-    "eventId": 3001004
-  },
-  "liao-911-yelu-abaoji-brothers-rebellion": {
-    "id": "liao-911-yelu-abaoji-brothers-rebellion",
-    "chronology": [
-      {
-        "marker": "911年",
-        "title": "剌葛等人结党起兵",
-        "text": "阿保机诸弟剌葛、迭剌、安端等联合部众反对其继续执掌旗鼓，部内出现兵变。"
-      },
-      {
-        "marker": "911—913年",
-        "title": "阿保机分兵应对",
-        "text": "阿保机以亲军和所部兵众追击、招降叛者；剌葛等人一度奔走于奚与室韦之间。"
-      },
-      {
-        "marker": "平定后",
-        "title": "叛乱者降附或被处置",
-        "text": "阿保机重新取得诸部旗鼓与军政指挥权，叛乱诸弟的部众被纳回其统辖。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷1·太祖上",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷1"
-      },
-      {
-        "title": "《资治通鉴》卷267",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷267"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001035,
-    "eventId": 3001005
-  },
-  "liao-919-yelu-abaoji-conquer-xi": {
-    "id": "liao-919-yelu-abaoji-conquer-xi",
-    "chronology": [
-      {
-        "marker": "神册四年（919）",
-        "title": "阿保机出兵奚部",
-        "text": "阿保机出兵攻奚，奚部首领及部众向契丹归附，原有部落被纳入契丹控制。"
-      },
-      {
-        "marker": "归附后",
-        "title": "设置管理奚部的官属",
-        "text": "辽廷以奚王府及相关官属统辖奚部，奚人仍保留其部族编制并承担军役。"
-      },
-      {
-        "marker": "此后",
-        "title": "奚部参与辽军行动",
-        "text": "奚部首领和部众见于辽代征伐与京道建置的记载，成为辽朝北部与燕云地区的组成部分。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷2·太祖下",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷2"
-      },
-      {
-        "title": "《资治通鉴》卷269",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷269"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001036,
-    "eventId": 3001008
-  },
-  "liao-938-yelu-deguang-yanjing": {
-    "id": "liao-938-yelu-deguang-yanjing",
-    "chronology": [
-      {
-        "marker": "会同元年（938）",
-        "title": "升幽州为南京析津府",
-        "text": "辽太宗将幽州升为南京析津府，作为辽朝五京体系中的南方京城。"
-      },
-      {
-        "marker": "接收燕云后",
-        "title": "设置南京道官属",
-        "text": "辽廷在燕云州县设置管理汉地的官属，原有州县户口、赋役与军事据点被纳入辽朝行政。"
-      },
-      {
-        "marker": "五京体系内",
-        "title": "南京与上京分担职能",
-        "text": "上京仍为皇帝朝会和礼仪重地，南京承担辽朝在燕云及中原方向的军政事务。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷4·太宗下",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷4"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001037,
-    "eventId": 3001014
-  },
-  "liao-951-yelu-shizong-accession": {
-    "id": "liao-951-yelu-shizong-accession",
-    "chronology": [
-      {
-        "marker": "947年春",
-        "title": "北返军中拥立耶律阮",
-        "text": "辽太宗去世后，耶律安抟等在北返军中推举耶律阮即位，耶律阮以天禄为年号。"
-      },
-      {
-        "marker": "上京方面",
-        "title": "述律后另立李胡",
-        "text": "述律后在上京支持李胡争位；两方分别控制部分宫帐、宗室和军队，北返军与上京之间形成对峙。"
-      },
-      {
-        "marker": "火神淀会盟",
-        "title": "李胡交出部众",
-        "text": "经耶律屋质等调停，李胡交出所部，述律后被迁置；耶律阮取得上京方面的承认。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷5·世宗",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷5"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001038,
-    "eventId": 3001017
-  },
-  "liao-952-yelu-shizong-campaign": {
-    "id": "liao-952-yelu-shizong-campaign",
-    "chronology": [
-      {
-        "marker": "天禄五年春夏",
-        "title": "后周建立，北汉向辽求援",
-        "text": "郭威建立后周后，北汉刘崇遣使向辽请求援助与册封；辽廷遣使册刘崇为大汉神武皇帝。"
-      },
-      {
-        "marker": "同年九月",
-        "title": "世宗亲率军南伐",
-        "text": "耶律阮自将南伐军南下，至归化州祥古山，在行宫祭让国皇帝，军队驻营待进。"
-      },
-      {
-        "marker": "行营夜变",
-        "title": "察割杀害世宗",
-        "text": "群臣饮酒后，察割在行营发动政变，耶律阮遇害；南伐军失去统帅，军事行动随即中断。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷5·世宗",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷5"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001039,
-    "eventId": 3001018
-  },
-  "liao-1044-yelu-xingzong-xixia": {
-    "id": "liao-1044-yelu-xingzong-xixia",
-    "chronology": [
-      {
-        "marker": "重熙十三年（1044）",
-        "title": "辽军出兵西夏",
-        "text": "辽兴宗以西夏边务为由调集诸道兵，命萧惠等率军向西夏边境推进。"
-      },
-      {
-        "marker": "贺兰山附近",
-        "title": "辽军遭遇西夏抵抗",
-        "text": "辽军深入后遭西夏军阻击，前军与粮运受到牵制，双方在边地多次交战。"
-      },
-      {
-        "marker": "战后交涉",
-        "title": "西夏遣使求和",
-        "text": "西夏遣使向辽廷请和，辽军撤回；两国此后仍围绕贡赐、边界和册封往来。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷19·兴宗纪",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷19"
-      },
-      {
-        "title": "《西夏纪》卷十二·辽兴宗伐夏",
-        "url": "https://zh.wikisource.org/zh-hans/西夏紀/12"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001040,
-    "eventId": 3001027
-  },
-  "liao-1055-yelu-daozong-accession": {
-    "id": "liao-1055-yelu-daozong-accession",
-    "chronology": [
-      {
-        "marker": "清宁元年（1055）",
-        "title": "兴宗去世，道宗即位",
-        "text": "辽兴宗去世后，耶律洪基即皇帝位，改元清宁，朝廷举行即位与丧葬相关礼仪。"
-      },
-      {
-        "marker": "中枢任官",
-        "title": "北南枢密与宰相分掌事务",
-        "text": "道宗继续任命北南枢密、宰相及宫帐官员，处理京道、军队和使节往来。"
-      },
-      {
-        "marker": "即位后",
-        "title": "宋、高丽、西夏使节入朝",
-        "text": "辽廷接待邻国使节并处理册封、贡赐与边境事务，新君继承既有的对外关系与行政体系。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷21·道宗一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷21"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001041,
-    "eventId": 3001028
-  },
-  "liao-1063-yelu-daozong-zhongyuan-rebellion": {
-    "id": "liao-1063-yelu-daozong-zhongyuan-rebellion",
-    "chronology": [
-      {
-        "marker": "清宁九年（1063）",
-        "title": "重元父子袭击行宫",
-        "text": "辽道宗在滦河秋猎时，皇太叔耶律重元与其子涅鲁古率部袭击行宫。"
-      },
-      {
-        "marker": "交战中",
-        "title": "涅鲁古被杀",
-        "text": "耶律仁先等领兵迎战，涅鲁古在战斗中被杀，叛军随之离散。"
-      },
-      {
-        "marker": "战后",
-        "title": "重元逃亡自尽",
-        "text": "耶律重元逃走后自尽；辽廷对参与叛乱的宗室与部众分别处置。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷22·道宗纪",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷22"
-      },
-      {
-        "title": "《宋史》卷13·英宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷013"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001042,
-    "eventId": 3001029
-  },
-  "liao-1075-yelu-daozong-empress-frame": {
-    "id": "liao-1075-yelu-daozong-empress-frame",
-    "chronology": [
-      {
-        "marker": "太康元年（1075）",
-        "title": "乙辛罗织皇后罪名",
-        "text": "耶律乙辛使人诬告皇后萧观音与伶人赵惟一有私，道宗据告发赐皇后死。"
-      },
-      {
-        "marker": "皇后死后",
-        "title": "乙辛继续控制东宫事务",
-        "text": "乙辛及其党羽在朝中掌握近侍与枢密相关职权，太子耶律濬的处境随之恶化。"
-      },
-      {
-        "marker": "太康三年（1077）",
-        "title": "太子濬被杀",
-        "text": "耶律濬被乙辛党羽诬陷而死，东宫旧属多受牵连。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷71·后妃",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷71"
-      },
-      {
-        "title": "《焚椒录》",
-        "url": "https://zh.wikisource.org/zh-hans/焚椒錄"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001043,
-    "eventId": 3001030
-  },
-  "liao-1112-yelu-tianzuo-accession": {
-    "id": "liao-1112-yelu-tianzuo-accession",
-    "chronology": [
-      {
-        "marker": "乾统元年（1101）",
-        "title": "耶律延禧即位",
-        "text": "辽道宗去世后，皇孙耶律延禧即帝位，是为天祚帝，改元乾统。"
-      },
-      {
-        "marker": "乾统年间",
-        "title": "中枢与边将继续分掌事务",
-        "text": "天祚帝任命枢密、节度等官员处理上京、南京和东北边务，女真各部的贡纳、使节和军务由边将经办。"
-      },
-      {
-        "marker": "天庆元年（1111）",
-        "title": "改元天庆",
-        "text": "天祚帝改元天庆；东北边境的女真部众与辽廷往来、冲突的记载逐渐增多。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《辽史》卷27·天祚帝一",
-        "url": "https://zh.wikisource.org/zh-hans/遼史/卷27"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001044,
-    "eventId": 3001033
-  },
-  "liao-1010-shengzong-goryeo": {
-    "id": "liao-1010-shengzong-goryeo",
+  "3001045": {
+    "id": 5001045,
     "chronology": [
       {
         "marker": "统和二十八年冬（1010）",
@@ -1427,11 +1427,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001045,
-    "eventId": 3001045
+    "eventId": 3001045,
+    "eventSlug": "liao-1010-shengzong-goryeo"
   },
-  "liao-0999-suicheng-siege": {
-    "id": "liao-0999-suicheng-siege",
+  "3001046": {
+    "id": 5001046,
     "chronology": [
       {
         "marker": "统和十七年九月（999）",
@@ -1465,7 +1465,7 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001046,
-    "eventId": 3001046
+    "eventId": 3001046,
+    "eventSlug": "liao-0999-suicheng-siege"
   }
 }

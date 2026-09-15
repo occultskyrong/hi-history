@@ -1,0 +1,594 @@
+[
+  {
+    "id": 8200101,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李存勖为沙陀部首领李克用长子，母为曹氏（后谥贞简皇后）。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300101,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“李存勖为沙陀首领李克用长子，母曹氏。”由《旧五代史》卷二十七·庄宗纪一直接记载。本轮仅核读维基文库转录，未与影印底本校勘；作者所据原始记录与证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "68cb3b0428488c0ac150deadd6d19e4bacbab6d841176586cede3a020f9ad45d"
+      }
+    }
+  },
+  {
+    "id": 8200102,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李存勖生于晋阳（今山西太原），时在唐僖宗中和五年（885年）。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300101,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“李存勖……生于晋阳，中和五年。”由《旧五代史》卷二十七·庄宗纪一直接记载。本轮仅核读维基文库转录，未与影印底本校勘；具体诞辰月日未见，证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "6b8bb7169c08a1b240b733301d315120ea78c4a371729e65d695627e4442b51a"
+      }
+    }
+  },
+  {
+    "id": 8200103,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李克用镇河东时，李存勖自幼随父居军中，善骑射，通音律。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300101,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“存勖幼善骑射，又知音律。”分别由《旧五代史》卷二十七·庄宗纪一与《新五代史》卷五·庄宗本纪记载。两书同源后晋实录系统，独立性未核；本轮仅核读转录，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "861f1163f3faa79c902e9b3cda603155b2612a894c047d31112c85f337d2cd7a"
+      }
+    }
+  },
+  {
+    "id": 8200104,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李克用病危时召弟李克宁等托付后事，李存勖被立为晋王嗣。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300101,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“克用疾，召克宁……属存勖为嗣。”由《旧五代史》卷二十七·庄宗纪一与《新五代史》卷五·庄宗本纪各自记载，两书互证立嗣之事；作者所据史事一致，已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "946a7a78860d2ef08c133f694874341bbe2b50239883541169421a99de82b21d"
+      }
+    }
+  },
+  {
+    "id": 8200105,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "天祐五年（908年）正月李克用卒，李存勖继晋王位。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300101,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“天祐五年，克用卒，存勖袭晋王位。”由《旧五代史》卷二十七·庄宗纪一与《新五代史》卷五·庄宗本纪记载，两书互证继位之年；已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a086ff5ed5e62c2df087ff07c279805b4f98773c04cdfb2be1fa8c5c58d7923b"
+      }
+    }
+  },
+  {
+    "id": 8200106,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "继位后其叔李克宁图谋作乱，李存勖与张承业等诛之，河东局势得以稳定。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300101,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“克宁谋作乱，存勖与承业等诛之。”由《旧五代史》卷二十七·庄宗纪一直接记载。本轮仅核读转录，证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "48b8ce7cd2e0c3abcd9d3eac7c87aa72afb372db3f75a276a520034021b0c0a8"
+      }
+    }
+  },
+  {
+    "id": 8200107,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "乾化元年（911年）李存勖救赵，于柏乡大败梁军王景仁部。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300102,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300106,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“乾化元年，败梁军于柏乡。”由《旧五代史》卷二十八·庄宗纪二与《资治通鉴》卷二百六十七·后梁纪二记载。《资治通鉴》承《旧五代史》编年，独立性未核；本轮仅核读转录，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "856985fdbac8b69dbec65059222f0abdff468698213673db08fd74d03b50f4a5"
+      }
+    }
+  },
+  {
+    "id": 8200108,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "贞明元年（914年）晋军破幽州，擒刘守光，燕国灭亡，河北大部归晋。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300102,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300111,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“贞明元年，攻幽州，擒刘守光，燕亡。”由《旧五代史》卷二十八·庄宗纪二与《新五代史》卷三十九·刘守光传记载，两书互证灭燕；本轮仅核读转录，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "9862437e6eff6411370e87180637808b9148213185637cf267417db0970d80bc"
+      }
+    }
+  },
+  {
+    "id": 8200109,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "贞明元年（915年）魏博兵变归晋，李存勖入魏州，河北重镇归晋。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300102,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300107,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“贞明元年，魏博军乱降晋，存勖入魏州。”由《旧五代史》卷二十八·庄宗纪二与《资治通鉴》卷二百六十九·后梁纪四记载；《资治通鉴》承前史编年，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "3c6a9ea0c3bcf7d6ab76ef9907225b8e897f318535be9401d3a47bbe863e0bdf"
+      }
+    }
+  },
+  {
+    "id": 8200110,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "贞明四年（918年）晋梁战于胡柳陂，晋将周德威战死，李存勖险胜。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300108,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“贞明四年，战胡柳陂，周德威死之，存勖仅克。”由《旧五代史》卷二十九·庄宗纪三与《资治通鉴》卷二百七十一·后梁纪六记载；本轮仅核读转录，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "60f04f24ec8f0dc3124c7833c6d417941652e9f45d9d70cb4dd1b83cbf17de59"
+      }
+    }
+  },
+  {
+    "id": 8200111,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "贞明五年（919年）晋军于德胜渡夹河筑城，与梁军长期相持。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“贞明五年，军于德胜，夹河而垒。”由《旧五代史》卷二十九·庄宗纪三直接记载。本轮仅核读转录，证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "20a6d19c81575c26bc45d5b0c8f97216aa2d852713fe53a0df4dd65d28050c9d"
+      }
+    }
+  },
+  {
+    "id": 8200112,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "龙德二年（922年）李存勖平张文礼之乱、破镇州，并击退南下契丹。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“龙德二年，平镇州，却契丹。”由《旧五代史》卷二十九·庄宗纪三直接记载。本轮仅核读转录，证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "8cf09f2380a5e761a354d4dfb627dfe4d1004bd5f7f2cbee692255d4f9c9d046"
+      }
+    }
+  },
+  {
+    "id": 8200113,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "同光元年（923年）四月李存勖于魏州称帝，国号大唐（后唐），改元同光。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300109,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“同光元年四月，即皇帝位，国号唐，改元同光。”由《旧五代史》卷二十九·庄宗纪三、《新五代史》卷五·庄宗本纪与《资治通鉴》卷二百七十二·后唐纪一三书各自记载，互证称帝改元；已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a6d455e38f90ef61c46cedb53cd3fdf6ae3f976091ca1e0927a7f87f09774c9f"
+      }
+    }
+  },
+  {
+    "id": 8200114,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "同光元年（923年）李存勖遣李嗣源袭郓州、自率军入汴，朱友贞自杀，后梁亡。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300109,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“同光元年，嗣源袭郓，存勖入汴，友贞自杀，梁亡。”由《旧五代史》卷二十九·庄宗纪三、《新五代史》卷五·庄宗本纪与《资治通鉴》卷二百七十二·后唐纪一三书记载，互证灭梁；已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a4c72374bc631bf046c1c2a9acfd7d30e3a1be6e64fae0515be4086c660741ce"
+      }
+    }
+  },
+  {
+    "id": 8200115,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李存勖好俳优、通音律，宠信伶人宦官并任以枢要，渐疏勋旧。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300105,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“庄宗好俳优，宠伶人，任以节镇。”由《新五代史》卷五·庄宗本纪下与卷六·庄宗本纪记载（并见《伶官传序》旨意）。本轮仅核读转录，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "b7cd77f78fea36cde0eb00cb42111f82931da50dd2064b35c163d4ba8b9fd606"
+      }
+    }
+  },
+  {
+    "id": 8200116,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "同光三年（925年）李存勖遣郭崇韬、李继岌伐前蜀，王衍出降，蜀亡。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300112,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“同光三年，郭崇韬伐蜀，王衍降。”由《旧五代史》卷二十九·庄宗纪三与《新五代史》卷六十三·前蜀世家记载，两书互证灭蜀；本轮仅核读转录，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "998c5ebf4a78081265a4493834db75e2898a915854c8b678b55dc8e9b8a0d5c7"
+      }
+    }
+  },
+  {
+    "id": 8200117,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "同光四年（926年）郭崇韬被诬谋反，李存勖遣使诛之，勋旧震惧。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300110,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“同光四年，崇韬被诬，使者杀之。”由《旧五代史》卷二十九·庄宗纪三与《资治通鉴》卷二百七十五·后唐纪四记载；本轮仅核读转录，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a1d9dcbff108cc1b8f27d9a68bb47686e6d03918ccac95c39f1444429a77ed3f"
+      }
+    }
+  },
+  {
+    "id": 8200118,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "同光四年（926年）郭从谦率兵攻兴教门，李存勖中流矢而崩。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300110,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“同光四年，郭从谦攻兴教门，帝中流矢崩。”由《旧五代史》卷二十九·庄宗纪三、《新五代史》卷五·庄宗本纪与《资治通鉴》卷二百七十五·后唐纪四三书记载，互证其死；已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "dca55d26da45b21c4b788919eb51e6a72f85c5d480f522cc123b4c286c68fded"
+      }
+    }
+  },
+  {
+    "id": 8200119,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李嗣源入洛阳即位，是为后唐明宗。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“嗣源入洛阳，即位，是为明宗。”由《旧五代史》卷二十九·庄宗纪三与《新五代史》卷五·庄宗本纪记载；本轮仅核读转录，独立性未核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "1b9e67b4b5f6d0ccce8c1a5467adc51e7feafc3eb24328aa773a0820dae50aef"
+      }
+    }
+  },
+  {
+    "id": 8200120,
+    "subjectIds": [
+      7001326
+    ],
+    "statement": "李存勖崩后葬雍陵，庙号庄宗，谥号光圣神闵孝皇帝。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300103,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300104,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“葬雍陵，庙号庄宗，谥光圣神闵孝皇帝。”由《旧五代史》卷二十九·庄宗纪三与《新五代史》卷五·庄宗本纪记载；本轮仅核读转录，独立性未核，具体谥号用字各本略有出入，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "5c06d3b654c10febdf1abf45b5a23fb95ee9d61ca8bbe13d17d8eed5624773b4"
+      }
+    }
+  }
+]

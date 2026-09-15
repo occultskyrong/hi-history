@@ -85,8 +85,8 @@ export function distinctDecisionMatches(decision, left, right) {
     && typeof decision.reason === 'string'
     && decision.reason.trim().length >= 30
     && reviewEvidenceMatches(decision.reviewEvidence, left, right)
-    && decision.leftId === left.id
-    && decision.rightId === right.id
+    && decision.leftId === left.eventSlug
+    && decision.rightId === right.eventSlug
     && typeof decision.leftFingerprint === 'string'
     && typeof decision.rightFingerprint === 'string'
     && decision.leftFingerprint === identityFingerprint(left)

@@ -1,6 +1,6 @@
 [
   {
-    "id": "southern-northern-dynasties-0420-liusong",
+    "id": 3000590,
     "year": 420,
     "date": "420年",
     "title": "刘裕建立刘宋",
@@ -55,15 +55,15 @@
       "southern-northern-dynasties",
       "jin-sixteen-kingdoms"
     ],
-    "eventId": 3000590,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000962
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0420-liusong"
   },
   {
-    "id": "southern-northern-dynasties-0422-wei-invades-song",
+    "id": 3000591,
     "year": 422,
     "date": "南朝宋元嘉元年（422年）",
     "title": "北魏攻宋河南，宋魏对峙形成",
@@ -117,16 +117,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000591,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000964,
       7000962
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0422-wei-invades-song"
   },
   {
-    "id": "southern-northern-dynasties-0422-wudi-dies",
+    "id": 3000592,
     "year": 422,
     "date": "南朝宋永初三年（422年）",
     "title": "宋武帝刘裕崩，少帝刘义符即位",
@@ -182,7 +182,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000592,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -190,10 +189,11 @@
       7000966,
       7000967,
       7000918
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0422-wudi-dies"
   },
   {
-    "id": "southern-northern-dynasties-0424-wen-di-accession",
+    "id": 3000593,
     "year": 424,
     "date": "南朝宋元嘉元年（424年）",
     "title": "宋文帝即位与徐羡之废立",
@@ -246,17 +246,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000593,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000965,
       7000966,
       7000967
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0424-wen-di-accession"
   },
   {
-    "id": "southern-northern-dynasties-0426-taiwei-destroys-xia",
+    "id": 3000594,
     "year": 426,
     "date": "南朝宋元嘉三年（426年）",
     "title": "北魏灭胡夏，取统万",
@@ -309,16 +309,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000594,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963,
       7000968
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0426-taiwei-destroys-xia"
   },
   {
-    "id": "southern-northern-dynasties-0428-taiwei-attacks-song",
+    "id": 3000595,
     "year": 428,
     "date": "南朝宋元嘉五年（428年）",
     "title": "北魏攻宋淮北",
@@ -371,16 +371,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000595,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963,
       7000965
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0428-taiwei-attacks-song"
   },
   {
-    "id": "southern-northern-dynasties-0428-xie-lingyun-exile",
+    "id": 3000596,
     "year": 428,
     "date": "南朝宋元嘉五年（428年）",
     "title": "谢灵运出为永嘉太守，山水诗风始兴",
@@ -433,15 +433,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000596,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000965
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0428-xie-lingyun-exile"
   },
   {
-    "id": "southern-northern-dynasties-0429-northern-wei-strikes-rouran",
+    "id": 3000597,
     "regimeIds": [
       "rouran-khaganate"
     ],
@@ -503,17 +503,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000597,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000940,
       7000941,
       7000942
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0429-northern-wei-strikes-rouran"
   },
   {
-    "id": "southern-northern-dynasties-0430-yuanchu-northern-expedition",
+    "id": 3000598,
     "year": 430,
     "date": "430年（宋元嘉七年）",
     "title": "到彦之率水军北伐争夺河南",
@@ -572,7 +572,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000598,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -580,10 +579,11 @@
       7000916,
       7000917,
       7000918
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0430-yuanchu-northern-expedition"
   },
   {
-    "id": "southern-northern-dynasties-0430-yuanjia-northern",
+    "id": 3000599,
     "year": 430,
     "date": "南朝宋元嘉七年（430年）",
     "title": "宋文帝元嘉北伐失败",
@@ -638,17 +638,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000599,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000965,
       7000916,
       7000963
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0430-yuanjia-northern"
   },
   {
-    "id": "southern-northern-dynasties-0438-four-academies",
+    "id": 3000600,
     "year": 438,
     "date": "南朝宋元嘉十五年（438年）",
     "title": "宋文帝立四学，玄史文学并立",
@@ -703,15 +703,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000600,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000965
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0438-four-academies"
   },
   {
-    "id": "southern-northern-dynasties-0439-north-unified",
+    "id": 3000601,
     "year": 439,
     "date": "北魏太延五年（439年）",
     "title": "北魏攻灭北凉并统一北方",
@@ -771,16 +771,16 @@
       "southern-northern-dynasties",
       "jin-sixteen-kingdoms"
     ],
-    "eventId": 3000601,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963,
       7000759
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0439-north-unified"
   },
   {
-    "id": "southern-northern-dynasties-0445-gai-wu-rebellion",
+    "id": 3000602,
     "year": 445,
     "date": "南朝宋元嘉二十二年（445年）",
     "title": "盖吴起义于杏城，北魏关中震动",
@@ -834,15 +834,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000602,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0445-gai-wu-rebellion"
   },
   {
-    "id": "southern-northern-dynasties-0445-taiwei-dunhuang",
+    "id": 3000603,
     "year": 445,
     "date": "南朝宋元嘉二十二年（445年）",
     "title": "北魏控制西域通道",
@@ -894,15 +894,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000603,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0445-taiwei-dunhuang"
   },
   {
-    "id": "southern-northern-dynasties-0446-taiwei-buddhist-persecution",
+    "id": 3000604,
     "year": 446,
     "date": "南朝宋元嘉二十三年（446年）",
     "title": "北魏太武帝灭佛",
@@ -956,17 +956,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000604,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963,
       7000969,
       7000970
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0446-taiwei-buddhist-persecution"
   },
   {
-    "id": "southern-northern-dynasties-0450-song-wei-huatai-campaign",
+    "id": 3000605,
     "year": 450,
     "date": "450年（宋元嘉二十七年）",
     "title": "王玄谟攻滑台与北魏南征",
@@ -1027,7 +1027,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000605,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -1037,10 +1036,11 @@
       7000921,
       7000963,
       7000922
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0450-song-wei-huatai-campaign"
   },
   {
-    "id": "southern-northern-dynasties-0451-song-wei-war",
+    "id": 3000606,
     "year": 451,
     "date": "南朝宋元嘉二十八年（451年）",
     "title": "北魏南征至瓜步，宋境震动",
@@ -1093,16 +1093,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000606,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000963,
       7000965
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0451-song-wei-war"
   },
   {
-    "id": "southern-northern-dynasties-0453-liu-shao-regicide",
+    "id": 3000607,
     "year": 453,
     "date": "453年（宋元嘉三十年）",
     "title": "刘劭弑宋文帝并自立",
@@ -1160,7 +1160,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000607,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -1170,10 +1169,11 @@
       7000925,
       7000926,
       7000927
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0453-liu-shao-regicide"
   },
   {
-    "id": "southern-northern-dynasties-0454-xiaowu-accession",
+    "id": 3000608,
     "year": 454,
     "date": "南朝宋孝建元年（454年）",
     "title": "刘劭被杀，刘骏入建康为孝武帝",
@@ -1230,7 +1230,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000608,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -1238,10 +1237,11 @@
       7000923,
       7000919,
       7000972
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0454-xiaowu-accession"
   },
   {
-    "id": "southern-northern-dynasties-0455-shenyoung-fanyin",
+    "id": 3000609,
     "year": 455,
     "date": "南朝宋孝建二年（455年）",
     "title": "刘宋竟陵王刘诞据广陵反",
@@ -1295,17 +1295,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000609,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000927,
       7000971,
       7000972
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0455-shenyoung-fanyin"
   },
   {
-    "id": "southern-northern-dynasties-0458-song-coinage",
+    "id": 3000610,
     "year": 458,
     "date": "南朝宋孝建三年（458年）",
     "title": "刘宋铸四铢钱，试图整顿货币",
@@ -1356,15 +1356,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000610,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000927
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0458-song-coinage"
   },
   {
-    "id": "southern-northern-dynasties-0460-xue-andeng-rebellion",
+    "id": 3000611,
     "year": 460,
     "date": "南朝宋大明四年（460年）",
     "title": "徐州民变与宋内政不稳",
@@ -1416,15 +1416,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000611,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000927
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0460-xue-andeng-rebellion"
   },
   {
-    "id": "southern-northern-dynasties-0461-shrines-destroyed",
+    "id": 3000612,
     "year": 461,
     "date": "南朝宋大明五年（461年）",
     "title": "宋孝武帝拆毁淫祠，整顿民间信仰",
@@ -1477,15 +1477,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000612,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000927
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0461-shrines-destroyed"
   },
   {
-    "id": "southern-northern-dynasties-0465-liu-ziye-assassination",
+    "id": 3000613,
     "year": 465,
     "date": "465年",
     "title": "刘子业被杀与刘彧即位",
@@ -1542,7 +1542,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000613,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -1550,10 +1549,11 @@
       7000944,
       7000945,
       7000946
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0465-liu-ziye-assassination"
   },
   {
-    "id": "southern-northern-dynasties-0466-liu-zixun-defeat",
+    "id": 3000614,
     "year": 466,
     "date": "466年",
     "title": "刘彧平定刘子勋与江州叛乱",
@@ -1610,7 +1610,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000614,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -1618,10 +1617,11 @@
       7000946,
       7000953,
       7000954
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0466-liu-zixun-defeat"
   },
   {
-    "id": "southern-northern-dynasties-0467-song-yu-fanyin",
+    "id": 3000615,
     "year": 467,
     "date": "南朝宋泰始三年（467年）",
     "title": "宋明帝失淮北四州",
@@ -1677,16 +1677,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000615,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000944,
       7000955
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0467-song-yu-fanyin"
   },
   {
-    "id": "southern-northern-dynasties-0469-xiao-daocheng-uprising",
+    "id": 3000616,
     "year": 469,
     "date": "南朝宋泰始五年（469年）",
     "title": "萧道成平定薛安都之乱，威望日隆",
@@ -1740,16 +1740,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000616,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000894,
       7000944
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0469-xiao-daocheng-uprising"
   },
   {
-    "id": "southern-northern-dynasties-0470-song-yu-decline",
+    "id": 3000617,
     "year": 470,
     "date": "南朝宋泰豫元年（470年）",
     "title": "宋明帝刘彧去世与刘昱即位",
@@ -1802,17 +1802,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000617,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000944,
       7000973,
       7000894
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0470-song-yu-decline"
   },
   {
-    "id": "southern-northern-dynasties-0471-xianwen-abdicates",
+    "id": 3000618,
     "year": 471,
     "date": "471年",
     "title": "北魏献文帝传位太子拓跋宏",
@@ -1866,17 +1866,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000618,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000955,
       7000895,
       7000948
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0471-xianwen-abdicates"
   },
   {
-    "id": "southern-northern-dynasties-0472-xianwen-buddhist-patronage",
+    "id": 3000619,
     "year": 472,
     "date": "南朝宋泰始八年（472年）",
     "title": "北魏献文帝兴建佛寺，佛教在代北复兴",
@@ -1927,15 +1927,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000619,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000955
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0472-xianwen-buddhist-patronage"
   },
   {
-    "id": "southern-northern-dynasties-0474-guiyang-rebellion",
+    "id": 3000620,
     "year": 474,
     "date": "南朝宋元徽二年（474年）",
     "title": "桂阳王刘休范举兵反于寻阳",
@@ -1990,16 +1990,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000620,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000894,
       7000973
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0474-guiyang-rebellion"
   },
   {
-    "id": "southern-northern-dynasties-0476-feng-xianwen-dies",
+    "id": 3000621,
     "year": 476,
     "date": "南朝宋元徽四年（476年）",
     "title": "北魏冯太后毒死献文帝",
@@ -2052,17 +2052,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000621,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000948,
       7000955,
       7000895
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0476-feng-xianwen-dies"
   },
   {
-    "id": "southern-northern-dynasties-0477-xiao-daocheng-coup",
+    "id": 3000622,
     "year": 477,
     "date": "南朝宋升明元年（477年）",
     "title": "萧道成废刘昱并立刘准",
@@ -2115,17 +2115,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000622,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000894,
       7000973,
       7000974
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0477-xiao-daocheng-coup"
   },
   {
-    "id": "southern-northern-dynasties-0479-nanqi",
+    "id": 3000623,
     "year": 479,
     "date": "479年",
     "title": "萧道成代宋建齐",
@@ -2175,15 +2175,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000623,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000894
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0479-nanqi"
   },
   {
-    "id": "southern-northern-dynasties-0482-xiaowen-crown-prince",
+    "id": 3000624,
     "year": 482,
     "date": "南朝齐建元四年（482年）",
     "title": "北魏孝文帝立太子拓跋宏",
@@ -2235,16 +2235,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000624,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895,
       7000948
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0482-xiaowen-crown-prince"
   },
   {
-    "id": "southern-northern-dynasties-0484-salary-reform",
+    "id": 3000625,
     "year": 484,
     "date": "南朝齐建元二年（484年）",
     "title": "北魏实行俸禄制",
@@ -2297,17 +2297,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000625,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895,
       7000948,
       7000957
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0484-salary-reform"
   },
   {
-    "id": "southern-northern-dynasties-0485-equal-field-order",
+    "id": 3000626,
     "year": 485,
     "date": "485年",
     "title": "北魏颁行均田令",
@@ -2362,17 +2362,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000626,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000948,
       7000895,
       7000956
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0485-equal-field-order"
   },
   {
-    "id": "southern-northern-dynasties-0486-three-chiefs-system",
+    "id": 3000627,
     "year": 486,
     "date": "486年",
     "title": "北魏实行三长制以整编基层户籍",
@@ -2427,17 +2427,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000627,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000948,
       7000895,
       7000957
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0486-three-chiefs-system"
   },
   {
-    "id": "southern-northern-dynasties-0488-qi-wudi-dies",
+    "id": 3000628,
     "year": 488,
     "date": "南朝齐永明六年（488年）",
     "title": "南齐武帝萧赜崩，孙萧昭业即位",
@@ -2491,13 +2491,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000628,
     "dynastyId": 1000008,
     "periodId": 2000028,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "southern-northern-dynasties-0488-qi-wudi-dies"
   },
   {
-    "id": "southern-northern-dynasties-0490-feng-huang-death",
+    "id": 3000629,
     "year": 490,
     "date": "南朝齐永明八年（490年）",
     "title": "冯太后去世，孝文帝亲政",
@@ -2549,16 +2549,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000629,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000948,
       7000895
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0490-feng-huang-death"
   },
   {
-    "id": "southern-northern-dynasties-0493-luan-usurps",
+    "id": 3000630,
     "year": 493,
     "date": "南朝齐建武元年（493年）",
     "title": "萧鸾篡位，是为齐明帝",
@@ -2612,13 +2612,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000630,
     "dynastyId": 1000008,
     "periodId": 2000028,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "southern-northern-dynasties-0493-luan-usurps"
   },
   {
-    "id": "southern-northern-dynasties-0493-luoyang",
+    "id": 3000631,
     "year": 493,
     "date": "493年",
     "title": "北魏孝文帝迁都洛阳",
@@ -2669,15 +2669,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000631,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0493-luoyang"
   },
   {
-    "id": "southern-northern-dynasties-0494-xiaowen-surname-reform",
+    "id": 3000632,
     "year": 494,
     "date": "494年",
     "title": "北魏孝文帝推行改姓与服制改革",
@@ -2734,7 +2734,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000632,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -2742,10 +2741,11 @@
       7000948,
       7000949,
       7000950
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0494-xiaowen-surname-reform"
   },
   {
-    "id": "southern-northern-dynasties-0495-xiaowen-language",
+    "id": 3000633,
     "year": 495,
     "date": "南朝齐建武二年（495年）",
     "title": "孝文帝禁胡语胡服",
@@ -2796,15 +2796,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000633,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0495-xiaowen-language"
   },
   {
-    "id": "southern-northern-dynasties-0496-xiaowen-surnames",
+    "id": 3000634,
     "year": 496,
     "date": "南朝齐建武三年（496年）",
     "title": "孝文帝定姓族与鲜卑姓改汉姓",
@@ -2856,16 +2856,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000634,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895,
       7000957
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0496-xiaowen-surnames"
   },
   {
-    "id": "southern-northern-dynasties-0497-xiaowen-crown-prince",
+    "id": 3000635,
     "year": 497,
     "date": "南朝齐永泰元年（497年）",
     "title": "太子元恂谋反被废",
@@ -2918,16 +2918,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000635,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895,
       7000975
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0497-xiaowen-crown-prince"
   },
   {
-    "id": "southern-northern-dynasties-0498-xiaowen-southern-expedition",
+    "id": 3000636,
     "year": 498,
     "date": "南朝齐永元元年（498年）",
     "title": "北魏孝文帝南伐，至宛城、新野而还",
@@ -2982,15 +2982,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000636,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0498-xiaowen-southern-expedition"
   },
   {
-    "id": "southern-northern-dynasties-0499-xiaowen-dies",
+    "id": 3000637,
     "year": 499,
     "date": "南朝齐永元元年（499年）",
     "title": "孝文帝崩，宣武帝即位",
@@ -3043,16 +3043,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000637,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000895,
       7000976
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0499-xiaowen-dies"
   },
   {
-    "id": "southern-northern-dynasties-0500-xuanwu-accession",
+    "id": 3000638,
     "year": 500,
     "date": "南朝齐永元二年（500年）",
     "title": "北魏宣武帝即位与朝政保守化",
@@ -3104,16 +3104,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000638,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000976,
       7000977
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0500-xuanwu-accession"
   },
   {
-    "id": "southern-northern-dynasties-0501-xiao-yan-siege",
+    "id": 3000639,
     "year": 501,
     "date": "南朝齐中兴元年（501年）",
     "title": "萧衍起兵襄阳，围建康",
@@ -3171,17 +3171,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000639,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000896,
       7000978,
       7000930
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0501-xiao-yan-siege"
   },
   {
-    "id": "southern-northern-dynasties-0502-liang",
+    "id": 3000640,
     "year": 502,
     "date": "502年",
     "title": "萧衍建立梁朝",
@@ -3232,15 +3232,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000640,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0502-liang"
   },
   {
-    "id": "southern-northern-dynasties-0503-peishu-yansong",
+    "id": 3000641,
     "year": 503,
     "date": "南朝梁天监二年（503年）",
     "title": "北魏攻梁汉中",
@@ -3293,16 +3293,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000641,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000976,
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0503-peishu-yansong"
   },
   {
-    "id": "southern-northern-dynasties-0504-liang-literature",
+    "id": 3000642,
     "year": 504,
     "date": "南朝梁天监三年（504年）",
     "title": "梁武帝倡导文学，昭明太子萧统生",
@@ -3356,15 +3356,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000642,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0504-liang-literature"
   },
   {
-    "id": "southern-northern-dynasties-0505-liang-counterattack",
+    "id": 3000643,
     "year": 505,
     "date": "南朝梁天监四年（505年）",
     "title": "梁武帝北伐",
@@ -3417,16 +3417,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000643,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000896,
       7000978
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0505-liang-counterattack"
   },
   {
-    "id": "southern-northern-dynasties-0506-zhongli-siege-relief",
+    "id": 3000644,
     "year": 506,
     "date": "506年（梁天监五年）",
     "title": "北魏围钟离与梁遣曹景宗救援",
@@ -3485,7 +3485,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000644,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -3493,10 +3492,11 @@
       7000929,
       7000930,
       7000931
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0506-zhongli-siege-relief"
   },
   {
-    "id": "southern-northern-dynasties-0508-liang-five-classics",
+    "id": 3000645,
     "year": 508,
     "date": "南朝梁天监七年（508年）",
     "title": "梁武帝置五经博士，兴儒学",
@@ -3549,15 +3549,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000645,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0508-liang-five-classics"
   },
   {
-    "id": "southern-northern-dynasties-0510-yungang-completion",
+    "id": 3000646,
     "year": 510,
     "date": "南朝梁天监九年（510年）",
     "title": "云冈石窟主体工程告成，北魏佛教艺术极盛",
@@ -3610,15 +3610,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000646,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000976
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0510-yungang-completion"
   },
   {
-    "id": "southern-northern-dynasties-0513-liang-zhongli",
+    "id": 3000647,
     "year": 513,
     "date": "南朝梁天监十二年（513年）",
     "title": "韦睿救钟离",
@@ -3672,17 +3672,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000647,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000979,
       7000929,
       7000980
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0513-liang-zhongli"
   },
   {
-    "id": "southern-northern-dynasties-0515-faqing-rebellion",
+    "id": 3000648,
     "year": 515,
     "date": "南朝梁天监十四年（515年）",
     "title": "沙门法庆起兵于冀州，称大乘",
@@ -3736,16 +3736,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000648,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000976,
       7000931
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0515-faqing-rebellion"
   },
   {
-    "id": "southern-northern-dynasties-0515-xiaoming-accession",
+    "id": 3000649,
     "year": 515,
     "date": "515年",
     "title": "北魏孝明帝即位与胡太后临朝",
@@ -3799,17 +3799,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000649,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000958,
       7000899,
       7000959
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0515-xiaoming-accession"
   },
   {
-    "id": "southern-northern-dynasties-0516-shizong-yuanke",
+    "id": 3000650,
     "year": 516,
     "date": "南朝梁天监十五年（516年）",
     "title": "北魏朝政腐败，元怿被诛",
@@ -3862,17 +3862,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000650,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000976,
       7000981,
       7000982
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0516-shizong-yuanke"
   },
   {
-    "id": "southern-northern-dynasties-0518-zhang-zhongyu",
+    "id": 3000651,
     "year": 518,
     "date": "南朝梁天监十七年（518年）",
     "title": "张仲瑀上疏引发羽林军暴动",
@@ -3924,16 +3924,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000651,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000983,
       7000976
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0518-zhang-zhongyu"
   },
   {
-    "id": "southern-northern-dynasties-0520-yuan-cha-coup",
+    "id": 3000652,
     "year": 520,
     "date": "南朝梁普通元年（520年）",
     "title": "元叉发动政变囚禁胡太后",
@@ -3987,7 +3987,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000652,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
@@ -3995,10 +3994,11 @@
       7000982,
       7000899,
       7000981
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0520-yuan-cha-coup"
   },
   {
-    "id": "southern-northern-dynasties-0523-six-garrisons",
+    "id": 3000653,
     "year": 523,
     "date": "523年",
     "title": "六镇起义",
@@ -4049,15 +4049,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000653,
     "dynastyId": 1000008,
     "periodId": 2000028,
     "peopleIds": [
       7000897
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0523-six-garrisons"
   },
   {
-    "id": "southern-northern-dynasties-0524-hu-tai-returns",
+    "id": 3000654,
     "year": 524,
     "date": "南朝梁普通五年（524年）",
     "title": "胡太后复辟，元叉被诛",
@@ -4110,17 +4110,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000654,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000899,
       7000984,
       7000985
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0524-hu-tai-returns"
   },
   {
-    "id": "southern-northern-dynasties-0525-dulu-zhou-rebellion",
+    "id": 3000655,
     "year": 525,
     "date": "南朝梁普通六年（525年）",
     "title": "杜洛周在上谷起兵",
@@ -4173,16 +4173,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000655,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000986,
       7000987
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0525-dulu-zhou-rebellion"
   },
   {
-    "id": "southern-northern-dynasties-0526-erzhu-rong-power",
+    "id": 3000656,
     "year": 526,
     "date": "南朝梁普通七年（526年）",
     "title": "尔朱荣崛起于秀容",
@@ -4234,15 +4234,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000656,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000898
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0526-erzhu-rong-power"
   },
   {
-    "id": "southern-northern-dynasties-0526-xiao-yan-she-shen",
+    "id": 3000657,
     "year": 526,
     "date": "南朝梁普通七年（526年）",
     "title": "梁武帝舍身同泰寺，皇太子赎为皇帝",
@@ -4295,15 +4295,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000657,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0526-xiao-yan-she-shen"
   },
   {
-    "id": "southern-northern-dynasties-0527-liang-civil-conflict",
+    "id": 3000658,
     "year": 527,
     "date": "南朝梁大通元年（527年）",
     "title": "梁朝边境告急与六镇余波",
@@ -4355,15 +4355,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000658,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0527-liang-civil-conflict"
   },
   {
-    "id": "southern-northern-dynasties-0528-heyin",
+    "id": 3000659,
     "year": 528,
     "date": "528年",
     "title": "河阴之变",
@@ -4415,16 +4415,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000659,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000898,
       7000899
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0528-heyin"
   },
   {
-    "id": "southern-northern-dynasties-0529-erzhu-zhongshan",
+    "id": 3000660,
     "year": 529,
     "date": "南朝梁中大通元年（529年）",
     "title": "陈庆之送元颢入洛阳，梁军一度克复中原",
@@ -4480,16 +4480,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000660,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000898,
       7000896
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0529-erzhu-zhongshan"
   },
   {
-    "id": "southern-northern-dynasties-0530-zhuangdi-kills-erzhu",
+    "id": 3000661,
     "year": 530,
     "date": "南朝梁中大通二年（530年）",
     "title": "孝庄帝诛杀尔朱荣",
@@ -4542,17 +4542,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000661,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000988,
       7000898,
       7000932
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0530-zhuangdi-kills-erzhu"
   },
   {
-    "id": "southern-northern-dynasties-0531-gao-huan-xindu-uprising",
+    "id": 3000662,
     "year": 531,
     "date": "531年（北魏普泰元年）",
     "title": "高欢在信都起兵反尔朱氏",
@@ -4610,7 +4610,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000662,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
@@ -4618,10 +4617,11 @@
       7000932,
       7000933,
       7000898
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0531-gao-huan-xindu-uprising"
   },
   {
-    "id": "southern-northern-dynasties-0532-gao-huan-enters-luoyang",
+    "id": 3000663,
     "year": 532,
     "date": "南朝梁中大通四年（532年）",
     "title": "高欢入洛阳立孝武帝",
@@ -4674,16 +4674,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000663,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000900,
       7000989
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0532-gao-huan-enters-luoyang"
   },
   {
-    "id": "southern-northern-dynasties-0533-ermin-sima-shouji",
+    "id": 3000664,
     "year": 533,
     "date": "南朝梁中大通五年（533年）",
     "title": "高欢灭尔朱氏势力",
@@ -4736,16 +4736,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000664,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000900,
       7000932
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0533-ermin-sima-shouji"
   },
   {
-    "id": "southern-northern-dynasties-0534-wei-split",
+    "id": 3000665,
     "year": 534,
     "date": "534年",
     "title": "北魏分裂为东西魏",
@@ -4797,16 +4797,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000665,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000900,
       7000901
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0534-wei-split"
   },
   {
-    "id": "southern-northern-dynasties-0535-west-wei-equal-field",
+    "id": 3000666,
     "year": 535,
     "date": "南朝梁大同元年（535年）",
     "title": "西魏宇文泰行府兵制，整顿关陇军事",
@@ -4861,16 +4861,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000666,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000901,
       7000961
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0535-west-wei-equal-field"
   },
   {
-    "id": "southern-northern-dynasties-0535-yuwentai-founds-west",
+    "id": 3000667,
     "year": 535,
     "date": "南朝梁大同元年（535年）",
     "title": "宇文泰立文帝，西魏建立",
@@ -4922,16 +4922,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000667,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000901,
       7000990
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0535-yuwentai-founds-west"
   },
   {
-    "id": "southern-northern-dynasties-0536-su-chuo-six-articles",
+    "id": 3000668,
     "year": 536,
     "date": "南朝梁大同二年（536年）",
     "title": "苏绰为西魏作六条诏书，治心身敦教化",
@@ -4984,15 +4984,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000668,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000901
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0536-su-chuo-six-articles"
   },
   {
-    "id": "southern-northern-dynasties-0537-shayuan-battle",
+    "id": 3000669,
     "year": 537,
     "date": "南朝梁大同三年（537年）",
     "title": "沙苑之战西魏破东魏",
@@ -5045,16 +5045,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000669,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000901,
       7000900
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0537-shayuan-battle"
   },
   {
-    "id": "southern-northern-dynasties-0538-heqiao-battle",
+    "id": 3000670,
     "year": 538,
     "date": "南朝梁大同四年（538年）",
     "title": "河桥之战东魏攻西魏",
@@ -5110,7 +5110,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000670,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
@@ -5118,10 +5117,11 @@
       7000901,
       7000934,
       7000991
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0538-heqiao-battle"
   },
   {
-    "id": "southern-northern-dynasties-0543-mangshan-battle",
+    "id": 3000671,
     "year": 543,
     "date": "南朝梁大同九年（543年）",
     "title": "邙山之战东魏重创西魏",
@@ -5174,16 +5174,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000671,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000900,
       7000901
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0543-mangshan-battle"
   },
   {
-    "id": "southern-northern-dynasties-0544-yuwen-tai-dies",
+    "id": 3000672,
     "year": 544,
     "date": "南朝梁大同十年（544年）",
     "title": "东魏高欢与宇文泰邙山大战后，东西对峙定型",
@@ -5237,16 +5237,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000672,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000900,
       7000901
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0544-yuwen-tai-dies"
   },
   {
-    "id": "southern-northern-dynasties-0546-gao-cheng-seizes",
+    "id": 3000673,
     "year": 546,
     "date": "南朝梁中大同元年（546年）",
     "title": "高澄掌东魏朝政",
@@ -5298,16 +5298,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000673,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000992,
       7000900
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0546-gao-cheng-seizes"
   },
   {
-    "id": "southern-northern-dynasties-0547-hou-jing-defects",
+    "id": 3000674,
     "year": 547,
     "date": "南朝梁太清元年（547年）",
     "title": "侯景叛东魏西奔梁，梁朝接纳之",
@@ -5363,17 +5363,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000674,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000934,
       7000896,
       7000992
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0547-hou-jing-defects"
   },
   {
-    "id": "southern-northern-dynasties-0548-hou-jing-rebellion-from-shouyang",
+    "id": 3000675,
     "year": 548,
     "date": "548年（梁太清二年）",
     "title": "侯景以寿阳为基地起兵反梁",
@@ -5429,17 +5429,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000675,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000934,
       7000935,
       7000928
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0548-hou-jing-rebellion-from-shouyang"
   },
   {
-    "id": "southern-northern-dynasties-0549-hou-jing-siege-jiankang",
+    "id": 3000676,
     "year": 549,
     "date": "549年",
     "title": "侯景围困建康与台城失守",
@@ -5497,7 +5497,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000676,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
@@ -5505,10 +5504,11 @@
       7000928,
       7000951,
       7000952
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0549-hou-jing-siege-jiankang"
   },
   {
-    "id": "southern-northern-dynasties-0550-northern-qi",
+    "id": 3000677,
     "year": 550,
     "date": "550年",
     "title": "高洋建立北齐",
@@ -5558,15 +5558,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000677,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000902
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0550-northern-qi"
   },
   {
-    "id": "southern-northern-dynasties-0552-yuwen-jue-killed",
+    "id": 3000678,
     "year": 552,
     "date": "南朝梁承圣元年（552年）",
     "title": "宇文护弑宇文觉",
@@ -5619,17 +5619,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000678,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000906,
       7000905,
       7000960
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0552-yuwen-jue-killed"
   },
   {
-    "id": "southern-northern-dynasties-0553-longmen-elephants",
+    "id": 3000679,
     "year": 553,
     "date": "南朝梁承圣二年（553年）",
     "title": "杨忠破江陵后，西魏尽取汉东之地",
@@ -5684,15 +5684,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000679,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000901
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0553-longmen-elephants"
   },
   {
-    "id": "southern-northern-dynasties-0554-jiangling",
+    "id": 3000680,
     "year": 554,
     "date": "554年",
     "title": "西魏攻陷江陵",
@@ -5743,16 +5743,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000680,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000903,
       7000901
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0554-jiangling"
   },
   {
-    "id": "southern-northern-dynasties-0555-chen-baoxian-rises",
+    "id": 3000681,
     "year": 555,
     "date": "南朝梁承圣四年（555年）",
     "title": "陈霸先杀王僧辩，立梁敬帝",
@@ -5807,15 +5807,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000681,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000904
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0555-chen-baoxian-rises"
   },
   {
-    "id": "southern-northern-dynasties-0556-yuwenhu-zhaowudi",
+    "id": 3000682,
     "year": 556,
     "date": "南朝梁太平元年（556年）",
     "title": "宇文护废宇文毓立宇文邕",
@@ -5868,17 +5868,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000682,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000906,
       7000960,
       7000909
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0556-yuwenhu-zhaowudi"
   },
   {
-    "id": "southern-northern-dynasties-0557-chen",
+    "id": 3000683,
     "year": 557,
     "date": "557年",
     "title": "陈霸先建立陈朝",
@@ -5928,15 +5928,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000683,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000904
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0557-chen"
   },
   {
-    "id": "southern-northern-dynasties-0557-northern-zhou",
+    "id": 3000684,
     "year": 557,
     "date": "557年",
     "title": "宇文觉建立北周",
@@ -5987,16 +5987,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000684,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
       7000905,
       7000906
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0557-northern-zhou"
   },
   {
-    "id": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju",
+    "id": 3000685,
     "year": 557,
     "date": "557年",
     "title": "宇文护废杀宇文觉并立宇文毓",
@@ -6051,7 +6051,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000685,
     "dynastyId": 1000008,
     "periodId": 2000029,
     "peopleIds": [
@@ -6059,10 +6058,11 @@
       7000905,
       7000960,
       7000961
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0557-yuwenhu-deposes-yuwenju"
   },
   {
-    "id": "southern-northern-dynasties-0558-qi-art",
+    "id": 3000686,
     "year": 558,
     "date": "南朝陈天嘉元年之前（约558年）",
     "title": "北齐文宣帝高洋开凿晋阳天龙山石窟",
@@ -6115,15 +6115,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000686,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000902
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0558-qi-art"
   },
   {
-    "id": "southern-northern-dynasties-0559-chenwendi-dies",
+    "id": 3000687,
     "year": 559,
     "date": "南朝陈天嘉元年（559年）",
     "title": "陈文帝即位与北周灭佛",
@@ -6177,17 +6177,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000687,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000993,
       7000904,
       7000909
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0559-chenwendi-dies"
   },
   {
-    "id": "southern-northern-dynasties-0560-yuwenhu-sends-envoy",
+    "id": 3000688,
     "year": 560,
     "date": "南朝陈天嘉二年（560年）",
     "title": "陈朝与北周通好",
@@ -6240,16 +6240,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000688,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000993,
       7000906
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0560-yuwenhu-sends-envoy"
   },
   {
-    "id": "southern-northern-dynasties-0562-yuyi-arts",
+    "id": 3000689,
     "year": 562,
     "date": "南朝陈天嘉三年（562年）",
     "title": "北齐武成帝高湛宠信和士开，政治昏暗",
@@ -6302,16 +6302,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000689,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000995,
       7000994
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0562-yuyi-arts"
   },
   {
-    "id": "southern-northern-dynasties-0563-wenxuan-buddhist-art",
+    "id": 3000690,
     "year": 563,
     "date": "南朝陈天嘉四年（563年）",
     "title": "北齐开凿响堂山石窟，佛教艺术鼎盛",
@@ -6364,15 +6364,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000690,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000910
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0563-wenxuan-buddhist-art"
   },
   {
-    "id": "southern-northern-dynasties-0564-yuwenhu-killed",
+    "id": 3000691,
     "year": 564,
     "date": "南朝陈天嘉五年（564年）",
     "title": "北周武帝诛杀宇文护",
@@ -6425,16 +6425,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000691,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909,
       7000906
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0564-yuwenhu-killed"
   },
   {
-    "id": "southern-northern-dynasties-0565-yuwen-yong-reforms",
+    "id": 3000692,
     "year": 565,
     "date": "南朝陈天嘉六年（565年）",
     "title": "北周武帝即位初期推行抑佛政策准备",
@@ -6486,16 +6486,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000692,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909,
       7000906
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0565-yuwen-yong-reforms"
   },
   {
-    "id": "southern-northern-dynasties-0568-zhou-unification-prep",
+    "id": 3000693,
     "year": 568,
     "date": "南朝陈太建元年之前（568年）",
     "title": "北周武帝宇文邕推行均田府兵之制",
@@ -6548,16 +6548,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000693,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909,
       7000938
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0568-zhou-unification-prep"
   },
   {
-    "id": "southern-northern-dynasties-0570-yang-jian-marriage",
+    "id": 3000694,
     "year": 570,
     "date": "南朝陈太建二年（570年）",
     "title": "杨坚女杨丽华被选为北周太子妃",
@@ -6611,16 +6611,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000694,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000913,
       7000996
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0570-yang-jian-marriage"
   },
   {
-    "id": "southern-northern-dynasties-0572-yuwen-buddhist-persecution",
+    "id": 3000695,
     "year": 572,
     "date": "南朝陈太建四年（572年）",
     "title": "北周武帝大规模灭佛",
@@ -6672,15 +6672,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000695,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0572-yuwen-buddhist-persecution"
   },
   {
-    "id": "southern-northern-dynasties-0573-huainan",
+    "id": 3000696,
     "year": 573,
     "date": "573年",
     "title": "陈朝北伐收复淮南",
@@ -6732,16 +6732,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000696,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000907,
       7000908
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0573-huainan"
   },
   {
-    "id": "southern-northern-dynasties-0574-qi-di-zhi",
+    "id": 3000697,
     "year": 574,
     "date": "南朝陈太建六年（574年）",
     "title": "北齐后主高纬荒政",
@@ -6794,17 +6794,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000697,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000910,
       7000994,
       7000995
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0574-qi-di-zhi"
   },
   {
-    "id": "southern-northern-dynasties-0574-qi-fall-prep",
+    "id": 3000698,
     "year": 574,
     "date": "南朝陈太建六年（574年）",
     "title": "北周韦孝宽献平齐三策",
@@ -6857,16 +6857,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000698,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000938,
       7000909
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0574-qi-fall-prep"
   },
   {
-    "id": "southern-northern-dynasties-0576-zhou-conquers-qi-prep",
+    "id": 3000699,
     "year": 576,
     "date": "南朝陈太建八年（576年）",
     "title": "北周伐北齐",
@@ -6919,16 +6919,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000699,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909,
       7000910
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0576-zhou-conquers-qi-prep"
   },
   {
-    "id": "southern-northern-dynasties-0577-zhou-qi",
+    "id": 3000700,
     "year": 577,
     "date": "577年",
     "title": "北周灭北齐",
@@ -6980,16 +6980,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000700,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909,
       7000910
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0577-zhou-qi"
   },
   {
-    "id": "southern-northern-dynasties-0578-zhouchandi-dies",
+    "id": 3000701,
     "year": 578,
     "date": "南朝陈太建十年（578年）",
     "title": "北周武帝去世与宣帝即位",
@@ -7041,16 +7041,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000701,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000909,
       7000996
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0578-zhouchandi-dies"
   },
   {
-    "id": "southern-northern-dynasties-0579-yong-jian-quan",
+    "id": 3000702,
     "year": 579,
     "date": "南朝陈太建十一年（579年）",
     "title": "杨坚辅政北周",
@@ -7104,7 +7104,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000702,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
@@ -7112,10 +7111,11 @@
       7000997,
       7000998,
       7000999
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0579-yong-jian-quan"
   },
   {
-    "id": "southern-northern-dynasties-0580-chen-xuan-di-dies",
+    "id": 3000703,
     "year": 580,
     "date": "南朝陈太建十二年（580年）",
     "title": "陈宣帝陈顼去世，陈朝走向衰落",
@@ -7167,16 +7167,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000703,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7001001,
       7001000
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0580-chen-xuan-di-dies"
   },
   {
-    "id": "southern-northern-dynasties-0580-yuchi-jiong-rebellion",
+    "id": 3000704,
     "year": 580,
     "date": "580年（北周大象二年）",
     "title": "尉迟迥据相州反对杨坚辅政",
@@ -7234,7 +7234,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000704,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
@@ -7243,10 +7242,11 @@
       7000937,
       7000938,
       7000939
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0580-yuchi-jiong-rebellion"
   },
   {
-    "id": "southern-northern-dynasties-0582-yangdi-buddhist-edict",
+    "id": 3000705,
     "year": 582,
     "date": "南朝陈太建十四年（582年）",
     "title": "陈朝后主即位与隋文帝登基次年",
@@ -7300,17 +7300,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000705,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7001000,
       7001001,
       7000913
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0582-yangdi-buddhist-edict"
   },
   {
-    "id": "southern-northern-dynasties-0583-sui-reforms",
+    "id": 3000706,
     "year": 583,
     "date": "南朝陈太建十五年（583年）",
     "title": "隋文帝继续推行新律令与州县改革",
@@ -7364,16 +7364,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000706,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000913,
       7001009
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0583-sui-reforms"
   },
   {
-    "id": "southern-northern-dynasties-0585-chen-defense",
+    "id": 3000707,
     "year": 585,
     "date": "南朝陈至德三年（585年）",
     "title": "陈朝加强江防，以备隋军南下",
@@ -7427,15 +7427,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000707,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7001000
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0585-chen-defense"
   },
   {
-    "id": "southern-northern-dynasties-0586-chen-literature",
+    "id": 3000708,
     "year": 586,
     "date": "南朝陈至德四年（586年）",
     "title": "陈后主集文学之士于后宫，艳诗之风盛行",
@@ -7489,15 +7489,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000708,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7001000
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0586-chen-literature"
   },
   {
-    "id": "southern-northern-dynasties-0588-sui-south",
+    "id": 3000709,
     "year": 588,
     "date": "588年",
     "title": "隋军全面南下",
@@ -7549,16 +7549,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000709,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000913,
       7000914
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0588-sui-south"
   },
   {
-    "id": "southern-northern-dynasties-0589-chen-fall",
+    "id": 3000710,
     "year": 589,
     "date": "589年",
     "title": "隋灭陈与南北统一",
@@ -7609,12 +7609,12 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000710,
     "dynastyId": 1000008,
     "periodId": 2000030,
     "peopleIds": [
       7000914,
       7000912
-    ]
+    ],
+    "eventSlug": "southern-northern-dynasties-0589-chen-fall"
   }
 ]

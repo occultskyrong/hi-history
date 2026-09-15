@@ -1,12 +1,23 @@
 [
   {
-    "id": "gy-life-join-liubei",
+    "id": 8100001,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "residence-travel",
     "title": "亡命涿郡，加入刘备部众",
-    "dateLabel": "时间不详",
-    "temporal": null,
+    "dateLabel": "刘备于乡里聚众时；本传未系年，不换算具体年份",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
     "afterEntryIds": [],
     "paragraphs": [
       {
@@ -19,11 +30,10 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100001,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-biebu",
+    "id": 8100002,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "office",
@@ -54,27 +64,26 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100002,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-guard-xiapi",
+    "id": 8100003,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "office",
     "title": "留守下邳，行太守事",
-    "dateLabel": "曹操建安五年东征之前",
+    "dateLabel": "建安四年（199年）",
     "temporal": {
       "start": {
-        "year": null,
+        "year": 199,
         "month": null,
         "day": null,
         "leapMonth": null
       },
       "end": null,
-      "calendar": "unknown",
-      "precision": "relative",
-      "certainty": "confirmed"
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
     },
     "afterEntryIds": [],
     "paragraphs": [
@@ -87,11 +96,11 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100003,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《关羽传》「先主之襲殺徐州刺史車胄，使羽守下邳城」，下接「建安五年，曹公東征」；袭杀车胄在建安四年。"
   },
   {
-    "id": "gy-life-captured",
+    "id": 8100004,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "office",
@@ -125,11 +134,10 @@
       3000384
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100004,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-baima",
+    "id": 8100005,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
@@ -169,11 +177,10 @@
       3000382
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100005,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-leave-cao",
+    "id": 8100006,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "residence-travel",
@@ -213,27 +220,26 @@
       3000383
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100006,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-hanjin",
+    "id": 8100007,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
     "title": "率舟师在汉津与刘备会合",
-    "dateLabel": "刘表死后，刘备南撤期间；本样本未换算年份",
+    "dateLabel": "建安十三年（208年）",
     "temporal": {
       "start": {
-        "year": null,
+        "year": 208,
         "month": null,
         "day": null,
         "leapMonth": null
       },
       "end": null,
-      "calendar": "unknown",
-      "precision": "relative",
-      "certainty": "confirmed"
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
     },
     "afterEntryIds": [
       8100006
@@ -249,27 +255,27 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100007,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《关羽传》「表卒，曹公定荊州……先主斜趣漢津，適與羽船相值」；刘表卒与当阳长坂之役在建安十三年。"
   },
   {
-    "id": "gy-life-jingzhou",
+    "id": 8100008,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "office",
     "title": "受任统督荆州",
-    "dateLabel": "刘备西定益州时；本样本未换算年份",
+    "dateLabel": "建安十九年（214年）",
     "temporal": {
       "start": {
-        "year": null,
+        "year": 214,
         "month": null,
         "day": null,
         "leapMonth": null
       },
       "end": null,
-      "calendar": "unknown",
-      "precision": "relative",
-      "certainty": "confirmed"
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
     },
     "afterEntryIds": [
       8100007
@@ -285,11 +291,11 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100008,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《关羽传》「先主西定益州，拜羽董督荊州事」；刘备定益州在建安十九年。"
   },
   {
-    "id": "gy-life-yiyang",
+    "id": 8100009,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
@@ -330,11 +336,10 @@
       3000402
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100009,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-appointment",
+    "id": 8100010,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "office",
@@ -374,11 +379,10 @@
       3000407
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100010,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-rear-troops",
+    "id": 8100011,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
@@ -410,11 +414,10 @@
       3000407
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100011,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-flood",
+    "id": 8100012,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
@@ -454,11 +457,10 @@
       3000407
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100012,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-sizhong",
+    "id": 8100013,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
@@ -498,11 +500,10 @@
       3000407
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100013,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-jiangling-messengers",
+    "id": 8100014,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "public-action",
@@ -542,11 +543,10 @@
       3000407
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100014,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-death",
+    "id": 8100015,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "death-burial",
@@ -586,17 +586,27 @@
       3000407
     ],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100015,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-health",
+    "id": 8100016,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "health",
     "title": "左臂箭伤复发，开臂刮骨",
-    "dateLabel": "时间不详",
-    "temporal": null,
+    "dateLabel": "建安二十四年（219年）前后",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
     "afterEntryIds": [],
     "paragraphs": [
       {
@@ -615,17 +625,28 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100016,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《关羽传》刮骨一段叙次列于建安二十四年攻樊、擒于禁之后；传文用「尝」字示既往之事，具体年月无考。"
   },
   {
-    "id": "gy-life-marriage",
+    "id": 8100017,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "family",
     "title": "拒绝孙权为儿子求婚",
-    "dateLabel": "时间不详；《关羽传》列于建安二十四年战事之前事",
-    "temporal": null,
+    "dateLabel": "建安二十四年（219年）战事之前",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
     "afterEntryIds": [],
     "paragraphs": [
       {
@@ -637,38 +658,16 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100017,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《关羽传》以「先是，權遣使為子索羽女」叙于建安二十四年战事之前，故系于同年战事之前。"
   },
   {
-    "id": "gy-life-reading",
+    "id": 8100018,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "daily-life",
     "title": "诵读《左氏传》",
-    "dateLabel": "时间不详",
-    "temporal": null,
-    "afterEntryIds": [],
-    "paragraphs": [
-      {
-        "text": "《关羽传》裴注引《江表传》称，关羽喜好《左氏传》，大体能够随口诵读。",
-        "claimIds": [
-          8200042
-        ]
-      }
-    ],
-    "relatedEventIds": [],
-    "relatedSubEventIds": [],
-    "lifeEntryId": 8100018,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
-  },
-  {
-    "id": "gy-life-qin-wife",
-    "personId": 7000470,
-    "scope": "lifetime",
-    "category": "family",
-    "title": "请求娶秦宜禄之妻的转引记载",
-    "dateLabel": "吕布被围于下邳时；本样本未换算年份",
+    "dateLabel": "裴注引《江表传》；本传未系年，不换算具体年份",
     "temporal": {
       "start": {
         "year": null,
@@ -684,6 +683,38 @@
     "afterEntryIds": [],
     "paragraphs": [
       {
+        "text": "《关羽传》裴注引《江表传》称，关羽喜好《左氏传》，大体能够随口诵读。",
+        "claimIds": [
+          8200042
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+  },
+  {
+    "id": 8100019,
+    "personId": 7000470,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "请求娶秦宜禄之妻的转引记载",
+    "dateLabel": "建安三年（198年）",
+    "temporal": {
+      "start": {
+        "year": 198,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
         "text": "《关羽传》裴注引《蜀记》称，曹操与刘备围攻吕布于下邳时，吕布派秦宜禄求救。关羽向曹操请求娶秦宜禄的妻子，曹操起初答应。临近破城，关羽又几次提出请求，曹操先遣人迎看，随后将她留下。",
         "claimIds": [
           8200043,
@@ -693,27 +724,27 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100019,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "裴注引《蜀记》「曹公與劉備圍呂布於下邳」；曹操围吕布于下邳在建安三年冬。"
   },
   {
-    "id": "gy-life-machao-dispute",
+    "id": 8100020,
     "personId": 7000470,
     "scope": "lifetime",
     "category": "social",
     "title": "马超席会：关羽是否在场",
-    "dateLabel": "马超归附刘备之后；关羽是否参与存在异说",
+    "dateLabel": "建安十九年（214年）",
     "temporal": {
       "start": {
-        "year": null,
+        "year": 214,
         "month": null,
         "day": null,
         "leapMonth": null
       },
       "end": null,
-      "calendar": "unknown",
-      "precision": "relative",
-      "certainty": "confirmed"
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
     },
     "afterEntryIds": [],
     "paragraphs": [
@@ -732,11 +763,11 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100020,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《关羽传》「羽聞馬超來降……書與諸葛亮」；马超归降刘备在建安十九年刘备定蜀时。"
   },
   {
-    "id": "gy-life-post-title",
+    "id": 8100021,
     "personId": 7000470,
     "scope": "posthumous",
     "category": "reception",
@@ -768,17 +799,27 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100021,
     "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
   },
   {
-    "id": "gy-life-novel-huaxiong",
+    "id": 8100022,
     "personId": 7000470,
     "scope": "posthumous",
     "category": "reception",
     "title": "小说中的“温酒斩华雄”",
-    "dateLabel": "后世文学叙事；本轮未核定文本形成时间",
-    "temporal": null,
+    "dateLabel": "元末明初（约14世纪后期）",
+    "temporal": {
+      "start": {
+        "year": 1368,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "gregorian",
+      "precision": "year",
+      "certainty": "probable"
+    },
     "afterEntryIds": [],
     "paragraphs": [
       {
@@ -790,17 +831,28 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100022,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《三国演义》第五回叙事；小说成书于元末明初，此为文本形成时间，非史实系年。"
   },
   {
-    "id": "gy-life-novel-yuquan",
+    "id": 8100023,
     "personId": 7000470,
     "scope": "posthumous",
     "category": "reception",
     "title": "小说中的玉泉山显圣",
-    "dateLabel": "后世文学叙事；本轮未核定文本形成时间",
-    "temporal": null,
+    "dateLabel": "元末明初（约14世纪后期）",
+    "temporal": {
+      "start": {
+        "year": 1368,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "gregorian",
+      "precision": "year",
+      "certainty": "probable"
+    },
     "afterEntryIds": [],
     "paragraphs": [
       {
@@ -812,7 +864,7 @@
     ],
     "relatedEventIds": [],
     "relatedSubEventIds": [],
-    "lifeEntryId": 8100023,
-    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209"
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-4790a209",
+    "temporalBasis": "《三国演义》第七十七回叙事；小说成书于元末明初，此为文本形成时间，非史实系年。"
   }
 ]

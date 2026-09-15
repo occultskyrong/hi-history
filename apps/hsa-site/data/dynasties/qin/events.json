@@ -1,6 +1,6 @@
 [
   {
-    "id": "zhou--250-qin-zhuangxiang-wang",
+    "id": 3000191,
     "year": -250,
     "date": "秦孝文王元年、庄襄王元年之际（约前250年）",
     "title": "秦庄襄王继位并任吕不韦为相国",
@@ -51,16 +51,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000191,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000275,
       7000276
-    ]
+    ],
+    "eventSlug": "zhou--250-qin-zhuangxiang-wang"
   },
   {
-    "id": "zhou--240-qin-zheng-ascends",
+    "id": 3000192,
     "year": -247,
     "date": "秦庄襄王三年（前247年）",
     "title": "秦王政继位，吕不韦继续任相国",
@@ -112,17 +112,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000192,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000234,
       7000276,
       7000277
-    ]
+    ],
+    "eventSlug": "zhou--240-qin-zheng-ascends"
   },
   {
-    "id": "zhou--230-lao-ai-rebellion",
+    "id": 3000193,
     "year": -238,
     "date": "秦王政九年（前238年）",
     "title": "嫪毐盗用玺印发兵叛乱",
@@ -174,17 +174,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000193,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000234,
       7000277,
       7000276
-    ]
+    ],
+    "eventSlug": "zhou--230-lao-ai-rebellion"
   },
   {
-    "id": "zhou--220-lu-wei-exiled",
+    "id": 3000194,
     "year": -235,
     "date": "秦王政十二年（前235年）",
     "title": "吕不韦被迫迁蜀后自杀",
@@ -235,16 +235,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000194,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000234,
       7000276
-    ]
+    ],
+    "eventSlug": "zhou--220-lu-wei-exiled"
   },
   {
-    "id": "qin--230-han-destroyed",
+    "id": 3000195,
     "year": -230,
     "date": "秦王政十七年（前230年）",
     "title": "秦灭韩并置颍川郡",
@@ -297,16 +297,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000195,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000258,
       7000257
-    ]
+    ],
+    "eventSlug": "qin--230-han-destroyed"
   },
   {
-    "id": "qin--228-zhao-destroyed",
+    "id": 3000196,
     "year": -228,
     "date": "秦王政十九年（前228年）",
     "title": "秦军攻取邯郸与赵王迁被俘",
@@ -360,17 +360,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000196,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000260,
       7000261,
       7000259
-    ]
+    ],
+    "eventSlug": "qin--228-zhao-destroyed"
   },
   {
-    "id": "qin--225-wei-destroyed",
+    "id": 3000197,
     "year": -225,
     "date": "秦王政二十二年（前225年）",
     "title": "王贲引水灌大梁灭魏",
@@ -421,16 +421,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000197,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000263,
       7000262
-    ]
+    ],
+    "eventSlug": "qin--225-wei-destroyed"
   },
   {
-    "id": "qin--223-chu-destroyed",
+    "id": 3000198,
     "year": -223,
     "date": "秦王政二十四年（前223年）",
     "title": "王翦、蒙武灭楚",
@@ -485,7 +485,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000198,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
@@ -494,10 +493,11 @@
       7000260,
       7000265,
       7000264
-    ]
+    ],
+    "eventSlug": "qin--223-chu-destroyed"
   },
   {
-    "id": "qin--222-yan-destroyed",
+    "id": 3000199,
     "year": -222,
     "date": "秦王政二十五年（前222年）",
     "title": "王贲攻辽东俘燕王喜",
@@ -549,16 +549,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000199,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000263,
       7000268
-    ]
+    ],
+    "eventSlug": "qin--222-yan-destroyed"
   },
   {
-    "id": "qin--221-collect-weapons",
+    "id": 3000200,
     "year": -221,
     "date": "秦始皇二十六年（前221年）",
     "title": "收缴天下兵器并铸十二金人",
@@ -608,15 +608,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000200,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--221-collect-weapons"
   },
   {
-    "id": "qin--221-commandery",
+    "id": 3000201,
     "year": -221,
     "date": "约公元前221年",
     "title": "统一后议行郡县",
@@ -668,17 +668,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000201,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000273,
       7000235
-    ]
+    ],
+    "eventSlug": "qin--221-commandery"
   },
   {
-    "id": "qin--221-measures-weights",
+    "id": 3000202,
     "year": -221,
     "date": "秦始皇二十六年（前221年）",
     "title": "统一度量衡标准",
@@ -726,15 +726,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000202,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--221-measures-weights"
   },
   {
-    "id": "qin--221-move-wealthy",
+    "id": 3000203,
     "year": -221,
     "date": "秦始皇二十六年（前221年）",
     "title": "迁六国豪富十二万户至咸阳",
@@ -784,15 +784,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000203,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--221-move-wealthy"
   },
   {
-    "id": "qin--221-qi-surrender",
+    "id": 3000204,
     "year": -221,
     "date": "秦王政二十六年（前221年）",
     "title": "齐王建降秦",
@@ -844,16 +844,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000204,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000263,
       7000270
-    ]
+    ],
+    "eventSlug": "qin--221-qi-surrender"
   },
   {
-    "id": "qin--221-unification",
+    "id": 3000205,
     "year": -221,
     "date": "约公元前221年",
     "title": "秦完成兼并并采用皇帝称号",
@@ -906,7 +906,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000205,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
@@ -914,10 +913,11 @@
       7000273,
       7000235,
       7000270
-    ]
+    ],
+    "eventSlug": "qin--221-unification"
   },
   {
-    "id": "qin--221-writing",
+    "id": 3000206,
     "year": -221,
     "date": "秦始皇二十六年（前221年）",
     "title": "颁行统一文字规范",
@@ -968,17 +968,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000206,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000235,
       7000237
-    ]
+    ],
+    "eventSlug": "qin--221-writing"
   },
   {
-    "id": "qin--220-shihuangdi-longxi-tour",
+    "id": 3000207,
     "year": -220,
     "date": "秦始皇二十七年（前220年）",
     "title": "秦始皇巡行陇西、北地",
@@ -1033,15 +1033,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000207,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--220-shihuangdi-longxi-tour"
   },
   {
-    "id": "qin--219-taishan-fengshan",
+    "id": 3000208,
     "year": -219,
     "date": "秦始皇二十八年（前219年）",
     "title": "秦始皇泰山封禅",
@@ -1093,15 +1093,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000208,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--219-taishan-fengshan"
   },
   {
-    "id": "qin--219-xufu-sea-expedition",
+    "id": 3000209,
     "year": -219,
     "date": "秦始皇二十八年（前219年）东巡后",
     "title": "徐巿受命入海求神山",
@@ -1155,15 +1155,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000209,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--219-xufu-sea-expedition"
   },
   {
-    "id": "qin-0219-langye-inscription",
+    "id": 3000210,
     "year": -219,
     "date": "前219年",
     "title": "琅邪巡行、迁户与刻石",
@@ -1214,15 +1214,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000210,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin-0219-langye-inscription"
   },
   {
-    "id": "qin-0218-bolangsha-assassination-attempt",
+    "id": 3000211,
     "year": -218,
     "date": "秦始皇二十九年（前218年）",
     "title": "张良博浪沙袭击秦始皇未果",
@@ -1275,16 +1275,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000211,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000248
-    ]
+    ],
+    "eventSlug": "qin-0218-bolangsha-assassination-attempt"
   },
   {
-    "id": "qin--216-self-report-fields",
+    "id": 3000212,
     "year": -216,
     "date": "秦始皇三十一年（前216年）",
     "title": "黔首自实田",
@@ -1332,15 +1332,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000212,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--216-self-report-fields"
   },
   {
-    "id": "qin--215-jieshi-inscription",
+    "id": 3000213,
     "year": -215,
     "date": "秦始皇三十二年（前215年）",
     "title": "北巡碣石刻石与卢生入海",
@@ -1394,17 +1394,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000213,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000253,
       7000236
-    ]
+    ],
+    "eventSlug": "qin--215-jieshi-inscription"
   },
   {
-    "id": "qin--215-meng-tian-north",
+    "id": 3000214,
     "year": -215,
     "date": "约公元前215年",
     "title": "蒙恬率秦军北取河套",
@@ -1456,16 +1456,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000214,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000236
-    ]
+    ],
+    "eventSlug": "qin--215-meng-tian-north"
   },
   {
-    "id": "qin--214-great-wall",
+    "id": 3000215,
     "year": -214,
     "date": "秦始皇三十三年（前214年）",
     "title": "蒙恬连接修缮北方旧长城",
@@ -1518,16 +1518,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000215,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000236
-    ]
+    ],
+    "eventSlug": "qin--214-great-wall"
   },
   {
-    "id": "qin--214-lingqu-lingnan",
+    "id": 3000216,
     "year": -214,
     "date": "约公元前214年",
     "title": "开凿灵渠与设置岭南三郡",
@@ -1582,15 +1582,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000216,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--214-lingqu-lingnan"
   },
   {
-    "id": "qin--214-south-expansion",
+    "id": 3000217,
     "year": -214,
     "date": "秦始皇三十三年（前214年）",
     "title": "秦军南征百越并置三郡",
@@ -1643,15 +1643,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000217,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--214-south-expansion"
   },
   {
-    "id": "qin--213-park-land-restriction",
+    "id": 3000218,
     "year": -213,
     "date": "秦始皇三十四年（前213年）",
     "title": "秦廷颁行禁书令",
@@ -1703,17 +1703,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000218,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000271,
       7000235
-    ]
+    ],
+    "eventSlug": "qin--213-park-land-restriction"
   },
   {
-    "id": "qin--212-fangshi-investigation",
+    "id": 3000219,
     "year": -212,
     "date": "秦始皇三十五年（前212年）",
     "title": "侯生、卢生逃亡与咸阳诸生案",
@@ -1767,7 +1767,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000219,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
@@ -1775,10 +1774,11 @@
       7000252,
       7000253,
       7000256
-    ]
+    ],
+    "eventSlug": "qin--212-fangshi-investigation"
   },
   {
-    "id": "qin-0212-meng-tian-zhidao",
+    "id": 3000220,
     "year": -212,
     "date": "前212年",
     "title": "蒙恬主持修筑九原至云阳直道",
@@ -1830,16 +1830,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000220,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000236
-    ]
+    ],
+    "eventSlug": "qin-0212-meng-tian-zhidao"
   },
   {
-    "id": "qin-0212-xianyang-palace-expansion",
+    "id": 3000221,
     "year": -212,
     "date": "秦始皇三十五年（前212年）",
     "title": "营建朝宫前殿与骊山陵",
@@ -1893,15 +1893,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000221,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin-0212-xianyang-palace-expansion"
   },
   {
-    "id": "qin--211-dongjun-meteor-stone",
+    "id": 3000222,
     "year": -211,
     "date": "秦始皇三十六年（前211年）",
     "title": "东郡陨石刻字案",
@@ -1953,15 +1953,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000222,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234
-    ]
+    ],
+    "eventSlug": "qin--211-dongjun-meteor-stone"
   },
   {
-    "id": "qin--210-first-emperor-death",
+    "id": 3000223,
     "year": -210,
     "date": "约公元前210年",
     "title": "秦始皇死与沙丘继承政变",
@@ -2016,7 +2016,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000223,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
@@ -2026,10 +2025,11 @@
       7000246,
       7000256,
       7000236
-    ]
+    ],
+    "eventSlug": "qin--210-first-emperor-death"
   },
   {
-    "id": "qin--210-shiqui-road",
+    "id": 3000224,
     "year": -210,
     "date": "秦始皇三十七年（前210年）",
     "title": "秦代驰道与直道网络",
@@ -2084,16 +2084,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000224,
     "dynastyId": 1000004,
     "periodId": 2000012,
     "peopleIds": [
       7000234,
       7000236
-    ]
+    ],
+    "eventSlug": "qin--210-shiqui-road"
   },
   {
-    "id": "qin--209-chen-sheng",
+    "id": 3000225,
     "year": -209,
     "date": "约公元前209年",
     "title": "陈胜、吴广大泽乡起事",
@@ -2145,16 +2145,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000225,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000238,
       7000239
-    ]
+    ],
+    "eventSlug": "qin--209-chen-sheng"
   },
   {
-    "id": "qin--208-zhanghan-counter",
+    "id": 3000226,
     "year": -208,
     "date": "约公元前208年",
     "title": "章邯率军反击关东起义军",
@@ -2207,16 +2207,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000226,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000240,
       7000238
-    ]
+    ],
+    "eventSlug": "qin--208-zhanghan-counter"
   },
   {
-    "id": "qin-0208-zhao-gao-executes-li-si",
+    "id": 3000227,
     "year": -208,
     "date": "前208年",
     "title": "赵高构陷并处死李斯",
@@ -2269,7 +2269,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000227,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
@@ -2277,10 +2276,11 @@
       7000235,
       7000245,
       7000246
-    ]
+    ],
+    "eventSlug": "qin-0208-zhao-gao-executes-li-si"
   },
   {
-    "id": "qin--207-julu",
+    "id": 3000228,
     "year": -207,
     "date": "约公元前207年",
     "title": "巨鹿之战",
@@ -2332,16 +2332,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000228,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000240,
       7000243
-    ]
+    ],
+    "eventSlug": "qin--207-julu"
   },
   {
-    "id": "qin--207-ziying",
+    "id": 3000229,
     "year": -207,
     "date": "约公元前207年",
     "title": "子婴即位并诛赵高",
@@ -2393,17 +2393,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000229,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000237,
       7000246,
       7000241
-    ]
+    ],
+    "eventSlug": "qin--207-ziying"
   },
   {
-    "id": "qin-0207-zhao-gao-kills-er-shi",
+    "id": 3000230,
     "year": -207,
     "date": "秦二世三年八月（前207年）",
     "title": "赵高使阎乐逼杀秦二世",
@@ -2457,7 +2457,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000230,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
@@ -2465,10 +2464,11 @@
       7000247,
       7000246,
       7000241
-    ]
+    ],
+    "eventSlug": "qin-0207-zhao-gao-kills-er-shi"
   },
   {
-    "id": "qin--206-liubang-guanzhong",
+    "id": 3000231,
     "year": -206,
     "date": "约公元前206年",
     "title": "刘邦入关与子婴投降",
@@ -2522,16 +2522,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": true,
-    "eventId": 3000231,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000242,
       7000241
-    ]
+    ],
+    "eventSlug": "qin--206-liubang-guanzhong"
   },
   {
-    "id": "qin--206-xiangyu-enfeoffment",
+    "id": 3000232,
     "year": -206,
     "date": "约公元前206年",
     "title": "项羽入关与分封诸侯",
@@ -2585,17 +2585,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000232,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000243,
       7000241,
       7000226
-    ]
+    ],
+    "eventSlug": "qin--206-xiangyu-enfeoffment"
   },
   {
-    "id": "qin--237-li-si-jian-zhu-ke-shu",
+    "id": 3000233,
     "year": -237,
     "date": "秦王政十年（前237年）",
     "temporal": {
@@ -2647,16 +2647,16 @@
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
     },
-    "eventId": 3000233,
     "dynastyId": 1000004,
     "periodId": 2000011,
     "peopleIds": [
       7000235,
       7000234
-    ]
+    ],
+    "eventSlug": "qin--237-li-si-jian-zhu-ke-shu"
   },
   {
-    "id": "qin--209-xiang-yu-ju-bing",
+    "id": 3000234,
     "year": -209,
     "date": "秦二世元年（前209年）",
     "temporal": {
@@ -2708,15 +2708,15 @@
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
     },
-    "eventId": 3000234,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000243
-    ]
+    ],
+    "eventSlug": "qin--209-xiang-yu-ju-bing"
   },
   {
-    "id": "qin--209-liu-bang-qi-bing",
+    "id": 3000235,
     "year": -209,
     "date": "秦二世元年（前209年）",
     "temporal": {
@@ -2768,15 +2768,15 @@
       "primaryRelation": "direct-causation",
       "evidence": "adequate"
     },
-    "eventId": 3000235,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000242
-    ]
+    ],
+    "eventSlug": "qin--209-liu-bang-qi-bing"
   },
   {
-    "id": "qin--208-wu-guang-killed",
+    "id": 3000236,
     "year": -208,
     "date": "秦二世二年（前208年）",
     "temporal": {
@@ -2828,11 +2828,11 @@
       "primaryRelation": "structural-incubation",
       "evidence": "adequate"
     },
-    "eventId": 3000236,
     "dynastyId": 1000004,
     "periodId": 2000013,
     "peopleIds": [
       7000239
-    ]
+    ],
+    "eventSlug": "qin--208-wu-guang-killed"
   }
 ]

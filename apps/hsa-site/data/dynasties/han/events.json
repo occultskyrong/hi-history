@@ -1,6 +1,6 @@
 [
   {
-    "id": "han--206-founding",
+    "id": 3000237,
     "year": -206,
     "date": "汉元年—五年（前206—前202）",
     "title": "楚汉战争：从十八王分封到汉朝建立",
@@ -63,17 +63,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000237,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439,
       7000440,
       7000279
-    ]
+    ],
+    "eventSlug": "han--206-founding"
   },
   {
-    "id": "han--206-hongmenyan",
+    "id": 3000238,
     "year": -206,
     "date": "汉元年冬十二月（前206年）",
     "title": "鸿门宴与刘邦返回霸上",
@@ -129,7 +129,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000238,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
@@ -139,10 +138,11 @@
       7000441,
       7000444,
       7000442
-    ]
+    ],
+    "eventSlug": "han--206-hongmenyan"
   },
   {
-    "id": "han--205-hanxin-wei",
+    "id": 3000239,
     "year": -205,
     "date": "汉王二年八月（前205年）",
     "title": "韩信渡河破魏俘魏豹",
@@ -200,7 +200,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000239,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
@@ -208,10 +207,11 @@
       7000407,
       7000439,
       7000408
-    ]
+    ],
+    "eventSlug": "han--205-hanxin-wei"
   },
   {
-    "id": "han--204-jingxing-battle",
+    "id": 3000240,
     "year": -204,
     "date": "汉高帝三年十月（前204年，通行公元纪年）",
     "title": "韩信井陉背水破赵擒赵王歇",
@@ -269,7 +269,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000240,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
@@ -278,10 +277,11 @@
       7000410,
       7000411,
       7000412
-    ]
+    ],
+    "eventSlug": "han--204-jingxing-battle"
   },
   {
-    "id": "han--204-liyiji-qilai",
+    "id": 3000241,
     "year": -204,
     "date": "汉王三年（前204年）末",
     "title": "郦食其说齐后韩信袭齐致其被烹",
@@ -340,7 +340,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000241,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
@@ -349,10 +348,11 @@
       7000414,
       7000415,
       7000440
-    ]
+    ],
+    "eventSlug": "han--204-liyiji-qilai"
   },
   {
-    "id": "han--202-gaixia",
+    "id": 3000242,
     "year": -202,
     "date": "汉高帝五年（前202年）",
     "title": "垓下决战与刘邦称帝",
@@ -407,17 +407,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3000242,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439,
       7000440,
       7000279
-    ]
+    ],
+    "eventSlug": "han--202-gaixia"
   },
   {
-    "id": "han--202-loujing-capital",
+    "id": 3000243,
     "year": -202,
     "date": "汉高祖五年（前202年）",
     "title": "娄敬劝刘邦定都关中",
@@ -475,17 +475,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000243,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000416,
       7000439,
       7000441
-    ]
+    ],
+    "eventSlug": "han--202-loujing-capital"
   },
   {
-    "id": "han--200-baideng",
+    "id": 3000244,
     "year": -200,
     "date": "汉高帝七年",
     "title": "白登之围与汉廷遣使议和",
@@ -538,15 +538,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000244,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439
-    ]
+    ],
+    "eventSlug": "han--200-baideng"
   },
   {
-    "id": "han--200-xiongnu-mayi",
+    "id": 3000245,
     "year": -200,
     "date": "汉高帝七年冬（前200年）",
     "title": "匈奴围马邑与韩王信降胡",
@@ -600,16 +600,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000245,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439,
       7000481
-    ]
+    ],
+    "eventSlug": "han--200-xiongnu-mayi"
   },
   {
-    "id": "han--196-kings",
+    "id": 3000246,
     "year": -196,
     "date": "汉高帝十一年至十二年（前196—前195年）",
     "title": "韩信、彭越被诛与英布败亡",
@@ -669,17 +669,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000246,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439,
       7000280,
       7000279
-    ]
+    ],
+    "eventSlug": "han--196-kings"
   },
   {
-    "id": "han--196-lu-jia-nanyue",
+    "id": 3000247,
     "year": -196,
     "date": "汉高帝十一年（前196年）",
     "title": "陆贾出使册立赵佗为南越王",
@@ -733,17 +733,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000247,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439,
       7000447,
       7000448
-    ]
+    ],
+    "eventSlug": "han--196-lu-jia-nanyue"
   },
   {
-    "id": "han--195-baima-zhi-meng",
+    "id": 3000248,
     "year": -195,
     "date": "汉高帝十二年（前195年）",
     "title": "群臣刑白马盟誓",
@@ -793,15 +793,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000248,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439
-    ]
+    ],
+    "eventSlug": "han--195-baima-zhi-meng"
   },
   {
-    "id": "han--195-gaozu-death",
+    "id": 3000249,
     "year": -195,
     "date": "高祖十二年四月",
     "title": "刘邦去世，惠帝即位",
@@ -853,16 +853,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000249,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000439,
       7000280
-    ]
+    ],
+    "eventSlug": "han--195-gaozu-death"
   },
   {
-    "id": "han--193-xiao-he-cao-shen",
+    "id": 3000250,
     "year": -193,
     "date": "汉惠帝二年（前193年）",
     "title": "曹参继萧何任相国",
@@ -914,17 +914,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000250,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000446,
       7000449,
       7000418
-    ]
+    ],
+    "eventSlug": "han--193-xiao-he-cao-shen"
   },
   {
-    "id": "han-0188-empress-lu-regency",
+    "id": 3000251,
     "year": -188,
     "date": "高后元年（前188年）",
     "title": "惠帝崩后吕太后临朝称制",
@@ -983,7 +983,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000251,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
@@ -992,10 +991,11 @@
       7000345,
       7000346,
       7000347
-    ]
+    ],
+    "eventSlug": "han-0188-empress-lu-regency"
   },
   {
-    "id": "han--187-lu-hou-abolishes-collective-punishments",
+    "id": 3000252,
     "year": -187,
     "date": "高后元年正月（前187年）",
     "title": "吕后下诏除三族罪与妖言令",
@@ -1049,16 +1049,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000252,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000417,
       7000418
-    ]
+    ],
+    "eventSlug": "han--187-lu-hou-abolishes-collective-punishments"
   },
   {
-    "id": "han--180-lv-clan",
+    "id": 3000253,
     "year": -180,
     "date": "高后八年",
     "title": "吕后去世与诸吕政变",
@@ -1112,16 +1112,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000253,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
       7000280,
       7000281
-    ]
+    ],
+    "eventSlug": "han--180-lv-clan"
   },
   {
-    "id": "han-0180-wendi-accession",
+    "id": 3000254,
     "year": -180,
     "date": "高后八年九月（前180年）",
     "title": "代王刘恒入长安即皇帝位",
@@ -1181,7 +1181,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000254,
     "dynastyId": 1000005,
     "periodId": 2000014,
     "peopleIds": [
@@ -1190,10 +1189,11 @@
       7000349,
       7000350,
       7000351
-    ]
+    ],
+    "eventSlug": "han-0180-wendi-accession"
   },
   {
-    "id": "han--177-xiongnu-henan",
+    "id": 3000255,
     "year": -177,
     "date": "汉文帝前元三年（前177年）",
     "title": "匈奴右贤王入河南地，灌婴出击",
@@ -1248,15 +1248,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000255,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000420
-    ]
+    ],
+    "eventSlug": "han--177-xiongnu-henan"
   },
   {
-    "id": "han--174-jia-yi-security-memorial",
+    "id": 3000256,
     "year": -174,
     "date": "汉文帝前六年（前174年）",
     "title": "贾谊上治安策论诸侯与边患",
@@ -1314,7 +1314,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000256,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
@@ -1322,10 +1321,11 @@
       7000420,
       7000426,
       7000427
-    ]
+    ],
+    "eventSlug": "han--174-jia-yi-security-memorial"
   },
   {
-    "id": "han--174-liu-chang-rebellion-case",
+    "id": 3000257,
     "year": -174,
     "date": "汉文帝前六年（前174年）",
     "title": "淮南王刘长谋反案发后被废徙蜀郡",
@@ -1385,7 +1385,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000257,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
@@ -1395,10 +1394,11 @@
       7000422,
       7000423,
       7000424
-    ]
+    ],
+    "eventSlug": "han--174-liu-chang-rebellion-case"
   },
   {
-    "id": "han--169-chao-cuo-shang-shu",
+    "id": 3000258,
     "year": -169,
     "date": "汉文帝前十一年（前169年）",
     "title": "晁错上疏募民实边",
@@ -1450,16 +1450,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000258,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000420,
       7000283
-    ]
+    ],
+    "eventSlug": "han--169-chao-cuo-shang-shu"
   },
   {
-    "id": "han--167-punishment",
+    "id": 3000259,
     "year": -167,
     "date": "汉文帝十三年",
     "title": "文帝废除肉刑",
@@ -1511,15 +1511,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000259,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000420
-    ]
+    ],
+    "eventSlug": "han--167-punishment"
   },
   {
-    "id": "han--166-xiongnu-chaona",
+    "id": 3000260,
     "year": -166,
     "date": "文帝十四年冬",
     "title": "匈奴大举入朝那，汉廷沿长安方向设防",
@@ -1571,15 +1571,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000260,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000281
-    ]
+    ],
+    "eventSlug": "han--166-xiongnu-chaona"
   },
   {
-    "id": "han--158-zhou-yafu-xiliu",
+    "id": 3000261,
     "year": -158,
     "date": "汉文帝后六年冬（前158年）",
     "title": "周亚夫细柳营以军令接待文帝",
@@ -1633,16 +1633,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000261,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000420,
       7000450
-    ]
+    ],
+    "eventSlug": "han--158-zhou-yafu-xiliu"
   },
   {
-    "id": "han--157-wendi-jingdi",
+    "id": 3000262,
     "year": -157,
     "date": "文帝后七年六月",
     "title": "文帝去世，景帝继位",
@@ -1694,16 +1694,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000262,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000281,
       7000282
-    ]
+    ],
+    "eventSlug": "han--157-wendi-jingdi"
   },
   {
-    "id": "han--155-cut-feudatories",
+    "id": 3000263,
     "year": -155,
     "date": "汉景帝前二年至前三年（前155—前154年）",
     "title": "晁错推动削藩",
@@ -1761,16 +1761,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000263,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000282,
       7000283
-    ]
+    ],
+    "eventSlug": "han--155-cut-feudatories"
   },
   {
-    "id": "han--154-seven-states",
+    "id": 3000264,
     "year": -154,
     "date": "汉景帝三年",
     "title": "吴楚七国起兵与平定",
@@ -1824,16 +1824,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000264,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000450,
       7000283
-    ]
+    ],
+    "eventSlug": "han--154-seven-states"
   },
   {
-    "id": "han--141-wudi",
+    "id": 3000265,
     "year": -141,
     "date": "汉景帝后元三年",
     "title": "景帝去世与刘彻即位",
@@ -1884,15 +1884,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000265,
     "dynastyId": 1000005,
     "periodId": 2000015,
     "peopleIds": [
       7000284
-    ]
+    ],
+    "eventSlug": "han--141-wudi"
   },
   {
-    "id": "han--140-dong-zhongshu-policy-response",
+    "id": 3000266,
     "year": -140,
     "date": "汉武帝建元元年冬十月（前140年）",
     "title": "汉武帝策问贤良董仲舒入对",
@@ -1948,7 +1948,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000266,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -1956,10 +1955,11 @@
       7000428,
       7000429,
       7000430
-    ]
+    ],
+    "eventSlug": "han--140-dong-zhongshu-policy-response"
   },
   {
-    "id": "han--138-dong-fang-shuo-shang-lin",
+    "id": 3000267,
     "year": -138,
     "date": "汉武帝建元年间（约前138年）",
     "title": "东方朔上书谏扩建上林苑",
@@ -2012,16 +2012,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000267,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000478,
       7000306
-    ]
+    ],
+    "eventSlug": "han--138-dong-fang-shuo-shang-lin"
   },
   {
-    "id": "han--138-zhang-qian",
+    "id": 3000268,
     "year": -138,
     "date": "汉武帝建元年间（约前138年起）",
     "title": "张骞出使西域与跨区域信息扩展",
@@ -2076,16 +2076,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000268,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000284,
       7000285
-    ]
+    ],
+    "eventSlug": "han--138-zhang-qian"
   },
   {
-    "id": "han--135-minyue-nanyue",
+    "id": 3000269,
     "year": -135,
     "date": "汉武帝建元六年（前135年）",
     "title": "闽越攻南越与汉军出动",
@@ -2142,15 +2142,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000269,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--135-minyue-nanyue"
   },
   {
-    "id": "han--134-dong-zhongshu-san-ce",
+    "id": 3000270,
     "year": -134,
     "date": "汉武帝元光初年（约前134年）",
     "title": "董仲舒应诏对策",
@@ -2202,16 +2202,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000270,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000428
-    ]
+    ],
+    "eventSlug": "han--134-dong-zhongshu-san-ce"
   },
   {
-    "id": "han--133-mayi",
+    "id": 3000271,
     "year": -133,
     "date": "元光二年",
     "title": "马邑之谋失败，汉匈关系转向长期战争",
@@ -2263,15 +2263,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000271,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000284
-    ]
+    ],
+    "eventSlug": "han--133-mayi"
   },
   {
-    "id": "han--133-qiu-xian-lao-jun",
+    "id": 3000272,
     "year": -133,
     "date": "汉武帝建元至元光年间（约前133年）",
     "title": "李少君见武帝并进祠灶方术",
@@ -2323,16 +2323,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000272,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000490,
       7000306
-    ]
+    ],
+    "eventSlug": "han--133-qiu-xian-lao-jun"
   },
   {
-    "id": "han--129-wei-qing-longcheng-raid",
+    "id": 3000273,
     "year": -129,
     "date": "汉武帝元光六年（前129年）春",
     "title": "卫青首次出击龙城斩获匈奴",
@@ -2392,7 +2392,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000273,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -2401,10 +2400,11 @@
       7000431,
       7000432,
       7000433
-    ]
+    ],
+    "eventSlug": "han--129-wei-qing-longcheng-raid"
   },
   {
-    "id": "han--127-guo-jie-zu",
+    "id": 3000274,
     "year": -127,
     "date": "汉武帝元朔年间（约前127年）",
     "title": "郭解迁茂陵后被族诛",
@@ -2458,16 +2458,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000274,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000453,
       7000306
-    ]
+    ],
+    "eventSlug": "han--127-guo-jie-zu"
   },
   {
-    "id": "han--127-henan",
+    "id": 3000275,
     "year": -127,
     "date": "元朔二年",
     "title": "卫青收复河南地并置朔方郡",
@@ -2522,16 +2522,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000275,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000286
-    ]
+    ],
+    "eventSlug": "han--127-henan"
   },
   {
-    "id": "han--127-tui-en-ling",
+    "id": 3000276,
     "year": -127,
     "date": "汉武帝元朔二年（前127年）",
     "title": "主父偃建言推恩分封诸侯子弟",
@@ -2584,16 +2584,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000276,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000452
-    ]
+    ],
+    "eventSlug": "han--127-tui-en-ling"
   },
   {
-    "id": "han--126-si-ma-xiang-ru-xi-nan-yi",
+    "id": 3000277,
     "year": -126,
     "date": "汉武帝元朔三年（前126年）",
     "title": "司马相如出使西南夷并置县",
@@ -2649,16 +2649,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000277,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000487
-    ]
+    ],
+    "eventSlug": "han--126-si-ma-xiang-ru-xi-nan-yi"
   },
   {
-    "id": "han--126-zhang-qian-return-report",
+    "id": 3000278,
     "year": -126,
     "date": "汉武帝元朔三年（前126年）",
     "title": "张骞返汉报告西域诸国道路",
@@ -2718,7 +2718,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000278,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -2726,10 +2725,11 @@
       7000434,
       7000306,
       7000435
-    ]
+    ],
+    "eventSlug": "han--126-zhang-qian-return-report"
   },
   {
-    "id": "han--124-gong-sun-hong-xiang",
+    "id": 3000279,
     "year": -124,
     "date": "汉武帝元朔五年（前124年）",
     "title": "公孙弘拜相并封平津侯",
@@ -2781,16 +2781,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000279,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000453
-    ]
+    ],
+    "eventSlug": "han--124-gong-sun-hong-xiang"
   },
   {
-    "id": "han--124-tai-xue-she-li",
+    "id": 3000280,
     "year": -124,
     "date": "汉武帝元朔五年（前124年）",
     "title": "公孙弘请置博士弟子员",
@@ -2843,16 +2843,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000280,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000453
-    ]
+    ],
+    "eventSlug": "han--124-tai-xue-she-li"
   },
   {
-    "id": "han--122-huai-nan-wang-fan",
+    "id": 3000281,
     "year": -122,
     "date": "汉武帝元狩元年（前122年）",
     "title": "淮南王刘安案发自杀，淮南国除",
@@ -2907,17 +2907,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000281,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000482,
       7000484
-    ]
+    ],
+    "eventSlug": "han--122-huai-nan-wang-fan"
   },
   {
-    "id": "han--121-huo-qubing-hexi",
+    "id": 3000282,
     "year": -121,
     "date": "前121年",
     "title": "霍去病河西出击与酒泉武威置郡",
@@ -2979,7 +2979,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000282,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -2987,10 +2986,11 @@
       7000306,
       7000307,
       7000308
-    ]
+    ],
+    "eventSlug": "han--121-huo-qubing-hexi"
   },
   {
-    "id": "han--120-bu-shi-cai",
+    "id": 3000283,
     "year": -120,
     "date": "汉武帝元狩三年（前120年）",
     "title": "卜式输财助边受官爵",
@@ -3042,16 +3042,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000283,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000485,
       7000306
-    ]
+    ],
+    "eventSlug": "han--120-bu-shi-cai"
   },
   {
-    "id": "han--120-er-kuan-nei-shi",
+    "id": 3000284,
     "year": -120,
     "date": "汉武帝元狩年间（约前120年）",
     "title": "儿宽任左内史治理租赋狱讼",
@@ -3104,16 +3104,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000284,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000479,
       7000306
-    ]
+    ],
+    "eventSlug": "han--120-er-kuan-nei-shi"
   },
   {
-    "id": "han--120-ji-an-cang-su",
+    "id": 3000285,
     "year": -120,
     "date": "汉武帝元狩三年（前120年）",
     "title": "汲黯矫制开河内仓赈民",
@@ -3166,16 +3166,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000285,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000494
-    ]
+    ],
+    "eventSlug": "han--120-ji-an-cang-su"
   },
   {
-    "id": "han--119-mobei",
+    "id": 3000286,
     "year": -119,
     "date": "元狩四年",
     "title": "卫青、霍去病漠北出击",
@@ -3230,17 +3230,17 @@
       "certainty": "probable"
     },
     "afterEventIds": [],
-    "eventId": 3000286,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000286,
       7000287,
       7000284
-    ]
+    ],
+    "eventSlug": "han--119-mobei"
   },
   {
-    "id": "han--119-yan-tie-guan-ying",
+    "id": 3000287,
     "year": -119,
     "date": "汉武帝元狩四年（前119年）",
     "title": "盐铁官营与均输平准施行",
@@ -3295,7 +3295,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000287,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -3303,10 +3302,11 @@
       7000312,
       7000454,
       7000455
-    ]
+    ],
+    "eventSlug": "han--119-yan-tie-guan-ying"
   },
   {
-    "id": "han--119-zhang-qian-second",
+    "id": 3000288,
     "year": -119,
     "date": "汉武帝元狩四年（前119年）",
     "title": "张骞再使乌孙并遣副使旁国",
@@ -3362,16 +3362,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000288,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000285,
       7000435
-    ]
+    ],
+    "eventSlug": "han--119-zhang-qian-second"
   },
   {
-    "id": "han--117-tang-tang-yu",
+    "id": 3000289,
     "year": -117,
     "date": "汉武帝元狩年间（约前117年）",
     "title": "颜异腹诽案与张汤治狱",
@@ -3424,16 +3424,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000289,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000489,
       7000306
-    ]
+    ],
+    "eventSlug": "han--117-tang-tang-yu"
   },
   {
-    "id": "han-0117-huo-qubing-dies",
+    "id": 3000290,
     "year": -117,
     "date": "元狩六年（前117年）",
     "title": "骠骑将军霍去病病逝",
@@ -3491,7 +3491,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000290,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -3500,10 +3499,11 @@
       7000352,
       7000286,
       7000289
-    ]
+    ],
+    "eventSlug": "han-0117-huo-qubing-dies"
   },
   {
-    "id": "han--114-suan-min-gao-min",
+    "id": 3000291,
     "year": -114,
     "date": "汉武帝元鼎三年（前114年）",
     "title": "算缗令与杨可告缗",
@@ -3556,16 +3556,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000291,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000456
-    ]
+    ],
+    "eventSlug": "han--114-suan-min-gao-min"
   },
   {
-    "id": "han--113-white-gold-three-zhu-currency",
+    "id": 3000292,
     "year": -113,
     "date": "汉武帝元鼎四年（前113年）",
     "title": "汉武帝铸白金三品并改铸三铢钱",
@@ -3619,15 +3619,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000292,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--113-white-gold-three-zhu-currency"
   },
   {
-    "id": "han--111-nanyue",
+    "id": 3000293,
     "year": -112,
     "date": "汉武帝元鼎五年至六年（前112—前111年）",
     "title": "汉军灭南越并设置岭南郡县",
@@ -3685,15 +3685,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000293,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000284
-    ]
+    ],
+    "eventSlug": "han--111-nanyue"
   },
   {
-    "id": "han--110-wudi-destroys-dongyue",
+    "id": 3000294,
     "year": -111,
     "date": "前111—前110年（元鼎六年至元封元年）",
     "title": "汉武帝发兵灭闽越并处置东越诸王",
@@ -3757,7 +3757,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000294,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -3767,10 +3766,11 @@
       7000310,
       7000326,
       7000327
-    ]
+    ],
+    "eventSlug": "han--110-wudi-destroys-dongyue"
   },
   {
-    "id": "han--110-er-kuan-yu-shi-da-fu",
+    "id": 3000295,
     "year": -110,
     "date": "汉武帝元封元年（前110年）",
     "title": "儿宽任御史大夫参与礼制定议",
@@ -3823,15 +3823,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000295,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--110-er-kuan-yu-shi-da-fu"
   },
   {
-    "id": "han--110-feng-shan-tai-shan",
+    "id": 3000296,
     "year": -110,
     "date": "汉武帝元封元年（前110年）",
     "title": "武帝封禅泰山",
@@ -3883,15 +3883,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000296,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--110-feng-shan-tai-shan"
   },
   {
-    "id": "han--110-si-ma-qian-shi-ling",
+    "id": 3000297,
     "year": -110,
     "date": "汉武帝元封年间（约前110年）",
     "title": "司马迁继任太史令",
@@ -3945,17 +3945,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000297,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000288,
       7000488,
       7000306
-    ]
+    ],
+    "eventSlug": "han--110-si-ma-qian-shi-ling"
   },
   {
-    "id": "han--109-he-jue-huzi",
+    "id": 3000298,
     "year": -109,
     "date": "汉武帝元封二年（前109年）",
     "title": "武帝临瓠子堵塞黄河决口",
@@ -4009,15 +4009,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000298,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--109-he-jue-huzi"
   },
   {
-    "id": "han--108-weishi-chaoxian-four-commanderies",
+    "id": 3000299,
     "year": -108,
     "date": "前108年",
     "title": "汉灭卫氏朝鲜并置四郡",
@@ -4075,7 +4075,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000299,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -4083,10 +4082,11 @@
       7000309,
       7000310,
       7000311
-    ]
+    ],
+    "eventSlug": "han--108-weishi-chaoxian-four-commanderies"
   },
   {
-    "id": "han--106-ci-shi-liu-tiao",
+    "id": 3000300,
     "year": -106,
     "date": "汉武帝元封五年（前106年）",
     "title": "武帝分部设置刺史察举州郡",
@@ -4138,15 +4138,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000300,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--106-ci-shi-liu-tiao"
   },
   {
-    "id": "han--104-li-guangli-first-dayuan-expedition",
+    "id": 3000301,
     "year": -104,
     "date": "汉武帝太初元年（前104年）",
     "title": "李广利率军第一次远征大宛",
@@ -4205,7 +4205,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000301,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -4213,10 +4212,11 @@
       7000436,
       7000437,
       7000438
-    ]
+    ],
+    "eventSlug": "han--104-li-guangli-first-dayuan-expedition"
   },
   {
-    "id": "han--104-taichu",
+    "id": 3000302,
     "year": -104,
     "date": "太初元年",
     "title": "汉廷施行太初历",
@@ -4270,16 +4270,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000302,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000288
-    ]
+    ],
+    "eventSlug": "han--104-taichu"
   },
   {
-    "id": "han--103-li-guangli-second-dayuan",
+    "id": 3000303,
     "year": -103,
     "date": "汉武帝太初四年（前103年）",
     "title": "李广利再征大宛并围贵山城",
@@ -4335,17 +4335,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000303,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000436,
       7000457
-    ]
+    ],
+    "eventSlug": "han--103-li-guangli-second-dayuan"
   },
   {
-    "id": "han-0100-su-wu-detained",
+    "id": 3000304,
     "year": -100,
     "date": "天汉元年（前100年）",
     "title": "苏武出使匈奴后被扣留",
@@ -4404,7 +4404,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000304,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -4414,10 +4413,11 @@
       7000356,
       7000357,
       7000328
-    ]
+    ],
+    "eventSlug": "han-0100-su-wu-detained"
   },
   {
-    "id": "han--099-li-ling-surrenders-xiongnu",
+    "id": 3000305,
     "year": -99,
     "date": "前99年（天汉二年）",
     "title": "李陵五千步卒北出兵败降匈奴",
@@ -4473,17 +4473,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000305,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000328,
       7000306,
       7000288
-    ]
+    ],
+    "eventSlug": "han--099-li-ling-surrenders-xiongnu"
   },
   {
-    "id": "han--99-li-qian-shiji",
+    "id": 3000306,
     "year": -99,
     "date": "汉武帝天汉二年（前99年）",
     "title": "司马迁为李陵申辩而受刑",
@@ -4536,17 +4536,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000306,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000288,
       7000306,
       7000328
-    ]
+    ],
+    "eventSlug": "han--99-li-qian-shiji"
   },
   {
-    "id": "han--91-wugu",
+    "id": 3000307,
     "year": -91,
     "date": "征和二年",
     "title": "巫蛊案与太子刘据兵败",
@@ -4600,15 +4600,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000307,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306
-    ]
+    ],
+    "eventSlug": "han--91-wugu"
   },
   {
-    "id": "han--89-wutai-luntai-edict",
+    "id": 3000308,
     "year": -89,
     "date": "前89年",
     "title": "汉武帝下轮台诏停止远征轮台",
@@ -4662,16 +4662,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000308,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
       7000306,
       7000312
-    ]
+    ],
+    "eventSlug": "han--89-wutai-luntai-edict"
   },
   {
-    "id": "han--87-huoguang",
+    "id": 3000309,
     "year": -87,
     "date": "后元二年",
     "title": "武帝去世与少主辅政安排",
@@ -4727,7 +4727,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000309,
     "dynastyId": 1000005,
     "periodId": 2000016,
     "peopleIds": [
@@ -4736,10 +4735,11 @@
       7000289,
       7000329,
       7000312
-    ]
+    ],
+    "eventSlug": "han--87-huoguang"
   },
   {
-    "id": "han--81-salt-iron",
+    "id": 3000310,
     "year": -81,
     "date": "始元六年二月",
     "title": "盐铁会议讨论国家专卖与民间负担",
@@ -4790,15 +4790,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000310,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000289
-    ]
+    ],
+    "eventSlug": "han--81-salt-iron"
   },
   {
-    "id": "han--080-shangguan-jie-conspiracy",
+    "id": 3000311,
     "year": -80,
     "date": "前80年（元凤元年）",
     "title": "上官桀与桑弘羊谋反案败露",
@@ -4855,7 +4855,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000311,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
@@ -4864,10 +4863,11 @@
       7000312,
       7000330,
       7000331
-    ]
+    ],
+    "eventSlug": "han--080-shangguan-jie-conspiracy"
   },
   {
-    "id": "han--74-xuandi",
+    "id": 3000312,
     "year": -74,
     "date": "元平元年",
     "title": "昌邑王刘贺被废与宣帝即位",
@@ -4921,7 +4921,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000312,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
@@ -4929,10 +4928,11 @@
       7000359,
       7000289,
       7000362
-    ]
+    ],
+    "eventSlug": "han--74-xuandi"
   },
   {
-    "id": "han-0074-zhao-emperor-succession",
+    "id": 3000313,
     "year": -74,
     "date": "元平元年四月至六月（前74年）",
     "title": "汉昭帝崩与昌邑王刘贺即位",
@@ -4992,7 +4992,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000313,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
@@ -5002,10 +5001,11 @@
       7000360,
       7000361,
       7000362
-    ]
+    ],
+    "eventSlug": "han-0074-zhao-emperor-succession"
   },
   {
-    "id": "han--68-huo-guang-death",
+    "id": 3000314,
     "year": -68,
     "date": "地节二年春",
     "title": "霍光去世，宣帝开始收回中枢权力",
@@ -5056,16 +5056,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000314,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000289,
       7000290
-    ]
+    ],
+    "eventSlug": "han--68-huo-guang-death"
   },
   {
-    "id": "han--66-huo-clan",
+    "id": 3000315,
     "year": -66,
     "date": "地节四年七月",
     "title": "霍氏谋反案发，宣帝完成亲政",
@@ -5117,16 +5117,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000315,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000290,
       7000289
-    ]
+    ],
+    "eventSlug": "han--66-huo-clan"
   },
   {
-    "id": "han--60-protectorate",
+    "id": 3000316,
     "year": -60,
     "date": "神爵二年",
     "title": "郑吉出任西域都护",
@@ -5180,15 +5180,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000316,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000458
-    ]
+    ],
+    "eventSlug": "han--60-protectorate"
   },
   {
-    "id": "han--54-geng-shou-chang-ping-cang",
+    "id": 3000317,
     "year": -54,
     "date": "汉宣帝五凤四年（前54年）",
     "title": "耿寿昌请边郡置常平仓",
@@ -5240,16 +5240,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000317,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000458,
       7000459
-    ]
+    ],
+    "eventSlug": "han--54-geng-shou-chang-ping-cang"
   },
   {
-    "id": "han--53-shiquge",
+    "id": 3000318,
     "year": -53,
     "date": "甘露三年",
     "title": "石渠阁五经异同会议",
@@ -5300,15 +5300,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000318,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000290
-    ]
+    ],
+    "eventSlug": "han--53-shiquge"
   },
   {
-    "id": "han--49-hu-han-xiong-nu-he-qin",
+    "id": 3000319,
     "year": -49,
     "date": "汉宣帝黄龙元年（前49年）",
     "title": "呼韩邪单于入朝受礼",
@@ -5361,16 +5361,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000319,
     "dynastyId": 1000005,
     "periodId": 2000017,
     "peopleIds": [
       7000458,
       7000460
-    ]
+    ],
+    "eventSlug": "han--49-hu-han-xiong-nu-he-qin"
   },
   {
-    "id": "han--36-zhizhi",
+    "id": 3000320,
     "year": -36,
     "date": "建昭三年秋冬",
     "title": "陈汤、甘延寿远征郅支城",
@@ -5420,13 +5420,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000320,
     "dynastyId": 1000005,
     "periodId": 2000018,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han--36-zhizhi"
   },
   {
-    "id": "han--33-zhaojun",
+    "id": 3000321,
     "year": -33,
     "date": "竟宁元年",
     "title": "呼韩邪入朝与王嫱出塞",
@@ -5479,16 +5479,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000321,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000461,
       7000460
-    ]
+    ],
+    "eventSlug": "han--33-zhaojun"
   },
   {
-    "id": "han-0008-liuxin-crown-prince",
+    "id": 3000322,
     "year": -8,
     "date": "绥和元年（前8年，传统纪年）",
     "title": "汉成帝立定陶王刘欣为皇太子",
@@ -5546,7 +5546,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000322,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
@@ -5555,10 +5554,11 @@
       7000378,
       7000379,
       7000380
-    ]
+    ],
+    "eventSlug": "han-0008-liuxin-crown-prince"
   },
   {
-    "id": "han-0007-chengdi-death-aidi-accession",
+    "id": 3000323,
     "year": -7,
     "date": "绥和二年（前7年，传统纪年）",
     "title": "汉成帝崩与哀帝刘欣即位",
@@ -5616,7 +5616,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000323,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
@@ -5625,10 +5624,11 @@
       7000382,
       7000383,
       7000384
-    ]
+    ],
+    "eventSlug": "han-0007-chengdi-death-aidi-accession"
   },
   {
-    "id": "han-0001-aidi-death-pingdi-accession",
+    "id": 3000324,
     "year": -1,
     "date": "元寿二年（前1年）",
     "title": "汉哀帝崩与王莽迎立平帝",
@@ -5686,7 +5686,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000324,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
@@ -5695,10 +5694,11 @@
       7000292,
       7000385,
       7000386
-    ]
+    ],
+    "eventSlug": "han-0001-aidi-death-pingdi-accession"
   },
   {
-    "id": "han-0001-wangmang-regent",
+    "id": 3000325,
     "year": 1,
     "date": "汉平帝元始元年至王莽居摄元年（1—6年）",
     "title": "王莽掌握摄政位置，外戚权力进一步集中",
@@ -5753,15 +5753,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000325,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000292
-    ]
+    ],
+    "eventSlug": "han-0001-wangmang-regent"
   },
   {
-    "id": "han-0005-wang-mang-an-han-gong",
+    "id": 3000326,
     "year": 5,
     "date": "汉平帝元始五年（5年）",
     "title": "王莽进封安汉公并受九锡",
@@ -5814,17 +5814,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000326,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000292,
       7000493,
       7000382
-    ]
+    ],
+    "eventSlug": "han-0005-wang-mang-an-han-gong"
   },
   {
-    "id": "han-0009-xin",
+    "id": 3000327,
     "year": 9,
     "date": "始建国元年",
     "title": "王莽称帝建立新朝",
@@ -5875,15 +5875,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000327,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000292
-    ]
+    ],
+    "eventSlug": "han-0009-xin"
   },
   {
-    "id": "han-0017-lulin-chimei",
+    "id": 3000328,
     "year": 17,
     "date": "新莽天凤四年至五年（17—18年）",
     "title": "绿林、赤眉分别起事",
@@ -5942,16 +5942,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000328,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000292,
       7000293
-    ]
+    ],
+    "eventSlug": "han-0017-lulin-chimei"
   },
   {
-    "id": "han-17-lu-lin-qi-shi",
+    "id": 3000329,
     "year": 17,
     "date": "新天凤四年（17年）",
     "title": "王匡、王凤聚众绿林山",
@@ -6005,13 +6005,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000329,
     "dynastyId": 1000005,
     "periodId": 2000018,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han-17-lu-lin-qi-shi"
   },
   {
-    "id": "han-18-chi-mei-qi-shi",
+    "id": 3000330,
     "year": 18,
     "date": "新天凤五年（18年）",
     "title": "樊崇在莒起兵并进入泰山",
@@ -6067,15 +6067,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000330,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000492
-    ]
+    ],
+    "eventSlug": "han-18-chi-mei-qi-shi"
   },
   {
-    "id": "han-0023-kunyang",
+    "id": 3000331,
     "year": 23,
     "date": "更始元年六月—九月",
     "title": "昆阳之战与王莽政权覆亡",
@@ -6129,16 +6129,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000331,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000292,
       7000293
-    ]
+    ],
+    "eventSlug": "han-0023-kunyang"
   },
   {
-    "id": "han-24-liu-xiu-wang-lang",
+    "id": 3000332,
     "year": 24,
     "date": "更始二年（24年）",
     "title": "刘秀攻破邯郸诛王郎",
@@ -6193,16 +6193,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000332,
     "dynastyId": 1000005,
     "periodId": 2000018,
     "peopleIds": [
       7000293,
       7000462
-    ]
+    ],
+    "eventSlug": "han-24-liu-xiu-wang-lang"
   },
   {
-    "id": "han-0025-guangwu",
+    "id": 3000333,
     "year": 25,
     "date": "建武元年六月",
     "title": "刘秀称帝，东汉建立",
@@ -6255,15 +6255,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000333,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293
-    ]
+    ],
+    "eventSlug": "han-0025-guangwu"
   },
   {
-    "id": "han-25-gong-shun-shu-shu-di",
+    "id": 3000334,
     "year": 25,
     "date": "建武元年（25年）",
     "title": "公孙述在成都称帝建立成家",
@@ -6315,15 +6315,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000334,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000480
-    ]
+    ],
+    "eventSlug": "han-25-gong-shun-shu-shu-di"
   },
   {
-    "id": "han-25-liu-xiu-he-bei-qun-dao",
+    "id": 3000335,
     "year": 25,
     "date": "东汉建武初年（约25—27年）",
     "title": "建武初年汉军招降河北诸部",
@@ -6381,16 +6381,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000335,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293,
       7000462
-    ]
+    ],
+    "eventSlug": "han-25-liu-xiu-he-bei-qun-dao"
   },
   {
-    "id": "han-26-wei-xiao-long-you",
+    "id": 3000336,
     "year": 25,
     "date": "东汉建武元年至二年（25—26年）",
     "title": "隗嚣经营陇右并受汉封官",
@@ -6448,15 +6448,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000336,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293
-    ]
+    ],
+    "eventSlug": "han-26-wei-xiao-long-you"
   },
   {
-    "id": "han-0027-chimei-end",
+    "id": 3000337,
     "year": 27,
     "date": "建武三年正月",
     "title": "赤眉军在宜阳降汉，关中争夺收束",
@@ -6509,15 +6509,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000337,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293
-    ]
+    ],
+    "eventSlug": "han-0027-chimei-end"
   },
   {
-    "id": "han-33-wei-xiao-si",
+    "id": 3000338,
     "year": 33,
     "date": "建武九年（33年）",
     "title": "隗嚣病卒与隗纯继据陇右",
@@ -6572,13 +6572,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000338,
     "dynastyId": 1000005,
     "periodId": 2000019,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han-33-wei-xiao-si"
   },
   {
-    "id": "han-0036-unification",
+    "id": 3000339,
     "year": 36,
     "date": "建武十二年",
     "title": "吴汉入成都，成家政权覆亡",
@@ -6630,15 +6630,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000339,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293
-    ]
+    ],
+    "eventSlug": "han-0036-unification"
   },
   {
-    "id": "han-42-lu-fang-jiang",
+    "id": 3000340,
     "year": 42,
     "date": "建武十八年（42年）",
     "title": "卢芳请降受封后复入匈奴",
@@ -6691,16 +6691,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000340,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293,
       7000486
-    ]
+    ],
+    "eventSlug": "han-42-lu-fang-jiang"
   },
   {
-    "id": "han-0043-ma-yuan-pacifies-jiaozhi",
+    "id": 3000341,
     "year": 43,
     "date": "43年（建武十九年）",
     "title": "马援平定交趾征氏姐妹起事",
@@ -6758,7 +6758,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000341,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
@@ -6766,10 +6765,11 @@
       7000333,
       7000334,
       7000335
-    ]
+    ],
+    "eventSlug": "han-0043-ma-yuan-pacifies-jiaozhi"
   },
   {
-    "id": "han-0048-southern-xiongnu",
+    "id": 3000342,
     "year": 48,
     "date": "建武二十四年",
     "title": "呼韩邪单于率南部八部归附东汉",
@@ -6821,15 +6821,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000342,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293
-    ]
+    ],
+    "eventSlug": "han-0048-southern-xiongnu"
   },
   {
-    "id": "han-49-ma-yuan-wu-ling",
+    "id": 3000343,
     "year": 49,
     "date": "建武二十五年（49年）",
     "title": "马援进军武陵并病卒壶头",
@@ -6882,15 +6882,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000343,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000333
-    ]
+    ],
+    "eventSlug": "han-49-ma-yuan-wu-ling"
   },
   {
-    "id": "han-0057-guangwu-mingdi",
+    "id": 3000344,
     "year": 57,
     "date": "建武中元二年二月",
     "title": "光武帝去世，明帝即位",
@@ -6941,15 +6941,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000344,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293
-    ]
+    ],
+    "eventSlug": "han-0057-guangwu-mingdi"
   },
   {
-    "id": "han-57-liu-jing-fan",
+    "id": 3000345,
     "year": 57,
     "date": "建武中元二年（57年）",
     "title": "山阳王刘荆谋反案发而徙封",
@@ -7003,16 +7003,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000345,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000293,
       7000483
-    ]
+    ],
+    "eventSlug": "han-57-liu-jing-fan"
   },
   {
-    "id": "han-71-chu-wang-ying-fan",
+    "id": 3000346,
     "year": 71,
     "date": "永平十四年（71年）",
     "title": "楚王英案发、徙丹阳后自杀",
@@ -7066,15 +7066,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000346,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000463
-    ]
+    ],
+    "eventSlug": "han-71-chu-wang-ying-fan"
   },
   {
-    "id": "han-0073-ban-chao",
+    "id": 3000347,
     "year": 73,
     "date": "永平十六年起",
     "title": "班超经营西域与东汉重建交通",
@@ -7127,15 +7127,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000347,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000294
-    ]
+    ],
+    "eventSlug": "han-0073-ban-chao"
   },
   {
-    "id": "han-73-ban-chao-xiong-nu",
+    "id": 3000348,
     "year": 73,
     "date": "永平十六年（73年）",
     "title": "班超斩匈奴使者定鄯善",
@@ -7189,15 +7189,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000348,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000294
-    ]
+    ],
+    "eventSlug": "han-73-ban-chao-xiong-nu"
   },
   {
-    "id": "han-0079-white-tiger-hall-conference",
+    "id": 3000349,
     "year": 79,
     "date": "建初四年十一月（79年）",
     "title": "章帝召集白虎观讲议五经异同",
@@ -7258,7 +7258,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000349,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
@@ -7268,10 +7267,11 @@
       7000366,
       7000367,
       7000368
-    ]
+    ],
+    "eventSlug": "han-0079-white-tiger-hall-conference"
   },
   {
-    "id": "han-79-jia-kui-zuo-zhuan",
+    "id": 3000350,
     "year": 79,
     "date": "建初四年（79年）",
     "title": "贾逵在白虎观讲论经义",
@@ -7324,16 +7324,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000350,
     "dynastyId": 1000005,
     "periodId": 2000019,
     "peopleIds": [
       7000363,
       7000368
-    ]
+    ],
+    "eventSlug": "han-79-jia-kui-zuo-zhuan"
   },
   {
-    "id": "han-0089-northern-xiongnu",
+    "id": 3000351,
     "year": 89,
     "date": "汉和帝永元元年（89年）",
     "title": "窦宪稽落山破北匈奴并刻石燕然",
@@ -7388,16 +7388,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000351,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000295,
       7000366
-    ]
+    ],
+    "eventSlug": "han-0089-northern-xiongnu"
   },
   {
-    "id": "han-91-ban-chao-du-hu",
+    "id": 3000352,
     "year": 91,
     "date": "永元三年（91年）",
     "title": "班超任西域都护并驻龟兹",
@@ -7452,16 +7452,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000352,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000387,
       7000294
-    ]
+    ],
+    "eventSlug": "han-91-ban-chao-du-hu"
   },
   {
-    "id": "han-0092-dou-clan",
+    "id": 3000353,
     "year": 92,
     "date": "永元四年六月",
     "title": "和帝收捕窦氏，外戚专权暂告结束",
@@ -7512,15 +7512,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000353,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000295
-    ]
+    ],
+    "eventSlug": "han-0092-dou-clan"
   },
   {
-    "id": "han-0097-gan-ying-western-mission",
+    "id": 3000354,
     "year": 97,
     "date": "97年（永元九年）",
     "title": "甘英奉班超命西使至条支",
@@ -7576,16 +7576,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000354,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000294,
       7000336
-    ]
+    ],
+    "eventSlug": "han-0097-gan-ying-western-mission"
   },
   {
-    "id": "han-102-ban-chao-huan",
+    "id": 3000355,
     "year": 102,
     "date": "永元十四年（102年）",
     "title": "班超上书求归并卒于洛阳",
@@ -7639,16 +7639,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000355,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000387,
       7000294
-    ]
+    ],
+    "eventSlug": "han-102-ban-chao-huan"
   },
   {
-    "id": "han-0105-paper-record",
+    "id": 3000356,
     "year": 105,
     "date": "元兴元年",
     "title": "蔡伦上奏造纸方法",
@@ -7699,15 +7699,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000356,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000303
-    ]
+    ],
+    "eventSlug": "han-0105-paper-record"
   },
   {
-    "id": "han-0106-deng-tai-hou-lin-zhao",
+    "id": 3000357,
     "year": 106,
     "date": "汉安帝延平元年（106年）",
     "title": "殇帝去世后邓太后迎立安帝",
@@ -7771,7 +7771,6 @@
     "regimeIds": [
       "han"
     ],
-    "eventId": 3000357,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -7780,10 +7779,11 @@
       7000388,
       7000387,
       7000389
-    ]
+    ],
+    "eventSlug": "han-0106-deng-tai-hou-lin-zhao"
   },
   {
-    "id": "han-0107-qiang-war",
+    "id": 3000358,
     "year": 107,
     "date": "汉安帝永初元年起（107年起）",
     "title": "西羌起事与凉州、三辅战事",
@@ -7834,13 +7834,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000358,
     "dynastyId": 1000005,
     "periodId": 2000020,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han-0107-qiang-war"
   },
   {
-    "id": "han-0121-an-di-qin-zheng",
+    "id": 3000359,
     "year": 121,
     "date": "汉安帝建光元年（121年）",
     "title": "邓太后去世与安帝亲政",
@@ -7894,17 +7894,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000359,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
       7000389,
       7000390,
       7000391
-    ]
+    ],
+    "eventSlug": "han-0121-an-di-qin-zheng"
   },
   {
-    "id": "han-0123-ban-yong-restores-western-regions",
+    "id": 3000360,
     "year": 123,
     "date": "延光二年（123年）",
     "title": "班勇出兵复通西域并击破车师",
@@ -7964,7 +7964,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000360,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -7973,10 +7972,11 @@
       7000394,
       7000395,
       7000396
-    ]
+    ],
+    "eventSlug": "han-0123-ban-yong-restores-western-regions"
   },
   {
-    "id": "han-0124-andi-deposes-liubao",
+    "id": 3000361,
     "year": 124,
     "date": "延光三年（124年）",
     "title": "汉安帝废太子刘保为济阴王",
@@ -8036,7 +8036,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000361,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -8046,10 +8045,11 @@
       7000371,
       7000398,
       7000375
-    ]
+    ],
+    "eventSlug": "han-0124-andi-deposes-liubao"
   },
   {
-    "id": "han-0125-shun-emperor-accession",
+    "id": 3000362,
     "year": 125,
     "date": "延光四年十一月（125年）",
     "title": "孙程等迎立刘保为汉顺帝",
@@ -8111,7 +8111,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000362,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -8122,10 +8121,11 @@
       7000373,
       7000374,
       7000375
-    ]
+    ],
+    "eventSlug": "han-0125-shun-emperor-accession"
   },
   {
-    "id": "han-0132-zhangheng-seismoscope",
+    "id": 3000363,
     "year": 132,
     "date": "阳嘉元年（132年）",
     "title": "张衡制候风地动仪以报京师地震",
@@ -8183,7 +8183,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000363,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -8191,10 +8190,11 @@
       7000400,
       7000401,
       7000402
-    ]
+    ],
+    "eventSlug": "han-0132-zhangheng-seismoscope"
   },
   {
-    "id": "han-0135-liang-ji-zhuan-quan",
+    "id": 3000364,
     "year": 135,
     "date": "汉顺帝阳嘉四年（135年）",
     "title": "梁冀任大将军与梁氏掌权",
@@ -8248,7 +8248,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000364,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -8256,10 +8255,11 @@
       7000403,
       7000405,
       7000400
-    ]
+    ],
+    "eventSlug": "han-0135-liang-ji-zhuan-quan"
   },
   {
-    "id": "han-0141-liangshang-death-liangji-rise",
+    "id": 3000365,
     "year": 141,
     "date": "汉顺帝永和六年（141年）",
     "title": "梁商去世后梁冀承继大将军权位",
@@ -8318,7 +8318,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000365,
     "dynastyId": 1000005,
     "periodId": 2000020,
     "peopleIds": [
@@ -8327,10 +8326,11 @@
       7000405,
       7000400,
       7000406
-    ]
+    ],
+    "eventSlug": "han-0141-liangshang-death-liangji-rise"
   },
   {
-    "id": "han-0146-liangji",
+    "id": 3000366,
     "year": 146,
     "date": "汉质帝本初元年（146年）",
     "title": "质帝遇害，梁冀拥立桓帝",
@@ -8379,13 +8379,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000366,
     "dynastyId": 1000005,
     "periodId": 2000020,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han-0146-liangji"
   },
   {
-    "id": "han-0159-liangji-fall",
+    "id": 3000367,
     "year": 159,
     "date": "延熹二年八月",
     "title": "桓帝联合宦官诛梁冀",
@@ -8435,13 +8435,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000367,
     "dynastyId": 1000005,
     "periodId": 2000020,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han-0159-liangji-fall"
   },
   {
-    "id": "han-0166-party-prohibition",
+    "id": 3000368,
     "year": 166,
     "date": "延熹九年",
     "title": "第一次党锢之祸",
@@ -8491,13 +8491,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000368,
     "dynastyId": 1000005,
     "periodId": 2000021,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "han-0166-party-prohibition"
   },
   {
-    "id": "han-0169-second-party-prohibitions",
+    "id": 3000369,
     "year": 169,
     "date": "169年",
     "title": "第二次党锢扩大禁锢士人",
@@ -8553,7 +8553,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000369,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -8561,10 +8560,11 @@
       7000314,
       7000315,
       7000316
-    ]
+    ],
+    "eventSlug": "han-0169-second-party-prohibitions"
   },
   {
-    "id": "han-175-cai-yong-shi-jing",
+    "id": 3000370,
     "year": 175,
     "date": "熹平四年（175年）",
     "title": "蔡邕等校定六经文字并刻石",
@@ -8619,15 +8619,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000370,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000313
-    ]
+    ],
+    "eventSlug": "han-175-cai-yong-shi-jing"
   },
   {
-    "id": "han-0184-yellow-turban",
+    "id": 3000371,
     "year": 184,
     "date": "中平元年",
     "title": "太平道起事与官军平定主力",
@@ -8681,16 +8681,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000371,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000297,
       7000469
-    ]
+    ],
+    "eventSlug": "han-0184-yellow-turban"
   },
   {
-    "id": "han-0189-dong-zhuo-ru-luo-yang",
+    "id": 3000372,
     "year": 189,
     "date": "汉灵帝中平六年（189年）",
     "title": "董卓入洛并废少帝立献帝",
@@ -8745,17 +8745,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000372,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000298,
       7000466,
       7000337
-    ]
+    ],
+    "eventSlug": "han-0189-dong-zhuo-ru-luo-yang"
   },
   {
-    "id": "han-0190-guandong-coalition-against-dong-zhuo",
+    "id": 3000373,
     "year": 190,
     "date": "190年（初平元年）",
     "title": "关东诸州起兵组成讨董联盟",
@@ -8822,7 +8822,6 @@
     "regimeIds": [
       "han"
     ],
-    "eventId": 3000373,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -8832,10 +8831,11 @@
       7000321,
       7000338,
       7000323
-    ]
+    ],
+    "eventSlug": "han-0190-guandong-coalition-against-dong-zhuo"
   },
   {
-    "id": "han-0192-li-jue-guo-si-seize-changan",
+    "id": 3000374,
     "year": 192,
     "date": "192年（初平三年）",
     "title": "李傕郭汜攻入长安夺取朝廷",
@@ -8893,7 +8893,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000374,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -8903,10 +8902,11 @@
       7000320,
       7000339,
       7000323
-    ]
+    ],
+    "eventSlug": "han-0192-li-jue-guo-si-seize-changan"
   },
   {
-    "id": "han-0192-wang-yun-lv-bu-kill-dong-zhuo",
+    "id": 3000375,
     "year": 192,
     "date": "192年",
     "title": "王允吕布杀董卓并接管长安朝廷",
@@ -8964,7 +8964,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000375,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -8973,10 +8972,11 @@
       7000298,
       7000319,
       7000320
-    ]
+    ],
+    "eventSlug": "han-0192-wang-yun-lv-bu-kill-dong-zhuo"
   },
   {
-    "id": "three-kingdoms-0195-sun-ce-jiang-dong",
+    "id": 3000376,
     "year": 195,
     "date": "兴平二年（195年）",
     "title": "孙策渡江攻取丹阳诸县",
@@ -9033,7 +9033,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000376,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -9042,10 +9041,11 @@
       7000499,
       7000500,
       7000501
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0195-sun-ce-jiang-dong"
   },
   {
-    "id": "han-0196-xudu",
+    "id": 3000377,
     "year": 196,
     "date": "建安元年",
     "title": "献帝迁都许县",
@@ -9098,15 +9098,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000377,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000299
-    ]
+    ],
+    "eventSlug": "han-0196-xudu"
   },
   {
-    "id": "han-0197-yuan-shu-proclaims-emperor",
+    "id": 3000378,
     "year": 197,
     "date": "197年",
     "title": "袁术在寿春称帝建仲氏",
@@ -9163,7 +9163,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000378,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -9172,10 +9171,11 @@
       7000322,
       7000318,
       7000323
-    ]
+    ],
+    "eventSlug": "han-0197-yuan-shu-proclaims-emperor"
   },
   {
-    "id": "three-kingdoms-0197-cao-cao-zhang-xiu",
+    "id": 3000379,
     "year": 197,
     "date": "建安二年（197年）",
     "title": "曹操败张绣于宛城",
@@ -9231,7 +9231,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000379,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -9240,10 +9239,11 @@
       7000503,
       7000504,
       7000339
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0197-cao-cao-zhang-xiu"
   },
   {
-    "id": "han-0198-cao-cao-captures-lv-bu-xiapi",
+    "id": 3000380,
     "year": 198,
     "date": "198年（建安三年）",
     "title": "曹操围下邳擒杀吕布",
@@ -9304,7 +9304,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000380,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -9315,10 +9314,11 @@
       7000342,
       7000343,
       7000300
-    ]
+    ],
+    "eventSlug": "han-0198-cao-cao-captures-lv-bu-xiapi"
   },
   {
-    "id": "three-kingdoms-0199-yuan-shao-gong-sun-zan",
+    "id": 3000381,
     "year": 199,
     "date": "建安四年（199年）",
     "title": "袁绍攻破易京，公孙瓒身亡",
@@ -9372,17 +9372,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000381,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000337,
       7000505,
       7000506
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0199-yuan-shao-gong-sun-zan"
   },
   {
-    "id": "han-0200-guandu",
+    "id": 3000382,
     "year": 200,
     "date": "建安五年",
     "title": "官渡之战",
@@ -9443,17 +9443,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000382,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000299,
       7000470,
       7000512
-    ]
+    ],
+    "eventSlug": "han-0200-guandu"
   },
   {
-    "id": "three-kingdoms-0200-guan-yu-ci-cao",
+    "id": 3000383,
     "year": 200,
     "date": "建安五年（200年）",
     "title": "关羽辞别曹操归附刘备",
@@ -9507,17 +9507,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000383,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000470,
       7000299,
       7000300
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0200-guan-yu-ci-cao"
   },
   {
-    "id": "three-kingdoms-0200-guan-yu-jiang-cao",
+    "id": 3000384,
     "year": 200,
     "date": "建安五年（200年）",
     "title": "关羽在下邳归附曹操",
@@ -9571,17 +9571,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000384,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000470,
       7000299,
       7000300
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0200-guan-yu-jiang-cao"
   },
   {
-    "id": "three-kingdoms-0200-liu-bei-yuan-shao",
+    "id": 3000385,
     "year": 200,
     "date": "建安五年（200年）",
     "title": "刘备兵败后投奔袁绍",
@@ -9635,17 +9635,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000385,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000300,
       7000337,
       7000299
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0200-liu-bei-yuan-shao"
   },
   {
-    "id": "three-kingdoms-0200-sun-ce-yu-ci",
+    "id": 3000386,
     "year": 200,
     "date": "建安五年（200年）",
     "title": "孙策遇刺后孙权继统江东",
@@ -9707,7 +9707,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000386,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -9718,10 +9717,11 @@
       7000501,
       7000509,
       7000510
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0200-sun-ce-yu-ci"
   },
   {
-    "id": "three-kingdoms-0201-liu-bei-liu-biao",
+    "id": 3000387,
     "year": 201,
     "date": "建安六年（201年）",
     "title": "刘备投奔刘表并驻屯新野",
@@ -9775,17 +9775,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000387,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000300,
       7000511,
       7000299
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0201-liu-bei-liu-biao"
   },
   {
-    "id": "three-kingdoms-0207-cao-cao-bei-fa",
+    "id": 3000388,
     "year": 207,
     "date": "建安十二年（207年）",
     "title": "曹操北征乌桓",
@@ -9843,7 +9843,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000388,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -9852,10 +9851,11 @@
       7000513,
       7000514,
       7000515
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0207-cao-cao-bei-fa"
   },
   {
-    "id": "three-kingdoms-0207-guo-jia-zu",
+    "id": 3000389,
     "year": 207,
     "date": "建安十二年（207年）",
     "title": "郭嘉随军北征后病逝",
@@ -9908,16 +9908,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000389,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000516,
       7000299
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0207-guo-jia-zu"
   },
   {
-    "id": "three-kingdoms-0207-san-gu-mao-lu",
+    "id": 3000390,
     "year": 207,
     "date": "建安十二年（207年）",
     "title": "刘备访诸葛亮并请其出仕",
@@ -9970,16 +9970,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000390,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000300,
       7000278
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0207-san-gu-mao-lu"
   },
   {
-    "id": "han-0208-red-cliffs",
+    "id": 3000391,
     "year": 208,
     "date": "建安十三年",
     "title": "曹操南征与赤壁交战",
@@ -10040,7 +10040,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000391,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10049,10 +10048,11 @@
       7000301,
       7000511,
       7000690
-    ]
+    ],
+    "eventSlug": "han-0208-red-cliffs"
   },
   {
-    "id": "three-kingdoms-0208-cao-cao-kong-rong",
+    "id": 3000392,
     "year": 208,
     "date": "建安十三年（208年）",
     "title": "孔融被曹操处死",
@@ -10106,17 +10106,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000392,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000299,
       7000517,
       7000518
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0208-cao-cao-kong-rong"
   },
   {
-    "id": "three-kingdoms-0209-liu-bei-jie-zhou",
+    "id": 3000393,
     "year": 209,
     "date": "建安十四年（209年）",
     "title": "刘备取荆南四郡并驻公安",
@@ -10172,7 +10172,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000393,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10180,10 +10179,11 @@
       7000301,
       7000501,
       7000519
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0209-liu-bei-jie-zhou"
   },
   {
-    "id": "three-kingdoms-0210-zhou-yu-zu",
+    "id": 3000394,
     "year": 210,
     "date": "建安十五年（210年）",
     "title": "周瑜病逝并举荐鲁肃",
@@ -10237,17 +10237,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000394,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000501,
       7000301,
       7000510
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0210-zhou-yu-zu"
   },
   {
-    "id": "han-211-liu-bei-yizhou",
+    "id": 3000395,
     "year": 211,
     "date": "211年",
     "title": "刘璋迎刘备入益州驻葭萌",
@@ -10303,17 +10303,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000395,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000304,
       7000300,
       7000538
-    ]
+    ],
+    "eventSlug": "han-211-liu-bei-yizhou"
   },
   {
-    "id": "three-kingdoms-0211-cao-cao-guan-zhong",
+    "id": 3000396,
     "year": 211,
     "date": "建安十六年（211年）",
     "title": "曹操破马超、韩遂联军于关中",
@@ -10369,7 +10369,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000396,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10377,10 +10376,11 @@
       7000520,
       7000521,
       7000522
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0211-cao-cao-guan-zhong"
   },
   {
-    "id": "three-kingdoms-0213-cao-cao-shuai-shu",
+    "id": 3000397,
     "year": 213,
     "date": "建安十八年（213年）",
     "title": "曹操进封魏公并建立魏国",
@@ -10433,16 +10433,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000397,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000299,
       7000323
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0213-cao-cao-shuai-shu"
   },
   {
-    "id": "han-214-chengdu",
+    "id": 3000398,
     "year": 214,
     "date": "214年",
     "title": "刘备取成都",
@@ -10499,7 +10499,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000398,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10507,10 +10506,11 @@
       7000304,
       7000278,
       7000538
-    ]
+    ],
+    "eventSlug": "han-214-chengdu"
   },
   {
-    "id": "three-kingdoms-0214-cao-cao-fu-hou",
+    "id": 3000399,
     "year": 214,
     "date": "建安十九年（214年）",
     "title": "伏皇后被曹操下令处死",
@@ -10565,7 +10565,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000399,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10573,10 +10572,11 @@
       7000523,
       7000323,
       7000524
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0214-cao-cao-fu-hou"
   },
   {
-    "id": "three-kingdoms-0214-pang-tong-zu",
+    "id": 3000400,
     "year": 214,
     "date": "建安十九年（214年）",
     "title": "庞统攻雒城时中箭身亡",
@@ -10629,16 +10629,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000400,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000305,
       7000300
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0214-pang-tong-zu"
   },
   {
-    "id": "three-kingdoms-0215-cao-cao-han-zhong",
+    "id": 3000401,
     "year": 215,
     "date": "建安二十年（215年）",
     "title": "曹操取汉中后未继续攻蜀",
@@ -10696,7 +10696,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000401,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10705,10 +10704,11 @@
       7000526,
       7000476,
       7000527
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0215-cao-cao-han-zhong"
   },
   {
-    "id": "three-kingdoms-0215-guan-yu-dan-dao",
+    "id": 3000402,
     "year": 215,
     "date": "建安二十年（215年）",
     "title": "鲁肃与关羽会谈荆州归属",
@@ -10762,17 +10762,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000402,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000470,
       7000510,
       7000301
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0215-guan-yu-dan-dao"
   },
   {
-    "id": "three-kingdoms-0215-zhang-he-ba-xi",
+    "id": 3000403,
     "year": 215,
     "date": "建安二十年（215年）",
     "title": "张郃入巴西，张飞破之于宕渠",
@@ -10830,7 +10830,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000403,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10838,10 +10837,11 @@
       7000528,
       7000299,
       7000529
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0215-zhang-he-ba-xi"
   },
   {
-    "id": "three-kingdoms-0216-cao-cao-cui-yan",
+    "id": 3000404,
     "year": 216,
     "date": "建安二十一年（216年）",
     "title": "崔琰被下狱后赐死",
@@ -10893,16 +10893,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000404,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000299,
       7000530
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0216-cao-cao-cui-yan"
   },
   {
-    "id": "three-kingdoms-0217-cao-pi-tai-zi",
+    "id": 3000405,
     "year": 217,
     "date": "建安二十二年（217年）",
     "title": "曹丕被立为魏太子",
@@ -10957,7 +10957,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000405,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -10966,10 +10965,11 @@
       7000531,
       7000532,
       7000533
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0217-cao-pi-tai-zi"
   },
   {
-    "id": "three-kingdoms-0218-cao-cao-geng-ji",
+    "id": 3000406,
     "year": 218,
     "date": "建安二十三年（218年）",
     "title": "耿纪、韦晃在许都起兵失败",
@@ -11024,7 +11024,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000406,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -11032,10 +11031,11 @@
       7000535,
       7000536,
       7000299
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0218-cao-cao-geng-ji"
   },
   {
-    "id": "han-0219-guan-yu-bei-fa",
+    "id": 3000407,
     "year": 219,
     "date": "汉献帝建安二十四年（219年）",
     "title": "关羽围樊与吕蒙袭取南郡",
@@ -11105,7 +11105,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000407,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -11118,10 +11117,11 @@
       7000475,
       7000299,
       7000557
-    ]
+    ],
+    "eventSlug": "han-0219-guan-yu-bei-fa"
   },
   {
-    "id": "three-kingdoms-0219-cao-cao-yang-xiu",
+    "id": 3000408,
     "year": 219,
     "date": "建安二十四年（219年）",
     "title": "杨修被曹操处死",
@@ -11174,16 +11174,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000408,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
       7000299,
       7000533
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0219-cao-cao-yang-xiu"
   },
   {
-    "id": "three-kingdoms-0219-liu-bei-han-zhong",
+    "id": 3000409,
     "year": 219,
     "date": "建安二十四年（219年）",
     "title": "刘备取得汉中并进位汉中王",
@@ -11247,7 +11247,6 @@
       "han",
       "three-kingdoms"
     ],
-    "eventId": 3000409,
     "dynastyId": 1000005,
     "periodId": 2000021,
     "peopleIds": [
@@ -11257,6 +11256,7 @@
       7000299,
       7000538,
       7000278
-    ]
+    ],
+    "eventSlug": "three-kingdoms-0219-liu-bei-han-zhong"
   }
 ]

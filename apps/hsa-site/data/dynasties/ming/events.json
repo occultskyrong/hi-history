@@ -1,6 +1,6 @@
 [
   {
-    "id": "ming-1368-founding",
+    "id": 3001352,
     "year": 1368,
     "date": "洪武元年正月乙亥",
     "title": "朱元璋即皇帝位，国号大明",
@@ -52,15 +52,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001352,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1368-founding"
   },
   {
-    "id": "ming-1369-明军取陕西山西",
+    "id": 3001353,
     "year": 1369,
     "date": "洪武二年三月—八月",
     "title": "徐达军取陕西，平定庆阳",
@@ -122,16 +122,16 @@
       3001352
     ],
     "kind": "point",
-    "eventId": 3001353,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085,
       7002086
-    ]
+    ],
+    "eventSlug": "ming-1369-明军取陕西山西"
   },
   {
-    "id": "ming-1370-institutions",
+    "id": 3001354,
     "year": 1370,
     "date": "洪武三年正月—十月",
     "title": "明廷设大宗正院并令武臣讲经史",
@@ -186,15 +186,15 @@
       3001352
     ],
     "kind": "point",
-    "eventId": 3001354,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1370-institutions"
   },
   {
-    "id": "ming-1370-liaobei",
+    "id": 3001355,
     "year": 1370,
     "date": "洪武三年正月—五月",
     "title": "明军分道北伐，击破扩廓帖木儿部",
@@ -248,16 +248,16 @@
       3001353
     ],
     "kind": "point",
-    "eventId": 3001355,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085,
       7002086
-    ]
+    ],
+    "eventSlug": "ming-1370-liaobei"
   },
   {
-    "id": "ming-1371-明军入川",
+    "id": 3001356,
     "year": 1371,
     "date": "洪武四年正月—十月",
     "title": "明军两路入蜀，明昇降",
@@ -316,17 +316,17 @@
       3001355
     ],
     "kind": "point",
-    "eventId": 3001356,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002087,
       7001958,
       7002088
-    ]
+    ],
+    "eventSlug": "ming-1371-明军入川"
   },
   {
-    "id": "ming-1372-chuxiong",
+    "id": 3001357,
     "year": 1372,
     "date": "洪武五年正月—五月",
     "title": "徐达军进至岭北，战败回守",
@@ -381,16 +381,16 @@
       3001355
     ],
     "kind": "point",
-    "eventId": 3001357,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085,
       7002086
-    ]
+    ],
+    "eventSlug": "ming-1372-chuxiong"
   },
   {
-    "id": "ming-1375-明廷遣使日本",
+    "id": 3001358,
     "year": 1371,
     "date": "洪武四年十月癸巳",
     "title": "日本遣僧祖来入贡",
@@ -444,15 +444,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001358,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1375-明廷遣使日本"
   },
   {
-    "id": "ming-1380-chancellery",
+    "id": 3001359,
     "year": 1380,
     "date": "洪武十三年正月戊戌",
     "title": "胡惟庸伏诛，明廷罢中书省",
@@ -505,15 +505,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001359,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1380-chancellery"
   },
   {
-    "id": "ming-1380-kongyin",
+    "id": 3001360,
     "year": 1376,
     "date": "洪武九年",
     "title": "空印案查处",
@@ -564,15 +564,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001360,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1380-kongyin"
   },
   {
-    "id": "ming-1381-yunnan",
+    "id": 3001361,
     "year": 1381,
     "date": "洪武十四年九月—十五年闰二月",
     "title": "傅友德等征云南，攻下中庆与大理",
@@ -629,7 +629,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001361,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
@@ -637,10 +636,11 @@
       7001958,
       7002030,
       7001959
-    ]
+    ],
+    "eventSlug": "ming-1381-yunnan"
   },
   {
-    "id": "ming-1382-buyr-lake",
+    "id": 3001362,
     "year": 1388,
     "date": "洪武二十一年四月丙辰",
     "title": "捕鱼儿海之战",
@@ -693,15 +693,15 @@
       3001364
     ],
     "kind": "point",
-    "eventId": 3001362,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002030
-    ]
+    ],
+    "eventSlug": "ming-1382-buyr-lake"
   },
   {
-    "id": "ming-1385-郭桓案株连扩大",
+    "id": 3001363,
     "year": 1385,
     "date": "洪武十八年三月己丑",
     "title": "郭桓盗官粮案发，户部侍郎伏诛",
@@ -753,15 +753,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001363,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1385-郭桓案株连扩大"
   },
   {
-    "id": "ming-1387-冯胜征纳哈出",
+    "id": 3001364,
     "year": 1387,
     "date": "洪武二十年正月—九月",
     "title": "冯胜军征纳哈出，纳哈出降",
@@ -816,16 +816,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001364,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7001958,
       7002030
-    ]
+    ],
+    "eventSlug": "ming-1387-冯胜征纳哈出"
   },
   {
-    "id": "ming-eastern-chagatai-1391-beshbali-tribute",
+    "id": 3001365,
     "regimeIds": [
       "eastern-chagatai"
     ],
@@ -884,17 +884,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001365,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002001,
       7002002,
       7002003
-    ]
+    ],
+    "eventSlug": "ming-eastern-chagatai-1391-beshbali-tribute"
   },
   {
-    "id": "ming-1392-朱标去世",
+    "id": 3001366,
     "year": 1392,
     "date": "洪武二十五年四月",
     "title": "皇太子朱标薨，朱允炆继立皇太孙",
@@ -945,15 +945,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001366,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1392-朱标去世"
   },
   {
-    "id": "ming-1393-blue-jade-case",
+    "id": 3001367,
     "year": 1393,
     "date": "洪武二十六年正月乙酉至二月（1393年）",
     "title": "蒋瓛告发蓝玉并引发大狱",
@@ -1014,7 +1014,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001367,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
@@ -1027,10 +1026,11 @@
       7002035,
       7002036,
       7002037
-    ]
+    ],
+    "eventSlug": "ming-1393-blue-jade-case"
   },
   {
-    "id": "ming-1395-hongwu-death",
+    "id": 3001368,
     "year": 1398,
     "date": "洪武三十一年闰五月乙酉",
     "title": "朱元璋崩，朱允炆即位",
@@ -1086,15 +1086,15 @@
     "regimeIds": [
       "ming"
     ],
-    "eventId": 3001368,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1395-hongwu-death"
   },
   {
-    "id": "ming-1395-朱元璋编《祖训录》",
+    "id": 3001369,
     "year": 1395,
     "date": "洪武二十八年",
     "title": "《祖训录》重定，更名《皇明祖训》",
@@ -1145,15 +1145,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001369,
     "dynastyId": 1000017,
     "periodId": 2000067,
     "peopleIds": [
       7002085
-    ]
+    ],
+    "eventSlug": "ming-1395-朱元璋编《祖训录》"
   },
   {
-    "id": "ming-1399-jingnan",
+    "id": 3001370,
     "year": 1399,
     "date": "建文元年七月癸酉",
     "title": "燕王朱棣起兵，号“靖难”",
@@ -1211,16 +1211,16 @@
     "afterEventIds": [
       3001368
     ],
-    "eventId": 3001370,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001935,
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1399-jingnan"
   },
   {
-    "id": "ming-1400-东昌之战",
+    "id": 3001371,
     "year": 1400,
     "date": "建文二年十二月乙卯",
     "title": "东昌之战，燕军败退，张玉战死",
@@ -1274,15 +1274,15 @@
       3001370
     ],
     "kind": "point",
-    "eventId": 3001371,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1400-东昌之战"
   },
   {
-    "id": "ming-1401-燕军劫大宁",
+    "id": 3001372,
     "year": 1399,
     "date": "建文元年十月壬寅",
     "title": "燕军劫大宁，挟宁王朱权南还",
@@ -1338,15 +1338,15 @@
       3001370
     ],
     "kind": "point",
-    "eventId": 3001372,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1401-燕军劫大宁"
   },
   {
-    "id": "ming-1402-jingnan-end",
+    "id": 3001373,
     "year": 1402,
     "date": "建文四年六月乙丑—己巳",
     "title": "燕军入南京，朱棣即帝位",
@@ -1403,16 +1403,16 @@
       3001370
     ],
     "kind": "point",
-    "eventId": 3001373,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001935,
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1402-jingnan-end"
   },
   {
-    "id": "ming-1406-jiaozhi-conquest",
+    "id": 3001374,
     "year": 1406,
     "date": "永乐四年七月—五年",
     "title": "张辅、沐晟分道进兵，攻取安南",
@@ -1474,17 +1474,17 @@
       3001373
     ],
     "kind": "point",
-    "eventId": 3001374,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936,
       7002020,
       7001973
-    ]
+    ],
+    "eventSlug": "ming-1406-jiaozhi-conquest"
   },
   {
-    "id": "ming-1405-zhenghe",
+    "id": 3001375,
     "year": 1405,
     "date": "永乐三年六月—五年九月",
     "title": "郑和等奉命通使西洋",
@@ -1545,15 +1545,15 @@
       3001373
     ],
     "kind": "point",
-    "eventId": 3001375,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001937
-    ]
+    ],
+    "eventSlug": "ming-1405-zhenghe"
   },
   {
-    "id": "ming-1407-jiaozhi-buzhengsi",
+    "id": 3001376,
     "year": 1407,
     "date": "1407年（明永乐五年）",
     "title": "明廷设置交阯布政司，改置郡县官署",
@@ -1609,7 +1609,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001376,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
@@ -1617,10 +1616,11 @@
       7002020,
       7002021,
       7002022
-    ]
+    ],
+    "eventSlug": "ming-1407-jiaozhi-buzhengsi"
   },
   {
-    "id": "ming-1408-《永乐大典》成书",
+    "id": 3001377,
     "year": 1407,
     "date": "永乐五年十一月",
     "title": "重修《文献大成》告成，赐名《永乐大典》",
@@ -1674,15 +1674,15 @@
       3001373
     ],
     "kind": "point",
-    "eventId": 3001377,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1408-《永乐大典》成书"
   },
   {
-    "id": "ming-1410-yongle-first-north",
+    "id": 3001378,
     "year": 1410,
     "date": "永乐八年三月—五月",
     "title": "朱棣北征，斡难河击败本雅失里",
@@ -1736,15 +1736,15 @@
       3001373
     ],
     "kind": "point",
-    "eventId": 3001378,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1410-yongle-first-north"
   },
   {
-    "id": "ming-1412-朱棣营建北京宫殿",
+    "id": 3001379,
     "year": 1417,
     "date": "永乐十五年六月—十八年冬",
     "title": "北京宫殿、坛庙工程兴工",
@@ -1805,15 +1805,15 @@
       3001373
     ],
     "kind": "point",
-    "eventId": 3001379,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1412-朱棣营建北京宫殿"
   },
   {
-    "id": "ming-1414-kalgan-oirat-campaign",
+    "id": 3001380,
     "year": 1414,
     "date": "永乐十二年六月戊申（1414年）",
     "title": "朱棣在忽兰忽失温击败马哈木",
@@ -1871,7 +1871,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001380,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
@@ -1880,10 +1879,11 @@
       7002039,
       7002040,
       7002041
-    ]
+    ],
+    "eventSlug": "ming-1414-kalgan-oirat-campaign"
   },
   {
-    "id": "ming-1415-陈诚出使西域",
+    "id": 3001381,
     "year": 1414,
     "date": "永乐十二年正月—十三年",
     "title": "陈诚出使哈烈等西域诸国",
@@ -1942,15 +1942,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001381,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7002116
-    ]
+    ],
+    "eventSlug": "ming-1415-陈诚出使西域"
   },
   {
-    "id": "ming-1417-郑和第五次下西洋",
+    "id": 3001382,
     "year": 1416,
     "date": "永乐十四年冬—十七年七月",
     "title": "郑和第五次下西洋",
@@ -2010,15 +2010,15 @@
       3001375
     ],
     "kind": "point",
-    "eventId": 3001382,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001937
-    ]
+    ],
+    "eventSlug": "ming-1417-郑和第五次下西洋"
   },
   {
-    "id": "ming-1420-tang-saier-rebellion",
+    "id": 3001383,
     "year": 1420,
     "date": "永乐十八年二月己酉至三月辛巳（1420年）",
     "title": "唐赛儿据卸石栅寨抗拒明军",
@@ -2079,7 +2079,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001383,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
@@ -2090,10 +2089,11 @@
       7001972,
       7002046,
       7002047
-    ]
+    ],
+    "eventSlug": "ming-1420-tang-saier-rebellion"
   },
   {
-    "id": "ming-1421-capital",
+    "id": 3001384,
     "year": 1421,
     "date": "永乐十九年正月甲子朔",
     "title": "北京定为京师，南京更名南京",
@@ -2149,15 +2149,15 @@
       3001379
     ],
     "kind": "point",
-    "eventId": 3001384,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1421-capital"
   },
   {
-    "id": "ming-1422-yongle-last-north",
+    "id": 3001385,
     "year": 1422,
     "date": "永乐二十年二月—九月",
     "title": "朱棣第三次北征，阿鲁台北遁",
@@ -2212,16 +2212,16 @@
       3001384
     ],
     "kind": "point",
-    "eventId": 3001385,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936,
       7002089
-    ]
+    ],
+    "eventSlug": "ming-1422-yongle-last-north"
   },
   {
-    "id": "ming-1423-朱棣第四次北征",
+    "id": 3001386,
     "year": 1423,
     "date": "永乐二十一年七月—十一月",
     "title": "朱棣第四次北征，收降也先土干",
@@ -2278,16 +2278,16 @@
       3001385
     ],
     "kind": "point",
-    "eventId": 3001386,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936,
       7002089
-    ]
+    ],
+    "eventSlug": "ming-1423-朱棣第四次北征"
   },
   {
-    "id": "ming-1424-yongle-death",
+    "id": 3001387,
     "year": 1424,
     "date": "永乐二十二年七月辛卯",
     "title": "朱棣崩于榆木川",
@@ -2340,15 +2340,15 @@
       3001386
     ],
     "kind": "point",
-    "eventId": 3001387,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001936
-    ]
+    ],
+    "eventSlug": "ming-1424-yongle-death"
   },
   {
-    "id": "ming-1425-renxuan",
+    "id": 3001388,
     "year": 1424,
     "date": "永乐二十二年八月—洪熙元年六月",
     "title": "朱高炽即位与朱瞻基继承",
@@ -2409,16 +2409,16 @@
       3001387
     ],
     "kind": "point",
-    "eventId": 3001388,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7002090,
       7001938
-    ]
+    ],
+    "eventSlug": "ming-1425-renxuan"
   },
   {
-    "id": "ming-1426-gaoxu",
+    "id": 3001389,
     "year": 1426,
     "date": "宣德元年八月壬戌—九月",
     "title": "汉王朱高煦起兵，朱瞻基亲征乐安",
@@ -2474,16 +2474,16 @@
       3001388
     ],
     "kind": "point",
-    "eventId": 3001389,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001938,
       7002117
-    ]
+    ],
+    "eventSlug": "ming-1426-gaoxu"
   },
   {
-    "id": "ming-1427-withdrawal-jiaozhi",
+    "id": 3001390,
     "year": 1427,
     "date": "宣德二年十一月",
     "title": "明廷撤回交阯官军并罢置郡县",
@@ -2549,7 +2549,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001390,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
@@ -2562,10 +2561,11 @@
       7001975,
       7001976,
       7001977
-    ]
+    ],
+    "eventSlug": "ming-1427-withdrawal-jiaozhi"
   },
   {
-    "id": "ming-1428-明宣宗平定兀良哈",
+    "id": 3001391,
     "year": 1428,
     "date": "宣德三年八月—九月",
     "title": "朱瞻基亲征兀良哈于宽河",
@@ -2621,15 +2621,15 @@
       3001389
     ],
     "kind": "point",
-    "eventId": 3001391,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001938
-    ]
+    ],
+    "eventSlug": "ming-1428-明宣宗平定兀良哈"
   },
   {
-    "id": "ming-1430-周忱巡抚江南",
+    "id": 3001392,
     "year": 1430,
     "date": "宣德五年九月丙午",
     "title": "周忱巡抚江南诸府，总督税粮",
@@ -2685,15 +2685,15 @@
       3001391
     ],
     "kind": "point",
-    "eventId": 3001392,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7002118
-    ]
+    ],
+    "eventSlug": "ming-1430-周忱巡抚江南"
   },
   {
-    "id": "ming-1435-xuanzong-death",
+    "id": 3001393,
     "year": 1435,
     "date": "宣德十年正月辛亥",
     "title": "朱瞻基崩于乾清宫，朱祁镇即位",
@@ -2746,16 +2746,16 @@
       3001392
     ],
     "kind": "point",
-    "eventId": 3001393,
     "dynastyId": 1000017,
     "periodId": 2000068,
     "peopleIds": [
       7001938,
       7001939
-    ]
+    ],
+    "eventSlug": "ming-1435-xuanzong-death"
   },
   {
-    "id": "ming-1436-明廷开放银矿",
+    "id": 3001394,
     "year": 1444,
     "date": "正统九年闰月戊寅",
     "title": "明廷复开福建、浙江银场",
@@ -2809,15 +2809,15 @@
       3001395
     ],
     "kind": "point",
-    "eventId": 3001394,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001939
-    ]
+    ],
+    "eventSlug": "ming-1436-明廷开放银矿"
   },
   {
-    "id": "ming-1439-邓茂七起义前福建矿乱",
+    "id": 3001395,
     "year": 1442,
     "date": "正统七年十二月",
     "title": "叶宗留等盗福建宝峰场银冶",
@@ -2872,15 +2872,15 @@
       3001393
     ],
     "kind": "point",
-    "eventId": 3001395,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002119
-    ]
+    ],
+    "eventSlug": "ming-1439-邓茂七起义前福建矿乱"
   },
   {
-    "id": "ming-1441-luchuan",
+    "id": 3001396,
     "year": 1441,
     "date": "正统六年正月—十二月",
     "title": "蒋贵、王骥大举征麓川，思任发遁孟养",
@@ -2935,16 +2935,16 @@
       3001393
     ],
     "kind": "point",
-    "eventId": 3001396,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002092,
       7002093
-    ]
+    ],
+    "eventSlug": "ming-1441-luchuan"
   },
   {
-    "id": "ming-1442-王骥三征麓川",
+    "id": 3001397,
     "year": 1443,
     "date": "正统八年五月—九年二月",
     "title": "王骥、蒋贵再征麓川，追击思机发",
@@ -3006,16 +3006,16 @@
       3001396
     ],
     "kind": "point",
-    "eventId": 3001397,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002092,
       7002120
-    ]
+    ],
+    "eventSlug": "ming-1442-王骥三征麓川"
   },
   {
-    "id": "ming-1445-明朝与瓦剌贸易",
+    "id": 3001398,
     "year": 1445,
     "date": "正统十年",
     "title": "瓦剌遣使入明朝贡",
@@ -3068,15 +3068,15 @@
       3001394
     ],
     "kind": "point",
-    "eventId": 3001398,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001939
-    ]
+    ],
+    "eventSlug": "ming-1445-明朝与瓦剌贸易"
   },
   {
-    "id": "ming-1447-叶宗留起义",
+    "id": 3001399,
     "year": 1447,
     "date": "正统十二年二月—九月",
     "title": "叶宗留聚众劫掠闽浙州县",
@@ -3138,15 +3138,15 @@
       3001395
     ],
     "kind": "point",
-    "eventId": 3001399,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002119
-    ]
+    ],
+    "eventSlug": "ming-1447-叶宗留起义"
   },
   {
-    "id": "ming-1448-deng-maoqi",
+    "id": 3001400,
     "year": 1448,
     "date": "正统十三年四月—十四年二月",
     "title": "邓茂七起事，明军于延平击杀",
@@ -3205,15 +3205,15 @@
       3001399
     ],
     "kind": "point",
-    "eventId": 3001400,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002094
-    ]
+    ],
+    "eventSlug": "ming-1448-deng-maoqi"
   },
   {
-    "id": "ming-1449-beijing-defense",
+    "id": 3001401,
     "year": 1449,
     "date": "正统十四年八月—十月",
     "title": "朱祁钰即位，于谦等守卫北京",
@@ -3270,16 +3270,16 @@
     "afterEventIds": [
       3001402
     ],
-    "eventId": 3001401,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002095,
       7001940
-    ]
+    ],
+    "eventSlug": "ming-1449-beijing-defense"
   },
   {
-    "id": "ming-1449-tumu",
+    "id": 3001402,
     "year": 1449,
     "date": "正统十四年七月—八月壬戌",
     "title": "土木堡战败，朱祁镇被俘",
@@ -3341,16 +3341,16 @@
     "afterEventIds": [
       3001398
     ],
-    "eventId": 3001402,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001939,
       7002091
-    ]
+    ],
+    "eventSlug": "ming-1449-tumu"
   },
   {
-    "id": "ming-1450-beijing-defense-aftermath",
+    "id": 3001403,
     "year": 1450,
     "date": "景泰元年八月丙戌",
     "title": "朱祁镇返京，入居南宫",
@@ -3408,16 +3408,16 @@
       3001401
     ],
     "kind": "point",
-    "eventId": 3001403,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001939,
       7002095
-    ]
+    ],
+    "eventSlug": "ming-1450-beijing-defense-aftermath"
   },
   {
-    "id": "ming-1452-景帝易储",
+    "id": 3001404,
     "year": 1452,
     "date": "景泰三年五月甲午",
     "title": "朱祁钰废朱见深，立朱见济为皇太子",
@@ -3470,15 +3470,15 @@
       3001403
     ],
     "kind": "point",
-    "eventId": 3001404,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002095
-    ]
+    ],
+    "eventSlug": "ming-1452-景帝易储"
   },
   {
-    "id": "ming-1455-苗民起义",
+    "id": 3001405,
     "year": 1455,
     "date": "景泰六年十一月",
     "title": "方瑛受命征讨湖广苗民",
@@ -3534,13 +3534,13 @@
       3001404
     ],
     "kind": "point",
-    "eventId": 3001405,
     "dynastyId": 1000017,
     "periodId": 2000069,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1455-苗民起义"
   },
   {
-    "id": "ming-1457-duomen",
+    "id": 3001406,
     "year": 1457,
     "date": "景泰八年正月壬午—丁亥",
     "title": "石亨、徐有贞等迎朱祁镇复位",
@@ -3596,16 +3596,16 @@
       3001404
     ],
     "kind": "point",
-    "eventId": 3001406,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001939,
       7001940
-    ]
+    ],
+    "eventSlug": "ming-1457-duomen"
   },
   {
-    "id": "ming-1460-曹吉祥谋反前奏",
+    "id": 3001407,
     "year": 1460,
     "date": "天顺四年",
     "title": "曹吉祥谋反前奏",
@@ -3657,16 +3657,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001407,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002049,
       7002048
-    ]
+    ],
+    "eventSlug": "ming-1460-曹吉祥谋反前奏"
   },
   {
-    "id": "ming-1461-cao-qin-mutiny",
+    "id": 3001408,
     "year": 1461,
     "date": "天顺五年七月（1461年）",
     "title": "曹钦在北京举兵攻夺诸门",
@@ -3726,7 +3726,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001408,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
@@ -3737,10 +3736,11 @@
       7002052,
       7002053,
       7002054
-    ]
+    ],
+    "eventSlug": "ming-1461-cao-qin-mutiny"
   },
   {
-    "id": "ming-1466-荆襄流民问题加剧",
+    "id": 3001409,
     "year": 1466,
     "date": "成化二年",
     "title": "荆襄流民问题加剧",
@@ -3790,13 +3790,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001409,
     "dynastyId": 1000017,
     "periodId": 2000069,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1466-荆襄流民问题加剧"
   },
   {
-    "id": "ming-1470-毛里孩侵扰河套",
+    "id": 3001410,
     "year": 1470,
     "date": "成化六年",
     "title": "毛里孩侵扰河套",
@@ -3848,13 +3848,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001410,
     "dynastyId": 1000017,
     "periodId": 2000069,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1470-毛里孩侵扰河套"
   },
   {
-    "id": "ming-1471-jingxiang",
+    "id": 3001411,
     "year": 1471,
     "date": "成化七年前后",
     "title": "荆襄流民安置与郧阳建府",
@@ -3906,15 +3906,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001411,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001941
-    ]
+    ],
+    "eventSlug": "ming-1471-jingxiang"
   },
   {
-    "id": "ming-1473-王越红盐池大捷",
+    "id": 3001412,
     "year": 1473,
     "date": "成化九年",
     "title": "王越红盐池大捷",
@@ -3966,13 +3966,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001412,
     "dynastyId": 1000017,
     "periodId": 2000069,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1473-王越红盐池大捷"
   },
   {
-    "id": "ming-1476-yunyang-prefecture-registration",
+    "id": 3001413,
     "year": 1476,
     "date": "1476年",
     "title": "原杰抚治荆襄与郧阳建置",
@@ -4027,17 +4027,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001413,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002027,
       7002028,
       7002029
-    ]
+    ],
+    "eventSlug": "ming-1476-yunyang-prefecture-registration"
   },
   {
-    "id": "ming-1465-west-factory",
+    "id": 3001414,
     "year": 1477,
     "date": "成化十三年",
     "title": "成化朝设置西厂与厂卫扩张",
@@ -4092,16 +4092,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001414,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001941,
       7002096
-    ]
+    ],
+    "eventSlug": "ming-1465-west-factory"
   },
   {
-    "id": "ming-1479-汪直巡边",
+    "id": 3001415,
     "year": 1479,
     "date": "成化十五年",
     "title": "汪直巡边",
@@ -4153,15 +4153,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001415,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7002096
-    ]
+    ],
+    "eventSlug": "ming-1479-汪直巡边"
   },
   {
-    "id": "ming-1482-成化朝罢西厂",
+    "id": 3001416,
     "year": 1482,
     "date": "成化十八年",
     "title": "成化朝罢西厂",
@@ -4213,16 +4213,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001416,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001941,
       7002096
-    ]
+    ],
+    "eventSlug": "ming-1482-成化朝罢西厂"
   },
   {
-    "id": "ming-1487-弘治朝整顿盐法",
+    "id": 3001417,
     "year": 1487,
     "date": "弘治二年",
     "title": "弘治朝整顿盐法",
@@ -4274,15 +4274,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001417,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001942
-    ]
+    ],
+    "eventSlug": "ming-1487-弘治朝整顿盐法"
   },
   {
-    "id": "ming-1488-hongzhi",
+    "id": 3001418,
     "year": 1488,
     "date": "弘治元年",
     "title": "孝宗即位与弘治朝政局调整",
@@ -4332,15 +4332,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001418,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001942
-    ]
+    ],
+    "eventSlug": "ming-1488-hongzhi"
   },
   {
-    "id": "ming-1490-吐鲁番侵哈密",
+    "id": 3001419,
     "year": 1490,
     "date": "弘治三年",
     "title": "吐鲁番侵哈密",
@@ -4392,15 +4392,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001419,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001942
-    ]
+    ],
+    "eventSlug": "ming-1490-吐鲁番侵哈密"
   },
   {
-    "id": "ming-1497-弘治朝编《大明会典》",
+    "id": 3001420,
     "year": 1497,
     "date": "弘治十年",
     "title": "弘治朝编《大明会典》",
@@ -4451,15 +4451,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001420,
     "dynastyId": 1000017,
     "periodId": 2000069,
     "peopleIds": [
       7001942
-    ]
+    ],
+    "eventSlug": "ming-1497-弘治朝编《大明会典》"
   },
   {
-    "id": "ming-1506-liu-jin",
+    "id": 3001421,
     "year": 1506,
     "date": "正德元年",
     "title": "刘瑾专权",
@@ -4510,16 +4510,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001421,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7002097,
       7002098
-    ]
+    ],
+    "eventSlug": "ming-1506-liu-jin"
   },
   {
-    "id": "ming-1508-刘瑾遣使巡边",
+    "id": 3001422,
     "year": 1508,
     "date": "正德三年",
     "title": "刘瑾遣使巡边",
@@ -4570,15 +4570,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001422,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7002098
-    ]
+    ],
+    "eventSlug": "ming-1508-刘瑾遣使巡边"
   },
   {
-    "id": "ming-1510-an-hua-prince-rebellion",
+    "id": 3001423,
     "year": 1510,
     "date": "正德五年四月庚寅至丙午（1510年）",
     "title": "安化王寘鐇杀官起兵于宁夏",
@@ -4639,7 +4639,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001423,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
@@ -4651,10 +4650,11 @@
       7002060,
       7002061,
       7002062
-    ]
+    ],
+    "eventSlug": "ming-1510-an-hua-prince-rebellion"
   },
   {
-    "id": "ming-1510-liu-jin-death",
+    "id": 3001424,
     "year": 1510,
     "date": "正德五年",
     "title": "刘瑾伏诛",
@@ -4706,16 +4706,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001424,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7002097,
       7002098
-    ]
+    ],
+    "eventSlug": "ming-1510-liu-jin-death"
   },
   {
-    "id": "ming-yarkand-1514-said-khan-founding",
+    "id": 3001425,
     "regimeIds": [
       "yarkand-khanate"
     ],
@@ -4777,7 +4777,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001425,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
@@ -4785,10 +4784,11 @@
       7002005,
       7002006,
       7002007
-    ]
+    ],
+    "eventSlug": "ming-yarkand-1514-said-khan-founding"
   },
   {
-    "id": "ming-1516-王守仁巡抚南赣",
+    "id": 3001426,
     "year": 1516,
     "date": "正德十一年",
     "title": "王守仁巡抚南赣",
@@ -4840,13 +4840,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001426,
     "dynastyId": 1000017,
     "periodId": 2000070,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1516-王守仁巡抚南赣"
   },
   {
-    "id": "ming-1519-ningwang",
+    "id": 3001427,
     "year": 1519,
     "date": "正德十四年六月—八月",
     "title": "宁王宸濠起兵与平定",
@@ -4898,15 +4898,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001427,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001943
-    ]
+    ],
+    "eventSlug": "ming-1519-ningwang"
   },
   {
-    "id": "ming-1521-dali",
+    "id": 3001428,
     "year": 1521,
     "date": "嘉靖元年—三年",
     "title": "大礼议与嘉靖皇权重组",
@@ -4958,15 +4958,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001428,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944
-    ]
+    ],
+    "eventSlug": "ming-1521-dali"
   },
   {
-    "id": "ming-1522-jiajing-accession",
+    "id": 3001429,
     "year": 1522,
     "date": "正德十六年",
     "title": "嘉靖即位",
@@ -5016,15 +5016,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001429,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944
-    ]
+    ],
+    "eventSlug": "ming-1522-jiajing-accession"
   },
   {
-    "id": "ming-1524-大礼议廷杖",
+    "id": 3001430,
     "year": 1524,
     "date": "嘉靖三年",
     "title": "大礼议廷杖",
@@ -5081,16 +5081,16 @@
     "regimeIds": [
       "ming"
     ],
-    "eventId": 3001430,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944,
       7002099
-    ]
+    ],
+    "eventSlug": "ming-1524-大礼议廷杖"
   },
   {
-    "id": "ming-1527-张璁入阁",
+    "id": 3001431,
     "year": 1527,
     "date": "嘉靖六年",
     "title": "张璁入阁",
@@ -5142,15 +5142,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001431,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944
-    ]
+    ],
+    "eventSlug": "ming-1527-张璁入阁"
   },
   {
-    "id": "ming-1533-唐龙之乱",
+    "id": 3001432,
     "year": 1533,
     "date": "嘉靖十二年",
     "title": "唐龙之乱",
@@ -5199,13 +5199,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001432,
     "dynastyId": 1000017,
     "periodId": 2000070,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1533-唐龙之乱"
   },
   {
-    "id": "ming-1538-嘉靖帝南巡",
+    "id": 3001433,
     "year": 1538,
     "date": "嘉靖十七年",
     "title": "嘉靖帝南巡",
@@ -5257,15 +5257,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001433,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944
-    ]
+    ],
+    "eventSlug": "ming-1538-嘉靖帝南巡"
   },
   {
-    "id": "ming-1542-壬寅宫变",
+    "id": 3001434,
     "year": 1542,
     "date": "嘉靖二十一年",
     "title": "壬寅宫变",
@@ -5317,15 +5317,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001434,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944
-    ]
+    ],
+    "eventSlug": "ming-1542-壬寅宫变"
   },
   {
-    "id": "ming-1547-朱纨巡视海道",
+    "id": 3001435,
     "year": 1547,
     "date": "嘉靖二十六年",
     "title": "朱纨巡视海道",
@@ -5377,15 +5377,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001435,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7002100
-    ]
+    ],
+    "eventSlug": "ming-1547-朱纨巡视海道"
   },
   {
-    "id": "ming-1548-zhu-wan",
+    "id": 3001436,
     "year": 1548,
     "date": "嘉靖二十七年",
     "title": "朱纨整饬海禁",
@@ -5436,15 +5436,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001436,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7002100
-    ]
+    ],
+    "eventSlug": "ming-1548-zhu-wan"
   },
   {
-    "id": "ming-1550-gengxu",
+    "id": 3001437,
     "year": 1550,
     "date": "嘉靖二十九年八月",
     "title": "俺答汗兵临北京，庚戌之变",
@@ -5497,15 +5497,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001437,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001945
-    ]
+    ],
+    "eventSlug": "ming-1550-gengxu"
   },
   {
-    "id": "ming-1552-wokou-peak",
+    "id": 3001438,
     "year": 1552,
     "date": "嘉靖三十一年",
     "title": "倭患高峰",
@@ -5566,7 +5566,6 @@
     "regimeIds": [
       "ming"
     ],
-    "eventId": 3001438,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
@@ -5574,10 +5573,11 @@
       7002102,
       7002103,
       7001946
-    ]
+    ],
+    "eventSlug": "ming-1552-wokou-peak"
   },
   {
-    "id": "ming-1555-wokou",
+    "id": 3001439,
     "year": 1555,
     "date": "嘉靖三十四年—1563年",
     "title": "东南倭患高峰与抗倭战争",
@@ -5637,16 +5637,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001439,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001946,
       7001947
-    ]
+    ],
+    "eventSlug": "ming-1555-wokou"
   },
   {
-    "id": "ming-1556-胡宗宪诱降王直",
+    "id": 3001440,
     "year": 1556,
     "date": "嘉靖三十五年",
     "title": "胡宗宪诱降王直",
@@ -5699,15 +5699,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001440,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7002103
-    ]
+    ],
+    "eventSlug": "ming-1556-胡宗宪诱降王直"
   },
   {
-    "id": "ming-1561-qi-jiguang-taizhou-campaign",
+    "id": 3001441,
     "year": 1561,
     "date": "嘉靖四十年五月至六月（1561年）",
     "title": "戚继光在台州九战击退倭寇",
@@ -5766,7 +5766,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001441,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
@@ -5774,10 +5773,11 @@
       7002063,
       7002032,
       7002064
-    ]
+    ],
+    "eventSlug": "ming-1561-qi-jiguang-taizhou-campaign"
   },
   {
-    "id": "ming-1562-yan-song-dismissal",
+    "id": 3001442,
     "year": 1562,
     "date": "1562年（嘉靖四十一年）",
     "title": "严嵩被罢与严世蕃戍边",
@@ -5836,7 +5836,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001442,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
@@ -5847,10 +5846,11 @@
       7001982,
       7001983,
       7001984
-    ]
+    ],
+    "eventSlug": "ming-1562-yan-song-dismissal"
   },
   {
-    "id": "ming-1563-wokou-end",
+    "id": 3001443,
     "year": 1563,
     "date": "隆庆元年",
     "title": "倭患基本平息",
@@ -5902,16 +5902,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001443,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001946,
       7001947
-    ]
+    ],
+    "eventSlug": "ming-1563-wokou-end"
   },
   {
-    "id": "ming-1563-戚继光平定福建倭患",
+    "id": 3001444,
     "year": 1563,
     "date": "嘉靖四十二年",
     "title": "戚继光平定福建倭患",
@@ -5964,15 +5964,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001444,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001946
-    ]
+    ],
+    "eventSlug": "ming-1563-戚继光平定福建倭患"
   },
   {
-    "id": "ming-1566-jiajing-death",
+    "id": 3001445,
     "year": 1566,
     "date": "嘉靖四十五年",
     "title": "嘉靖去世",
@@ -6022,16 +6022,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001445,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944,
       7001948
-    ]
+    ],
+    "eventSlug": "ming-1566-jiajing-death"
   },
   {
-    "id": "ming-1566-海瑞上《治安疏》",
+    "id": 3001446,
     "year": 1566,
     "date": "嘉靖四十五年",
     "title": "海瑞上《治安疏》",
@@ -6083,15 +6083,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001446,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001944
-    ]
+    ],
+    "eventSlug": "ming-1566-海瑞上《治安疏》"
   },
   {
-    "id": "ming-1567-longqing-opening",
+    "id": 3001447,
     "year": 1567,
     "date": "隆庆元年",
     "title": "隆庆开关与月港合法海外贸易",
@@ -6144,15 +6144,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001447,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001948
-    ]
+    ],
+    "eventSlug": "ming-1567-longqing-opening"
   },
   {
-    "id": "ming-1570-把汉那吉降明",
+    "id": 3001448,
     "year": 1570,
     "date": "隆庆四年",
     "title": "把汉那吉降明",
@@ -6205,16 +6205,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001448,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001987,
       7001945
-    ]
+    ],
+    "eventSlug": "ming-1570-把汉那吉降明"
   },
   {
-    "id": "ming-1571-altan-tribute-trade",
+    "id": 3001449,
     "year": 1571,
     "date": "隆庆五年三月—九月",
     "title": "隆庆封俺答为顺义王并开贡市",
@@ -6278,7 +6278,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001449,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
@@ -6290,10 +6289,11 @@
       7001990,
       7001991,
       7001992
-    ]
+    ],
+    "eventSlug": "ming-1571-altan-tribute-trade"
   },
   {
-    "id": "ming-1572-zhangjuzheng",
+    "id": 3001450,
     "year": 1572,
     "date": "万历元年起",
     "title": "张居正辅政与万历初年改革",
@@ -6351,15 +6351,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001450,
     "dynastyId": 1000017,
     "periodId": 2000070,
     "peopleIds": [
       7001949
-    ]
+    ],
+    "eventSlug": "ming-1572-zhangjuzheng"
   },
   {
-    "id": "ming-1573-wanli-accession",
+    "id": 3001451,
     "year": 1573,
     "date": "万历元年",
     "title": "万历即位",
@@ -6409,16 +6409,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001451,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7002104,
       7001949
-    ]
+    ],
+    "eventSlug": "ming-1573-wanli-accession"
   },
   {
-    "id": "ming-1575-俺答封贡后的边境贸易",
+    "id": 3001452,
     "year": 1575,
     "date": "万历三年",
     "title": "俺答封贡后的边境贸易",
@@ -6470,15 +6470,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001452,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001945
-    ]
+    ],
+    "eventSlug": "ming-1575-俺答封贡后的边境贸易"
   },
   {
-    "id": "ming-1578-张居正夺情",
+    "id": 3001453,
     "year": 1578,
     "date": "万历六年",
     "title": "张居正夺情",
@@ -6529,15 +6529,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001453,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001949
-    ]
+    ],
+    "eventSlug": "ming-1578-张居正夺情"
   },
   {
-    "id": "ming-1581-single-whip",
+    "id": 3001454,
     "year": 1581,
     "date": "万历九年前后",
     "title": "一条鞭法在全国推行",
@@ -6588,15 +6588,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001454,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001949
-    ]
+    ],
+    "eventSlug": "ming-1581-single-whip"
   },
   {
-    "id": "ming-1582-zhang-death",
+    "id": 3001455,
     "year": 1582,
     "date": "万历十年",
     "title": "张居正去世",
@@ -6646,16 +6646,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001455,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001949,
       7002104
-    ]
+    ],
+    "eventSlug": "ming-1582-zhang-death"
   },
   {
-    "id": "ming-1583-zhang-purge",
+    "id": 3001456,
     "year": 1583,
     "date": "万历十一年",
     "title": "张居正被追夺",
@@ -6707,16 +6707,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001456,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7002104,
       7001949
-    ]
+    ],
+    "eventSlug": "ming-1583-zhang-purge"
   },
   {
-    "id": "ming-1587-努尔哈赤统一建州",
+    "id": 3001457,
     "year": 1587,
     "date": "万历十五年",
     "title": "努尔哈赤统一建州",
@@ -6768,15 +6768,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001457,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001953
-    ]
+    ],
+    "eventSlug": "ming-1587-努尔哈赤统一建州"
   },
   {
-    "id": "ming-1592-korea",
+    "id": 3001458,
     "year": 1592,
     "date": "万历二十年—二十六年",
     "title": "援朝抗倭战争",
@@ -6829,15 +6829,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001458,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001950
-    ]
+    ],
+    "eventSlug": "ming-1592-korea"
   },
   {
-    "id": "ming-1592-ningxia",
+    "id": 3001459,
     "year": 1592,
     "date": "万历二十年",
     "title": "宁夏哱拜之乱平定",
@@ -6889,15 +6889,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001459,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001950
-    ]
+    ],
+    "eventSlug": "ming-1592-ningxia"
   },
   {
-    "id": "ming-1596-bozhou-start",
+    "id": 3001460,
     "year": 1596,
     "date": "万历二十四年",
     "title": "播州之乱开始",
@@ -6947,15 +6947,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001460,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001951
-    ]
+    ],
+    "eventSlug": "ming-1596-bozhou-start"
   },
   {
-    "id": "ming-1596-万历帝派矿监税使",
+    "id": 3001461,
     "year": 1596,
     "date": "万历二十四年",
     "title": "万历帝派矿监税使",
@@ -7007,15 +7007,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001461,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7002104
-    ]
+    ],
+    "eventSlug": "ming-1596-万历帝派矿监税使"
   },
   {
-    "id": "ming-1599-bozhou",
+    "id": 3001462,
     "year": 1599,
     "date": "万历二十七年—二十八年",
     "title": "播州杨应龙之乱平定与改土归流",
@@ -7067,15 +7067,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001462,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001951
-    ]
+    ],
+    "eventSlug": "ming-1599-bozhou"
   },
   {
-    "id": "ming-1601-苏州织工抗税",
+    "id": 3001463,
     "year": 1601,
     "date": "万历二十九年",
     "title": "苏州织工抗税",
@@ -7125,13 +7125,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001463,
     "dynastyId": 1000017,
     "periodId": 2000071,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1601-苏州织工抗税"
   },
   {
-    "id": "ming-1604-donglin",
+    "id": 3001464,
     "year": 1604,
     "date": "万历三十二年起",
     "title": "东林书院复建与晚明党争公共化",
@@ -7183,15 +7183,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001464,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001952
-    ]
+    ],
+    "eventSlug": "ming-1604-donglin"
   },
   {
-    "id": "ming-1609-徐光启译《几何原本》",
+    "id": 3001465,
     "year": 1609,
     "date": "万历三十七年",
     "title": "徐光启译《几何原本》",
@@ -7242,13 +7242,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001465,
     "dynastyId": 1000017,
     "periodId": 2000071,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "ming-1609-徐光启译《几何原本》"
   },
   {
-    "id": "ming-1615-梃击案",
+    "id": 3001466,
     "year": 1615,
     "date": "万历四十三年",
     "title": "梃击案",
@@ -7300,15 +7300,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001466,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7002106
-    ]
+    ],
+    "eventSlug": "ming-1615-梃击案"
   },
   {
-    "id": "ming-1618-liaodong",
+    "id": 3001467,
     "year": 1618,
     "date": "万历四十六年—天启六年",
     "title": "后金开战、萨尔浒失利与关宁防线形成",
@@ -7367,15 +7367,15 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001467,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7001953
-    ]
+    ],
+    "eventSlug": "ming-1618-liaodong"
   },
   {
-    "id": "ming-1619-saerhu",
+    "id": 3001468,
     "year": 1619,
     "date": "明万历四十七年（1619年）二月至三月",
     "title": "萨尔浒之战",
@@ -7437,16 +7437,16 @@
       "ming",
       "qing"
     ],
-    "eventId": 3001468,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7002105,
       7001953
-    ]
+    ],
+    "eventSlug": "ming-1619-saerhu"
   },
   {
-    "id": "ming-1620-taichang",
+    "id": 3001469,
     "year": 1620,
     "date": "泰昌元年",
     "title": "泰昌帝即位与红丸案",
@@ -7499,16 +7499,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001469,
     "dynastyId": 1000017,
     "periodId": 2000071,
     "peopleIds": [
       7002106,
       7002107
-    ]
+    ],
+    "eventSlug": "ming-1620-taichang"
   },
   {
-    "id": "ming-1621-shenyang-liaoyang-fall",
+    "id": 3001470,
     "year": 1621,
     "date": "天启元年三月至四月（1621年）",
     "title": "后金攻陷沈阳辽阳袁应泰自尽",
@@ -7575,7 +7575,6 @@
       "ming",
       "qing"
     ],
-    "eventId": 3001470,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -7586,10 +7585,11 @@
       7002068,
       7002069,
       7002070
-    ]
+    ],
+    "eventSlug": "ming-1621-shenyang-liaoyang-fall"
   },
   {
-    "id": "ming-1622-guangning",
+    "id": 3001471,
     "year": 1622,
     "date": "明天启二年（1622年）正月",
     "title": "广宁失守",
@@ -7651,17 +7651,17 @@
       "ming",
       "qing"
     ],
-    "eventId": 3001471,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7002108,
       7002065,
       7001953
-    ]
+    ],
+    "eventSlug": "ming-1622-guangning"
   },
   {
-    "id": "ming-1624-wei",
+    "id": 3001472,
     "year": 1624,
     "date": "天启四年—七年",
     "title": "魏忠贤专权与东林相关官员清洗",
@@ -7712,15 +7712,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001472,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001954
-    ]
+    ],
+    "eventSlug": "ming-1624-wei"
   },
   {
-    "id": "ming-1625-donglin-persecution",
+    "id": 3001473,
     "year": 1625,
     "date": "天启五年",
     "title": "东林六君子狱",
@@ -7775,17 +7775,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001473,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001954,
       7002109,
       7002110
-    ]
+    ],
+    "eventSlug": "ming-1625-donglin-persecution"
   },
   {
-    "id": "ming-1626-ningyuan-defense",
+    "id": 3001474,
     "year": 1626,
     "date": "天启六年正月",
     "title": "袁崇焕等在宁远守城解围",
@@ -7848,7 +7848,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001474,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -7860,10 +7859,11 @@
       7001998,
       7001999,
       7002000
-    ]
+    ],
+    "eventSlug": "ming-1626-ningyuan-defense"
   },
   {
-    "id": "ming-1627-chongzhen",
+    "id": 3001475,
     "year": 1627,
     "date": "天启七年八月—十一月",
     "title": "熹宗去世，崇祯帝即位并清理魏忠贤集团",
@@ -7915,16 +7915,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001475,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001954,
       7001956
-    ]
+    ],
+    "eventSlug": "ming-1627-chongzhen"
   },
   {
-    "id": "ming-1628-peasant-war",
+    "id": 3001476,
     "year": 1628,
     "date": "崇祯元年起",
     "title": "陕西饥荒、兵饷危机与农民战争扩展",
@@ -7984,16 +7984,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001476,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001955,
       7001956
-    ]
+    ],
+    "eventSlug": "ming-1628-peasant-war"
   },
   {
-    "id": "ming-1629-yuan-chonghuan-arrested",
+    "id": 3001477,
     "year": 1629,
     "date": "1629年（明崇祯二年）",
     "title": "崇祯帝逮捕袁崇焕，次年西市处决",
@@ -8051,7 +8051,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001477,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -8060,10 +8059,11 @@
       7001994,
       7001995,
       7002024
-    ]
+    ],
+    "eventSlug": "ming-1629-yuan-chonghuan-arrested"
   },
   {
-    "id": "ming-1630-yuan-death",
+    "id": 3001478,
     "year": 1630,
     "date": "崇祯三年",
     "title": "袁崇焕被处决",
@@ -8115,16 +8115,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001478,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001993,
       7001956
-    ]
+    ],
+    "eventSlug": "ming-1630-yuan-death"
   },
   {
-    "id": "ming-1635-li-zicheng",
+    "id": 3001479,
     "year": 1635,
     "date": "崇祯八年",
     "title": "李自成突围车厢峡",
@@ -8176,16 +8176,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001479,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001955,
       7002111
-    ]
+    ],
+    "eventSlug": "ming-1635-li-zicheng"
   },
   {
-    "id": "ming-1640-yang-sichang",
+    "id": 3001480,
     "year": 1637,
     "date": "崇祯十年—十三年（1637—1640年）",
     "title": "杨嗣昌督师",
@@ -8245,17 +8245,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001480,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7002112,
       7001955,
       7001968
-    ]
+    ],
+    "eventSlug": "ming-1640-yang-sichang"
   },
   {
-    "id": "ming-1640-李自成入河南",
+    "id": 3001481,
     "year": 1640,
     "date": "崇祯十三年",
     "title": "李自成入河南",
@@ -8307,15 +8307,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001481,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001955
-    ]
+    ],
+    "eventSlug": "ming-1640-李自成入河南"
   },
   {
-    "id": "ming-1641-fuwang",
+    "id": 3001482,
     "year": 1641,
     "date": "崇祯十四年",
     "title": "李自成破洛阳杀福王",
@@ -8368,16 +8368,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001482,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001955,
       7002113
-    ]
+    ],
+    "eventSlug": "ming-1641-fuwang"
   },
   {
-    "id": "ming-1642-songjin",
+    "id": 3001483,
     "year": 1641,
     "date": "明崇祯十四年至十五年、清崇德六年至七年（1641—1642年）",
     "title": "松锦之战",
@@ -8443,17 +8443,17 @@
       "ming",
       "qing"
     ],
-    "eventId": 3001483,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7002114,
       7001960,
       7001995
-    ]
+    ],
+    "eventSlug": "ming-1642-songjin"
   },
   {
-    "id": "ming-1643-li-zicheng-xianyang-capture",
+    "id": 3001484,
     "year": 1643,
     "date": "崇祯十六年十月壬申（1643年）",
     "title": "李自成攻占西安并控制秦王府",
@@ -8512,7 +8512,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001484,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -8522,10 +8521,11 @@
       7002073,
       7002074,
       7002075
-    ]
+    ],
+    "eventSlug": "ming-1643-li-zicheng-xianyang-capture"
   },
   {
-    "id": "ming-1644-beijing",
+    "id": 3001485,
     "year": 1644,
     "date": "崇祯十七年三月",
     "title": "李自成攻入北京与崇祯帝自尽",
@@ -8579,16 +8579,16 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001485,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001955,
       7001956
-    ]
+    ],
+    "eventSlug": "ming-1644-beijing"
   },
   {
-    "id": "ming-1644-hongguang",
+    "id": 3001486,
     "year": 1644,
     "date": "弘光元年五月",
     "title": "福王在南京即位，弘光政权建立",
@@ -8640,15 +8640,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001486,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001957
-    ]
+    ],
+    "eventSlug": "ming-1644-hongguang"
   },
   {
-    "id": "ming-1644-shanhaiguan",
+    "id": 3001487,
     "year": 1644,
     "date": "崇祯十七年四月",
     "title": "山海关之战与清军进入关内",
@@ -8703,17 +8703,17 @@
       "certainty": "confirmed"
     },
     "afterEventIds": [],
-    "eventId": 3001487,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001955,
       7001961,
       7001962
-    ]
+    ],
+    "eventSlug": "ming-1644-shanhaiguan"
   },
   {
-    "id": "ming-1644-zhang-xianzhong-great-xi",
+    "id": 3001488,
     "year": 1644,
     "date": "1644年",
     "title": "张献忠在成都建大西",
@@ -8766,15 +8766,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001488,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001968
-    ]
+    ],
+    "eventSlug": "ming-1644-zhang-xianzhong-great-xi"
   },
   {
-    "id": "ming-1645-jiangsu-qianzang",
+    "id": 3001489,
     "year": 1645,
     "date": "弘光元年",
     "title": "江阴守城与嘉定三屠",
@@ -8826,16 +8826,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001489,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7002115,
       7001933
-    ]
+    ],
+    "eventSlug": "ming-1645-jiangsu-qianzang"
   },
   {
-    "id": "ming-1645-southern-ming-longwu",
+    "id": 3001490,
     "year": 1645,
     "date": "1645年",
     "title": "唐王在福州即位为隆武帝",
@@ -8889,16 +8889,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001490,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001963,
       7001964
-    ]
+    ],
+    "eventSlug": "ming-1645-southern-ming-longwu"
   },
   {
-    "id": "ming-1645-yangzhou-fall-shi-kefa",
+    "id": 3001491,
     "year": 1645,
     "date": "弘光元年四月二十四日至二十五日（1645年）",
     "title": "多铎攻陷扬州并杀史可法",
@@ -8957,7 +8957,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001491,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -8967,10 +8966,11 @@
       7002078,
       7002079,
       7002080
-    ]
+    ],
+    "eventSlug": "ming-1645-yangzhou-fall-shi-kefa"
   },
   {
-    "id": "ming-lu-regency-1645-shaoxing-regency",
+    "id": 3001492,
     "regimeIds": [
       "lu-regency"
     ],
@@ -9034,7 +9034,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001492,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -9044,10 +9043,11 @@
       7002011,
       7002012,
       7002013
-    ]
+    ],
+    "eventSlug": "ming-lu-regency-1645-shaoxing-regency"
   },
   {
-    "id": "ming-1646-隆武帝被俘杀",
+    "id": 3001493,
     "year": 1646,
     "date": "隆武二年",
     "title": "隆武帝被俘杀",
@@ -9099,15 +9099,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001493,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001963
-    ]
+    ],
+    "eventSlug": "ming-1646-隆武帝被俘杀"
   },
   {
-    "id": "ming-shaowu-1646-guangzhou-enthronement",
+    "id": 3001494,
     "regimeIds": [
       "shaowu-court"
     ],
@@ -9168,7 +9168,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001494,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -9177,10 +9176,11 @@
       7002016,
       7002017,
       7002018
-    ]
+    ],
+    "eventSlug": "ming-shaowu-1646-guangzhou-enthronement"
   },
   {
-    "id": "ming-1648-李成栋叛清复明",
+    "id": 3001495,
     "year": 1648,
     "date": "南明永历二年、清顺治五年（1648年）四月至八月",
     "title": "李成栋在广东归附永历政权",
@@ -9243,15 +9243,15 @@
       "ming",
       "qing"
     ],
-    "eventId": 3001495,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001934
-    ]
+    ],
+    "eventSlug": "ming-1648-李成栋叛清复明"
   },
   {
-    "id": "ming-1650-桂林失守",
+    "id": 3001496,
     "year": 1650,
     "date": "永历四年",
     "title": "桂林失守",
@@ -9304,15 +9304,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001496,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001934
-    ]
+    ],
+    "eventSlug": "ming-1650-桂林失守"
   },
   {
-    "id": "ming-1652-southern-ming-li-dingguo",
+    "id": 3001497,
     "year": 1652,
     "date": "1652年",
     "title": "李定国两厥名王振兴永历",
@@ -9368,7 +9368,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001497,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -9376,10 +9375,11 @@
       7001934,
       7001966,
       7001967
-    ]
+    ],
+    "eventSlug": "ming-1652-southern-ming-li-dingguo"
   },
   {
-    "id": "ming-1654-孙可望与李定国矛盾",
+    "id": 3001498,
     "year": 1654,
     "date": "永历八年",
     "title": "孙可望与李定国矛盾",
@@ -9432,17 +9432,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001498,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7002272,
       7001965,
       7001934
-    ]
+    ],
+    "eventSlug": "ming-1654-孙可望与李定国矛盾"
   },
   {
-    "id": "ming-1659-永历帝入缅甸",
+    "id": 3001499,
     "year": 1659,
     "date": "永历十三年",
     "title": "永历帝入缅甸",
@@ -9495,16 +9495,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3001499,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
       7001934,
       7001965
-    ]
+    ],
+    "eventSlug": "ming-1659-永历帝入缅甸"
   },
   {
-    "id": "ming-1661-zheng-chenggong-taiwan-siege",
+    "id": 3001500,
     "year": 1661,
     "date": "永历十五年四月初一（公历1661年）登陆起围，永历十五年十二月初三（公历1662年）荷兰投降",
     "title": "郑成功登陆鹿耳门并围困台湾城",
@@ -9563,7 +9563,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3001500,
     "dynastyId": 1000017,
     "periodId": 2000072,
     "peopleIds": [
@@ -9571,6 +9570,7 @@
       7002082,
       7002083,
       7002084
-    ]
+    ],
+    "eventSlug": "ming-1661-zheng-chenggong-taiwan-siege"
   }
 ]

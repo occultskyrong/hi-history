@@ -132,7 +132,7 @@ for (const [dynastyId, data] of shardData) {
   for (const [personId, person] of Object.entries(data.people)) {
     if (!globalPeopleById.has(personId)) globalPeopleById.set(personId, []);
     globalPeopleById.get(personId).push({ person, dynastyId });
-    const intId = person?.profile?.personId;
+    const intId = person?.profile?.id;
     if (Number.isInteger(intId)) {
       if (!globalPeopleByIntId.has(intId)) globalPeopleByIntId.set(intId, []);
       globalPeopleByIntId.get(intId).push({ person, dynastyId });
@@ -263,7 +263,7 @@ for (const [personId, candidates] of globalPeopleById) {
       const exactActor = action.processTitle === process?.title
         && action.date === subevent?.date
         && action.title === subevent?.title
-        && subevent?.actorActions?.some((item) => (item.personId === person?.profile?.personId || item.personId === personId)
+        && subevent?.actorActions?.some((item) => (item.personId === person?.profile?.id || item.personId === Number(personId))
           && item.role === action.role && item.action === action.action && item.result === action.result);
       if (exactActor) continue;
       currentDynastyId = dynastyId;

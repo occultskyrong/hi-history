@@ -1,14 +1,14 @@
 {
-  "completion-jin-1141-shaoxing-5b8b-9ad8-5b97": {
+  "7001548": {
     "profile": {
-      "id": "completion-jin-1141-shaoxing-5b8b-9ad8-5b97",
+      "id": 7001548,
       "name": "宋高宗",
       "period": "金",
       "identity": "金时期政治、军事或社会事件参与者",
       "bio": "宋高宗在本库金时间线中参与绍兴和议形成宋金边界等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在“绍兴和议形成宋金边界”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7001548,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "completion-jin-1141-shaoxing-5b8b-9ad8-5b97"
     },
     "detail": {
       "id": "completion-jin-1141-shaoxing-5b8b-9ad8-5b97",
@@ -42,7 +42,7 @@
     },
     "story": [
       {
-        "id": "song-1130-liu-yu-qi-enthroned",
+        "id": 3001103,
         "year": 1130,
         "date": "1130年七月",
         "temporal": {
@@ -128,16 +128,16 @@
       3001103
     ]
   },
-  "fan-zhongyan": {
+  "7001549": {
     "profile": {
-      "id": "fan-zhongyan",
+      "id": 7001549,
       "name": "范仲淹",
       "period": "北宋",
       "identity": "士大夫 · 边臣 · 参知政事",
       "bio": "北宋政治家与文学家，是庆历改革的核心执政者之一，亦长期参与西北边防和地方治理。",
       "arc": "他的故事线从地方实践和边防经验进入中央改革，又因政治联盟松动而外任。",
-      "personId": 7001549,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "fan-zhongyan"
     },
     "detail": {
       "id": "fan-zhongyan",
@@ -172,7 +172,7 @@
     },
     "story": [
       {
-        "id": "song-1043-qingli",
+        "id": 3001070,
         "year": 1043,
         "date": "庆历三年—五年",
         "temporal": {
@@ -206,7 +206,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1044-heyi",
+        "id": 3001071,
         "year": 1044,
         "date": "庆历四年 · 秋冬",
         "temporal": {
@@ -259,16 +259,16 @@
       3001071
     ]
   },
-  "wang-anshi": {
+  "7001550": {
     "profile": {
-      "id": "wang-anshi",
+      "id": 7001550,
       "name": "王安石",
       "period": "北宋",
       "identity": "宰相 · 变法主持者",
       "bio": "宋神宗朝宰相，主持熙宁新法，试图通过财政、役法和基层组织改革增强国家能力。",
       "arc": "从地方治理经验、入朝陈政到主持新法并两度罢相，他的故事线贯穿制度设计与执行争议。",
-      "personId": 7001550,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wang-anshi"
     },
     "detail": {
       "id": "wang-anshi",
@@ -304,7 +304,7 @@
     },
     "story": [
       {
-        "id": "song-1069-qingmiaofa",
+        "id": 3001075,
         "year": 1069,
         "date": "熙宁二年·九月",
         "temporal": {
@@ -340,7 +340,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1069-reforms",
+        "id": 3001076,
         "year": 1069,
         "date": "熙宁二年起",
         "temporal": {
@@ -381,7 +381,7 @@
         "processCount": 8
       },
       {
-        "id": "song-1071-mianyifa",
+        "id": 3001077,
         "year": 1071,
         "date": "熙宁四年·正月",
         "temporal": {
@@ -417,7 +417,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1072-shiyi-law",
+        "id": 3001132,
         "year": 1072,
         "date": "熙宁五年（1072）",
         "temporal": {
@@ -453,7 +453,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1074-wanganshi-baixing",
+        "id": 3001078,
         "year": 1074,
         "date": "熙宁七年·四月",
         "temporal": {
@@ -571,9 +571,9 @@
       3001078
     ]
   },
-  "zhao-ji": {
+  "7001551": {
     "profile": {
-      "id": "zhao-ji",
+      "id": 7001551,
       "name": "赵佶",
       "otherNames": [
         "宋徽宗"
@@ -582,8 +582,8 @@
       "identity": "宋徽宗 · 太上皇",
       "bio": "北宋第八位皇帝，在位后期联金灭辽并遭金军南侵；靖康中与钦宗一同被押北去。",
       "arc": "从宫廷艺术与制度营造，到内外政策失衡、禅位和被俘，他的故事线连接北宋末政局与靖康崩解。",
-      "personId": 7001551,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhao-ji"
     },
     "detail": {
       "id": "zhao-ji",
@@ -618,7 +618,7 @@
     },
     "story": [
       {
-        "id": "song-1100-huizong-accession",
+        "id": 3001088,
         "year": 1100,
         "date": "元符三年（1100年）",
         "temporal": {
@@ -653,7 +653,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -699,7 +699,7 @@
         ]
       },
       {
-        "id": "song-1111-huashigang",
+        "id": 3001090,
         "year": 1111,
         "date": "政和元年—宣和二年（1111—1120）",
         "temporal": {
@@ -742,7 +742,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1120-haishang",
+        "id": 3001091,
         "year": 1115,
         "date": "宣和二年 · 冬",
         "temporal": {
@@ -787,7 +787,7 @@
         "processCount": 6
       },
       {
-        "id": "song-1120-fangla",
+        "id": 3001093,
         "year": 1120,
         "date": "宣和二年·十月—宣和三年八月",
         "temporal": {
@@ -826,7 +826,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1125-jin-first-siege",
+        "id": 3001094,
         "year": 1125,
         "date": "宋宣和七年至靖康元年（1125—1126年）",
         "temporal": {
@@ -876,7 +876,7 @@
         ]
       },
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -933,7 +933,7 @@
         "processCount": 9
       },
       {
-        "id": "song-1127-jingkang-zhi-bian",
+        "id": 3001098,
         "year": 1127,
         "date": "靖康二年",
         "temporal": {
@@ -1111,9 +1111,9 @@
       3001098
     ]
   },
-  "zhao-huan": {
+  "7001552": {
     "profile": {
-      "id": "zhao-huan",
+      "id": 7001552,
       "name": "赵桓",
       "otherNames": [
         "宋钦宗"
@@ -1122,8 +1122,8 @@
       "identity": "宋钦宗 · 靖康被俘皇帝",
       "bio": "徽宗长子，金军首次南下时受禅即位；在开封守御、议和与再围城中执政，靖康二年被俘北去。",
       "arc": "他的短暂在位几乎完全处于战争危机中，从接位、守城和议和反复，最终走向中央政权被整体俘获。",
-      "personId": 7001552,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhao-huan"
     },
     "detail": {
       "id": "zhao-huan",
@@ -1158,7 +1158,7 @@
     },
     "story": [
       {
-        "id": "song-1120-haishang",
+        "id": 3001091,
         "year": 1115,
         "date": "宣和二年 · 冬",
         "temporal": {
@@ -1203,7 +1203,7 @@
         "processCount": 6
       },
       {
-        "id": "song-1125-jin-first-siege",
+        "id": 3001094,
         "year": 1125,
         "date": "宋宣和七年至靖康元年（1125—1126年）",
         "temporal": {
@@ -1253,7 +1253,7 @@
         ]
       },
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -1310,7 +1310,7 @@
         "processCount": 9
       },
       {
-        "id": "song-1126-kaifeng-shouwei",
+        "id": 3001096,
         "year": 1126,
         "date": "靖康元年·正月—十一月",
         "temporal": {
@@ -1347,7 +1347,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1127-jingkang-zhi-bian",
+        "id": 3001098,
         "year": 1127,
         "date": "靖康二年",
         "temporal": {
@@ -1522,9 +1522,9 @@
       3001098
     ]
   },
-  "zhao-gou": {
+  "7001553": {
     "profile": {
-      "id": "zhao-gou",
+      "id": 7001553,
       "name": "赵构",
       "otherNames": [
         "宋高宗"
@@ -1533,8 +1533,8 @@
       "identity": "康王 · 宋高宗",
       "bio": "徽宗第九子，靖康后在应天府即位，重建宋廷并逐步形成以临安为中心的南宋政权。",
       "arc": "他的故事从幸免被俘、流徙重建朝廷，到绍兴和议与收回大将兵权，始终围绕生存、恢复和皇权控制。",
-      "personId": 7001553,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhao-gou"
     },
     "detail": {
       "id": "zhao-gou",
@@ -1569,7 +1569,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -1626,7 +1626,7 @@
         "processCount": 9
       },
       {
-        "id": "song-1127-gaozong",
+        "id": 3001097,
         "year": 1127,
         "date": "建炎元年 · 五月",
         "temporal": {
@@ -1661,7 +1661,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1127-jingkang-zhi-bian",
+        "id": 3001098,
         "year": 1127,
         "date": "靖康二年",
         "temporal": {
@@ -1702,7 +1702,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1129-miaoliu",
+        "id": 3001100,
         "year": 1129,
         "date": "建炎三年 · 三月",
         "temporal": {
@@ -1741,7 +1741,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1130-jianyan-tongjing",
+        "id": 3001102,
         "year": 1130,
         "date": "建炎四年",
         "temporal": {
@@ -1777,7 +1777,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1134-xiangyang",
+        "id": 3001104,
         "year": 1134,
         "date": "绍兴四年 · 春夏",
         "temporal": {
@@ -1814,7 +1814,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1138-linan",
+        "id": 3001106,
         "year": 1138,
         "date": "绍兴八年 ·",
         "temporal": {
@@ -1850,7 +1850,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1140-yancheng",
+        "id": 3001107,
         "year": 1140,
         "date": "绍兴十年 · 夏秋",
         "temporal": {
@@ -1887,7 +1887,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1140-zhuxianzhen",
+        "id": 3001108,
         "year": 1140,
         "date": "绍兴十年·七—八月",
         "temporal": {
@@ -1924,7 +1924,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1141-shaoxing",
+        "id": 3001109,
         "year": 1140,
         "date": "绍兴十一年（岳飞遇害折合公历1142年初）",
         "temporal": {
@@ -1967,7 +1967,7 @@
         "processCount": 6
       },
       {
-        "id": "song-1142-yuefei-siqiu",
+        "id": 3001110,
         "year": 1142,
         "date": "绍兴十一年·腊月（1142年1月）",
         "temporal": {
@@ -2005,7 +2005,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1162-gaozong-cedes-to-xiaozong",
+        "id": 3001112,
         "year": 1162,
         "date": "1162年（绍兴三十二年）",
         "temporal": {
@@ -2183,16 +2183,16 @@
       3001112
     ]
   },
-  "yue-fei": {
+  "7001554": {
     "profile": {
-      "id": "yue-fei",
+      "id": 7001554,
       "name": "岳飞",
       "period": "南宋",
       "identity": "抗金将领 · 枢密副使",
       "bio": "南宋初年将领，组织所部参与收复襄阳、河南等战事；绍兴和议前被收兵权并遇害。",
       "arc": "从地方武装整合为朝廷主力，到北伐、撤军、被捕和身后平反，他的故事线同时关联军事能力与中央军权政治。",
-      "personId": 7001554,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "yue-fei"
     },
     "detail": {
       "id": "yue-fei",
@@ -2228,7 +2228,7 @@
     },
     "story": [
       {
-        "id": "song-1134-xiangyang",
+        "id": 3001104,
         "year": 1134,
         "date": "绍兴四年 · 春夏",
         "temporal": {
@@ -2265,7 +2265,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1135-yangmiao",
+        "id": 3001105,
         "year": 1135,
         "date": "绍兴五年·六月",
         "temporal": {
@@ -2302,7 +2302,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1140-yancheng",
+        "id": 3001107,
         "year": 1140,
         "date": "绍兴十年 · 夏秋",
         "temporal": {
@@ -2339,7 +2339,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1140-zhuxianzhen",
+        "id": 3001108,
         "year": 1140,
         "date": "绍兴十年·七—八月",
         "temporal": {
@@ -2376,7 +2376,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1141-shaoxing",
+        "id": 3001109,
         "year": 1140,
         "date": "绍兴十一年（岳飞遇害折合公历1142年初）",
         "temporal": {
@@ -2419,7 +2419,7 @@
         "processCount": 6
       },
       {
-        "id": "song-1142-yuefei-siqiu",
+        "id": 3001110,
         "year": 1142,
         "date": "绍兴十一年·腊月（1142年1月）",
         "temporal": {
@@ -2548,16 +2548,16 @@
       3001110
     ]
   },
-  "han-shizhong": {
+  "7001555": {
     "profile": {
-      "id": "han-shizhong",
+      "id": 7001555,
       "name": "韩世忠",
       "period": "南宋",
       "identity": "南宋初年将领",
       "bio": "出身行伍，南渡时期长期统兵，在黄天荡等战事中发挥水陆军作用，后来被收回兵权。",
       "arc": "他的故事从西北军伍到沿江统帅，在黄天荡牵制金军，也见证中央逐步结束大将独立统兵。",
-      "personId": 7001555,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "han-shizhong"
     },
     "detail": {
       "id": "han-shizhong",
@@ -2592,7 +2592,7 @@
     },
     "story": [
       {
-        "id": "song-1129-miaoliu",
+        "id": 3001100,
         "year": 1129,
         "date": "建炎三年 · 三月",
         "temporal": {
@@ -2631,7 +2631,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1141-shaoxing",
+        "id": 3001109,
         "year": 1140,
         "date": "绍兴十一年（岳飞遇害折合公历1142年初）",
         "temporal": {
@@ -2767,9 +2767,9 @@
       3001109
     ]
   },
-  "liang-shi": {
+  "7001556": {
     "profile": {
-      "id": "liang-shi",
+      "id": 7001556,
       "name": "梁氏",
       "otherNames": [
         "梁红玉（后世通称）"
@@ -2778,8 +2778,8 @@
       "identity": "韩世忠之妻 · 黄天荡参战者",
       "bio": "韩世忠之妻，正史以“梁氏”或“梁夫人”称之；《宋史》记黄天荡战事中亲执桴鼓。",
       "arc": "她的可证故事线集中在军中经历与黄天荡击鼓；“梁红玉”及更多战场细节多见后世叙事。",
-      "personId": 7001556,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "liang-shi"
     },
     "detail": {
       "id": "liang-shi",
@@ -2845,9 +2845,9 @@
     ],
     "storyEventIds": []
   },
-  "wanyan-zongbi": {
+  "7001557": {
     "profile": {
-      "id": "wanyan-zongbi",
+      "id": 7001557,
       "name": "完颜宗弼",
       "otherNames": [
         "金兀术"
@@ -2856,8 +2856,8 @@
       "identity": "金朝宗室将领 · 都元帅",
       "bio": "金太祖之子，长期参与灭辽、攻宋和宋金议和；1130年北撤时在黄天荡与韩世忠部相持后脱离。",
       "arc": "从金初扩张、深入江南到后期主导对宋战争与和议，他的故事线跨越战场推进和边界重建。",
-      "personId": 7001557,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wanyan-zongbi"
     },
     "detail": {
       "id": "wanyan-zongbi",
@@ -2892,7 +2892,7 @@
     },
     "story": [
       {
-        "id": "song-1130-fuping",
+        "id": 3001101,
         "year": 1130,
         "date": "建炎四年·九月",
         "temporal": {
@@ -2969,16 +2969,16 @@
       3001101
     ]
   },
-  "yu-yunwen": {
+  "7001558": {
     "profile": {
-      "id": "yu-yunwen",
+      "id": 7001558,
       "name": "虞允文",
       "period": "南宋",
       "identity": "文臣 · 采石督战者 · 宰相",
       "bio": "南宋文臣，绍兴三十一年奉命劳军，在采石临时整合守军阻止金军渡江，后来进入枢密与宰相职位。",
       "arc": "从文臣、使者到采石临战组织者，再到中央执政，他的故事说明一次战场行动不能概括其全部政治生涯。",
-      "personId": 7001558,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "yu-yunwen"
     },
     "detail": {
       "id": "yu-yunwen",
@@ -3014,7 +3014,7 @@
     },
     "story": [
       {
-        "id": "song-1161-wanyanliang-beifa",
+        "id": 3001111,
         "year": 1161,
         "date": "绍兴三十一年·九月—十一月",
         "temporal": {
@@ -3068,9 +3068,9 @@
       3001111
     ]
   },
-  "wanyan-liang": {
+  "7001559": {
     "profile": {
-      "id": "wanyan-liang",
+      "id": 7001559,
       "name": "完颜亮",
       "otherNames": [
         "海陵王"
@@ -3079,8 +3079,8 @@
       "identity": "金朝皇帝 · 南侵统帅",
       "bio": "金朝皇帝，在位期间迁都燕京并强化中央控制；1161年大举南侵，渡江受阻后在军中被杀。",
       "arc": "从夺位、迁都与集权，到倾国南征和兵变身亡，他的故事线连接金朝内部政治与采石前后的宋金战局。",
-      "personId": 7001559,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wanyan-liang"
     },
     "detail": {
       "id": "wanyan-liang",
@@ -3115,7 +3115,7 @@
     },
     "story": [
       {
-        "id": "song-1161-wanyanliang-beifa",
+        "id": 3001111,
         "year": 1161,
         "date": "绍兴三十一年·九月—十一月",
         "temporal": {
@@ -3189,9 +3189,9 @@
       3001111
     ]
   },
-  "zhao-bing": {
+  "7001560": {
     "profile": {
-      "id": "zhao-bing",
+      "id": 7001560,
       "name": "赵昺",
       "otherNames": [
         "宋少帝"
@@ -3200,8 +3200,8 @@
       "identity": "流亡朝廷皇帝",
       "bio": "宋度宗幼子，临安出降后随宗室南撤，1278年即位，1279年崖山战败时由陆秀夫负抱投海。",
       "arc": "他的短暂生命几乎全部处于流亡政权中，从宗室南撤、即位到崖山终局，反映皇位象征与战争组织高度集中。",
-      "personId": 7001560,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhao-bing"
     },
     "detail": {
       "id": "zhao-bing",
@@ -3255,16 +3255,16 @@
     ],
     "storyEventIds": []
   },
-  "zhang-shijie": {
+  "7001561": {
     "profile": {
-      "id": "zhang-shijie",
+      "id": 7001561,
       "name": "张世杰",
       "period": "南宋末",
       "identity": "流亡宋军统帅",
       "bio": "南宋末武将，临安出降后参与护送并拥立二王，在福建、广东沿海组织水军，崖山战败后撤离并遇风覆舟。",
       "arc": "从淮军将领到流亡朝廷主要统帅，他的故事线贯穿福州拥立、海上转移、崖山布阵与最后撤退。",
-      "personId": 7001561,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhang-shijie"
     },
     "detail": {
       "id": "zhang-shijie",
@@ -3298,7 +3298,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -3359,16 +3359,16 @@
       3001131
     ]
   },
-  "zhang-hongfan": {
+  "7001562": {
     "profile": {
-      "id": "zhang-hongfan",
+      "id": 7001562,
       "name": "张弘范",
       "period": "元—南宋末",
       "identity": "元军将领 · 崖山主帅",
       "bio": "元朝汉军将领，参与襄樊和江南战争，1279年率军进攻崖山并击败流亡宋军。",
       "arc": "从元军将领到崖山主帅，他的故事线连接蒙古—元军队中的汉军体系、南征和宋元鼎革。",
-      "personId": 7001562,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhang-hongfan"
     },
     "detail": {
       "id": "zhang-hongfan",
@@ -3426,16 +3426,16 @@
     ],
     "storyEventIds": []
   },
-  "wen-tianxiang": {
+  "7001563": {
     "profile": {
-      "id": "wen-tianxiang",
+      "id": 7001563,
       "name": "文天祥",
       "period": "南宋末",
       "identity": "状元 · 宰相 · 抗元领袖",
       "bio": "南宋末年官员，临安危急时组织勤王，出使元营被拘后逃脱，在东南继续抵抗，兵败被俘后拒绝投降。",
       "arc": "从文官、使者到流亡战争组织者，他的故事越过临安出降，并在被俘后的选择中延续。",
-      "personId": 7001563,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wen-tianxiang"
     },
     "detail": {
       "id": "wen-tianxiang",
@@ -3470,7 +3470,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -3531,16 +3531,16 @@
       3001131
     ]
   },
-  "lu-xiufu": {
+  "7001564": {
     "profile": {
-      "id": "lu-xiufu",
+      "id": 7001564,
       "name": "陆秀夫",
       "period": "南宋末",
       "identity": "左丞相 · 流亡朝廷官员",
       "bio": "南宋末官员，临安出降后护送宗室南撤，在崖山维持流亡朝廷，战败时负幼帝投海。",
       "arc": "他的故事从文官进入流亡政治核心，最终与南宋最后一个皇帝共同结束于崖山。",
-      "personId": 7001564,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "lu-xiufu"
     },
     "detail": {
       "id": "lu-xiufu",
@@ -3574,7 +3574,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -3639,16 +3639,16 @@
       3001131
     ]
   },
-  "li-gang": {
+  "7001565": {
     "profile": {
-      "id": "li-gang",
+      "id": 7001565,
       "name": "李纲",
       "period": "北宋末—南宋初",
       "identity": "尚书右丞 · 京城防御使 · 宰相",
       "bio": "北宋末文臣，第一次开封围城时反对迁避并组织守城，随后在和战政策反复中多次被罢复。",
       "arc": "从第一次开封守御、反对割让三镇，到南宋初短暂入相，他的人物线呈现战时决策、舆论与皇权之间的紧张。",
-      "personId": 7001565,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "li-gang"
     },
     "detail": {
       "id": "li-gang",
@@ -3684,7 +3684,7 @@
     },
     "story": [
       {
-        "id": "song-1125-jin-first-siege",
+        "id": 3001094,
         "year": 1125,
         "date": "宋宣和七年至靖康元年（1125—1126年）",
         "temporal": {
@@ -3734,7 +3734,7 @@
         ]
       },
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -3791,7 +3791,7 @@
         "processCount": 9
       },
       {
-        "id": "song-1126-kaifeng-shouwei",
+        "id": 3001096,
         "year": 1126,
         "date": "靖康元年·正月—十一月",
         "temporal": {
@@ -3828,7 +3828,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1127-jingkang-zhi-bian",
+        "id": 3001098,
         "year": 1127,
         "date": "靖康二年",
         "temporal": {
@@ -3952,16 +3952,16 @@
       3001098
     ]
   },
-  "zhong-shidao": {
+  "7001566": {
     "profile": {
-      "id": "zhong-shidao",
+      "id": 7001566,
       "name": "种师道",
       "period": "北宋末",
       "identity": "西军将领 · 河北河东宣抚使",
       "bio": "北宋西军老将，第一次开封围城期间率勤王军入援，并参与京师和河北、河东防务。",
       "arc": "他的晚年集中于靖康危机：由西北边将转为京师倚重的勤王统帅，却未能获得持续统一的战场指挥权。",
-      "personId": 7001566,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhong-shidao"
     },
     "detail": {
       "id": "zhong-shidao",
@@ -3996,7 +3996,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -4103,16 +4103,16 @@
       3001095
     ]
   },
-  "yao-pingzhong": {
+  "7001567": {
     "profile": {
-      "id": "yao-pingzhong",
+      "id": 7001567,
       "name": "姚平仲",
       "period": "北宋末",
       "identity": "宋军将领 · 夜袭金营指挥者",
       "bio": "出身西北将门，靖康元年奉命率军夜袭金营，行动失败后离开军中。",
       "arc": "他在本站的核心节点是第一次围城中的夜袭：一次未经充分协调的军事行动改变了李纲去留和议和节奏。",
-      "personId": 7001567,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "yao-pingzhong"
     },
     "detail": {
       "id": "yao-pingzhong",
@@ -4146,7 +4146,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -4253,16 +4253,16 @@
       3001095
     ]
   },
-  "zhang-xiaochun": {
+  "7001568": {
     "profile": {
-      "id": "zhang-xiaochun",
+      "id": 7001568,
       "name": "张孝纯",
       "period": "北宋末—金初",
       "identity": "太原知府 · 守城官员",
       "bio": "太原长期被围期间主持地方守御，靖康元年九月城破后被金军俘获。",
       "arc": "他的故事集中于太原围城：在外援屡败、粮援断绝的情况下维持州府，最终随城陷落。",
-      "personId": 7001568,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhang-xiaochun"
     },
     "detail": {
       "id": "zhang-xiaochun",
@@ -4296,7 +4296,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -4403,16 +4403,16 @@
       3001095
     ]
   },
-  "wang-bing": {
+  "7001569": {
     "profile": {
-      "id": "wang-bing",
+      "id": 7001569,
       "name": "王禀",
       "period": "北宋末",
       "identity": "太原副都总管 · 守城将领",
       "bio": "靖康时期参与太原守城，城破后战死。",
       "arc": "他的故事线是一条守城军人的末路：从长期抗击围城到外援断绝、太原陷落。",
-      "personId": 7001569,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wang-bing"
     },
     "detail": {
       "id": "wang-bing",
@@ -4446,7 +4446,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -4553,16 +4553,16 @@
       3001095
     ]
   },
-  "zhang-shuye": {
+  "7001570": {
     "profile": {
-      "id": "zhang-shuye",
+      "id": 7001570,
       "name": "张叔夜",
       "period": "北宋末",
       "identity": "南道都总管 · 勤王将领",
       "bio": "第二次开封围城时率军入援，城破后随钦宗被拘，北迁途中去世。",
       "arc": "从地方平乱与军政任职，到率最后一批成建制勤王军进入开封、劝阻钦宗出城，他的故事线贯穿北宋中央的最后阶段。",
-      "personId": 7001570,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhang-shuye"
     },
     "detail": {
       "id": "zhang-shuye",
@@ -4598,7 +4598,7 @@
     },
     "story": [
       {
-        "id": "song-1121-songjiang",
+        "id": 3001092,
         "year": 1119,
         "date": "宣和元年—三年（1119—1121）",
         "temporal": {
@@ -4640,7 +4640,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -4788,16 +4788,16 @@
       3001095
     ]
   },
-  "li-ruoshui": {
+  "7001571": {
     "profile": {
-      "id": "li-ruoshui",
+      "id": 7001571,
       "name": "李若水",
       "period": "北宋末",
       "identity": "吏部侍郎 · 钦宗随臣",
       "bio": "靖康末随钦宗进入金营，拒绝接受废帝和改立安排，最终被杀。",
       "arc": "他的人物线集中于北宋皇权被废的瞬间：由议和随臣转为公开抗拒金方政治处置的死节者。",
-      "personId": 7001571,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "li-ruoshui"
     },
     "detail": {
       "id": "li-ruoshui",
@@ -4832,7 +4832,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -4949,16 +4949,16 @@
       3001095
     ]
   },
-  "zhang-bangchang": {
+  "7001572": {
     "profile": {
-      "id": "zhang-bangchang",
+      "id": 7001572,
       "name": "张邦昌",
       "period": "北宋末—楚",
       "identity": "北宋宰相 · 大楚皇帝",
       "bio": "北宋末宰相，靖康时曾入金营为质；开封失守后在金军压力下接受帝号建立“大楚”。",
       "arc": "从议和官员、人质到被扶立的异姓君主，再到归还政权，他的故事线处在亡国责任、胁迫和政治选择的交界。",
-      "personId": 7001572,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhang-bangchang"
     },
     "detail": {
       "id": "zhang-bangchang",
@@ -4993,7 +4993,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -5110,9 +5110,9 @@
       3001095
     ]
   },
-  "wanyan-zongwang": {
+  "7001573": {
     "profile": {
-      "id": "wanyan-zongwang",
+      "id": 7001573,
       "name": "完颜宗望",
       "otherNames": [
         "斡离不"
@@ -5121,8 +5121,8 @@
       "identity": "金宗室将领 · 东路军统帅",
       "bio": "金太祖之子，灭辽后统率东路军两次南下，直接参与两次围攻开封与北宋中央处置。",
       "arc": "从灭辽战场转向对宋战争，他的主线连接河北推进、第一次议和撤军、第二次合围和皇室处置。",
-      "personId": 7001573,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wanyan-zongwang"
     },
     "detail": {
       "id": "wanyan-zongwang",
@@ -5156,7 +5156,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -5213,7 +5213,7 @@
         "processCount": 9
       },
       {
-        "id": "song-1126-kaifeng-shouwei",
+        "id": 3001096,
         "year": 1126,
         "date": "靖康元年·正月—十一月",
         "temporal": {
@@ -5250,7 +5250,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1127-jingkang-zhi-bian",
+        "id": 3001098,
         "year": 1127,
         "date": "靖康二年",
         "temporal": {
@@ -5373,9 +5373,9 @@
       3001098
     ]
   },
-  "wanyan-zonghan": {
+  "7001574": {
     "profile": {
-      "id": "wanyan-zonghan",
+      "id": 7001574,
       "name": "完颜宗翰",
       "otherNames": [
         "粘罕"
@@ -5384,8 +5384,8 @@
       "identity": "金宗室将领 · 西路军统帅",
       "bio": "金初重要统帅，率西路军长期围攻太原，城破后南下与东路军合围开封。",
       "arc": "他的故事线从太原战场延伸到青城金营，连接外围防线瓦解、两路合围和北宋中央被处置。",
-      "personId": 7001574,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wanyan-zonghan"
     },
     "detail": {
       "id": "wanyan-zonghan",
@@ -5419,7 +5419,7 @@
     },
     "story": [
       {
-        "id": "song-1127-jingkang",
+        "id": 3001095,
         "year": 1125,
         "date": "宣和七年末—靖康二年春（1125—1127）",
         "temporal": {
@@ -5476,7 +5476,7 @@
         "processCount": 9
       },
       {
-        "id": "song-1127-jingkang-zhi-bian",
+        "id": 3001098,
         "year": 1127,
         "date": "靖康二年",
         "temporal": {
@@ -5598,16 +5598,16 @@
       3001098
     ]
   },
-  "wang-xiaobo": {
+  "7001575": {
     "profile": {
-      "id": "wang-xiaobo",
+      "id": 7001575,
       "name": "王小波",
       "period": "北宋",
       "identity": "四川起事首领",
       "bio": "青神民。淳化四年在四川聚众起事，活动扩展至彭山、邛州等地；与官军交战受伤后死亡，部众由李顺继续统领。",
       "arc": "史料对他起事前经历记载极少；可核对的故事线集中在青神聚众、提出均平诉求、跨县扩张与战死这几个节点。",
-      "personId": 7001575,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "wang-xiaobo"
     },
     "detail": {
       "id": "wang-xiaobo",
@@ -5640,7 +5640,7 @@
     },
     "story": [
       {
-        "id": "song-0993-wang-xiaobo-li-shun",
+        "id": 3001061,
         "year": 993,
         "date": "淳化四年—至道元年（993—995）",
         "temporal": {
@@ -5700,16 +5700,16 @@
       3001061
     ]
   },
-  "li-shun": {
+  "7001576": {
     "profile": {
-      "id": "li-shun",
+      "id": 7001576,
       "name": "李顺",
       "period": "北宋",
       "identity": "四川起事继任首领",
       "bio": "王小波妻弟。王小波死后接续统领部众，攻占成都并建立军政号令；宋军收复成都后，关于他的最终结局存在不同记载。",
       "arc": "从王小波部众中的参与者到继任首领、占领成都，再到宋军反攻后的去向争议，他的故事线展示地方起事如何从县域扩展为区域危机。",
-      "personId": 7001576,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "li-shun"
     },
     "detail": {
       "id": "li-shun",
@@ -5743,7 +5743,7 @@
     },
     "story": [
       {
-        "id": "song-0993-wang-xiaobo-li-shun",
+        "id": 3001061,
         "year": 993,
         "date": "淳化四年—至道元年（993—995）",
         "temporal": {
@@ -5803,9 +5803,9 @@
       3001061
     ]
   },
-  "li-yuanhao": {
+  "7001577": {
     "profile": {
-      "id": "li-yuanhao",
+      "id": 7001577,
       "name": "李元昊",
       "otherNames": [
         "西夏景宗"
@@ -5814,8 +5814,8 @@
       "identity": "西夏建立者 · 夏景宗",
       "bio": "党项首领，继承夏州势力后扩张领地、建立蕃汉制度与文字，1038 年称帝建国，推动宋夏关系进入战争阶段。",
       "arc": "从继承部族势力、扩张河西，到称帝建制和与宋议和，他的故事线体现边疆政权的制度化与名分博弈。",
-      "personId": 7001577,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "li-yuanhao"
     },
     "detail": {
       "id": "li-yuanhao",
@@ -5850,7 +5850,7 @@
     },
     "story": [
       {
-        "id": "song-1038-xixia",
+        "id": 3001069,
         "year": 1038,
         "date": "宝元元年 · 十月",
         "temporal": {
@@ -5888,7 +5888,7 @@
         "kind": "point"
       },
       {
-        "id": "western-xia-1041-haoshuichuan",
+        "id": 3001141,
         "year": 1041,
         "date": "1041年",
         "temporal": {
@@ -5931,7 +5931,7 @@
         ]
       },
       {
-        "id": "song-1044-heyi",
+        "id": 3001071,
         "year": 1044,
         "date": "庆历四年 · 秋冬",
         "temporal": {
@@ -6005,9 +6005,9 @@
       3001071
     ]
   },
-  "sima-guang": {
+  "7001578": {
     "profile": {
-      "id": "sima-guang",
+      "id": 7001578,
       "name": "司马光",
       "otherNames": [
         "司马温公"
@@ -6016,8 +6016,8 @@
       "identity": "史家 · 宰相 · 元祐执政者",
       "bio": "北宋士大夫与史家，元祐初入相，主持对熙宁、元丰法令和人事的重新检讨；其政治生涯与《资治通鉴》编纂不能互相替代。",
       "arc": "从地方官、谏官到元祐宰相，他的故事线横跨皇位继承、史学实践和新旧法争论。",
-      "personId": 7001578,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "sima-guang"
     },
     "detail": {
       "id": "sima-guang",
@@ -6053,7 +6053,7 @@
     },
     "story": [
       {
-        "id": "song-1063-puyi",
+        "id": 3001073,
         "year": 1063,
         "date": "嘉祐八年—治平元年（1063—1067）",
         "temporal": {
@@ -6096,7 +6096,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1085-zhezong-accession-regency",
+        "id": 3001080,
         "year": 1085,
         "date": "1085年（元丰八年、元祐元年）",
         "temporal": {
@@ -6134,7 +6134,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1086-gaotaihou-reverses-new-laws",
+        "id": 3001081,
         "year": 1086,
         "date": "1086年",
         "temporal": {
@@ -6172,7 +6172,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1086-yuan-you",
+        "id": 3001082,
         "year": 1086,
         "date": "元祐元年 · 九月起",
         "temporal": {
@@ -6210,7 +6210,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1094-shaosheng",
+        "id": 3001086,
         "year": 1094,
         "date": "绍圣元年·四月",
         "temporal": {
@@ -6247,7 +6247,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -6333,9 +6333,9 @@
       3001089
     ]
   },
-  "zhao-shen": {
+  "7001579": {
     "profile": {
-      "id": "zhao-shen",
+      "id": 7001579,
       "name": "赵昚",
       "otherNames": [
         "宋孝宗"
@@ -6344,8 +6344,8 @@
       "identity": "南宋皇帝 · 隆兴北伐决策者",
       "bio": "高宗养子与继承人，1162 年即位后尝试恢复中原，任用张浚北伐，符离失利后转入隆兴和议。",
       "arc": "从被选为宗室继承人、承接高宗体制，到恢复尝试和边界妥协，他的故事线体现南宋皇权的进取与约束。",
-      "personId": 7001579,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhao-shen"
     },
     "detail": {
       "id": "zhao-shen",
@@ -6380,7 +6380,7 @@
     },
     "story": [
       {
-        "id": "song-1162-gaozong-cedes-to-xiaozong",
+        "id": 3001112,
         "year": 1162,
         "date": "1162年（绍兴三十二年）",
         "temporal": {
@@ -6427,7 +6427,7 @@
         ]
       },
       {
-        "id": "song-1163-longxing",
+        "id": 3001113,
         "year": 1163,
         "date": "隆兴元年—二年",
         "temporal": {
@@ -6470,7 +6470,7 @@
         "processCount": 6
       },
       {
-        "id": "song-1175-chunxi-zhizhi",
+        "id": 3001114,
         "year": 1175,
         "date": "淳熙二年—淳熙十六年（1175—1189）",
         "temporal": {
@@ -6510,7 +6510,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -6658,16 +6658,16 @@
       3001118
     ]
   },
-  "zhang-jun": {
+  "7001580": {
     "profile": {
-      "id": "zhang-jun",
+      "id": 7001580,
       "name": "张浚",
       "period": "南宋",
       "identity": "宰相 · 都督江淮军马",
       "bio": "南宋初年文臣，长期主张恢复，参与建炎军政重建；孝宗朝再任都督，主持隆兴北伐，符离失利后退居。",
       "arc": "从靖康、建炎时期的勤王与边防，到绍兴失势、隆兴复出和北伐受挫，他的故事线贯穿文臣统军的制度难题。",
-      "personId": 7001580,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "zhang-jun"
     },
     "detail": {
       "id": "zhang-jun",
@@ -6703,7 +6703,7 @@
     },
     "story": [
       {
-        "id": "song-1130-fuping",
+        "id": 3001101,
         "year": 1130,
         "date": "建炎四年·九月",
         "temporal": {
@@ -6741,7 +6741,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1163-longxing",
+        "id": 3001113,
         "year": 1163,
         "date": "隆兴元年—二年",
         "temporal": {
@@ -6863,16 +6863,16 @@
       3001113
     ]
   },
-  "han-tuozhou": {
+  "7001581": {
     "profile": {
-      "id": "han-tuozhou",
+      "id": 7001581,
       "name": "韩侂胄",
       "period": "南宋",
       "identity": "外戚权臣 · 开禧北伐主持者",
       "bio": "宁宗朝外戚权臣，参与拥立宁宗并长期掌握中枢，借恢复议题和岳飞追封强化政治合法性，最终发动开禧北伐。",
       "arc": "从拥立功臣、内批用事到权力集中和北伐失败，他的故事线展示南宋后期权臣政治如何与边疆战争相互放大。",
-      "personId": 7001581,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "han-tuozhou"
     },
     "detail": {
       "id": "han-tuozhou",
@@ -6908,7 +6908,7 @@
     },
     "story": [
       {
-        "id": "song-1190-qingyuan-party-ban",
+        "id": 3001116,
         "year": 1190,
         "date": "庆元元年—庆元三年（1190—1192）",
         "temporal": {
@@ -6950,7 +6950,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -6995,7 +6995,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1206-kaixi",
+        "id": 3001119,
         "year": 1206,
         "date": "开禧二年 · 夏秋",
         "temporal": {
@@ -7041,7 +7041,7 @@
         ]
       },
       {
-        "id": "song-1207-shimiyuan-quanxian",
+        "id": 3001120,
         "year": 1207,
         "date": "开禧三年·十一月",
         "temporal": {
@@ -7078,7 +7078,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1208-jiading-peace",
+        "id": 3001121,
         "year": 1208,
         "date": "嘉定元年",
         "temporal": {
@@ -7153,9 +7153,9 @@
       3001121
     ]
   },
-  "genghis-khan": {
+  "7001582": {
     "profile": {
-      "id": "genghis-khan",
+      "id": 7001582,
       "name": "成吉思汗",
       "otherNames": [
         "铁木真"
@@ -7164,8 +7164,8 @@
       "identity": "蒙古帝国创建者",
       "bio": "蒙古部族首领，统一草原并建立蒙古帝国，先后攻西夏、金等政权；其扩张在 1211、1227 等节点改变宋代北方环境。",
       "arc": "从部族联合、称汗到跨区域征服和继承安排，他的故事线在宋代时间轴上主要作为外部压力，而非宋朝统治者传记。",
-      "personId": 7001582,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "genghis-khan"
     },
     "detail": {
       "id": "genghis-khan",
@@ -7200,7 +7200,7 @@
     },
     "story": [
       {
-        "id": "jin-1211-mongol-war",
+        "id": 3001222,
         "year": 1211,
         "date": "1211年",
         "temporal": {
@@ -7244,7 +7244,7 @@
         ]
       },
       {
-        "id": "song-1227-xixia-fall",
+        "id": 3001122,
         "year": 1227,
         "date": "宝庆三年 · 六月",
         "temporal": {
@@ -7313,16 +7313,16 @@
       3001122
     ]
   },
-  "meng-gong": {
+  "7001583": {
     "profile": {
-      "id": "meng-gong",
+      "id": 7001583,
       "name": "孟珙",
       "period": "南宋",
       "identity": "南宋将领 · 蔡州攻城与荆襄防务统帅",
       "bio": "南宋将领，出身赵方军中，长期经营荆襄；1234 年与蒙古军合围蔡州，金亡后又承担襄阳、江陵和长江上游防务。",
       "arc": "从随父守枣阳、抗金成长，到蔡州灭金和重建荆襄防线，他的故事线连接宋金战争尾声与宋蒙直接对峙。",
-      "personId": 7001583,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "meng-gong"
     },
     "detail": {
       "id": "meng-gong",
@@ -7357,7 +7357,7 @@
     },
     "story": [
       {
-        "id": "song-1233-lianmeng-miejin",
+        "id": 3001123,
         "year": 1233,
         "date": "绍定六年·十月",
         "temporal": {
@@ -7399,16 +7399,16 @@
       3001123
     ]
   },
-  "jia-sidao": {
+  "7001584": {
     "profile": {
-      "id": "jia-sidao",
+      "id": 7001584,
       "name": "贾似道",
       "period": "南宋末",
       "identity": "宰相 · 鄂州战事与末期中枢权臣",
       "bio": "理宗、度宗时期长期执政，1259 年鄂州围城后以和议与“解围”功扩大权力，后期控制军政信息并影响襄阳援救。",
       "arc": "从外戚近臣、地方与中枢升迁，到鄂州声望、隐匿和议和襄阳失守，他的故事线展示末期中枢权力与边防危机的耦合。",
-      "personId": 7001584,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "jia-sidao"
     },
     "detail": {
       "id": "jia-sidao",
@@ -7444,7 +7444,7 @@
     },
     "story": [
       {
-        "id": "song-1258-jia-shidao-quanxian",
+        "id": 3001127,
         "year": 1258,
         "date": "宝祐六年—开庆元年（1258—1259）",
         "temporal": {
@@ -7485,7 +7485,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1259-ezhou",
+        "id": 3001128,
         "year": 1259,
         "date": "开庆元年 · 十一月",
         "temporal": {
@@ -7522,7 +7522,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1275-dingjiazhou",
+        "id": 3001130,
         "year": 1275,
         "date": "德祐元年·二月",
         "temporal": {
@@ -7573,9 +7573,9 @@
       3001130
     ]
   },
-  "mengge": {
+  "7001585": {
     "profile": {
-      "id": "mengge",
+      "id": 7001585,
       "name": "蒙哥",
       "otherNames": [
         "蒙哥汗"
@@ -7584,8 +7584,8 @@
       "identity": "蒙古大汗 · 南征统帅",
       "bio": "窝阔台之后的蒙古大汗，整合宗王并发动对宋全面进攻，1259 年在合州钓鱼城战事期间去世，蒙古军遂撤离鄂州。",
       "arc": "他的故事线从蒙古帝位继承与帝国整合，进入以四川、荆湖和淮东为多线的南征；其死亡改变宋蒙战争节奏。",
-      "personId": 7001585,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "mengge"
     },
     "detail": {
       "id": "mengge",
@@ -7620,7 +7620,7 @@
     },
     "story": [
       {
-        "id": "song-1253-dali-mongol-conquest",
+        "id": 3001126,
         "year": 1253,
         "date": "1253年",
         "temporal": {
@@ -7658,7 +7658,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1259-ezhou",
+        "id": 3001128,
         "year": 1259,
         "date": "开庆元年 · 十一月",
         "temporal": {
@@ -7715,16 +7715,16 @@
       3001128
     ]
   },
-  "lv-wenhuan": {
+  "7001586": {
     "profile": {
-      "id": "lv-wenhuan",
+      "id": 7001586,
       "name": "吕文焕",
       "period": "南宋—元",
       "identity": "襄阳守将 · 降元将领",
       "bio": "吕文德之弟，长期守襄阳；在元军长期围困、援绝城困后出降，成为元军攻宋的重要向导与政治资源。",
       "arc": "从南宋边将、守襄阳到城破降元，他的故事线连接地方军政家族、中央援救失灵与元军善用降将。",
-      "personId": 7001586,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "lv-wenhuan"
     },
     "detail": {
       "id": "lv-wenhuan",
@@ -7759,7 +7759,7 @@
     },
     "story": [
       {
-        "id": "song-1268-xiangyang",
+        "id": 3001129,
         "year": 1268,
         "date": "咸淳四年—十年",
         "temporal": {
@@ -7815,16 +7815,16 @@
       3001129
     ]
   },
-  "a-shu": {
+  "7001587": {
     "profile": {
-      "id": "a-shu",
+      "id": 7001587,
       "name": "阿术",
       "period": "蒙古—元",
       "identity": "蒙古宗王将领 · 襄阳围困统帅",
       "bio": "兀良合台之子，蒙古—元将领，参与西南、两淮和襄阳方向战争，以堡垒、炮具和水陆封锁推进襄阳长期围困。",
       "arc": "从西南征战、两淮作战到经营汉水堡垒，他的故事线体现蒙古军队如何把机动战转成工程和后勤战争。",
-      "personId": 7001587,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "a-shu"
     },
     "detail": {
       "id": "a-shu",
@@ -7859,7 +7859,7 @@
     },
     "story": [
       {
-        "id": "song-1268-xiangyang",
+        "id": 3001129,
         "year": 1268,
         "date": "咸淳四年—十年",
         "temporal": {
@@ -7907,9 +7907,9 @@
       3001129
     ]
   },
-  "kublai": {
+  "7001588": {
     "profile": {
-      "id": "kublai",
+      "id": 7001588,
       "name": "忽必烈",
       "otherNames": [
         "元世祖"
@@ -7918,8 +7918,8 @@
       "identity": "蒙古大汗 · 元世祖",
       "bio": "拖雷之子，1260 年即大汗位后在汉地建立更制度化的统治，1271 年定国号大元，并继续推进灭宋战争。",
       "arc": "从宗王、汉地统帅到大汗与元世祖，他的故事线连接蒙古帝国继承、汉地制度和宋元战争。",
-      "personId": 7001588,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "kublai"
     },
     "detail": {
       "id": "kublai",
@@ -7954,7 +7954,7 @@
     },
     "story": [
       {
-        "id": "song-1253-dali-mongol-conquest",
+        "id": 3001126,
         "year": 1253,
         "date": "1253年",
         "temporal": {
@@ -8031,16 +8031,16 @@
       3001126
     ]
   },
-  "corpus-6bb5-601d-5e73": {
+  "7001589": {
     "profile": {
-      "id": "corpus-6bb5-601d-5e73",
+      "id": 7001589,
       "name": "段思平",
       "period": "宋",
       "identity": "大理国、建国、云南相关人物",
       "bio": "段思平参与“段思平建大理国”等事件。",
       "arc": "937年参与“段思平建大理国”。",
-      "personId": 7001589,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-6bb5-601d-5e73"
     },
     "detail": {
       "id": "corpus-6bb5-601d-5e73",
@@ -8064,7 +8064,7 @@
     },
     "story": [
       {
-        "id": "song-0937-dali-duan-siping",
+        "id": 3001047,
         "year": 937,
         "date": "937年",
         "temporal": {
@@ -8106,16 +8106,16 @@
       3001047
     ]
   },
-  "corpus-9ad8-6607-6cf0": {
+  "7001590": {
     "profile": {
-      "id": "corpus-9ad8-6607-6cf0",
+      "id": 7001590,
       "name": "高昇泰",
       "period": "宋",
       "identity": "大理国、高氏、政权更替相关人物",
       "bio": "高昇泰参与“高昇泰夺段氏政权建大中国”、“高泰明奉段正淳复国”等事件。",
       "arc": "从1094年的“高昇泰夺段氏政权建大中国”延伸到1096年的“高泰明奉段正淳复国”。",
-      "personId": 7001590,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-9ad8-6607-6cf0"
     },
     "detail": {
       "id": "corpus-9ad8-6607-6cf0",
@@ -8145,7 +8145,7 @@
     },
     "story": [
       {
-        "id": "song-1094-dali-gao-shengtai",
+        "id": 3001085,
         "year": 1094,
         "date": "1094年",
         "temporal": {
@@ -8182,7 +8182,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1096-dali-duan-zhengchun",
+        "id": 3001087,
         "year": 1096,
         "date": "1096年",
         "temporal": {
@@ -8240,16 +8240,16 @@
       3001087
     ]
   },
-  "corpus-6bb5-6b63-660e": {
+  "7001591": {
     "profile": {
-      "id": "corpus-6bb5-6b63-660e",
+      "id": 7001591,
       "name": "段正明",
       "period": "宋",
       "identity": "大理国、高氏、政权更替相关人物",
       "bio": "段正明参与“高昇泰夺段氏政权建大中国”等事件。",
       "arc": "1094年参与“高昇泰夺段氏政权建大中国”。",
-      "personId": 7001591,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-6bb5-6b63-660e"
     },
     "detail": {
       "id": "corpus-6bb5-6b63-660e",
@@ -8273,7 +8273,7 @@
     },
     "story": [
       {
-        "id": "song-1094-dali-gao-shengtai",
+        "id": 3001085,
         "year": 1094,
         "date": "1094年",
         "temporal": {
@@ -8321,16 +8321,16 @@
       3001085
     ]
   },
-  "corpus-9ad8-6cf0-660e": {
+  "7001592": {
     "profile": {
-      "id": "corpus-9ad8-6cf0-660e",
+      "id": 7001592,
       "name": "高泰明",
       "period": "宋",
       "identity": "大理国、段氏复国、高氏相关人物",
       "bio": "高泰明参与“高泰明奉段正淳复国”等事件。",
       "arc": "1096年参与“高泰明奉段正淳复国”。",
-      "personId": 7001592,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-9ad8-6cf0-660e"
     },
     "detail": {
       "id": "corpus-9ad8-6cf0-660e",
@@ -8354,7 +8354,7 @@
     },
     "story": [
       {
-        "id": "song-1096-dali-duan-zhengchun",
+        "id": 3001087,
         "year": 1096,
         "date": "1096年",
         "temporal": {
@@ -8407,16 +8407,16 @@
       3001087
     ]
   },
-  "corpus-6bb5-6b63-6df3": {
+  "7001593": {
     "profile": {
-      "id": "corpus-6bb5-6b63-6df3",
+      "id": 7001593,
       "name": "段正淳",
       "period": "宋",
       "identity": "大理国、段氏复国、高氏相关人物",
       "bio": "段正淳参与“高泰明奉段正淳复国”等事件。",
       "arc": "1096年参与“高泰明奉段正淳复国”。",
-      "personId": 7001593,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-6bb5-6b63-6df3"
     },
     "detail": {
       "id": "corpus-6bb5-6b63-6df3",
@@ -8440,7 +8440,7 @@
     },
     "story": [
       {
-        "id": "song-1096-dali-duan-zhengchun",
+        "id": 3001087,
         "year": 1096,
         "date": "1096年",
         "temporal": {
@@ -8493,16 +8493,16 @@
       3001087
     ]
   },
-  "corpus-6bb5-5174-667a": {
+  "7001594": {
     "profile": {
-      "id": "corpus-6bb5-5174-667a",
+      "id": 7001594,
       "name": "段兴智",
       "period": "宋",
       "identity": "大理国、蒙古征服、云南相关人物",
       "bio": "段兴智参与“蒙古军破大理段氏降服”等事件。",
       "arc": "1253年参与“蒙古军破大理段氏降服”。",
-      "personId": 7001594,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-6bb5-5174-667a"
     },
     "detail": {
       "id": "corpus-6bb5-5174-667a",
@@ -8526,7 +8526,7 @@
     },
     "story": [
       {
-        "id": "song-1253-dali-mongol-conquest",
+        "id": 3001126,
         "year": 1253,
         "date": "1253年",
         "temporal": {
@@ -8579,16 +8579,16 @@
       3001126
     ]
   },
-  "corpus-5b8b-771f-5b97": {
+  "7001595": {
     "profile": {
-      "id": "corpus-5b8b-771f-5b97",
+      "id": 7001595,
       "name": "宋真宗",
       "period": "宋",
       "identity": "六谷蕃部、边防授职、宋夏关系相关人物",
       "bio": "宋真宗参与“宋授潘罗支朔方节度使，六谷部受命联宋制党项”、“宋仁宗即位与刘太后摄政”等事件。",
       "arc": "从1003年的“宋授潘罗支朔方节度使，六谷部受命联宋制党项”延伸到1022年的“宋仁宗即位与刘太后摄政”。",
-      "personId": 7001595,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-771f-5b97"
     },
     "detail": {
       "id": "corpus-5b8b-771f-5b97",
@@ -8618,7 +8618,7 @@
     },
     "story": [
       {
-        "id": "song-1003-six-valleys-pan-luozhi-appointed",
+        "id": 3001063,
         "year": 1003,
         "date": "1003年二月",
         "temporal": {
@@ -8659,7 +8659,7 @@
         ]
       },
       {
-        "id": "song-1022-renzong-accession-liu-regency",
+        "id": 3001067,
         "year": 1022,
         "date": "乾兴元年",
         "temporal": {
@@ -8734,16 +8734,16 @@
       3001067
     ]
   },
-  "corpus-5b8b-4ec1-5b97": {
+  "7001596": {
     "profile": {
-      "id": "corpus-5b8b-4ec1-5b97",
+      "id": 7001596,
       "name": "宋仁宗",
       "period": "宋",
       "identity": "皇位继承、摄政、北宋政治相关人物",
       "bio": "宋仁宗参与“宋仁宗即位与刘太后摄政”等事件。",
       "arc": "1022年参与“宋仁宗即位与刘太后摄政”。",
-      "personId": 7001596,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-4ec1-5b97"
     },
     "detail": {
       "id": "corpus-5b8b-4ec1-5b97",
@@ -8767,7 +8767,7 @@
     },
     "story": [
       {
-        "id": "song-1022-renzong-accession-liu-regency",
+        "id": 3001067,
         "year": 1022,
         "date": "乾兴元年",
         "temporal": {
@@ -8833,16 +8833,16 @@
       3001067
     ]
   },
-  "corpus-5218-592a-540e": {
+  "7001597": {
     "profile": {
-      "id": "corpus-5218-592a-540e",
+      "id": 7001597,
       "name": "刘太后",
       "period": "宋",
       "identity": "皇位继承、摄政、北宋政治相关人物",
       "bio": "刘太后参与“宋仁宗即位与刘太后摄政”等事件。",
       "arc": "1022年参与“宋仁宗即位与刘太后摄政”。",
-      "personId": 7001597,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5218-592a-540e"
     },
     "detail": {
       "id": "corpus-5218-592a-540e",
@@ -8866,7 +8866,7 @@
     },
     "story": [
       {
-        "id": "song-1022-renzong-accession-liu-regency",
+        "id": 3001067,
         "year": 1022,
         "date": "乾兴元年",
         "temporal": {
@@ -8932,16 +8932,16 @@
       3001067
     ]
   },
-  "corpus-4e01-8c13": {
+  "7001598": {
     "profile": {
-      "id": "corpus-4e01-8c13",
+      "id": 7001598,
       "name": "丁谓",
       "period": "宋",
       "identity": "皇位继承、摄政、北宋政治相关人物",
       "bio": "丁谓参与“宋仁宗即位与刘太后摄政”等事件。",
       "arc": "1022年参与“宋仁宗即位与刘太后摄政”。",
-      "personId": 7001598,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-4e01-8c13"
     },
     "detail": {
       "id": "corpus-4e01-8c13",
@@ -8965,7 +8965,7 @@
     },
     "story": [
       {
-        "id": "song-1022-renzong-accession-liu-regency",
+        "id": 3001067,
         "year": 1022,
         "date": "乾兴元年",
         "temporal": {
@@ -9031,16 +9031,16 @@
       3001067
     ]
   },
-  "corpus-738b-66fe": {
+  "7001599": {
     "profile": {
-      "id": "corpus-738b-66fe",
+      "id": 7001599,
       "name": "王曾",
       "period": "宋",
       "identity": "皇位继承、摄政、北宋政治相关人物",
       "bio": "王曾参与“宋仁宗即位与刘太后摄政”等事件。",
       "arc": "1022年参与“宋仁宗即位与刘太后摄政”。",
-      "personId": 7001599,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-738b-66fe"
     },
     "detail": {
       "id": "corpus-738b-66fe",
@@ -9064,7 +9064,7 @@
     },
     "story": [
       {
-        "id": "song-1022-renzong-accession-liu-regency",
+        "id": 3001067,
         "year": 1022,
         "date": "乾兴元年",
         "temporal": {
@@ -9130,16 +9130,16 @@
       3001067
     ]
   },
-  "corpus-5b8b-54f2-5b97": {
+  "7001600": {
     "profile": {
-      "id": "corpus-5b8b-54f2-5b97",
+      "id": 7001600,
       "name": "宋哲宗",
       "period": "宋",
       "identity": "元祐政治、亲政、党争相关人物",
       "bio": "宋哲宗参与“宋哲宗亲政与元祐政治转向”等事件。",
       "arc": "1093年参与“宋哲宗亲政与元祐政治转向”。",
-      "personId": 7001600,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-54f2-5b97"
     },
     "detail": {
       "id": "corpus-5b8b-54f2-5b97",
@@ -9164,7 +9164,7 @@
     },
     "story": [
       {
-        "id": "song-1093-gaotaihou-death-zhezong-rule",
+        "id": 3001083,
         "year": 1093,
         "date": "1093年",
         "temporal": {
@@ -9209,7 +9209,7 @@
         ]
       },
       {
-        "id": "song-1093-zhezong-personal-rule",
+        "id": 3001084,
         "year": 1093,
         "date": "1093—1094年（元祐八年至绍圣元年）",
         "temporal": {
@@ -9270,16 +9270,16 @@
       3001084
     ]
   },
-  "corpus-9ad8-592a-540e": {
+  "7001601": {
     "profile": {
-      "id": "corpus-9ad8-592a-540e",
+      "id": 7001601,
       "name": "高太后",
       "period": "宋",
       "identity": "北宋继承、太后临朝、元祐政治相关人物",
       "bio": "高太后参与“宋哲宗即位，高太后临朝听政”、“高太后垂帘与罢新法诏”、“宋哲宗亲政与元祐政治转向”、“高太后崩与哲宗开始亲政”等事件。",
       "arc": "从1085年的“宋哲宗即位，高太后临朝听政”延伸到1093年的“高太后崩与哲宗开始亲政”。",
-      "personId": 7001601,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-9ad8-592a-540e"
     },
     "detail": {
       "id": "corpus-9ad8-592a-540e",
@@ -9319,7 +9319,7 @@
     },
     "story": [
       {
-        "id": "song-1085-zhezong-accession-regency",
+        "id": 3001080,
         "year": 1085,
         "date": "1085年（元丰八年、元祐元年）",
         "temporal": {
@@ -9357,7 +9357,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1086-gaotaihou-reverses-new-laws",
+        "id": 3001081,
         "year": 1086,
         "date": "1086年",
         "temporal": {
@@ -9395,7 +9395,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1086-yuan-you",
+        "id": 3001082,
         "year": 1086,
         "date": "元祐元年 · 九月起",
         "temporal": {
@@ -9433,7 +9433,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1093-gaotaihou-death-zhezong-rule",
+        "id": 3001083,
         "year": 1093,
         "date": "1093年",
         "temporal": {
@@ -9478,7 +9478,7 @@
         ]
       },
       {
-        "id": "song-1093-zhezong-personal-rule",
+        "id": 3001084,
         "year": 1093,
         "date": "1093—1094年（元祐八年至绍圣元年）",
         "temporal": {
@@ -9562,16 +9562,16 @@
       3001084
     ]
   },
-  "corpus-7ae0-60c7": {
+  "7001602": {
     "profile": {
-      "id": "corpus-7ae0-60c7",
+      "id": 7001602,
       "name": "章惇",
       "period": "宋",
       "identity": "元祐政治、亲政、党争相关人物",
       "bio": "章惇参与“宋哲宗亲政与元祐政治转向”、“高太后崩与哲宗开始亲政”等事件。",
       "arc": "从1093年的“宋哲宗亲政与元祐政治转向”延伸到1093年的“高太后崩与哲宗开始亲政”。",
-      "personId": 7001602,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-7ae0-60c7"
     },
     "detail": {
       "id": "corpus-7ae0-60c7",
@@ -9601,7 +9601,7 @@
     },
     "story": [
       {
-        "id": "song-1093-gaotaihou-death-zhezong-rule",
+        "id": 3001083,
         "year": 1093,
         "date": "1093年",
         "temporal": {
@@ -9646,7 +9646,7 @@
         ]
       },
       {
-        "id": "song-1093-zhezong-personal-rule",
+        "id": 3001084,
         "year": 1093,
         "date": "1093—1094年（元祐八年至绍圣元年）",
         "temporal": {
@@ -9691,7 +9691,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1094-shaosheng",
+        "id": 3001086,
         "year": 1094,
         "date": "绍圣元年·四月",
         "temporal": {
@@ -9753,16 +9753,16 @@
       3001086
     ]
   },
-  "corpus-8d75-60c7": {
+  "7001603": {
     "profile": {
-      "id": "corpus-8d75-60c7",
+      "id": 7001603,
       "name": "赵惇",
       "period": "宋",
       "identity": "南宋、绍熙内禅、宁宗相关人物",
       "bio": "赵惇参与“赵汝愚与韩侂胄定策立嘉王为宁宗”等事件。",
       "arc": "1194年参与“赵汝愚与韩侂胄定策立嘉王为宁宗”。",
-      "personId": 7001603,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-8d75-60c7"
     },
     "detail": {
       "id": "corpus-8d75-60c7",
@@ -9787,7 +9787,7 @@
     },
     "story": [
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -9867,16 +9867,16 @@
       3001118
     ]
   },
-  "corpus-8d75-6c5d-611a": {
+  "7001604": {
     "profile": {
-      "id": "corpus-8d75-6c5d-611a",
+      "id": 7001604,
       "name": "赵汝愚",
       "period": "宋",
       "identity": "南宋、绍熙内禅、宁宗相关人物",
       "bio": "赵汝愚参与“赵汝愚与韩侂胄定策立嘉王为宁宗”等事件。",
       "arc": "1194年参与“赵汝愚与韩侂胄定策立嘉王为宁宗”。",
-      "personId": 7001604,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-8d75-6c5d-611a"
     },
     "detail": {
       "id": "corpus-8d75-6c5d-611a",
@@ -9901,7 +9901,7 @@
     },
     "story": [
       {
-        "id": "song-1190-qingyuan-party-ban",
+        "id": 3001116,
         "year": 1190,
         "date": "庆元元年—庆元三年（1190—1192）",
         "temporal": {
@@ -9943,7 +9943,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -10024,16 +10024,16 @@
       3001118
     ]
   },
-  "corpus-5baa-5723-592a-7687-592a-540e-5434-6c0f": {
+  "7001605": {
     "profile": {
-      "id": "corpus-5baa-5723-592a-7687-592a-540e-5434-6c0f",
+      "id": 7001605,
       "name": "宪圣太皇太后吴氏",
       "period": "宋",
       "identity": "南宋、绍熙内禅、宁宗相关人物",
       "bio": "宪圣太皇太后吴氏参与“赵汝愚与韩侂胄定策立嘉王为宁宗”等事件。",
       "arc": "1194年参与“赵汝愚与韩侂胄定策立嘉王为宁宗”。",
-      "personId": 7001605,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5baa-5723-592a-7687-592a-540e-5434-6c0f"
     },
     "detail": {
       "id": "corpus-5baa-5723-592a-7687-592a-540e-5434-6c0f",
@@ -10058,7 +10058,7 @@
     },
     "story": [
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -10138,16 +10138,16 @@
       3001118
     ]
   },
-  "corpus-8d75-6269": {
+  "7001606": {
     "profile": {
-      "id": "corpus-8d75-6269",
+      "id": 7001606,
       "name": "赵扩",
       "period": "宋",
       "identity": "南宋、绍熙内禅、宁宗相关人物",
       "bio": "赵扩参与“赵汝愚与韩侂胄定策立嘉王为宁宗”等事件。",
       "arc": "1194年参与“赵汝愚与韩侂胄定策立嘉王为宁宗”。",
-      "personId": 7001606,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-8d75-6269"
     },
     "detail": {
       "id": "corpus-8d75-6269",
@@ -10172,7 +10172,7 @@
     },
     "story": [
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -10252,16 +10252,16 @@
       3001118
     ]
   },
-  "corpus-5173-793c": {
+  "7001607": {
     "profile": {
-      "id": "corpus-5173-793c",
+      "id": 7001607,
       "name": "关礼",
       "period": "宋",
       "identity": "南宋、绍熙内禅、宁宗相关人物",
       "bio": "关礼参与“赵汝愚与韩侂胄定策立嘉王为宁宗”等事件。",
       "arc": "1194年参与“赵汝愚与韩侂胄定策立嘉王为宁宗”。",
-      "personId": 7001607,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5173-793c"
     },
     "detail": {
       "id": "corpus-5173-793c",
@@ -10286,7 +10286,7 @@
     },
     "story": [
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -10366,16 +10366,16 @@
       3001118
     ]
   },
-  "corpus-90ed-6772": {
+  "7001608": {
     "profile": {
-      "id": "corpus-90ed-6772",
+      "id": 7001608,
       "name": "郭杲",
       "period": "宋",
       "identity": "南宋、绍熙内禅、宁宗相关人物",
       "bio": "郭杲参与“赵汝愚与韩侂胄定策立嘉王为宁宗”等事件。",
       "arc": "1194年参与“赵汝愚与韩侂胄定策立嘉王为宁宗”。",
-      "personId": 7001608,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-90ed-6772"
     },
     "detail": {
       "id": "corpus-90ed-6772",
@@ -10400,7 +10400,7 @@
     },
     "story": [
       {
-        "id": "song-1194-shaoxi-inner-cession-ningzong",
+        "id": 3001118,
         "year": 1194,
         "date": "1194年（绍熙五年）",
         "temporal": {
@@ -10480,16 +10480,16 @@
       3001118
     ]
   },
-  "corpus-6f58-7f57-652f": {
+  "7001609": {
     "profile": {
-      "id": "corpus-6f58-7f57-652f",
+      "id": 7001609,
       "name": "潘罗支",
       "period": "宋",
       "identity": "六谷蕃部、边防授职、宋夏关系相关人物",
       "bio": "潘罗支参与“宋授潘罗支朔方节度使，六谷部受命联宋制党项”等事件。",
       "arc": "1003年参与“宋授潘罗支朔方节度使，六谷部受命联宋制党项”。",
-      "personId": 7001609,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-6f58-7f57-652f"
     },
     "detail": {
       "id": "corpus-6f58-7f57-652f",
@@ -10513,7 +10513,7 @@
     },
     "story": [
       {
-        "id": "song-1003-six-valleys-pan-luozhi-appointed",
+        "id": 3001063,
         "year": 1003,
         "date": "1003年二月",
         "temporal": {
@@ -10569,16 +10569,16 @@
       3001063
     ]
   },
-  "corpus-674e-7ee7-8fc1": {
+  "7001610": {
     "profile": {
-      "id": "corpus-674e-7ee7-8fc1",
+      "id": 7001610,
       "name": "李继迁",
       "period": "宋",
       "identity": "六谷蕃部、边防授职、宋夏关系相关人物",
       "bio": "李继迁参与“宋授潘罗支朔方节度使，六谷部受命联宋制党项”等事件。",
       "arc": "1003年参与“宋授潘罗支朔方节度使，六谷部受命联宋制党项”。",
-      "personId": 7001610,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-674e-7ee7-8fc1"
     },
     "detail": {
       "id": "corpus-674e-7ee7-8fc1",
@@ -10602,7 +10602,7 @@
     },
     "story": [
       {
-        "id": "song-0982-lijiqian-pan",
+        "id": 3001060,
         "year": 982,
         "date": "太平兴国七年·五月",
         "temporal": {
@@ -10639,7 +10639,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1003-six-valleys-pan-luozhi-appointed",
+        "id": 3001063,
         "year": 1003,
         "date": "1003年二月",
         "temporal": {
@@ -10696,16 +10696,16 @@
       3001063
     ]
   },
-  "corpus-5503-53ae-5570": {
+  "7001611": {
     "profile": {
-      "id": "corpus-5503-53ae-5570",
+      "id": 7001611,
       "name": "唃厮啰",
       "period": "宋",
       "identity": "河湟吐蕃、赞普、青唐相关人物",
       "bio": "唃厮啰参与“唃厮啰脱离李立遵控制，入据青唐城”等事件。",
       "arc": "1032年参与“唃厮啰脱离李立遵控制，入据青唐城”。",
-      "personId": 7001611,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5503-53ae-5570"
     },
     "detail": {
       "id": "corpus-5503-53ae-5570",
@@ -10729,7 +10729,7 @@
     },
     "story": [
       {
-        "id": "song-1032-gusiluo-controls-qingtang",
+        "id": 3001068,
         "year": 1032,
         "date": "1032年",
         "temporal": {
@@ -10785,16 +10785,16 @@
       3001068
     ]
   },
-  "corpus-674e-7acb-9075": {
+  "7001612": {
     "profile": {
-      "id": "corpus-674e-7acb-9075",
+      "id": 7001612,
       "name": "李立遵",
       "period": "宋",
       "identity": "河湟吐蕃、赞普、青唐相关人物",
       "bio": "李立遵参与“唃厮啰脱离李立遵控制，入据青唐城”等事件。",
       "arc": "1032年参与“唃厮啰脱离李立遵控制，入据青唐城”。",
-      "personId": 7001612,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-674e-7acb-9075"
     },
     "detail": {
       "id": "corpus-674e-7acb-9075",
@@ -10818,7 +10818,7 @@
     },
     "story": [
       {
-        "id": "song-1032-gusiluo-controls-qingtang",
+        "id": 3001068,
         "year": 1032,
         "date": "1032年",
         "temporal": {
@@ -10874,16 +10874,16 @@
       3001068
     ]
   },
-  "corpus-6e29-900b-5947": {
+  "7001613": {
     "profile": {
-      "id": "corpus-6e29-900b-5947",
+      "id": 7001613,
       "name": "温逋奇",
       "period": "宋",
       "identity": "河湟吐蕃、赞普、青唐相关人物",
       "bio": "温逋奇参与“唃厮啰脱离李立遵控制，入据青唐城”等事件。",
       "arc": "1032年参与“唃厮啰脱离李立遵控制，入据青唐城”。",
-      "personId": 7001613,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-6e29-900b-5947"
     },
     "detail": {
       "id": "corpus-6e29-900b-5947",
@@ -10907,7 +10907,7 @@
     },
     "story": [
       {
-        "id": "song-1032-gusiluo-controls-qingtang",
+        "id": 3001068,
         "year": 1032,
         "date": "1032年",
         "temporal": {
@@ -10963,16 +10963,16 @@
       3001068
     ]
   },
-  "corpus-5218-8c6b": {
+  "7001614": {
     "profile": {
-      "id": "corpus-5218-8c6b",
+      "id": 7001614,
       "name": "刘豫",
       "period": "宋",
       "identity": "金朝册立、伪齐、宋金战争相关人物",
       "bio": "刘豫参与“金册立刘豫为齐帝，伪齐朝廷设于大名”等事件。",
       "arc": "1130年参与“金册立刘豫为齐帝，伪齐朝廷设于大名”。",
-      "personId": 7001614,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5218-8c6b"
     },
     "detail": {
       "id": "corpus-5218-8c6b",
@@ -10996,7 +10996,7 @@
     },
     "story": [
       {
-        "id": "song-1130-liu-yu-qi-enthroned",
+        "id": 3001103,
         "year": 1130,
         "date": "1130年七月",
         "temporal": {
@@ -11058,16 +11058,16 @@
       3001103
     ]
   },
-  "corpus-5b8c-989c-5b97-8f85": {
+  "7001615": {
     "profile": {
-      "id": "corpus-5b8c-989c-5b97-8f85",
+      "id": 7001615,
       "name": "完颜宗辅",
       "period": "宋",
       "identity": "金朝册立、伪齐、宋金战争相关人物",
       "bio": "完颜宗辅参与“金册立刘豫为齐帝，伪齐朝廷设于大名”等事件。",
       "arc": "1130年参与“金册立刘豫为齐帝，伪齐朝廷设于大名”。",
-      "personId": 7001615,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8c-989c-5b97-8f85"
     },
     "detail": {
       "id": "corpus-5b8c-989c-5b97-8f85",
@@ -11091,7 +11091,7 @@
     },
     "story": [
       {
-        "id": "song-1130-liu-yu-qi-enthroned",
+        "id": 3001103,
         "year": 1130,
         "date": "1130年七月",
         "temporal": {
@@ -11153,16 +11153,16 @@
       3001103
     ]
   },
-  "corpus-5b8b-54f2-5b97-8d75-7166": {
+  "7001616": {
     "profile": {
-      "id": "corpus-5b8b-54f2-5b97-8d75-7166",
+      "id": 7001616,
       "name": "宋哲宗赵煦",
       "period": "宋",
       "identity": "北宋继承、太后临朝、元祐政治相关人物",
       "bio": "宋哲宗赵煦参与“宋哲宗即位，高太后临朝听政”、“高太后垂帘与罢新法诏”、“梁太后摄政与乾顺幼年承统”、“高太后崩与哲宗开始亲政”等事件。",
       "arc": "从1085年的“宋哲宗即位，高太后临朝听政”延伸到1093年的“高太后崩与哲宗开始亲政”。",
-      "personId": 7001616,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-54f2-5b97-8d75-7166"
     },
     "detail": {
       "id": "corpus-5b8b-54f2-5b97-8d75-7166",
@@ -11202,7 +11202,7 @@
     },
     "story": [
       {
-        "id": "song-1085-zhezong-accession-regency",
+        "id": 3001080,
         "year": 1085,
         "date": "1085年（元丰八年、元祐元年）",
         "temporal": {
@@ -11240,7 +11240,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1086-gaotaihou-reverses-new-laws",
+        "id": 3001081,
         "year": 1086,
         "date": "1086年",
         "temporal": {
@@ -11278,7 +11278,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1093-gaotaihou-death-zhezong-rule",
+        "id": 3001083,
         "year": 1093,
         "date": "1093年",
         "temporal": {
@@ -11364,16 +11364,16 @@
       3001083
     ]
   },
-  "corpus-5415-516c-8457": {
+  "7001617": {
     "profile": {
-      "id": "corpus-5415-516c-8457",
+      "id": 7001617,
       "name": "吕公著",
       "period": "宋",
       "identity": "北宋继承、太后临朝、元祐政治相关人物",
       "bio": "吕公著参与“宋哲宗即位，高太后临朝听政”等事件。",
       "arc": "1085年参与“宋哲宗即位，高太后临朝听政”。",
-      "personId": 7001617,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5415-516c-8457"
     },
     "detail": {
       "id": "corpus-5415-516c-8457",
@@ -11397,7 +11397,7 @@
     },
     "story": [
       {
-        "id": "song-1085-zhezong-accession-regency",
+        "id": 3001080,
         "year": 1085,
         "date": "1085年（元丰八年、元祐元年）",
         "temporal": {
@@ -11435,7 +11435,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1086-yuan-you",
+        "id": 3001082,
         "year": 1086,
         "date": "元祐元年 · 九月起",
         "temporal": {
@@ -11493,16 +11493,16 @@
       3001082
     ]
   },
-  "corpus-5b8b-5fbd-5b97-8d75-4f76": {
+  "7001618": {
     "profile": {
-      "id": "corpus-5b8b-5fbd-5b97-8d75-4f76",
+      "id": 7001618,
       "name": "宋徽宗赵佶",
       "period": "宋",
       "identity": "党争、碑刻政治、官僚任用相关人物",
       "bio": "宋徽宗赵佶参与“宋徽宗立元祐党籍碑，排斥元祐官员”等事件。",
       "arc": "1102年参与“宋徽宗立元祐党籍碑，排斥元祐官员”。",
-      "personId": 7001618,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-5fbd-5b97-8d75-4f76"
     },
     "detail": {
       "id": "corpus-5b8b-5fbd-5b97-8d75-4f76",
@@ -11526,7 +11526,7 @@
     },
     "story": [
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -11591,16 +11591,16 @@
       3001089
     ]
   },
-  "corpus-8521-4eac": {
+  "7001619": {
     "profile": {
-      "id": "corpus-8521-4eac",
+      "id": 7001619,
       "name": "蔡京",
       "period": "宋",
       "identity": "党争、碑刻政治、官僚任用相关人物",
       "bio": "蔡京参与“宋徽宗立元祐党籍碑，排斥元祐官员”等事件。",
       "arc": "1102年参与“宋徽宗立元祐党籍碑，排斥元祐官员”。",
-      "personId": 7001619,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-8521-4eac"
     },
     "detail": {
       "id": "corpus-8521-4eac",
@@ -11624,7 +11624,7 @@
     },
     "story": [
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -11670,7 +11670,7 @@
         ]
       },
       {
-        "id": "song-1104-chongning-xing-xue",
+        "id": 3001133,
         "year": 1104,
         "date": "崇宁三年",
         "temporal": {
@@ -11725,16 +11725,16 @@
       3001133
     ]
   },
-  "corpus-82cf-8f7c": {
+  "7001620": {
     "profile": {
-      "id": "corpus-82cf-8f7c",
+      "id": 7001620,
       "name": "苏轼",
       "period": "宋",
       "identity": "哲宗亲政、高太后崩、元祐中枢相关人物",
       "bio": "苏轼参与“高太后崩与哲宗开始亲政”、“宋徽宗立元祐党籍碑，排斥元祐官员”等事件。",
       "arc": "从1093年的“高太后崩与哲宗开始亲政”延伸到1102年的“宋徽宗立元祐党籍碑，排斥元祐官员”。",
-      "personId": 7001620,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-82cf-8f7c"
     },
     "detail": {
       "id": "corpus-82cf-8f7c",
@@ -11764,7 +11764,7 @@
     },
     "story": [
       {
-        "id": "song-1079-wutaishian",
+        "id": 3001079,
         "year": 1079,
         "date": "元丰二年·七月—十二月",
         "temporal": {
@@ -11803,7 +11803,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1093-gaotaihou-death-zhezong-rule",
+        "id": 3001083,
         "year": 1093,
         "date": "1093年",
         "temporal": {
@@ -11848,7 +11848,7 @@
         ]
       },
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -11927,16 +11927,16 @@
       3001089
     ]
   },
-  "corpus-5b8b-5b5d-5b97-8d75-661a": {
+  "7001621": {
     "profile": {
-      "id": "corpus-5b8b-5b5d-5b97-8d75-661a",
+      "id": 7001621,
       "name": "宋孝宗赵昚",
       "period": "宋",
       "identity": "南宋禅位、宋孝宗、德寿宫相关人物",
       "bio": "宋孝宗赵昚参与“德寿宫前内禅与孝宗受玺”、“淮南议和与隆兴换约”、“宋孝宗禅位赵惇，宋光宗即位”等事件。",
       "arc": "从1162年的“德寿宫前内禅与孝宗受玺”延伸到1189年的“宋孝宗禅位赵惇，宋光宗即位”。",
-      "personId": 7001621,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-5b5d-5b97-8d75-661a"
     },
     "detail": {
       "id": "corpus-5b8b-5b5d-5b97-8d75-661a",
@@ -11971,7 +11971,7 @@
     },
     "story": [
       {
-        "id": "song-1162-gaozong-cedes-to-xiaozong",
+        "id": 3001112,
         "year": 1162,
         "date": "1162年（绍兴三十二年）",
         "temporal": {
@@ -12018,7 +12018,7 @@
         ]
       },
       {
-        "id": "song-1189-guangzong-accession",
+        "id": 3001115,
         "year": 1189,
         "date": "1189年（宋淳熙十六年）",
         "temporal": {
@@ -12088,16 +12088,16 @@
       3001115
     ]
   },
-  "corpus-5b8b-5149-5b97-8d75-60c7": {
+  "7001622": {
     "profile": {
-      "id": "corpus-5b8b-5149-5b97-8d75-60c7",
+      "id": 7001622,
       "name": "宋光宗赵惇",
       "period": "宋",
       "identity": "南宋禅位、宫廷礼制、皇位继承相关人物",
       "bio": "宋光宗赵惇参与“宋孝宗禅位赵惇，宋光宗即位”、“大安殿受册与章宗即位”等事件。",
       "arc": "从1189年的“宋孝宗禅位赵惇，宋光宗即位”延伸到1189年的“大安殿受册与章宗即位”。",
-      "personId": 7001622,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-5149-5b97-8d75-60c7"
     },
     "detail": {
       "id": "corpus-5b8b-5149-5b97-8d75-60c7",
@@ -12127,7 +12127,7 @@
     },
     "story": [
       {
-        "id": "song-1189-guangzong-accession",
+        "id": 3001115,
         "year": 1189,
         "date": "1189年（宋淳熙十六年）",
         "temporal": {
@@ -12192,16 +12192,16 @@
       3001115
     ]
   },
-  "corpus-674e-7687-540e": {
+  "7001623": {
     "profile": {
-      "id": "corpus-674e-7687-540e",
+      "id": 7001623,
       "name": "李皇后",
       "period": "宋",
       "identity": "南宋禅位、宫廷礼制、皇位继承相关人物",
       "bio": "李皇后参与“宋孝宗禅位赵惇，宋光宗即位”等事件。",
       "arc": "1189年参与“宋孝宗禅位赵惇，宋光宗即位”。",
-      "personId": 7001623,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-674e-7687-540e"
     },
     "detail": {
       "id": "corpus-674e-7687-540e",
@@ -12225,7 +12225,7 @@
     },
     "story": [
       {
-        "id": "song-1189-guangzong-accession",
+        "id": 3001115,
         "year": 1189,
         "date": "1189年（宋淳熙十六年）",
         "temporal": {
@@ -12282,16 +12282,16 @@
       3001115
     ]
   },
-  "corpus-5468-5fc5-5927": {
+  "7001624": {
     "profile": {
-      "id": "corpus-5468-5fc5-5927",
+      "id": 7001624,
       "name": "周必大",
       "period": "宋",
       "identity": "南宋禅位、宫廷礼制、皇位继承相关人物",
       "bio": "周必大参与“宋孝宗禅位赵惇，宋光宗即位”等事件。",
       "arc": "1189年参与“宋孝宗禅位赵惇，宋光宗即位”。",
-      "personId": 7001624,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5468-5fc5-5927"
     },
     "detail": {
       "id": "corpus-5468-5fc5-5927",
@@ -12315,7 +12315,7 @@
     },
     "story": [
       {
-        "id": "song-1189-guangzong-accession",
+        "id": 3001115,
         "year": 1189,
         "date": "1189年（宋淳熙十六年）",
         "temporal": {
@@ -12372,16 +12372,16 @@
       3001115
     ]
   },
-  "corpus-91d1-4e16-5b97-5b8c-989c-96cd": {
+  "7001625": {
     "profile": {
-      "id": "corpus-91d1-4e16-5b97-5b8c-989c-96cd",
+      "id": 7001625,
       "name": "金世宗完颜雍",
       "period": "宋",
       "identity": "南宋禅位、宋孝宗、德寿宫相关人物",
       "bio": "金世宗完颜雍参与“德寿宫前内禅与孝宗受玺”、“淮南议和与隆兴换约”、“西夏仁宗诛任得敬，收回分国危机”、“大安殿受册与章宗即位”等事件。",
       "arc": "从1162年的“德寿宫前内禅与孝宗受玺”延伸到1189年的“大安殿受册与章宗即位”。",
-      "personId": 7001625,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-91d1-4e16-5b97-5b8c-989c-96cd"
     },
     "detail": {
       "id": "corpus-91d1-4e16-5b97-5b8c-989c-96cd",
@@ -12421,7 +12421,7 @@
     },
     "story": [
       {
-        "id": "song-1162-gaozong-cedes-to-xiaozong",
+        "id": 3001112,
         "year": 1162,
         "date": "1162年（绍兴三十二年）",
         "temporal": {
@@ -12507,16 +12507,16 @@
       3001112
     ]
   },
-  "corpus-738b-5b89-77f3-65e7-515a": {
+  "7001626": {
     "profile": {
-      "id": "corpus-738b-5b89-77f3-65e7-515a",
+      "id": 7001626,
       "name": "王安石旧党",
       "period": "宋",
       "identity": "元祐更化、宋代政治、新旧党争相关人物",
       "bio": "王安石旧党参与“高太后垂帘与罢新法诏”等事件。",
       "arc": "1086年参与“高太后垂帘与罢新法诏”。",
-      "personId": 7001626,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-738b-5b89-77f3-65e7-515a"
     },
     "detail": {
       "id": "corpus-738b-5b89-77f3-65e7-515a",
@@ -12540,7 +12540,7 @@
     },
     "story": [
       {
-        "id": "song-1086-gaotaihou-reverses-new-laws",
+        "id": 3001081,
         "year": 1086,
         "date": "1086年",
         "temporal": {
@@ -12597,16 +12597,16 @@
       3001081
     ]
   },
-  "corpus-5b8b-9ad8-5b97-8d75-6784": {
+  "7001627": {
     "profile": {
-      "id": "corpus-5b8b-9ad8-5b97-8d75-6784",
+      "id": 7001627,
       "name": "宋高宗赵构",
       "period": "宋",
       "identity": "南宋禅位、宋孝宗、德寿宫相关人物",
       "bio": "宋高宗赵构参与“德寿宫前内禅与孝宗受玺”等事件。",
       "arc": "1162年参与“德寿宫前内禅与孝宗受玺”。",
-      "personId": 7001627,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "corpus-5b8b-9ad8-5b97-8d75-6784"
     },
     "detail": {
       "id": "corpus-5b8b-9ad8-5b97-8d75-6784",
@@ -12630,7 +12630,7 @@
     },
     "story": [
       {
-        "id": "song-1162-gaozong-cedes-to-xiaozong",
+        "id": 3001112,
         "year": 1162,
         "date": "1162年（绍兴三十二年）",
         "temporal": {
@@ -12692,16 +12692,16 @@
       3001112
     ]
   },
-  "song-person-afbd": {
+  "7001628": {
     "profile": {
-      "id": "song-person-afbd",
+      "id": 7001628,
       "name": "赵匡胤",
       "period": "北宋",
       "identity": "宋朝开国皇帝",
       "bio": "赵匡胤在本站宋朝时间线中参与陈桥兵变与宋朝建立、禁军统帅外调与中央收兵权、荆南纳土与宋军入荆湖、宋军平定湖南周保权等节点。",
       "arc": "故事线从“陈桥兵变与宋朝建立”延伸到“宋军平定湖南周保权”，可沿事件年份查看其统一南方的进程。",
-      "personId": 7001628,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-afbd"
     },
     "detail": {
       "id": "song-person-afbd",
@@ -12730,7 +12730,7 @@
     },
     "story": [
       {
-        "id": "song-0961-beijiushibing",
+        "id": 3001049,
         "year": 961,
         "date": "建隆二年·七月",
         "temporal": {
@@ -12767,7 +12767,7 @@
         "kind": "point"
       },
       {
-        "id": "song-0963-hunan-wangzhou",
+        "id": 3001051,
         "year": 963,
         "date": "建隆四年（963年）",
         "temporal": {
@@ -12804,7 +12804,7 @@
         "kind": "point"
       },
       {
-        "id": "song-0963-yi-bing-quan",
+        "id": 3001053,
         "year": 963,
         "date": "建隆四年",
         "temporal": {
@@ -12840,7 +12840,7 @@
         "kind": "point"
       },
       {
-        "id": "song-0969-song-beifa-beihan-fail",
+        "id": 3001055,
         "year": 969,
         "date": "宋开宝二年（969年）二月至闰五月",
         "temporal": {
@@ -12895,16 +12895,16 @@
       3001055
     ]
   },
-  "song-person-13c1": {
+  "7001629": {
     "profile": {
-      "id": "song-person-13c1",
+      "id": 7001629,
       "name": "周保权",
       "period": "北宋初",
       "identity": "五代末湖南地方势力首领",
       "bio": "周保权在本站宋朝时间线中参与宋军平定湖南周保权节点。",
       "arc": "故事线集中在“宋军平定湖南周保权”：宋廷借道荆南出兵湖南，周保权难以抵抗。",
-      "personId": 7001629,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-13c1"
     },
     "detail": {
       "id": "song-person-13c1",
@@ -12932,7 +12932,7 @@
     },
     "story": [
       {
-        "id": "song-0963-hunan-wangzhou",
+        "id": 3001051,
         "year": 963,
         "date": "建隆四年（963年）",
         "temporal": {
@@ -12975,16 +12975,16 @@
       3001051
     ]
   },
-  "song-person-acfe": {
+  "7001630": {
     "profile": {
-      "id": "song-person-acfe",
+      "id": 7001630,
       "name": "赵光义",
       "period": "北宋",
       "identity": "宋朝第二位皇帝（宋太宗）",
       "bio": "赵光义在本站宋朝时间线中参与宋太祖去世与太宗即位、宋太宗去世与真宗即位等节点。",
       "arc": "故事线从“宋太祖去世与太宗即位”延伸到“宋太宗去世与真宗即位”，可沿事件年份查看其统治时期。",
-      "personId": 7001630,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-acfe"
     },
     "detail": {
       "id": "song-person-acfe",
@@ -13013,7 +13013,7 @@
     },
     "story": [
       {
-        "id": "song-0982-lijiqian-pan",
+        "id": 3001060,
         "year": 982,
         "date": "太平兴国七年·五月",
         "temporal": {
@@ -13050,7 +13050,7 @@
         "kind": "point"
       },
       {
-        "id": "liao-0986-yongxi-northern-expedition",
+        "id": 3001023,
         "year": 986,
         "date": "雍熙三年",
         "temporal": {
@@ -13108,7 +13108,7 @@
         ]
       },
       {
-        "id": "song-0997-zhenzong-accession",
+        "id": 3001062,
         "year": 997,
         "date": "至道三年（997年）",
         "temporal": {
@@ -13150,16 +13150,16 @@
       3001062
     ]
   },
-  "song-person-e500": {
+  "7001631": {
     "profile": {
-      "id": "song-person-e500",
+      "id": 7001631,
       "name": "赵恒",
       "period": "北宋",
       "identity": "宋朝第三位皇帝（宋真宗）",
       "bio": "赵恒在本站宋朝时间线中参与宋太宗去世与真宗即位、真宗东封泰山等节点。",
       "arc": "故事线从“宋太宗去世与真宗即位”延伸到“真宗东封泰山”，可沿事件年份查看其统治时期。",
-      "personId": 7001631,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-e500"
     },
     "detail": {
       "id": "song-person-e500",
@@ -13188,7 +13188,7 @@
     },
     "story": [
       {
-        "id": "song-0997-zhenzong-accession",
+        "id": 3001062,
         "year": 997,
         "date": "至道三年（997年）",
         "temporal": {
@@ -13222,7 +13222,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1005-deli-zhijun",
+        "id": 3001065,
         "year": 1005,
         "date": "景德二年·正月",
         "temporal": {
@@ -13258,7 +13258,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1008-fengshan",
+        "id": 3001066,
         "year": 1008,
         "date": "大中祥符元年（1008年）",
         "temporal": {
@@ -13301,16 +13301,16 @@
       3001066
     ]
   },
-  "song-person-64fd": {
+  "7001632": {
     "profile": {
-      "id": "song-person-64fd",
+      "id": 7001632,
       "name": "任福",
       "period": "北宋",
       "identity": "宋仁宗时期将领",
       "bio": "任福在本站宋朝时间线中参与好水川之战宋军大败节点。",
       "arc": "故事线集中在“好水川之战宋军大败”：任福率军追击西夏军，在好水川中伏战死。",
-      "personId": 7001632,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-64fd"
     },
     "detail": {
       "id": "song-person-64fd",
@@ -13339,7 +13339,7 @@
     },
     "story": [
       {
-        "id": "western-xia-1041-haoshuichuan",
+        "id": 3001141,
         "year": 1041,
         "date": "1041年",
         "temporal": {
@@ -13388,16 +13388,16 @@
       3001141
     ]
   },
-  "song-person-41c9": {
+  "7001633": {
     "profile": {
-      "id": "song-person-41c9",
+      "id": 7001633,
       "name": "徐禧",
       "period": "北宋",
       "identity": "宋神宗时期官员",
       "bio": "徐禧在本站宋朝时间线中参与永乐城陷落节点。",
       "arc": "故事线集中在“永乐城陷落”：徐禧主持筑永乐城，城破后战死。",
-      "personId": 7001633,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-41c9"
     },
     "detail": {
       "id": "song-person-41c9",
@@ -13426,7 +13426,7 @@
     },
     "story": [
       {
-        "id": "western-xia-1082-battle-of-yongle",
+        "id": 3001153,
         "year": 1082,
         "date": "元丰五年九月",
         "temporal": {
@@ -13479,16 +13479,16 @@
       3001153
     ]
   },
-  "song-person-d994": {
+  "7001634": {
     "profile": {
-      "id": "song-person-d994",
+      "id": 7001634,
       "name": "向太后",
       "period": "北宋",
       "identity": "宋神宗皇后、徽宗初年垂帘听政者",
       "bio": "向太后在本站宋朝时间线中参与宋徽宗即位与向太后垂帘节点。",
       "arc": "故事线集中在“宋徽宗即位与向太后垂帘”：向太后主持立赵佶为帝，一度垂帘听政。",
-      "personId": 7001634,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-d994"
     },
     "detail": {
       "id": "song-person-d994",
@@ -13517,7 +13517,7 @@
     },
     "story": [
       {
-        "id": "song-1100-huizong-accession",
+        "id": 3001088,
         "year": 1100,
         "date": "元符三年（1100年）",
         "temporal": {
@@ -13558,16 +13558,16 @@
       3001088
     ]
   },
-  "song-person-901e": {
+  "7001635": {
     "profile": {
-      "id": "song-person-901e",
+      "id": 7001635,
       "name": "宗泽",
       "period": "南宋初",
       "identity": "南宋抗金名臣、东京留守",
       "bio": "宗泽在本站宋朝时间线中参与宗泽留守东京节点。",
       "arc": "故事线集中在“宗泽留守东京”：宗泽被任命为东京留守，主持开封防务。",
-      "personId": 7001635,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-901e"
     },
     "detail": {
       "id": "song-person-901e",
@@ -13596,7 +13596,7 @@
     },
     "story": [
       {
-        "id": "song-1128-zongze-dongjing",
+        "id": 3001099,
         "year": 1128,
         "date": "建炎二年（1128年）",
         "temporal": {
@@ -13637,16 +13637,16 @@
       3001099
     ]
   },
-  "song-person-1e5d": {
+  "7001636": {
     "profile": {
-      "id": "song-person-1e5d",
+      "id": 7001636,
       "name": "朱熹",
       "period": "南宋",
       "identity": "南宋理学家、道学代表人物",
       "bio": "朱熹在本站宋朝时间线中参与庆元党禁节点。",
       "arc": "故事线集中在“庆元党禁”：韩侂胄排斥道学，朱熹被列名党籍。",
-      "personId": 7001636,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-1e5d"
     },
     "detail": {
       "id": "song-person-1e5d",
@@ -13675,7 +13675,7 @@
     },
     "story": [
       {
-        "id": "song-1190-qingyuan-party-ban",
+        "id": 3001116,
         "year": 1190,
         "date": "庆元元年—庆元三年（1190—1192）",
         "temporal": {
@@ -13723,16 +13723,16 @@
       3001116
     ]
   },
-  "song-person-f588": {
+  "7001637": {
     "profile": {
-      "id": "song-person-f588",
+      "id": 7001637,
       "name": "赵昀",
       "period": "南宋",
       "identity": "宋朝第十四位皇帝（宋理宗）",
       "bio": "赵昀在本站宋朝时间线中参与端平入洛节点。",
       "arc": "故事线集中在“端平入洛”：赵昀在位期间，宋军北上试图收复三京。",
-      "personId": 7001637,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f588"
     },
     "detail": {
       "id": "song-person-f588",
@@ -13761,7 +13761,7 @@
     },
     "story": [
       {
-        "id": "song-1233-lianmeng-miejin",
+        "id": 3001123,
         "year": 1233,
         "date": "绍定六年·十月",
         "temporal": {
@@ -13797,7 +13797,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1235-duanping-rulu",
+        "id": 3001124,
         "year": 1235,
         "date": "端平元年（1235年）",
         "temporal": {
@@ -13842,16 +13842,16 @@
       3001124
     ]
   },
-  "song-person-6147": {
+  "7001638": {
     "profile": {
-      "id": "song-person-6147",
+      "id": 7001638,
       "name": "赵葵",
       "period": "南宋",
       "identity": "南宋将领、赵昀时期统帅",
       "bio": "赵葵在本站宋朝时间线中参与端平入洛节点。",
       "arc": "故事线集中在“端平入洛”：赵葵主张收复三京，率军北上。",
-      "personId": 7001638,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6147"
     },
     "detail": {
       "id": "song-person-6147",
@@ -13880,7 +13880,7 @@
     },
     "story": [
       {
-        "id": "song-1235-duanping-rulu",
+        "id": 3001124,
         "year": 1235,
         "date": "端平元年（1235年）",
         "temporal": {
@@ -13924,16 +13924,16 @@
       3001124
     ]
   },
-  "song-person-2257": {
+  "7001639": {
     "profile": {
-      "id": "song-person-2257",
+      "id": 7001639,
       "name": "赵范",
       "period": "南宋",
       "identity": "南宋将领、赵昀时期统帅",
       "bio": "赵范在本站宋朝时间线中参与端平入洛节点。",
       "arc": "故事线集中在“端平入洛”：赵范主张收复三京，参与北上军事行动。",
-      "personId": 7001639,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-2257"
     },
     "detail": {
       "id": "song-person-2257",
@@ -13962,7 +13962,7 @@
     },
     "story": [
       {
-        "id": "song-1235-duanping-rulu",
+        "id": 3001124,
         "year": 1235,
         "date": "端平元年（1235年）",
         "temporal": {
@@ -14006,16 +14006,16 @@
       3001124
     ]
   },
-  "song-person-1123": {
+  "7001640": {
     "profile": {
-      "id": "song-person-1123",
+      "id": 7001640,
       "name": "赵匡胤",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵匡胤在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001640,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-1123"
     },
     "detail": {
       "id": "song-person-1123",
@@ -14031,7 +14031,7 @@
     },
     "story": [
       {
-        "id": "song-0961-beijiushibing",
+        "id": 3001049,
         "year": 961,
         "date": "建隆二年·七月",
         "temporal": {
@@ -14074,16 +14074,16 @@
       3001049
     ]
   },
-  "song-person-2383": {
+  "7001641": {
     "profile": {
-      "id": "song-person-2383",
+      "id": 7001641,
       "name": "石守信",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "石守信在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001641,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-2383"
     },
     "detail": {
       "id": "song-person-2383",
@@ -14099,7 +14099,7 @@
     },
     "story": [
       {
-        "id": "song-0961-beijiushibing",
+        "id": 3001049,
         "year": 961,
         "date": "建隆二年·七月",
         "temporal": {
@@ -14142,16 +14142,16 @@
       3001049
     ]
   },
-  "song-person-4c59": {
+  "7001642": {
     "profile": {
-      "id": "song-person-4c59",
+      "id": 7001642,
       "name": "高怀德",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "高怀德在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001642,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4c59"
     },
     "detail": {
       "id": "song-person-4c59",
@@ -14167,7 +14167,7 @@
     },
     "story": [
       {
-        "id": "song-0961-beijiushibing",
+        "id": 3001049,
         "year": 961,
         "date": "建隆二年·七月",
         "temporal": {
@@ -14210,16 +14210,16 @@
       3001049
     ]
   },
-  "song-person-aebd": {
+  "7001643": {
     "profile": {
-      "id": "song-person-aebd",
+      "id": 7001643,
       "name": "赵光义",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵光义在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001643,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-aebd"
     },
     "detail": {
       "id": "song-person-aebd",
@@ -14235,7 +14235,7 @@
     },
     "story": [
       {
-        "id": "song-0982-lijiqian-pan",
+        "id": 3001060,
         "year": 982,
         "date": "太平兴国七年·五月",
         "temporal": {
@@ -14272,7 +14272,7 @@
         "kind": "point"
       },
       {
-        "id": "liao-0986-yongxi-northern-expedition",
+        "id": 3001023,
         "year": 986,
         "date": "雍熙三年",
         "temporal": {
@@ -14337,16 +14337,16 @@
       3001023
     ]
   },
-  "song-person-11f6": {
+  "7001644": {
     "profile": {
-      "id": "song-person-11f6",
+      "id": 7001644,
       "name": "耶律休哥",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "耶律休哥在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001644,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-11f6"
     },
     "detail": {
       "id": "song-person-11f6",
@@ -14362,7 +14362,7 @@
     },
     "story": [
       {
-        "id": "liao-0986-yongxi-northern-expedition",
+        "id": 3001023,
         "year": 986,
         "date": "雍熙三年",
         "temporal": {
@@ -14426,16 +14426,16 @@
       3001023
     ]
   },
-  "song-person-c15f": {
+  "7001645": {
     "profile": {
-      "id": "song-person-c15f",
+      "id": 7001645,
       "name": "李继迁",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "李继迁在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001645,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c15f"
     },
     "detail": {
       "id": "song-person-c15f",
@@ -14451,7 +14451,7 @@
     },
     "story": [
       {
-        "id": "song-0982-lijiqian-pan",
+        "id": 3001060,
         "year": 982,
         "date": "太平兴国七年·五月",
         "temporal": {
@@ -14494,16 +14494,16 @@
       3001060
     ]
   },
-  "song-person-b9d1": {
+  "7001646": {
     "profile": {
-      "id": "song-person-b9d1",
+      "id": 7001646,
       "name": "赵恒",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵恒在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001646,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-b9d1"
     },
     "detail": {
       "id": "song-person-b9d1",
@@ -14519,7 +14519,7 @@
     },
     "story": [
       {
-        "id": "song-1005-deli-zhijun",
+        "id": 3001065,
         "year": 1005,
         "date": "景德二年·正月",
         "temporal": {
@@ -14561,16 +14561,16 @@
       3001065
     ]
   },
-  "song-person-4fe2": {
+  "7001647": {
     "profile": {
-      "id": "song-person-4fe2",
+      "id": 7001647,
       "name": "李元昊",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "李元昊在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001647,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4fe2"
     },
     "detail": {
       "id": "song-person-4fe2",
@@ -14586,7 +14586,7 @@
     },
     "story": [
       {
-        "id": "song-1038-xixia",
+        "id": 3001069,
         "year": 1038,
         "date": "宝元元年 · 十月",
         "temporal": {
@@ -14630,16 +14630,16 @@
       3001069
     ]
   },
-  "song-person-215a": {
+  "7001648": {
     "profile": {
-      "id": "song-person-215a",
+      "id": 7001648,
       "name": "刘平",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "刘平在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001648,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-215a"
     },
     "detail": {
       "id": "song-person-215a",
@@ -14658,16 +14658,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-e307": {
+  "7001649": {
     "profile": {
-      "id": "song-person-e307",
+      "id": 7001649,
       "name": "范雍",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "范雍在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001649,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-e307"
     },
     "detail": {
       "id": "song-person-e307",
@@ -14686,16 +14686,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-443b": {
+  "7001650": {
     "profile": {
-      "id": "song-person-443b",
+      "id": 7001650,
       "name": "葛怀敏",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "葛怀敏在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001650,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-443b"
     },
     "detail": {
       "id": "song-person-443b",
@@ -14714,16 +14714,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-e4df": {
+  "7001651": {
     "profile": {
-      "id": "song-person-e4df",
+      "id": 7001651,
       "name": "韩琦",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "韩琦在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001651,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-e4df"
     },
     "detail": {
       "id": "song-person-e4df",
@@ -14742,16 +14742,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-91e0": {
+  "7001652": {
     "profile": {
-      "id": "song-person-91e0",
+      "id": 7001652,
       "name": "侬智高",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "侬智高在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001652,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-91e0"
     },
     "detail": {
       "id": "song-person-91e0",
@@ -14767,7 +14767,7 @@
     },
     "story": [
       {
-        "id": "song-1052-nongzhigao",
+        "id": 3001072,
         "year": 1052,
         "date": "皇祐四年·四月—皇祐五年正月",
         "temporal": {
@@ -14811,16 +14811,16 @@
       3001072
     ]
   },
-  "song-person-26de": {
+  "7001653": {
     "profile": {
-      "id": "song-person-26de",
+      "id": 7001653,
       "name": "狄青",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "狄青在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001653,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-26de"
     },
     "detail": {
       "id": "song-person-26de",
@@ -14836,7 +14836,7 @@
     },
     "story": [
       {
-        "id": "song-1052-nongzhigao",
+        "id": 3001072,
         "year": 1052,
         "date": "皇祐四年·四月—皇祐五年正月",
         "temporal": {
@@ -14880,16 +14880,16 @@
       3001072
     ]
   },
-  "song-person-74d4": {
+  "7001654": {
     "profile": {
-      "id": "song-person-74d4",
+      "id": 7001654,
       "name": "赵曙",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵曙在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001654,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-74d4"
     },
     "detail": {
       "id": "song-person-74d4",
@@ -14905,7 +14905,7 @@
     },
     "story": [
       {
-        "id": "song-1063-puyi",
+        "id": 3001073,
         "year": 1063,
         "date": "嘉祐八年—治平元年（1063—1067）",
         "temporal": {
@@ -14948,7 +14948,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1067-yingzong-accession",
+        "id": 3001074,
         "year": 1067,
         "date": "治平四年",
         "temporal": {
@@ -14989,16 +14989,16 @@
       3001074
     ]
   },
-  "song-person-c52b": {
+  "7001655": {
     "profile": {
-      "id": "song-person-c52b",
+      "id": 7001655,
       "name": "司马光",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "司马光在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001655,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c52b"
     },
     "detail": {
       "id": "song-person-c52b",
@@ -15014,7 +15014,7 @@
     },
     "story": [
       {
-        "id": "song-1063-puyi",
+        "id": 3001073,
         "year": 1063,
         "date": "嘉祐八年—治平元年（1063—1067）",
         "temporal": {
@@ -15057,7 +15057,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1094-shaosheng",
+        "id": 3001086,
         "year": 1094,
         "date": "绍圣元年·四月",
         "temporal": {
@@ -15101,16 +15101,16 @@
       3001086
     ]
   },
-  "song-person-c05c": {
+  "7001656": {
     "profile": {
-      "id": "song-person-c05c",
+      "id": 7001656,
       "name": "欧阳修",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "欧阳修在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001656,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c05c"
     },
     "detail": {
       "id": "song-person-c05c",
@@ -15126,7 +15126,7 @@
     },
     "story": [
       {
-        "id": "song-1063-puyi",
+        "id": 3001073,
         "year": 1063,
         "date": "嘉祐八年—治平元年（1063—1067）",
         "temporal": {
@@ -15175,16 +15175,16 @@
       3001073
     ]
   },
-  "song-person-12ea": {
+  "7001657": {
     "profile": {
-      "id": "song-person-12ea",
+      "id": 7001657,
       "name": "吕诲",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "吕诲在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001657,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-12ea"
     },
     "detail": {
       "id": "song-person-12ea",
@@ -15200,7 +15200,7 @@
     },
     "story": [
       {
-        "id": "song-1063-puyi",
+        "id": 3001073,
         "year": 1063,
         "date": "嘉祐八年—治平元年（1063—1067）",
         "temporal": {
@@ -15249,16 +15249,16 @@
       3001073
     ]
   },
-  "song-person-14c2": {
+  "7001658": {
     "profile": {
-      "id": "song-person-14c2",
+      "id": 7001658,
       "name": "王安石",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "王安石在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001658,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-14c2"
     },
     "detail": {
       "id": "song-person-14c2",
@@ -15274,7 +15274,7 @@
     },
     "story": [
       {
-        "id": "song-1069-qingmiaofa",
+        "id": 3001075,
         "year": 1069,
         "date": "熙宁二年·九月",
         "temporal": {
@@ -15310,7 +15310,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1071-mianyifa",
+        "id": 3001077,
         "year": 1071,
         "date": "熙宁四年·正月",
         "temporal": {
@@ -15346,7 +15346,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1074-wanganshi-baixing",
+        "id": 3001078,
         "year": 1074,
         "date": "熙宁七年·四月",
         "temporal": {
@@ -15391,16 +15391,16 @@
       3001078
     ]
   },
-  "song-person-133a": {
+  "7001659": {
     "profile": {
-      "id": "song-person-133a",
+      "id": 7001659,
       "name": "赵顼",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵顼在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001659,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-133a"
     },
     "detail": {
       "id": "song-person-133a",
@@ -15416,7 +15416,7 @@
     },
     "story": [
       {
-        "id": "song-1067-yingzong-accession",
+        "id": 3001074,
         "year": 1067,
         "date": "治平四年",
         "temporal": {
@@ -15450,7 +15450,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1069-qingmiaofa",
+        "id": 3001075,
         "year": 1069,
         "date": "熙宁二年·九月",
         "temporal": {
@@ -15486,7 +15486,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1071-mianyifa",
+        "id": 3001077,
         "year": 1071,
         "date": "熙宁四年·正月",
         "temporal": {
@@ -15522,7 +15522,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1072-shiyi-law",
+        "id": 3001132,
         "year": 1072,
         "date": "熙宁五年（1072）",
         "temporal": {
@@ -15558,7 +15558,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1074-wanganshi-baixing",
+        "id": 3001078,
         "year": 1074,
         "date": "熙宁七年·四月",
         "temporal": {
@@ -15595,7 +15595,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1079-wutaishian",
+        "id": 3001079,
         "year": 1079,
         "date": "元丰二年·七月—十二月",
         "temporal": {
@@ -15645,16 +15645,16 @@
       3001079
     ]
   },
-  "song-person-747a": {
+  "7001660": {
     "profile": {
-      "id": "song-person-747a",
+      "id": 7001660,
       "name": "吕惠卿",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "吕惠卿在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001660,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-747a"
     },
     "detail": {
       "id": "song-person-747a",
@@ -15670,7 +15670,7 @@
     },
     "story": [
       {
-        "id": "song-1074-wanganshi-baixing",
+        "id": 3001078,
         "year": 1074,
         "date": "熙宁七年·四月",
         "temporal": {
@@ -15713,16 +15713,16 @@
       3001078
     ]
   },
-  "song-person-5716": {
+  "7001661": {
     "profile": {
-      "id": "song-person-5716",
+      "id": 7001661,
       "name": "苏轼",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "苏轼在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001661,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-5716"
     },
     "detail": {
       "id": "song-person-5716",
@@ -15738,7 +15738,7 @@
     },
     "story": [
       {
-        "id": "song-1079-wutaishian",
+        "id": 3001079,
         "year": 1079,
         "date": "元丰二年·七月—十二月",
         "temporal": {
@@ -15783,16 +15783,16 @@
       3001079
     ]
   },
-  "song-person-92a5": {
+  "7001662": {
     "profile": {
-      "id": "song-person-92a5",
+      "id": 7001662,
       "name": "李定",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "李定在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001662,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-92a5"
     },
     "detail": {
       "id": "song-person-92a5",
@@ -15808,7 +15808,7 @@
     },
     "story": [
       {
-        "id": "song-1079-wutaishian",
+        "id": 3001079,
         "year": 1079,
         "date": "元丰二年·七月—十二月",
         "temporal": {
@@ -15853,16 +15853,16 @@
       3001079
     ]
   },
-  "song-person-4920": {
+  "7001663": {
     "profile": {
-      "id": "song-person-4920",
+      "id": 7001663,
       "name": "舒亶",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "舒亶在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001663,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4920"
     },
     "detail": {
       "id": "song-person-4920",
@@ -15878,7 +15878,7 @@
     },
     "story": [
       {
-        "id": "song-1079-wutaishian",
+        "id": 3001079,
         "year": 1079,
         "date": "元丰二年·七月—十二月",
         "temporal": {
@@ -15923,16 +15923,16 @@
       3001079
     ]
   },
-  "song-person-2a5a": {
+  "7001664": {
     "profile": {
-      "id": "song-person-2a5a",
+      "id": 7001664,
       "name": "赵煦",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵煦在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001664,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-2a5a"
     },
     "detail": {
       "id": "song-person-2a5a",
@@ -15948,7 +15948,7 @@
     },
     "story": [
       {
-        "id": "song-1094-shaosheng",
+        "id": 3001086,
         "year": 1094,
         "date": "绍圣元年·四月",
         "temporal": {
@@ -15991,16 +15991,16 @@
       3001086
     ]
   },
-  "song-person-bcdd": {
+  "7001665": {
     "profile": {
-      "id": "song-person-bcdd",
+      "id": 7001665,
       "name": "章惇",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "章惇在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001665,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-bcdd"
     },
     "detail": {
       "id": "song-person-bcdd",
@@ -16016,7 +16016,7 @@
     },
     "story": [
       {
-        "id": "song-1094-shaosheng",
+        "id": 3001086,
         "year": 1094,
         "date": "绍圣元年·四月",
         "temporal": {
@@ -16059,16 +16059,16 @@
       3001086
     ]
   },
-  "song-person-13eb": {
+  "7001666": {
     "profile": {
-      "id": "song-person-13eb",
+      "id": 7001666,
       "name": "蔡京",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "蔡京在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001666,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-13eb"
     },
     "detail": {
       "id": "song-person-13eb",
@@ -16084,7 +16084,7 @@
     },
     "story": [
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -16136,16 +16136,16 @@
       3001089
     ]
   },
-  "song-person-aff5": {
+  "7001667": {
     "profile": {
-      "id": "song-person-aff5",
+      "id": 7001667,
       "name": "赵佶",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵佶在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001667,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-aff5"
     },
     "detail": {
       "id": "song-person-aff5",
@@ -16161,7 +16161,7 @@
     },
     "story": [
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -16207,7 +16207,7 @@
         ]
       },
       {
-        "id": "song-1111-huashigang",
+        "id": 3001090,
         "year": 1111,
         "date": "政和元年—宣和二年（1111—1120）",
         "temporal": {
@@ -16250,7 +16250,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1120-fangla",
+        "id": 3001093,
         "year": 1120,
         "date": "宣和二年·十月—宣和三年八月",
         "temporal": {
@@ -16297,16 +16297,16 @@
       3001093
     ]
   },
-  "song-person-551a": {
+  "7001668": {
     "profile": {
-      "id": "song-person-551a",
+      "id": 7001668,
       "name": "童贯",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "童贯在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001668,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-551a"
     },
     "detail": {
       "id": "song-person-551a",
@@ -16322,7 +16322,7 @@
     },
     "story": [
       {
-        "id": "song-1102-yuanyou-party-tablet",
+        "id": 3001089,
         "year": 1102,
         "date": "1102年（宋徽宗崇宁元年）",
         "temporal": {
@@ -16368,7 +16368,7 @@
         ]
       },
       {
-        "id": "song-1120-haishang",
+        "id": 3001091,
         "year": 1115,
         "date": "宣和二年 · 冬",
         "temporal": {
@@ -16413,7 +16413,7 @@
         "processCount": 6
       },
       {
-        "id": "song-1120-fangla",
+        "id": 3001093,
         "year": 1120,
         "date": "宣和二年·十月—宣和三年八月",
         "temporal": {
@@ -16460,16 +16460,16 @@
       3001093
     ]
   },
-  "song-person-5ae9": {
+  "7001669": {
     "profile": {
-      "id": "song-person-5ae9",
+      "id": 7001669,
       "name": "朱勔",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "朱勔在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001669,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-5ae9"
     },
     "detail": {
       "id": "song-person-5ae9",
@@ -16485,7 +16485,7 @@
     },
     "story": [
       {
-        "id": "song-1111-huashigang",
+        "id": 3001090,
         "year": 1111,
         "date": "政和元年—宣和二年（1111—1120）",
         "temporal": {
@@ -16534,16 +16534,16 @@
       3001090
     ]
   },
-  "song-person-d9a0": {
+  "7001670": {
     "profile": {
-      "id": "song-person-d9a0",
+      "id": 7001670,
       "name": "方腊",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "方腊在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001670,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-d9a0"
     },
     "detail": {
       "id": "song-person-d9a0",
@@ -16559,7 +16559,7 @@
     },
     "story": [
       {
-        "id": "song-1120-fangla",
+        "id": 3001093,
         "year": 1120,
         "date": "宣和二年·十月—宣和三年八月",
         "temporal": {
@@ -16604,16 +16604,16 @@
       3001093
     ]
   },
-  "song-person-2e3d": {
+  "7001671": {
     "profile": {
-      "id": "song-person-2e3d",
+      "id": 7001671,
       "name": "宋江",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "宋江在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001671,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-2e3d"
     },
     "detail": {
       "id": "song-person-2e3d",
@@ -16629,7 +16629,7 @@
     },
     "story": [
       {
-        "id": "song-1121-songjiang",
+        "id": 3001092,
         "year": 1119,
         "date": "宣和元年—三年（1119—1121）",
         "temporal": {
@@ -16677,16 +16677,16 @@
       3001092
     ]
   },
-  "song-person-7e33": {
+  "7001672": {
     "profile": {
-      "id": "song-person-7e33",
+      "id": 7001672,
       "name": "张叔夜",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "张叔夜在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001672,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-7e33"
     },
     "detail": {
       "id": "song-person-7e33",
@@ -16702,7 +16702,7 @@
     },
     "story": [
       {
-        "id": "song-1121-songjiang",
+        "id": 3001092,
         "year": 1119,
         "date": "宣和元年—三年（1119—1121）",
         "temporal": {
@@ -16750,16 +16750,16 @@
       3001092
     ]
   },
-  "song-person-74af": {
+  "7001673": {
     "profile": {
-      "id": "song-person-74af",
+      "id": 7001673,
       "name": "李纲",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "李纲在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001673,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-74af"
     },
     "detail": {
       "id": "song-person-74af",
@@ -16775,7 +16775,7 @@
     },
     "story": [
       {
-        "id": "song-1126-kaifeng-shouwei",
+        "id": 3001096,
         "year": 1126,
         "date": "靖康元年·正月—十一月",
         "temporal": {
@@ -16818,16 +16818,16 @@
       3001096
     ]
   },
-  "song-person-cea7": {
+  "7001674": {
     "profile": {
-      "id": "song-person-cea7",
+      "id": 7001674,
       "name": "赵桓",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵桓在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001674,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-cea7"
     },
     "detail": {
       "id": "song-person-cea7",
@@ -16843,7 +16843,7 @@
     },
     "story": [
       {
-        "id": "song-1126-kaifeng-shouwei",
+        "id": 3001096,
         "year": 1126,
         "date": "靖康元年·正月—十一月",
         "temporal": {
@@ -16886,16 +16886,16 @@
       3001096
     ]
   },
-  "song-person-75d6": {
+  "7001675": {
     "profile": {
-      "id": "song-person-75d6",
+      "id": 7001675,
       "name": "完颜宗望",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "完颜宗望在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001675,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-75d6"
     },
     "detail": {
       "id": "song-person-75d6",
@@ -16911,7 +16911,7 @@
     },
     "story": [
       {
-        "id": "song-1126-kaifeng-shouwei",
+        "id": 3001096,
         "year": 1126,
         "date": "靖康元年·正月—十一月",
         "temporal": {
@@ -16954,16 +16954,16 @@
       3001096
     ]
   },
-  "song-person-546e": {
+  "7001676": {
     "profile": {
-      "id": "song-person-546e",
+      "id": 7001676,
       "name": "张浚",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "张浚在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001676,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-546e"
     },
     "detail": {
       "id": "song-person-546e",
@@ -16979,7 +16979,7 @@
     },
     "story": [
       {
-        "id": "song-1130-fuping",
+        "id": 3001101,
         "year": 1130,
         "date": "建炎四年·九月",
         "temporal": {
@@ -17023,16 +17023,16 @@
       3001101
     ]
   },
-  "song-person-0df9": {
+  "7001677": {
     "profile": {
-      "id": "song-person-0df9",
+      "id": 7001677,
       "name": "吴玠",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "吴玠在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001677,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-0df9"
     },
     "detail": {
       "id": "song-person-0df9",
@@ -17048,7 +17048,7 @@
     },
     "story": [
       {
-        "id": "song-1130-fuping",
+        "id": 3001101,
         "year": 1130,
         "date": "建炎四年·九月",
         "temporal": {
@@ -17092,16 +17092,16 @@
       3001101
     ]
   },
-  "song-person-bcb6": {
+  "7001678": {
     "profile": {
-      "id": "song-person-bcb6",
+      "id": 7001678,
       "name": "完颜宗弼",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "完颜宗弼在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001678,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-bcb6"
     },
     "detail": {
       "id": "song-person-bcb6",
@@ -17117,7 +17117,7 @@
     },
     "story": [
       {
-        "id": "song-1130-fuping",
+        "id": 3001101,
         "year": 1130,
         "date": "建炎四年·九月",
         "temporal": {
@@ -17161,16 +17161,16 @@
       3001101
     ]
   },
-  "song-person-32f0": {
+  "7001679": {
     "profile": {
-      "id": "song-person-32f0",
+      "id": 7001679,
       "name": "岳飞",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "岳飞在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001679,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-32f0"
     },
     "detail": {
       "id": "song-person-32f0",
@@ -17186,7 +17186,7 @@
     },
     "story": [
       {
-        "id": "song-1135-yangmiao",
+        "id": 3001105,
         "year": 1135,
         "date": "绍兴五年·六月",
         "temporal": {
@@ -17223,7 +17223,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1140-zhuxianzhen",
+        "id": 3001108,
         "year": 1140,
         "date": "绍兴十年·七—八月",
         "temporal": {
@@ -17260,7 +17260,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1142-yuefei-siqiu",
+        "id": 3001110,
         "year": 1142,
         "date": "绍兴十一年·腊月（1142年1月）",
         "temporal": {
@@ -17306,16 +17306,16 @@
       3001110
     ]
   },
-  "song-person-851c": {
+  "7001680": {
     "profile": {
-      "id": "song-person-851c",
+      "id": 7001680,
       "name": "杨么",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "杨么在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001680,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-851c"
     },
     "detail": {
       "id": "song-person-851c",
@@ -17331,7 +17331,7 @@
     },
     "story": [
       {
-        "id": "song-1135-yangmiao",
+        "id": 3001105,
         "year": 1135,
         "date": "绍兴五年·六月",
         "temporal": {
@@ -17374,16 +17374,16 @@
       3001105
     ]
   },
-  "song-person-6cb1": {
+  "7001681": {
     "profile": {
-      "id": "song-person-6cb1",
+      "id": 7001681,
       "name": "赵构",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵构在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001681,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6cb1"
     },
     "detail": {
       "id": "song-person-6cb1",
@@ -17399,7 +17399,7 @@
     },
     "story": [
       {
-        "id": "song-1140-zhuxianzhen",
+        "id": 3001108,
         "year": 1140,
         "date": "绍兴十年·七—八月",
         "temporal": {
@@ -17436,7 +17436,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1142-yuefei-siqiu",
+        "id": 3001110,
         "year": 1142,
         "date": "绍兴十一年·腊月（1142年1月）",
         "temporal": {
@@ -17481,16 +17481,16 @@
       3001110
     ]
   },
-  "song-person-0dd6": {
+  "7001682": {
     "profile": {
-      "id": "song-person-0dd6",
+      "id": 7001682,
       "name": "秦桧",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "秦桧在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001682,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-0dd6"
     },
     "detail": {
       "id": "song-person-0dd6",
@@ -17506,7 +17506,7 @@
     },
     "story": [
       {
-        "id": "song-1142-yuefei-siqiu",
+        "id": 3001110,
         "year": 1142,
         "date": "绍兴十一年·腊月（1142年1月）",
         "temporal": {
@@ -17550,16 +17550,16 @@
       3001110
     ]
   },
-  "song-person-9296": {
+  "7001683": {
     "profile": {
-      "id": "song-person-9296",
+      "id": 7001683,
       "name": "完颜亮",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "完颜亮在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001683,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-9296"
     },
     "detail": {
       "id": "song-person-9296",
@@ -17575,7 +17575,7 @@
     },
     "story": [
       {
-        "id": "song-1161-wanyanliang-beifa",
+        "id": 3001111,
         "year": 1161,
         "date": "绍兴三十一年·九月—十一月",
         "temporal": {
@@ -17624,16 +17624,16 @@
       3001111
     ]
   },
-  "song-person-55f4": {
+  "7001684": {
     "profile": {
-      "id": "song-person-55f4",
+      "id": 7001684,
       "name": "虞允文",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "虞允文在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001684,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-55f4"
     },
     "detail": {
       "id": "song-person-55f4",
@@ -17649,7 +17649,7 @@
     },
     "story": [
       {
-        "id": "song-1161-wanyanliang-beifa",
+        "id": 3001111,
         "year": 1161,
         "date": "绍兴三十一年·九月—十一月",
         "temporal": {
@@ -17698,16 +17698,16 @@
       3001111
     ]
   },
-  "song-person-edc5": {
+  "7001685": {
     "profile": {
-      "id": "song-person-edc5",
+      "id": 7001685,
       "name": "赵昚",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵昚在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001685,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-edc5"
     },
     "detail": {
       "id": "song-person-edc5",
@@ -17723,7 +17723,7 @@
     },
     "story": [
       {
-        "id": "song-1175-chunxi-zhizhi",
+        "id": 3001114,
         "year": 1175,
         "date": "淳熙二年—淳熙十六年（1175—1189）",
         "temporal": {
@@ -17769,16 +17769,16 @@
       3001114
     ]
   },
-  "song-person-c451": {
+  "7001686": {
     "profile": {
-      "id": "song-person-c451",
+      "id": 7001686,
       "name": "朱熹",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "朱熹在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001686,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c451"
     },
     "detail": {
       "id": "song-person-c451",
@@ -17794,7 +17794,7 @@
     },
     "story": [
       {
-        "id": "song-1190-zhuxi-daoxue",
+        "id": 3001117,
         "year": 1190,
         "date": "庆元二年—嘉定元年（1190—1208）",
         "temporal": {
@@ -17842,16 +17842,16 @@
       3001117
     ]
   },
-  "song-person-af79": {
+  "7001687": {
     "profile": {
-      "id": "song-person-af79",
+      "id": 7001687,
       "name": "韩侂胄",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "韩侂胄在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001687,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-af79"
     },
     "detail": {
       "id": "song-person-af79",
@@ -17867,7 +17867,7 @@
     },
     "story": [
       {
-        "id": "song-1190-zhuxi-daoxue",
+        "id": 3001117,
         "year": 1190,
         "date": "庆元二年—嘉定元年（1190—1208）",
         "temporal": {
@@ -17909,7 +17909,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1207-shimiyuan-quanxian",
+        "id": 3001120,
         "year": 1207,
         "date": "开禧三年·十一月",
         "temporal": {
@@ -17953,16 +17953,16 @@
       3001120
     ]
   },
-  "song-person-446e": {
+  "7001688": {
     "profile": {
-      "id": "song-person-446e",
+      "id": 7001688,
       "name": "赵汝愚",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵汝愚在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001688,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-446e"
     },
     "detail": {
       "id": "song-person-446e",
@@ -17978,7 +17978,7 @@
     },
     "story": [
       {
-        "id": "song-1190-zhuxi-daoxue",
+        "id": 3001117,
         "year": 1190,
         "date": "庆元二年—嘉定元年（1190—1208）",
         "temporal": {
@@ -18026,16 +18026,16 @@
       3001117
     ]
   },
-  "song-person-3c86": {
+  "7001689": {
     "profile": {
-      "id": "song-person-3c86",
+      "id": 7001689,
       "name": "史弥远",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "史弥远在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001689,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-3c86"
     },
     "detail": {
       "id": "song-person-3c86",
@@ -18051,7 +18051,7 @@
     },
     "story": [
       {
-        "id": "song-1207-shimiyuan-quanxian",
+        "id": 3001120,
         "year": 1207,
         "date": "开禧三年·十一月",
         "temporal": {
@@ -18088,7 +18088,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1208-jiading-peace",
+        "id": 3001121,
         "year": 1208,
         "date": "嘉定元年",
         "temporal": {
@@ -18131,16 +18131,16 @@
       3001121
     ]
   },
-  "song-person-0745": {
+  "7001690": {
     "profile": {
-      "id": "song-person-0745",
+      "id": 7001690,
       "name": "杨皇后",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "杨皇后在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001690,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-0745"
     },
     "detail": {
       "id": "song-person-0745",
@@ -18156,7 +18156,7 @@
     },
     "story": [
       {
-        "id": "song-1207-shimiyuan-quanxian",
+        "id": 3001120,
         "year": 1207,
         "date": "开禧三年·十一月",
         "temporal": {
@@ -18199,16 +18199,16 @@
       3001120
     ]
   },
-  "song-person-50af": {
+  "7001691": {
     "profile": {
-      "id": "song-person-50af",
+      "id": 7001691,
       "name": "赵昀",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵昀在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001691,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-50af"
     },
     "detail": {
       "id": "song-person-50af",
@@ -18224,7 +18224,7 @@
     },
     "story": [
       {
-        "id": "song-1233-lianmeng-miejin",
+        "id": 3001123,
         "year": 1233,
         "date": "绍定六年·十月",
         "temporal": {
@@ -18266,16 +18266,16 @@
       3001123
     ]
   },
-  "song-person-d9e1": {
+  "7001692": {
     "profile": {
-      "id": "song-person-d9e1",
+      "id": 7001692,
       "name": "完颜珣",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "完颜珣在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001692,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-d9e1"
     },
     "detail": {
       "id": "song-person-d9e1",
@@ -18294,16 +18294,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-4649": {
+  "7001693": {
     "profile": {
-      "id": "song-person-4649",
+      "id": 7001693,
       "name": "孟珙",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "孟珙在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001693,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4649"
     },
     "detail": {
       "id": "song-person-4649",
@@ -18319,7 +18319,7 @@
     },
     "story": [
       {
-        "id": "song-1233-lianmeng-miejin",
+        "id": 3001123,
         "year": 1233,
         "date": "绍定六年·十月",
         "temporal": {
@@ -18361,16 +18361,16 @@
       3001123
     ]
   },
-  "song-person-ef25": {
+  "7001694": {
     "profile": {
-      "id": "song-person-ef25",
+      "id": 7001694,
       "name": "余玠",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "余玠在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001694,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-ef25"
     },
     "detail": {
       "id": "song-person-ef25",
@@ -18386,7 +18386,7 @@
     },
     "story": [
       {
-        "id": "song-1243-yujie-shushou",
+        "id": 3001125,
         "year": 1243,
         "date": "淳祐三年—宝祐元年（1243—1253）",
         "temporal": {
@@ -18433,16 +18433,16 @@
       3001125
     ]
   },
-  "song-person-6260": {
+  "7001695": {
     "profile": {
-      "id": "song-person-6260",
+      "id": 7001695,
       "name": "贾似道",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "贾似道在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001695,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6260"
     },
     "detail": {
       "id": "song-person-6260",
@@ -18458,7 +18458,7 @@
     },
     "story": [
       {
-        "id": "song-1258-jia-shidao-quanxian",
+        "id": 3001127,
         "year": 1258,
         "date": "宝祐六年—开庆元年（1258—1259）",
         "temporal": {
@@ -18499,7 +18499,7 @@
         "kind": "point"
       },
       {
-        "id": "song-1275-dingjiazhou",
+        "id": 3001130,
         "year": 1275,
         "date": "德祐元年·二月",
         "temporal": {
@@ -18544,16 +18544,16 @@
       3001130
     ]
   },
-  "song-person-0a09": {
+  "7001696": {
     "profile": {
-      "id": "song-person-0a09",
+      "id": 7001696,
       "name": "赵禥",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵禥在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001696,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-0a09"
     },
     "detail": {
       "id": "song-person-0a09",
@@ -18569,7 +18569,7 @@
     },
     "story": [
       {
-        "id": "song-1258-jia-shidao-quanxian",
+        "id": 3001127,
         "year": 1258,
         "date": "宝祐六年—开庆元年（1258—1259）",
         "temporal": {
@@ -18616,16 +18616,16 @@
       3001127
     ]
   },
-  "song-person-dfdf": {
+  "7001697": {
     "profile": {
-      "id": "song-person-dfdf",
+      "id": 7001697,
       "name": "吕文焕",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "吕文焕在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001697,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-dfdf"
     },
     "detail": {
       "id": "song-person-dfdf",
@@ -18641,7 +18641,7 @@
     },
     "story": [
       {
-        "id": "yuan-1273-xiangyang-fall",
+        "id": 3001268,
         "year": 1273,
         "date": "元至元十年（1273）",
         "temporal": {
@@ -18692,16 +18692,16 @@
       3001268
     ]
   },
-  "song-person-cfe3": {
+  "7001698": {
     "profile": {
-      "id": "song-person-cfe3",
+      "id": 7001698,
       "name": "阿术",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "阿术在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001698,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-cfe3"
     },
     "detail": {
       "id": "song-person-cfe3",
@@ -18717,7 +18717,7 @@
     },
     "story": [
       {
-        "id": "yuan-1273-xiangyang-fall",
+        "id": 3001268,
         "year": 1273,
         "date": "元至元十年（1273）",
         "temporal": {
@@ -18768,16 +18768,16 @@
       3001268
     ]
   },
-  "song-person-4338": {
+  "7001699": {
     "profile": {
-      "id": "song-person-4338",
+      "id": 7001699,
       "name": "伯颜",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "伯颜在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001699,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4338"
     },
     "detail": {
       "id": "song-person-4338",
@@ -18793,7 +18793,7 @@
     },
     "story": [
       {
-        "id": "yuan-1273-xiangyang-fall",
+        "id": 3001268,
         "year": 1273,
         "date": "元至元十年（1273）",
         "temporal": {
@@ -18838,7 +18838,7 @@
         ]
       },
       {
-        "id": "song-1275-dingjiazhou",
+        "id": 3001130,
         "year": 1275,
         "date": "德祐元年·二月",
         "temporal": {
@@ -18883,16 +18883,16 @@
       3001130
     ]
   },
-  "song-person-701f": {
+  "7001700": {
     "profile": {
-      "id": "song-person-701f",
+      "id": 7001700,
       "name": "孙虎臣",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "孙虎臣在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001700,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-701f"
     },
     "detail": {
       "id": "song-person-701f",
@@ -18908,7 +18908,7 @@
     },
     "story": [
       {
-        "id": "song-1275-dingjiazhou",
+        "id": 3001130,
         "year": 1275,
         "date": "德祐元年·二月",
         "temporal": {
@@ -18952,16 +18952,16 @@
       3001130
     ]
   },
-  "song-person-186a": {
+  "7001701": {
     "profile": {
-      "id": "song-person-186a",
+      "id": 7001701,
       "name": "赵昰",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "赵昰在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001701,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-186a"
     },
     "detail": {
       "id": "song-person-186a",
@@ -18977,7 +18977,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -19021,16 +19021,16 @@
       3001131
     ]
   },
-  "song-person-1a71": {
+  "7001702": {
     "profile": {
-      "id": "song-person-1a71",
+      "id": 7001702,
       "name": "文天祥",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "文天祥在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001702,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-1a71"
     },
     "detail": {
       "id": "song-person-1a71",
@@ -19046,7 +19046,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -19090,16 +19090,16 @@
       3001131
     ]
   },
-  "song-person-d3f6": {
+  "7001703": {
     "profile": {
-      "id": "song-person-d3f6",
+      "id": 7001703,
       "name": "张世杰",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "张世杰在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001703,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-d3f6"
     },
     "detail": {
       "id": "song-person-d3f6",
@@ -19115,7 +19115,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -19159,16 +19159,16 @@
       3001131
     ]
   },
-  "song-person-ed2e": {
+  "7001704": {
     "profile": {
-      "id": "song-person-ed2e",
+      "id": 7001704,
       "name": "陆秀夫",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "陆秀夫在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001704,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-ed2e"
     },
     "detail": {
       "id": "song-person-ed2e",
@@ -19184,7 +19184,7 @@
     },
     "story": [
       {
-        "id": "song-1276-fuzhou-liuchao",
+        "id": 3001131,
         "year": 1276,
         "date": "景炎元年·五月",
         "temporal": {
@@ -19228,16 +19228,16 @@
       3001131
     ]
   },
-  "song-person-7ff6": {
+  "7001705": {
     "profile": {
-      "id": "song-person-7ff6",
+      "id": 7001705,
       "name": "张弘范",
       "period": "song",
       "identity": "song时期政治、军事或社会事件参与者",
       "bio": "张弘范在本库song时间线中参与相关事件。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在与song相关的事件。",
-      "personId": 7001705,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-7ff6"
     },
     "detail": {
       "id": "song-person-7ff6",
@@ -19256,16 +19256,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-0c2d": {
+  "7001706": {
     "profile": {
-      "id": "song-person-0c2d",
+      "id": 7001706,
       "name": "赵匡胤",
       "period": "宋",
       "identity": "赵匡胤",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001706,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-0c2d"
     },
     "detail": {
       "id": "song-person-0c2d",
@@ -19282,16 +19282,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-5c8f": {
+  "7001707": {
     "profile": {
-      "id": "song-person-5c8f",
+      "id": 7001707,
       "name": "石守信",
       "period": "宋",
       "identity": "石守信",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001707,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-5c8f"
     },
     "detail": {
       "id": "song-person-5c8f",
@@ -19308,16 +19308,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-b4ea": {
+  "7001708": {
     "profile": {
-      "id": "song-person-b4ea",
+      "id": 7001708,
       "name": "高怀德",
       "period": "宋",
       "identity": "高怀德",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001708,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-b4ea"
     },
     "detail": {
       "id": "song-person-b4ea",
@@ -19334,16 +19334,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-f4e9": {
+  "7001709": {
     "profile": {
-      "id": "song-person-f4e9",
+      "id": 7001709,
       "name": "赵普",
       "period": "宋",
       "identity": "赵普",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001709,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f4e9"
     },
     "detail": {
       "id": "song-person-f4e9",
@@ -19357,7 +19357,7 @@
     },
     "story": [
       {
-        "id": "song-0963-yi-bing-quan",
+        "id": 3001053,
         "year": 963,
         "date": "建隆四年",
         "temporal": {
@@ -19399,16 +19399,16 @@
       3001053
     ]
   },
-  "song-person-f56c": {
+  "7001710": {
     "profile": {
-      "id": "song-person-f56c",
+      "id": 7001710,
       "name": "刘继元",
       "period": "宋",
       "identity": "刘继元",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001710,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f56c"
     },
     "detail": {
       "id": "song-person-f56c",
@@ -19422,7 +19422,7 @@
     },
     "story": [
       {
-        "id": "song-0969-song-beifa-beihan-fail",
+        "id": 3001055,
         "year": 969,
         "date": "宋开宝二年（969年）二月至闰五月",
         "temporal": {
@@ -19474,16 +19474,16 @@
       3001055
     ]
   },
-  "song-person-1ed1": {
+  "7001711": {
     "profile": {
-      "id": "song-person-1ed1",
+      "id": 7001711,
       "name": "耶律沙",
       "period": "宋",
       "identity": "耶律沙",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001711,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-1ed1"
     },
     "detail": {
       "id": "song-person-1ed1",
@@ -19497,7 +19497,7 @@
     },
     "story": [
       {
-        "id": "song-0969-song-beifa-beihan-fail",
+        "id": 3001055,
         "year": 969,
         "date": "宋开宝二年（969年）二月至闰五月",
         "temporal": {
@@ -19549,16 +19549,16 @@
       3001055
     ]
   },
-  "song-person-4933": {
+  "7001712": {
     "profile": {
-      "id": "song-person-4933",
+      "id": 7001712,
       "name": "赵光义",
       "period": "宋",
       "identity": "赵光义",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001712,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4933"
     },
     "detail": {
       "id": "song-person-4933",
@@ -19575,16 +19575,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-bf57": {
+  "7001713": {
     "profile": {
-      "id": "song-person-bf57",
+      "id": 7001713,
       "name": "耶律休哥",
       "period": "宋",
       "identity": "耶律休哥",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001713,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-bf57"
     },
     "detail": {
       "id": "song-person-bf57",
@@ -19601,16 +19601,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-4c04": {
+  "7001714": {
     "profile": {
-      "id": "song-person-4c04",
+      "id": 7001714,
       "name": "曹彬",
       "period": "宋",
       "identity": "曹彬",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001714,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4c04"
     },
     "detail": {
       "id": "song-person-4c04",
@@ -19624,7 +19624,7 @@
     },
     "story": [
       {
-        "id": "liao-0986-yongxi-northern-expedition",
+        "id": 3001023,
         "year": 986,
         "date": "雍熙三年",
         "temporal": {
@@ -19688,16 +19688,16 @@
       3001023
     ]
   },
-  "song-person-f576": {
+  "7001715": {
     "profile": {
-      "id": "song-person-f576",
+      "id": 7001715,
       "name": "李继迁",
       "period": "宋",
       "identity": "李继迁",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001715,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f576"
     },
     "detail": {
       "id": "song-person-f576",
@@ -19714,16 +19714,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-860a": {
+  "7001716": {
     "profile": {
-      "id": "song-person-860a",
+      "id": 7001716,
       "name": "赵恒",
       "period": "宋",
       "identity": "赵恒",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001716,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-860a"
     },
     "detail": {
       "id": "song-person-860a",
@@ -19740,16 +19740,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-025e": {
+  "7001717": {
     "profile": {
-      "id": "song-person-025e",
+      "id": 7001717,
       "name": "侬智高",
       "period": "宋",
       "identity": "侬智高",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001717,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-025e"
     },
     "detail": {
       "id": "song-person-025e",
@@ -19766,16 +19766,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-3fe1": {
+  "7001718": {
     "profile": {
-      "id": "song-person-3fe1",
+      "id": 7001718,
       "name": "狄青",
       "period": "宋",
       "identity": "狄青",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001718,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-3fe1"
     },
     "detail": {
       "id": "song-person-3fe1",
@@ -19792,16 +19792,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-d4c2": {
+  "7001719": {
     "profile": {
-      "id": "song-person-d4c2",
+      "id": 7001719,
       "name": "王安石",
       "period": "宋",
       "identity": "王安石",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001719,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-d4c2"
     },
     "detail": {
       "id": "song-person-d4c2",
@@ -19818,16 +19818,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-c5e9": {
+  "7001720": {
     "profile": {
-      "id": "song-person-c5e9",
+      "id": 7001720,
       "name": "赵顼",
       "period": "宋",
       "identity": "赵顼",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001720,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c5e9"
     },
     "detail": {
       "id": "song-person-c5e9",
@@ -19844,16 +19844,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-6695": {
+  "7001721": {
     "profile": {
-      "id": "song-person-6695",
+      "id": 7001721,
       "name": "吕惠卿",
       "period": "宋",
       "identity": "吕惠卿",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001721,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6695"
     },
     "detail": {
       "id": "song-person-6695",
@@ -19870,16 +19870,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-c1ed": {
+  "7001722": {
     "profile": {
-      "id": "song-person-c1ed",
+      "id": 7001722,
       "name": "苏轼",
       "period": "宋",
       "identity": "苏轼",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001722,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c1ed"
     },
     "detail": {
       "id": "song-person-c1ed",
@@ -19896,16 +19896,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-569f": {
+  "7001723": {
     "profile": {
-      "id": "song-person-569f",
+      "id": 7001723,
       "name": "李定",
       "period": "宋",
       "identity": "李定",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001723,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-569f"
     },
     "detail": {
       "id": "song-person-569f",
@@ -19922,16 +19922,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-f1f7": {
+  "7001724": {
     "profile": {
-      "id": "song-person-f1f7",
+      "id": 7001724,
       "name": "舒亶",
       "period": "宋",
       "identity": "舒亶",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001724,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f1f7"
     },
     "detail": {
       "id": "song-person-f1f7",
@@ -19948,16 +19948,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-8af1": {
+  "7001725": {
     "profile": {
-      "id": "song-person-8af1",
+      "id": 7001725,
       "name": "赵煦",
       "period": "宋",
       "identity": "赵煦",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001725,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-8af1"
     },
     "detail": {
       "id": "song-person-8af1",
@@ -19974,16 +19974,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-478a": {
+  "7001726": {
     "profile": {
-      "id": "song-person-478a",
+      "id": 7001726,
       "name": "章惇",
       "period": "宋",
       "identity": "章惇",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001726,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-478a"
     },
     "detail": {
       "id": "song-person-478a",
@@ -20000,16 +20000,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-f9a8": {
+  "7001727": {
     "profile": {
-      "id": "song-person-f9a8",
+      "id": 7001727,
       "name": "司马光",
       "period": "宋",
       "identity": "司马光",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001727,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f9a8"
     },
     "detail": {
       "id": "song-person-f9a8",
@@ -20026,16 +20026,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-3cf3": {
+  "7001728": {
     "profile": {
-      "id": "song-person-3cf3",
+      "id": 7001728,
       "name": "蔡京",
       "period": "宋",
       "identity": "蔡京",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001728,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-3cf3"
     },
     "detail": {
       "id": "song-person-3cf3",
@@ -20052,16 +20052,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-100c": {
+  "7001729": {
     "profile": {
-      "id": "song-person-100c",
+      "id": 7001729,
       "name": "赵佶",
       "period": "宋",
       "identity": "赵佶",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001729,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-100c"
     },
     "detail": {
       "id": "song-person-100c",
@@ -20078,16 +20078,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-79f8": {
+  "7001730": {
     "profile": {
-      "id": "song-person-79f8",
+      "id": 7001730,
       "name": "童贯",
       "period": "宋",
       "identity": "童贯",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001730,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-79f8"
     },
     "detail": {
       "id": "song-person-79f8",
@@ -20104,16 +20104,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-27eb": {
+  "7001731": {
     "profile": {
-      "id": "song-person-27eb",
+      "id": 7001731,
       "name": "朱勔",
       "period": "宋",
       "identity": "朱勔",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001731,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-27eb"
     },
     "detail": {
       "id": "song-person-27eb",
@@ -20130,16 +20130,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-c8b3": {
+  "7001732": {
     "profile": {
-      "id": "song-person-c8b3",
+      "id": 7001732,
       "name": "方腊",
       "period": "宋",
       "identity": "方腊",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001732,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c8b3"
     },
     "detail": {
       "id": "song-person-c8b3",
@@ -20156,16 +20156,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-3fe9": {
+  "7001733": {
     "profile": {
-      "id": "song-person-3fe9",
+      "id": 7001733,
       "name": "宋江",
       "period": "宋",
       "identity": "宋江",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001733,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-3fe9"
     },
     "detail": {
       "id": "song-person-3fe9",
@@ -20182,16 +20182,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-bda4": {
+  "7001734": {
     "profile": {
-      "id": "song-person-bda4",
+      "id": 7001734,
       "name": "张叔夜",
       "period": "宋",
       "identity": "张叔夜",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001734,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-bda4"
     },
     "detail": {
       "id": "song-person-bda4",
@@ -20208,16 +20208,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-2bfd": {
+  "7001735": {
     "profile": {
-      "id": "song-person-2bfd",
+      "id": 7001735,
       "name": "李纲",
       "period": "宋",
       "identity": "李纲",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001735,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-2bfd"
     },
     "detail": {
       "id": "song-person-2bfd",
@@ -20234,16 +20234,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-8657": {
+  "7001736": {
     "profile": {
-      "id": "song-person-8657",
+      "id": 7001736,
       "name": "赵桓",
       "period": "宋",
       "identity": "赵桓",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001736,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-8657"
     },
     "detail": {
       "id": "song-person-8657",
@@ -20260,16 +20260,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-f401": {
+  "7001737": {
     "profile": {
-      "id": "song-person-f401",
+      "id": 7001737,
       "name": "完颜宗望",
       "period": "宋",
       "identity": "完颜宗望",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001737,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f401"
     },
     "detail": {
       "id": "song-person-f401",
@@ -20286,16 +20286,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-1823": {
+  "7001738": {
     "profile": {
-      "id": "song-person-1823",
+      "id": 7001738,
       "name": "赵构",
       "period": "宋",
       "identity": "赵构",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001738,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-1823"
     },
     "detail": {
       "id": "song-person-1823",
@@ -20312,16 +20312,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-5503": {
+  "7001739": {
     "profile": {
-      "id": "song-person-5503",
+      "id": 7001739,
       "name": "苗傅",
       "period": "宋",
       "identity": "苗傅",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001739,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-5503"
     },
     "detail": {
       "id": "song-person-5503",
@@ -20335,7 +20335,7 @@
     },
     "story": [
       {
-        "id": "song-1129-miaoliu",
+        "id": 3001100,
         "year": 1129,
         "date": "建炎三年 · 三月",
         "temporal": {
@@ -20380,16 +20380,16 @@
       3001100
     ]
   },
-  "song-person-6736": {
+  "7001740": {
     "profile": {
-      "id": "song-person-6736",
+      "id": 7001740,
       "name": "刘正彦",
       "period": "宋",
       "identity": "刘正彦",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001740,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6736"
     },
     "detail": {
       "id": "song-person-6736",
@@ -20403,7 +20403,7 @@
     },
     "story": [
       {
-        "id": "song-1129-miaoliu",
+        "id": 3001100,
         "year": 1129,
         "date": "建炎三年 · 三月",
         "temporal": {
@@ -20448,16 +20448,16 @@
       3001100
     ]
   },
-  "song-person-0e46": {
+  "7001741": {
     "profile": {
-      "id": "song-person-0e46",
+      "id": 7001741,
       "name": "韩世忠",
       "period": "宋",
       "identity": "韩世忠",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001741,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-0e46"
     },
     "detail": {
       "id": "song-person-0e46",
@@ -20474,16 +20474,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-c61b": {
+  "7001742": {
     "profile": {
-      "id": "song-person-c61b",
+      "id": 7001742,
       "name": "岳飞",
       "period": "宋",
       "identity": "岳飞",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001742,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c61b"
     },
     "detail": {
       "id": "song-person-c61b",
@@ -20500,16 +20500,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-9fad": {
+  "7001743": {
     "profile": {
-      "id": "song-person-9fad",
+      "id": 7001743,
       "name": "杨么",
       "period": "宋",
       "identity": "杨么",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001743,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-9fad"
     },
     "detail": {
       "id": "song-person-9fad",
@@ -20526,16 +20526,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-eb9f": {
+  "7001744": {
     "profile": {
-      "id": "song-person-eb9f",
+      "id": 7001744,
       "name": "虞允文",
       "period": "宋",
       "identity": "虞允文",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001744,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-eb9f"
     },
     "detail": {
       "id": "song-person-eb9f",
@@ -20552,16 +20552,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-83e9": {
+  "7001745": {
     "profile": {
-      "id": "song-person-83e9",
+      "id": 7001745,
       "name": "完颜亮",
       "period": "宋",
       "identity": "完颜亮",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001745,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-83e9"
     },
     "detail": {
       "id": "song-person-83e9",
@@ -20578,16 +20578,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-dddc": {
+  "7001746": {
     "profile": {
-      "id": "song-person-dddc",
+      "id": 7001746,
       "name": "赵昚",
       "period": "宋",
       "identity": "赵昚",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001746,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-dddc"
     },
     "detail": {
       "id": "song-person-dddc",
@@ -20604,16 +20604,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-b1c3": {
+  "7001747": {
     "profile": {
-      "id": "song-person-b1c3",
+      "id": 7001747,
       "name": "张浚",
       "period": "宋",
       "identity": "张浚",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001747,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-b1c3"
     },
     "detail": {
       "id": "song-person-b1c3",
@@ -20630,16 +20630,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-c92a": {
+  "7001748": {
     "profile": {
-      "id": "song-person-c92a",
+      "id": 7001748,
       "name": "韩侂胄",
       "period": "宋",
       "identity": "韩侂胄",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001748,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-c92a"
     },
     "detail": {
       "id": "song-person-c92a",
@@ -20656,16 +20656,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-953e": {
+  "7001749": {
     "profile": {
-      "id": "song-person-953e",
+      "id": 7001749,
       "name": "赵汝愚",
       "period": "宋",
       "identity": "赵汝愚",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001749,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-953e"
     },
     "detail": {
       "id": "song-person-953e",
@@ -20682,16 +20682,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-15ad": {
+  "7001750": {
     "profile": {
-      "id": "song-person-15ad",
+      "id": 7001750,
       "name": "朱熹",
       "period": "宋",
       "identity": "朱熹",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001750,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-15ad"
     },
     "detail": {
       "id": "song-person-15ad",
@@ -20708,16 +20708,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-1fa3": {
+  "7001751": {
     "profile": {
-      "id": "song-person-1fa3",
+      "id": 7001751,
       "name": "赵惇",
       "period": "宋",
       "identity": "赵惇",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001751,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-1fa3"
     },
     "detail": {
       "id": "song-person-1fa3",
@@ -20734,16 +20734,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-fae5": {
+  "7001752": {
     "profile": {
-      "id": "song-person-fae5",
+      "id": 7001752,
       "name": "宪圣太皇太后吴氏",
       "period": "宋",
       "identity": "宪圣太皇太后吴氏",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001752,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-fae5"
     },
     "detail": {
       "id": "song-person-fae5",
@@ -20760,16 +20760,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-b9bb": {
+  "7001753": {
     "profile": {
-      "id": "song-person-b9bb",
+      "id": 7001753,
       "name": "赵扩",
       "period": "宋",
       "identity": "赵扩",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001753,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-b9bb"
     },
     "detail": {
       "id": "song-person-b9bb",
@@ -20786,16 +20786,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-4bdc": {
+  "7001754": {
     "profile": {
-      "id": "song-person-4bdc",
+      "id": 7001754,
       "name": "史弥远",
       "period": "宋",
       "identity": "史弥远",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001754,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4bdc"
     },
     "detail": {
       "id": "song-person-4bdc",
@@ -20812,16 +20812,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-ebda": {
+  "7001755": {
     "profile": {
-      "id": "song-person-ebda",
+      "id": 7001755,
       "name": "刘太后",
       "period": "宋",
       "identity": "刘太后",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001755,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-ebda"
     },
     "detail": {
       "id": "song-person-ebda",
@@ -20838,16 +20838,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-33ac": {
+  "7001756": {
     "profile": {
-      "id": "song-person-33ac",
+      "id": 7001756,
       "name": "宋仁宗",
       "period": "宋",
       "identity": "宋仁宗",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001756,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-33ac"
     },
     "detail": {
       "id": "song-person-33ac",
@@ -20864,16 +20864,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-f123": {
+  "7001757": {
     "profile": {
-      "id": "song-person-f123",
+      "id": 7001757,
       "name": "王曾",
       "period": "宋",
       "identity": "王曾",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001757,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-f123"
     },
     "detail": {
       "id": "song-person-f123",
@@ -20890,16 +20890,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-59bb": {
+  "7001758": {
     "profile": {
-      "id": "song-person-59bb",
+      "id": 7001758,
       "name": "吕夷简",
       "period": "宋",
       "identity": "吕夷简",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001758,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-59bb"
     },
     "detail": {
       "id": "song-person-59bb",
@@ -20913,7 +20913,7 @@
     },
     "story": [
       {
-        "id": "song-1022-renzong-accession-liu-regency",
+        "id": 3001067,
         "year": 1022,
         "date": "乾兴元年",
         "temporal": {
@@ -20962,16 +20962,16 @@
       3001067
     ]
   },
-  "song-person-02df": {
+  "7001759": {
     "profile": {
-      "id": "song-person-02df",
+      "id": 7001759,
       "name": "李元昊",
       "period": "宋",
       "identity": "李元昊",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001759,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-02df"
     },
     "detail": {
       "id": "song-person-02df",
@@ -20988,16 +20988,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-a874": {
+  "7001760": {
     "profile": {
-      "id": "song-person-a874",
+      "id": 7001760,
       "name": "范仲淹",
       "period": "宋",
       "identity": "范仲淹",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001760,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-a874"
     },
     "detail": {
       "id": "song-person-a874",
@@ -21014,16 +21014,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-85f4": {
+  "7001761": {
     "profile": {
-      "id": "song-person-85f4",
+      "id": 7001761,
       "name": "赵曙",
       "period": "宋",
       "identity": "赵曙",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001761,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-85f4"
     },
     "detail": {
       "id": "song-person-85f4",
@@ -21040,16 +21040,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-4b6e": {
+  "7001762": {
     "profile": {
-      "id": "song-person-4b6e",
+      "id": 7001762,
       "name": "高太后",
       "period": "宋",
       "identity": "高太后",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001762,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4b6e"
     },
     "detail": {
       "id": "song-person-4b6e",
@@ -21066,16 +21066,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-2d33": {
+  "7001763": {
     "profile": {
-      "id": "song-person-2d33",
+      "id": 7001763,
       "name": "吕公著",
       "period": "宋",
       "identity": "吕公著",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001763,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-2d33"
     },
     "detail": {
       "id": "song-person-2d33",
@@ -21092,16 +21092,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-edc4": {
+  "7001764": {
     "profile": {
-      "id": "song-person-edc4",
+      "id": 7001764,
       "name": "宋哲宗",
       "period": "宋",
       "identity": "宋哲宗",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001764,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-edc4"
     },
     "detail": {
       "id": "song-person-edc4",
@@ -21118,16 +21118,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-6fa6": {
+  "7001765": {
     "profile": {
-      "id": "song-person-6fa6",
+      "id": 7001765,
       "name": "完颜宗翰",
       "period": "宋",
       "identity": "完颜宗翰",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001765,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6fa6"
     },
     "detail": {
       "id": "song-person-6fa6",
@@ -21144,16 +21144,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-6941": {
+  "7001766": {
     "profile": {
-      "id": "song-person-6941",
+      "id": 7001766,
       "name": "吕颐浩",
       "period": "宋",
       "identity": "吕颐浩",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001766,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-6941"
     },
     "detail": {
       "id": "song-person-6941",
@@ -21167,7 +21167,7 @@
     },
     "story": [
       {
-        "id": "song-1130-jianyan-tongjing",
+        "id": 3001102,
         "year": 1130,
         "date": "建炎四年",
         "temporal": {
@@ -21209,16 +21209,16 @@
       3001102
     ]
   },
-  "song-person-4f18": {
+  "7001767": {
     "profile": {
-      "id": "song-person-4f18",
+      "id": 7001767,
       "name": "孟珙",
       "period": "宋",
       "identity": "孟珙",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001767,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-4f18"
     },
     "detail": {
       "id": "song-person-4f18",
@@ -21235,16 +21235,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-01bb": {
+  "7001768": {
     "profile": {
-      "id": "song-person-01bb",
+      "id": 7001768,
       "name": "宋真宗",
       "period": "宋",
       "identity": "宋真宗",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001768,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-01bb"
     },
     "detail": {
       "id": "song-person-01bb",
@@ -21261,16 +21261,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-669f": {
+  "7001769": {
     "profile": {
-      "id": "song-person-669f",
+      "id": 7001769,
       "name": "丁谓",
       "period": "宋",
       "identity": "丁谓",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001769,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-669f"
     },
     "detail": {
       "id": "song-person-669f",
@@ -21287,16 +21287,16 @@
     "connections": [],
     "storyEventIds": []
   },
-  "song-person-3bcc": {
+  "7001770": {
     "profile": {
-      "id": "song-person-3bcc",
+      "id": 7001770,
       "name": "完颜阿骨打",
       "period": "宋",
       "identity": "完颜阿骨打",
       "bio": "见载于song相关事件。",
       "arc": "",
-      "personId": 7001770,
-      "dynastyId": 1000013
+      "dynastyId": 1000013,
+      "personSlug": "song-person-3bcc"
     },
     "detail": {
       "id": "song-person-3bcc",

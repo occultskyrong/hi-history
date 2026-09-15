@@ -82,30 +82,30 @@ const baseFixture = () => ({
   manifest: {
     schemaVersion: 5, version: packageVersion, eventCount: 1, personCount: 1, subEventCount: 1, sharedPeople: 0,
     dynasties: [{
-      id: 'test', name: '测试', years: '100年', status: 'published', counts: { events: 1, details: 1, processes: 1, people: 1 },
+      id: 1000001, slug: 'test', name: '测试', years: '100年', status: 'published', counts: { events: 1, details: 1, processes: 1, people: 1 },
       officialRange: { start: 100, end: 100 }, coverageRange: { start: 100, end: 100 },
-      periods: [{ id: 'official', name: '正式期', years: '100年', start: 100, end: 100, relation: 'official', relationLabel: '', status: 'published' }]
+      periods: [{ id: 2000001, slug: 'official', name: '正式期', years: '100年', start: 100, end: 100, relation: 'official', relationLabel: '', status: 'published' }]
     }]
   },
   events: [{
-    id: 'test-0100-process', year: 100, date: '100年', temporal, afterEventIds: [], title: '测试过程',
+    id: 3000001, eventSlug: 'test-0100-process', dynastyId: 1000001, periodId: 2000001, year: 100, date: '100年', temporal, afterEventIds: [], title: '测试过程',
     summary: '甲在测试地发布命令并完成可核对的处置，相关参与者随后依据该命令调整行动并留下直接结果记录。',
-    people: ['甲'], places: ['测试地'], topics: ['测试'], sourceCount: 2, major: false, kind: 'process', processCount: 1, impactScore: score()
+    people: ['甲'], peopleIds: [7000001], places: ['测试地'], topics: ['测试'], sourceCount: 2, major: false, kind: 'process', processCount: 1, impactScore: score()
   }],
-  details: { 'test-0100-process': { id: 'test-0100-process', chronology: [], evidence: [
+  details: { '3000001': { id: 5000001, eventId: 3000001, eventSlug: 'test-0100-process', chronology: [], evidence: [
     { title: '《测试史》·卷一', url: 'https://example.test/source-a' },
     { title: '《测试录》·第一篇', url: 'https://example.test/source-b' }
   ], disputes: [] } },
-  processes: { 'test-0100-process': {
-    eventId: 'test-0100-process', title: '测试过程', span: '100年', overview: '用于验证过程事件契约的独立最小样本。', granularity: 'standard', subevents: [{
-      id: 'test-0100-process-01', parentEventId: 'test-0100-process', sequence: 1, phase: '执行', date: '100年', temporal,
+  processes: { '3000001': {
+    id: 6000001, eventId: 3000001, eventSlug: 'test-0100-process', title: '测试过程', span: '100年', overview: '用于验证过程事件契约的独立最小样本。', granularity: 'standard', subevents: [{
+      id: 4000001, parentEventId: 3000001, subEventSlug: 'test-0100-process-01', sequence: 1, phase: '执行', date: '100年', temporal,
       afterEventIds: [], title: '甲执行命令', narrative: '甲在测试地接到命令后，先核对参与者和可用资源，再向相关人员说明处置次序。随后甲组织执行，记录了行动对象、实际步骤和当时可观察到的结果；现场人员据此调整安排，命令的直接效果得到保留。该叙述只记录本阶段事实，不用结论代替行动。',
       places: ['测试地'], certainty: 'confirmed', disputes: [], evidence: [{ title: '《测试史》·卷一', url: 'https://example.test/subevent-a' }],
-      actorActions: [{ personId: 'jia', personName: '甲', role: '执行者', action: '组织并执行命令。', result: '留下可核对的直接处置记录。' }]
+      actorActions: [{ personId: 7000001, personSlug: 'jia', personName: '甲', role: '执行者', action: '组织并执行命令。', result: '留下可核对的直接处置记录。' }]
     }]
   } },
-  people: { jia: { profile: { name: '甲' }, story: [], processActions: [{
-    processId: 'test-0100-process', processTitle: '测试过程', subEventId: 'test-0100-process-01', date: '100年', title: '甲执行命令',
+  people: { '7000001': { profile: { id: 7000001, personSlug: 'jia', name: '甲' }, story: [], processActions: [{
+    processId: 6000001, processTitle: '测试过程', subEventId: 4000001, date: '100年', title: '甲执行命令',
     role: '执行者', action: '组织并执行命令。', result: '留下可核对的直接处置记录。'
   }] } },
   sharedPeople: {}
@@ -141,15 +141,15 @@ const expectValidatorReject = async (name, mutate, expected) => {
 
 await expectValidatorReject('缺失必填 summary', (fixture) => { fixture.events[0].summary = ''; }, 'id/date/title/summary');
 await expectValidatorReject('unrated 携带数值', (fixture) => { fixture.events[0].impactScore = { algorithm: 'hpif-nine-dimension-smoothstep-v1', status: 'unrated', score: 0 }; }, 'unrated');
-await expectValidatorReject('非法史料 URL', (fixture) => { fixture.details['test-0100-process'].evidence[0].url = 'javascript:alert(1)'; }, '稳定的 http(s)');
+await expectValidatorReject('非法史料 URL', (fixture) => { fixture.details['3000001'].evidence[0].url = 'javascript:alert(1)'; }, '稳定的 http(s)');
 await expectValidatorReject('processCount 不一致', (fixture) => { fixture.events[0].processCount = 2; }, 'processCount 不一致');
-await expectValidatorReject('人物行动字段缺失', (fixture) => { fixture.processes['test-0100-process'].subevents[0].actorActions[0].result = ''; }, '人物行动字段不完整');
-await expectValidatorReject('详情 disputes 类型错误', (fixture) => { fixture.details['test-0100-process'].disputes = '存在争议'; }, 'detail.disputes');
-await expectValidatorReject('chronology 未声明字段', (fixture) => { fixture.details['test-0100-process'].chronology = [{ marker: '100年', title: '步骤', text: '行动。', editorNote: '说明' }]; }, '未声明字段 editorNote');
-await expectValidatorReject('过程缺少子事件', (fixture) => { fixture.processes['test-0100-process'].subevents = []; fixture.events[0].processCount = 0; fixture.manifest.subEventCount = 0; }, 'process.subevents 必须是非空数组');
-await expectValidatorReject('sequence 使用字符串', (fixture) => { fixture.processes['test-0100-process'].subevents[0].sequence = '1'; }, 'sequence 必须是正整数');
-await expectValidatorReject('子事件 disputes 元素类型错误', (fixture) => { fixture.processes['test-0100-process'].subevents[0].disputes = [100]; }, 'disputes');
-await expectValidatorReject('人物过程投影字段类型错误', (fixture) => { fixture.people.jia.processActions[0].date = 100; }, 'processActions[0]: 字段不完整');
+await expectValidatorReject('人物行动字段缺失', (fixture) => { fixture.processes['3000001'].subevents[0].actorActions[0].result = ''; }, '人物行动字段不完整');
+await expectValidatorReject('详情 disputes 类型错误', (fixture) => { fixture.details['3000001'].disputes = '存在争议'; }, 'detail.disputes');
+await expectValidatorReject('chronology 未声明字段', (fixture) => { fixture.details['3000001'].chronology = [{ marker: '100年', title: '步骤', text: '行动。', editorNote: '说明' }]; }, '未声明字段 editorNote');
+await expectValidatorReject('过程缺少子事件', (fixture) => { fixture.processes['3000001'].subevents = []; fixture.events[0].processCount = 0; fixture.manifest.subEventCount = 0; }, 'process.subevents 必须是非空数组');
+await expectValidatorReject('sequence 使用字符串', (fixture) => { fixture.processes['3000001'].subevents[0].sequence = '1'; }, 'sequence 必须是正整数');
+await expectValidatorReject('子事件 disputes 元素类型错误', (fixture) => { fixture.processes['3000001'].subevents[0].disputes = [100]; }, 'disputes');
+await expectValidatorReject('人物过程投影字段类型错误', (fixture) => { fixture.people['7000001'].processActions[0].date = 100; }, 'processActions[0]: 字段不完整');
 await expectValidatorReject('评分关系枚举非法', (fixture) => { fixture.events[0].impactScore.primaryRelation = 'famous-event'; }, 'primaryRelation 非法');
 await expectValidatorReject('评分证据枚举非法', (fixture) => { fixture.events[0].impactScore.evidence = 'maybe'; }, '评分 evidence 非法');
 await expectValidatorReject('未声明事件字段', (fixture) => { fixture.events[0].editorComment = '临时说明'; }, '未声明字段 editorComment');
@@ -161,7 +161,7 @@ delete point.events[0].processCount;
 point.processes = {};
 point.manifest.subEventCount = 0;
 point.manifest.dynasties[0].counts.processes = 0;
-point.details['test-0100-process'].chronology = [{ marker: '100年', title: '第一步', text: '发生第一项可核对行动。' }];
+point.details['3000001'].chronology = [{ marker: '100年', title: '第一步', text: '发生第一项可核对行动。' }];
 const pointRoot = await mkdtemp(path.join(os.tmpdir(), 'hsa-contract-'));
 try {
   await writeFixture(pointRoot, point);
@@ -179,11 +179,11 @@ dateConflict.manifest.dynasties[0].counts.details = 2;
 const earlier = dateConflict.events[0];
 earlier.temporal = { start: { year: 100, month: 2, day: 2, leapMonth: false }, end: null, calendar: 'gregorian', precision: 'day', certainty: 'confirmed' };
 const later = clone(earlier);
-later.id = 'test-0100-point-2';
+later.id = 3000002; later.eventSlug = 'test-0100-point-2';
 later.temporal = { start: { year: 100, month: 2, day: 1, leapMonth: false }, end: null, calendar: 'gregorian', precision: 'day', certainty: 'confirmed' };
 later.afterEventIds = [earlier.id];
 dateConflict.events.push(later);
-dateConflict.details[later.id] = { ...clone(dateConflict.details[earlier.id]), id: later.id };
+dateConflict.details[String(later.id)] = { ...clone(dateConflict.details[String(earlier.id)]), id: 5000002, eventId: later.id };
 const dateConflictRoot = await mkdtemp(path.join(os.tmpdir(), 'hsa-contract-'));
 try {
   await writeFixture(dateConflictRoot, dateConflict);
@@ -215,31 +215,31 @@ const expectBaselineReject = async (name, mutate, expectedType) => {
   } finally { await rm(root, { recursive: true, force: true }); }
 };
 
-await expectBaselineReject('重复史料 URL', (fixture) => { fixture.details['test-0100-process'].evidence[1].url = fixture.details['test-0100-process'].evidence[0].url; }, 'duplicateEvidenceUrl');
+await expectBaselineReject('重复史料 URL', (fixture) => { fixture.details['3000001'].evidence[1].url = fixture.details['3000001'].evidence[0].url; }, 'duplicateEvidenceUrl');
 await expectBaselineReject('编辑性评价', (fixture) => { fixture.events[0].summary += '由此可见此事具有重要意义。'; }, 'bannedSummary');
-await expectBaselineReject('过程概述编辑性对比', (fixture) => { fixture.processes['test-0100-process'].overview = '此事不是单一行动，而是具有重要意义的过程。'; }, 'bannedDetail');
-await expectBaselineReject('人物过程投影漂移', (fixture) => { fixture.people.jia.processActions = []; }, 'personActionProjection');
+await expectBaselineReject('过程概述编辑性对比', (fixture) => { fixture.processes['3000001'].overview = '此事不是单一行动，而是具有重要意义的过程。'; }, 'bannedDetail');
+await expectBaselineReject('人物过程投影漂移', (fixture) => { fixture.people['7000001'].processActions = []; }, 'personActionProjection');
 await expectBaselineReject('事件人物无法投影到人物表', (fixture) => { fixture.events[0].people = ['乙']; }, 'eventPersonProjection');
-await expectBaselineReject('行动人物 ID 不存在', (fixture) => { fixture.processes['test-0100-process'].subevents[0].actorActions[0].personId = 'missing'; }, 'actorPersonMissing');
-await expectBaselineReject('行动人物显示名不一致', (fixture) => { fixture.processes['test-0100-process'].subevents[0].actorActions[0].personName = '乙'; }, 'actorPersonNameMismatch');
-await expectBaselineReject('人物行动没有反向行动记录', (fixture) => { fixture.people.jia.processActions[0].action = '不存在的行动。'; }, 'orphanPersonAction');
-await expectBaselineReject('人物投影过程标题漂移', (fixture) => { fixture.people.jia.processActions[0].processTitle = '错误过程标题'; }, 'personActionProjection');
-await expectBaselineReject('新增废弃子事件字段', (fixture) => { fixture.processes['test-0100-process'].subevents[0].summary = '重复正文'; }, 'deprecatedSubeventField');
+await expectBaselineReject('行动人物 ID 不存在', (fixture) => { fixture.processes['3000001'].subevents[0].actorActions[0].personId = 'missing'; }, 'actorPersonMissing');
+await expectBaselineReject('行动人物显示名不一致', (fixture) => { fixture.processes['3000001'].subevents[0].actorActions[0].personName = '乙'; }, 'actorPersonNameMismatch');
+await expectBaselineReject('人物行动没有反向行动记录', (fixture) => { fixture.people['7000001'].processActions[0].action = '不存在的行动。'; }, 'orphanPersonAction');
+await expectBaselineReject('人物投影过程标题漂移', (fixture) => { fixture.people['7000001'].processActions[0].processTitle = '错误过程标题'; }, 'personActionProjection');
+await expectBaselineReject('新增废弃子事件字段', (fixture) => { fixture.processes['3000001'].subevents[0].summary = '重复正文'; }, 'deprecatedSubeventField');
 await expectBaselineReject('新增事件缺少主题', (fixture) => { fixture.events[0].topics = []; }, 'topicsMissing');
 
 const worseningRoot = await mkdtemp(path.join(os.tmpdir(), 'hsa-content-'));
 try {
   const fixture = clone(baseFixture());
   fixture.events[0].summary = '甲'.repeat(20);
-  fixture.people.jia.processActions = [];
-  fixture.processes['test-0100-process'].subevents[0].actorActions.push({
-    personId: 'yi', personName: '乙', role: '参与者', action: '参与执行命令。', result: '留下另一项记录。'
+  fixture.people['7000001'].processActions = [];
+  fixture.processes['3000001'].subevents[0].actorActions.push({
+    personId: 7000002, personSlug: 'yi', personName: '乙', role: '参与者', action: '参与执行命令。', result: '留下另一项记录。'
   });
   await writeFixture(worseningRoot, fixture);
   const baseline = path.join(worseningRoot, 'baseline.json');
   const approvedIssues = Object.fromEntries(ISSUE_TYPES.map((key) => [key, []]));
   approvedIssues.summaryShort = [{ dynastyId: 'test', id: fixture.events[0].id, locator: 'summary', value: 40 }];
-  approvedIssues.personActionProjection = [{ dynastyId: 'test', id: fixture.events[0].id, subEventId: 'test-0100-process-01', locator: 'actorActions[0]:jia' }];
+  approvedIssues.personActionProjection = [{ dynastyId: 'test', id: fixture.events[0].id, subEventId: 4000001, locator: 'actorActions[0]:7000001' }];
   await writeFile(baseline, JSON.stringify({
     schemaVersion: 1,
     baselineFor: { version: packageVersion, eventCount: 1, subEventCount: 1 },
@@ -286,13 +286,13 @@ const fingerprintRoot = await mkdtemp(path.join(os.tmpdir(), 'hsa-content-'));
 try {
   const fixture = clone(baseFixture());
   fixture.events[0].summary += '由此可见此事具有重要意义。';
-  fixture.people.jia.processActions = [];
+  fixture.people['7000001'].processActions = [];
   await writeFixture(fingerprintRoot, fixture);
   const baseline = path.join(fingerprintRoot, 'baseline.json');
   execFileSync(process.execPath, [auditor, '--data-root', fingerprintRoot, '--write-baseline', baseline], { encoding: 'utf8', stdio: 'pipe' });
 
   fixture.events[0].summary = `${baseFixture().events[0].summary}这说明此事具有重要意义。`;
-  fixture.processes['test-0100-process'].subevents[0].actorActions[0].action = '改写后的同位置行动。';
+  fixture.processes['3000001'].subevents[0].actorActions[0].action = '改写后的同位置行动。';
   await writeFixture(fingerprintRoot, fixture);
   assert.throws(
     () => execFileSync(process.execPath, [auditor, '--data-root', fingerprintRoot, '--baseline', baseline], { encoding: 'utf8', stdio: 'pipe' }),

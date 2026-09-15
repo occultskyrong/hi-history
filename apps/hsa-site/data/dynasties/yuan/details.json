@@ -1,6 +1,917 @@
 {
-  "yuan-1271-great-yuan": {
-    "id": "yuan-1271-great-yuan",
+  "3001239": {
+    "id": 5001291,
+    "chronology": [
+      {
+        "marker": "1200年前",
+        "title": "蒙古高原各部攻伐",
+        "text": "塔塔儿、克烈、乃蛮等部长期相互攻伐，铁木真借助联盟逐步壮大。"
+      },
+      {
+        "marker": "1206年春",
+        "title": "斡难河忽里台大会",
+        "text": "铁木真在斡难河畔召集忽里台，被推举为成吉思汗，建立大蒙古国。"
+      },
+      {
+        "marker": "建国后",
+        "title": "千户制与政刑",
+        "text": "以千户制组织部众，设置札鲁忽赤掌政刑，形成统一政权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《蒙古秘史》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%92%99%E5%8F%A4%E7%A7%98%E5%8F%B2"
+      },
+      {
+        "title": "《元史》卷1·太祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001239,
+    "eventSlug": "yuan-1206-genghis-khan"
+  },
+  "3001240": {
+    "id": 5001315,
+    "chronology": [
+      {
+        "marker": "1209·起点",
+        "title": "向西域扩展",
+        "text": "成吉思汗统一蒙古后开始向西域扩展"
+      },
+      {
+        "marker": "1209·第2步",
+        "title": "派遣使者联络花剌子模",
+        "text": "派遣使者与商队联络花剌子模"
+      },
+      {
+        "marker": "1209·落点",
+        "title": "为西征做准备",
+        "text": "为西征做准备"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·成吉思汗统一蒙古后的首次西征准备检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷01"
+      },
+      {
+        "title": "《新元史》·成吉思汗统一蒙古后的首次西征准备检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001240,
+    "eventSlug": "yuan-1209-成吉思汗统一蒙古后的首次西征准备"
+  },
+  "3001241": {
+    "id": 5001316,
+    "chronology": [
+      {
+        "marker": "1215·起点",
+        "title": "命木华黎经略中原",
+        "text": "成吉思汗命木华黎经略中原"
+      },
+      {
+        "marker": "1215·第2步",
+        "title": "攻取河北山东",
+        "text": "木华黎率军攻取金朝河北、山东等地"
+      },
+      {
+        "marker": "1215·落点",
+        "title": "建立统治基础",
+        "text": "蒙古在华北建立统治基础"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·木华黎经略中原检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷119"
+      },
+      {
+        "title": "《元史》·木华黎经略中原检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001241,
+    "eventSlug": "yuan-1215-木华黎经略中原"
+  },
+  "3001242": {
+    "id": 5001292,
+    "chronology": [
+      {
+        "marker": "1218年",
+        "title": "哲别率军追击",
+        "text": "哲别率军追击屈出律，宣布宗教自由争取西辽民众支持。"
+      },
+      {
+        "marker": "追击战",
+        "title": "屈出律败逃被杀",
+        "text": "屈出律败逃至巴达哈伤山谷被杀，西辽故地并入大蒙古国。"
+      },
+      {
+        "marker": "战后",
+        "title": "蒙古进入中亚",
+        "text": "蒙古势力进入中亚，与花剌子模接壤。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷1·太祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
+      },
+      {
+        "title": "《元史》卷120·哲别传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7120"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001242,
+    "eventSlug": "yuan-1218-western-liao"
+  },
+  "3001243": {
+    "id": 5001293,
+    "chronology": [
+      {
+        "marker": "1219年",
+        "title": "使团被杀与出兵",
+        "text": "花剌子模沙阿杀害蒙古使团和商队，成吉思汗亲率大军西征。"
+      },
+      {
+        "marker": "1220—1221年",
+        "title": "攻陷中亚名城",
+        "text": "蒙古军分四路进攻，攻陷讹答剌、撒马尔罕、布哈拉等城市。"
+      },
+      {
+        "marker": "1221年",
+        "title": "花剌子模灭亡",
+        "text": "摩诃末逃亡里海岛屿而死，蒙古势力深入中亚和西亚。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷1·太祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
+      },
+      {
+        "title": "《世界征服者史》",
+        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%96%E7%95%8C%E5%BE%81%E6%9C%8D%E8%80%85%E5%8F%B2"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001243,
+    "eventSlug": "yuan-1219-khwarazm"
+  },
+  "3001244": {
+    "id": 5001317,
+    "chronology": [
+      {
+        "marker": "1220·起点",
+        "title": "攻克撒马尔罕",
+        "text": "蒙古军攻克撒马尔罕"
+      },
+      {
+        "marker": "1220·第2步",
+        "title": "花剌子模核心陷落",
+        "text": "花剌子模帝国核心城市陷落"
+      },
+      {
+        "marker": "1220·落点",
+        "title": "深入中亚",
+        "text": "蒙古势力深入中亚"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·攻克撒马尔罕检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷01"
+      },
+      {
+        "title": "《新元史》·攻克撒马尔罕检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001244,
+    "eventSlug": "yuan-1220-攻克撒马尔罕"
+  },
+  "3001245": {
+    "id": 5001294,
+    "chronology": [
+      {
+        "marker": "1226年",
+        "title": "成吉思汗亲征西夏",
+        "text": "中兴府被长期围困。"
+      },
+      {
+        "marker": "1227年",
+        "title": "西夏灭亡",
+        "text": "夏末帝出降被杀，西夏灭亡。"
+      },
+      {
+        "marker": "1227年",
+        "title": "成吉思汗去世",
+        "text": "成吉思汗在六盘山病逝，遗嘱联宋灭金并秘不发丧。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷1·太祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
+      },
+      {
+        "title": "《西夏书事》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%A4%8F%E6%9B%B8%E4%BA%8B"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001245,
+    "eventSlug": "yuan-1227-xia-death"
+  },
+  "3001246": {
+    "id": 5001318,
+    "chronology": [
+      {
+        "marker": "1229·起点",
+        "title": "窝阔台即大汗位",
+        "text": "成吉思汗去世后窝阔台即大汗位"
+      },
+      {
+        "marker": "1229·第2步",
+        "title": "召开忽里台大会",
+        "text": "召开忽里台大会确认继承"
+      },
+      {
+        "marker": "1229·落点",
+        "title": "进入窝阔台时代",
+        "text": "蒙古帝国进入窝阔台时代"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·窝阔台即大汗位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
+      },
+      {
+        "title": "《新元史》·窝阔台即大汗位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001246,
+    "eventSlug": "yuan-1229-窝阔台即大汗位"
+  },
+  "3001247": {
+    "id": 5001319,
+    "chronology": [
+      {
+        "marker": "1230·起点",
+        "title": "分三路大军攻金",
+        "text": "窝阔台分三路大军攻金"
+      },
+      {
+        "marker": "1230·第2步",
+        "title": "拖雷借道宋境",
+        "text": "拖雷军借道宋境"
+      },
+      {
+        "marker": "1230·落点",
+        "title": "金军陷入被动",
+        "text": "金军陷入被动"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·窝阔台三路攻金检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
+      },
+      {
+        "title": "《金史》·窝阔台三路攻金检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/金史/卷17"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001247,
+    "eventSlug": "yuan-1230-窝阔台三路攻金"
+  },
+  "3001248": {
+    "id": 5001295,
+    "chronology": [
+      {
+        "marker": "1233年",
+        "title": "联宋合围蔡州",
+        "text": "窝阔台联宋合围金朝最后的据点蔡州。"
+      },
+      {
+        "marker": "1234年初",
+        "title": "金哀宗自缢",
+        "text": "金哀宗传位末帝后自缢。"
+      },
+      {
+        "marker": "1234年初",
+        "title": "金朝灭亡",
+        "text": "城破后末帝被杀，金朝灭亡，蒙古获得中原北方。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷2·太宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7002"
+      },
+      {
+        "title": "《金史》卷18·哀宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B7018"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001248,
+    "eventSlug": "yuan-1234-jin-fall"
+  },
+  "3001249": {
+    "id": 5001296,
+    "chronology": [
+      {
+        "marker": "1235年",
+        "title": "建都哈拉和林",
+        "text": "窝阔台在鄂尔浑河畔修建都城哈拉和林。"
+      },
+      {
+        "marker": "建都后",
+        "title": "国际都市",
+        "text": "和林成为连接东西方的国际都市，设有天文、历法和多种文字的机构。"
+      },
+      {
+        "marker": "影响",
+        "title": "政治中心",
+        "text": "哈拉和林成为大蒙古国政治中心。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷2·太宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7002"
+      },
+      {
+        "title": "《史集》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E9%9B%86"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001249,
+    "eventSlug": "yuan-1235-karakorum"
+  },
+  "3001250": {
+    "id": 5001320,
+    "chronology": [
+      {
+        "marker": "1236·起点",
+        "title": "拔都率军西征",
+        "text": "拔都等率军西征欧洲"
+      },
+      {
+        "marker": "1236·第2步",
+        "title": "攻入俄罗斯波兰匈牙利",
+        "text": "蒙古军攻入俄罗斯、波兰、匈牙利等地"
+      },
+      {
+        "marker": "1236·落点",
+        "title": "欧洲震动",
+        "text": "欧洲震动"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·蒙古西征欧洲检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
+      },
+      {
+        "title": "《元史》·蒙古西征欧洲检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001250,
+    "eventSlug": "yuan-1236-蒙古西征欧洲"
+  },
+  "3001251": {
+    "id": 5001321,
+    "chronology": [
+      {
+        "marker": "1238·起点",
+        "title": "灭钦察汗国",
+        "text": "蒙古军灭钦察汗国"
+      },
+      {
+        "marker": "1238·第2步",
+        "title": "建立金帐汗国",
+        "text": "拔都建立金帐汗国"
+      },
+      {
+        "marker": "1238·落点",
+        "title": "统治俄罗斯",
+        "text": "蒙古统治俄罗斯地区"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·蒙古灭钦察汗国检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
+      },
+      {
+        "title": "《元史》·蒙古灭钦察汗国检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001251,
+    "eventSlug": "yuan-1238-蒙古灭钦察汗国"
+  },
+  "3001252": {
+    "id": 5001322,
+    "chronology": [
+      {
+        "marker": "1240·起点",
+        "title": "入侵吐蕃地区",
+        "text": "蒙古军入侵吐蕃地区"
+      },
+      {
+        "marker": "1240·第2步",
+        "title": "吐蕃各部接触蒙古",
+        "text": "吐蕃各部开始与蒙古接触"
+      },
+      {
+        "marker": "1240·落点",
+        "title": "奠定凉州会盟基础",
+        "text": "为后来凉州会盟奠定基础"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·蒙古入侵吐蕃检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
+      },
+      {
+        "title": "《元史》·蒙古入侵吐蕃检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001252,
+    "eventSlug": "yuan-1240-蒙古入侵吐蕃"
+  },
+  "3001253": {
+    "id": 5001297,
+    "chronology": [
+      {
+        "marker": "1240年",
+        "title": "阔端召萨迦班智达",
+        "text": "阔端遣使召萨迦班智达来凉州商议吐蕃归属。"
+      },
+      {
+        "marker": "1247年",
+        "title": "凉州会盟",
+        "text": "萨迦班智达与阔端在凉州会商议定吐蕃归附条件。"
+      },
+      {
+        "marker": "会后",
+        "title": "吐蕃归附",
+        "text": "发出《萨迦班智达致蕃人书》，吐蕃各地归属蒙古。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷202·释老传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7202"
+      },
+      {
+        "title": "《萨迦世系史》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%90%A8%E8%BF%A6%E4%B8%96%E7%B3%BB%E5%8F%B2"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001253,
+    "eventSlug": "yuan-1247-tibet"
+  },
+  "3001254": {
+    "id": 5001323,
+    "chronology": [
+      {
+        "marker": "1248·起点",
+        "title": "贵由即大汗位",
+        "text": "窝阔台去世后贵由即大汗位"
+      },
+      {
+        "marker": "1248·第2步",
+        "title": "召开忽里台大会",
+        "text": "召开忽里台大会"
+      },
+      {
+        "marker": "1248·落点",
+        "title": "内部矛盾加剧",
+        "text": "蒙古帝国内部矛盾加剧"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·贵由即大汗位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
+      },
+      {
+        "title": "《新元史》·贵由即大汗位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001254,
+    "eventSlug": "yuan-1248-贵由即大汗位"
+  },
+  "3001255": {
+    "id": 5001324,
+    "chronology": [
+      {
+        "marker": "1251·起点",
+        "title": "拔都拥立蒙哥",
+        "text": "拔都等拥立蒙哥即大汗位"
+      },
+      {
+        "marker": "1251·第2步",
+        "title": "汗位转入拖雷系",
+        "text": "汗位从窝阔台系转入拖雷系"
+      },
+      {
+        "marker": "1251·落点",
+        "title": "进入蒙哥时代",
+        "text": "蒙古帝国进入蒙哥时代"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·蒙哥即大汗位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
+      },
+      {
+        "title": "《元史》·蒙哥即大汗位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001255,
+    "eventSlug": "yuan-1251-蒙哥即大汗位"
+  },
+  "3001256": {
+    "id": 5001325,
+    "chronology": [
+      {
+        "marker": "1252·起点",
+        "title": "命忽必烈经略云南",
+        "text": "蒙哥命忽必烈经略云南"
+      },
+      {
+        "marker": "1252·第2步",
+        "title": "忽必烈率军南下",
+        "text": "忽必烈率军南下"
+      },
+      {
+        "marker": "1252·落点",
+        "title": "为灭大理做准备",
+        "text": "为灭大理国做准备"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·蒙哥命忽必烈经略云南检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
+      },
+      {
+        "title": "《元史》·蒙哥命忽必烈经略云南检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001256,
+    "eventSlug": "yuan-1252-蒙哥命忽必烈经略云南"
+  },
+  "3001257": {
+    "id": 5001326,
+    "chronology": [
+      {
+        "marker": "1256·起点",
+        "title": "灭大理国",
+        "text": "忽必烈率军灭大理国"
+      },
+      {
+        "marker": "1256·第2步",
+        "title": "段兴智出逃",
+        "text": "大理国王段兴智出逃"
+      },
+      {
+        "marker": "1256·落点",
+        "title": "获得进攻南宋侧翼",
+        "text": "蒙古获得进攻南宋的侧翼"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·忽必烈灭大理国检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      },
+      {
+        "title": "《元史》·忽必烈灭大理国检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001257,
+    "eventSlug": "yuan-1256-忽必烈灭大理国"
+  },
+  "3001258": {
+    "id": 5001327,
+    "chronology": [
+      {
+        "marker": "1258·起点",
+        "title": "命旭烈兀西征",
+        "text": "蒙哥命旭烈兀西征西亚"
+      },
+      {
+        "marker": "1258·第2步",
+        "title": "进攻巴格达",
+        "text": "蒙古军进攻巴格达"
+      },
+      {
+        "marker": "1258·落点",
+        "title": "阿拔斯王朝面临威胁",
+        "text": "阿拔斯王朝面临威胁"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·旭烈兀西征西亚检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
+      },
+      {
+        "title": "《元史》·旭烈兀西征西亚检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001258,
+    "eventSlug": "yuan-1258-旭烈兀西征西亚"
+  },
+  "3001259": {
+    "id": 5001298,
+    "chronology": [
+      {
+        "marker": "1258—1259年",
+        "title": "蒙哥攻钓鱼城",
+        "text": "蒙哥大汗亲率大军围攻合州钓鱼城。"
+      },
+      {
+        "marker": "攻城期间",
+        "title": "王坚顽强抵抗",
+        "text": "守将王坚依托山城顽强抵抗，蒙古军久攻不下。"
+      },
+      {
+        "marker": "1259年",
+        "title": "蒙哥去世/撤退",
+        "text": "蒙哥在城下受伤/病逝，蒙古军被迫撤退。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷3·宪宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7003"
+      },
+      {
+        "title": "《宋史》卷451·王坚传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7451"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001259,
+    "eventSlug": "yuan-1258-fish-mountain"
+  },
+  "3001260": {
+    "id": 5001299,
+    "chronology": [
+      {
+        "marker": "1259年",
+        "title": "蒙哥去世",
+        "text": "蒙哥去世，继承问题悬而未决。"
+      },
+      {
+        "marker": "1260年",
+        "title": "两汗并立",
+        "text": "忽必烈在开平即汗位，阿里不哥在哈拉和林也被推举为汗。"
+      },
+      {
+        "marker": "1260—1264年",
+        "title": "汗位战争",
+        "text": "两汗并立引发数年内战，忽必烈凭借中原财赋优势最终获胜。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷4·世祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004"
+      },
+      {
+        "title": "《元史》卷125·阿里不哥传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7125"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001260,
+    "eventSlug": "yuan-1260-kublai-coronation"
+  },
+  "3001261": {
+    "id": 5001328,
+    "chronology": [
+      {
+        "marker": "1262·起点",
+        "title": "李璮在山东起兵",
+        "text": "李璮在山东起兵反元"
+      },
+      {
+        "marker": "1262·第2步",
+        "title": "忽必烈派兵镇压",
+        "text": "忽必烈派兵镇压"
+      },
+      {
+        "marker": "1262·落点",
+        "title": "加强中央集权",
+        "text": "叛乱平定后加强中央集权"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·李璮之乱检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      },
+      {
+        "title": "《元史》·李璮之乱检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001261,
+    "eventSlug": "yuan-1262-李璮之乱"
+  },
+  "3001262": {
+    "id": 5001329,
+    "chronology": [
+      {
+        "marker": "1264·起点",
+        "title": "阿里不哥归降",
+        "text": "阿里不哥在争位失败后归降忽必烈"
+      },
+      {
+        "marker": "1264·第2步",
+        "title": "蒙古内战结束",
+        "text": "蒙古内战结束"
+      },
+      {
+        "marker": "1264·落点",
+        "title": "巩固汗位",
+        "text": "忽必烈巩固了汗位"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·阿里不哥归降检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      },
+      {
+        "title": "《元史》·阿里不哥归降检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001262,
+    "eventSlug": "yuan-1264-阿里不哥归降"
+  },
+  "3001263": {
+    "id": 5001330,
+    "chronology": [
+      {
+        "marker": "1267·起点",
+        "title": "刘整献策",
+        "text": "南宋降将刘整向忽必烈献策攻襄阳"
+      },
+      {
+        "marker": "1267·第2步",
+        "title": "筹划长期围困",
+        "text": "元军开始筹划长期围困"
+      },
+      {
+        "marker": "1267·落点",
+        "title": "襄阳成为关键",
+        "text": "襄阳成为宋元战争的关键"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·刘整献策攻襄阳检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      },
+      {
+        "title": "《元史》·刘整献策攻襄阳检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001263,
+    "eventSlug": "yuan-1267-刘整献策攻襄阳"
+  },
+  "3001264": {
+    "id": 5001300,
+    "chronology": [
+      {
+        "marker": "1268年",
+        "title": "围困开始",
+        "text": "元军在襄樊城外筑城长期围困，切断水陆援通道。"
+      },
+      {
+        "marker": "围困期间",
+        "title": "南宋救援失败",
+        "text": "南宋多次救援失败，守军坚守六年。"
+      },
+      {
+        "marker": "1273年",
+        "title": "城破",
+        "text": "守军坚守六年后城破，元军获得汉水中游控制权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷4·世祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004"
+      },
+      {
+        "title": "《元史》卷161·刘整传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7161"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001264,
+    "eventSlug": "yuan-1268-xiangyang-siege-start"
+  },
+  "3001265": {
+    "id": 5001331,
+    "chronology": [
+      {
+        "marker": "1270·起点",
+        "title": "大规模训练水师",
+        "text": "元军开始大规模训练水师"
+      },
+      {
+        "marker": "1270·第2步",
+        "title": "为渡江攻宋做准备",
+        "text": "为渡江攻宋做准备"
+      },
+      {
+        "marker": "1270·落点",
+        "title": "水师成为重要兵种",
+        "text": "水师成为元军重要兵种"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元军训练水师检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      },
+      {
+        "title": "《元史》·元军训练水师检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷98"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001265,
+    "eventSlug": "yuan-1270-元军训练水师"
+  },
+  "3001266": {
+    "id": 5001239,
     "chronology": [
       {
         "marker": "1260—1270",
@@ -39,11 +950,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001239,
-    "eventId": 3001266
+    "eventId": 3001266,
+    "eventSlug": "yuan-1271-great-yuan"
   },
-  "yuan-1272-dadu": {
-    "id": "yuan-1272-dadu",
+  "3001267": {
+    "id": 5001240,
     "chronology": [
       {
         "marker": "1267起",
@@ -74,11 +985,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001240,
-    "eventId": 3001267
+    "eventId": 3001267,
+    "eventSlug": "yuan-1272-dadu"
   },
-  "yuan-1273-xiangyang-fall": {
-    "id": "yuan-1273-xiangyang-fall",
+  "3001268": {
+    "id": 5001241,
     "chronology": [
       {
         "marker": "至元九年至十年（1272—1273）",
@@ -115,11 +1026,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001241,
-    "eventId": 3001268
+    "eventId": 3001268,
+    "eventSlug": "yuan-1273-xiangyang-fall"
   },
-  "yuan-1274-japan-first": {
-    "id": "yuan-1274-japan-first",
+  "3001269": {
+    "id": 5001242,
     "chronology": [
       {
         "marker": "至元十一年前",
@@ -150,11 +1061,79 @@
     "disputes": [
       "远征撤退的直接原因在中日史料中记载不同；"
     ],
-    "detailId": 5001242,
-    "eventId": 3001269
+    "eventId": 3001269,
+    "eventSlug": "yuan-1274-japan-first"
   },
-  "yuan-1276-linan-surrender": {
-    "id": "yuan-1276-linan-surrender",
+  "3001270": {
+    "id": 5001332,
+    "chronology": [
+      {
+        "marker": "1274·起点",
+        "title": "设置行中书省",
+        "text": "元廷在全国设置行中书省"
+      },
+      {
+        "marker": "1274·第2步",
+        "title": "行省制度基本框架",
+        "text": "行省制度成为元朝地方行政的基本框架"
+      },
+      {
+        "marker": "1274·落点",
+        "title": "影响延续至明清",
+        "text": "影响延续至明清"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元军设置行中书省检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      },
+      {
+        "title": "《元史》·元军设置行中书省检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001270,
+    "eventSlug": "yuan-1274-元军设置行中书省"
+  },
+  "3001271": {
+    "id": 5001301,
+    "chronology": [
+      {
+        "marker": "1274年末",
+        "title": "伯颜受命南征",
+        "text": "忽必烈命伯颜统帅南征大军，沿汉水进入长江。"
+      },
+      {
+        "marker": "1275年",
+        "title": "鄂州大捷",
+        "text": "在鄂州大败贾似道率领的宋军主力。"
+      },
+      {
+        "marker": "战后",
+        "title": "沿江推进",
+        "text": "沿江州郡望风而降，元军迅速推进至长江中下游。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷4·世祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004"
+      },
+      {
+        "title": "《元史》卷127·伯颜传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7127"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001271,
+    "eventSlug": "yuan-1275-bayan-yangtze"
+  },
+  "3001272": {
+    "id": 5001243,
     "chronology": [
       {
         "marker": "至元十二年末（1275）",
@@ -193,11 +1172,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001243,
-    "eventId": 3001272
+    "eventId": 3001272,
+    "eventSlug": "yuan-1276-linan-surrender"
   },
-  "yuan-1278-wen-tianxiang-capture": {
-    "id": "yuan-1278-wen-tianxiang-capture",
+  "3001273": {
+    "id": 5001333,
+    "chronology": [
+      {
+        "marker": "1277·起点",
+        "title": "追击南宋二王",
+        "text": "元军追击南宋益王赵昰、广王赵昺"
+      },
+      {
+        "marker": "1277·第2步",
+        "title": "退往广东沿海",
+        "text": "南宋残余势力退往广东沿海"
+      },
+      {
+        "marker": "1277·落点",
+        "title": "元军继续南下",
+        "text": "元军继续南下"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元军追击南宋二王检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷127"
+      },
+      {
+        "title": "《元史》·元军追击南宋二王检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001273,
+    "eventSlug": "yuan-1277-元军追击南宋二王"
+  },
+  "3001274": {
+    "id": 5001244,
     "chronology": [
       {
         "marker": "祥兴元年（1278）春夏",
@@ -234,11 +1246,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001244,
-    "eventId": 3001274
+    "eventId": 3001274,
+    "eventSlug": "yuan-1278-wen-tianxiang-capture"
   },
-  "yuan-1279-yamen": {
-    "id": "yuan-1279-yamen",
+  "3001275": {
+    "id": 5001245,
     "chronology": [
       {
         "marker": "1276—1278",
@@ -277,11 +1289,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001245,
-    "eventId": 3001275
+    "eventId": 3001275,
+    "eventSlug": "yuan-1279-yamen"
   },
-  "yuan-1280-shoushi-calendar": {
-    "id": "yuan-1280-shoushi-calendar",
+  "3001276": {
+    "id": 5001246,
     "chronology": [
       {
         "marker": "至元十三年至十六年（1276—1279）",
@@ -310,11 +1322,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001246,
-    "eventId": 3001276
+    "eventId": 3001276,
+    "eventSlug": "yuan-1280-shoushi-calendar"
   },
-  "yuan-1281-japan-second": {
-    "id": "yuan-1281-japan-second",
+  "3001277": {
+    "id": 5001247,
     "chronology": [
       {
         "marker": "1279—1281",
@@ -345,11 +1357,11 @@
     "disputes": [
       "兵船与死亡数字在不同史料中相差很大；失败由组织、补给、战斗和天气共同造成。"
     ],
-    "detailId": 5001247,
-    "eventId": 3001277
+    "eventId": 3001277,
+    "eventSlug": "yuan-1281-japan-second"
   },
-  "yuan-1282-wangzhu-kills-ahmad": {
-    "id": "yuan-1282-wangzhu-kills-ahmad",
+  "3001278": {
+    "id": 5001248,
     "chronology": [
       {
         "marker": "专掌财赋",
@@ -383,11 +1395,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001248,
-    "eventId": 3001278
+    "eventId": 3001278,
+    "eventSlug": "yuan-1282-wangzhu-kills-ahmad"
   },
-  "yuan-1283-wen-tianxiang-execution": {
-    "id": "yuan-1283-wen-tianxiang-execution",
+  "3001279": {
+    "id": 5001249,
     "chronology": [
       {
         "marker": "1279—1282年",
@@ -416,44 +1428,112 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001249,
-    "eventId": 3001279
+    "eventId": 3001279,
+    "eventSlug": "yuan-1283-wen-tianxiang-execution"
   },
-  "yuan-1287-sangge-finance": {
-    "id": "yuan-1287-sangge-finance",
+  "3001280": {
+    "id": 5001334,
     "chronology": [
       {
-        "marker": "至元二十四年（1287）",
-        "title": "桑哥被任为中书右丞相",
-        "text": "忽必烈把财政和官府理算交给桑哥，桑哥进入中书省后开始清查各地钱粮、盐课与欠额。"
+        "marker": "1284·起点",
+        "title": "元军征讨占城",
+        "text": "元军征讨占城"
       },
       {
-        "marker": "1287—1290年",
-        "title": "理算机构扩大征核",
-        "text": "桑哥派遣理算官到行省核对赋税和仓库，要求地方补足旧欠，江南官吏与贵族的既得利益受到直接冲击。"
+        "marker": "1284·第2步",
+        "title": "占城国王退入山林",
+        "text": "占城国王退入山林抵抗"
       },
       {
-        "marker": "1291年",
-        "title": "桑哥被罢相并处置",
-        "text": "财政征敛和官场反弹累积后，忽必烈罢免桑哥并追究其党羽，改革机构被裁并，元廷转向较缓和的财政政策。"
+        "marker": "1284·落点",
+        "title": "未能建立长期统治",
+        "text": "元军未能建立长期统治"
       }
     ],
     "evidence": [
       {
-        "title": "《元史·桑哥传》·财政整顿检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史"
+        "title": "《元史》·元军征占城检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
       },
       {
-        "title": "《元史·世祖本纪》·桑哥入相检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史"
+        "title": "《元史》·元军征占城检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
       }
     ],
     "disputes": [],
-    "detailId": 5001250,
-    "eventId": 3001284
+    "eventId": 3001280,
+    "eventSlug": "yuan-1284-元军征占城"
   },
-  "yuan-1287-nayan": {
-    "id": "yuan-1287-nayan",
+  "3001281": {
+    "id": 5001302,
+    "chronology": [
+      {
+        "marker": "1285年",
+        "title": "脱欢率军征安南",
+        "text": "忽必烈命脱欢率军征讨安南。"
+      },
+      {
+        "marker": "战争初期",
+        "title": "攻占升龙",
+        "text": "元军一度攻占升龙城，但陈朝采取游击战术持久抵抗。"
+      },
+      {
+        "marker": "1288年",
+        "title": "元军撤退",
+        "text": "元军因气候和补给问题撤退，安南名义上称臣但保持独立。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷209·安南传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7209"
+      },
+      {
+        "title": "《大越史记全书》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%AE%B0%E5%85%A8%E6%9B%B8"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001281,
+    "eventSlug": "yuan-1285-anam"
+  },
+  "3001282": {
+    "id": 5001335,
+    "chronology": [
+      {
+        "marker": "1286·起点",
+        "title": "桑哥主持理算",
+        "text": "桑哥主持财政理算"
+      },
+      {
+        "marker": "1286·第2步",
+        "title": "清查各地钱粮",
+        "text": "清查各地钱粮"
+      },
+      {
+        "marker": "1286·落点",
+        "title": "引发政治反弹",
+        "text": "触动地方官僚利益，引发政治反弹"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·桑哥理财与理算检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      },
+      {
+        "title": "《元史》·桑哥理财与理算检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001282,
+    "eventSlug": "yuan-1286-桑哥理财与理算"
+  },
+  "3001283": {
+    "id": 5001251,
     "chronology": [
       {
         "marker": "起兵前",
@@ -484,44 +1564,77 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001251,
-    "eventId": 3001283
+    "eventId": 3001283,
+    "eventSlug": "yuan-1287-nayan"
   },
-  "yuan-1293-tonghui-canal": {
-    "id": "yuan-1293-tonghui-canal",
+  "3001284": {
+    "id": 5001250,
     "chronology": [
       {
-        "marker": "至元二十九年（1292）",
-        "title": "郭守敬勘察大都水源",
-        "text": "郭守敬从大都到昌平、通州查勘水势，确定引白浮泉并利用地形落差连接北方水系的路线。"
+        "marker": "至元二十四年（1287）",
+        "title": "桑哥被任为中书右丞相",
+        "text": "忽必烈把财政和官府理算交给桑哥，桑哥进入中书省后开始清查各地钱粮、盐课与欠额。"
       },
       {
-        "marker": "至元二十九年至三十年",
-        "title": "闸坝水柜逐段施工",
-        "text": "工役沿旧河道开挖渠道、设置闸坝和蓄水设施，使水位能够分段提升并承载漕船。"
+        "marker": "1287—1290年",
+        "title": "理算机构扩大征核",
+        "text": "桑哥派遣理算官到行省核对赋税和仓库，要求地方补足旧欠，江南官吏与贵族的既得利益受到直接冲击。"
       },
       {
-        "marker": "至元三十年（1293）",
-        "title": "漕船驶入大都积水潭",
-        "text": "通惠河完工通航，通州粮船可继续驶入大都，中央仓储、城内运输和城市水源获得更稳定的水路。"
+        "marker": "1291年",
+        "title": "桑哥被罢相并处置",
+        "text": "财政征敛和官场反弹累积后，忽必烈罢免桑哥并追究其党羽，改革机构被裁并，元廷转向较缓和的财政政策。"
       }
     ],
     "evidence": [
       {
-        "title": "《元史·郭守敬传》·通惠河检索入口",
+        "title": "《元史·桑哥传》·财政整顿检索入口",
         "url": "https://zh.wikisource.org/zh-hans/元史"
       },
       {
-        "title": "《元史·河渠志》·大都水运检索入口",
+        "title": "《元史·世祖本纪》·桑哥入相检索入口",
         "url": "https://zh.wikisource.org/zh-hans/元史"
       }
     ],
     "disputes": [],
-    "detailId": 5001252,
-    "eventId": 3001287
+    "eventId": 3001284,
+    "eventSlug": "yuan-1287-sangge-finance"
   },
-  "yuan-1293-java-expedition": {
-    "id": "yuan-1293-java-expedition",
+  "3001285": {
+    "id": 5001336,
+    "chronology": [
+      {
+        "marker": "1292·起点",
+        "title": "元军征讨缅甸",
+        "text": "元军征讨缅甸蒲甘王朝"
+      },
+      {
+        "marker": "1292·第2步",
+        "title": "缅甸国王纳贡",
+        "text": "缅甸国王纳贡"
+      },
+      {
+        "marker": "1292·落点",
+        "title": "扩大东南亚影响",
+        "text": "元朝在东南亚扩大影响"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元军征缅甸检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      },
+      {
+        "title": "《元史》·元军征缅甸检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001285,
+    "eventSlug": "yuan-1292-元军征缅甸"
+  },
+  "3001286": {
+    "id": 5001253,
     "chronology": [
       {
         "marker": "至元二十九年（1292）",
@@ -550,11 +1663,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001253,
-    "eventId": 3001286
+    "eventId": 3001286,
+    "eventSlug": "yuan-1293-java-expedition"
   },
-  "yuan-1294-succession": {
-    "id": "yuan-1294-succession",
+  "3001287": {
+    "id": 5001252,
+    "chronology": [
+      {
+        "marker": "至元二十九年（1292）",
+        "title": "郭守敬勘察大都水源",
+        "text": "郭守敬从大都到昌平、通州查勘水势，确定引白浮泉并利用地形落差连接北方水系的路线。"
+      },
+      {
+        "marker": "至元二十九年至三十年",
+        "title": "闸坝水柜逐段施工",
+        "text": "工役沿旧河道开挖渠道、设置闸坝和蓄水设施，使水位能够分段提升并承载漕船。"
+      },
+      {
+        "marker": "至元三十年（1293）",
+        "title": "漕船驶入大都积水潭",
+        "text": "通惠河完工通航，通州粮船可继续驶入大都，中央仓储、城内运输和城市水源获得更稳定的水路。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史·郭守敬传》·通惠河检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史"
+      },
+      {
+        "title": "《元史·河渠志》·大都水运检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001287,
+    "eventSlug": "yuan-1293-tonghui-canal"
+  },
+  "3001288": {
+    "id": 5001254,
     "chronology": [
       {
         "marker": "至元三十一年正月（1294）",
@@ -585,11 +1731,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001254,
-    "eventId": 3001288
+    "eventId": 3001288,
+    "eventSlug": "yuan-1294-succession"
   },
-  "yuan-1301-kaidu-end": {
-    "id": "yuan-1301-kaidu-end",
+  "3001289": {
+    "id": 5001337,
+    "chronology": [
+      {
+        "marker": "1297·起点",
+        "title": "成宗即位停止征伐",
+        "text": "元成宗铁穆耳即位后停止对外征伐"
+      },
+      {
+        "marker": "1297·第2步",
+        "title": "转向内政整顿",
+        "text": "转向内政整顿"
+      },
+      {
+        "marker": "1297·落点",
+        "title": "进入和平时期",
+        "text": "元朝进入相对和平时期"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元成宗停止对外征伐检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷19"
+      },
+      {
+        "title": "《元史》·元成宗停止对外征伐检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001289,
+    "eventSlug": "yuan-1297-元成宗停止对外征伐"
+  },
+  "3001290": {
+    "id": 5001255,
     "chronology": [
       {
         "marker": "1260年代起",
@@ -620,11 +1799,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001255,
-    "eventId": 3001290
+    "eventId": 3001290,
+    "eventSlug": "yuan-1301-kaidu-end"
   },
-  "yuan-1304-chagatai-peace": {
-    "id": "yuan-1304-chagatai-peace",
+  "3001291": {
+    "id": 5001338,
+    "chronology": [
+      {
+        "marker": "1303·起点",
+        "title": "平定海都之乱",
+        "text": "元成宗平定海都之乱"
+      },
+      {
+        "marker": "1303·第2步",
+        "title": "西北诸王归附",
+        "text": "西北诸王归附"
+      },
+      {
+        "marker": "1303·落点",
+        "title": "汗国关系缓和",
+        "text": "蒙古诸汗国关系缓和"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元成宗平定海都之乱检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷19"
+      },
+      {
+        "title": "《元史》·元成宗平定海都之乱检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001291,
+    "eventSlug": "yuan-1303-元成宗平定海都之乱"
+  },
+  "3001292": {
+    "id": 5001256,
     "chronology": [
       {
         "marker": "1301年前后",
@@ -653,11 +1865,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001256,
-    "eventId": 3001292
+    "eventId": 3001292,
+    "eventSlug": "yuan-1304-chagatai-peace"
   },
-  "yuan-1307-wuzong": {
-    "id": "yuan-1307-wuzong",
+  "3001293": {
+    "id": 5001257,
     "chronology": [
       {
         "marker": "大德十一年正月（1307）",
@@ -688,11 +1900,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001257,
-    "eventId": 3001293
+    "eventId": 3001293,
+    "eventSlug": "yuan-1307-wuzong"
   },
-  "yuan-1309-currency": {
-    "id": "yuan-1309-currency",
+  "3001294": {
+    "id": 5001339,
+    "chronology": [
+      {
+        "marker": "1308·起点",
+        "title": "武宗即位大行封赏",
+        "text": "元武宗海山即位后大行封赏"
+      },
+      {
+        "marker": "1308·第2步",
+        "title": "功臣获得大量赏赐",
+        "text": "功臣贵族获得大量赏赐"
+      },
+      {
+        "marker": "1308·落点",
+        "title": "造成财政压力",
+        "text": "造成财政压力"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元武宗封赏功臣检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷20"
+      },
+      {
+        "title": "《元史》·元武宗封赏功臣检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷93"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001294,
+    "eventSlug": "yuan-1308-元武宗封赏功臣"
+  },
+  "3001295": {
+    "id": 5001258,
     "chronology": [
       {
         "marker": "至大初年",
@@ -723,11 +1968,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001258,
-    "eventId": 3001295
+    "eventId": 3001295,
+    "eventSlug": "yuan-1309-currency"
   },
-  "yuan-1311-renzong": {
-    "id": "yuan-1311-renzong",
+  "3001296": {
+    "id": 5001259,
     "chronology": [
       {
         "marker": "至大四年正月（1311）",
@@ -758,11 +2003,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001259,
-    "eventId": 3001296
+    "eventId": 3001296,
+    "eventSlug": "yuan-1311-renzong"
   },
-  "yuan-1313-restores-imperial-exams": {
-    "id": "yuan-1313-restores-imperial-exams",
+  "3001297": {
+    "id": 5001340,
+    "chronology": [
+      {
+        "marker": "1312·起点",
+        "title": "整顿吏治",
+        "text": "元仁宗爱育黎拔力八达整顿吏治"
+      },
+      {
+        "marker": "1312·第2步",
+        "title": "裁汰冗官",
+        "text": "裁汰冗官"
+      },
+      {
+        "marker": "1312·落点",
+        "title": "推行儒治",
+        "text": "推行儒治政策"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元仁宗整顿吏治检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷21"
+      },
+      {
+        "title": "《元史》·元仁宗整顿吏治检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001297,
+    "eventSlug": "yuan-1312-元仁宗整顿吏治"
+  },
+  "3001298": {
+    "id": 5001260,
     "chronology": [
       {
         "marker": "皇庆二年十月",
@@ -804,11 +2082,79 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001260,
-    "eventId": 3001298
+    "eventId": 3001298,
+    "eventSlug": "yuan-1313-restores-imperial-exams"
   },
-  "yuan-1320-yingzong": {
-    "id": "yuan-1320-yingzong",
+  "3001299": {
+    "id": 5001303,
+    "chronology": [
+      {
+        "marker": "1313年",
+        "title": "下诏恢复科举",
+        "text": "元仁宗下诏恢复科举，规定经学考试与分榜取士。"
+      },
+      {
+        "marker": "1314年",
+        "title": "乡试",
+        "text": "1314年举行地方考试。"
+      },
+      {
+        "marker": "1315年",
+        "title": "首次廷试",
+        "text": "1315年举行首次廷试，护都沓儿、张起岩等五十六人进士及第。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷81·选举志",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7081"
+      },
+      {
+        "title": "《元史》卷24·仁宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7024"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001299,
+    "eventSlug": "yuan-1315-exam-first"
+  },
+  "3001300": {
+    "id": 5001341,
+    "chronology": [
+      {
+        "marker": "1316·起点",
+        "title": "整顿驿站系统",
+        "text": "元仁宗整顿驿站系统"
+      },
+      {
+        "marker": "1316·第2步",
+        "title": "减轻站户负担",
+        "text": "减轻站户负担"
+      },
+      {
+        "marker": "1316·落点",
+        "title": "改善交通通信",
+        "text": "改善交通和通信"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元仁宗整顿驿站检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷21"
+      },
+      {
+        "title": "《元史》·元仁宗整顿驿站检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷98"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001300,
+    "eventSlug": "yuan-1316-元仁宗整顿驿站"
+  },
+  "3001301": {
+    "id": 5001261,
     "chronology": [
       {
         "marker": "延祐七年正月（1320）",
@@ -839,11 +2185,81 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001261,
-    "eventId": 3001301
+    "eventId": 3001301,
+    "eventSlug": "yuan-1320-yingzong"
   },
-  "yuan-1323-nanpo": {
-    "id": "yuan-1323-nanpo",
+  "3001302": {
+    "id": 5001304,
+    "chronology": [
+      {
+        "marker": "1321年",
+        "title": "拜住入相",
+        "text": "元英宗擢拔拜住为中书右丞相。"
+      },
+      {
+        "marker": "新政",
+        "title": "改革措施",
+        "text": "裁汰冗官、减免赋役、重用儒臣。"
+      },
+      {
+        "marker": "影响",
+        "title": "触动利益",
+        "text": "新政触动保守贵族利益，为后来的南坡之变埋下伏笔。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷27·英宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7027"
+      },
+      {
+        "title": "《元史》卷136·拜住传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7136"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001302,
+    "eventSlug": "yuan-1321-yingzong-new-deal"
+  },
+  "3001303": {
+    "id": 5001305,
+    "chronology": [
+      {
+        "marker": "编纂",
+        "title": "儒臣编纂",
+        "text": "元英宗命儒臣编纂《大元通制》。"
+      },
+      {
+        "marker": "1322年",
+        "title": "颁布",
+        "text": "颁布《大元通制》，共2539条。"
+      },
+      {
+        "marker": "内容",
+        "title": "制度汇编",
+        "text": "整理元代以来的条格、诏令和案例，是元代最重要的法典汇编。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷27·英宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7027"
+      },
+      {
+        "title": "《大元通制》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%A4%A7%E5%85%83%E9%80%9A%E5%88%B6"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001303,
+    "eventSlug": "yuan-1322-da-yuan-tong-zhi"
+  },
+  "3001304": {
+    "id": 5001262,
     "chronology": [
       {
         "marker": "至治年间",
@@ -874,11 +2290,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001262,
-    "eventId": 3001304
+    "eventId": 3001304,
+    "eventSlug": "yuan-1323-nanpo"
   },
-  "yuan-1324-taiding": {
-    "id": "yuan-1324-taiding",
+  "3001305": {
+    "id": 5001263,
     "chronology": [
       {
         "marker": "1323年末",
@@ -909,11 +2325,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001263,
-    "eventId": 3001305
+    "eventId": 3001305,
+    "eventSlug": "yuan-1324-taiding"
   },
-  "yuan-1328-two-capitals": {
-    "id": "yuan-1328-two-capitals",
+  "3001306": {
+    "id": 5001342,
+    "chronology": [
+      {
+        "marker": "1325·起点",
+        "title": "泰定帝即位",
+        "text": "泰定帝孙铁木儿即位"
+      },
+      {
+        "marker": "1325·第2步",
+        "title": "调整英宗政策",
+        "text": "调整英宗时期政策"
+      },
+      {
+        "marker": "1325·落点",
+        "title": "稳定朝廷局势",
+        "text": "稳定朝廷局势"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·泰定帝即位与政治调整检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷28"
+      },
+      {
+        "title": "《元史》·泰定帝即位与政治调整检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷27"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001306,
+    "eventSlug": "yuan-1325-泰定帝即位与政治调整"
+  },
+  "3001307": {
+    "id": 5001264,
     "chronology": [
       {
         "marker": "七月（1328）",
@@ -944,11 +2393,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001264,
-    "eventId": 3001307
+    "eventId": 3001307,
+    "eventSlug": "yuan-1328-two-capitals"
   },
-  "yuan-1329-mingzong": {
-    "id": "yuan-1329-mingzong",
+  "3001308": {
+    "id": 5001265,
     "chronology": [
       {
         "marker": "天历元年末",
@@ -979,11 +2428,11 @@
     "disputes": [
       "明宗死因及燕帖木儿、文宗责任缺乏可以定案的同层证据。"
     ],
-    "detailId": 5001265,
-    "eventId": 3001308
+    "eventId": 3001308,
+    "eventSlug": "yuan-1329-mingzong"
   },
-  "yuan-1330-kuizhang": {
-    "id": "yuan-1330-kuizhang",
+  "3001309": {
+    "id": 5001266,
     "chronology": [
       {
         "marker": "天历初年",
@@ -1014,11 +2463,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001266,
-    "eventId": 3001309
+    "eventId": 3001309,
+    "eventSlug": "yuan-1330-kuizhang"
   },
-  "yuan-1332-succession-crisis": {
-    "id": "yuan-1332-succession-crisis",
+  "3001310": {
+    "id": 5001343,
+    "chronology": [
+      {
+        "marker": "1331·起点",
+        "title": "设立奎章阁",
+        "text": "元文宗设立奎章阁学士院"
+      },
+      {
+        "marker": "1331·第2步",
+        "title": "汇集儒臣整理典章",
+        "text": "汇集儒臣整理典章"
+      },
+      {
+        "marker": "1331·落点",
+        "title": "推动文化制度建设",
+        "text": "推动文化制度建设"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·元文宗设立奎章阁检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷33"
+      },
+      {
+        "title": "《元史》·元文宗设立奎章阁检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷85"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001310,
+    "eventSlug": "yuan-1331-元文宗设立奎章阁"
+  },
+  "3001311": {
+    "id": 5001267,
     "chronology": [
       {
         "marker": "八月（1332）",
@@ -1049,11 +2531,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001267,
-    "eventId": 3001311
+    "eventId": 3001311,
+    "eventSlug": "yuan-1332-succession-crisis"
   },
-  "yuan-1333-shundi": {
-    "id": "yuan-1333-shundi",
+  "3001312": {
+    "id": 5001268,
     "chronology": [
       {
         "marker": "1332—1333",
@@ -1084,11 +2566,79 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001268,
-    "eventId": 3001312
+    "eventId": 3001312,
+    "eventSlug": "yuan-1333-shundi"
   },
-  "yuan-1340-tuotuo-reform": {
-    "id": "yuan-1340-tuotuo-reform",
+  "3001313": {
+    "id": 5001306,
+    "chronology": [
+      {
+        "marker": "1335年",
+        "title": "伯颜专权开始",
+        "text": "伯颜任中书右丞相，推行排汉政策。"
+      },
+      {
+        "marker": "排汉措施",
+        "title": "极端政策",
+        "text": "停止科举，禁止汉人、南人携带家眷，甚至提议杀尽五姓汉人。"
+      },
+      {
+        "marker": "1340年",
+        "title": "伯颜被废",
+        "text": "其专权加剧了社会矛盾，1340年被脱脱设计废除。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷40·顺帝本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7040"
+      },
+      {
+        "title": "《元史》卷138·伯颜传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7138"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001313,
+    "eventSlug": "yuan-1335-bayan-dictatorship"
+  },
+  "3001314": {
+    "id": 5001344,
+    "chronology": [
+      {
+        "marker": "1336·起点",
+        "title": "脱脱任丞相",
+        "text": "脱脱任中书右丞相"
+      },
+      {
+        "marker": "1336·第2步",
+        "title": "协助顺帝处理朝政",
+        "text": "协助顺帝处理朝政"
+      },
+      {
+        "marker": "1336·落点",
+        "title": "进入脱脱时代",
+        "text": "元末政治进入脱脱时代"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·脱脱任中书右丞相检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      },
+      {
+        "title": "《元史》·脱脱任中书右丞相检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001314,
+    "eventSlug": "yuan-1336-脱脱任中书右丞相"
+  },
+  "3001315": {
+    "id": 5001269,
     "chronology": [
       {
         "marker": "至元年间",
@@ -1119,11 +2669,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001269,
-    "eventId": 3001315
+    "eventId": 3001315,
+    "eventSlug": "yuan-1340-tuotuo-reform"
   },
-  "yuan-1344-yellow-river": {
-    "id": "yuan-1344-yellow-river",
+  "3001316": {
+    "id": 5001345,
+    "chronology": [
+      {
+        "marker": "1341·起点",
+        "title": "恢复科举",
+        "text": "顺帝在脱脱建议下恢复科举"
+      },
+      {
+        "marker": "1341·第2步",
+        "title": "考试选拔官员",
+        "text": "重新以考试选拔官员"
+      },
+      {
+        "marker": "1341·落点",
+        "title": "开辟入仕途径",
+        "text": "为士人开辟入仕途径"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·顺帝恢复科举检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
+      },
+      {
+        "title": "《元史》·顺帝恢复科举检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷81"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001316,
+    "eventSlug": "yuan-1341-顺帝恢复科举"
+  },
+  "3001317": {
+    "id": 5001270,
     "chronology": [
       {
         "marker": "决口前",
@@ -1154,114 +2737,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001270,
-    "eventId": 3001317
+    "eventId": 3001317,
+    "eventSlug": "yuan-1344-yellow-river"
   },
-  "yuan-1348-fang-guozhen": {
-    "id": "yuan-1348-fang-guozhen",
-    "chronology": [
-      {
-        "marker": "起兵前",
-        "title": "沿海生计与官府追捕",
-        "text": "浙东沿海居民依赖渔盐、航运和海上贸易，方国珍因案件被追捕后聚集亲族和船户。"
-      },
-      {
-        "marker": "至正八年（1348）",
-        "title": "船队起兵",
-        "text": "方国珍利用熟悉水道和岛屿的优势袭击官军，控制部分海口并迫使地方官府招抚。"
-      },
-      {
-        "marker": "此后",
-        "title": "招抚与反叛反复",
-        "text": "元廷多次授官招安，方国珍则在局势变化时继续扩张，浙东成为元末多方争夺的重要海运基地。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2"
-      },
-      {
-        "title": "《元史纪事本末》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001271,
-    "eventId": 3001320
-  },
-  "yuan-1351-tianwan": {
-    "id": "yuan-1351-tianwan",
-    "chronology": [
-      {
-        "marker": "至正十一年（1351）",
-        "title": "徐寿辉在蕲州聚众反元",
-        "text": "徐寿辉、邹普胜等利用地方灾荒和红巾军动员网络起兵，迅速占领蕲州周边据点。"
-      },
-      {
-        "marker": "1351年",
-        "title": "徐寿辉建立天完政权",
-        "text": "徐寿辉在部众拥立下称帝并设置官属，把地方武装转为具有年号和朝廷名义的区域政权。"
-      },
-      {
-        "marker": "1351年后",
-        "title": "天完军向湖广江西扩展",
-        "text": "天完军沿长江中游和鄱阳湖方向推进，元廷的湖广行省被迫同时应对水陆据点和地方守军的崩解。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史·顺帝本纪》·徐寿辉起兵检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史"
-      },
-      {
-        "title": "《明史·陈友谅传》·徐寿辉天完政权检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001272,
-    "eventId": 3001324
-  },
-  "yuan-1351-river-works": {
-    "id": "yuan-1351-river-works",
-    "chronology": [
-      {
-        "marker": "至正十年（1350）",
-        "title": "朝廷决定大规模治河",
-        "text": "黄河长期决口影响漕运与州县，贾鲁提出疏塞并举、使河流复故道的工程方案。"
-      },
-      {
-        "marker": "至正十一年春夏（1351）",
-        "title": "征调民夫和物资开工",
-        "text": "脱脱主持中央动员，河南、山东等地大量民夫、军队和物资集中到河道，工程按多段同时推进。"
-      },
-      {
-        "marker": "工程完成前后",
-        "title": "河道暂复而社会压力上升",
-        "text": "黄河工程在技术上取得阶段成果，但征发、克扣和灾民聚集为红巾军迅速扩张提供了现实环境。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2"
-      },
-      {
-        "title": "《元史纪事本末》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [
-      "“石人一只眼”等说法具有后世叙事色彩；"
-    ],
-    "detailId": 5001273,
-    "eventId": 3001323
-  },
-  "yuan-1351-red-turban": {
-    "id": "yuan-1351-red-turban",
+  "3001318": {
+    "id": 5001274,
     "chronology": [
       {
         "marker": "起事前",
@@ -1292,11 +2772,250 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001274,
-    "eventId": 3001318
+    "eventId": 3001318,
+    "eventSlug": "yuan-1351-red-turban"
   },
-  "yuan-1353-zhang-shicheng": {
-    "id": "yuan-1353-zhang-shicheng",
+  "3001319": {
+    "id": 5001346,
+    "chronology": [
+      {
+        "marker": "1345·起点",
+        "title": "主持编修三史",
+        "text": "脱脱主持编修辽、金、宋三史"
+      },
+      {
+        "marker": "1345·第2步",
+        "title": "三史成书",
+        "text": "三史成书"
+      },
+      {
+        "marker": "1345·落点",
+        "title": "留下重要史料",
+        "text": "为后世留下重要史料"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·脱脱主修辽金宋三史检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      },
+      {
+        "title": "《元史》·脱脱主修辽金宋三史检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001319,
+    "eventSlug": "yuan-1345-脱脱主修辽金宋三史"
+  },
+  "3001320": {
+    "id": 5001271,
+    "chronology": [
+      {
+        "marker": "起兵前",
+        "title": "沿海生计与官府追捕",
+        "text": "浙东沿海居民依赖渔盐、航运和海上贸易，方国珍因案件被追捕后聚集亲族和船户。"
+      },
+      {
+        "marker": "至正八年（1348）",
+        "title": "船队起兵",
+        "text": "方国珍利用熟悉水道和岛屿的优势袭击官军，控制部分海口并迫使地方官府招抚。"
+      },
+      {
+        "marker": "此后",
+        "title": "招抚与反叛反复",
+        "text": "元廷多次授官招安，方国珍则在局势变化时继续扩张，浙东成为元末多方争夺的重要海运基地。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2"
+      },
+      {
+        "title": "《元史纪事本末》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001320,
+    "eventSlug": "yuan-1348-fang-guozhen"
+  },
+  "3001321": {
+    "id": 5001307,
+    "chronology": [
+      {
+        "marker": "1340年",
+        "title": "伯颜被废",
+        "text": "伯颜被脱脱设计废除。"
+      },
+      {
+        "marker": "1349年",
+        "title": "脱脱复相",
+        "text": "脱脱重新出任中书右丞相。"
+      },
+      {
+        "marker": "至正更化",
+        "title": "改革措施",
+        "text": "恢复科举、减免赋税、平反冤狱，推行一系列改革措施。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷41·顺帝本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7041"
+      },
+      {
+        "title": "《元史》卷138·脱脱传",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7138"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001321,
+    "eventSlug": "yuan-1349-tuotuo-comeback"
+  },
+  "3001322": {
+    "id": 5001347,
+    "chronology": [
+      {
+        "marker": "1350·起点",
+        "title": "变更钞法",
+        "text": "脱脱变更钞法发行新钞"
+      },
+      {
+        "marker": "1350·第2步",
+        "title": "试图解决财政危机",
+        "text": "试图解决财政危机"
+      },
+      {
+        "marker": "1350·落点",
+        "title": "加剧通货膨胀",
+        "text": "反而加剧通货膨胀"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》·脱脱变更钞法检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
+      },
+      {
+        "title": "《元史》·脱脱变更钞法检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷93"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001322,
+    "eventSlug": "yuan-1350-脱脱变更钞法"
+  },
+  "3001323": {
+    "id": 5001273,
+    "chronology": [
+      {
+        "marker": "至正十年（1350）",
+        "title": "朝廷决定大规模治河",
+        "text": "黄河长期决口影响漕运与州县，贾鲁提出疏塞并举、使河流复故道的工程方案。"
+      },
+      {
+        "marker": "至正十一年春夏（1351）",
+        "title": "征调民夫和物资开工",
+        "text": "脱脱主持中央动员，河南、山东等地大量民夫、军队和物资集中到河道，工程按多段同时推进。"
+      },
+      {
+        "marker": "工程完成前后",
+        "title": "河道暂复而社会压力上升",
+        "text": "黄河工程在技术上取得阶段成果，但征发、克扣和灾民聚集为红巾军迅速扩张提供了现实环境。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2"
+      },
+      {
+        "title": "《元史纪事本末》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [
+      "“石人一只眼”等说法具有后世叙事色彩；"
+    ],
+    "eventId": 3001323,
+    "eventSlug": "yuan-1351-river-works"
+  },
+  "3001324": {
+    "id": 5001272,
+    "chronology": [
+      {
+        "marker": "至正十一年（1351）",
+        "title": "徐寿辉在蕲州聚众反元",
+        "text": "徐寿辉、邹普胜等利用地方灾荒和红巾军动员网络起兵，迅速占领蕲州周边据点。"
+      },
+      {
+        "marker": "1351年",
+        "title": "徐寿辉建立天完政权",
+        "text": "徐寿辉在部众拥立下称帝并设置官属，把地方武装转为具有年号和朝廷名义的区域政权。"
+      },
+      {
+        "marker": "1351年后",
+        "title": "天完军向湖广江西扩展",
+        "text": "天完军沿长江中游和鄱阳湖方向推进，元廷的湖广行省被迫同时应对水陆据点和地方守军的崩解。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史·顺帝本纪》·徐寿辉起兵检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史"
+      },
+      {
+        "title": "《明史·陈友谅传》·徐寿辉天完政权检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001324,
+    "eventSlug": "yuan-1351-tianwan"
+  },
+  "3001325": {
+    "id": 5001308,
+    "chronology": [
+      {
+        "marker": "1352年",
+        "title": "皇觉寺被烧",
+        "text": "皇觉寺被乱军烧毁，朱元璋走投无路。"
+      },
+      {
+        "marker": "投军",
+        "title": "投奔郭子兴",
+        "text": "投奔濠州红巾军郭子兴部，因才能逐步升掌亲兵九夫长。"
+      },
+      {
+        "marker": "婚姻",
+        "title": "娶马氏",
+        "text": "娶郭子兴养女马氏，起家。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》卷1·太祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7001"
+      },
+      {
+        "title": "《明史纪事本末》",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001325,
+    "eventSlug": "yuan-1352-zhu-yuanzhang-joins"
+  },
+  "3001326": {
+    "id": 5001275,
     "chronology": [
       {
         "marker": "至正十三年（1353）",
@@ -1325,11 +3044,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001275,
-    "eventId": 3001326
+    "eventId": 3001326,
+    "eventSlug": "yuan-1353-zhang-shicheng"
   },
-  "yuan-1354-gaoyou-campaign": {
-    "id": "yuan-1354-gaoyou-campaign",
+  "3001327": {
+    "id": 5001276,
     "chronology": [
       {
         "marker": "至正十四年（1354）春夏",
@@ -1358,11 +3077,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001276,
-    "eventId": 3001327
+    "eventId": 3001327,
+    "eventSlug": "yuan-1354-gaoyou-campaign"
   },
-  "yuan-1355-han-liner": {
-    "id": "yuan-1355-han-liner",
+  "3001328": {
+    "id": 5001277,
     "chronology": [
       {
         "marker": "1351—1354",
@@ -1393,11 +3112,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001277,
-    "eventId": 3001328
+    "eventId": 3001328,
+    "eventSlug": "yuan-1355-han-liner"
   },
-  "yuan-1356-jiqing": {
-    "id": "yuan-1356-jiqing",
+  "3001329": {
+    "id": 5001278,
     "chronology": [
       {
         "marker": "1355年",
@@ -1428,11 +3147,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001278,
-    "eventId": 3001329
+    "eventId": 3001329,
+    "eventSlug": "yuan-1356-jiqing"
   },
-  "yuan-1357-mingxia-ming-yuzhen-chongqing": {
-    "id": "yuan-1357-mingxia-ming-yuzhen-chongqing",
+  "3001330": {
+    "id": 5001348,
+    "chronology": [
+      {
+        "marker": "1356·起点",
+        "title": "建立江南行省",
+        "text": "朱元璋在应天建立江南行中书省"
+      },
+      {
+        "marker": "1356·第2步",
+        "title": "设置官署",
+        "text": "设置官署管理江南地区"
+      },
+      {
+        "marker": "1356·落点",
+        "title": "奠定行政基础",
+        "text": "为建立明朝奠定行政基础"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》·朱元璋建立江南行省检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史/卷01"
+      },
+      {
+        "title": "《元史》·朱元璋建立江南行省检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001330,
+    "eventSlug": "yuan-1356-朱元璋建立江南行省"
+  },
+  "3001331": {
+    "id": 5001279,
     "chronology": [
       {
         "marker": "西进之前",
@@ -1461,11 +3213,46 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001279,
-    "eventId": 3001331
+    "eventId": 3001331,
+    "eventSlug": "yuan-1357-mingxia-ming-yuzhen-chongqing"
   },
-  "yuan-1358-chen-youliang-jiangxi": {
-    "id": "yuan-1358-chen-youliang-jiangxi",
+  "3001332": {
+    "id": 5001309,
+    "chronology": [
+      {
+        "marker": "1357年",
+        "title": "宋政权建立",
+        "text": "刘福通在汴梁建立宋政权。"
+      },
+      {
+        "marker": "三路北伐",
+        "title": "军事部署",
+        "text": "中路攻大都，东路取山东山西，西路入关中。"
+      },
+      {
+        "marker": "影响",
+        "title": "牵制元军",
+        "text": "北伐深入蒙古腹地，牵制了元军主力。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷45·顺帝本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7045"
+      },
+      {
+        "title": "《明史》卷122·韩林儿传",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7122"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001332,
+    "eventSlug": "yuan-1357-three-north-expedition"
+  },
+  "3001333": {
+    "id": 5001280,
     "chronology": [
       {
         "marker": "至正十八年（1358）前期",
@@ -1494,11 +3281,46 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001280,
-    "eventId": 3001333
+    "eventId": 3001333,
+    "eventSlug": "yuan-1358-chen-youliang-jiangxi"
   },
-  "yuan-1360-longwan": {
-    "id": "yuan-1360-longwan",
+  "3001334": {
+    "id": 5001310,
+    "chronology": [
+      {
+        "marker": "1359年",
+        "title": "元军反攻",
+        "text": "元军反攻收复汴梁。"
+      },
+      {
+        "marker": "撤退",
+        "title": "退守安丰",
+        "text": "刘福通携韩林儿退守安丰。"
+      },
+      {
+        "marker": "影响",
+        "title": "宋政权衰落",
+        "text": "宋政权势力大衰，各路红巾军失去统一号令。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《元史》卷45·顺帝本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7045"
+      },
+      {
+        "title": "《明史》卷122·韩林儿传",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7122"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001334,
+    "eventSlug": "yuan-1359-bianliang-loss"
+  },
+  "3001335": {
+    "id": 5001281,
     "chronology": [
       {
         "marker": "至正二十年（1360）夏",
@@ -1527,11 +3349,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001281,
-    "eventId": 3001335
+    "eventId": 3001335,
+    "eventSlug": "yuan-1360-longwan"
   },
-  "yuan-1362-mingxia-founding": {
-    "id": "yuan-1362-mingxia-founding",
+  "3001336": {
+    "id": 5001349,
+    "chronology": [
+      {
+        "marker": "1360·起点",
+        "title": "陈友谅杀徐寿辉",
+        "text": "陈友谅杀徐寿辉夺权"
+      },
+      {
+        "marker": "1360·第2步",
+        "title": "内部矛盾加剧",
+        "text": "汉政权内部矛盾加剧"
+      },
+      {
+        "marker": "1360·落点",
+        "title": "埋下战争伏笔",
+        "text": "为后来与朱元璋的战争埋下伏笔"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》·陈友谅杀徐寿辉检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史/卷123"
+      },
+      {
+        "title": "《元史》·陈友谅杀徐寿辉检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001336,
+    "eventSlug": "yuan-1360-陈友谅杀徐寿辉"
+  },
+  "3001337": {
+    "id": 5001282,
     "chronology": [
       {
         "marker": "地方经营",
@@ -1560,11 +3415,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001282,
-    "eventId": 3001337
+    "eventId": 3001337,
+    "eventSlug": "yuan-1362-mingxia-founding"
   },
-  "yuan-1363-hongdu-siege": {
-    "id": "yuan-1363-hongdu-siege",
+  "3001338": {
+    "id": 5001283,
     "chronology": [
       {
         "marker": "至正二十三年（1363）春",
@@ -1593,11 +3448,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001283,
-    "eventId": 3001338
+    "eventId": 3001338,
+    "eventSlug": "yuan-1363-hongdu-siege"
   },
-  "yuan-1363-poyang": {
-    "id": "yuan-1363-poyang",
+  "3001339": {
+    "id": 5001284,
     "chronology": [
       {
         "marker": "战前",
@@ -1628,11 +3483,11 @@
     "disputes": [
       "双方兵力和舰船数字在明初功臣叙事中明显夸大。"
     ],
-    "detailId": 5001284,
-    "eventId": 3001339
+    "eventId": 3001339,
+    "eventSlug": "yuan-1363-poyang"
   },
-  "yuan-1364-wu-king": {
-    "id": "yuan-1364-wu-king",
+  "3001340": {
+    "id": 5001285,
     "chronology": [
       {
         "marker": "至正二十三年（1363）后",
@@ -1661,44 +3516,149 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001285,
-    "eventId": 3001340
+    "eventId": 3001340,
+    "eventSlug": "yuan-1364-wu-king"
   },
-  "yuan-1367-pingjiang-fall": {
-    "id": "yuan-1367-pingjiang-fall",
+  "3001341": {
+    "id": 5001311,
     "chronology": [
       {
-        "marker": "至正二十七年（1367）春夏",
-        "title": "明军推进江南外围",
-        "text": "徐达、常遇春率军攻取张士诚外围州县，控制太湖和运河节点，使平江城失去稳定的粮援和兵援。"
+        "marker": "1360年",
+        "title": "杀徐寿辉",
+        "text": "陈友谅杀徐寿辉，控制天完政权。"
       },
       {
-        "marker": "1367年夏秋",
-        "title": "明军围城截断平江",
-        "text": "明军在平江周围修筑长围和炮台，切断城外水陆道路，张士诚军多次突围均未能恢复外线。"
+        "marker": "1365年",
+        "title": "称帝建汉",
+        "text": "于采石五通庙称帝，国号汉，建元大义。"
       },
       {
-        "marker": "1367年秋",
-        "title": "平江陷落且张士诚败亡",
-        "text": "平江城被明军攻破，张士诚被俘后自尽，朱元璋接收江南财赋和水运网络，随后把主力转向北伐。"
+        "marker": "影响",
+        "title": "与朱元璋对峙",
+        "text": "汉政权据有湖广和江西，成为朱元璋的主要对手。"
       }
     ],
     "evidence": [
       {
-        "title": "《明史·太祖本纪》·平江战事检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史"
+        "title": "《明史》卷123·陈友谅传",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7123"
       },
       {
-        "title": "《明史·张士诚传》·平江陷落检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史"
+        "title": "《明史纪事本末》",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001341,
+    "eventSlug": "yuan-1365-chen-liang-emperor"
+  },
+  "3001342": {
+    "id": 5001350,
+    "chronology": [
+      {
+        "marker": "1365·起点",
+        "title": "明玉珍去世",
+        "text": "明玉珍去世其子明升继位"
+      },
+      {
+        "marker": "1365·第2步",
+        "title": "明夏由盛转衰",
+        "text": "明夏政权由盛转衰"
+      },
+      {
+        "marker": "1365·落点",
+        "title": "埋下灭夏伏笔",
+        "text": "为后来明朝灭明夏埋下伏笔"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》·明玉珍去世明升继位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史/卷123"
+      },
+      {
+        "title": "《元史》·明玉珍去世明升继位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
       }
     ],
     "disputes": [],
-    "detailId": 5001286,
-    "eventId": 3001346
+    "eventId": 3001342,
+    "eventSlug": "yuan-1365-明玉珍去世明升继位"
   },
-  "yuan-1367-northern-expedition": {
-    "id": "yuan-1367-northern-expedition",
+  "3001343": {
+    "id": 5001312,
+    "chronology": [
+      {
+        "marker": "1363年",
+        "title": "张士诚称王准备",
+        "text": "张士诚在高邮起兵后逐步扩张。"
+      },
+      {
+        "marker": "1366年",
+        "title": "称诚王",
+        "text": "在平江自称诚王，国号大周，建元天祐。"
+      },
+      {
+        "marker": "影响",
+        "title": "朱元璋主要对手",
+        "text": "大周政权据有江南最富庶地区，成为朱元璋统一江南的主要障碍。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》卷123·张士诚传",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7123"
+      },
+      {
+        "title": "《明史纪事本末》",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001343,
+    "eventSlug": "yuan-1366-zhang-shicheng-king"
+  },
+  "3001344": {
+    "id": 5001313,
+    "chronology": [
+      {
+        "marker": "1363年",
+        "title": "鄱阳湖之战",
+        "text": "朱元璋在鄱阳湖击败陈友谅。"
+      },
+      {
+        "marker": "1367年",
+        "title": "围攻武昌",
+        "text": "朱元璋率军西进围攻武昌。"
+      },
+      {
+        "marker": "灭汉",
+        "title": "陈理出降",
+        "text": "陈友谅之子陈理出降，汉政权灭亡。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》卷1·太祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7001"
+      },
+      {
+        "title": "《明史》卷123·陈友谅传",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7123"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3001344,
+    "eventSlug": "yuan-1367-hubei-campaign"
+  },
+  "3001345": {
+    "id": 5001287,
     "chronology": [
       {
         "marker": "1364—1367",
@@ -1729,44 +3689,44 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001287,
-    "eventId": 3001345
+    "eventId": 3001345,
+    "eventSlug": "yuan-1367-northern-expedition"
   },
-  "yuan-1368-northern-yuan-shangdu": {
-    "id": "yuan-1368-northern-yuan-shangdu",
+  "3001346": {
+    "id": 5001286,
     "chronology": [
       {
-        "marker": "北伐逼都",
-        "title": "明军向大都推进",
-        "text": "徐达等北伐军沿华北道路推进，元朝在中原的兵站与州县接连失守；大都面临包围风险，朝廷已无法依靠旧有行省体系组织有效救援。"
+        "marker": "至正二十七年（1367）春夏",
+        "title": "明军推进江南外围",
+        "text": "徐达、常遇春率军攻取张士诚外围州县，控制太湖和运河节点，使平江城失去稳定的粮援和兵援。"
       },
       {
-        "marker": "皇帝北撤",
-        "title": "元顺帝离开大都赴上都",
-        "text": "元顺帝率随从离开大都北行，保留皇室、印玺和部分官僚体系；撤退虽然失去中原核心，却避免政权首脑被明军一举俘获。"
+        "marker": "1367年夏秋",
+        "title": "明军围城截断平江",
+        "text": "明军在平江周围修筑长围和炮台，切断城外水陆道路，张士诚军多次突围均未能恢复外线。"
       },
       {
-        "marker": "大都易手",
-        "title": "北元汗廷在漠北延续",
-        "text": "明军进入大都后建立新的全国统治中心，而北撤朝廷继续以元朝名义号令蒙古部众；双方的战争从夺取首都转为边疆和草原上的长期对抗。"
+        "marker": "1367年秋",
+        "title": "平江陷落且张士诚败亡",
+        "text": "平江城被明军攻破，张士诚被俘后自尽，朱元璋接收江南财赋和水运网络，随后把主力转向北伐。"
       }
     ],
     "evidence": [
       {
-        "title": "《明史》卷三·太祖本纪三",
-        "url": "https://zh.wikisource.org/wiki/明史/卷3"
+        "title": "《明史·太祖本纪》·平江战事检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史"
       },
       {
-        "title": "《明史》卷一百二十四·扩廓帖木儿传",
-        "url": "https://zh.wikisource.org/wiki/明史/卷124"
+        "title": "《明史·张士诚传》·平江陷落检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史"
       }
     ],
     "disputes": [],
-    "detailId": 5001288,
-    "eventId": 3001348
+    "eventId": 3001346,
+    "eventSlug": "yuan-1367-pingjiang-fall"
   },
-  "yuan-1368-dadu-fall": {
-    "id": "yuan-1368-dadu-fall",
+  "3001347": {
+    "id": 5001289,
     "chronology": [
       {
         "marker": "洪武元年夏（1368）",
@@ -1803,11 +3763,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001289,
-    "eventId": 3001347
+    "eventId": 3001347,
+    "eventSlug": "yuan-1368-dadu-fall"
   },
-  "yuan-1370-northern-yuan-yingchang": {
-    "id": "yuan-1370-northern-yuan-yingchang",
+  "3001348": {
+    "id": 5001288,
+    "chronology": [
+      {
+        "marker": "北伐逼都",
+        "title": "明军向大都推进",
+        "text": "徐达等北伐军沿华北道路推进，元朝在中原的兵站与州县接连失守；大都面临包围风险，朝廷已无法依靠旧有行省体系组织有效救援。"
+      },
+      {
+        "marker": "皇帝北撤",
+        "title": "元顺帝离开大都赴上都",
+        "text": "元顺帝率随从离开大都北行，保留皇室、印玺和部分官僚体系；撤退虽然失去中原核心，却避免政权首脑被明军一举俘获。"
+      },
+      {
+        "marker": "大都易手",
+        "title": "北元汗廷在漠北延续",
+        "text": "明军进入大都后建立新的全国统治中心，而北撤朝廷继续以元朝名义号令蒙古部众；双方的战争从夺取首都转为边疆和草原上的长期对抗。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《明史》卷三·太祖本纪三",
+        "url": "https://zh.wikisource.org/wiki/明史/卷3"
+      },
+      {
+        "title": "《明史》卷一百二十四·扩廓帖木儿传",
+        "url": "https://zh.wikisource.org/wiki/明史/卷124"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001348,
+    "eventSlug": "yuan-1368-northern-yuan-shangdu"
+  },
+  "3001349": {
+    "id": 5001290,
     "chronology": [
       {
         "marker": "明军北追",
@@ -1836,816 +3829,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001290,
-    "eventId": 3001349
+    "eventId": 3001349,
+    "eventSlug": "yuan-1370-northern-yuan-yingchang"
   },
-  "yuan-1206-genghis-khan": {
-    "id": "yuan-1206-genghis-khan",
+  "3001350": {
+    "id": 5001351,
     "chronology": [
       {
-        "marker": "1200年前",
-        "title": "蒙古高原各部攻伐",
-        "text": "塔塔儿、克烈、乃蛮等部长期相互攻伐，铁木真借助联盟逐步壮大。"
+        "marker": "1371·起点",
+        "title": "昭宗去世",
+        "text": "北元昭宗爱猷识理达腊去世"
       },
       {
-        "marker": "1206年春",
-        "title": "斡难河忽里台大会",
-        "text": "铁木真在斡难河畔召集忽里台，被推举为成吉思汗，建立大蒙古国。"
+        "marker": "1371·第2步",
+        "title": "北元势力削弱",
+        "text": "北元势力进一步削弱"
       },
       {
-        "marker": "建国后",
-        "title": "千户制与政刑",
-        "text": "以千户制组织部众，设置札鲁忽赤掌政刑，形成统一政权。"
+        "marker": "1371·落点",
+        "title": "草原陷入分裂",
+        "text": "蒙古草原陷入分裂"
       }
     ],
     "evidence": [
       {
-        "title": "《蒙古秘史》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%92%99%E5%8F%A4%E7%A7%98%E5%8F%B2"
+        "title": "《元史》·北元昭宗去世检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
       },
       {
-        "title": "《元史》卷1·太祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
+        "title": "《明史》·北元昭宗去世检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/明史/卷327"
       }
     ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001291,
-    "eventId": 3001239
+    "disputes": [],
+    "eventId": 3001350,
+    "eventSlug": "yuan-1371-北元昭宗去世"
   },
-  "yuan-1218-western-liao": {
-    "id": "yuan-1218-western-liao",
-    "chronology": [
-      {
-        "marker": "1218年",
-        "title": "哲别率军追击",
-        "text": "哲别率军追击屈出律，宣布宗教自由争取西辽民众支持。"
-      },
-      {
-        "marker": "追击战",
-        "title": "屈出律败逃被杀",
-        "text": "屈出律败逃至巴达哈伤山谷被杀，西辽故地并入大蒙古国。"
-      },
-      {
-        "marker": "战后",
-        "title": "蒙古进入中亚",
-        "text": "蒙古势力进入中亚，与花剌子模接壤。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷1·太祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
-      },
-      {
-        "title": "《元史》卷120·哲别传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7120"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001292,
-    "eventId": 3001242
-  },
-  "yuan-1219-khwarazm": {
-    "id": "yuan-1219-khwarazm",
-    "chronology": [
-      {
-        "marker": "1219年",
-        "title": "使团被杀与出兵",
-        "text": "花剌子模沙阿杀害蒙古使团和商队，成吉思汗亲率大军西征。"
-      },
-      {
-        "marker": "1220—1221年",
-        "title": "攻陷中亚名城",
-        "text": "蒙古军分四路进攻，攻陷讹答剌、撒马尔罕、布哈拉等城市。"
-      },
-      {
-        "marker": "1221年",
-        "title": "花剌子模灭亡",
-        "text": "摩诃末逃亡里海岛屿而死，蒙古势力深入中亚和西亚。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷1·太祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
-      },
-      {
-        "title": "《世界征服者史》",
-        "url": "https://zh.wikisource.org/zh-hans/%E4%B8%96%E7%95%8C%E5%BE%81%E6%9C%8D%E8%80%85%E5%8F%B2"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001293,
-    "eventId": 3001243
-  },
-  "yuan-1227-xia-death": {
-    "id": "yuan-1227-xia-death",
-    "chronology": [
-      {
-        "marker": "1226年",
-        "title": "成吉思汗亲征西夏",
-        "text": "中兴府被长期围困。"
-      },
-      {
-        "marker": "1227年",
-        "title": "西夏灭亡",
-        "text": "夏末帝出降被杀，西夏灭亡。"
-      },
-      {
-        "marker": "1227年",
-        "title": "成吉思汗去世",
-        "text": "成吉思汗在六盘山病逝，遗嘱联宋灭金并秘不发丧。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷1·太祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7001"
-      },
-      {
-        "title": "《西夏书事》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%A4%8F%E6%9B%B8%E4%BA%8B"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001294,
-    "eventId": 3001245
-  },
-  "yuan-1234-jin-fall": {
-    "id": "yuan-1234-jin-fall",
-    "chronology": [
-      {
-        "marker": "1233年",
-        "title": "联宋合围蔡州",
-        "text": "窝阔台联宋合围金朝最后的据点蔡州。"
-      },
-      {
-        "marker": "1234年初",
-        "title": "金哀宗自缢",
-        "text": "金哀宗传位末帝后自缢。"
-      },
-      {
-        "marker": "1234年初",
-        "title": "金朝灭亡",
-        "text": "城破后末帝被杀，金朝灭亡，蒙古获得中原北方。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷2·太宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7002"
-      },
-      {
-        "title": "《金史》卷18·哀宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E9%87%91%E5%8F%B2/%E5%8D%B7018"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001295,
-    "eventId": 3001248
-  },
-  "yuan-1235-karakorum": {
-    "id": "yuan-1235-karakorum",
-    "chronology": [
-      {
-        "marker": "1235年",
-        "title": "建都哈拉和林",
-        "text": "窝阔台在鄂尔浑河畔修建都城哈拉和林。"
-      },
-      {
-        "marker": "建都后",
-        "title": "国际都市",
-        "text": "和林成为连接东西方的国际都市，设有天文、历法和多种文字的机构。"
-      },
-      {
-        "marker": "影响",
-        "title": "政治中心",
-        "text": "哈拉和林成为大蒙古国政治中心。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷2·太宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7002"
-      },
-      {
-        "title": "《史集》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E9%9B%86"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001296,
-    "eventId": 3001249
-  },
-  "yuan-1247-tibet": {
-    "id": "yuan-1247-tibet",
-    "chronology": [
-      {
-        "marker": "1240年",
-        "title": "阔端召萨迦班智达",
-        "text": "阔端遣使召萨迦班智达来凉州商议吐蕃归属。"
-      },
-      {
-        "marker": "1247年",
-        "title": "凉州会盟",
-        "text": "萨迦班智达与阔端在凉州会商议定吐蕃归附条件。"
-      },
-      {
-        "marker": "会后",
-        "title": "吐蕃归附",
-        "text": "发出《萨迦班智达致蕃人书》，吐蕃各地归属蒙古。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷202·释老传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7202"
-      },
-      {
-        "title": "《萨迦世系史》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%90%A8%E8%BF%A6%E4%B8%96%E7%B3%BB%E5%8F%B2"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001297,
-    "eventId": 3001253
-  },
-  "yuan-1258-fish-mountain": {
-    "id": "yuan-1258-fish-mountain",
-    "chronology": [
-      {
-        "marker": "1258—1259年",
-        "title": "蒙哥攻钓鱼城",
-        "text": "蒙哥大汗亲率大军围攻合州钓鱼城。"
-      },
-      {
-        "marker": "攻城期间",
-        "title": "王坚顽强抵抗",
-        "text": "守将王坚依托山城顽强抵抗，蒙古军久攻不下。"
-      },
-      {
-        "marker": "1259年",
-        "title": "蒙哥去世/撤退",
-        "text": "蒙哥在城下受伤/病逝，蒙古军被迫撤退。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷3·宪宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7003"
-      },
-      {
-        "title": "《宋史》卷451·王坚传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7451"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001298,
-    "eventId": 3001259
-  },
-  "yuan-1260-kublai-coronation": {
-    "id": "yuan-1260-kublai-coronation",
-    "chronology": [
-      {
-        "marker": "1259年",
-        "title": "蒙哥去世",
-        "text": "蒙哥去世，继承问题悬而未决。"
-      },
-      {
-        "marker": "1260年",
-        "title": "两汗并立",
-        "text": "忽必烈在开平即汗位，阿里不哥在哈拉和林也被推举为汗。"
-      },
-      {
-        "marker": "1260—1264年",
-        "title": "汗位战争",
-        "text": "两汗并立引发数年内战，忽必烈凭借中原财赋优势最终获胜。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷4·世祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004"
-      },
-      {
-        "title": "《元史》卷125·阿里不哥传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7125"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001299,
-    "eventId": 3001260
-  },
-  "yuan-1268-xiangyang-siege-start": {
-    "id": "yuan-1268-xiangyang-siege-start",
-    "chronology": [
-      {
-        "marker": "1268年",
-        "title": "围困开始",
-        "text": "元军在襄樊城外筑城长期围困，切断水陆援通道。"
-      },
-      {
-        "marker": "围困期间",
-        "title": "南宋救援失败",
-        "text": "南宋多次救援失败，守军坚守六年。"
-      },
-      {
-        "marker": "1273年",
-        "title": "城破",
-        "text": "守军坚守六年后城破，元军获得汉水中游控制权。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷4·世祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004"
-      },
-      {
-        "title": "《元史》卷161·刘整传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7161"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001300,
-    "eventId": 3001264
-  },
-  "yuan-1275-bayan-yangtze": {
-    "id": "yuan-1275-bayan-yangtze",
-    "chronology": [
-      {
-        "marker": "1274年末",
-        "title": "伯颜受命南征",
-        "text": "忽必烈命伯颜统帅南征大军，沿汉水进入长江。"
-      },
-      {
-        "marker": "1275年",
-        "title": "鄂州大捷",
-        "text": "在鄂州大败贾似道率领的宋军主力。"
-      },
-      {
-        "marker": "战后",
-        "title": "沿江推进",
-        "text": "沿江州郡望风而降，元军迅速推进至长江中下游。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷4·世祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7004"
-      },
-      {
-        "title": "《元史》卷127·伯颜传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7127"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001301,
-    "eventId": 3001271
-  },
-  "yuan-1285-anam": {
-    "id": "yuan-1285-anam",
-    "chronology": [
-      {
-        "marker": "1285年",
-        "title": "脱欢率军征安南",
-        "text": "忽必烈命脱欢率军征讨安南。"
-      },
-      {
-        "marker": "战争初期",
-        "title": "攻占升龙",
-        "text": "元军一度攻占升龙城，但陈朝采取游击战术持久抵抗。"
-      },
-      {
-        "marker": "1288年",
-        "title": "元军撤退",
-        "text": "元军因气候和补给问题撤退，安南名义上称臣但保持独立。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷209·安南传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7209"
-      },
-      {
-        "title": "《大越史记全书》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%AE%B0%E5%85%A8%E6%9B%B8"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001302,
-    "eventId": 3001281
-  },
-  "yuan-1315-exam-first": {
-    "id": "yuan-1315-exam-first",
-    "chronology": [
-      {
-        "marker": "1313年",
-        "title": "下诏恢复科举",
-        "text": "元仁宗下诏恢复科举，规定经学考试与分榜取士。"
-      },
-      {
-        "marker": "1314年",
-        "title": "乡试",
-        "text": "1314年举行地方考试。"
-      },
-      {
-        "marker": "1315年",
-        "title": "首次廷试",
-        "text": "1315年举行首次廷试，护都沓儿、张起岩等五十六人进士及第。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷81·选举志",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7081"
-      },
-      {
-        "title": "《元史》卷24·仁宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7024"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001303,
-    "eventId": 3001299
-  },
-  "yuan-1321-yingzong-new-deal": {
-    "id": "yuan-1321-yingzong-new-deal",
-    "chronology": [
-      {
-        "marker": "1321年",
-        "title": "拜住入相",
-        "text": "元英宗擢拔拜住为中书右丞相。"
-      },
-      {
-        "marker": "新政",
-        "title": "改革措施",
-        "text": "裁汰冗官、减免赋役、重用儒臣。"
-      },
-      {
-        "marker": "影响",
-        "title": "触动利益",
-        "text": "新政触动保守贵族利益，为后来的南坡之变埋下伏笔。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷27·英宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7027"
-      },
-      {
-        "title": "《元史》卷136·拜住传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7136"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001304,
-    "eventId": 3001302
-  },
-  "yuan-1322-da-yuan-tong-zhi": {
-    "id": "yuan-1322-da-yuan-tong-zhi",
-    "chronology": [
-      {
-        "marker": "编纂",
-        "title": "儒臣编纂",
-        "text": "元英宗命儒臣编纂《大元通制》。"
-      },
-      {
-        "marker": "1322年",
-        "title": "颁布",
-        "text": "颁布《大元通制》，共2539条。"
-      },
-      {
-        "marker": "内容",
-        "title": "制度汇编",
-        "text": "整理元代以来的条格、诏令和案例，是元代最重要的法典汇编。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷27·英宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7027"
-      },
-      {
-        "title": "《大元通制》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%A4%A7%E5%85%83%E9%80%9A%E5%88%B6"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001305,
-    "eventId": 3001303
-  },
-  "yuan-1335-bayan-dictatorship": {
-    "id": "yuan-1335-bayan-dictatorship",
-    "chronology": [
-      {
-        "marker": "1335年",
-        "title": "伯颜专权开始",
-        "text": "伯颜任中书右丞相，推行排汉政策。"
-      },
-      {
-        "marker": "排汉措施",
-        "title": "极端政策",
-        "text": "停止科举，禁止汉人、南人携带家眷，甚至提议杀尽五姓汉人。"
-      },
-      {
-        "marker": "1340年",
-        "title": "伯颜被废",
-        "text": "其专权加剧了社会矛盾，1340年被脱脱设计废除。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷40·顺帝本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7040"
-      },
-      {
-        "title": "《元史》卷138·伯颜传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7138"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001306,
-    "eventId": 3001313
-  },
-  "yuan-1349-tuotuo-comeback": {
-    "id": "yuan-1349-tuotuo-comeback",
-    "chronology": [
-      {
-        "marker": "1340年",
-        "title": "伯颜被废",
-        "text": "伯颜被脱脱设计废除。"
-      },
-      {
-        "marker": "1349年",
-        "title": "脱脱复相",
-        "text": "脱脱重新出任中书右丞相。"
-      },
-      {
-        "marker": "至正更化",
-        "title": "改革措施",
-        "text": "恢复科举、减免赋税、平反冤狱，推行一系列改革措施。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷41·顺帝本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7041"
-      },
-      {
-        "title": "《元史》卷138·脱脱传",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7138"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001307,
-    "eventId": 3001321
-  },
-  "yuan-1352-zhu-yuanzhang-joins": {
-    "id": "yuan-1352-zhu-yuanzhang-joins",
-    "chronology": [
-      {
-        "marker": "1352年",
-        "title": "皇觉寺被烧",
-        "text": "皇觉寺被乱军烧毁，朱元璋走投无路。"
-      },
-      {
-        "marker": "投军",
-        "title": "投奔郭子兴",
-        "text": "投奔濠州红巾军郭子兴部，因才能逐步升掌亲兵九夫长。"
-      },
-      {
-        "marker": "婚姻",
-        "title": "娶马氏",
-        "text": "娶郭子兴养女马氏，起家。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》卷1·太祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7001"
-      },
-      {
-        "title": "《明史纪事本末》",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001308,
-    "eventId": 3001325
-  },
-  "yuan-1357-three-north-expedition": {
-    "id": "yuan-1357-three-north-expedition",
-    "chronology": [
-      {
-        "marker": "1357年",
-        "title": "宋政权建立",
-        "text": "刘福通在汴梁建立宋政权。"
-      },
-      {
-        "marker": "三路北伐",
-        "title": "军事部署",
-        "text": "中路攻大都，东路取山东山西，西路入关中。"
-      },
-      {
-        "marker": "影响",
-        "title": "牵制元军",
-        "text": "北伐深入蒙古腹地，牵制了元军主力。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷45·顺帝本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7045"
-      },
-      {
-        "title": "《明史》卷122·韩林儿传",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7122"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001309,
-    "eventId": 3001332
-  },
-  "yuan-1359-bianliang-loss": {
-    "id": "yuan-1359-bianliang-loss",
-    "chronology": [
-      {
-        "marker": "1359年",
-        "title": "元军反攻",
-        "text": "元军反攻收复汴梁。"
-      },
-      {
-        "marker": "撤退",
-        "title": "退守安丰",
-        "text": "刘福通携韩林儿退守安丰。"
-      },
-      {
-        "marker": "影响",
-        "title": "宋政权衰落",
-        "text": "宋政权势力大衰，各路红巾军失去统一号令。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》卷45·顺帝本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%85%83%E5%8F%B2/%E5%8D%B7045"
-      },
-      {
-        "title": "《明史》卷122·韩林儿传",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7122"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001310,
-    "eventId": 3001334
-  },
-  "yuan-1365-chen-liang-emperor": {
-    "id": "yuan-1365-chen-liang-emperor",
-    "chronology": [
-      {
-        "marker": "1360年",
-        "title": "杀徐寿辉",
-        "text": "陈友谅杀徐寿辉，控制天完政权。"
-      },
-      {
-        "marker": "1365年",
-        "title": "称帝建汉",
-        "text": "于采石五通庙称帝，国号汉，建元大义。"
-      },
-      {
-        "marker": "影响",
-        "title": "与朱元璋对峙",
-        "text": "汉政权据有湖广和江西，成为朱元璋的主要对手。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》卷123·陈友谅传",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7123"
-      },
-      {
-        "title": "《明史纪事本末》",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001311,
-    "eventId": 3001341
-  },
-  "yuan-1366-zhang-shicheng-king": {
-    "id": "yuan-1366-zhang-shicheng-king",
-    "chronology": [
-      {
-        "marker": "1363年",
-        "title": "张士诚称王准备",
-        "text": "张士诚在高邮起兵后逐步扩张。"
-      },
-      {
-        "marker": "1366年",
-        "title": "称诚王",
-        "text": "在平江自称诚王，国号大周，建元天祐。"
-      },
-      {
-        "marker": "影响",
-        "title": "朱元璋主要对手",
-        "text": "大周政权据有江南最富庶地区，成为朱元璋统一江南的主要障碍。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》卷123·张士诚传",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7123"
-      },
-      {
-        "title": "《明史纪事本末》",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001312,
-    "eventId": 3001343
-  },
-  "yuan-1367-hubei-campaign": {
-    "id": "yuan-1367-hubei-campaign",
-    "chronology": [
-      {
-        "marker": "1363年",
-        "title": "鄱阳湖之战",
-        "text": "朱元璋在鄱阳湖击败陈友谅。"
-      },
-      {
-        "marker": "1367年",
-        "title": "围攻武昌",
-        "text": "朱元璋率军西进围攻武昌。"
-      },
-      {
-        "marker": "灭汉",
-        "title": "陈理出降",
-        "text": "陈友谅之子陈理出降，汉政权灭亡。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》卷1·太祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7001"
-      },
-      {
-        "title": "《明史》卷123·陈友谅传",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B7123"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5001313,
-    "eventId": 3001344
-  },
-  "yuan-1372-north-yuan-after-yingchang": {
-    "id": "yuan-1372-north-yuan-after-yingchang",
+  "3001351": {
+    "id": 5001314,
     "chronology": [
       {
         "marker": "1370年",
@@ -2676,1228 +3897,7 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5001314,
-    "eventId": 3001351
-  },
-  "yuan-1209-成吉思汗统一蒙古后的首次西征准备": {
-    "id": "yuan-1209-成吉思汗统一蒙古后的首次西征准备",
-    "chronology": [
-      {
-        "marker": "1209·起点",
-        "title": "向西域扩展",
-        "text": "成吉思汗统一蒙古后开始向西域扩展"
-      },
-      {
-        "marker": "1209·第2步",
-        "title": "派遣使者联络花剌子模",
-        "text": "派遣使者与商队联络花剌子模"
-      },
-      {
-        "marker": "1209·落点",
-        "title": "为西征做准备",
-        "text": "为西征做准备"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·成吉思汗统一蒙古后的首次西征准备检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷01"
-      },
-      {
-        "title": "《新元史》·成吉思汗统一蒙古后的首次西征准备检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001315,
-    "eventId": 3001240
-  },
-  "yuan-1215-木华黎经略中原": {
-    "id": "yuan-1215-木华黎经略中原",
-    "chronology": [
-      {
-        "marker": "1215·起点",
-        "title": "命木华黎经略中原",
-        "text": "成吉思汗命木华黎经略中原"
-      },
-      {
-        "marker": "1215·第2步",
-        "title": "攻取河北山东",
-        "text": "木华黎率军攻取金朝河北、山东等地"
-      },
-      {
-        "marker": "1215·落点",
-        "title": "建立统治基础",
-        "text": "蒙古在华北建立统治基础"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·木华黎经略中原检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷119"
-      },
-      {
-        "title": "《元史》·木华黎经略中原检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001316,
-    "eventId": 3001241
-  },
-  "yuan-1220-攻克撒马尔罕": {
-    "id": "yuan-1220-攻克撒马尔罕",
-    "chronology": [
-      {
-        "marker": "1220·起点",
-        "title": "攻克撒马尔罕",
-        "text": "蒙古军攻克撒马尔罕"
-      },
-      {
-        "marker": "1220·第2步",
-        "title": "花剌子模核心陷落",
-        "text": "花剌子模帝国核心城市陷落"
-      },
-      {
-        "marker": "1220·落点",
-        "title": "深入中亚",
-        "text": "蒙古势力深入中亚"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·攻克撒马尔罕检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷01"
-      },
-      {
-        "title": "《新元史》·攻克撒马尔罕检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001317,
-    "eventId": 3001244
-  },
-  "yuan-1229-窝阔台即大汗位": {
-    "id": "yuan-1229-窝阔台即大汗位",
-    "chronology": [
-      {
-        "marker": "1229·起点",
-        "title": "窝阔台即大汗位",
-        "text": "成吉思汗去世后窝阔台即大汗位"
-      },
-      {
-        "marker": "1229·第2步",
-        "title": "召开忽里台大会",
-        "text": "召开忽里台大会确认继承"
-      },
-      {
-        "marker": "1229·落点",
-        "title": "进入窝阔台时代",
-        "text": "蒙古帝国进入窝阔台时代"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·窝阔台即大汗位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
-      },
-      {
-        "title": "《新元史》·窝阔台即大汗位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001318,
-    "eventId": 3001246
-  },
-  "yuan-1230-窝阔台三路攻金": {
-    "id": "yuan-1230-窝阔台三路攻金",
-    "chronology": [
-      {
-        "marker": "1230·起点",
-        "title": "分三路大军攻金",
-        "text": "窝阔台分三路大军攻金"
-      },
-      {
-        "marker": "1230·第2步",
-        "title": "拖雷借道宋境",
-        "text": "拖雷军借道宋境"
-      },
-      {
-        "marker": "1230·落点",
-        "title": "金军陷入被动",
-        "text": "金军陷入被动"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·窝阔台三路攻金检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
-      },
-      {
-        "title": "《金史》·窝阔台三路攻金检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/金史/卷17"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001319,
-    "eventId": 3001247
-  },
-  "yuan-1236-蒙古西征欧洲": {
-    "id": "yuan-1236-蒙古西征欧洲",
-    "chronology": [
-      {
-        "marker": "1236·起点",
-        "title": "拔都率军西征",
-        "text": "拔都等率军西征欧洲"
-      },
-      {
-        "marker": "1236·第2步",
-        "title": "攻入俄罗斯波兰匈牙利",
-        "text": "蒙古军攻入俄罗斯、波兰、匈牙利等地"
-      },
-      {
-        "marker": "1236·落点",
-        "title": "欧洲震动",
-        "text": "欧洲震动"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·蒙古西征欧洲检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
-      },
-      {
-        "title": "《元史》·蒙古西征欧洲检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001320,
-    "eventId": 3001250
-  },
-  "yuan-1238-蒙古灭钦察汗国": {
-    "id": "yuan-1238-蒙古灭钦察汗国",
-    "chronology": [
-      {
-        "marker": "1238·起点",
-        "title": "灭钦察汗国",
-        "text": "蒙古军灭钦察汗国"
-      },
-      {
-        "marker": "1238·第2步",
-        "title": "建立金帐汗国",
-        "text": "拔都建立金帐汗国"
-      },
-      {
-        "marker": "1238·落点",
-        "title": "统治俄罗斯",
-        "text": "蒙古统治俄罗斯地区"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·蒙古灭钦察汗国检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
-      },
-      {
-        "title": "《元史》·蒙古灭钦察汗国检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001321,
-    "eventId": 3001251
-  },
-  "yuan-1240-蒙古入侵吐蕃": {
-    "id": "yuan-1240-蒙古入侵吐蕃",
-    "chronology": [
-      {
-        "marker": "1240·起点",
-        "title": "入侵吐蕃地区",
-        "text": "蒙古军入侵吐蕃地区"
-      },
-      {
-        "marker": "1240·第2步",
-        "title": "吐蕃各部接触蒙古",
-        "text": "吐蕃各部开始与蒙古接触"
-      },
-      {
-        "marker": "1240·落点",
-        "title": "奠定凉州会盟基础",
-        "text": "为后来凉州会盟奠定基础"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·蒙古入侵吐蕃检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷02"
-      },
-      {
-        "title": "《元史》·蒙古入侵吐蕃检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001322,
-    "eventId": 3001252
-  },
-  "yuan-1248-贵由即大汗位": {
-    "id": "yuan-1248-贵由即大汗位",
-    "chronology": [
-      {
-        "marker": "1248·起点",
-        "title": "贵由即大汗位",
-        "text": "窝阔台去世后贵由即大汗位"
-      },
-      {
-        "marker": "1248·第2步",
-        "title": "召开忽里台大会",
-        "text": "召开忽里台大会"
-      },
-      {
-        "marker": "1248·落点",
-        "title": "内部矛盾加剧",
-        "text": "蒙古帝国内部矛盾加剧"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·贵由即大汗位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
-      },
-      {
-        "title": "《新元史》·贵由即大汗位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/新元史/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001323,
-    "eventId": 3001254
-  },
-  "yuan-1251-蒙哥即大汗位": {
-    "id": "yuan-1251-蒙哥即大汗位",
-    "chronology": [
-      {
-        "marker": "1251·起点",
-        "title": "拔都拥立蒙哥",
-        "text": "拔都等拥立蒙哥即大汗位"
-      },
-      {
-        "marker": "1251·第2步",
-        "title": "汗位转入拖雷系",
-        "text": "汗位从窝阔台系转入拖雷系"
-      },
-      {
-        "marker": "1251·落点",
-        "title": "进入蒙哥时代",
-        "text": "蒙古帝国进入蒙哥时代"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·蒙哥即大汗位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
-      },
-      {
-        "title": "《元史》·蒙哥即大汗位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001324,
-    "eventId": 3001255
-  },
-  "yuan-1252-蒙哥命忽必烈经略云南": {
-    "id": "yuan-1252-蒙哥命忽必烈经略云南",
-    "chronology": [
-      {
-        "marker": "1252·起点",
-        "title": "命忽必烈经略云南",
-        "text": "蒙哥命忽必烈经略云南"
-      },
-      {
-        "marker": "1252·第2步",
-        "title": "忽必烈率军南下",
-        "text": "忽必烈率军南下"
-      },
-      {
-        "marker": "1252·落点",
-        "title": "为灭大理做准备",
-        "text": "为灭大理国做准备"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·蒙哥命忽必烈经略云南检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
-      },
-      {
-        "title": "《元史》·蒙哥命忽必烈经略云南检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001325,
-    "eventId": 3001256
-  },
-  "yuan-1256-忽必烈灭大理国": {
-    "id": "yuan-1256-忽必烈灭大理国",
-    "chronology": [
-      {
-        "marker": "1256·起点",
-        "title": "灭大理国",
-        "text": "忽必烈率军灭大理国"
-      },
-      {
-        "marker": "1256·第2步",
-        "title": "段兴智出逃",
-        "text": "大理国王段兴智出逃"
-      },
-      {
-        "marker": "1256·落点",
-        "title": "获得进攻南宋侧翼",
-        "text": "蒙古获得进攻南宋的侧翼"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·忽必烈灭大理国检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      },
-      {
-        "title": "《元史》·忽必烈灭大理国检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001326,
-    "eventId": 3001257
-  },
-  "yuan-1258-旭烈兀西征西亚": {
-    "id": "yuan-1258-旭烈兀西征西亚",
-    "chronology": [
-      {
-        "marker": "1258·起点",
-        "title": "命旭烈兀西征",
-        "text": "蒙哥命旭烈兀西征西亚"
-      },
-      {
-        "marker": "1258·第2步",
-        "title": "进攻巴格达",
-        "text": "蒙古军进攻巴格达"
-      },
-      {
-        "marker": "1258·落点",
-        "title": "阿拔斯王朝面临威胁",
-        "text": "阿拔斯王朝面临威胁"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·旭烈兀西征西亚检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷03"
-      },
-      {
-        "title": "《元史》·旭烈兀西征西亚检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001327,
-    "eventId": 3001258
-  },
-  "yuan-1262-李璮之乱": {
-    "id": "yuan-1262-李璮之乱",
-    "chronology": [
-      {
-        "marker": "1262·起点",
-        "title": "李璮在山东起兵",
-        "text": "李璮在山东起兵反元"
-      },
-      {
-        "marker": "1262·第2步",
-        "title": "忽必烈派兵镇压",
-        "text": "忽必烈派兵镇压"
-      },
-      {
-        "marker": "1262·落点",
-        "title": "加强中央集权",
-        "text": "叛乱平定后加强中央集权"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·李璮之乱检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      },
-      {
-        "title": "《元史》·李璮之乱检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001328,
-    "eventId": 3001261
-  },
-  "yuan-1264-阿里不哥归降": {
-    "id": "yuan-1264-阿里不哥归降",
-    "chronology": [
-      {
-        "marker": "1264·起点",
-        "title": "阿里不哥归降",
-        "text": "阿里不哥在争位失败后归降忽必烈"
-      },
-      {
-        "marker": "1264·第2步",
-        "title": "蒙古内战结束",
-        "text": "蒙古内战结束"
-      },
-      {
-        "marker": "1264·落点",
-        "title": "巩固汗位",
-        "text": "忽必烈巩固了汗位"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·阿里不哥归降检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      },
-      {
-        "title": "《元史》·阿里不哥归降检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001329,
-    "eventId": 3001262
-  },
-  "yuan-1267-刘整献策攻襄阳": {
-    "id": "yuan-1267-刘整献策攻襄阳",
-    "chronology": [
-      {
-        "marker": "1267·起点",
-        "title": "刘整献策",
-        "text": "南宋降将刘整向忽必烈献策攻襄阳"
-      },
-      {
-        "marker": "1267·第2步",
-        "title": "筹划长期围困",
-        "text": "元军开始筹划长期围困"
-      },
-      {
-        "marker": "1267·落点",
-        "title": "襄阳成为关键",
-        "text": "襄阳成为宋元战争的关键"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·刘整献策攻襄阳检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·刘整献策攻襄阳检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001330,
-    "eventId": 3001263
-  },
-  "yuan-1270-元军训练水师": {
-    "id": "yuan-1270-元军训练水师",
-    "chronology": [
-      {
-        "marker": "1270·起点",
-        "title": "大规模训练水师",
-        "text": "元军开始大规模训练水师"
-      },
-      {
-        "marker": "1270·第2步",
-        "title": "为渡江攻宋做准备",
-        "text": "为渡江攻宋做准备"
-      },
-      {
-        "marker": "1270·落点",
-        "title": "水师成为重要兵种",
-        "text": "水师成为元军重要兵种"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元军训练水师检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      },
-      {
-        "title": "《元史》·元军训练水师检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷98"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001331,
-    "eventId": 3001265
-  },
-  "yuan-1274-元军设置行中书省": {
-    "id": "yuan-1274-元军设置行中书省",
-    "chronology": [
-      {
-        "marker": "1274·起点",
-        "title": "设置行中书省",
-        "text": "元廷在全国设置行中书省"
-      },
-      {
-        "marker": "1274·第2步",
-        "title": "行省制度基本框架",
-        "text": "行省制度成为元朝地方行政的基本框架"
-      },
-      {
-        "marker": "1274·落点",
-        "title": "影响延续至明清",
-        "text": "影响延续至明清"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元军设置行中书省检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      },
-      {
-        "title": "《元史》·元军设置行中书省检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷85"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001332,
-    "eventId": 3001270
-  },
-  "yuan-1277-元军追击南宋二王": {
-    "id": "yuan-1277-元军追击南宋二王",
-    "chronology": [
-      {
-        "marker": "1277·起点",
-        "title": "追击南宋二王",
-        "text": "元军追击南宋益王赵昰、广王赵昺"
-      },
-      {
-        "marker": "1277·第2步",
-        "title": "退往广东沿海",
-        "text": "南宋残余势力退往广东沿海"
-      },
-      {
-        "marker": "1277·落点",
-        "title": "元军继续南下",
-        "text": "元军继续南下"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元军追击南宋二王检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷127"
-      },
-      {
-        "title": "《元史》·元军追击南宋二王检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001333,
-    "eventId": 3001273
-  },
-  "yuan-1284-元军征占城": {
-    "id": "yuan-1284-元军征占城",
-    "chronology": [
-      {
-        "marker": "1284·起点",
-        "title": "元军征讨占城",
-        "text": "元军征讨占城"
-      },
-      {
-        "marker": "1284·第2步",
-        "title": "占城国王退入山林",
-        "text": "占城国王退入山林抵抗"
-      },
-      {
-        "marker": "1284·落点",
-        "title": "未能建立长期统治",
-        "text": "元军未能建立长期统治"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元军征占城检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·元军征占城检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001334,
-    "eventId": 3001280
-  },
-  "yuan-1286-桑哥理财与理算": {
-    "id": "yuan-1286-桑哥理财与理算",
-    "chronology": [
-      {
-        "marker": "1286·起点",
-        "title": "桑哥主持理算",
-        "text": "桑哥主持财政理算"
-      },
-      {
-        "marker": "1286·第2步",
-        "title": "清查各地钱粮",
-        "text": "清查各地钱粮"
-      },
-      {
-        "marker": "1286·落点",
-        "title": "引发政治反弹",
-        "text": "触动地方官僚利益，引发政治反弹"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·桑哥理财与理算检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·桑哥理财与理算检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001335,
-    "eventId": 3001282
-  },
-  "yuan-1292-元军征缅甸": {
-    "id": "yuan-1292-元军征缅甸",
-    "chronology": [
-      {
-        "marker": "1292·起点",
-        "title": "元军征讨缅甸",
-        "text": "元军征讨缅甸蒲甘王朝"
-      },
-      {
-        "marker": "1292·第2步",
-        "title": "缅甸国王纳贡",
-        "text": "缅甸国王纳贡"
-      },
-      {
-        "marker": "1292·落点",
-        "title": "扩大东南亚影响",
-        "text": "元朝在东南亚扩大影响"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元军征缅甸检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·元军征缅甸检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001336,
-    "eventId": 3001285
-  },
-  "yuan-1297-元成宗停止对外征伐": {
-    "id": "yuan-1297-元成宗停止对外征伐",
-    "chronology": [
-      {
-        "marker": "1297·起点",
-        "title": "成宗即位停止征伐",
-        "text": "元成宗铁穆耳即位后停止对外征伐"
-      },
-      {
-        "marker": "1297·第2步",
-        "title": "转向内政整顿",
-        "text": "转向内政整顿"
-      },
-      {
-        "marker": "1297·落点",
-        "title": "进入和平时期",
-        "text": "元朝进入相对和平时期"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元成宗停止对外征伐检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷19"
-      },
-      {
-        "title": "《元史》·元成宗停止对外征伐检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷04"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001337,
-    "eventId": 3001289
-  },
-  "yuan-1303-元成宗平定海都之乱": {
-    "id": "yuan-1303-元成宗平定海都之乱",
-    "chronology": [
-      {
-        "marker": "1303·起点",
-        "title": "平定海都之乱",
-        "text": "元成宗平定海都之乱"
-      },
-      {
-        "marker": "1303·第2步",
-        "title": "西北诸王归附",
-        "text": "西北诸王归附"
-      },
-      {
-        "marker": "1303·落点",
-        "title": "汗国关系缓和",
-        "text": "蒙古诸汗国关系缓和"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元成宗平定海都之乱检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷19"
-      },
-      {
-        "title": "《元史》·元成宗平定海都之乱检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001338,
-    "eventId": 3001291
-  },
-  "yuan-1308-元武宗封赏功臣": {
-    "id": "yuan-1308-元武宗封赏功臣",
-    "chronology": [
-      {
-        "marker": "1308·起点",
-        "title": "武宗即位大行封赏",
-        "text": "元武宗海山即位后大行封赏"
-      },
-      {
-        "marker": "1308·第2步",
-        "title": "功臣获得大量赏赐",
-        "text": "功臣贵族获得大量赏赐"
-      },
-      {
-        "marker": "1308·落点",
-        "title": "造成财政压力",
-        "text": "造成财政压力"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元武宗封赏功臣检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷20"
-      },
-      {
-        "title": "《元史》·元武宗封赏功臣检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷93"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001339,
-    "eventId": 3001294
-  },
-  "yuan-1312-元仁宗整顿吏治": {
-    "id": "yuan-1312-元仁宗整顿吏治",
-    "chronology": [
-      {
-        "marker": "1312·起点",
-        "title": "整顿吏治",
-        "text": "元仁宗爱育黎拔力八达整顿吏治"
-      },
-      {
-        "marker": "1312·第2步",
-        "title": "裁汰冗官",
-        "text": "裁汰冗官"
-      },
-      {
-        "marker": "1312·落点",
-        "title": "推行儒治",
-        "text": "推行儒治政策"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元仁宗整顿吏治检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷21"
-      },
-      {
-        "title": "《元史》·元仁宗整顿吏治检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷85"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001340,
-    "eventId": 3001297
-  },
-  "yuan-1316-元仁宗整顿驿站": {
-    "id": "yuan-1316-元仁宗整顿驿站",
-    "chronology": [
-      {
-        "marker": "1316·起点",
-        "title": "整顿驿站系统",
-        "text": "元仁宗整顿驿站系统"
-      },
-      {
-        "marker": "1316·第2步",
-        "title": "减轻站户负担",
-        "text": "减轻站户负担"
-      },
-      {
-        "marker": "1316·落点",
-        "title": "改善交通通信",
-        "text": "改善交通和通信"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元仁宗整顿驿站检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷21"
-      },
-      {
-        "title": "《元史》·元仁宗整顿驿站检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷98"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001341,
-    "eventId": 3001300
-  },
-  "yuan-1325-泰定帝即位与政治调整": {
-    "id": "yuan-1325-泰定帝即位与政治调整",
-    "chronology": [
-      {
-        "marker": "1325·起点",
-        "title": "泰定帝即位",
-        "text": "泰定帝孙铁木儿即位"
-      },
-      {
-        "marker": "1325·第2步",
-        "title": "调整英宗政策",
-        "text": "调整英宗时期政策"
-      },
-      {
-        "marker": "1325·落点",
-        "title": "稳定朝廷局势",
-        "text": "稳定朝廷局势"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·泰定帝即位与政治调整检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷28"
-      },
-      {
-        "title": "《元史》·泰定帝即位与政治调整检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷27"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001342,
-    "eventId": 3001306
-  },
-  "yuan-1331-元文宗设立奎章阁": {
-    "id": "yuan-1331-元文宗设立奎章阁",
-    "chronology": [
-      {
-        "marker": "1331·起点",
-        "title": "设立奎章阁",
-        "text": "元文宗设立奎章阁学士院"
-      },
-      {
-        "marker": "1331·第2步",
-        "title": "汇集儒臣整理典章",
-        "text": "汇集儒臣整理典章"
-      },
-      {
-        "marker": "1331·落点",
-        "title": "推动文化制度建设",
-        "text": "推动文化制度建设"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·元文宗设立奎章阁检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷33"
-      },
-      {
-        "title": "《元史》·元文宗设立奎章阁检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷85"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001343,
-    "eventId": 3001310
-  },
-  "yuan-1336-脱脱任中书右丞相": {
-    "id": "yuan-1336-脱脱任中书右丞相",
-    "chronology": [
-      {
-        "marker": "1336·起点",
-        "title": "脱脱任丞相",
-        "text": "脱脱任中书右丞相"
-      },
-      {
-        "marker": "1336·第2步",
-        "title": "协助顺帝处理朝政",
-        "text": "协助顺帝处理朝政"
-      },
-      {
-        "marker": "1336·落点",
-        "title": "进入脱脱时代",
-        "text": "元末政治进入脱脱时代"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·脱脱任中书右丞相检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·脱脱任中书右丞相检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001344,
-    "eventId": 3001314
-  },
-  "yuan-1341-顺帝恢复科举": {
-    "id": "yuan-1341-顺帝恢复科举",
-    "chronology": [
-      {
-        "marker": "1341·起点",
-        "title": "恢复科举",
-        "text": "顺帝在脱脱建议下恢复科举"
-      },
-      {
-        "marker": "1341·第2步",
-        "title": "考试选拔官员",
-        "text": "重新以考试选拔官员"
-      },
-      {
-        "marker": "1341·落点",
-        "title": "开辟入仕途径",
-        "text": "为士人开辟入仕途径"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·顺帝恢复科举检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      },
-      {
-        "title": "《元史》·顺帝恢复科举检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷81"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001345,
-    "eventId": 3001316
-  },
-  "yuan-1345-脱脱主修辽金宋三史": {
-    "id": "yuan-1345-脱脱主修辽金宋三史",
-    "chronology": [
-      {
-        "marker": "1345·起点",
-        "title": "主持编修三史",
-        "text": "脱脱主持编修辽、金、宋三史"
-      },
-      {
-        "marker": "1345·第2步",
-        "title": "三史成书",
-        "text": "三史成书"
-      },
-      {
-        "marker": "1345·落点",
-        "title": "留下重要史料",
-        "text": "为后世留下重要史料"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·脱脱主修辽金宋三史检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·脱脱主修辽金宋三史检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001346,
-    "eventId": 3001319
-  },
-  "yuan-1350-脱脱变更钞法": {
-    "id": "yuan-1350-脱脱变更钞法",
-    "chronology": [
-      {
-        "marker": "1350·起点",
-        "title": "变更钞法",
-        "text": "脱脱变更钞法发行新钞"
-      },
-      {
-        "marker": "1350·第2步",
-        "title": "试图解决财政危机",
-        "text": "试图解决财政危机"
-      },
-      {
-        "marker": "1350·落点",
-        "title": "加剧通货膨胀",
-        "text": "反而加剧通货膨胀"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·脱脱变更钞法检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷121"
-      },
-      {
-        "title": "《元史》·脱脱变更钞法检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷93"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001347,
-    "eventId": 3001322
-  },
-  "yuan-1356-朱元璋建立江南行省": {
-    "id": "yuan-1356-朱元璋建立江南行省",
-    "chronology": [
-      {
-        "marker": "1356·起点",
-        "title": "建立江南行省",
-        "text": "朱元璋在应天建立江南行中书省"
-      },
-      {
-        "marker": "1356·第2步",
-        "title": "设置官署",
-        "text": "设置官署管理江南地区"
-      },
-      {
-        "marker": "1356·落点",
-        "title": "奠定行政基础",
-        "text": "为建立明朝奠定行政基础"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》·朱元璋建立江南行省检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史/卷01"
-      },
-      {
-        "title": "《元史》·朱元璋建立江南行省检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001348,
-    "eventId": 3001330
-  },
-  "yuan-1360-陈友谅杀徐寿辉": {
-    "id": "yuan-1360-陈友谅杀徐寿辉",
-    "chronology": [
-      {
-        "marker": "1360·起点",
-        "title": "陈友谅杀徐寿辉",
-        "text": "陈友谅杀徐寿辉夺权"
-      },
-      {
-        "marker": "1360·第2步",
-        "title": "内部矛盾加剧",
-        "text": "汉政权内部矛盾加剧"
-      },
-      {
-        "marker": "1360·落点",
-        "title": "埋下战争伏笔",
-        "text": "为后来与朱元璋的战争埋下伏笔"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》·陈友谅杀徐寿辉检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史/卷123"
-      },
-      {
-        "title": "《元史》·陈友谅杀徐寿辉检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001349,
-    "eventId": 3001336
-  },
-  "yuan-1365-明玉珍去世明升继位": {
-    "id": "yuan-1365-明玉珍去世明升继位",
-    "chronology": [
-      {
-        "marker": "1365·起点",
-        "title": "明玉珍去世",
-        "text": "明玉珍去世其子明升继位"
-      },
-      {
-        "marker": "1365·第2步",
-        "title": "明夏由盛转衰",
-        "text": "明夏政权由盛转衰"
-      },
-      {
-        "marker": "1365·落点",
-        "title": "埋下灭夏伏笔",
-        "text": "为后来明朝灭明夏埋下伏笔"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《明史》·明玉珍去世明升继位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史/卷123"
-      },
-      {
-        "title": "《元史》·明玉珍去世明升继位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001350,
-    "eventId": 3001342
-  },
-  "yuan-1371-北元昭宗去世": {
-    "id": "yuan-1371-北元昭宗去世",
-    "chronology": [
-      {
-        "marker": "1371·起点",
-        "title": "昭宗去世",
-        "text": "北元昭宗爱猷识理达腊去世"
-      },
-      {
-        "marker": "1371·第2步",
-        "title": "北元势力削弱",
-        "text": "北元势力进一步削弱"
-      },
-      {
-        "marker": "1371·落点",
-        "title": "草原陷入分裂",
-        "text": "蒙古草原陷入分裂"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《元史》·北元昭宗去世检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/元史/卷38"
-      },
-      {
-        "title": "《明史》·北元昭宗去世检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/明史/卷327"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001351,
-    "eventId": 3001350
+    "eventId": 3001351,
+    "eventSlug": "yuan-1372-north-yuan-after-yingchang"
   }
 }

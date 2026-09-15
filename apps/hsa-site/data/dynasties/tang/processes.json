@@ -1,5 +1,5 @@
 {
-  "tang-0619-baibi": {
+  "3000769": {
     "eventId": 3000769,
     "title": "柏壁对峙：唐军切断宋金刚粮道",
     "span": "武德二年十一月—三年春（619—620）",
@@ -7,7 +7,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-0619-baibi-process-01",
+        "id": 4000053,
         "phase": "河东防线重组",
         "date": "武德二年十一月",
         "title": "李世民渡河，选择柏壁作为支点",
@@ -78,10 +78,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000053
+        "subEventSlug": "tang-0619-baibi-process-01"
       },
       {
-        "id": "tang-0619-baibi-process-02",
+        "id": 4000054,
         "phase": "营垒对峙",
         "date": "武德二年冬",
         "title": "唐军坚壁，宋军多次试探未能破局",
@@ -152,10 +152,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000054
+        "subEventSlug": "tang-0619-baibi-process-02"
       },
       {
-        "id": "tang-0619-baibi-process-03",
+        "id": 4000055,
         "phase": "粮道争夺",
         "date": "武德二年冬—三年初",
         "title": "柏壁位置压迫宋军南北粮运",
@@ -224,10 +224,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000055
+        "subEventSlug": "tang-0619-baibi-process-03"
       },
       {
-        "id": "tang-0619-baibi-process-04",
+        "id": 4000056,
         "phase": "粮道争夺",
         "date": "武德三年春",
         "title": "宋军粮运受阻，前线开始后撤",
@@ -298,10 +298,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000056
+        "subEventSlug": "tang-0619-baibi-process-04"
       },
       {
-        "id": "tang-0619-baibi-process-05",
+        "id": 4000057,
         "phase": "反攻与阵营转向",
         "date": "武德三年春",
         "title": "尉迟敬德等河东将领转归唐军",
@@ -372,10 +372,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000057
+        "subEventSlug": "tang-0619-baibi-process-05"
       },
       {
-        "id": "tang-0619-baibi-process-06",
+        "id": 4000058,
         "phase": "反攻与阵营转向",
         "date": "武德三年春—夏",
         "title": "唐军出柏壁追击，河东战线转入收复",
@@ -447,12 +447,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000058
+        "subEventSlug": "tang-0619-baibi-process-06"
       }
     ],
-    "processId": 6000009
+    "eventSlug": "tang-0619-baibi",
+    "id": 6000009
   },
-  "tang-0621-hulao": {
+  "3000778": {
     "eventId": 3000778,
     "title": "虎牢之战：阻援、列阵与窦建德被俘",
     "span": "武德四年二月—五月（621）",
@@ -460,7 +461,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-0621-hulao-process-01",
+        "id": 4000059,
         "phase": "援军进入战场",
         "date": "武德四年二月—三月",
         "title": "窦建德西援洛阳，李世民分兵据虎牢",
@@ -532,10 +533,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000059
+        "subEventSlug": "tang-0621-hulao-process-01"
       },
       {
-        "id": "tang-0621-hulao-process-02",
+        "id": 4000060,
         "phase": "虎牢对峙",
         "date": "武德四年三—四月",
         "title": "唐军守关，夏军无法迫使其离开虎牢",
@@ -606,10 +607,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000060
+        "subEventSlug": "tang-0621-hulao-process-02"
       },
       {
-        "id": "tang-0621-hulao-process-03",
+        "id": 4000061,
         "phase": "虎牢对峙",
         "date": "武德四年五月前",
         "title": "唐军侦察夏军疲敝，准备抢占渡口",
@@ -689,10 +690,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000061
+        "subEventSlug": "tang-0621-hulao-process-03"
       },
       {
-        "id": "tang-0621-hulao-process-04",
+        "id": 4000062,
         "phase": "虎牢决战",
         "date": "武德四年五月",
         "title": "唐军渡汜水，夏军阵列被突破",
@@ -776,10 +777,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000062
+        "subEventSlug": "tang-0621-hulao-process-04"
       },
       {
-        "id": "tang-0621-hulao-process-05",
+        "id": 4000063,
         "phase": "虎牢决战",
         "date": "武德四年五月",
         "title": "窦建德被俘，王世充的援军路线断绝",
@@ -848,10 +849,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000063
+        "subEventSlug": "tang-0621-hulao-process-05"
       },
       {
-        "id": "tang-0621-hulao-process-06",
+        "id": 4000064,
         "phase": "洛阳降服",
         "date": "武德四年五月—七月",
         "title": "王世充降唐，洛阳并入唐的统一战争",
@@ -925,12 +926,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000064
+        "subEventSlug": "tang-0621-hulao-process-06"
       }
     ],
-    "processId": 6000010
+    "eventSlug": "tang-0621-hulao",
+    "id": 6000010
   },
-  "tang-0626-xuanwumen": {
+  "3000794": {
     "eventId": 3000794,
     "title": "玄武门之变：东宫、秦王府与宫门控制",
     "span": "武德九年六月初四（626）及其前后",
@@ -938,7 +940,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-0626-xuanwumen-process-01",
+        "id": 4000065,
         "phase": "储位冲突升级",
         "date": "武德七—九年（624—626）",
         "title": "东宫与秦王府围绕储位和军功持续竞争",
@@ -1018,10 +1020,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000065
+        "subEventSlug": "tang-0626-xuanwumen-process-01"
       },
       {
-        "id": "tang-0626-xuanwumen-process-02",
+        "id": 4000066,
         "phase": "储位冲突升级",
         "date": "武德九年六月初前",
         "title": "突厥压力与宫廷控诉加速决断",
@@ -1103,10 +1105,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000066
+        "subEventSlug": "tang-0626-xuanwumen-process-02"
       },
       {
-        "id": "tang-0626-xuanwumen-process-03",
+        "id": 4000067,
         "phase": "宫门设伏",
         "date": "武德九年六月初四清晨",
         "title": "秦王府人员进入玄武门设伏",
@@ -1190,10 +1192,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000067
+        "subEventSlug": "tang-0626-xuanwumen-process-03"
       },
       {
-        "id": "tang-0626-xuanwumen-process-04",
+        "id": 4000068,
         "phase": "宫门决战",
         "date": "武德九年六月初四",
         "title": "李建成、李元吉在玄武门交战中被杀",
@@ -1277,10 +1279,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000068
+        "subEventSlug": "tang-0626-xuanwumen-process-04"
       },
       {
-        "id": "tang-0626-xuanwumen-process-05",
+        "id": 4000069,
         "phase": "宫门决战",
         "date": "武德九年六月初四当日",
         "title": "尉迟敬德入宫，李渊被迫面对既成事实",
@@ -1364,10 +1366,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000069
+        "subEventSlug": "tang-0626-xuanwumen-process-05"
       },
       {
-        "id": "tang-0626-xuanwumen-process-06",
+        "id": 4000070,
         "phase": "继承程序重组",
         "date": "武德九年六月—八月",
         "title": "李世民立为太子并受禅即位",
@@ -1451,12 +1453,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000070
+        "subEventSlug": "tang-0626-xuanwumen-process-06"
       }
     ],
-    "processId": 6000011
+    "eventSlug": "tang-0626-xuanwumen",
+    "id": 6000011
   },
-  "tang-0630-eastern-tujue": {
+  "3000795": {
     "eventId": 3000795,
     "title": "东突厥败亡：渭水会盟后的边疆反攻",
     "span": "武德九年—贞观四年（626—630）",
@@ -1464,7 +1467,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-0630-eastern-tujue-process-01",
+        "id": 4000071,
         "phase": "渭水危机后的重组",
         "date": "武德九年八月—九月（626）",
         "title": "颉利进抵渭水，唐廷以会盟换取撤军",
@@ -1539,10 +1542,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000071
+        "subEventSlug": "tang-0630-eastern-tujue-process-01"
       },
       {
-        "id": "tang-0630-eastern-tujue-process-02",
+        "id": 4000072,
         "phase": "唐廷重整边防",
         "date": "626—628",
         "title": "唐廷修整北边，突厥内部关系出现裂缝",
@@ -1620,10 +1623,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000072
+        "subEventSlug": "tang-0630-eastern-tujue-process-02"
       },
       {
-        "id": "tang-0630-eastern-tujue-process-03",
+        "id": 4000073,
         "phase": "唐军北进",
         "date": "贞观三年—四年（629—630）初",
         "title": "李世民命李靖等分道北进",
@@ -1703,10 +1706,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000073
+        "subEventSlug": "tang-0630-eastern-tujue-process-03"
       },
       {
-        "id": "tang-0630-eastern-tujue-process-04",
+        "id": 4000074,
         "phase": "唐军北进",
         "date": "贞观四年（630）春",
         "title": "唐军突袭定襄，东突厥核心部众溃散",
@@ -1781,10 +1784,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000074
+        "subEventSlug": "tang-0630-eastern-tujue-process-04"
       },
       {
-        "id": "tang-0630-eastern-tujue-process-05",
+        "id": 4000075,
         "phase": "汗国瓦解",
         "date": "贞观四年（630）春",
         "title": "颉利被擒，东突厥汗国中央结束",
@@ -1859,10 +1862,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000075
+        "subEventSlug": "tang-0630-eastern-tujue-process-05"
       },
       {
-        "id": "tang-0630-eastern-tujue-process-06",
+        "id": 4000076,
         "phase": "汗国瓦解",
         "date": "贞观四年以后",
         "title": "唐廷安置突厥部众，北方秩序进入新阶段",
@@ -1935,12 +1938,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000076
+        "subEventSlug": "tang-0630-eastern-tujue-process-06"
       }
     ],
-    "processId": 6000012
+    "eventSlug": "tang-0630-eastern-tujue",
+    "id": 6000012
   },
-  "tang-0755-anshi-start": {
+  "3000869": {
     "eventId": 3000869,
     "title": "安禄山起兵：范阳起事到潼关危机",
     "span": "天宝十四载十一月—至德元载（755—756）",
@@ -1948,7 +1952,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-0755-anshi-start-process-01",
+        "id": 4000077,
         "phase": "边镇资源集中",
         "date": "天宝十载—十四载（751—755）",
         "title": "安禄山兼领多镇，边军资源集中于范阳体系",
@@ -2025,10 +2029,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000077
+        "subEventSlug": "tang-0755-anshi-start-process-01"
       },
       {
-        "id": "tang-0755-anshi-start-process-02",
+        "id": 4000078,
         "phase": "起兵与河北推进",
         "date": "天宝十四载十一月",
         "title": "范阳起兵，安禄山以讨伐朝臣为名南下",
@@ -2103,10 +2107,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000078
+        "subEventSlug": "tang-0755-anshi-start-process-02"
       },
       {
-        "id": "tang-0755-anshi-start-process-03",
+        "id": 4000079,
         "phase": "起兵与河北推进",
         "date": "天宝十四载十二月—至德元载初（755—756）",
         "title": "河北州县失守，叛军取得东进通道",
@@ -2183,10 +2187,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000079
+        "subEventSlug": "tang-0755-anshi-start-process-03"
       },
       {
-        "id": "tang-0755-anshi-start-process-04",
+        "id": 4000080,
         "phase": "洛阳陷落",
         "date": "至德元载正月—二月（756）",
         "title": "叛军攻取洛阳，安禄山建立燕政权中心",
@@ -2261,10 +2265,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000080
+        "subEventSlug": "tang-0755-anshi-start-process-04"
       },
       {
-        "id": "tang-0755-anshi-start-process-05",
+        "id": 4000081,
         "phase": "潼关危机",
         "date": "至德元载春—六月（756）",
         "title": "高仙芝、哥舒翰防守潼关，朝廷争论出击",
@@ -2339,10 +2343,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000081
+        "subEventSlug": "tang-0755-anshi-start-process-05"
       },
       {
-        "id": "tang-0755-anshi-start-process-06",
+        "id": 4000082,
         "phase": "潼关危机",
         "date": "至德元载六月—七月（756）",
         "title": "潼关失守，玄宗西幸，李亨在灵武继统",
@@ -2418,12 +2422,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000082
+        "subEventSlug": "tang-0755-anshi-start-process-06"
       }
     ],
-    "processId": 6000013
+    "eventSlug": "tang-0755-anshi-start",
+    "id": 6000013
   },
-  "tang-0875-huangchao-uprising": {
+  "3000909": {
     "eventId": 3000909,
     "title": "王仙芝、黄巢起事：并列首领、招抚分化与南下重组",
     "span": "乾符二年—六年（875—879）",
@@ -2431,7 +2436,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-hc-rise-01",
+        "id": 4000083,
         "phase": "起事与合流",
         "date": "875年",
         "title": "王仙芝在濮州起兵，地方危机军事化",
@@ -2493,10 +2498,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000083
+        "subEventSlug": "tang-hc-rise-01"
       },
       {
-        "id": "tang-hc-rise-02",
+        "id": 4000084,
         "phase": "起事与合流",
         "date": "875—876年",
         "title": "黄巢加入，王、黄形成分合并行的领导关系",
@@ -2563,10 +2568,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000084
+        "subEventSlug": "tang-hc-rise-02"
       },
       {
-        "id": "tang-hc-rise-03",
+        "id": 4000085,
         "phase": "流动作战与分化",
         "date": "876年",
         "title": "跨山东、河南、江淮转战，唐军防区被反复牵动",
@@ -2628,10 +2633,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000085
+        "subEventSlug": "tang-hc-rise-03"
       },
       {
-        "id": "tang-hc-rise-04",
+        "id": 4000086,
         "phase": "流动作战与分化",
         "date": "876—877年",
         "title": "招抚与围剿并行，王、黄路线出现分歧",
@@ -2698,10 +2703,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000086
+        "subEventSlug": "tang-hc-rise-04"
       },
       {
-        "id": "tang-hc-rise-05",
+        "id": 4000087,
         "phase": "领导权重组",
         "date": "878年",
         "title": "王仙芝败亡，黄巢吸纳部分余部",
@@ -2763,10 +2768,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000087
+        "subEventSlug": "tang-hc-rise-05"
       },
       {
-        "id": "tang-hc-rise-06",
+        "id": 4000088,
         "phase": "领导权重组",
         "date": "878—879年",
         "title": "黄巢大举南下，在岭南方向重组战略",
@@ -2831,12 +2836,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000088
+        "subEventSlug": "tang-hc-rise-06"
       }
     ],
-    "processId": 6000014
+    "eventSlug": "tang-0875-huangchao-uprising",
+    "id": 6000014
   },
-  "tang-0880-changan": {
+  "3000911": {
     "eventId": 3000911,
     "title": "黄巢北返与进入长安：从江淮突破到大齐建政",
     "span": "广明元年—中和元年（879末—881初）",
@@ -2844,7 +2850,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-hc-capital-01",
+        "id": 4000089,
         "phase": "北返与两京通道",
         "date": "879年末—880年初",
         "title": "黄巢军自岭南方向北返，重新进入江淮",
@@ -2906,10 +2912,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000089
+        "subEventSlug": "tang-hc-capital-01"
       },
       {
-        "id": "tang-hc-capital-02",
+        "id": 4000090,
         "phase": "北返与两京通道",
         "date": "880年",
         "title": "江淮—河南防线连续失衡，唐军无法形成合围",
@@ -2971,10 +2977,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000090
+        "subEventSlug": "tang-hc-capital-02"
       },
       {
-        "id": "tang-hc-capital-03",
+        "id": 4000091,
         "phase": "两京失守",
         "date": "880年末",
         "title": "洛阳失守，黄巢军直逼潼关",
@@ -3036,10 +3042,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000091
+        "subEventSlug": "tang-hc-capital-03"
       },
       {
-        "id": "tang-hc-capital-04",
+        "id": 4000092,
         "phase": "两京失守",
         "date": "880年十二月前后",
         "title": "潼关防线崩溃，长安失去东部屏障",
@@ -3101,10 +3107,10 @@
           "certainty": "probable"
         },
         "afterEventIds": [],
-        "subEventId": 4000092
+        "subEventSlug": "tang-hc-capital-04"
       },
       {
-        "id": "tang-hc-capital-05",
+        "id": 4000093,
         "phase": "入城与建政",
         "date": "880年十二月",
         "title": "僖宗出奔成都，黄巢军进入长安",
@@ -3166,10 +3172,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000093
+        "subEventSlug": "tang-hc-capital-05"
       },
       {
-        "id": "tang-hc-capital-06",
+        "id": 4000094,
         "phase": "入城与建政",
         "date": "881年初",
         "title": "黄巢建立大齐，首都占领未转成稳定关中控制",
@@ -3229,12 +3235,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000094
+        "subEventSlug": "tang-hc-capital-06"
       }
     ],
-    "processId": 6000015
+    "eventSlug": "tang-0880-changan",
+    "id": 6000015
   },
-  "tang-0883-huangchao-defeat": {
+  "3000913": {
     "eventId": 3000913,
     "title": "唐军反攻与黄巢败亡：收复长安不是战争当天结束",
     "span": "中和元年—四年（881—884）",
@@ -3242,7 +3249,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "tang-hc-defeat-01",
+        "id": 4000095,
         "phase": "反攻形成",
         "date": "881—882年",
         "title": "大齐关中补给恶化，外围控制持续收缩",
@@ -3309,10 +3316,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000095
+        "subEventSlug": "tang-hc-defeat-01"
       },
       {
-        "id": "tang-hc-defeat-02",
+        "id": 4000096,
         "phase": "反攻形成",
         "date": "882年",
         "title": "唐廷以节度使和沙陀援军重组多路反攻",
@@ -3374,10 +3381,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000096
+        "subEventSlug": "tang-hc-defeat-02"
       },
       {
-        "id": "tang-hc-defeat-03",
+        "id": 4000097,
         "phase": "长安易手",
         "date": "883年初",
         "title": "唐方联军压缩长安外围，黄巢军失去守城空间",
@@ -3439,10 +3446,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000097
+        "subEventSlug": "tang-hc-defeat-03"
       },
       {
-        "id": "tang-hc-defeat-04",
+        "id": 4000098,
         "phase": "长安易手",
         "date": "883年",
         "title": "唐军收复长安，黄巢主力向东撤退",
@@ -3504,10 +3511,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000098
+        "subEventSlug": "tang-hc-defeat-04"
       },
       {
-        "id": "tang-hc-defeat-05",
+        "id": 4000099,
         "phase": "追击与败亡",
         "date": "883—884年",
         "title": "黄巢在河南、山东继续转战，主力持续缩小",
@@ -3574,10 +3581,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000099
+        "subEventSlug": "tang-hc-defeat-05"
       },
       {
-        "id": "tang-hc-defeat-06",
+        "id": 4000100,
         "phase": "追击与败亡",
         "date": "884年前后",
         "title": "黄巢败亡，起事主力瓦解但军镇权力上升",
@@ -3639,9 +3646,10 @@
           "certainty": "probable"
         },
         "afterEventIds": [],
-        "subEventId": 4000100
+        "subEventSlug": "tang-hc-defeat-06"
       }
     ],
-    "processId": 6000016
+    "eventSlug": "tang-0883-huangchao-defeat",
+    "id": 6000016
   }
 }

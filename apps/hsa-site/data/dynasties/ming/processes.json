@@ -1,5 +1,5 @@
 {
-  "ming-1399-jingnan": {
+  "3001370": {
     "eventId": 3001370,
     "title": "靖难之役：削藩冲突至南京政权转换",
     "span": "建文元年—四年（1399—1402）",
@@ -7,7 +7,7 @@
     "overview": "削藩造成的中央—藩王冲突，经北平起兵、多线拉锯和长江防线突破，最终导致南京政权更替；建文帝此后下落不明。",
     "subevents": [
       {
-        "id": "ming-jingnan-01",
+        "id": 4000211,
         "parentEventId": 3001370,
         "sequence": 1,
         "phase": "冲突升级",
@@ -73,10 +73,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000211
+        "subEventSlug": "ming-jingnan-01"
       },
       {
-        "id": "ming-jingnan-02",
+        "id": 4000212,
         "parentEventId": 3001370,
         "sequence": 2,
         "phase": "北方起兵",
@@ -137,10 +137,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000212
+        "subEventSlug": "ming-jingnan-02"
       },
       {
-        "id": "ming-jingnan-03",
+        "id": 4000213,
         "parentEventId": 3001370,
         "sequence": 3,
         "phase": "北方拉锯",
@@ -202,10 +202,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000213
+        "subEventSlug": "ming-jingnan-03"
       },
       {
-        "id": "ming-jingnan-04",
+        "id": 4000214,
         "parentEventId": 3001370,
         "sequence": 4,
         "phase": "多线拉锯",
@@ -270,10 +270,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000214
+        "subEventSlug": "ming-jingnan-04"
       },
       {
-        "id": "ming-jingnan-05",
+        "id": 4000215,
         "parentEventId": 3001370,
         "sequence": 5,
         "phase": "南下突破",
@@ -335,10 +335,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000215
+        "subEventSlug": "ming-jingnan-05"
       },
       {
-        "id": "ming-jingnan-06",
+        "id": 4000216,
         "parentEventId": 3001370,
         "sequence": 6,
         "phase": "政权转换",
@@ -390,402 +390,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000216
+        "subEventSlug": "ming-jingnan-06"
       }
     ],
-    "processId": 6000034
+    "eventSlug": "ming-1399-jingnan",
+    "id": 6000034
   },
-  "ming-1449-tumu": {
-    "eventId": 3001402,
-    "title": "土木之变：亲征、撤退失序与英宗被俘",
-    "span": "正统十四年夏—八月（1449）",
-    "granularity": "standard",
-    "overview": "北方危机中的皇帝亲征，经过出京、前线受挫、撤军路线争议、土木堡补给失序和战场溃败，转化为皇帝被俘与京师继承危机。",
-    "subevents": [
-      {
-        "id": "ming-tumu-01",
-        "parentEventId": 3001402,
-        "sequence": 1,
-        "phase": "亲征决策",
-        "date": "1449年夏",
-        "title": "瓦剌威胁下朝廷决定由英宗亲征",
-        "summary": "北部边境告急后，英宗决定亲自率军出征，原本应由边镇承担的风险被直接带入皇权和中央指挥体系。",
-        "narrative": "瓦剌方向的军事压力上升时，朝廷没有仅以边镇守御和将领出战回应，而是形成由英宗亲征的决策。皇帝亲临前线具有动员与威望含义，但也使行军、补给和撤退的任何失误都会演变为国家最高权力危机。",
-        "places": [
-          "北京",
-          "大同"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "明英宗",
-            "action": "批准以皇帝亲征方式应对北部危机。",
-            "target": "北部边防",
-            "result": "最高统帅随大军离开北京。",
-            "personSlug": "zhu-qizhen"
-          },
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "亲征最高统帅",
-            "action": "命令京营与随行机构集结出京。",
-            "target": "京营",
-            "result": "中央军政资源被集中投入战场。",
-            "personSlug": "zhu-qizhen"
-          }
-        ],
-        "consequence": "战役风险与皇位安全从一开始即被绑定。",
-        "transition": "大军离京后，远距离补给和指挥问题成为行动的现实约束。",
-        "evidence": [
-          {
-            "title": "《明史》卷10 · 英宗前纪",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
-          },
-          {
-            "title": "《明史纪事本末》卷32 · 土木之变",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1449,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000217
-      },
-      {
-        "id": "ming-tumu-02",
-        "parentEventId": 3001402,
-        "sequence": 2,
-        "phase": "亲征决策",
-        "date": "1449年七月",
-        "title": "大军北上，行军规模与补给压力显现",
-        "summary": "英宗率军北上后，部队规模庞大且随行人员复杂，边地道路、粮草和指挥节奏使军队难以保持稳定的作战秩序。",
-        "narrative": "亲征军自北京方向北上，既有京营部队，也有大量随行人员与辎重。天气、道路、马匹与粮草持续影响行军速度，长距离运动中的补给和指挥问题使队列秩序逐步恶化。",
-        "places": [
-          "北京",
-          "宣府",
-          "大同"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "明英宗",
-            "action": "随军北上并维持亲征名义下的最高指挥。",
-            "target": "北路行军队列",
-            "result": "军队行动围绕皇帝行营组织。",
-            "personSlug": "zhu-qizhen"
-          },
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "亲征最高统帅",
-            "action": "批准随行军政机构与辎重依既定路线推进。",
-            "target": "行军补给线",
-            "result": "补给和道路压力持续累积。",
-            "personSlug": "zhu-qizhen"
-          }
-        ],
-        "consequence": "前线尚未形成稳定优势，军队的机动与后勤问题已被放大。",
-        "transition": "在前线形势不利时，军队被迫改变目标并转入撤退。",
-        "evidence": [
-          {
-            "title": "《明史》卷10 · 英宗前纪",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
-          },
-          {
-            "title": "《明史纪事本末》卷32 · 土木之变",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "出征人数与随行规模的不同记载差异很大。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1449,
-            "month": 7,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000218
-      },
-      {
-        "id": "ming-tumu-03",
-        "parentEventId": 3001402,
-        "sequence": 3,
-        "phase": "撤退失序",
-        "date": "1449年八月上旬",
-        "title": "前线不利后撤军，路线选择加重风险",
-        "summary": "亲征军在前线未能建立稳定优势后转为返京，行军路线、警戒与补给安排不断受压，部队的完整性随之下降。",
-        "narrative": "大军改变方向撤回北京后，必须重新保障水源、粮草、侦察与后卫，瓦剌骑兵则利用机动性持续施压。北方地形、部队组织和信息不畅使撤军队列逐步失去原有节奏。",
-        "places": [
-          "大同",
-          "宣府",
-          "怀来"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "明英宗",
-            "action": "同意由前线转向返京的军事行动。",
-            "target": "返京路线",
-            "result": "战役目标从进攻改为保障大军撤回。",
-            "personSlug": "zhu-qizhen"
-          },
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "亲征最高统帅",
-            "action": "随行营在撤军中继续调整停驻和行进安排。",
-            "target": "行营与辎重",
-            "result": "部队面对水源与警戒的双重压力。",
-            "personSlug": "zhu-qizhen"
-          }
-        ],
-        "consequence": "撤军队列在敌方压力下失去原有的节奏和安全纵深。",
-        "transition": "部队在土木堡附近停驻后，补给困境直接转化为战场危机。",
-        "evidence": [
-          {
-            "title": "《明史》卷10 · 英宗前纪",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
-          },
-          {
-            "title": "《明史纪事本末》卷32 · 土木之变",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "撤退路线的每一次改动及其责任归属，在官修叙事中存在明显简化。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1449,
-            "month": 8,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000219
-      },
-      {
-        "id": "ming-tumu-04",
-        "parentEventId": 3001402,
-        "sequence": 4,
-        "phase": "土木危机",
-        "date": "1449年八月中旬",
-        "title": "土木堡停驻，水源和队形问题同时恶化",
-        "summary": "明军在土木堡一带停驻时，水源、辎重和队形难以妥善维持，敌军逼近使补给问题迅速转变为作战困境。",
-        "narrative": "土木堡位于由大同、宣府返京的关键路线附近。部队停驻并非孤立的战术选择，而发生在连续撤退与补给失衡之中；当取水、辎重保护和阵形维持不能同时满足时，大军的战斗力会在接战前被显著削弱。",
-        "places": [
-          "土木堡",
-          "怀来"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "明英宗",
-            "action": "随大军停驻土木堡，并在水源不足、辎重拥塞的情况下留在行营。",
-            "target": "土木堡行营",
-            "result": "皇帝与主力军暴露在补给不足的营地。",
-            "personSlug": "zhu-qizhen"
-          },
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "亲征最高统帅",
-            "action": "在水源与军阵问题未解决时仍须处理行营安全。",
-            "target": "明军主力",
-            "result": "指挥链无法恢复完整的撤退秩序。",
-            "personSlug": "zhu-qizhen"
-          }
-        ],
-        "consequence": "明军失去主动机动空间，战场风险集中到狭窄营地。",
-        "transition": "敌军利用明军困境发动攻击，危机最终以主力溃败爆发。",
-        "evidence": [
-          {
-            "title": "《明史》卷10 · 英宗前纪",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
-          },
-          {
-            "title": "《明史纪事本末》卷32 · 土木之变",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [
-          "水源距离、营地细部和交战时刻各书记述不同。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1449,
-            "month": 8,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000220
-      },
-      {
-        "id": "ming-tumu-05",
-        "parentEventId": 3001402,
-        "sequence": 5,
-        "phase": "战场崩溃",
-        "date": "1449年八月十五日前后",
-        "title": "土木堡战败，英宗为瓦剌所获",
-        "summary": "土木堡一役中明军主力溃败，英宗被俘；军队损失和最高统帅失陷使边防危机立即上升为全国性政治危机。",
-        "narrative": "在土木堡附近的交战中，明军未能保持有效阵形，主力遭受严重损失，英宗被瓦剌控制。皇帝被俘使战败超出边防范围，京师同时面临守城和继承问题。",
-        "places": [
-          "土木堡",
-          "大同"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "明英宗",
-            "action": "在战场溃败中失去对随军主力的有效控制。",
-            "target": "明军主力",
-            "result": "明军无法组织完整撤退。",
-            "personSlug": "zhu-qizhen"
-          },
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "被俘皇帝",
-            "action": "被瓦剌军控制，成为对方交涉中的重要对象。",
-            "target": "瓦剌军",
-            "result": "北京朝廷失去在位皇帝。",
-            "personSlug": "zhu-qizhen"
-          }
-        ],
-        "consequence": "军队损失、皇帝被俘与边防空虚同时出现。",
-        "transition": "战败消息传至北京后，朝廷转入建立新皇帝和组织守城的应急阶段。",
-        "evidence": [
-          {
-            "title": "《明史》卷10 · 英宗前纪",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
-          },
-          {
-            "title": "《明史纪事本末》卷32 · 土木之变",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1449,
-            "month": 8,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "probable"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000221
-      },
-      {
-        "id": "ming-tumu-06",
-        "parentEventId": 3001402,
-        "sequence": 6,
-        "phase": "危机外溢",
-        "date": "1449年八月后",
-        "title": "英宗被俘的消息迫使北京重建战时决策链",
-        "summary": "英宗被俘后，北方军情与京师继承必须并行处理，战败不再只是边镇问题，而成为北京保卫战的直接前提。",
-        "narrative": "土木之变的后果不是在战场结束。北京必须决定是否另立皇帝、如何调动勤王军、如何维持粮饷和城防；瓦剌则拥有被俘英宗这个政治筹码。后续北京保卫能够展开，正是因为朝廷没有把“迎回皇帝”当成唯一决策目标。",
-        "places": [
-          "北京",
-          "土木堡"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "被俘皇帝",
-            "action": "处于瓦剌控制之下，成为战争与交涉的政治变量。",
-            "target": "北京朝廷",
-            "result": "京师无法以其亲自主持军政。",
-            "personSlug": "zhu-qizhen"
-          },
-          {
-            "personId": 7001939,
-            "personName": "朱祁镇",
-            "role": "明英宗",
-            "action": "其被俘事实触发朝廷重估继承与守御优先顺序。",
-            "target": "明朝中央",
-            "result": "北京战时决策链被迫重建。",
-            "personSlug": "zhu-qizhen"
-          }
-        ],
-        "consequence": "京师危机由此进入以守城和新政权合法性为中心的新阶段。",
-        "transition": "于谦等组织北京守御，构成与土木战败相衔接的下一过程。",
-        "evidence": [
-          {
-            "title": "《明史》卷10 · 英宗前纪",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
-          },
-          {
-            "title": "《明史纪事本末》卷32 · 土木之变",
-            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1449,
-            "month": 8,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000222
-      }
-    ],
-    "processId": 6000035
-  },
-  "ming-1449-beijing-defense": {
+  "3001401": {
     "eventId": 3001401,
     "title": "北京保卫战：继承应急与京师守御",
     "span": "正统十四年八月—景泰元年（1449—1450）",
@@ -793,7 +404,7 @@
     "overview": "土木战败后，北京通过建立景帝政权、调兵筹饷、固守城门和应对瓦剌压力避免陷落；英宗归还后，双重皇权问题仍未消失。",
     "subevents": [
       {
-        "id": "ming-defense-01",
+        "id": 4000223,
         "parentEventId": 3001401,
         "sequence": 1,
         "phase": "应急建制",
@@ -852,10 +463,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000223
+        "subEventSlug": "ming-defense-01"
       },
       {
-        "id": "ming-defense-02",
+        "id": 4000224,
         "parentEventId": 3001401,
         "sequence": 2,
         "phase": "应急建制",
@@ -914,10 +525,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000224
+        "subEventSlug": "ming-defense-02"
       },
       {
-        "id": "ming-defense-03",
+        "id": 4000225,
         "parentEventId": 3001401,
         "sequence": 3,
         "phase": "城防组织",
@@ -979,10 +590,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000225
+        "subEventSlug": "ming-defense-03"
       },
       {
-        "id": "ming-defense-04",
+        "id": 4000226,
         "parentEventId": 3001401,
         "sequence": 4,
         "phase": "城防组织",
@@ -1044,10 +655,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000226
+        "subEventSlug": "ming-defense-04"
       },
       {
-        "id": "ming-defense-05",
+        "id": 4000227,
         "parentEventId": 3001401,
         "sequence": 5,
         "phase": "危机缓解",
@@ -1108,10 +719,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000227
+        "subEventSlug": "ming-defense-05"
       },
       {
-        "id": "ming-defense-06",
+        "id": 4000228,
         "parentEventId": 3001401,
         "sequence": 6,
         "phase": "后续张力",
@@ -1170,12 +781,404 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000228
+        "subEventSlug": "ming-defense-06"
       }
     ],
-    "processId": 6000036
+    "eventSlug": "ming-1449-beijing-defense",
+    "id": 6000036
   },
-  "ming-1555-wokou": {
+  "3001402": {
+    "eventId": 3001402,
+    "title": "土木之变：亲征、撤退失序与英宗被俘",
+    "span": "正统十四年夏—八月（1449）",
+    "granularity": "standard",
+    "overview": "北方危机中的皇帝亲征，经过出京、前线受挫、撤军路线争议、土木堡补给失序和战场溃败，转化为皇帝被俘与京师继承危机。",
+    "subevents": [
+      {
+        "id": 4000217,
+        "parentEventId": 3001402,
+        "sequence": 1,
+        "phase": "亲征决策",
+        "date": "1449年夏",
+        "title": "瓦剌威胁下朝廷决定由英宗亲征",
+        "summary": "北部边境告急后，英宗决定亲自率军出征，原本应由边镇承担的风险被直接带入皇权和中央指挥体系。",
+        "narrative": "瓦剌方向的军事压力上升时，朝廷没有仅以边镇守御和将领出战回应，而是形成由英宗亲征的决策。皇帝亲临前线具有动员与威望含义，但也使行军、补给和撤退的任何失误都会演变为国家最高权力危机。",
+        "places": [
+          "北京",
+          "大同"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "批准以皇帝亲征方式应对北部危机。",
+            "target": "北部边防",
+            "result": "最高统帅随大军离开北京。",
+            "personSlug": "zhu-qizhen"
+          },
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "命令京营与随行机构集结出京。",
+            "target": "京营",
+            "result": "中央军政资源被集中投入战场。",
+            "personSlug": "zhu-qizhen"
+          }
+        ],
+        "consequence": "战役风险与皇位安全从一开始即被绑定。",
+        "transition": "大军离京后，远距离补给和指挥问题成为行动的现实约束。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "ming-tumu-01"
+      },
+      {
+        "id": 4000218,
+        "parentEventId": 3001402,
+        "sequence": 2,
+        "phase": "亲征决策",
+        "date": "1449年七月",
+        "title": "大军北上，行军规模与补给压力显现",
+        "summary": "英宗率军北上后，部队规模庞大且随行人员复杂，边地道路、粮草和指挥节奏使军队难以保持稳定的作战秩序。",
+        "narrative": "亲征军自北京方向北上，既有京营部队，也有大量随行人员与辎重。天气、道路、马匹与粮草持续影响行军速度，长距离运动中的补给和指挥问题使队列秩序逐步恶化。",
+        "places": [
+          "北京",
+          "宣府",
+          "大同"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "随军北上并维持亲征名义下的最高指挥。",
+            "target": "北路行军队列",
+            "result": "军队行动围绕皇帝行营组织。",
+            "personSlug": "zhu-qizhen"
+          },
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "批准随行军政机构与辎重依既定路线推进。",
+            "target": "行军补给线",
+            "result": "补给和道路压力持续累积。",
+            "personSlug": "zhu-qizhen"
+          }
+        ],
+        "consequence": "前线尚未形成稳定优势，军队的机动与后勤问题已被放大。",
+        "transition": "在前线形势不利时，军队被迫改变目标并转入撤退。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "出征人数与随行规模的不同记载差异很大。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "ming-tumu-02"
+      },
+      {
+        "id": 4000219,
+        "parentEventId": 3001402,
+        "sequence": 3,
+        "phase": "撤退失序",
+        "date": "1449年八月上旬",
+        "title": "前线不利后撤军，路线选择加重风险",
+        "summary": "亲征军在前线未能建立稳定优势后转为返京，行军路线、警戒与补给安排不断受压，部队的完整性随之下降。",
+        "narrative": "大军改变方向撤回北京后，必须重新保障水源、粮草、侦察与后卫，瓦剌骑兵则利用机动性持续施压。北方地形、部队组织和信息不畅使撤军队列逐步失去原有节奏。",
+        "places": [
+          "大同",
+          "宣府",
+          "怀来"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "同意由前线转向返京的军事行动。",
+            "target": "返京路线",
+            "result": "战役目标从进攻改为保障大军撤回。",
+            "personSlug": "zhu-qizhen"
+          },
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "随行营在撤军中继续调整停驻和行进安排。",
+            "target": "行营与辎重",
+            "result": "部队面对水源与警戒的双重压力。",
+            "personSlug": "zhu-qizhen"
+          }
+        ],
+        "consequence": "撤军队列在敌方压力下失去原有的节奏和安全纵深。",
+        "transition": "部队在土木堡附近停驻后，补给困境直接转化为战场危机。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "撤退路线的每一次改动及其责任归属，在官修叙事中存在明显简化。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "ming-tumu-03"
+      },
+      {
+        "id": 4000220,
+        "parentEventId": 3001402,
+        "sequence": 4,
+        "phase": "土木危机",
+        "date": "1449年八月中旬",
+        "title": "土木堡停驻，水源和队形问题同时恶化",
+        "summary": "明军在土木堡一带停驻时，水源、辎重和队形难以妥善维持，敌军逼近使补给问题迅速转变为作战困境。",
+        "narrative": "土木堡位于由大同、宣府返京的关键路线附近。部队停驻并非孤立的战术选择，而发生在连续撤退与补给失衡之中；当取水、辎重保护和阵形维持不能同时满足时，大军的战斗力会在接战前被显著削弱。",
+        "places": [
+          "土木堡",
+          "怀来"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "随大军停驻土木堡，并在水源不足、辎重拥塞的情况下留在行营。",
+            "target": "土木堡行营",
+            "result": "皇帝与主力军暴露在补给不足的营地。",
+            "personSlug": "zhu-qizhen"
+          },
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "亲征最高统帅",
+            "action": "在水源与军阵问题未解决时仍须处理行营安全。",
+            "target": "明军主力",
+            "result": "指挥链无法恢复完整的撤退秩序。",
+            "personSlug": "zhu-qizhen"
+          }
+        ],
+        "consequence": "明军失去主动机动空间，战场风险集中到狭窄营地。",
+        "transition": "敌军利用明军困境发动攻击，危机最终以主力溃败爆发。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [
+          "水源距离、营地细部和交战时刻各书记述不同。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "ming-tumu-04"
+      },
+      {
+        "id": 4000221,
+        "parentEventId": 3001402,
+        "sequence": 5,
+        "phase": "战场崩溃",
+        "date": "1449年八月十五日前后",
+        "title": "土木堡战败，英宗为瓦剌所获",
+        "summary": "土木堡一役中明军主力溃败，英宗被俘；军队损失和最高统帅失陷使边防危机立即上升为全国性政治危机。",
+        "narrative": "在土木堡附近的交战中，明军未能保持有效阵形，主力遭受严重损失，英宗被瓦剌控制。皇帝被俘使战败超出边防范围，京师同时面临守城和继承问题。",
+        "places": [
+          "土木堡",
+          "大同"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "在战场溃败中失去对随军主力的有效控制。",
+            "target": "明军主力",
+            "result": "明军无法组织完整撤退。",
+            "personSlug": "zhu-qizhen"
+          },
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "被俘皇帝",
+            "action": "被瓦剌军控制，成为对方交涉中的重要对象。",
+            "target": "瓦剌军",
+            "result": "北京朝廷失去在位皇帝。",
+            "personSlug": "zhu-qizhen"
+          }
+        ],
+        "consequence": "军队损失、皇帝被俘与边防空虚同时出现。",
+        "transition": "战败消息传至北京后，朝廷转入建立新皇帝和组织守城的应急阶段。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "probable"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "ming-tumu-05"
+      },
+      {
+        "id": 4000222,
+        "parentEventId": 3001402,
+        "sequence": 6,
+        "phase": "危机外溢",
+        "date": "1449年八月后",
+        "title": "英宗被俘的消息迫使北京重建战时决策链",
+        "summary": "英宗被俘后，北方军情与京师继承必须并行处理，战败不再只是边镇问题，而成为北京保卫战的直接前提。",
+        "narrative": "土木之变的后果不是在战场结束。北京必须决定是否另立皇帝、如何调动勤王军、如何维持粮饷和城防；瓦剌则拥有被俘英宗这个政治筹码。后续北京保卫能够展开，正是因为朝廷没有把“迎回皇帝”当成唯一决策目标。",
+        "places": [
+          "北京",
+          "土木堡"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "被俘皇帝",
+            "action": "处于瓦剌控制之下，成为战争与交涉的政治变量。",
+            "target": "北京朝廷",
+            "result": "京师无法以其亲自主持军政。",
+            "personSlug": "zhu-qizhen"
+          },
+          {
+            "personId": 7001939,
+            "personName": "朱祁镇",
+            "role": "明英宗",
+            "action": "其被俘事实触发朝廷重估继承与守御优先顺序。",
+            "target": "明朝中央",
+            "result": "北京战时决策链被迫重建。",
+            "personSlug": "zhu-qizhen"
+          }
+        ],
+        "consequence": "京师危机由此进入以守城和新政权合法性为中心的新阶段。",
+        "transition": "于谦等组织北京守御，构成与土木战败相衔接的下一过程。",
+        "evidence": [
+          {
+            "title": "《明史》卷10 · 英宗前纪",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2/%E5%8D%B710"
+          },
+          {
+            "title": "《明史纪事本末》卷32 · 土木之变",
+            "url": "https://zh.wikisource.org/zh-hans/%E6%98%8E%E5%8F%B2%E7%BA%AA%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B732"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1449,
+            "month": 8,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "ming-tumu-06"
+      }
+    ],
+    "eventSlug": "ming-1449-tumu",
+    "id": 6000035
+  },
+  "3001439": {
     "eventId": 3001439,
     "title": "嘉靖倭患：沿海危机、练兵与浙闽战场",
     "span": "嘉靖三十四年—四十二年（1555—1563）",
@@ -1183,7 +1186,7 @@
     "overview": "嘉靖中期东南沿海劫掠与走私武装达到高峰；戚继光、俞大猷在浙江福建的训练、协同和清剿逐步压低战事。",
     "subevents": [
       {
-        "id": "ming-wokou-01",
+        "id": 4000229,
         "parentEventId": 3001439,
         "sequence": 1,
         "phase": "危机高峰",
@@ -1245,10 +1248,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000229
+        "subEventSlug": "ming-wokou-01"
       },
       {
-        "id": "ming-wokou-02",
+        "id": 4000230,
         "parentEventId": 3001439,
         "sequence": 2,
         "phase": "危机高峰",
@@ -1315,10 +1318,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000230
+        "subEventSlug": "ming-wokou-02"
       },
       {
-        "id": "ming-wokou-03",
+        "id": 4000231,
         "parentEventId": 3001439,
         "sequence": 3,
         "phase": "练兵成形",
@@ -1385,10 +1388,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000231
+        "subEventSlug": "ming-wokou-03"
       },
       {
-        "id": "ming-wokou-04",
+        "id": 4000232,
         "parentEventId": 3001439,
         "sequence": 4,
         "phase": "浙东反攻",
@@ -1450,10 +1453,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000232
+        "subEventSlug": "ming-wokou-04"
       },
       {
-        "id": "ming-wokou-05",
+        "id": 4000233,
         "parentEventId": 3001439,
         "sequence": 5,
         "phase": "浙闽清剿",
@@ -1515,10 +1518,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000233
+        "subEventSlug": "ming-wokou-05"
       },
       {
-        "id": "ming-wokou-06",
+        "id": 4000234,
         "parentEventId": 3001439,
         "sequence": 6,
         "phase": "危机缓和",
@@ -1580,12 +1583,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000234
+        "subEventSlug": "ming-wokou-06"
       }
     ],
-    "processId": 6000037
+    "eventSlug": "ming-1555-wokou",
+    "id": 6000037
   },
-  "ming-1572-zhangjuzheng": {
+  "3001450": {
     "eventId": 3001450,
     "title": "张居正改革：辅政、考成与财政整饬",
     "span": "隆庆六年—万历十年（1572—1582）",
@@ -1593,7 +1597,7 @@
     "overview": "张居正在万历初年以首辅身份整顿行政考核、赋役和财政；改革提高了中央动员能力，也积累了对高压考成和权力集中的反弹。",
     "subevents": [
       {
-        "id": "ming-zhang-01",
+        "id": 4000235,
         "parentEventId": 3001450,
         "sequence": 1,
         "phase": "辅政起点",
@@ -1654,10 +1658,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000235
+        "subEventSlug": "ming-zhang-01"
       },
       {
-        "id": "ming-zhang-02",
+        "id": 4000236,
         "parentEventId": 3001450,
         "sequence": 2,
         "phase": "行政整饬",
@@ -1718,10 +1722,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000236
+        "subEventSlug": "ming-zhang-02"
       },
       {
-        "id": "ming-zhang-03",
+        "id": 4000237,
         "parentEventId": 3001450,
         "sequence": 3,
         "phase": "行政整饬",
@@ -1786,10 +1790,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000237
+        "subEventSlug": "ming-zhang-03"
       },
       {
-        "id": "ming-zhang-04",
+        "id": 4000238,
         "parentEventId": 3001450,
         "sequence": 4,
         "phase": "财政整饬",
@@ -1856,10 +1860,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000238
+        "subEventSlug": "ming-zhang-04"
       },
       {
-        "id": "ming-zhang-05",
+        "id": 4000239,
         "parentEventId": 3001450,
         "sequence": 5,
         "phase": "财政整饬",
@@ -1924,10 +1928,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000239
+        "subEventSlug": "ming-zhang-05"
       },
       {
-        "id": "ming-zhang-06",
+        "id": 4000240,
         "parentEventId": 3001450,
         "sequence": 6,
         "phase": "政治反转",
@@ -1986,12 +1990,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000240
+        "subEventSlug": "ming-zhang-06"
       }
     ],
-    "processId": 6000038
+    "eventSlug": "ming-1572-zhangjuzheng",
+    "id": 6000038
   },
-  "ming-1618-liaodong": {
+  "3001467": {
     "eventId": 3001467,
     "title": "辽东危机：后金开战、萨尔浒失利与辽西收缩",
     "span": "万历四十六年—天启六年（1618—1626）",
@@ -1999,7 +2004,7 @@
     "overview": "后金对明开战后，明军四路会师在萨尔浒失败；辽东城镇相继失守，明廷转而依托辽西走廊守御，宁远战事只带来暂时稳定。",
     "subevents": [
       {
-        "id": "ming-liaodong-01",
+        "id": 4000241,
         "parentEventId": 3001467,
         "sequence": 1,
         "phase": "开战与动员",
@@ -2060,10 +2065,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000241
+        "subEventSlug": "ming-liaodong-01"
       },
       {
-        "id": "ming-liaodong-02",
+        "id": 4000242,
         "parentEventId": 3001467,
         "sequence": 2,
         "phase": "萨尔浒战役",
@@ -2123,10 +2128,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000242
+        "subEventSlug": "ming-liaodong-02"
       },
       {
-        "id": "ming-liaodong-03",
+        "id": 4000243,
         "parentEventId": 3001467,
         "sequence": 3,
         "phase": "萨尔浒战役",
@@ -2188,10 +2193,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000243
+        "subEventSlug": "ming-liaodong-03"
       },
       {
-        "id": "ming-liaodong-04",
+        "id": 4000244,
         "parentEventId": 3001467,
         "sequence": 4,
         "phase": "辽东收缩",
@@ -2253,10 +2258,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000244
+        "subEventSlug": "ming-liaodong-04"
       },
       {
-        "id": "ming-liaodong-05",
+        "id": 4000245,
         "parentEventId": 3001467,
         "sequence": 5,
         "phase": "辽东收缩",
@@ -2323,10 +2328,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000245
+        "subEventSlug": "ming-liaodong-05"
       },
       {
-        "id": "ming-liaodong-06",
+        "id": 4000246,
         "parentEventId": 3001467,
         "sequence": 6,
         "phase": "宁远暂稳",
@@ -2387,12 +2392,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000246
+        "subEventSlug": "ming-liaodong-06"
       }
     ],
-    "processId": 6000039
+    "eventSlug": "ming-1618-liaodong",
+    "id": 6000039
   },
-  "ming-1628-peasant-war": {
+  "3001476": {
     "eventId": 3001476,
     "title": "农民战争扩展：灾荒、军饷危机与大顺壮大",
     "span": "崇祯元年—十六年（1628—1643）",
@@ -2400,7 +2406,7 @@
     "overview": "陕西等地的灾荒、赋役、欠饷与裁驿问题叠加，流动武装跨省扩展；李自成从众多首领之一成长为最强集团，明廷内战能力不断被消耗。",
     "subevents": [
       {
-        "id": "ming-peasant-01",
+        "id": 4000247,
         "parentEventId": 3001476,
         "sequence": 1,
         "phase": "危机起点",
@@ -2462,10 +2468,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000247
+        "subEventSlug": "ming-peasant-01"
       },
       {
-        "id": "ming-peasant-02",
+        "id": 4000248,
         "parentEventId": 3001476,
         "sequence": 2,
         "phase": "跨省流动",
@@ -2532,10 +2538,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000248
+        "subEventSlug": "ming-peasant-02"
       },
       {
-        "id": "ming-peasant-03",
+        "id": 4000249,
         "parentEventId": 3001476,
         "sequence": 3,
         "phase": "跨省流动",
@@ -2600,10 +2606,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000249
+        "subEventSlug": "ming-peasant-03"
       },
       {
-        "id": "ming-peasant-04",
+        "id": 4000250,
         "parentEventId": 3001476,
         "sequence": 4,
         "phase": "战略重组",
@@ -2670,10 +2676,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000250
+        "subEventSlug": "ming-peasant-04"
       },
       {
-        "id": "ming-peasant-05",
+        "id": 4000251,
         "parentEventId": 3001476,
         "sequence": 5,
         "phase": "战略重组",
@@ -2740,10 +2746,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000251
+        "subEventSlug": "ming-peasant-05"
       },
       {
-        "id": "ming-peasant-06",
+        "id": 4000252,
         "parentEventId": 3001476,
         "sequence": 6,
         "phase": "政权建构",
@@ -2802,12 +2808,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000252
+        "subEventSlug": "ming-peasant-06"
       }
     ],
-    "processId": 6000040
+    "eventSlug": "ming-1628-peasant-war",
+    "id": 6000040
   },
-  "ming-1644-beijing": {
+  "3001485": {
     "eventId": 3001485,
     "title": "李自成入京：大顺东进与北京中央政权崩解",
     "span": "崇祯十七年正月—三月（1644）",
@@ -2815,7 +2822,7 @@
     "overview": "大顺以西安为基地东进，经关隘与京畿防线向北京推进；城内守军、补给和政治信任难以维持，李自成入城、崇祯自尽后，北京中央政权终结。",
     "subevents": [
       {
-        "id": "ming-beijing-01",
+        "id": 4000253,
         "parentEventId": 3001485,
         "sequence": 1,
         "phase": "东进准备",
@@ -2877,10 +2884,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000253
+        "subEventSlug": "ming-beijing-01"
       },
       {
-        "id": "ming-beijing-02",
+        "id": 4000254,
         "parentEventId": 3001485,
         "sequence": 2,
         "phase": "东进推进",
@@ -2942,10 +2949,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000254
+        "subEventSlug": "ming-beijing-02"
       },
       {
-        "id": "ming-beijing-03",
+        "id": 4000255,
         "parentEventId": 3001485,
         "sequence": 3,
         "phase": "京畿突破",
@@ -3007,10 +3014,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000255
+        "subEventSlug": "ming-beijing-03"
       },
       {
-        "id": "ming-beijing-04",
+        "id": 4000256,
         "parentEventId": 3001485,
         "sequence": 4,
         "phase": "京畿突破",
@@ -3072,10 +3079,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000256
+        "subEventSlug": "ming-beijing-04"
       },
       {
-        "id": "ming-beijing-05",
+        "id": 4000257,
         "parentEventId": 3001485,
         "sequence": 5,
         "phase": "中央崩解",
@@ -3137,10 +3144,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000257
+        "subEventSlug": "ming-beijing-05"
       },
       {
-        "id": "ming-beijing-06",
+        "id": 4000258,
         "parentEventId": 3001485,
         "sequence": 6,
         "phase": "中央崩解",
@@ -3202,12 +3209,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000258
+        "subEventSlug": "ming-beijing-06"
       }
     ],
-    "processId": 6000041
+    "eventSlug": "ming-1644-beijing",
+    "id": 6000041
   },
-  "ming-1644-shanhaiguan": {
+  "3001487": {
     "eventId": 3001487,
     "title": "山海关之战：北京失守后的谈判、结盟与清军入关",
     "span": "崇祯十七年三月—五月（1644）",
@@ -3215,7 +3223,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "ming-shanhai-01",
+        "id": 4000259,
         "phase": "北京失守与关外选择",
         "date": "1644年三月十九日前后",
         "title": "大顺军进入北京，吴三桂失去原有中央",
@@ -3286,10 +3294,10 @@
           "certainty": "probable"
         },
         "afterEventIds": [],
-        "subEventId": 4000259
+        "subEventSlug": "ming-shanhai-01"
       },
       {
-        "id": "ming-shanhai-02",
+        "id": 4000260,
         "phase": "北京失守与关外选择",
         "date": "1644年三月下旬—四月初",
         "title": "吴三桂与大顺接触，归附条件未能稳定",
@@ -3360,10 +3368,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000260
+        "subEventSlug": "ming-shanhai-02"
       },
       {
-        "id": "ming-shanhai-03",
+        "id": 4000261,
         "phase": "求援与结盟",
         "date": "1644年四月中旬",
         "title": "李自成东进山海关，吴三桂向清军求援",
@@ -3434,10 +3442,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000261
+        "subEventSlug": "ming-shanhai-03"
       },
       {
-        "id": "ming-shanhai-04",
+        "id": 4000262,
         "phase": "求援与结盟",
         "date": "1644年四月二十一日前后",
         "title": "吴三桂接受清方条件，清吴形成临时联军",
@@ -3506,10 +3514,10 @@
           "certainty": "probable"
         },
         "afterEventIds": [],
-        "subEventId": 4000262
+        "subEventSlug": "ming-shanhai-04"
       },
       {
-        "id": "ming-shanhai-05",
+        "id": 4000263,
         "phase": "会战与追击",
         "date": "1644年四月二十二日",
         "title": "关前会战爆发，清军投入后大顺军败退",
@@ -3580,10 +3588,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000263
+        "subEventSlug": "ming-shanhai-05"
       },
       {
-        "id": "ming-shanhai-06",
+        "id": 4000264,
         "phase": "会战与追击",
         "date": "1644年四月末—五月",
         "title": "李自成撤离北京，清军进入京师并建立新中枢",
@@ -3652,9 +3660,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000264
+        "subEventSlug": "ming-shanhai-06"
       }
     ],
-    "processId": 6000042
+    "eventSlug": "ming-1644-shanhaiguan",
+    "id": 6000042
   }
 }

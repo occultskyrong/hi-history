@@ -1,0 +1,501 @@
+[
+  {
+    "id": 8100319,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "家世与籍贯",
+    "dateLabel": "本传未系年",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "诸葛亮字孔明，琅邪阳都人，是汉司隶校尉诸葛丰的后人。",
+        "claimIds": [
+          8200325
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100320,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "避乱荆州，躬耕陇亩",
+    "dateLabel": "建安初年以前，本传未系年",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "诸葛亮幼年时父亲去世，随叔父诸葛玄避乱到荆州；诸葛玄去世后，亮在隆中一带躬耕陇亩，喜好吟唱《梁父吟》，身高八尺，常自比管仲、乐毅，当时人并不认同。",
+        "claimIds": [
+          8200326
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100321,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "social",
+    "title": "徐庶荐亮，刘备三顾茅庐",
+    "dateLabel": "建安十二年（207年）",
+    "temporal": {
+      "start": {
+        "year": 207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100320
+    ],
+    "paragraphs": [
+      {
+        "text": "徐庶向刘备推荐诸葛亮，称其为卧龙。建安十二年，刘备三次前往隆中拜访，才得相见，并邀请诸葛亮出仕。",
+        "claimIds": [
+          8200327,
+          8200328
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100322,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "隆中对：跨有荆益、外结孙权",
+    "dateLabel": "建安十二年（207年），三顾相见时",
+    "temporal": {
+      "start": {
+        "year": 207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100321
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮在隆中对中向刘备分析形势：曹操拥百万之众、挟天子而令诸侯，不可争锋；孙权据江东三世，可为外援而不可图。建议刘备跨有荆、益二州，西和诸戎、南抚夷越，外结好孙权、内修政理，待天下有变则两路北伐。",
+        "claimIds": [
+          8200329
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100323,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "赤壁后为军师中郎将，督三郡",
+    "dateLabel": "建安十四年（209年）",
+    "temporal": {
+      "start": {
+        "year": 209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100322
+    ],
+    "paragraphs": [
+      {
+        "text": "赤壁之战后刘备收取江南诸郡，以诸葛亮为军师中郎将，督长沙、零陵、桂阳三郡，调其赋税以充军实。",
+        "claimIds": [
+          8200330
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》「曹公败於赤壁……先主遂收江南，以亮为军师中郎将」；赤壁之战在建安十三年，收江南在建安十四年。"
+  },
+  {
+    "id": 8100324,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "取成都后为军师将军",
+    "dateLabel": "建安十九年（214年）",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100323
+    ],
+    "paragraphs": [
+      {
+        "text": "建安十九年刘备包围成都、刘璋出降后，以诸葛亮为军师将军，署左将军府事。",
+        "claimIds": [
+          8200331
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》「成都平，以亮为军师将军」；刘备定益州在建安十九年。"
+  },
+  {
+    "id": 8100325,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "刘备称帝，为丞相录尚书事",
+    "dateLabel": "章武元年（221年）",
+    "temporal": {
+      "start": {
+        "year": 221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100324
+    ],
+    "paragraphs": [
+      {
+        "text": "章武元年刘备称帝，建立蜀汉，任命诸葛亮为丞相、录尚书事，假节。",
+        "claimIds": [
+          8200332
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100326,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "白帝城托孤",
+    "dateLabel": "章武三年（223年）春",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100325
+    ],
+    "paragraphs": [
+      {
+        "text": "章武三年春，刘备在白帝城病危，召诸葛亮自成都前来，托以后事，对诸葛亮说如其子刘禅可辅则辅，不可辅则君可自取；诸葛亮流泪表示竭股肱之力、效忠贞之节，继之以死。",
+        "claimIds": [
+          8200333
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100327,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "刘禅立，开府治事，封武乡侯",
+    "dateLabel": "建兴元年（223年）",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100326
+    ],
+    "paragraphs": [
+      {
+        "text": "刘禅继位后，诸葛亮开府治事，受封武乡侯，不久又领益州牧。",
+        "claimIds": [
+          8200334
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100328,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "建兴三年南征平孟获",
+    "dateLabel": "建兴三年（225年）",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100327
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴三年，诸葛亮南征。裴注引《汉晋春秋》称其生擒孟获七次、又七次释放，终使孟获心服，南方得以安定。",
+        "claimIds": [
+          8200335
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》「三年春，亮率众南征，其秋悉平」；建兴三年为蜀汉南征之年。"
+  },
+  {
+    "id": 8100329,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "建兴五年上《出师表》北驻汉中",
+    "dateLabel": "建兴五年（227年）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100328
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴五年，诸葛亮上《出师表》，率诸军北驻汉中，准备北伐。",
+        "claimIds": [
+          8200336
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100330,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "建兴六年街亭之败",
+    "dateLabel": "建兴六年（228年）",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100329
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴六年，诸葛亮出兵祁山，以马谡督前军在街亭；马谡违背节度、举措失宜，被张郃击破。诸葛亮拔西县千余家退回汉中，处死马谡以向众谢罪。",
+        "claimIds": [
+          8200337
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100331,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "建兴十二年卒于五丈原",
+    "dateLabel": "建兴十二年八月（汉历纪年，未换算公历月日）",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100330
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴十二年，诸葛亮病逝于五丈原军中，时年五十四。蜀军退走后，司马懿巡视其营垒，叹为天下奇才。",
+        "claimIds": [
+          8200338
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100332,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "lifetime",
+    "category": "works",
+    "title": "巧思与著述",
+    "dateLabel": "生平著述，本传未逐条系年",
+    "temporal": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "本传称诸葛亮长于巧思，曾改进连弩、创制木牛流马，并推演兵法作八阵图；其前后《出师表》传世。",
+        "claimIds": [
+          8200340
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100333,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "追谥忠武侯",
+    "dateLabel": "建兴十二年（234年）卒后，本传未另系年",
+    "temporal": null,
+    "afterEntryIds": [
+      8100331
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮死后，蜀汉追谥其为忠武侯。",
+        "claimIds": [
+          8200339
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100334,
+    "personId": 7000278,
+    "personSlug": "completion-three-kingdoms-0223-baidi-8bf8-845b-4eae",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "后世文学形象",
+    "dateLabel": "元末明初（约14世纪）文本形成时间，非史实系年",
+    "temporal": {
+      "start": {
+        "year": 1368,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "gregorian",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100331
+    ],
+    "paragraphs": [
+      {
+        "text": "《三国演义》写诸葛亮借东风、空城计、六出祁山、死诸葛走生仲达等情节，塑造了其近妖的智谋形象；这些属文学虚构与民间传说，并非史实，须与本人经历分开看待。",
+        "claimIds": [
+          8200341
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《三国演义》成书于元末明初，所系为文本形成时间，非史实系年。"
+  }
+]

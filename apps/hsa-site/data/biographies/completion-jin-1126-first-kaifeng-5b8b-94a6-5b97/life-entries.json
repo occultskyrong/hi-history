@@ -1,0 +1,195 @@
+[
+  {
+    "id": 8100307,
+    "personId": 7001817,
+    "personSlug": "completion-jin-1126-first-kaifeng-5b8b-94a6-5b97",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "受禅即位",
+    "dateLabel": "宋宣和七年十二月（1125年12月）",
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": 12,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "宋宣和七年十二月（1125年12月），金军南下攻宋，宋徽宗赵佶禅位给太子赵桓。赵桓即位，是为宋钦宗，随即改次年（1126）为靖康元年。",
+        "claimIds": [
+          8200307
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100308,
+    "personId": 7001817,
+    "personSlug": "completion-jin-1126-first-kaifeng-5b8b-94a6-5b97",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "靖康元年第一次围城与割地遣质",
+    "dateLabel": "宋靖康元年（1126）",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "靖康元年（1126），金军以宋朝收纳叛将等为由分东、西两路南下，东路完颜宗望部抵达开封城下。宋钦宗任命李纲主持开封防务，督军民备战拒守，金军攻城受挫。",
+        "claimIds": [
+          8200308
+        ]
+      },
+      {
+        "text": "同年，宋廷与金军议和，答应割让太原、中山、河间三镇，并派康王赵构、少宰张邦昌等往金营为质；金军得手后撤围北退。",
+        "claimIds": [
+          8200309,
+          8200310
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100309,
+    "personId": 7001817,
+    "personSlug": "completion-jin-1126-first-kaifeng-5b8b-94a6-5b97",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "靖康元年冬金军再围开封",
+    "dateLabel": "宋靖康元年冬（1126年末）",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "靖康元年冬（1126年末），金军撕毁和议再度大举南下，东、西两路会师合围开封，京师再度被围。",
+        "claimIds": [
+          8200311
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100310,
+    "personId": 7001817,
+    "personSlug": "completion-jin-1126-first-kaifeng-5b8b-94a6-5b97",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "靖康二年城破与二帝北迁",
+    "dateLabel": "宋靖康二年（1127）",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "靖康二年（1127），开封粮尽援绝、城防瓦解，宋钦宗出城至金军营中议和，并向金军交付金帛。",
+        "claimIds": [
+          8200312
+        ]
+      },
+      {
+        "text": "城破后，金军拘执宋徽宗、宋钦宗，连同后妃、宗室与大批官员一并押解北上，北宋朝廷终结。此事即靖康之变。",
+        "claimIds": [
+          8200313
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3001189
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100311,
+    "personId": 7001817,
+    "personSlug": "completion-jin-1126-first-kaifeng-5b8b-94a6-5b97",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "北迁后的羁縻处境",
+    "dateLabel": "1127年北迁后（具体时间不详）",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "徽、钦二帝北迁后，康王赵构在南京应天府即位重建宋廷（宋高宗）；宋钦宗自此被金朝羁縻于北地，未能南返。",
+        "claimIds": [
+          8200314
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3001189
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100312,
+    "personId": 7001817,
+    "personSlug": "completion-jin-1126-first-kaifeng-5b8b-94a6-5b97",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "卒于北地",
+    "dateLabel": "南宋绍兴年间（具体卒年史料记载不一）",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "宋钦宗在被俘北迁后卒于金地；其具体卒年史料记载不一，约在南宋绍兴年间。",
+        "claimIds": [
+          8200315
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

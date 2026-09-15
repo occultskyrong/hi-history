@@ -1,14 +1,14 @@
 {
-  "completion-qing-1645-nanjing-591a-94ce": {
+  "7001933": {
     "profile": {
-      "id": "completion-qing-1645-nanjing-591a-94ce",
+      "id": 7001933,
       "name": "多铎",
       "period": "清",
       "identity": "清时期政治、军事或社会事件参与者",
       "bio": "多铎在本库清时间线中参与攻取南京与弘光政权覆亡等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "当前故事线集中在“攻取南京与弘光政权覆亡”：人物页把事件前提、本人行动与局势落点分开呈现，并保留继续补证的边界。",
-      "personId": 7001933,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "completion-qing-1645-nanjing-591a-94ce"
     },
     "detail": {
       "id": "completion-qing-1645-nanjing-591a-94ce",
@@ -42,7 +42,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-jiangsu-qianzang",
+        "id": 3001489,
         "year": 1645,
         "date": "弘光元年",
         "temporal": {
@@ -79,7 +79,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1645-yangzhou-fall-shi-kefa",
+        "id": 3001491,
         "year": 1645,
         "date": "弘光元年四月二十四日至二十五日（1645年）",
         "temporal": {
@@ -153,16 +153,16 @@
       3001491
     ]
   },
-  "completion-qing-1659-yunnan-6c38-5386-5e1d": {
+  "7001934": {
     "profile": {
-      "id": "completion-qing-1659-yunnan-6c38-5386-5e1d",
+      "id": 7001934,
       "name": "永历帝",
       "period": "清",
       "identity": "清时期政治、军事或社会事件参与者",
       "bio": "永历帝在本库清时间线中参与清军进入云南、永历帝被杀与南明终结等节点。其生平叙述以事件中的可核行动为核心，不用后世文学形象替代史料记录。",
       "arc": "故事线从“清军进入云南”延伸到“永历帝被杀与南明终结”，可沿事件年份查看其权力、联盟或处境怎样变化。",
-      "personId": 7001934,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "completion-qing-1659-yunnan-6c38-5386-5e1d"
     },
     "detail": {
       "id": "completion-qing-1659-yunnan-6c38-5386-5e1d",
@@ -197,7 +197,7 @@
     },
     "story": [
       {
-        "id": "ming-1652-southern-ming-li-dingguo",
+        "id": 3001497,
         "year": 1652,
         "date": "1652年",
         "temporal": {
@@ -259,16 +259,16 @@
       3001497
     ]
   },
-  "zhu-yunwen": {
+  "7001935": {
     "profile": {
-      "id": "zhu-yunwen",
+      "id": 7001935,
       "name": "朱允炆",
       "period": "明代",
       "identity": "建文帝",
       "bio": "1398年即位，推行削藩，1402年南京失守后下落不明。",
       "arc": "其结局是明代最重要的史料未决问题之一。",
-      "personId": 7001935,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-yunwen"
     },
     "detail": {
       "id": "zhu-yunwen",
@@ -300,7 +300,7 @@
     },
     "story": [
       {
-        "id": "ming-1399-jingnan",
+        "id": 3001370,
         "year": 1399,
         "date": "建文元年七月癸酉",
         "temporal": {
@@ -341,7 +341,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1402-jingnan-end",
+        "id": 3001373,
         "year": 1402,
         "date": "建文四年六月乙丑—己巳",
         "temporal": {
@@ -444,16 +444,16 @@
       3001373
     ]
   },
-  "zhu-di": {
+  "7001936": {
     "profile": {
-      "id": "zhu-di",
+      "id": 7001936,
       "name": "朱棣",
       "period": "明代",
       "identity": "燕王 · 明成祖",
       "bio": "靖难后即位，迁都北京并经营北方和对外事务。",
       "arc": "使明朝政治军事重心更深地转向北方。",
-      "personId": 7001936,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-di"
     },
     "detail": {
       "id": "zhu-di",
@@ -486,7 +486,7 @@
     },
     "story": [
       {
-        "id": "ming-1399-jingnan",
+        "id": 3001370,
         "year": 1399,
         "date": "建文元年七月癸酉",
         "temporal": {
@@ -527,7 +527,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1401-燕军劫大宁",
+        "id": 3001372,
         "year": 1399,
         "date": "建文元年十月壬寅",
         "temporal": {
@@ -566,7 +566,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1400-东昌之战",
+        "id": 3001371,
         "year": 1400,
         "date": "建文二年十二月乙卯",
         "temporal": {
@@ -603,7 +603,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1402-jingnan-end",
+        "id": 3001373,
         "year": 1402,
         "date": "建文四年六月乙丑—己巳",
         "temporal": {
@@ -643,7 +643,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1406-jiaozhi-conquest",
+        "id": 3001374,
         "year": 1406,
         "date": "永乐四年七月—五年",
         "temporal": {
@@ -690,7 +690,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1408-《永乐大典》成书",
+        "id": 3001377,
         "year": 1407,
         "date": "永乐五年十一月",
         "temporal": {
@@ -727,7 +727,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1410-yongle-first-north",
+        "id": 3001378,
         "year": 1410,
         "date": "永乐八年三月—五月",
         "temporal": {
@@ -766,7 +766,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1414-kalgan-oirat-campaign",
+        "id": 3001380,
         "year": 1414,
         "date": "永乐十二年六月戊申（1414年）",
         "temporal": {
@@ -807,7 +807,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1412-朱棣营建北京宫殿",
+        "id": 3001379,
         "year": 1417,
         "date": "永乐十五年六月—十八年冬",
         "temporal": {
@@ -851,7 +851,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1421-capital",
+        "id": 3001384,
         "year": 1421,
         "date": "永乐十九年正月甲子朔",
         "temporal": {
@@ -890,7 +890,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1422-yongle-last-north",
+        "id": 3001385,
         "year": 1422,
         "date": "永乐二十年二月—九月",
         "temporal": {
@@ -930,7 +930,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1423-朱棣第四次北征",
+        "id": 3001386,
         "year": 1423,
         "date": "永乐二十一年七月—十一月",
         "temporal": {
@@ -970,7 +970,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1424-yongle-death",
+        "id": 3001387,
         "year": 1424,
         "date": "永乐二十二年七月辛卯",
         "temporal": {
@@ -1112,16 +1112,16 @@
       3001387
     ]
   },
-  "zheng-he": {
+  "7001937": {
     "profile": {
-      "id": "zheng-he",
+      "id": 7001937,
       "name": "郑和",
       "period": "明代",
       "identity": "内官 · 下西洋使团统帅",
       "bio": "永乐、宣德间多次奉命下西洋。",
       "arc": "连接国家远航、朝贡外交与印度洋网络。",
-      "personId": 7001937,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zheng-he"
     },
     "detail": {
       "id": "zheng-he",
@@ -1154,7 +1154,7 @@
     },
     "story": [
       {
-        "id": "ming-1405-zhenghe",
+        "id": 3001375,
         "year": 1405,
         "date": "永乐三年六月—五年九月",
         "temporal": {
@@ -1198,7 +1198,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1417-郑和第五次下西洋",
+        "id": 3001382,
         "year": 1416,
         "date": "永乐十四年冬—十七年七月",
         "temporal": {
@@ -1248,16 +1248,16 @@
       3001382
     ]
   },
-  "zhu-zhanji": {
+  "7001938": {
     "profile": {
-      "id": "zhu-zhanji",
+      "id": 7001938,
       "name": "朱瞻基",
       "period": "明代",
       "identity": "明宣宗",
       "bio": "1425年即位，处置高煦叛乱并延续政策调整。",
       "arc": "仁宣时期政治评价的重要一端。",
-      "personId": 7001938,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-zhanji"
     },
     "detail": {
       "id": "zhu-zhanji",
@@ -1289,7 +1289,7 @@
     },
     "story": [
       {
-        "id": "ming-1425-renxuan",
+        "id": 3001388,
         "year": 1424,
         "date": "永乐二十二年八月—洪熙元年六月",
         "temporal": {
@@ -1333,7 +1333,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1426-gaoxu",
+        "id": 3001389,
         "year": 1426,
         "date": "宣德元年八月壬戌—九月",
         "temporal": {
@@ -1372,7 +1372,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1428-明宣宗平定兀良哈",
+        "id": 3001391,
         "year": 1428,
         "date": "宣德三年八月—九月",
         "temporal": {
@@ -1411,7 +1411,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1435-xuanzong-death",
+        "id": 3001393,
         "year": 1435,
         "date": "宣德十年正月辛亥",
         "temporal": {
@@ -1458,16 +1458,16 @@
       3001393
     ]
   },
-  "zhu-qizhen": {
+  "7001939": {
     "profile": {
-      "id": "zhu-qizhen",
+      "id": 7001939,
       "name": "朱祁镇",
       "period": "明代",
       "identity": "明英宗",
       "bio": "正统朝土木被俘，1457年夺门后复辟。",
       "arc": "两度在位串联土木危机与天顺复辟。",
-      "personId": 7001939,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-qizhen"
     },
     "detail": {
       "id": "zhu-qizhen",
@@ -1499,7 +1499,7 @@
     },
     "story": [
       {
-        "id": "ming-1435-xuanzong-death",
+        "id": 3001393,
         "year": 1435,
         "date": "宣德十年正月辛亥",
         "temporal": {
@@ -1537,7 +1537,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1436-明廷开放银矿",
+        "id": 3001394,
         "year": 1444,
         "date": "正统九年闰月戊寅",
         "temporal": {
@@ -1574,7 +1574,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1445-明朝与瓦剌贸易",
+        "id": 3001398,
         "year": 1445,
         "date": "正统十年",
         "temporal": {
@@ -1610,7 +1610,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1449-tumu",
+        "id": 3001402,
         "year": 1449,
         "date": "正统十四年七月—八月壬戌",
         "temporal": {
@@ -1655,7 +1655,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1450-beijing-defense-aftermath",
+        "id": 3001403,
         "year": 1450,
         "date": "景泰元年八月丙戌",
         "temporal": {
@@ -1698,7 +1698,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1457-duomen",
+        "id": 3001406,
         "year": 1457,
         "date": "景泰八年正月壬午—丁亥",
         "temporal": {
@@ -1874,16 +1874,16 @@
       3001406
     ]
   },
-  "yu-qian": {
+  "7001940": {
     "profile": {
-      "id": "yu-qian",
+      "id": 7001940,
       "name": "于谦",
       "period": "明代",
       "identity": "兵部尚书",
       "bio": "土木之变后主持京师守御，夺门后被杀。",
       "arc": "后世忠臣象征，其战时行政应置于具体制度中评价。",
-      "personId": 7001940,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "yu-qian"
     },
     "detail": {
       "id": "yu-qian",
@@ -1915,7 +1915,7 @@
     },
     "story": [
       {
-        "id": "ming-1449-beijing-defense",
+        "id": 3001401,
         "year": 1449,
         "date": "正统十四年八月—十月",
         "temporal": {
@@ -1955,7 +1955,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1457-duomen",
+        "id": 3001406,
         "year": 1457,
         "date": "景泰八年正月壬午—丁亥",
         "temporal": {
@@ -2127,16 +2127,16 @@
       3001406
     ]
   },
-  "zhu-jianshen": {
+  "7001941": {
     "profile": {
-      "id": "zhu-jianshen",
+      "id": 7001941,
       "name": "朱见深",
       "period": "明代",
       "identity": "明宪宗",
       "bio": "1464年即位，成化朝出现西厂等内廷权力扩张。",
       "arc": "其朝不能被单一厂卫叙事概括。",
-      "personId": 7001941,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-jianshen"
     },
     "detail": {
       "id": "zhu-jianshen",
@@ -2168,7 +2168,7 @@
     },
     "story": [
       {
-        "id": "ming-1471-jingxiang",
+        "id": 3001411,
         "year": 1471,
         "date": "成化七年前后",
         "temporal": {
@@ -2203,7 +2203,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1465-west-factory",
+        "id": 3001414,
         "year": 1477,
         "date": "成化十三年",
         "temporal": {
@@ -2248,16 +2248,16 @@
       3001414
     ]
   },
-  "zhu-youtang": {
+  "7001942": {
     "profile": {
-      "id": "zhu-youtang",
+      "id": 7001942,
       "name": "朱祐樘",
       "period": "明代",
       "identity": "明孝宗",
       "bio": "1488年即位，调整成化末年部分弊政。",
       "arc": "“弘治中兴”需落实为具体政策而非道德标签。",
-      "personId": 7001942,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-youtang"
     },
     "detail": {
       "id": "zhu-youtang",
@@ -2289,7 +2289,7 @@
     },
     "story": [
       {
-        "id": "ming-1488-hongzhi",
+        "id": 3001418,
         "year": 1488,
         "date": "弘治元年",
         "temporal": {
@@ -2328,16 +2328,16 @@
       3001418
     ]
   },
-  "zhu-chenhao": {
+  "7001943": {
     "profile": {
-      "id": "zhu-chenhao",
+      "id": 7001943,
       "name": "朱宸濠",
       "period": "明代",
       "identity": "宁王",
       "bio": "1519年在南昌起兵，旋即被俘，1521年伏诛。",
       "arc": "其失败显示封国资源仍可转化为政治风险。",
-      "personId": 7001943,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-chenhao"
     },
     "detail": {
       "id": "zhu-chenhao",
@@ -2369,7 +2369,7 @@
     },
     "story": [
       {
-        "id": "ming-1519-ningwang",
+        "id": 3001427,
         "year": 1519,
         "date": "正德十四年六月—八月",
         "temporal": {
@@ -2410,16 +2410,16 @@
       3001427
     ]
   },
-  "zhu-houcong": {
+  "7001944": {
     "profile": {
-      "id": "zhu-houcong",
+      "id": 7001944,
       "name": "朱厚熜",
       "period": "明代",
       "identity": "明世宗",
       "bio": "旁支入继，引发大礼议；在位时面对北边与东南危机。",
       "arc": "礼制冲突与边海危机共同定义嘉靖朝。",
-      "personId": 7001944,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-houcong"
     },
     "detail": {
       "id": "zhu-houcong",
@@ -2451,7 +2451,7 @@
     },
     "story": [
       {
-        "id": "ming-1521-dali",
+        "id": 3001428,
         "year": 1521,
         "date": "嘉靖元年—三年",
         "temporal": {
@@ -2486,7 +2486,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1522-jiajing-accession",
+        "id": 3001429,
         "year": 1522,
         "date": "正德十六年",
         "temporal": {
@@ -2521,7 +2521,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1524-大礼议廷杖",
+        "id": 3001430,
         "year": 1524,
         "date": "嘉靖三年",
         "temporal": {
@@ -2561,7 +2561,7 @@
         ]
       },
       {
-        "id": "ming-1566-jiajing-death",
+        "id": 3001445,
         "year": 1566,
         "date": "嘉靖四十五年",
         "temporal": {
@@ -2605,16 +2605,16 @@
       3001445
     ]
   },
-  "altan-khan": {
+  "7001945": {
     "profile": {
-      "id": "altan-khan",
+      "id": 7001945,
       "name": "俺答汗",
       "period": "明代",
       "identity": "土默特汗",
       "bio": "1550年兵临北京，1571年与明形成封贡互市。",
       "arc": "军事冲突与边贸需求必须并置理解。",
-      "personId": 7001945,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "altan-khan"
     },
     "detail": {
       "id": "altan-khan",
@@ -2646,7 +2646,7 @@
     },
     "story": [
       {
-        "id": "ming-1550-gengxu",
+        "id": 3001437,
         "year": 1550,
         "date": "嘉靖二十九年八月",
         "temporal": {
@@ -2688,16 +2688,16 @@
       3001437
     ]
   },
-  "qi-jiguang": {
+  "7001946": {
     "profile": {
-      "id": "qi-jiguang",
+      "id": 7001946,
       "name": "戚继光",
       "period": "明代",
       "identity": "将领 · 蓟镇总兵官",
       "bio": "参与浙江福建抗倭，后在蓟镇练兵。",
       "arc": "训练、军纪与协同作战是其史实核心。",
-      "personId": 7001946,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "qi-jiguang"
     },
     "detail": {
       "id": "qi-jiguang",
@@ -2730,7 +2730,7 @@
     },
     "story": [
       {
-        "id": "ming-1555-wokou",
+        "id": 3001439,
         "year": 1555,
         "date": "嘉靖三十四年—1563年",
         "temporal": {
@@ -2773,7 +2773,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1561-qi-jiguang-taizhou-campaign",
+        "id": 3001441,
         "year": 1561,
         "date": "嘉靖四十年五月至六月（1561年）",
         "temporal": {
@@ -2815,7 +2815,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1563-wokou-end",
+        "id": 3001443,
         "year": 1563,
         "date": "隆庆元年",
         "temporal": {
@@ -2938,16 +2938,16 @@
       3001443
     ]
   },
-  "yu-dayou": {
+  "7001947": {
     "profile": {
-      "id": "yu-dayou",
+      "id": 7001947,
       "name": "俞大猷",
       "period": "明代",
       "identity": "将领",
       "bio": "长期从事东南海防和抗倭。",
       "arc": "应与戚继光并列，不将胜利归于单一英雄。",
-      "personId": 7001947,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "yu-dayou"
     },
     "detail": {
       "id": "yu-dayou",
@@ -2979,7 +2979,7 @@
     },
     "story": [
       {
-        "id": "ming-1555-wokou",
+        "id": 3001439,
         "year": 1555,
         "date": "嘉靖三十四年—1563年",
         "temporal": {
@@ -3022,7 +3022,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1563-wokou-end",
+        "id": 3001443,
         "year": 1563,
         "date": "隆庆元年",
         "temporal": {
@@ -3132,16 +3132,16 @@
       3001443
     ]
   },
-  "zhu-zaihou": {
+  "7001948": {
     "profile": {
-      "id": "zhu-zaihou",
+      "id": 7001948,
       "name": "朱载垕",
       "period": "明代",
       "identity": "明穆宗",
       "bio": "1567年即位，实施月港开关并与俺答封贡。",
       "arc": "其朝显示海贸、边贸政策的务实调整。",
-      "personId": 7001948,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-zaihou"
     },
     "detail": {
       "id": "zhu-zaihou",
@@ -3173,7 +3173,7 @@
     },
     "story": [
       {
-        "id": "ming-1566-jiajing-death",
+        "id": 3001445,
         "year": 1566,
         "date": "嘉靖四十五年",
         "temporal": {
@@ -3208,7 +3208,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1567-longqing-opening",
+        "id": 3001447,
         "year": 1567,
         "date": "隆庆元年",
         "temporal": {
@@ -3251,16 +3251,16 @@
       3001447
     ]
   },
-  "zhang-juzheng": {
+  "7001949": {
     "profile": {
-      "id": "zhang-juzheng",
+      "id": 7001949,
       "name": "张居正",
       "period": "明代",
       "identity": "内阁首辅",
       "bio": "万历初年主导考成、赋役与财政整饬。",
       "arc": "改革、执行压力和身后清算需同时呈现。",
-      "personId": 7001949,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhang-juzheng"
     },
     "detail": {
       "id": "zhang-juzheng",
@@ -3292,7 +3292,7 @@
     },
     "story": [
       {
-        "id": "ming-1572-zhangjuzheng",
+        "id": 3001450,
         "year": 1572,
         "date": "万历元年起",
         "temporal": {
@@ -3333,7 +3333,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1573-wanli-accession",
+        "id": 3001451,
         "year": 1573,
         "date": "万历元年",
         "temporal": {
@@ -3368,7 +3368,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1581-single-whip",
+        "id": 3001454,
         "year": 1581,
         "date": "万历九年前后",
         "temporal": {
@@ -3402,7 +3402,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1582-zhang-death",
+        "id": 3001455,
         "year": 1582,
         "date": "万历十年",
         "temporal": {
@@ -3437,7 +3437,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1583-zhang-purge",
+        "id": 3001456,
         "year": 1583,
         "date": "万历十一年",
         "temporal": {
@@ -3605,16 +3605,16 @@
       3001456
     ]
   },
-  "li-rusong": {
+  "7001950": {
     "profile": {
-      "id": "li-rusong",
+      "id": 7001950,
       "name": "李如松",
       "period": "明代",
       "identity": "辽东总兵 · 援朝主将",
       "bio": "平宁夏叛乱并率军援朝作战。",
       "arc": "其经历折射万历三大征的跨区域军政动员。",
-      "personId": 7001950,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "li-rusong"
     },
     "detail": {
       "id": "li-rusong",
@@ -3647,7 +3647,7 @@
     },
     "story": [
       {
-        "id": "ming-1592-korea",
+        "id": 3001458,
         "year": 1592,
         "date": "万历二十年—二十六年",
         "temporal": {
@@ -3683,7 +3683,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1592-ningxia",
+        "id": 3001459,
         "year": 1592,
         "date": "万历二十年",
         "temporal": {
@@ -3725,16 +3725,16 @@
       3001459
     ]
   },
-  "yang-yinglong": {
+  "7001951": {
     "profile": {
-      "id": "yang-yinglong",
+      "id": 7001951,
       "name": "杨应龙",
       "period": "明代",
       "identity": "播州宣慰使",
       "bio": "播州土司首领，1599年后与明廷战争并败亡。",
       "arc": "土司—流官冲突不可简化为族群叛乱。",
-      "personId": 7001951,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "yang-yinglong"
     },
     "detail": {
       "id": "yang-yinglong",
@@ -3766,7 +3766,7 @@
     },
     "story": [
       {
-        "id": "ming-1596-bozhou-start",
+        "id": 3001460,
         "year": 1596,
         "date": "万历二十四年",
         "temporal": {
@@ -3801,7 +3801,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1599-bozhou",
+        "id": 3001462,
         "year": 1599,
         "date": "万历二十七年—二十八年",
         "temporal": {
@@ -3843,16 +3843,16 @@
       3001462
     ]
   },
-  "gu-xiancheng": {
+  "7001952": {
     "profile": {
-      "id": "gu-xiancheng",
+      "id": 7001952,
       "name": "顾宪成",
       "period": "明代",
       "identity": "吏部员外郎 · 东林书院主持者",
       "bio": "复建东林书院，参与晚明士人公共议论。",
       "arc": "其名字后来成为复杂政治标签的一部分。",
-      "personId": 7001952,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "gu-xiancheng"
     },
     "detail": {
       "id": "gu-xiancheng",
@@ -3885,7 +3885,7 @@
     },
     "story": [
       {
-        "id": "ming-1604-donglin",
+        "id": 3001464,
         "year": 1604,
         "date": "万历三十二年起",
         "temporal": {
@@ -3926,16 +3926,16 @@
       3001464
     ]
   },
-  "nurhaci": {
+  "7001953": {
     "profile": {
-      "id": "nurhaci",
+      "id": 7001953,
       "name": "努尔哈赤",
       "period": "明代",
       "identity": "后金汗",
       "bio": "整合女真、建立后金，1618年后与明全面战争。",
       "arc": "其崛起把辽东边患转为国家级战争。",
-      "personId": 7001953,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "nurhaci"
     },
     "detail": {
       "id": "nurhaci",
@@ -3967,7 +3967,7 @@
     },
     "story": [
       {
-        "id": "ming-1618-liaodong",
+        "id": 3001467,
         "year": 1618,
         "date": "万历四十六年—天启六年",
         "temporal": {
@@ -4009,7 +4009,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1619-saerhu",
+        "id": 3001468,
         "year": 1619,
         "date": "明万历四十七年（1619年）二月至三月",
         "temporal": {
@@ -4056,7 +4056,7 @@
         ]
       },
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -4106,7 +4106,7 @@
         ]
       },
       {
-        "id": "ming-1622-guangning",
+        "id": 3001471,
         "year": 1622,
         "date": "明天启二年（1622年）正月",
         "temporal": {
@@ -4316,16 +4316,16 @@
       3001471
     ]
   },
-  "wei-zhongxian": {
+  "7001954": {
     "profile": {
-      "id": "wei-zhongxian",
+      "id": 7001954,
       "name": "魏忠贤",
       "period": "明代",
       "identity": "司礼监秉笔太监",
       "bio": "天启朝内廷权力核心，参与大规模政治清洗。",
       "arc": "其权势须置于熹宗授权、厂卫和官僚附和的结构中。",
-      "personId": 7001954,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "wei-zhongxian"
     },
     "detail": {
       "id": "wei-zhongxian",
@@ -4357,7 +4357,7 @@
     },
     "story": [
       {
-        "id": "ming-1624-wei",
+        "id": 3001472,
         "year": 1624,
         "date": "天启四年—七年",
         "temporal": {
@@ -4391,7 +4391,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1625-donglin-persecution",
+        "id": 3001473,
         "year": 1625,
         "date": "天启五年",
         "temporal": {
@@ -4431,7 +4431,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1627-chongzhen",
+        "id": 3001475,
         "year": 1627,
         "date": "天启七年八月—十一月",
         "temporal": {
@@ -4479,16 +4479,16 @@
       3001475
     ]
   },
-  "li-zicheng": {
+  "7001955": {
     "profile": {
-      "id": "li-zicheng",
+      "id": 7001955,
       "name": "李自成",
       "period": "明代",
       "identity": "大顺政权领袖",
       "bio": "陕西起事集团首领，1644年攻入北京。",
       "arc": "其兴起与明亡来自长期内战、财政和边防危机。",
-      "personId": 7001955,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "li-zicheng"
     },
     "detail": {
       "id": "li-zicheng",
@@ -4520,7 +4520,7 @@
     },
     "story": [
       {
-        "id": "ming-1628-peasant-war",
+        "id": 3001476,
         "year": 1628,
         "date": "崇祯元年起",
         "temporal": {
@@ -4563,7 +4563,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1635-li-zicheng",
+        "id": 3001479,
         "year": 1635,
         "date": "崇祯八年",
         "temporal": {
@@ -4600,7 +4600,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1640-yang-sichang",
+        "id": 3001480,
         "year": 1637,
         "date": "崇祯十年—十三年（1637—1640年）",
         "temporal": {
@@ -4645,7 +4645,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1641-fuwang",
+        "id": 3001482,
         "year": 1641,
         "date": "崇祯十四年",
         "temporal": {
@@ -4683,7 +4683,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1643-li-zicheng-xianyang-capture",
+        "id": 3001484,
         "year": 1643,
         "date": "崇祯十六年十月壬申（1643年）",
         "temporal": {
@@ -4725,7 +4725,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1644-beijing",
+        "id": 3001485,
         "year": 1644,
         "date": "崇祯十七年三月",
         "temporal": {
@@ -4762,7 +4762,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1644-shanhaiguan",
+        "id": 3001487,
         "year": 1644,
         "date": "崇祯十七年四月",
         "temporal": {
@@ -5026,16 +5026,16 @@
       3001487
     ]
   },
-  "zhu-youjian": {
+  "7001956": {
     "profile": {
-      "id": "zhu-youjian",
+      "id": 7001956,
       "name": "朱由检",
       "period": "明代",
       "identity": "明思宗 · 崇祯帝",
       "bio": "1627年即位，面对辽东、财政和内战三重危机，1644年自尽。",
       "arc": "个人勤政无法抵销已深度累积的国家能力危机。",
-      "personId": 7001956,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-youjian"
     },
     "detail": {
       "id": "zhu-youjian",
@@ -5068,7 +5068,7 @@
     },
     "story": [
       {
-        "id": "ming-1627-chongzhen",
+        "id": 3001475,
         "year": 1627,
         "date": "天启七年八月—十一月",
         "temporal": {
@@ -5103,7 +5103,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1628-peasant-war",
+        "id": 3001476,
         "year": 1628,
         "date": "崇祯元年起",
         "temporal": {
@@ -5146,7 +5146,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1630-yuan-death",
+        "id": 3001478,
         "year": 1630,
         "date": "崇祯三年",
         "temporal": {
@@ -5183,7 +5183,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1644-beijing",
+        "id": 3001485,
         "year": 1644,
         "date": "崇祯十七年三月",
         "temporal": {
@@ -5363,16 +5363,16 @@
       3001485
     ]
   },
-  "zhu-yousong": {
+  "7001957": {
     "profile": {
-      "id": "zhu-yousong",
+      "id": 7001957,
       "name": "朱由崧",
       "period": "明代",
       "identity": "福王 · 弘光帝",
       "bio": "1644年在南京即位，建立弘光政权。",
       "arc": "代表北京政权覆亡后的南方重建，而非明代叙事自动终点。",
-      "personId": 7001957,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-yousong"
     },
     "detail": {
       "id": "zhu-yousong",
@@ -5405,7 +5405,7 @@
     },
     "story": [
       {
-        "id": "ming-1644-hongguang",
+        "id": 3001486,
         "year": 1644,
         "date": "弘光元年五月",
         "temporal": {
@@ -5446,16 +5446,16 @@
       3001486
     ]
   },
-  "fu-youde": {
+  "7001958": {
     "profile": {
-      "id": "fu-youde",
+      "id": 7001958,
       "name": "傅友德",
       "period": "元末明初",
       "identity": "明初将领 · 征南将军",
       "bio": "元末投身朱元璋军，参与北伐与西南战争，1381年以征南将军统率大军进入云南。",
       "arc": "他的故事从多方军队转入朱元璋阵营，经北方作战到云南远征，体现开国将领在不同战区之间被持续调动。",
-      "personId": 7001958,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "fu-youde"
     },
     "detail": {
       "id": "fu-youde",
@@ -5489,7 +5489,7 @@
     },
     "story": [
       {
-        "id": "ming-1371-明军入川",
+        "id": 3001356,
         "year": 1371,
         "date": "洪武四年正月—十月",
         "temporal": {
@@ -5531,7 +5531,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1381-yunnan",
+        "id": 3001361,
         "year": 1381,
         "date": "洪武十四年九月—十五年闰二月",
         "temporal": {
@@ -5571,7 +5571,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1387-冯胜征纳哈出",
+        "id": 3001364,
         "year": 1387,
         "date": "洪武二十年正月—九月",
         "temporal": {
@@ -5642,16 +5642,16 @@
       3001364
     ]
   },
-  "mu-ying": {
+  "7001959": {
     "profile": {
-      "id": "mu-ying",
+      "id": 7001959,
       "name": "沐英",
       "period": "元末明初",
       "identity": "明初将领 · 云南镇守者",
       "bio": "朱元璋养子，参与西北、西南军事行动，云南平定后长期镇守当地并组织军政接收。",
       "arc": "从开国军中成长到留镇云南，他的故事连接一次远征与此后卫所、屯田、土司关系的长期治理。",
-      "personId": 7001959,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "mu-ying"
     },
     "detail": {
       "id": "mu-ying",
@@ -5685,7 +5685,7 @@
     },
     "story": [
       {
-        "id": "ming-1381-yunnan",
+        "id": 3001361,
         "year": 1381,
         "date": "洪武十四年九月—十五年闰二月",
         "temporal": {
@@ -5748,16 +5748,16 @@
       3001361
     ]
   },
-  "hong-taiji": {
+  "7001960": {
     "profile": {
-      "id": "hong-taiji",
+      "id": 7001960,
       "name": "皇太极",
       "period": "明末清初",
       "identity": "后金汗 · 清太宗",
       "bio": "努尔哈赤第八子，1626年继承汗位，重组八旗与官署，1636年称帝并改国号大清。",
       "arc": "从贝勒共治中的继承者到清朝皇帝，他的行动把后金军事联盟改造为能够持续与明争夺中原的国家机器。",
-      "personId": 7001960,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "hong-taiji"
     },
     "detail": {
       "id": "hong-taiji",
@@ -5791,7 +5791,7 @@
     },
     "story": [
       {
-        "id": "ming-1642-songjin",
+        "id": 3001483,
         "year": 1641,
         "date": "明崇祯十四年至十五年、清崇德六年至七年（1641—1642年）",
         "temporal": {
@@ -5861,16 +5861,16 @@
       3001483
     ]
   },
-  "wu-sangui": {
+  "7001961": {
     "profile": {
-      "id": "wu-sangui",
+      "id": 7001961,
       "name": "吴三桂",
       "period": "明清鼎革",
       "identity": "明山海关总兵 · 清平西王",
       "bio": "明末辽东将领，1644年镇守山海关，在北京失守后转与清军合作攻击李自成。",
       "arc": "他的故事线从辽东边将、山海关选择延伸到清军入关和西南战争；动机应按阶段理解，不能只用单一传说解释。",
-      "personId": 7001961,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "wu-sangui"
     },
     "detail": {
       "id": "wu-sangui",
@@ -5904,7 +5904,7 @@
     },
     "story": [
       {
-        "id": "ming-1644-shanhaiguan",
+        "id": 3001487,
         "year": 1644,
         "date": "崇祯十七年四月",
         "temporal": {
@@ -6026,16 +6026,16 @@
       3001487
     ]
   },
-  "dorgon": {
+  "7001962": {
     "profile": {
-      "id": "dorgon",
+      "id": 7001962,
       "name": "多尔衮",
       "period": "明清鼎革",
       "identity": "清睿亲王 · 摄政王",
       "bio": "努尔哈赤之子，皇太极死后辅佐顺治帝，以摄政王身份统率清军入关并接收北京。",
       "arc": "从八旗统帅到入关决策者，他在山海关把边疆战争转成争夺中原统治权的行动，随后主持清初中央。",
-      "personId": 7001962,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "dorgon"
     },
     "detail": {
       "id": "dorgon",
@@ -6069,7 +6069,7 @@
     },
     "story": [
       {
-        "id": "ming-1644-shanhaiguan",
+        "id": 3001487,
         "year": 1644,
         "date": "崇祯十七年四月",
         "temporal": {
@@ -6187,16 +6187,16 @@
       3001487
     ]
   },
-  "corpus-6731-807f-952e": {
+  "7001963": {
     "profile": {
-      "id": "corpus-6731-807f-952e",
+      "id": 7001963,
       "name": "朱聿键",
       "period": "明",
       "identity": "南明、隆武政权、明清战争相关人物",
       "bio": "朱聿键参与“唐王在福州即位为隆武帝”等事件。",
       "arc": "1645年参与“唐王在福州即位为隆武帝”。",
-      "personId": 7001963,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-807f-952e"
     },
     "detail": {
       "id": "corpus-6731-807f-952e",
@@ -6220,7 +6220,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-southern-ming-longwu",
+        "id": 3001490,
         "year": 1645,
         "date": "1645年",
         "temporal": {
@@ -6268,16 +6268,16 @@
       3001490
     ]
   },
-  "corpus-90d1-829d-9f99": {
+  "7001964": {
     "profile": {
-      "id": "corpus-90d1-829d-9f99",
+      "id": 7001964,
       "name": "郑芝龙",
       "period": "明",
       "identity": "南明、隆武政权、明清战争相关人物",
       "bio": "郑芝龙参与“唐王在福州即位为隆武帝”等事件。",
       "arc": "1645年参与“唐王在福州即位为隆武帝”。",
-      "personId": 7001964,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-90d1-829d-9f99"
     },
     "detail": {
       "id": "corpus-90d1-829d-9f99",
@@ -6301,7 +6301,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-southern-ming-longwu",
+        "id": 3001490,
         "year": 1645,
         "date": "1645年",
         "temporal": {
@@ -6349,16 +6349,16 @@
       3001490
     ]
   },
-  "corpus-674e-5b9a-56fd": {
+  "7001965": {
     "profile": {
-      "id": "corpus-674e-5b9a-56fd",
+      "id": 7001965,
       "name": "李定国",
       "period": "明",
       "identity": "南明、永历政权、李定国相关人物",
       "bio": "李定国参与“李定国两厥名王振兴永历”等事件。",
       "arc": "1652年参与“李定国两厥名王振兴永历”。",
-      "personId": 7001965,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-674e-5b9a-56fd"
     },
     "detail": {
       "id": "corpus-674e-5b9a-56fd",
@@ -6382,7 +6382,7 @@
     },
     "story": [
       {
-        "id": "ming-1652-southern-ming-li-dingguo",
+        "id": 3001497,
         "year": 1652,
         "date": "1652年",
         "temporal": {
@@ -6440,16 +6440,16 @@
       3001497
     ]
   },
-  "corpus-5c3c-582a": {
+  "7001966": {
     "profile": {
-      "id": "corpus-5c3c-582a",
+      "id": 7001966,
       "name": "尼堪",
       "period": "明",
       "identity": "南明、永历政权、李定国相关人物",
       "bio": "尼堪参与“李定国两厥名王振兴永历”等事件。",
       "arc": "1652年参与“李定国两厥名王振兴永历”。",
-      "personId": 7001966,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5c3c-582a"
     },
     "detail": {
       "id": "corpus-5c3c-582a",
@@ -6473,7 +6473,7 @@
     },
     "story": [
       {
-        "id": "ming-1652-southern-ming-li-dingguo",
+        "id": 3001497,
         "year": 1652,
         "date": "1652年",
         "temporal": {
@@ -6531,16 +6531,16 @@
       3001497
     ]
   },
-  "corpus-5b54-6709-5fb7": {
+  "7001967": {
     "profile": {
-      "id": "corpus-5b54-6709-5fb7",
+      "id": 7001967,
       "name": "孔有德",
       "period": "明",
       "identity": "南明、永历政权、李定国相关人物",
       "bio": "孔有德参与“李定国两厥名王振兴永历”等事件。",
       "arc": "1652年参与“李定国两厥名王振兴永历”。",
-      "personId": 7001967,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5b54-6709-5fb7"
     },
     "detail": {
       "id": "corpus-5b54-6709-5fb7",
@@ -6564,7 +6564,7 @@
     },
     "story": [
       {
-        "id": "ming-1652-southern-ming-li-dingguo",
+        "id": 3001497,
         "year": 1652,
         "date": "1652年",
         "temporal": {
@@ -6622,16 +6622,16 @@
       3001497
     ]
   },
-  "corpus-5f20-732e-5fe0": {
+  "7001968": {
     "profile": {
-      "id": "corpus-5f20-732e-5fe0",
+      "id": 7001968,
       "name": "张献忠",
       "period": "明",
       "identity": "大西、张献忠、明清鼎革相关人物",
       "bio": "张献忠参与“张献忠在成都建大西”等事件。",
       "arc": "1644年参与“张献忠在成都建大西”。",
-      "personId": 7001968,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f20-732e-5fe0"
     },
     "detail": {
       "id": "corpus-5f20-732e-5fe0",
@@ -6655,7 +6655,7 @@
     },
     "story": [
       {
-        "id": "ming-1640-yang-sichang",
+        "id": 3001480,
         "year": 1637,
         "date": "崇祯十年—十三年（1637—1640年）",
         "temporal": {
@@ -6700,7 +6700,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1644-zhang-xianzhong-great-xi",
+        "id": 3001488,
         "year": 1644,
         "date": "1644年",
         "temporal": {
@@ -6743,16 +6743,16 @@
       3001488
     ]
   },
-  "corpus-660e-5ba3-5b97": {
+  "7001969": {
     "profile": {
-      "id": "corpus-660e-5ba3-5b97",
+      "id": 7001969,
       "name": "明宣宗",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "明宣宗参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001969,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-5ba3-5b97"
     },
     "detail": {
       "id": "corpus-660e-5ba3-5b97",
@@ -6777,7 +6777,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -6865,16 +6865,16 @@
       3001390
     ]
   },
-  "corpus-738b-901a": {
+  "7001970": {
     "profile": {
-      "id": "corpus-738b-901a",
+      "id": 7001970,
       "name": "王通",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "王通参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001970,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-738b-901a"
     },
     "detail": {
       "id": "corpus-738b-901a",
@@ -6899,7 +6899,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -6987,16 +6987,16 @@
       3001390
     ]
   },
-  "corpus-9ece-5229": {
+  "7001971": {
     "profile": {
-      "id": "corpus-9ece-5229",
+      "id": 7001971,
       "name": "黎利",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "黎利参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001971,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9ece-5229"
     },
     "detail": {
       "id": "corpus-9ece-5229",
@@ -7021,7 +7021,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7109,16 +7109,16 @@
       3001390
     ]
   },
-  "corpus-67f3-5347": {
+  "7001972": {
     "profile": {
-      "id": "corpus-67f3-5347",
+      "id": 7001972,
       "name": "柳升",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "柳升参与“唐赛儿据卸石栅寨抗拒明军”、“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "从1420年的“唐赛儿据卸石栅寨抗拒明军”延伸到1427年的“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001972,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-67f3-5347"
     },
     "detail": {
       "id": "corpus-67f3-5347",
@@ -7148,7 +7148,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -7192,7 +7192,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7281,16 +7281,16 @@
       3001390
     ]
   },
-  "corpus-6c90-665f": {
+  "7001973": {
     "profile": {
-      "id": "corpus-6c90-665f",
+      "id": 7001973,
       "name": "沐晟",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "沐晟参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001973,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6c90-665f"
     },
     "detail": {
       "id": "corpus-6c90-665f",
@@ -7315,7 +7315,7 @@
     },
     "story": [
       {
-        "id": "ming-1406-jiaozhi-conquest",
+        "id": 3001374,
         "year": 1406,
         "date": "永乐四年七月—五年",
         "temporal": {
@@ -7362,7 +7362,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7451,16 +7451,16 @@
       3001390
     ]
   },
-  "corpus-6768-58eb-5947": {
+  "7001974": {
     "profile": {
-      "id": "corpus-6768-58eb-5947",
+      "id": 7001974,
       "name": "杨士奇",
       "period": "明",
       "identity": "汉王之乱、明宣宗、宗藩相关人物",
       "bio": "杨士奇参与“乐安围城与汉王伏罪”、“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "从1426年的“乐安围城与汉王伏罪”延伸到1427年的“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001974,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6768-58eb-5947"
     },
     "detail": {
       "id": "corpus-6768-58eb-5947",
@@ -7490,7 +7490,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7578,16 +7578,16 @@
       3001390
     ]
   },
-  "corpus-6768-8363": {
+  "7001975": {
     "profile": {
-      "id": "corpus-6768-8363",
+      "id": 7001975,
       "name": "杨荣",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "杨荣参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001975,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6768-8363"
     },
     "detail": {
       "id": "corpus-6768-8363",
@@ -7612,7 +7612,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7700,16 +7700,16 @@
       3001390
     ]
   },
-  "corpus-674e-7426": {
+  "7001976": {
     "profile": {
-      "id": "corpus-674e-7426",
+      "id": 7001976,
       "name": "李琦",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "李琦参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001976,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-674e-7426"
     },
     "detail": {
       "id": "corpus-674e-7426",
@@ -7734,7 +7734,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7822,16 +7822,16 @@
       3001390
     ]
   },
-  "corpus-7f57-6c5d-656c": {
+  "7001977": {
     "profile": {
-      "id": "corpus-7f57-6c5d-656c",
+      "id": 7001977,
       "name": "罗汝敬",
       "period": "明",
       "identity": "明朝、交阯、黎利相关人物",
       "bio": "罗汝敬参与“明廷撤回交阯官军并罢置郡县”等事件。",
       "arc": "1427年参与“明廷撤回交阯官军并罢置郡县”。",
-      "personId": 7001977,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-7f57-6c5d-656c"
     },
     "detail": {
       "id": "corpus-7f57-6c5d-656c",
@@ -7856,7 +7856,7 @@
     },
     "story": [
       {
-        "id": "ming-1427-withdrawal-jiaozhi",
+        "id": 3001390,
         "year": 1427,
         "date": "宣德二年十一月",
         "temporal": {
@@ -7944,16 +7944,16 @@
       3001390
     ]
   },
-  "corpus-4e25-5d69": {
+  "7001978": {
     "profile": {
-      "id": "corpus-4e25-5d69",
+      "id": 7001978,
       "name": "严嵩",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "严嵩参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001978,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4e25-5d69"
     },
     "detail": {
       "id": "corpus-4e25-5d69",
@@ -7978,7 +7978,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8051,16 +8051,16 @@
       3001442
     ]
   },
-  "corpus-4e25-4e16-8543": {
+  "7001979": {
     "profile": {
-      "id": "corpus-4e25-4e16-8543",
+      "id": 7001979,
       "name": "严世蕃",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "严世蕃参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001979,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4e25-4e16-8543"
     },
     "detail": {
       "id": "corpus-4e25-4e16-8543",
@@ -8085,7 +8085,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8158,16 +8158,16 @@
       3001442
     ]
   },
-  "corpus-660e-4e16-5b97": {
+  "7001980": {
     "profile": {
-      "id": "corpus-660e-4e16-5b97",
+      "id": 7001980,
       "name": "明世宗",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "明世宗参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001980,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-4e16-5b97"
     },
     "detail": {
       "id": "corpus-660e-4e16-5b97",
@@ -8192,7 +8192,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8265,16 +8265,16 @@
       3001442
     ]
   },
-  "corpus-5f90-9636": {
+  "7001981": {
     "profile": {
-      "id": "corpus-5f90-9636",
+      "id": 7001981,
       "name": "徐阶",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "徐阶参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001981,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f90-9636"
     },
     "detail": {
       "id": "corpus-5f90-9636",
@@ -8299,7 +8299,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8372,16 +8372,16 @@
       3001442
     ]
   },
-  "corpus-84dd-9053-884c": {
+  "7001982": {
     "profile": {
-      "id": "corpus-84dd-9053-884c",
+      "id": 7001982,
       "name": "蓝道行",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "蓝道行参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001982,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-84dd-9053-884c"
     },
     "detail": {
       "id": "corpus-84dd-9053-884c",
@@ -8406,7 +8406,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8479,16 +8479,16 @@
       3001442
     ]
   },
-  "corpus-90b9-5e94-9f99": {
+  "7001983": {
     "profile": {
-      "id": "corpus-90b9-5e94-9f99",
+      "id": 7001983,
       "name": "邹应龙",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "邹应龙参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001983,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-90b9-5e94-9f99"
     },
     "detail": {
       "id": "corpus-90b9-5e94-9f99",
@@ -8513,7 +8513,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8586,16 +8586,16 @@
       3001442
     ]
   },
-  "corpus-7f57-9f99-6587": {
+  "7001984": {
     "profile": {
-      "id": "corpus-7f57-9f99-6587",
+      "id": 7001984,
       "name": "罗龙文",
       "period": "明",
       "identity": "明代、嘉靖朝、严嵩相关人物",
       "bio": "罗龙文参与“严嵩被罢与严世蕃戍边”等事件。",
       "arc": "1562年参与“严嵩被罢与严世蕃戍边”。",
-      "personId": 7001984,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-7f57-9f99-6587"
     },
     "detail": {
       "id": "corpus-7f57-9f99-6587",
@@ -8620,7 +8620,7 @@
     },
     "story": [
       {
-        "id": "ming-1562-yan-song-dismissal",
+        "id": 3001442,
         "year": 1562,
         "date": "1562年（嘉靖四十一年）",
         "temporal": {
@@ -8693,16 +8693,16 @@
       3001442
     ]
   },
-  "corpus-660e-7a46-5b97": {
+  "7001985": {
     "profile": {
-      "id": "corpus-660e-7a46-5b97",
+      "id": 7001985,
       "name": "明穆宗",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "明穆宗参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001985,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-7a46-5b97"
     },
     "detail": {
       "id": "corpus-660e-7a46-5b97",
@@ -8727,7 +8727,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -8809,16 +8809,16 @@
       3001449
     ]
   },
-  "corpus-4ffa-7b54": {
+  "7001986": {
     "profile": {
-      "id": "corpus-4ffa-7b54",
+      "id": 7001986,
       "name": "俺答",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "俺答参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001986,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4ffa-7b54"
     },
     "detail": {
       "id": "corpus-4ffa-7b54",
@@ -8843,7 +8843,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -8925,16 +8925,16 @@
       3001449
     ]
   },
-  "corpus-628a-6c49-90a3-5409": {
+  "7001987": {
     "profile": {
-      "id": "corpus-628a-6c49-90a3-5409",
+      "id": 7001987,
       "name": "把汉那吉",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "把汉那吉参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001987,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-628a-6c49-90a3-5409"
     },
     "detail": {
       "id": "corpus-628a-6c49-90a3-5409",
@@ -8959,7 +8959,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -9041,16 +9041,16 @@
       3001449
     ]
   },
-  "corpus-738b-5d07-53e4": {
+  "7001988": {
     "profile": {
-      "id": "corpus-738b-5d07-53e4",
+      "id": 7001988,
       "name": "王崇古",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "王崇古参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001988,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-738b-5d07-53e4"
     },
     "detail": {
       "id": "corpus-738b-5d07-53e4",
@@ -9075,7 +9075,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -9157,16 +9157,16 @@
       3001449
     ]
   },
-  "corpus-8d75-5168": {
+  "7001989": {
     "profile": {
-      "id": "corpus-8d75-5168",
+      "id": 7001989,
       "name": "赵全",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "赵全参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001989,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8d75-5168"
     },
     "detail": {
       "id": "corpus-8d75-5168",
@@ -9191,7 +9191,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -9273,16 +9273,16 @@
       3001449
     ]
   },
-  "corpus-5409-80fd": {
+  "7001990": {
     "profile": {
-      "id": "corpus-5409-80fd",
+      "id": 7001990,
       "name": "吉能",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "吉能参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001990,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5409-80fd"
     },
     "detail": {
       "id": "corpus-5409-80fd",
@@ -9307,7 +9307,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -9389,16 +9389,16 @@
       3001449
     ]
   },
-  "corpus-6606-90fd-529b-54c8": {
+  "7001991": {
     "profile": {
-      "id": "corpus-6606-90fd-529b-54c8",
+      "id": 7001991,
       "name": "昆都力哈",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "昆都力哈参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001991,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6606-90fd-529b-54c8"
     },
     "detail": {
       "id": "corpus-6606-90fd-529b-54c8",
@@ -9423,7 +9423,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -9505,16 +9505,16 @@
       3001449
     ]
   },
-  "corpus-9ad8-62f1": {
+  "7001992": {
     "profile": {
-      "id": "corpus-9ad8-62f1",
+      "id": 7001992,
       "name": "高拱",
       "period": "明",
       "identity": "明朝、隆庆和议、俺答封贡相关人物",
       "bio": "高拱参与“隆庆封俺答为顺义王并开贡市”等事件。",
       "arc": "1571年参与“隆庆封俺答为顺义王并开贡市”。",
-      "personId": 7001992,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9ad8-62f1"
     },
     "detail": {
       "id": "corpus-9ad8-62f1",
@@ -9539,7 +9539,7 @@
     },
     "story": [
       {
-        "id": "ming-1571-altan-tribute-trade",
+        "id": 3001449,
         "year": 1571,
         "date": "隆庆五年三月—九月",
         "temporal": {
@@ -9621,16 +9621,16 @@
       3001449
     ]
   },
-  "corpus-8881-5d07-7115": {
+  "7001993": {
     "profile": {
-      "id": "corpus-8881-5d07-7115",
+      "id": 7001993,
       "name": "袁崇焕",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "袁崇焕参与“袁崇焕等在宁远守城解围”、“崇祯帝逮捕袁崇焕，次年西市处决”等事件。",
       "arc": "从1626年的“袁崇焕等在宁远守城解围”延伸到1629年的“崇祯帝逮捕袁崇焕，次年西市处决”。",
-      "personId": 7001993,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8881-5d07-7115"
     },
     "detail": {
       "id": "corpus-8881-5d07-7115",
@@ -9660,7 +9660,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -9706,7 +9706,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1629-yuan-chonghuan-arrested",
+        "id": 3001477,
         "year": 1629,
         "date": "1629年（明崇祯二年）",
         "temporal": {
@@ -9747,7 +9747,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1630-yuan-death",
+        "id": 3001478,
         "year": 1630,
         "date": "崇祯三年",
         "temporal": {
@@ -9825,16 +9825,16 @@
       3001478
     ]
   },
-  "corpus-6ee1-6842": {
+  "7001994": {
     "profile": {
-      "id": "corpus-6ee1-6842",
+      "id": 7001994,
       "name": "满桂",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "满桂参与“袁崇焕等在宁远守城解围”、“崇祯帝逮捕袁崇焕，次年西市处决”等事件。",
       "arc": "从1626年的“袁崇焕等在宁远守城解围”延伸到1629年的“崇祯帝逮捕袁崇焕，次年西市处决”。",
-      "personId": 7001994,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6ee1-6842"
     },
     "detail": {
       "id": "corpus-6ee1-6842",
@@ -9864,7 +9864,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -9910,7 +9910,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1629-yuan-chonghuan-arrested",
+        "id": 3001477,
         "year": 1629,
         "date": "1629年（明崇祯二年）",
         "temporal": {
@@ -9991,16 +9991,16 @@
       3001477
     ]
   },
-  "corpus-7956-5927-5bff": {
+  "7001995": {
     "profile": {
-      "id": "corpus-7956-5927-5bff",
+      "id": 7001995,
       "name": "祖大寿",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "祖大寿参与“袁崇焕等在宁远守城解围”、“崇祯帝逮捕袁崇焕，次年西市处决”等事件。",
       "arc": "从1626年的“袁崇焕等在宁远守城解围”延伸到1629年的“崇祯帝逮捕袁崇焕，次年西市处决”。",
-      "personId": 7001995,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-7956-5927-5bff"
     },
     "detail": {
       "id": "corpus-7956-5927-5bff",
@@ -10030,7 +10030,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -10076,7 +10076,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1629-yuan-chonghuan-arrested",
+        "id": 3001477,
         "year": 1629,
         "date": "1629年（明崇祯二年）",
         "temporal": {
@@ -10117,7 +10117,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1642-songjin",
+        "id": 3001483,
         "year": 1641,
         "date": "明崇祯十四年至十五年、清崇德六年至七年（1641—1642年）",
         "temporal": {
@@ -10209,16 +10209,16 @@
       3001483
     ]
   },
-  "corpus-4f55-53ef-521a": {
+  "7001996": {
     "profile": {
-      "id": "corpus-4f55-53ef-521a",
+      "id": 7001996,
       "name": "何可刚",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "何可刚参与“袁崇焕等在宁远守城解围”等事件。",
       "arc": "1626年参与“袁崇焕等在宁远守城解围”。",
-      "personId": 7001996,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4f55-53ef-521a"
     },
     "detail": {
       "id": "corpus-4f55-53ef-521a",
@@ -10243,7 +10243,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -10324,16 +10324,16 @@
       3001474
     ]
   },
-  "corpus-7a0b-7ef4-6967": {
+  "7001997": {
     "profile": {
-      "id": "corpus-7a0b-7ef4-6967",
+      "id": 7001997,
       "name": "程维楧",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "程维楧参与“袁崇焕等在宁远守城解围”等事件。",
       "arc": "1626年参与“袁崇焕等在宁远守城解围”。",
-      "personId": 7001997,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-7a0b-7ef4-6967"
     },
     "detail": {
       "id": "corpus-7a0b-7ef4-6967",
@@ -10358,7 +10358,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -10439,16 +10439,16 @@
       3001474
     ]
   },
-  "corpus-91d1-542f-5027": {
+  "7001998": {
     "profile": {
-      "id": "corpus-91d1-542f-5027",
+      "id": 7001998,
       "name": "金启倧",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "金启倧参与“袁崇焕等在宁远守城解围”等事件。",
       "arc": "1626年参与“袁崇焕等在宁远守城解围”。",
-      "personId": 7001998,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-91d1-542f-5027"
     },
     "detail": {
       "id": "corpus-91d1-542f-5027",
@@ -10473,7 +10473,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -10554,16 +10554,16 @@
       3001474
     ]
   },
-  "corpus-8d75-7387-6559": {
+  "7001999": {
     "profile": {
-      "id": "corpus-8d75-7387-6559",
+      "id": 7001999,
       "name": "赵率教",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "赵率教参与“袁崇焕等在宁远守城解围”等事件。",
       "arc": "1626年参与“袁崇焕等在宁远守城解围”。",
-      "personId": 7001999,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8d75-7387-6559"
     },
     "detail": {
       "id": "corpus-8d75-7387-6559",
@@ -10588,7 +10588,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -10669,16 +10669,16 @@
       3001474
     ]
   },
-  "corpus-6768-9e92": {
+  "7002000": {
     "profile": {
-      "id": "corpus-6768-9e92",
+      "id": 7002000,
       "name": "杨麒",
       "period": "明",
       "identity": "明朝、辽东战争、宁远守城相关人物",
       "bio": "杨麒参与“袁崇焕等在宁远守城解围”等事件。",
       "arc": "1626年参与“袁崇焕等在宁远守城解围”。",
-      "personId": 7002000,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6768-9e92"
     },
     "detail": {
       "id": "corpus-6768-9e92",
@@ -10703,7 +10703,7 @@
     },
     "story": [
       {
-        "id": "ming-1626-ningyuan-defense",
+        "id": 3001474,
         "year": 1626,
         "date": "天启六年正月",
         "temporal": {
@@ -10784,16 +10784,16 @@
       3001474
     ]
   },
-  "corpus-9ed1-7684-513f-706b-8005": {
+  "7002001": {
     "profile": {
-      "id": "corpus-9ed1-7684-513f-706b-8005",
+      "id": 7002001,
       "name": "黑的儿火者",
       "period": "明",
       "identity": "东察合台汗国、明朝贡关系、西域外交相关人物",
       "bio": "黑的儿火者参与“黑的儿火者遣使入明贡马海青”等事件。",
       "arc": "1391年参与“黑的儿火者遣使入明贡马海青”。",
-      "personId": 7002001,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9ed1-7684-513f-706b-8005"
     },
     "detail": {
       "id": "corpus-9ed1-7684-513f-706b-8005",
@@ -10818,7 +10818,7 @@
     },
     "story": [
       {
-        "id": "ming-eastern-chagatai-1391-beshbali-tribute",
+        "id": 3001365,
         "year": 1391,
         "date": "1391年七月",
         "temporal": {
@@ -10875,16 +10875,16 @@
       3001365
     ]
   },
-  "corpus-54c8-9a6c-529b-4e01": {
+  "7002002": {
     "profile": {
-      "id": "corpus-54c8-9a6c-529b-4e01",
+      "id": 7002002,
       "name": "哈马力丁",
       "period": "明",
       "identity": "东察合台汗国、明朝贡关系、西域外交相关人物",
       "bio": "哈马力丁参与“黑的儿火者遣使入明贡马海青”等事件。",
       "arc": "1391年参与“黑的儿火者遣使入明贡马海青”。",
-      "personId": 7002002,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-54c8-9a6c-529b-4e01"
     },
     "detail": {
       "id": "corpus-54c8-9a6c-529b-4e01",
@@ -10909,7 +10909,7 @@
     },
     "story": [
       {
-        "id": "ming-eastern-chagatai-1391-beshbali-tribute",
+        "id": 3001365,
         "year": 1391,
         "date": "1391年七月",
         "temporal": {
@@ -10966,16 +10966,16 @@
       3001365
     ]
   },
-  "corpus-660e-592a-7956": {
+  "7002003": {
     "profile": {
-      "id": "corpus-660e-592a-7956",
+      "id": 7002003,
       "name": "明太祖",
       "period": "明",
       "identity": "东察合台汗国、明朝贡关系、西域外交相关人物",
       "bio": "明太祖参与“黑的儿火者遣使入明贡马海青”等事件。",
       "arc": "1391年参与“黑的儿火者遣使入明贡马海青”。",
-      "personId": 7002003,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-592a-7956"
     },
     "detail": {
       "id": "corpus-660e-592a-7956",
@@ -11000,7 +11000,7 @@
     },
     "story": [
       {
-        "id": "ming-eastern-chagatai-1391-beshbali-tribute",
+        "id": 3001365,
         "year": 1391,
         "date": "1391年七月",
         "temporal": {
@@ -11057,16 +11057,16 @@
       3001365
     ]
   },
-  "corpus-8d5b-4e49-5fb7-6c57": {
+  "7002004": {
     "profile": {
-      "id": "corpus-8d5b-4e49-5fb7-6c57",
+      "id": 7002004,
       "name": "赛义德汗",
       "period": "明",
       "identity": "叶尔羌汗国建立、东察合台后裔、南疆政权相关人物",
       "bio": "赛义德汗参与“赛义德汗定都叶尔羌建立汗国”等事件。",
       "arc": "1514年参与“赛义德汗定都叶尔羌建立汗国”。",
-      "personId": 7002004,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8d5b-4e49-5fb7-6c57"
     },
     "detail": {
       "id": "corpus-8d5b-4e49-5fb7-6c57",
@@ -11091,7 +11091,7 @@
     },
     "story": [
       {
-        "id": "ming-yarkand-1514-said-khan-founding",
+        "id": 3001425,
         "year": 1514,
         "date": "1514年",
         "temporal": {
@@ -11155,16 +11155,16 @@
       3001425
     ]
   },
-  "corpus-963f-9ed1-9ebb-6c57": {
+  "7002005": {
     "profile": {
-      "id": "corpus-963f-9ed1-9ebb-6c57",
+      "id": 7002005,
       "name": "阿黑麻汗",
       "period": "明",
       "identity": "叶尔羌汗国建立、东察合台后裔、南疆政权相关人物",
       "bio": "阿黑麻汗参与“赛义德汗定都叶尔羌建立汗国”等事件。",
       "arc": "1514年参与“赛义德汗定都叶尔羌建立汗国”。",
-      "personId": 7002005,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-963f-9ed1-9ebb-6c57"
     },
     "detail": {
       "id": "corpus-963f-9ed1-9ebb-6c57",
@@ -11189,7 +11189,7 @@
     },
     "story": [
       {
-        "id": "ming-yarkand-1514-said-khan-founding",
+        "id": 3001425,
         "year": 1514,
         "date": "1514年",
         "temporal": {
@@ -11253,16 +11253,16 @@
       3001425
     ]
   },
-  "corpus-963f-5e03-b7-5df4-514b-5c14": {
+  "7002006": {
     "profile": {
-      "id": "corpus-963f-5e03-b7-5df4-514b-5c14",
+      "id": 7002006,
       "name": "阿布·巴克尔",
       "period": "明",
       "identity": "叶尔羌汗国建立、东察合台后裔、南疆政权相关人物",
       "bio": "阿布·巴克尔参与“赛义德汗定都叶尔羌建立汗国”等事件。",
       "arc": "1514年参与“赛义德汗定都叶尔羌建立汗国”。",
-      "personId": 7002006,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-963f-5e03-b7-5df4-514b-5c14"
     },
     "detail": {
       "id": "corpus-963f-5e03-b7-5df4-514b-5c14",
@@ -11287,7 +11287,7 @@
     },
     "story": [
       {
-        "id": "ming-yarkand-1514-said-khan-founding",
+        "id": 3001425,
         "year": 1514,
         "date": "1514年",
         "temporal": {
@@ -11351,16 +11351,16 @@
       3001425
     ]
   },
-  "corpus-6ee1-901f-513f-6c57": {
+  "7002007": {
     "profile": {
-      "id": "corpus-6ee1-901f-513f-6c57",
+      "id": 7002007,
       "name": "满速儿汗",
       "period": "明",
       "identity": "叶尔羌汗国建立、东察合台后裔、南疆政权相关人物",
       "bio": "满速儿汗参与“赛义德汗定都叶尔羌建立汗国”等事件。",
       "arc": "1514年参与“赛义德汗定都叶尔羌建立汗国”。",
-      "personId": 7002007,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6ee1-901f-513f-6c57"
     },
     "detail": {
       "id": "corpus-6ee1-901f-513f-6c57",
@@ -11385,7 +11385,7 @@
     },
     "story": [
       {
-        "id": "ming-yarkand-1514-said-khan-founding",
+        "id": 3001425,
         "year": 1514,
         "date": "1514年",
         "temporal": {
@@ -11449,16 +11449,16 @@
       3001425
     ]
   },
-  "corpus-6731-4ee5-6d77": {
+  "7002008": {
     "profile": {
-      "id": "corpus-6731-4ee5-6d77",
+      "id": 7002008,
       "name": "朱以海",
       "period": "明",
       "identity": "鲁王监国、南明、浙东抗清相关人物",
       "bio": "朱以海参与“朱以海在绍兴行鲁王监国”等事件。",
       "arc": "1645年参与“朱以海在绍兴行鲁王监国”。",
-      "personId": 7002008,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-4ee5-6d77"
     },
     "detail": {
       "id": "corpus-6731-4ee5-6d77",
@@ -11483,7 +11483,7 @@
     },
     "story": [
       {
-        "id": "ming-lu-regency-1645-shaoxing-regency",
+        "id": 3001492,
         "year": 1645,
         "date": "1645年六月二十七日",
         "temporal": {
@@ -11557,16 +11557,16 @@
       3001492
     ]
   },
-  "corpus-5f20-56fd-7ef4": {
+  "7002009": {
     "profile": {
-      "id": "corpus-5f20-56fd-7ef4",
+      "id": 7002009,
       "name": "张国维",
       "period": "明",
       "identity": "鲁王监国、南明、浙东抗清相关人物",
       "bio": "张国维参与“朱以海在绍兴行鲁王监国”等事件。",
       "arc": "1645年参与“朱以海在绍兴行鲁王监国”。",
-      "personId": 7002009,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f20-56fd-7ef4"
     },
     "detail": {
       "id": "corpus-5f20-56fd-7ef4",
@@ -11591,7 +11591,7 @@
     },
     "story": [
       {
-        "id": "ming-lu-regency-1645-shaoxing-regency",
+        "id": 3001492,
         "year": 1645,
         "date": "1645年六月二十七日",
         "temporal": {
@@ -11665,16 +11665,16 @@
       3001492
     ]
   },
-  "corpus-94b1-8083-4e50": {
+  "7002010": {
     "profile": {
-      "id": "corpus-94b1-8083-4e50",
+      "id": 7002010,
       "name": "钱肃乐",
       "period": "明",
       "identity": "鲁王监国、南明、浙东抗清相关人物",
       "bio": "钱肃乐参与“朱以海在绍兴行鲁王监国”等事件。",
       "arc": "1645年参与“朱以海在绍兴行鲁王监国”。",
-      "personId": 7002010,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-94b1-8083-4e50"
     },
     "detail": {
       "id": "corpus-94b1-8083-4e50",
@@ -11699,7 +11699,7 @@
     },
     "story": [
       {
-        "id": "ming-lu-regency-1645-shaoxing-regency",
+        "id": 3001492,
         "year": 1645,
         "date": "1645年六月二十七日",
         "temporal": {
@@ -11773,16 +11773,16 @@
       3001492
     ]
   },
-  "corpus-5f20-714c-8a00": {
+  "7002011": {
     "profile": {
-      "id": "corpus-5f20-714c-8a00",
+      "id": 7002011,
       "name": "张煌言",
       "period": "明",
       "identity": "鲁王监国、南明、浙东抗清相关人物",
       "bio": "张煌言参与“朱以海在绍兴行鲁王监国”等事件。",
       "arc": "1645年参与“朱以海在绍兴行鲁王监国”。",
-      "personId": 7002011,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f20-714c-8a00"
     },
     "detail": {
       "id": "corpus-5f20-714c-8a00",
@@ -11807,7 +11807,7 @@
     },
     "story": [
       {
-        "id": "ming-lu-regency-1645-shaoxing-regency",
+        "id": 3001492,
         "year": 1645,
         "date": "1645年六月二十七日",
         "temporal": {
@@ -11881,16 +11881,16 @@
       3001492
     ]
   },
-  "corpus-718a-6c5d-9716": {
+  "7002012": {
     "profile": {
-      "id": "corpus-718a-6c5d-9716",
+      "id": 7002012,
       "name": "熊汝霖",
       "period": "明",
       "identity": "鲁王监国、南明、浙东抗清相关人物",
       "bio": "熊汝霖参与“朱以海在绍兴行鲁王监国”等事件。",
       "arc": "1645年参与“朱以海在绍兴行鲁王监国”。",
-      "personId": 7002012,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-718a-6c5d-9716"
     },
     "detail": {
       "id": "corpus-718a-6c5d-9716",
@@ -11915,7 +11915,7 @@
     },
     "story": [
       {
-        "id": "ming-lu-regency-1645-shaoxing-regency",
+        "id": 3001492,
         "year": 1645,
         "date": "1645年六月二十七日",
         "temporal": {
@@ -11989,16 +11989,16 @@
       3001492
     ]
   },
-  "corpus-9a6c-58eb-82f1": {
+  "7002013": {
     "profile": {
-      "id": "corpus-9a6c-58eb-82f1",
+      "id": 7002013,
       "name": "马士英",
       "period": "明",
       "identity": "鲁王监国、南明、浙东抗清相关人物",
       "bio": "马士英参与“朱以海在绍兴行鲁王监国”等事件。",
       "arc": "1645年参与“朱以海在绍兴行鲁王监国”。",
-      "personId": 7002013,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9a6c-58eb-82f1"
     },
     "detail": {
       "id": "corpus-9a6c-58eb-82f1",
@@ -12023,7 +12023,7 @@
     },
     "story": [
       {
-        "id": "ming-lu-regency-1645-shaoxing-regency",
+        "id": 3001492,
         "year": 1645,
         "date": "1645年六月二十七日",
         "temporal": {
@@ -12097,16 +12097,16 @@
       3001492
     ]
   },
-  "corpus-6731-807f-942d": {
+  "7002014": {
     "profile": {
-      "id": "corpus-6731-807f-942d",
+      "id": 7002014,
       "name": "朱聿鐭",
       "period": "明",
       "identity": "绍武政权、南明、广州建都相关人物",
       "bio": "朱聿鐭参与“朱聿鐭在广州即位建绍武政权”等事件。",
       "arc": "1646年参与“朱聿鐭在广州即位建绍武政权”。",
-      "personId": 7002014,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-807f-942d"
     },
     "detail": {
       "id": "corpus-6731-807f-942d",
@@ -12131,7 +12131,7 @@
     },
     "story": [
       {
-        "id": "ming-shaowu-1646-guangzhou-enthronement",
+        "id": 3001494,
         "year": 1646,
         "date": "1646年十一月初五",
         "temporal": {
@@ -12198,16 +12198,16 @@
       3001494
     ]
   },
-  "corpus-82cf-89c2-751f": {
+  "7002015": {
     "profile": {
-      "id": "corpus-82cf-89c2-751f",
+      "id": 7002015,
       "name": "苏观生",
       "period": "明",
       "identity": "绍武政权、南明、广州建都相关人物",
       "bio": "苏观生参与“朱聿鐭在广州即位建绍武政权”等事件。",
       "arc": "1646年参与“朱聿鐭在广州即位建绍武政权”。",
-      "personId": 7002015,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-82cf-89c2-751f"
     },
     "detail": {
       "id": "corpus-82cf-89c2-751f",
@@ -12232,7 +12232,7 @@
     },
     "story": [
       {
-        "id": "ming-shaowu-1646-guangzhou-enthronement",
+        "id": 3001494,
         "year": 1646,
         "date": "1646年十一月初五",
         "temporal": {
@@ -12299,16 +12299,16 @@
       3001494
     ]
   },
-  "corpus-4f55-543e-9a7a": {
+  "7002016": {
     "profile": {
-      "id": "corpus-4f55-543e-9a7a",
+      "id": 7002016,
       "name": "何吾驺",
       "period": "明",
       "identity": "绍武政权、南明、广州建都相关人物",
       "bio": "何吾驺参与“朱聿鐭在广州即位建绍武政权”等事件。",
       "arc": "1646年参与“朱聿鐭在广州即位建绍武政权”。",
-      "personId": 7002016,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4f55-543e-9a7a"
     },
     "detail": {
       "id": "corpus-4f55-543e-9a7a",
@@ -12333,7 +12333,7 @@
     },
     "story": [
       {
-        "id": "ming-shaowu-1646-guangzhou-enthronement",
+        "id": 3001494,
         "year": 1646,
         "date": "1646年十一月初五",
         "temporal": {
@@ -12400,16 +12400,16 @@
       3001494
     ]
   },
-  "corpus-987e-5143-955c": {
+  "7002017": {
     "profile": {
-      "id": "corpus-987e-5143-955c",
+      "id": 7002017,
       "name": "顾元镜",
       "period": "明",
       "identity": "绍武政权、南明、广州建都相关人物",
       "bio": "顾元镜参与“朱聿鐭在广州即位建绍武政权”等事件。",
       "arc": "1646年参与“朱聿鐭在广州即位建绍武政权”。",
-      "personId": 7002017,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-987e-5143-955c"
     },
     "detail": {
       "id": "corpus-987e-5143-955c",
@@ -12434,7 +12434,7 @@
     },
     "story": [
       {
-        "id": "ming-shaowu-1646-guangzhou-enthronement",
+        "id": 3001494,
         "year": 1646,
         "date": "1646年十一月初五",
         "temporal": {
@@ -12501,16 +12501,16 @@
       3001494
     ]
   },
-  "corpus-6731-7531-6994": {
+  "7002018": {
     "profile": {
-      "id": "corpus-6731-7531-6994",
+      "id": 7002018,
       "name": "朱由榔",
       "period": "明",
       "identity": "绍武政权、南明、广州建都相关人物",
       "bio": "朱由榔参与“朱聿鐭在广州即位建绍武政权”等事件。",
       "arc": "1646年参与“朱聿鐭在广州即位建绍武政权”。",
-      "personId": 7002018,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-7531-6994"
     },
     "detail": {
       "id": "corpus-6731-7531-6994",
@@ -12535,7 +12535,7 @@
     },
     "story": [
       {
-        "id": "ming-shaowu-1646-guangzhou-enthronement",
+        "id": 3001494,
         "year": 1646,
         "date": "1646年十一月初五",
         "temporal": {
@@ -12602,16 +12602,16 @@
       3001494
     ]
   },
-  "corpus-660e-6210-7956-6731-68e3": {
+  "7002019": {
     "profile": {
-      "id": "corpus-660e-6210-7956-6731-68e3",
+      "id": 7002019,
       "name": "明成祖朱棣",
       "period": "明",
       "identity": "明代地方行政、交阯治理、战后建置相关人物",
       "bio": "明成祖朱棣参与“明廷设置交阯布政司，改置郡县官署”等事件。",
       "arc": "1407年参与“明廷设置交阯布政司，改置郡县官署”。",
-      "personId": 7002019,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-6210-7956-6731-68e3"
     },
     "detail": {
       "id": "corpus-660e-6210-7956-6731-68e3",
@@ -12635,7 +12635,7 @@
     },
     "story": [
       {
-        "id": "ming-1407-jiaozhi-buzhengsi",
+        "id": 3001376,
         "year": 1407,
         "date": "1407年（明永乐五年）",
         "temporal": {
@@ -12693,16 +12693,16 @@
       3001376
     ]
   },
-  "corpus-5f20-8f85": {
+  "7002020": {
     "profile": {
-      "id": "corpus-5f20-8f85",
+      "id": 7002020,
       "name": "张辅",
       "period": "明",
       "identity": "明代地方行政、交阯治理、战后建置相关人物",
       "bio": "张辅参与“明廷设置交阯布政司，改置郡县官署”等事件。",
       "arc": "1407年参与“明廷设置交阯布政司，改置郡县官署”。",
-      "personId": 7002020,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f20-8f85"
     },
     "detail": {
       "id": "corpus-5f20-8f85",
@@ -12726,7 +12726,7 @@
     },
     "story": [
       {
-        "id": "ming-1406-jiaozhi-conquest",
+        "id": 3001374,
         "year": 1406,
         "date": "永乐四年七月—五年",
         "temporal": {
@@ -12773,7 +12773,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1407-jiaozhi-buzhengsi",
+        "id": 3001376,
         "year": 1407,
         "date": "1407年（明永乐五年）",
         "temporal": {
@@ -12836,16 +12836,16 @@
       3001376
     ]
   },
-  "corpus-9ec4-798f": {
+  "7002021": {
     "profile": {
-      "id": "corpus-9ec4-798f",
+      "id": 7002021,
       "name": "黄福",
       "period": "明",
       "identity": "明代地方行政、交阯治理、战后建置相关人物",
       "bio": "黄福参与“明廷设置交阯布政司，改置郡县官署”等事件。",
       "arc": "1407年参与“明廷设置交阯布政司，改置郡县官署”。",
-      "personId": 7002021,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9ec4-798f"
     },
     "detail": {
       "id": "corpus-9ec4-798f",
@@ -12869,7 +12869,7 @@
     },
     "story": [
       {
-        "id": "ming-1407-jiaozhi-buzhengsi",
+        "id": 3001376,
         "year": 1407,
         "date": "1407年（明永乐五年）",
         "temporal": {
@@ -12927,16 +12927,16 @@
       3001376
     ]
   },
-  "corpus-9648-6d3d": {
+  "7002022": {
     "profile": {
-      "id": "corpus-9648-6d3d",
+      "id": 7002022,
       "name": "陈洽",
       "period": "明",
       "identity": "明代地方行政、交阯治理、战后建置相关人物",
       "bio": "陈洽参与“明廷设置交阯布政司，改置郡县官署”等事件。",
       "arc": "1407年参与“明廷设置交阯布政司，改置郡县官署”。",
-      "personId": 7002022,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9648-6d3d"
     },
     "detail": {
       "id": "corpus-9648-6d3d",
@@ -12960,7 +12960,7 @@
     },
     "story": [
       {
-        "id": "ming-1407-jiaozhi-buzhengsi",
+        "id": 3001376,
         "year": 1407,
         "date": "1407年（明永乐五年）",
         "temporal": {
@@ -13018,16 +13018,16 @@
       3001376
     ]
   },
-  "corpus-5d07-796f-5e1d-6731-7531-68c0": {
+  "7002023": {
     "profile": {
-      "id": "corpus-5d07-796f-5e1d-6731-7531-68c0",
+      "id": 7002023,
       "name": "崇祯帝朱由检",
       "period": "明",
       "identity": "明末边防、司法政治、辽东军相关人物",
       "bio": "崇祯帝朱由检参与“崇祯帝逮捕袁崇焕，次年西市处决”等事件。",
       "arc": "1629年参与“崇祯帝逮捕袁崇焕，次年西市处决”。",
-      "personId": 7002023,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5d07-796f-5e1d-6731-7531-68c0"
     },
     "detail": {
       "id": "corpus-5d07-796f-5e1d-6731-7531-68c0",
@@ -13051,7 +13051,7 @@
     },
     "story": [
       {
-        "id": "ming-1629-yuan-chonghuan-arrested",
+        "id": 3001477,
         "year": 1629,
         "date": "1629年（明崇祯二年）",
         "temporal": {
@@ -13115,16 +13115,16 @@
       3001477
     ]
   },
-  "corpus-6bdb-6587-9f99": {
+  "7002024": {
     "profile": {
-      "id": "corpus-6bdb-6587-9f99",
+      "id": 7002024,
       "name": "毛文龙",
       "period": "明",
       "identity": "明末边防、司法政治、辽东军相关人物",
       "bio": "毛文龙参与“崇祯帝逮捕袁崇焕，次年西市处决”等事件。",
       "arc": "1629年参与“崇祯帝逮捕袁崇焕，次年西市处决”。",
-      "personId": 7002024,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6bdb-6587-9f99"
     },
     "detail": {
       "id": "corpus-6bdb-6587-9f99",
@@ -13148,7 +13148,7 @@
     },
     "story": [
       {
-        "id": "ming-1629-yuan-chonghuan-arrested",
+        "id": 3001477,
         "year": 1629,
         "date": "1629年（明崇祯二年）",
         "temporal": {
@@ -13212,16 +13212,16 @@
       3001477
     ]
   },
-  "corpus-660e-5ba3-5b97-6731-77bb-57fa": {
+  "7002025": {
     "profile": {
-      "id": "corpus-660e-5ba3-5b97-6731-77bb-57fa",
+      "id": 7002025,
       "name": "明宣宗朱瞻基",
       "period": "明",
       "identity": "汉王之乱、明宣宗、宗藩相关人物",
       "bio": "明宣宗朱瞻基参与“乐安围城与汉王伏罪”等事件。",
       "arc": "1426年参与“乐安围城与汉王伏罪”。",
-      "personId": 7002025,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-5ba3-5b97-6731-77bb-57fa"
     },
     "detail": {
       "id": "corpus-660e-5ba3-5b97-6731-77bb-57fa",
@@ -13257,16 +13257,16 @@
     ],
     "storyEventIds": []
   },
-  "corpus-6c49-738b-6731-9ad8-7166": {
+  "7002026": {
     "profile": {
-      "id": "corpus-6c49-738b-6731-9ad8-7166",
+      "id": 7002026,
       "name": "汉王朱高煦",
       "period": "明",
       "identity": "汉王之乱、明宣宗、宗藩相关人物",
       "bio": "汉王朱高煦参与“乐安围城与汉王伏罪”等事件。",
       "arc": "1426年参与“乐安围城与汉王伏罪”。",
-      "personId": 7002026,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6c49-738b-6731-9ad8-7166"
     },
     "detail": {
       "id": "corpus-6c49-738b-6731-9ad8-7166",
@@ -13302,16 +13302,16 @@
     ],
     "storyEventIds": []
   },
-  "corpus-660e-5baa-5b97-6731-89c1-6df1": {
+  "7002027": {
     "profile": {
-      "id": "corpus-660e-5baa-5b97-6731-89c1-6df1",
+      "id": 7002027,
       "name": "明宪宗朱见深",
       "period": "明",
       "identity": "荆襄流民、郧阳府、明代地方治理相关人物",
       "bio": "明宪宗朱见深参与“原杰抚治荆襄与郧阳建置”等事件。",
       "arc": "1476年参与“原杰抚治荆襄与郧阳建置”。",
-      "personId": 7002027,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-660e-5baa-5b97-6731-89c1-6df1"
     },
     "detail": {
       "id": "corpus-660e-5baa-5b97-6731-89c1-6df1",
@@ -13335,7 +13335,7 @@
     },
     "story": [
       {
-        "id": "ming-1476-yunyang-prefecture-registration",
+        "id": 3001413,
         "year": 1476,
         "date": "1476年",
         "temporal": {
@@ -13388,16 +13388,16 @@
       3001413
     ]
   },
-  "corpus-9879-5fe0": {
+  "7002028": {
     "profile": {
-      "id": "corpus-9879-5fe0",
+      "id": 7002028,
       "name": "项忠",
       "period": "明",
       "identity": "荆襄流民、郧阳府、明代地方治理相关人物",
       "bio": "项忠参与“原杰抚治荆襄与郧阳建置”等事件。",
       "arc": "1476年参与“原杰抚治荆襄与郧阳建置”。",
-      "personId": 7002028,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9879-5fe0"
     },
     "detail": {
       "id": "corpus-9879-5fe0",
@@ -13421,7 +13421,7 @@
     },
     "story": [
       {
-        "id": "ming-1476-yunyang-prefecture-registration",
+        "id": 3001413,
         "year": 1476,
         "date": "1476年",
         "temporal": {
@@ -13474,16 +13474,16 @@
       3001413
     ]
   },
-  "corpus-539f-6770": {
+  "7002029": {
     "profile": {
-      "id": "corpus-539f-6770",
+      "id": 7002029,
       "name": "原杰",
       "period": "明",
       "identity": "荆襄流民、郧阳府、明代地方治理相关人物",
       "bio": "原杰参与“原杰抚治荆襄与郧阳建置”等事件。",
       "arc": "1476年参与“原杰抚治荆襄与郧阳建置”。",
-      "personId": 7002029,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-539f-6770"
     },
     "detail": {
       "id": "corpus-539f-6770",
@@ -13507,7 +13507,7 @@
     },
     "story": [
       {
-        "id": "ming-1476-yunyang-prefecture-registration",
+        "id": 3001413,
         "year": 1476,
         "date": "1476年",
         "temporal": {
@@ -13560,16 +13560,16 @@
       3001413
     ]
   },
-  "corpus-84dd-7389": {
+  "7002030": {
     "profile": {
-      "id": "corpus-84dd-7389",
+      "id": 7002030,
       "name": "蓝玉",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "蓝玉参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002030,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-84dd-7389"
     },
     "detail": {
       "id": "corpus-84dd-7389",
@@ -13593,7 +13593,7 @@
     },
     "story": [
       {
-        "id": "ming-1381-yunnan",
+        "id": 3001361,
         "year": 1381,
         "date": "洪武十四年九月—十五年闰二月",
         "temporal": {
@@ -13633,7 +13633,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1387-冯胜征纳哈出",
+        "id": 3001364,
         "year": 1387,
         "date": "洪武二十年正月—九月",
         "temporal": {
@@ -13671,7 +13671,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1382-buyr-lake",
+        "id": 3001362,
         "year": 1388,
         "date": "洪武二十一年四月丙辰",
         "temporal": {
@@ -13709,7 +13709,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -13807,16 +13807,16 @@
       3001367
     ]
   },
-  "corpus-848b-74db": {
+  "7002031": {
     "profile": {
-      "id": "corpus-848b-74db",
+      "id": 7002031,
       "name": "蒋瓛",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "蒋瓛参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002031,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-848b-74db"
     },
     "detail": {
       "id": "corpus-848b-74db",
@@ -13840,7 +13840,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -13923,16 +13923,16 @@
       3001367
     ]
   },
-  "corpus-5f20-7ffc": {
+  "7002032": {
     "profile": {
-      "id": "corpus-5f20-7ffc",
+      "id": 7002032,
       "name": "张翼",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "张翼参与“蒋瓛告发蓝玉并引发大狱”、“戚继光在台州九战击退倭寇”等事件。",
       "arc": "从1393年的“蒋瓛告发蓝玉并引发大狱”延伸到1561年的“戚继光在台州九战击退倭寇”。",
-      "personId": 7002032,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f20-7ffc"
     },
     "detail": {
       "id": "corpus-5f20-7ffc",
@@ -13962,7 +13962,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -14006,7 +14006,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1561-qi-jiguang-taizhou-campaign",
+        "id": 3001441,
         "year": 1561,
         "date": "嘉靖四十年五月至六月（1561年）",
         "temporal": {
@@ -14088,16 +14088,16 @@
       3001441
     ]
   },
-  "corpus-9648-6853": {
+  "7002033": {
     "profile": {
-      "id": "corpus-9648-6853",
+      "id": 7002033,
       "name": "陈桓",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "陈桓参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002033,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9648-6853"
     },
     "detail": {
       "id": "corpus-9648-6853",
@@ -14121,7 +14121,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -14204,16 +14204,16 @@
       3001367
     ]
   },
-  "corpus-66f9-9707": {
+  "7002034": {
     "profile": {
-      "id": "corpus-66f9-9707",
+      "id": 7002034,
       "name": "曹震",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "曹震参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002034,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-66f9-9707"
     },
     "detail": {
       "id": "corpus-66f9-9707",
@@ -14237,7 +14237,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -14320,16 +14320,16 @@
       3001367
     ]
   },
-  "corpus-6731-5bff": {
+  "7002035": {
     "profile": {
-      "id": "corpus-6731-5bff",
+      "id": 7002035,
       "name": "朱寿",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "朱寿参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002035,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-5bff"
     },
     "detail": {
       "id": "corpus-6731-5bff",
@@ -14353,7 +14353,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -14436,16 +14436,16 @@
       3001367
     ]
   },
-  "corpus-4f55-8363": {
+  "7002036": {
     "profile": {
-      "id": "corpus-4f55-8363",
+      "id": 7002036,
       "name": "何荣",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "何荣参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002036,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4f55-8363"
     },
     "detail": {
       "id": "corpus-4f55-8363",
@@ -14469,7 +14469,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -14552,16 +14552,16 @@
       3001367
     ]
   },
-  "corpus-8a79-5fbd": {
+  "7002037": {
     "profile": {
-      "id": "corpus-8a79-5fbd",
+      "id": 7002037,
       "name": "詹徽",
       "period": "明",
       "identity": "蓝玉案、功臣清洗、皇权监察相关人物",
       "bio": "詹徽参与“蒋瓛告发蓝玉并引发大狱”等事件。",
       "arc": "1393年参与“蒋瓛告发蓝玉并引发大狱”。",
-      "personId": 7002037,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8a79-5fbd"
     },
     "detail": {
       "id": "corpus-8a79-5fbd",
@@ -14585,7 +14585,7 @@
     },
     "story": [
       {
-        "id": "ming-1393-blue-jade-case",
+        "id": 3001367,
         "year": 1393,
         "date": "洪武二十六年正月乙酉至二月（1393年）",
         "temporal": {
@@ -14668,16 +14668,16 @@
       3001367
     ]
   },
-  "corpus-5218-6c5f": {
+  "7002038": {
     "profile": {
-      "id": "corpus-5218-6c5f",
+      "id": 7002038,
       "name": "刘江",
       "period": "明",
       "identity": "北征瓦剌、火器作战、边境攻防相关人物",
       "bio": "刘江参与“朱棣在忽兰忽失温击败马哈木”等事件。",
       "arc": "1414年参与“朱棣在忽兰忽失温击败马哈木”。",
-      "personId": 7002038,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5218-6c5f"
     },
     "detail": {
       "id": "corpus-5218-6c5f",
@@ -14701,7 +14701,7 @@
     },
     "story": [
       {
-        "id": "ming-1414-kalgan-oirat-campaign",
+        "id": 3001380,
         "year": 1414,
         "date": "永乐十二年六月戊申（1414年）",
         "temporal": {
@@ -14765,16 +14765,16 @@
       3001380
     ]
   },
-  "corpus-9a6c-54c8-6728": {
+  "7002039": {
     "profile": {
-      "id": "corpus-9a6c-54c8-6728",
+      "id": 7002039,
       "name": "马哈木",
       "period": "明",
       "identity": "北征瓦剌、火器作战、边境攻防相关人物",
       "bio": "马哈木参与“朱棣在忽兰忽失温击败马哈木”等事件。",
       "arc": "1414年参与“朱棣在忽兰忽失温击败马哈木”。",
-      "personId": 7002039,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9a6c-54c8-6728"
     },
     "detail": {
       "id": "corpus-9a6c-54c8-6728",
@@ -14798,7 +14798,7 @@
     },
     "story": [
       {
-        "id": "ming-1414-kalgan-oirat-campaign",
+        "id": 3001380,
         "year": 1414,
         "date": "永乐十二年六月戊申（1414年）",
         "temporal": {
@@ -14862,16 +14862,16 @@
       3001380
     ]
   },
-  "corpus-8131-91cc-535c": {
+  "7002040": {
     "profile": {
-      "id": "corpus-8131-91cc-535c",
+      "id": 7002040,
       "name": "脱里卜",
       "period": "明",
       "identity": "北征瓦剌、火器作战、边境攻防相关人物",
       "bio": "脱里卜参与“朱棣在忽兰忽失温击败马哈木”等事件。",
       "arc": "1414年参与“朱棣在忽兰忽失温击败马哈木”。",
-      "personId": 7002040,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8131-91cc-535c"
     },
     "detail": {
       "id": "corpus-8131-91cc-535c",
@@ -14895,7 +14895,7 @@
     },
     "story": [
       {
-        "id": "ming-1414-kalgan-oirat-campaign",
+        "id": 3001380,
         "year": 1414,
         "date": "永乐十二年六月戊申（1414年）",
         "temporal": {
@@ -14959,16 +14959,16 @@
       3001380
     ]
   },
-  "corpus-628a-79c3-5b5b-7f57": {
+  "7002041": {
     "profile": {
-      "id": "corpus-628a-79c3-5b5b-7f57",
+      "id": 7002041,
       "name": "把秃孛罗",
       "period": "明",
       "identity": "北征瓦剌、火器作战、边境攻防相关人物",
       "bio": "把秃孛罗参与“朱棣在忽兰忽失温击败马哈木”等事件。",
       "arc": "1414年参与“朱棣在忽兰忽失温击败马哈木”。",
-      "personId": 7002041,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-628a-79c3-5b5b-7f57"
     },
     "detail": {
       "id": "corpus-628a-79c3-5b5b-7f57",
@@ -14992,7 +14992,7 @@
     },
     "story": [
       {
-        "id": "ming-1414-kalgan-oirat-campaign",
+        "id": 3001380,
         "year": 1414,
         "date": "永乐十二年六月戊申（1414年）",
         "temporal": {
@@ -15056,16 +15056,16 @@
       3001380
     ]
   },
-  "corpus-5510-8d5b-513f": {
+  "7002042": {
     "profile": {
-      "id": "corpus-5510-8d5b-513f",
+      "id": 7002042,
       "name": "唐赛儿",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "唐赛儿参与“唐赛儿据卸石栅寨抗拒明军”等事件。",
       "arc": "1420年参与“唐赛儿据卸石栅寨抗拒明军”。",
-      "personId": 7002042,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5510-8d5b-513f"
     },
     "detail": {
       "id": "corpus-5510-8d5b-513f",
@@ -15089,7 +15089,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -15164,16 +15164,16 @@
       3001383
     ]
   },
-  "corpus-6797-4e09": {
+  "7002043": {
     "profile": {
-      "id": "corpus-6797-4e09",
+      "id": 7002043,
       "name": "林三",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "林三参与“唐赛儿据卸石栅寨抗拒明军”等事件。",
       "arc": "1420年参与“唐赛儿据卸石栅寨抗拒明军”。",
-      "personId": 7002043,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6797-4e09"
     },
     "detail": {
       "id": "corpus-6797-4e09",
@@ -15197,7 +15197,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -15272,16 +15272,16 @@
       3001383
     ]
   },
-  "corpus-8463-5f66-6772": {
+  "7002044": {
     "profile": {
-      "id": "corpus-8463-5f66-6772",
+      "id": 7002044,
       "name": "董彦杲",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "董彦杲参与“唐赛儿据卸石栅寨抗拒明军”等事件。",
       "arc": "1420年参与“唐赛儿据卸石栅寨抗拒明军”。",
-      "personId": 7002044,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8463-5f66-6772"
     },
     "detail": {
       "id": "corpus-8463-5f66-6772",
@@ -15305,7 +15305,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -15380,16 +15380,16 @@
       3001383
     ]
   },
-  "corpus-9ad8-51e4": {
+  "7002045": {
     "profile": {
-      "id": "corpus-9ad8-51e4",
+      "id": 7002045,
       "name": "高凤",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "高凤参与“唐赛儿据卸石栅寨抗拒明军”等事件。",
       "arc": "1420年参与“唐赛儿据卸石栅寨抗拒明军”。",
-      "personId": 7002045,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9ad8-51e4"
     },
     "detail": {
       "id": "corpus-9ad8-51e4",
@@ -15413,7 +15413,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -15488,16 +15488,16 @@
       3001383
     ]
   },
-  "corpus-5218-5fe0": {
+  "7002046": {
     "profile": {
-      "id": "corpus-5218-5fe0",
+      "id": 7002046,
       "name": "刘忠",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "刘忠参与“唐赛儿据卸石栅寨抗拒明军”等事件。",
       "arc": "1420年参与“唐赛儿据卸石栅寨抗拒明军”。",
-      "personId": 7002046,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5218-5fe0"
     },
     "detail": {
       "id": "corpus-5218-5fe0",
@@ -15521,7 +15521,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -15596,16 +15596,16 @@
       3001383
     ]
   },
-  "corpus-5218-4fca": {
+  "7002047": {
     "profile": {
-      "id": "corpus-5218-4fca",
+      "id": 7002047,
       "name": "刘俊",
       "period": "明",
       "identity": "民变、山寨攻防、宗教聚众相关人物",
       "bio": "刘俊参与“唐赛儿据卸石栅寨抗拒明军”等事件。",
       "arc": "1420年参与“唐赛儿据卸石栅寨抗拒明军”。",
-      "personId": 7002047,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5218-4fca"
     },
     "detail": {
       "id": "corpus-5218-4fca",
@@ -15629,7 +15629,7 @@
     },
     "story": [
       {
-        "id": "ming-1420-tang-saier-rebellion",
+        "id": 3001383,
         "year": 1420,
         "date": "永乐十八年二月己酉至三月辛巳（1420年）",
         "temporal": {
@@ -15704,16 +15704,16 @@
       3001383
     ]
   },
-  "corpus-66f9-94a6": {
+  "7002048": {
     "profile": {
-      "id": "corpus-66f9-94a6",
+      "id": 7002048,
       "name": "曹钦",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "曹钦参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002048,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-66f9-94a6"
     },
     "detail": {
       "id": "corpus-66f9-94a6",
@@ -15737,7 +15737,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -15811,16 +15811,16 @@
       3001408
     ]
   },
-  "corpus-66f9-5409-7965": {
+  "7002049": {
     "profile": {
-      "id": "corpus-66f9-5409-7965",
+      "id": 7002049,
       "name": "曹吉祥",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "曹吉祥参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002049,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-66f9-5409-7965"
     },
     "detail": {
       "id": "corpus-66f9-5409-7965",
@@ -15844,7 +15844,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -15918,16 +15918,16 @@
       3001408
     ]
   },
-  "corpus-5434-747e": {
+  "7002050": {
     "profile": {
-      "id": "corpus-5434-747e",
+      "id": 7002050,
       "name": "吴瑾",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "吴瑾参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002050,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5434-747e"
     },
     "detail": {
       "id": "corpus-5434-747e",
@@ -15951,7 +15951,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -16025,16 +16025,16 @@
       3001408
     ]
   },
-  "corpus-5bc7-6df1": {
+  "7002051": {
     "profile": {
-      "id": "corpus-5bc7-6df1",
+      "id": 7002051,
       "name": "寇深",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "寇深参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002051,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5bc7-6df1"
     },
     "detail": {
       "id": "corpus-5bc7-6df1",
@@ -16058,7 +16058,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -16132,16 +16132,16 @@
       3001408
     ]
   },
-  "corpus-5b59-9557": {
+  "7002052": {
     "profile": {
-      "id": "corpus-5b59-9557",
+      "id": 7002052,
       "name": "孙镗",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "孙镗参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002052,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5b59-9557"
     },
     "detail": {
       "id": "corpus-5b59-9557",
@@ -16165,7 +16165,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -16239,16 +16239,16 @@
       3001408
     ]
   },
-  "corpus-9a6c-6602": {
+  "7002053": {
     "profile": {
-      "id": "corpus-9a6c-6602",
+      "id": 7002053,
       "name": "马昂",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "马昂参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002053,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9a6c-6602"
     },
     "detail": {
       "id": "corpus-9a6c-6602",
@@ -16272,7 +16272,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -16346,16 +16346,16 @@
       3001408
     ]
   },
-  "corpus-6731-82f1": {
+  "7002054": {
     "profile": {
-      "id": "corpus-6731-82f1",
+      "id": 7002054,
       "name": "朱英",
       "period": "明",
       "identity": "京师兵变、禁军整顿、宦官旧党相关人物",
       "bio": "朱英参与“曹钦在北京举兵攻夺诸门”等事件。",
       "arc": "1461年参与“曹钦在北京举兵攻夺诸门”。",
-      "personId": 7002054,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-82f1"
     },
     "detail": {
       "id": "corpus-6731-82f1",
@@ -16379,7 +16379,7 @@
     },
     "story": [
       {
-        "id": "ming-1461-cao-qin-mutiny",
+        "id": 3001408,
         "year": 1461,
         "date": "天顺五年七月（1461年）",
         "temporal": {
@@ -16453,16 +16453,16 @@
       3001408
     ]
   },
-  "corpus-6731-5bd8-9407": {
+  "7002055": {
     "profile": {
-      "id": "corpus-6731-5bd8-9407",
+      "id": 7002055,
       "name": "朱寘鐇",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "朱寘鐇参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002055,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-5bd8-9407"
     },
     "detail": {
       "id": "corpus-6731-5bd8-9407",
@@ -16486,7 +16486,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -16565,16 +16565,16 @@
       3001423
     ]
   },
-  "corpus-5b89-60df-5b66": {
+  "7002056": {
     "profile": {
-      "id": "corpus-5b89-60df-5b66",
+      "id": 7002056,
       "name": "安惟学",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "安惟学参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002056,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5b89-60df-5b66"
     },
     "detail": {
       "id": "corpus-5b89-60df-5b66",
@@ -16598,7 +16598,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -16677,16 +16677,16 @@
       3001423
     ]
   },
-  "corpus-59dc-6c49": {
+  "7002057": {
     "profile": {
-      "id": "corpus-59dc-6c49",
+      "id": 7002057,
       "name": "姜汉",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "姜汉参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002057,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-59dc-6c49"
     },
     "detail": {
       "id": "corpus-59dc-6c49",
@@ -16710,7 +16710,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -16789,16 +16789,16 @@
       3001423
     ]
   },
-  "corpus-6768-4e00-6e05": {
+  "7002058": {
     "profile": {
-      "id": "corpus-6768-4e00-6e05",
+      "id": 7002058,
       "name": "杨一清",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "杨一清参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002058,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6768-4e00-6e05"
     },
     "detail": {
       "id": "corpus-6768-4e00-6e05",
@@ -16822,7 +16822,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -16901,16 +16901,16 @@
       3001423
     ]
   },
-  "corpus-4ec7-94ba": {
+  "7002059": {
     "profile": {
-      "id": "corpus-4ec7-94ba",
+      "id": 7002059,
       "name": "仇钺",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "仇钺参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002059,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4ec7-94ba"
     },
     "detail": {
       "id": "corpus-4ec7-94ba",
@@ -16934,7 +16934,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -17013,16 +17013,16 @@
       3001423
     ]
   },
-  "corpus-4f55-9526": {
+  "7002060": {
     "profile": {
-      "id": "corpus-4f55-9526",
+      "id": 7002060,
       "name": "何锦",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "何锦参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002060,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4f55-9526"
     },
     "detail": {
       "id": "corpus-4f55-9526",
@@ -17046,7 +17046,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -17125,16 +17125,16 @@
       3001423
     ]
   },
-  "corpus-5468-6602": {
+  "7002061": {
     "profile": {
-      "id": "corpus-5468-6602",
+      "id": 7002061,
       "name": "周昂",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "周昂参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002061,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5468-6602"
     },
     "detail": {
       "id": "corpus-5468-6602",
@@ -17158,7 +17158,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -17237,16 +17237,16 @@
       3001423
     ]
   },
-  "corpus-4e01-5e7f": {
+  "7002062": {
     "profile": {
-      "id": "corpus-4e01-5e7f",
+      "id": 7002062,
       "name": "丁广",
       "period": "明",
       "identity": "宗室兵变、宁夏军镇、分化平叛相关人物",
       "bio": "丁广参与“安化王寘鐇杀官起兵于宁夏”等事件。",
       "arc": "1510年参与“安化王寘鐇杀官起兵于宁夏”。",
-      "personId": 7002062,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4e01-5e7f"
     },
     "detail": {
       "id": "corpus-4e01-5e7f",
@@ -17270,7 +17270,7 @@
     },
     "story": [
       {
-        "id": "ming-1510-an-hua-prince-rebellion",
+        "id": 3001423,
         "year": 1510,
         "date": "正德五年四月庚寅至丙午（1510年）",
         "temporal": {
@@ -17349,16 +17349,16 @@
       3001423
     ]
   },
-  "corpus-6731-7389": {
+  "7002063": {
     "profile": {
-      "id": "corpus-6731-7389",
+      "id": 7002063,
       "name": "朱玉",
       "period": "明",
       "identity": "抗倭、义乌兵、浙东战役相关人物",
       "bio": "朱玉参与“戚继光在台州九战击退倭寇”等事件。",
       "arc": "1561年参与“戚继光在台州九战击退倭寇”。",
-      "personId": 7002063,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-7389"
     },
     "detail": {
       "id": "corpus-6731-7389",
@@ -17382,7 +17382,7 @@
     },
     "story": [
       {
-        "id": "ming-1561-qi-jiguang-taizhou-campaign",
+        "id": 3001441,
         "year": 1561,
         "date": "嘉靖四十年五月至六月（1561年）",
         "temporal": {
@@ -17443,16 +17443,16 @@
       3001441
     ]
   },
-  "corpus-5510-5c27-81e3": {
+  "7002064": {
     "profile": {
-      "id": "corpus-5510-5c27-81e3",
+      "id": 7002064,
       "name": "唐尧臣",
       "period": "明",
       "identity": "抗倭、义乌兵、浙东战役相关人物",
       "bio": "唐尧臣参与“戚继光在台州九战击退倭寇”等事件。",
       "arc": "1561年参与“戚继光在台州九战击退倭寇”。",
-      "personId": 7002064,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5510-5c27-81e3"
     },
     "detail": {
       "id": "corpus-5510-5c27-81e3",
@@ -17476,7 +17476,7 @@
     },
     "story": [
       {
-        "id": "ming-1561-qi-jiguang-taizhou-campaign",
+        "id": 3001441,
         "year": 1561,
         "date": "嘉靖四十年五月至六月（1561年）",
         "temporal": {
@@ -17537,16 +17537,16 @@
       3001441
     ]
   },
-  "corpus-718a-5ef7-5f3c": {
+  "7002065": {
     "profile": {
-      "id": "corpus-718a-5ef7-5f3c",
+      "id": 7002065,
       "name": "熊廷弼",
       "period": "明",
       "identity": "后金扩张、辽东战局、城防失守相关人物",
       "bio": "熊廷弼参与“后金攻陷沈阳辽阳袁应泰自尽”等事件。",
       "arc": "1621年参与“后金攻陷沈阳辽阳袁应泰自尽”。",
-      "personId": 7002065,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-718a-5ef7-5f3c"
     },
     "detail": {
       "id": "corpus-718a-5ef7-5f3c",
@@ -17570,7 +17570,7 @@
     },
     "story": [
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -17620,7 +17620,7 @@
         ]
       },
       {
-        "id": "ming-1622-guangning",
+        "id": 3001471,
         "year": 1622,
         "date": "明天启二年（1622年）正月",
         "temporal": {
@@ -17699,16 +17699,16 @@
       3001471
     ]
   },
-  "corpus-8881-5e94-6cf0": {
+  "7002066": {
     "profile": {
-      "id": "corpus-8881-5e94-6cf0",
+      "id": 7002066,
       "name": "袁应泰",
       "period": "明",
       "identity": "后金扩张、辽东战局、城防失守相关人物",
       "bio": "袁应泰参与“后金攻陷沈阳辽阳袁应泰自尽”等事件。",
       "arc": "1621年参与“后金攻陷沈阳辽阳袁应泰自尽”。",
-      "personId": 7002066,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8881-5e94-6cf0"
     },
     "detail": {
       "id": "corpus-8881-5e94-6cf0",
@@ -17732,7 +17732,7 @@
     },
     "story": [
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -17813,16 +17813,16 @@
       3001470
     ]
   },
-  "corpus-8d3a-4e16-8d24": {
+  "7002067": {
     "profile": {
-      "id": "corpus-8d3a-4e16-8d24",
+      "id": 7002067,
       "name": "贺世贤",
       "period": "明",
       "identity": "后金扩张、辽东战局、城防失守相关人物",
       "bio": "贺世贤参与“后金攻陷沈阳辽阳袁应泰自尽”等事件。",
       "arc": "1621年参与“后金攻陷沈阳辽阳袁应泰自尽”。",
-      "personId": 7002067,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-8d3a-4e16-8d24"
     },
     "detail": {
       "id": "corpus-8d3a-4e16-8d24",
@@ -17846,7 +17846,7 @@
     },
     "story": [
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -17927,16 +17927,16 @@
       3001470
     ]
   },
-  "corpus-5c24-4e16-529f": {
+  "7002068": {
     "profile": {
-      "id": "corpus-5c24-4e16-529f",
+      "id": 7002068,
       "name": "尤世功",
       "period": "明",
       "identity": "后金扩张、辽东战局、城防失守相关人物",
       "bio": "尤世功参与“后金攻陷沈阳辽阳袁应泰自尽”等事件。",
       "arc": "1621年参与“后金攻陷沈阳辽阳袁应泰自尽”。",
-      "personId": 7002068,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5c24-4e16-529f"
     },
     "detail": {
       "id": "corpus-5c24-4e16-529f",
@@ -17960,7 +17960,7 @@
     },
     "story": [
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -18041,16 +18041,16 @@
       3001470
     ]
   },
-  "corpus-5f20-94e8": {
+  "7002069": {
     "profile": {
-      "id": "corpus-5f20-94e8",
+      "id": 7002069,
       "name": "张铨",
       "period": "明",
       "identity": "后金扩张、辽东战局、城防失守相关人物",
       "bio": "张铨参与“后金攻陷沈阳辽阳袁应泰自尽”等事件。",
       "arc": "1621年参与“后金攻陷沈阳辽阳袁应泰自尽”。",
-      "personId": 7002069,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5f20-94e8"
     },
     "detail": {
       "id": "corpus-5f20-94e8",
@@ -18074,7 +18074,7 @@
     },
     "story": [
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -18155,16 +18155,16 @@
       3001470
     ]
   },
-  "corpus-4f55-5ef7-9b41": {
+  "7002070": {
     "profile": {
-      "id": "corpus-4f55-5ef7-9b41",
+      "id": 7002070,
       "name": "何廷魁",
       "period": "明",
       "identity": "后金扩张、辽东战局、城防失守相关人物",
       "bio": "何廷魁参与“后金攻陷沈阳辽阳袁应泰自尽”等事件。",
       "arc": "1621年参与“后金攻陷沈阳辽阳袁应泰自尽”。",
-      "personId": 7002070,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4f55-5ef7-9b41"
     },
     "detail": {
       "id": "corpus-4f55-5ef7-9b41",
@@ -18188,7 +18188,7 @@
     },
     "story": [
       {
-        "id": "ming-1621-shenyang-liaoyang-fall",
+        "id": 3001470,
         "year": 1621,
         "date": "天启元年三月至四月（1621年）",
         "temporal": {
@@ -18269,16 +18269,16 @@
       3001470
     ]
   },
-  "corpus-6731-5b58-67a2": {
+  "7002071": {
     "profile": {
-      "id": "corpus-6731-5b58-67a2",
+      "id": 7002071,
       "name": "朱存枢",
       "period": "明",
       "identity": "农民军建政、西安失守、明末关中相关人物",
       "bio": "朱存枢参与“李自成攻占西安并控制秦王府”等事件。",
       "arc": "1643年参与“李自成攻占西安并控制秦王府”。",
-      "personId": 7002071,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6731-5b58-67a2"
     },
     "detail": {
       "id": "corpus-6731-5b58-67a2",
@@ -18302,7 +18302,7 @@
     },
     "story": [
       {
-        "id": "ming-1643-li-zicheng-xianyang-capture",
+        "id": 3001484,
         "year": 1643,
         "date": "崇祯十六年十月壬申（1643年）",
         "temporal": {
@@ -18371,16 +18371,16 @@
       3001484
     ]
   },
-  "corpus-51af-5e08-5b54": {
+  "7002072": {
     "profile": {
-      "id": "corpus-51af-5e08-5b54",
+      "id": 7002072,
       "name": "冯师孔",
       "period": "明",
       "identity": "农民军建政、西安失守、明末关中相关人物",
       "bio": "冯师孔参与“李自成攻占西安并控制秦王府”等事件。",
       "arc": "1643年参与“李自成攻占西安并控制秦王府”。",
-      "personId": 7002072,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-51af-5e08-5b54"
     },
     "detail": {
       "id": "corpus-51af-5e08-5b54",
@@ -18404,7 +18404,7 @@
     },
     "story": [
       {
-        "id": "ming-1643-li-zicheng-xianyang-capture",
+        "id": 3001484,
         "year": 1643,
         "date": "崇祯十六年十月壬申（1643年）",
         "temporal": {
@@ -18473,16 +18473,16 @@
       3001484
     ]
   },
-  "corpus-9ec4-4339": {
+  "7002073": {
     "profile": {
-      "id": "corpus-9ec4-4339",
+      "id": 7002073,
       "name": "黄䌹",
       "period": "明",
       "identity": "农民军建政、西安失守、明末关中相关人物",
       "bio": "黄䌹参与“李自成攻占西安并控制秦王府”等事件。",
       "arc": "1643年参与“李自成攻占西安并控制秦王府”。",
-      "personId": 7002073,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-9ec4-4339"
     },
     "detail": {
       "id": "corpus-9ec4-4339",
@@ -18506,7 +18506,7 @@
     },
     "story": [
       {
-        "id": "ming-1643-li-zicheng-xianyang-capture",
+        "id": 3001484,
         "year": 1643,
         "date": "崇祯十六年十月壬申（1643年）",
         "temporal": {
@@ -18575,16 +18575,16 @@
       3001484
     ]
   },
-  "corpus-725b-91d1-661f": {
+  "7002074": {
     "profile": {
-      "id": "corpus-725b-91d1-661f",
+      "id": 7002074,
       "name": "牛金星",
       "period": "明",
       "identity": "农民军建政、西安失守、明末关中相关人物",
       "bio": "牛金星参与“李自成攻占西安并控制秦王府”等事件。",
       "arc": "1643年参与“李自成攻占西安并控制秦王府”。",
-      "personId": 7002074,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-725b-91d1-661f"
     },
     "detail": {
       "id": "corpus-725b-91d1-661f",
@@ -18608,7 +18608,7 @@
     },
     "story": [
       {
-        "id": "ming-1643-li-zicheng-xianyang-capture",
+        "id": 3001484,
         "year": 1643,
         "date": "崇祯十六年十月壬申（1643年）",
         "temporal": {
@@ -18677,16 +18677,16 @@
       3001484
     ]
   },
-  "corpus-5510-65f6-660e": {
+  "7002075": {
     "profile": {
-      "id": "corpus-5510-65f6-660e",
+      "id": 7002075,
       "name": "唐时明",
       "period": "明",
       "identity": "农民军建政、西安失守、明末关中相关人物",
       "bio": "唐时明参与“李自成攻占西安并控制秦王府”等事件。",
       "arc": "1643年参与“李自成攻占西安并控制秦王府”。",
-      "personId": 7002075,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5510-65f6-660e"
     },
     "detail": {
       "id": "corpus-5510-65f6-660e",
@@ -18710,7 +18710,7 @@
     },
     "story": [
       {
-        "id": "ming-1643-li-zicheng-xianyang-capture",
+        "id": 3001484,
         "year": 1643,
         "date": "崇祯十六年十月壬申（1643年）",
         "temporal": {
@@ -18779,16 +18779,16 @@
       3001484
     ]
   },
-  "corpus-53f2-53ef-6cd5": {
+  "7002076": {
     "profile": {
-      "id": "corpus-53f2-53ef-6cd5",
+      "id": 7002076,
       "name": "史可法",
       "period": "明",
       "identity": "南明抗清、扬州守城、弘光政权相关人物",
       "bio": "史可法参与“多铎攻陷扬州并杀史可法”等事件。",
       "arc": "1645年参与“多铎攻陷扬州并杀史可法”。",
-      "personId": 7002076,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-53f2-53ef-6cd5"
     },
     "detail": {
       "id": "corpus-53f2-53ef-6cd5",
@@ -18812,7 +18812,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-yangzhou-fall-shi-kefa",
+        "id": 3001491,
         "year": 1645,
         "date": "弘光元年四月二十四日至二十五日（1645年）",
         "temporal": {
@@ -18881,16 +18881,16 @@
       3001491
     ]
   },
-  "corpus-5218-8087-57fa": {
+  "7002077": {
     "profile": {
-      "id": "corpus-5218-8087-57fa",
+      "id": 7002077,
       "name": "刘肇基",
       "period": "明",
       "identity": "南明抗清、扬州守城、弘光政权相关人物",
       "bio": "刘肇基参与“多铎攻陷扬州并杀史可法”等事件。",
       "arc": "1645年参与“多铎攻陷扬州并杀史可法”。",
-      "personId": 7002077,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-5218-8087-57fa"
     },
     "detail": {
       "id": "corpus-5218-8087-57fa",
@@ -18914,7 +18914,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-yangzhou-fall-shi-kefa",
+        "id": 3001491,
         "year": 1645,
         "date": "弘光元年四月二十四日至二十五日（1645年）",
         "temporal": {
@@ -18983,16 +18983,16 @@
       3001491
     ]
   },
-  "corpus-56fe-8d56": {
+  "7002078": {
     "profile": {
-      "id": "corpus-56fe-8d56",
+      "id": 7002078,
       "name": "图赖",
       "period": "明",
       "identity": "南明抗清、扬州守城、弘光政权相关人物",
       "bio": "图赖参与“多铎攻陷扬州并杀史可法”等事件。",
       "arc": "1645年参与“多铎攻陷扬州并杀史可法”。",
-      "personId": 7002078,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-56fe-8d56"
     },
     "detail": {
       "id": "corpus-56fe-8d56",
@@ -19016,7 +19016,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-yangzhou-fall-shi-kefa",
+        "id": 3001491,
         "year": 1645,
         "date": "弘光元年四月二十四日至二十五日（1645年）",
         "temporal": {
@@ -19085,16 +19085,16 @@
       3001491
     ]
   },
-  "corpus-62dc-97f3-56fe": {
+  "7002079": {
     "profile": {
-      "id": "corpus-62dc-97f3-56fe",
+      "id": 7002079,
       "name": "拜音图",
       "period": "明",
       "identity": "南明抗清、扬州守城、弘光政权相关人物",
       "bio": "拜音图参与“多铎攻陷扬州并杀史可法”等事件。",
       "arc": "1645年参与“多铎攻陷扬州并杀史可法”。",
-      "personId": 7002079,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-62dc-97f3-56fe"
     },
     "detail": {
       "id": "corpus-62dc-97f3-56fe",
@@ -19118,7 +19118,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-yangzhou-fall-shi-kefa",
+        "id": 3001491,
         "year": 1645,
         "date": "弘光元年四月二十四日至二十五日（1645年）",
         "temporal": {
@@ -19187,16 +19187,16 @@
       3001491
     ]
   },
-  "corpus-963f-5c71": {
+  "7002080": {
     "profile": {
-      "id": "corpus-963f-5c71",
+      "id": 7002080,
       "name": "阿山",
       "period": "明",
       "identity": "南明抗清、扬州守城、弘光政权相关人物",
       "bio": "阿山参与“多铎攻陷扬州并杀史可法”等事件。",
       "arc": "1645年参与“多铎攻陷扬州并杀史可法”。",
-      "personId": 7002080,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-963f-5c71"
     },
     "detail": {
       "id": "corpus-963f-5c71",
@@ -19220,7 +19220,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-yangzhou-fall-shi-kefa",
+        "id": 3001491,
         "year": 1645,
         "date": "弘光元年四月二十四日至二十五日（1645年）",
         "temporal": {
@@ -19289,16 +19289,16 @@
       3001491
     ]
   },
-  "corpus-90d1-6210-529f": {
+  "7002081": {
     "profile": {
-      "id": "corpus-90d1-6210-529f",
+      "id": 7002081,
       "name": "郑成功",
       "period": "明",
       "identity": "郑氏入台、海上攻城、南明遗民政权相关人物",
       "bio": "郑成功参与“郑成功登陆鹿耳门并围困台湾城”等事件。",
       "arc": "1661年参与“郑成功登陆鹿耳门并围困台湾城”。",
-      "personId": 7002081,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-90d1-6210-529f"
     },
     "detail": {
       "id": "corpus-90d1-6210-529f",
@@ -19322,7 +19322,7 @@
     },
     "story": [
       {
-        "id": "ming-1661-zheng-chenggong-taiwan-siege",
+        "id": 3001500,
         "year": 1661,
         "date": "永历十五年四月初一（公历1661年）登陆起围，永历十五年十二月初三（公历1662年）荷兰投降",
         "temporal": {
@@ -19383,16 +19383,16 @@
       3001500
     ]
   },
-  "corpus-63c6-4e00": {
+  "7002082": {
     "profile": {
-      "id": "corpus-63c6-4e00",
+      "id": 7002082,
       "name": "揆一",
       "period": "明",
       "identity": "郑氏入台、海上攻城、南明遗民政权相关人物",
       "bio": "揆一参与“郑成功登陆鹿耳门并围困台湾城”等事件。",
       "arc": "1661年参与“郑成功登陆鹿耳门并围困台湾城”。",
-      "personId": 7002082,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-63c6-4e00"
     },
     "detail": {
       "id": "corpus-63c6-4e00",
@@ -19416,7 +19416,7 @@
     },
     "story": [
       {
-        "id": "ming-1661-zheng-chenggong-taiwan-siege",
+        "id": 3001500,
         "year": 1661,
         "date": "永历十五年四月初一（公历1661年）登陆起围，永历十五年十二月初三（公历1662年）荷兰投降",
         "temporal": {
@@ -19477,16 +19477,16 @@
       3001500
     ]
   },
-  "corpus-4f55-5ef7-658c": {
+  "7002083": {
     "profile": {
-      "id": "corpus-4f55-5ef7-658c",
+      "id": 7002083,
       "name": "何廷斌",
       "period": "明",
       "identity": "郑氏入台、海上攻城、南明遗民政权相关人物",
       "bio": "何廷斌参与“郑成功登陆鹿耳门并围困台湾城”等事件。",
       "arc": "1661年参与“郑成功登陆鹿耳门并围困台湾城”。",
-      "personId": 7002083,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-4f55-5ef7-658c"
     },
     "detail": {
       "id": "corpus-4f55-5ef7-658c",
@@ -19510,7 +19510,7 @@
     },
     "story": [
       {
-        "id": "ming-1661-zheng-chenggong-taiwan-siege",
+        "id": 3001500,
         "year": 1661,
         "date": "永历十五年四月初一（公历1661年）登陆起围，永历十五年十二月初三（公历1662年）荷兰投降",
         "temporal": {
@@ -19571,16 +19571,16 @@
       3001500
     ]
   },
-  "corpus-6768-82f1": {
+  "7002084": {
     "profile": {
-      "id": "corpus-6768-82f1",
+      "id": 7002084,
       "name": "杨英",
       "period": "明",
       "identity": "郑氏入台、海上攻城、南明遗民政权相关人物",
       "bio": "杨英参与“郑成功登陆鹿耳门并围困台湾城”等事件。",
       "arc": "1661年参与“郑成功登陆鹿耳门并围困台湾城”。",
-      "personId": 7002084,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "corpus-6768-82f1"
     },
     "detail": {
       "id": "corpus-6768-82f1",
@@ -19604,7 +19604,7 @@
     },
     "story": [
       {
-        "id": "ming-1661-zheng-chenggong-taiwan-siege",
+        "id": 3001500,
         "year": 1661,
         "date": "永历十五年四月初一（公历1661年）登陆起围，永历十五年十二月初三（公历1662年）荷兰投降",
         "temporal": {
@@ -19665,16 +19665,16 @@
       3001500
     ]
   },
-  "ming-person-53b3": {
+  "7002085": {
     "profile": {
-      "id": "ming-person-53b3",
+      "id": 7002085,
       "name": "朱元璋",
       "period": "ming",
       "identity": "朱元璋",
       "bio": "朱元璋，参与「明军分道北伐，击破扩廓帖木儿部」等事件。",
       "arc": "参与ming-1370-liaobei等事件。",
-      "personId": 7002085,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-53b3"
     },
     "detail": {
       "id": "ming-person-53b3",
@@ -19690,7 +19690,7 @@
     },
     "story": [
       {
-        "id": "ming-1368-founding",
+        "id": 3001352,
         "year": 1368,
         "date": "洪武元年正月乙亥",
         "temporal": {
@@ -19725,7 +19725,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1369-明军取陕西山西",
+        "id": 3001353,
         "year": 1369,
         "date": "洪武二年三月—八月",
         "temporal": {
@@ -19770,7 +19770,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1370-institutions",
+        "id": 3001354,
         "year": 1370,
         "date": "洪武三年正月—十月",
         "temporal": {
@@ -19808,7 +19808,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1370-liaobei",
+        "id": 3001355,
         "year": 1370,
         "date": "洪武三年正月—五月",
         "temporal": {
@@ -19847,7 +19847,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1375-明廷遣使日本",
+        "id": 3001358,
         "year": 1371,
         "date": "洪武四年十月癸巳",
         "temporal": {
@@ -19884,7 +19884,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1372-chuxiong",
+        "id": 3001357,
         "year": 1372,
         "date": "洪武五年正月—五月",
         "temporal": {
@@ -19924,7 +19924,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1380-kongyin",
+        "id": 3001360,
         "year": 1376,
         "date": "洪武九年",
         "temporal": {
@@ -19960,7 +19960,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1380-chancellery",
+        "id": 3001359,
         "year": 1380,
         "date": "洪武十三年正月戊戌",
         "temporal": {
@@ -19996,7 +19996,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1381-yunnan",
+        "id": 3001361,
         "year": 1381,
         "date": "洪武十四年九月—十五年闰二月",
         "temporal": {
@@ -20036,7 +20036,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1385-郭桓案株连扩大",
+        "id": 3001363,
         "year": 1385,
         "date": "洪武十八年三月己丑",
         "temporal": {
@@ -20071,7 +20071,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1392-朱标去世",
+        "id": 3001366,
         "year": 1392,
         "date": "洪武二十五年四月",
         "temporal": {
@@ -20105,7 +20105,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1395-朱元璋编《祖训录》",
+        "id": 3001369,
         "year": 1395,
         "date": "洪武二十八年",
         "temporal": {
@@ -20139,7 +20139,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1395-hongwu-death",
+        "id": 3001368,
         "year": 1398,
         "date": "洪武三十一年闰五月乙酉",
         "temporal": {
@@ -20215,16 +20215,16 @@
       3001368
     ]
   },
-  "ming-person-1b2b": {
+  "7002086": {
     "profile": {
-      "id": "ming-person-1b2b",
+      "id": 7002086,
       "name": "徐达",
       "period": "ming",
       "identity": "徐达",
       "bio": "徐达，参与「明军分道北伐，击破扩廓帖木儿部」等事件。",
       "arc": "参与ming-1370-liaobei等事件。",
-      "personId": 7002086,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-1b2b"
     },
     "detail": {
       "id": "ming-person-1b2b",
@@ -20240,7 +20240,7 @@
     },
     "story": [
       {
-        "id": "ming-1369-明军取陕西山西",
+        "id": 3001353,
         "year": 1369,
         "date": "洪武二年三月—八月",
         "temporal": {
@@ -20285,7 +20285,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1370-liaobei",
+        "id": 3001355,
         "year": 1370,
         "date": "洪武三年正月—五月",
         "temporal": {
@@ -20324,7 +20324,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1372-chuxiong",
+        "id": 3001357,
         "year": 1372,
         "date": "洪武五年正月—五月",
         "temporal": {
@@ -20377,16 +20377,16 @@
       3001357
     ]
   },
-  "ming-person-4df6": {
+  "7002087": {
     "profile": {
-      "id": "ming-person-4df6",
+      "id": 7002087,
       "name": "汤和",
       "period": "ming",
       "identity": "汤和",
       "bio": "汤和，参与「明军两路入蜀，明昇降」等事件。",
       "arc": "参与ming-1371-明军入川等事件。",
-      "personId": 7002087,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-4df6"
     },
     "detail": {
       "id": "ming-person-4df6",
@@ -20402,7 +20402,7 @@
     },
     "story": [
       {
-        "id": "ming-1371-明军入川",
+        "id": 3001356,
         "year": 1371,
         "date": "洪武四年正月—十月",
         "temporal": {
@@ -20459,16 +20459,16 @@
       3001356
     ]
   },
-  "ming-person-dd61": {
+  "7002088": {
     "profile": {
-      "id": "ming-person-dd61",
+      "id": 7002088,
       "name": "明升",
       "period": "ming",
       "identity": "明升",
       "bio": "明升，参与「明军两路入蜀，明昇降」等事件。",
       "arc": "参与ming-1371-明军入川等事件。",
-      "personId": 7002088,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-dd61"
     },
     "detail": {
       "id": "ming-person-dd61",
@@ -20484,7 +20484,7 @@
     },
     "story": [
       {
-        "id": "ming-1371-明军入川",
+        "id": 3001356,
         "year": 1371,
         "date": "洪武四年正月—十月",
         "temporal": {
@@ -20541,16 +20541,16 @@
       3001356
     ]
   },
-  "ming-person-b25b": {
+  "7002089": {
     "profile": {
-      "id": "ming-person-b25b",
+      "id": 7002089,
       "name": "阿鲁台",
       "period": "ming",
       "identity": "阿鲁台",
       "bio": "阿鲁台，参与「朱棣第一次北征鞑靼」等事件。",
       "arc": "参与ming-1410-yongle-first-north等事件。",
-      "personId": 7002089,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-b25b"
     },
     "detail": {
       "id": "ming-person-b25b",
@@ -20566,7 +20566,7 @@
     },
     "story": [
       {
-        "id": "ming-1422-yongle-last-north",
+        "id": 3001385,
         "year": 1422,
         "date": "永乐二十年二月—九月",
         "temporal": {
@@ -20606,7 +20606,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1423-朱棣第四次北征",
+        "id": 3001386,
         "year": 1423,
         "date": "永乐二十一年七月—十一月",
         "temporal": {
@@ -20653,16 +20653,16 @@
       3001386
     ]
   },
-  "ming-person-8105": {
+  "7002090": {
     "profile": {
-      "id": "ming-person-8105",
+      "id": 7002090,
       "name": "朱高炽",
       "period": "明代",
       "identity": "明仁宗",
       "bio": "朱棣长子，1424年即位，年号洪熙。",
       "arc": "在洪熙元年完成由永乐朝向宣德朝的继承。",
-      "personId": 7002090,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-8105"
     },
     "detail": {
       "id": "ming-person-8105",
@@ -20690,7 +20690,7 @@
     },
     "story": [
       {
-        "id": "ming-1425-renxuan",
+        "id": 3001388,
         "year": 1424,
         "date": "永乐二十二年八月—洪熙元年六月",
         "temporal": {
@@ -20740,16 +20740,16 @@
       3001388
     ]
   },
-  "ming-person-1a9a": {
+  "7002091": {
     "profile": {
-      "id": "ming-person-1a9a",
+      "id": 7002091,
       "name": "王振",
       "period": "ming",
       "identity": "王振",
       "bio": "王振，参与「宣宗去世英宗即位」等事件。",
       "arc": "参与ming-1435-xuanzong-death等事件。",
-      "personId": 7002091,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-1a9a"
     },
     "detail": {
       "id": "ming-person-1a9a",
@@ -20765,7 +20765,7 @@
     },
     "story": [
       {
-        "id": "ming-1449-tumu",
+        "id": 3001402,
         "year": 1449,
         "date": "正统十四年七月—八月壬戌",
         "temporal": {
@@ -20816,16 +20816,16 @@
       3001402
     ]
   },
-  "ming-person-8668": {
+  "7002092": {
     "profile": {
-      "id": "ming-person-8668",
+      "id": 7002092,
       "name": "王骥",
       "period": "ming",
       "identity": "王骥",
       "bio": "王骥，参与「麓川之役」等事件。",
       "arc": "参与ming-1441-luchuan等事件。",
-      "personId": 7002092,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-8668"
     },
     "detail": {
       "id": "ming-person-8668",
@@ -20841,7 +20841,7 @@
     },
     "story": [
       {
-        "id": "ming-1441-luchuan",
+        "id": 3001396,
         "year": 1441,
         "date": "正统六年正月—十二月",
         "temporal": {
@@ -20881,7 +20881,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1442-王骥三征麓川",
+        "id": 3001397,
         "year": 1443,
         "date": "正统八年五月—九年二月",
         "temporal": {
@@ -20933,16 +20933,16 @@
       3001397
     ]
   },
-  "ming-person-f5fa": {
+  "7002093": {
     "profile": {
-      "id": "ming-person-f5fa",
+      "id": 7002093,
       "name": "思任发",
       "period": "ming",
       "identity": "思任发",
       "bio": "思任发，参与「麓川之役」等事件。",
       "arc": "参与ming-1441-luchuan等事件。",
-      "personId": 7002093,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-f5fa"
     },
     "detail": {
       "id": "ming-person-f5fa",
@@ -20958,7 +20958,7 @@
     },
     "story": [
       {
-        "id": "ming-1441-luchuan",
+        "id": 3001396,
         "year": 1441,
         "date": "正统六年正月—十二月",
         "temporal": {
@@ -21004,16 +21004,16 @@
       3001396
     ]
   },
-  "ming-person-9f7a": {
+  "7002094": {
     "profile": {
-      "id": "ming-person-9f7a",
+      "id": 7002094,
       "name": "邓茂七",
       "period": "ming",
       "identity": "邓茂七",
       "bio": "邓茂七，参与「邓茂七起义」等事件。",
       "arc": "参与ming-1448-deng-maoqi等事件。",
-      "personId": 7002094,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-9f7a"
     },
     "detail": {
       "id": "ming-person-9f7a",
@@ -21029,7 +21029,7 @@
     },
     "story": [
       {
-        "id": "ming-1448-deng-maoqi",
+        "id": 3001400,
         "year": 1448,
         "date": "正统十三年四月—十四年二月",
         "temporal": {
@@ -21079,16 +21079,16 @@
       3001400
     ]
   },
-  "ming-person-96db": {
+  "7002095": {
     "profile": {
-      "id": "ming-person-96db",
+      "id": 7002095,
       "name": "朱祁钰",
       "period": "ming",
       "identity": "朱祁钰",
       "bio": "朱祁钰，参与「北京保卫后续与英宗南归」等事件。",
       "arc": "参与ming-1450-beijing-defense-aftermath等事件。",
-      "personId": 7002095,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-96db"
     },
     "detail": {
       "id": "ming-person-96db",
@@ -21104,7 +21104,7 @@
     },
     "story": [
       {
-        "id": "ming-1449-beijing-defense",
+        "id": 3001401,
         "year": 1449,
         "date": "正统十四年八月—十月",
         "temporal": {
@@ -21144,7 +21144,7 @@
         "processCount": 6
       },
       {
-        "id": "ming-1450-beijing-defense-aftermath",
+        "id": 3001403,
         "year": 1450,
         "date": "景泰元年八月丙戌",
         "temporal": {
@@ -21187,7 +21187,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1452-景帝易储",
+        "id": 3001404,
         "year": 1452,
         "date": "景泰三年五月甲午",
         "temporal": {
@@ -21231,16 +21231,16 @@
       3001404
     ]
   },
-  "ming-person-1f17": {
+  "7002096": {
     "profile": {
-      "id": "ming-person-1f17",
+      "id": 7002096,
       "name": "汪直",
       "period": "ming",
       "identity": "汪直",
       "bio": "汪直，参与「西厂设立与汪直专权」等事件。",
       "arc": "参与ming-1465-xichang等事件。",
-      "personId": 7002096,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-1f17"
     },
     "detail": {
       "id": "ming-person-1f17",
@@ -21256,7 +21256,7 @@
     },
     "story": [
       {
-        "id": "ming-1465-west-factory",
+        "id": 3001414,
         "year": 1477,
         "date": "成化十三年",
         "temporal": {
@@ -21300,16 +21300,16 @@
       3001414
     ]
   },
-  "ming-person-4726": {
+  "7002097": {
     "profile": {
-      "id": "ming-person-4726",
+      "id": 7002097,
       "name": "朱厚照",
       "period": "ming",
       "identity": "朱厚照",
       "bio": "朱厚照，参与「刘瑾专权」等事件。",
       "arc": "参与ming-1506-liu-jin等事件。",
-      "personId": 7002097,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-4726"
     },
     "detail": {
       "id": "ming-person-4726",
@@ -21325,7 +21325,7 @@
     },
     "story": [
       {
-        "id": "ming-1506-liu-jin",
+        "id": 3001421,
         "year": 1506,
         "date": "正德元年",
         "temporal": {
@@ -21361,7 +21361,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1510-liu-jin-death",
+        "id": 3001424,
         "year": 1510,
         "date": "正德五年",
         "temporal": {
@@ -21405,16 +21405,16 @@
       3001424
     ]
   },
-  "ming-person-7cfe": {
+  "7002098": {
     "profile": {
-      "id": "ming-person-7cfe",
+      "id": 7002098,
       "name": "刘瑾",
       "period": "ming",
       "identity": "刘瑾",
       "bio": "刘瑾，参与「刘瑾专权」等事件。",
       "arc": "参与ming-1506-liu-jin等事件。",
-      "personId": 7002098,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-7cfe"
     },
     "detail": {
       "id": "ming-person-7cfe",
@@ -21430,7 +21430,7 @@
     },
     "story": [
       {
-        "id": "ming-1506-liu-jin",
+        "id": 3001421,
         "year": 1506,
         "date": "正德元年",
         "temporal": {
@@ -21466,7 +21466,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1510-liu-jin-death",
+        "id": 3001424,
         "year": 1510,
         "date": "正德五年",
         "temporal": {
@@ -21510,16 +21510,16 @@
       3001424
     ]
   },
-  "ming-person-06b1": {
+  "7002099": {
     "profile": {
-      "id": "ming-person-06b1",
+      "id": 7002099,
       "name": "杨廷和",
       "period": "ming",
       "identity": "杨廷和",
       "bio": "杨廷和，参与「大礼议与左顺门廷杖」等事件。",
       "arc": "参与ming-1524-da-li-yi等事件。",
-      "personId": 7002099,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-06b1"
     },
     "detail": {
       "id": "ming-person-06b1",
@@ -21535,7 +21535,7 @@
     },
     "story": [
       {
-        "id": "ming-1524-大礼议廷杖",
+        "id": 3001430,
         "year": 1524,
         "date": "嘉靖三年",
         "temporal": {
@@ -21581,16 +21581,16 @@
       3001430
     ]
   },
-  "ming-person-b230": {
+  "7002100": {
     "profile": {
-      "id": "ming-person-b230",
+      "id": 7002100,
       "name": "朱纨",
       "period": "ming",
       "identity": "朱纨",
       "bio": "朱纨，参与「朱纨整饬海禁」等事件。",
       "arc": "参与ming-1548-zhu-wan等事件。",
-      "personId": 7002100,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-b230"
     },
     "detail": {
       "id": "ming-person-b230",
@@ -21606,7 +21606,7 @@
     },
     "story": [
       {
-        "id": "ming-1548-zhu-wan",
+        "id": 3001436,
         "year": 1548,
         "date": "嘉靖二十七年",
         "temporal": {
@@ -21648,16 +21648,16 @@
       3001436
     ]
   },
-  "ming-person-adf1": {
+  "7002101": {
     "profile": {
-      "id": "ming-person-adf1",
+      "id": 7002101,
       "name": "徐海",
       "period": "ming",
       "identity": "徐海",
       "bio": "徐海，参与「倭患高峰」等事件。",
       "arc": "参与ming-1552-wokou-peak等事件。",
-      "personId": 7002101,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-adf1"
     },
     "detail": {
       "id": "ming-person-adf1",
@@ -21673,7 +21673,7 @@
     },
     "story": [
       {
-        "id": "ming-1552-wokou-peak",
+        "id": 3001438,
         "year": 1552,
         "date": "嘉靖三十一年",
         "temporal": {
@@ -21725,16 +21725,16 @@
       3001438
     ]
   },
-  "ming-person-8359": {
+  "7002102": {
     "profile": {
-      "id": "ming-person-8359",
+      "id": 7002102,
       "name": "陈东",
       "period": "ming",
       "identity": "陈东",
       "bio": "陈东，参与「倭患高峰」等事件。",
       "arc": "参与ming-1552-wokou-peak等事件。",
-      "personId": 7002102,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-8359"
     },
     "detail": {
       "id": "ming-person-8359",
@@ -21750,7 +21750,7 @@
     },
     "story": [
       {
-        "id": "ming-1552-wokou-peak",
+        "id": 3001438,
         "year": 1552,
         "date": "嘉靖三十一年",
         "temporal": {
@@ -21802,16 +21802,16 @@
       3001438
     ]
   },
-  "ming-person-240b": {
+  "7002103": {
     "profile": {
-      "id": "ming-person-240b",
+      "id": 7002103,
       "name": "胡宗宪",
       "period": "ming",
       "identity": "胡宗宪",
       "bio": "胡宗宪，参与「倭患高峰」等事件。",
       "arc": "参与ming-1552-wokou-peak等事件。",
-      "personId": 7002103,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-240b"
     },
     "detail": {
       "id": "ming-person-240b",
@@ -21827,7 +21827,7 @@
     },
     "story": [
       {
-        "id": "ming-1552-wokou-peak",
+        "id": 3001438,
         "year": 1552,
         "date": "嘉靖三十一年",
         "temporal": {
@@ -21879,16 +21879,16 @@
       3001438
     ]
   },
-  "ming-person-00b3": {
+  "7002104": {
     "profile": {
-      "id": "ming-person-00b3",
+      "id": 7002104,
       "name": "朱翊钧",
       "period": "ming",
       "identity": "朱翊钧",
       "bio": "朱翊钧，参与「万历即位」等事件。",
       "arc": "参与ming-1573-wanli-accession等事件。",
-      "personId": 7002104,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-00b3"
     },
     "detail": {
       "id": "ming-person-00b3",
@@ -21904,7 +21904,7 @@
     },
     "story": [
       {
-        "id": "ming-1573-wanli-accession",
+        "id": 3001451,
         "year": 1573,
         "date": "万历元年",
         "temporal": {
@@ -21939,7 +21939,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1582-zhang-death",
+        "id": 3001455,
         "year": 1582,
         "date": "万历十年",
         "temporal": {
@@ -21974,7 +21974,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1583-zhang-purge",
+        "id": 3001456,
         "year": 1583,
         "date": "万历十一年",
         "temporal": {
@@ -22019,16 +22019,16 @@
       3001456
     ]
   },
-  "ming-person-4e99": {
+  "7002105": {
     "profile": {
-      "id": "ming-person-4e99",
+      "id": 7002105,
       "name": "杨镐",
       "period": "ming",
       "identity": "杨镐",
       "bio": "杨镐，参与「萨尔浒之战」等事件。",
       "arc": "参与ming-1619-saerhu等事件。",
-      "personId": 7002105,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-4e99"
     },
     "detail": {
       "id": "ming-person-4e99",
@@ -22044,7 +22044,7 @@
     },
     "story": [
       {
-        "id": "ming-1619-saerhu",
+        "id": 3001468,
         "year": 1619,
         "date": "明万历四十七年（1619年）二月至三月",
         "temporal": {
@@ -22097,16 +22097,16 @@
       3001468
     ]
   },
-  "ming-person-1897": {
+  "7002106": {
     "profile": {
-      "id": "ming-person-1897",
+      "id": 7002106,
       "name": "朱常洛",
       "period": "ming",
       "identity": "朱常洛",
       "bio": "朱常洛，参与「泰昌帝即位与红丸案」等事件。",
       "arc": "参与ming-1620-taichang等事件。",
-      "personId": 7002106,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-1897"
     },
     "detail": {
       "id": "ming-person-1897",
@@ -22122,7 +22122,7 @@
     },
     "story": [
       {
-        "id": "ming-1620-taichang",
+        "id": 3001469,
         "year": 1620,
         "date": "泰昌元年",
         "temporal": {
@@ -22166,16 +22166,16 @@
       3001469
     ]
   },
-  "ming-person-3fce": {
+  "7002107": {
     "profile": {
-      "id": "ming-person-3fce",
+      "id": 7002107,
       "name": "朱由校",
       "period": "ming",
       "identity": "朱由校",
       "bio": "朱由校，参与「泰昌帝即位与红丸案」等事件。",
       "arc": "参与ming-1620-taichang等事件。",
-      "personId": 7002107,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-3fce"
     },
     "detail": {
       "id": "ming-person-3fce",
@@ -22191,7 +22191,7 @@
     },
     "story": [
       {
-        "id": "ming-1620-taichang",
+        "id": 3001469,
         "year": 1620,
         "date": "泰昌元年",
         "temporal": {
@@ -22235,16 +22235,16 @@
       3001469
     ]
   },
-  "ming-person-e598": {
+  "7002108": {
     "profile": {
-      "id": "ming-person-e598",
+      "id": 7002108,
       "name": "王化贞",
       "period": "ming",
       "identity": "王化贞",
       "bio": "王化贞，参与「广宁失守」等事件。",
       "arc": "参与ming-1622-guangning等事件。",
-      "personId": 7002108,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-e598"
     },
     "detail": {
       "id": "ming-person-e598",
@@ -22260,7 +22260,7 @@
     },
     "story": [
       {
-        "id": "ming-1622-guangning",
+        "id": 3001471,
         "year": 1622,
         "date": "明天启二年（1622年）正月",
         "temporal": {
@@ -22313,16 +22313,16 @@
       3001471
     ]
   },
-  "ming-person-8218": {
+  "7002109": {
     "profile": {
-      "id": "ming-person-8218",
+      "id": 7002109,
       "name": "杨涟",
       "period": "ming",
       "identity": "杨涟",
       "bio": "杨涟，参与「东林六君子狱」等事件。",
       "arc": "参与ming-1625-donglin-persecution等事件。",
-      "personId": 7002109,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-8218"
     },
     "detail": {
       "id": "ming-person-8218",
@@ -22338,7 +22338,7 @@
     },
     "story": [
       {
-        "id": "ming-1625-donglin-persecution",
+        "id": 3001473,
         "year": 1625,
         "date": "天启五年",
         "temporal": {
@@ -22384,16 +22384,16 @@
       3001473
     ]
   },
-  "ming-person-fa0c": {
+  "7002110": {
     "profile": {
-      "id": "ming-person-fa0c",
+      "id": 7002110,
       "name": "左光斗",
       "period": "ming",
       "identity": "左光斗",
       "bio": "左光斗，参与「东林六君子狱」等事件。",
       "arc": "参与ming-1625-donglin-persecution等事件。",
-      "personId": 7002110,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-fa0c"
     },
     "detail": {
       "id": "ming-person-fa0c",
@@ -22409,7 +22409,7 @@
     },
     "story": [
       {
-        "id": "ming-1625-donglin-persecution",
+        "id": 3001473,
         "year": 1625,
         "date": "天启五年",
         "temporal": {
@@ -22455,16 +22455,16 @@
       3001473
     ]
   },
-  "ming-person-261e": {
+  "7002111": {
     "profile": {
-      "id": "ming-person-261e",
+      "id": 7002111,
       "name": "陈奇瑜",
       "period": "ming",
       "identity": "陈奇瑜",
       "bio": "陈奇瑜，参与「李自成突围车厢峡」等事件。",
       "arc": "参与ming-1635-li-zicheng等事件。",
-      "personId": 7002111,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-261e"
     },
     "detail": {
       "id": "ming-person-261e",
@@ -22480,7 +22480,7 @@
     },
     "story": [
       {
-        "id": "ming-1635-li-zicheng",
+        "id": 3001479,
         "year": 1635,
         "date": "崇祯八年",
         "temporal": {
@@ -22523,16 +22523,16 @@
       3001479
     ]
   },
-  "ming-person-5e63": {
+  "7002112": {
     "profile": {
-      "id": "ming-person-5e63",
+      "id": 7002112,
       "name": "杨嗣昌",
       "period": "ming",
       "identity": "杨嗣昌",
       "bio": "杨嗣昌，参与「杨嗣昌督师」等事件。",
       "arc": "参与ming-1640-yang-sichang等事件。",
-      "personId": 7002112,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-5e63"
     },
     "detail": {
       "id": "ming-person-5e63",
@@ -22548,7 +22548,7 @@
     },
     "story": [
       {
-        "id": "ming-1640-yang-sichang",
+        "id": 3001480,
         "year": 1637,
         "date": "崇祯十年—十三年（1637—1640年）",
         "temporal": {
@@ -22599,16 +22599,16 @@
       3001480
     ]
   },
-  "ming-person-2ddb": {
+  "7002113": {
     "profile": {
-      "id": "ming-person-2ddb",
+      "id": 7002113,
       "name": "朱向洵",
       "period": "ming",
       "identity": "朱向洵",
       "bio": "朱向洵，参与「李自成破洛阳杀福王」等事件。",
       "arc": "参与ming-1641-fuwang等事件。",
-      "personId": 7002113,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-2ddb"
     },
     "detail": {
       "id": "ming-person-2ddb",
@@ -22624,7 +22624,7 @@
     },
     "story": [
       {
-        "id": "ming-1641-fuwang",
+        "id": 3001482,
         "year": 1641,
         "date": "崇祯十四年",
         "temporal": {
@@ -22668,16 +22668,16 @@
       3001482
     ]
   },
-  "ming-person-af7c": {
+  "7002114": {
     "profile": {
-      "id": "ming-person-af7c",
+      "id": 7002114,
       "name": "洪承畴",
       "period": "ming",
       "identity": "洪承畴",
       "bio": "洪承畴，参与「松锦大战」等事件。",
       "arc": "参与ming-1642-songjin等事件。",
-      "personId": 7002114,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-af7c"
     },
     "detail": {
       "id": "ming-person-af7c",
@@ -22693,7 +22693,7 @@
     },
     "story": [
       {
-        "id": "ming-1642-songjin",
+        "id": 3001483,
         "year": 1641,
         "date": "明崇祯十四年至十五年、清崇德六年至七年（1641—1642年）",
         "temporal": {
@@ -22750,16 +22750,16 @@
       3001483
     ]
   },
-  "ming-person-5e0b": {
+  "7002115": {
     "profile": {
-      "id": "ming-person-5e0b",
+      "id": 7002115,
       "name": "阎应元",
       "period": "ming",
       "identity": "阎应元",
       "bio": "阎应元，参与「江阴守城与嘉定三屠」等事件。",
       "arc": "参与ming-1645-jiangsu-qianzang等事件。",
-      "personId": 7002115,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ming-person-5e0b"
     },
     "detail": {
       "id": "ming-person-5e0b",
@@ -22775,7 +22775,7 @@
     },
     "story": [
       {
-        "id": "ming-1645-jiangsu-qianzang",
+        "id": 3001489,
         "year": 1645,
         "date": "弘光元年",
         "temporal": {
@@ -22818,16 +22818,16 @@
       3001489
     ]
   },
-  "chen-cheng": {
+  "7002116": {
     "profile": {
-      "id": "chen-cheng",
+      "id": 7002116,
       "name": "陈诚",
       "period": "明代",
       "identity": "行人司行人 · 西域使者",
       "bio": "永乐十二年自肃州卫出使哈烈等西域诸国，著有《西域行程记》。",
       "arc": "以行程记录保存明初西域使节所经道路与见闻。",
-      "personId": 7002116,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "chen-cheng"
     },
     "detail": {
       "id": "chen-cheng",
@@ -22850,7 +22850,7 @@
     },
     "story": [
       {
-        "id": "ming-1415-陈诚出使西域",
+        "id": 3001381,
         "year": 1414,
         "date": "永乐十二年正月—十三年",
         "temporal": {
@@ -22898,16 +22898,16 @@
       3001381
     ]
   },
-  "zhu-gaoxu": {
+  "7002117": {
     "profile": {
-      "id": "zhu-gaoxu",
+      "id": 7002117,
       "name": "朱高煦",
       "period": "明代",
       "identity": "汉王",
       "bio": "朱棣次子，封汉王，居乐安。",
       "arc": "宣德元年在乐安起兵后出降。",
-      "personId": 7002117,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhu-gaoxu"
     },
     "detail": {
       "id": "zhu-gaoxu",
@@ -22934,7 +22934,7 @@
     },
     "story": [
       {
-        "id": "ming-1426-gaoxu",
+        "id": 3001389,
         "year": 1426,
         "date": "宣德元年八月壬戌—九月",
         "temporal": {
@@ -22979,16 +22979,16 @@
       3001389
     ]
   },
-  "zhou-chen": {
+  "7002118": {
     "profile": {
-      "id": "zhou-chen",
+      "id": 7002118,
       "name": "周忱",
       "period": "明代",
       "identity": "工部右侍郎 · 江南巡抚",
       "bio": "宣德五年任工部右侍郎，巡抚江南诸府并总督税粮。",
       "arc": "在江南税粮、仓储与漕运事务中任职。",
-      "personId": 7002118,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "zhou-chen"
     },
     "detail": {
       "id": "zhou-chen",
@@ -23017,7 +23017,7 @@
     },
     "story": [
       {
-        "id": "ming-1430-周忱巡抚江南",
+        "id": 3001392,
         "year": 1430,
         "date": "宣德五年九月丙午",
         "temporal": {
@@ -23062,16 +23062,16 @@
       3001392
     ]
   },
-  "ye-zongliu": {
+  "7002119": {
     "profile": {
-      "id": "ye-zongliu",
+      "id": 7002119,
       "name": "叶宗留",
       "period": "明代",
       "identity": "庆元矿徒首领",
       "bio": "正统七年参与劫掠福建宝峰场银冶，后又劫掠福安银矿。",
       "arc": "在浙闽边境的盗矿与聚众活动见于正统年间记录。",
-      "personId": 7002119,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "ye-zongliu"
     },
     "detail": {
       "id": "ye-zongliu",
@@ -23098,7 +23098,7 @@
     },
     "story": [
       {
-        "id": "ming-1439-邓茂七起义前福建矿乱",
+        "id": 3001395,
         "year": 1442,
         "date": "正统七年十二月",
         "temporal": {
@@ -23136,7 +23136,7 @@
         "kind": "point"
       },
       {
-        "id": "ming-1447-叶宗留起义",
+        "id": 3001399,
         "year": 1447,
         "date": "正统十二年二月—九月",
         "temporal": {
@@ -23188,16 +23188,16 @@
       3001399
     ]
   },
-  "si-jifa": {
+  "7002120": {
     "profile": {
-      "id": "si-jifa",
+      "id": 7002120,
       "name": "思机发",
       "period": "明代",
       "identity": "麓川首领",
       "bio": "思任发之子，正统八年至九年间为明军征讨对象。",
       "arc": "在父亲遁往孟养后继续据地活动。",
-      "personId": 7002120,
-      "dynastyId": 1000017
+      "dynastyId": 1000017,
+      "personSlug": "si-jifa"
     },
     "detail": {
       "id": "si-jifa",
@@ -23224,7 +23224,7 @@
     },
     "story": [
       {
-        "id": "ming-1442-王骥三征麓川",
+        "id": 3001397,
         "year": 1443,
         "date": "正统八年五月—九年二月",
         "temporal": {

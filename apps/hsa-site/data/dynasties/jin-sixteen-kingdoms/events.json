@@ -1,6 +1,6 @@
 [
   {
-    "id": "jin-sixteen-kingdoms-0267-si-ma-zhong-tai-zi",
+    "id": 3000458,
     "year": 267,
     "date": "西晋泰始三年（267年）",
     "title": "晋武帝立司马衷为太子",
@@ -52,16 +52,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000458,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000853,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0267-si-ma-zhong-tai-zi"
   },
   {
-    "id": "jin-sixteen-kingdoms-0268-fen-feng-zong-shi",
+    "id": 3000459,
     "year": 268,
     "date": "西晋泰始四年（268年）",
     "title": "晋武帝分封宗室",
@@ -113,15 +113,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000459,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000853
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0268-fen-feng-zong-shi"
   },
   {
-    "id": "jin-sixteen-kingdoms-0273-yang-hu-bu-shu",
+    "id": 3000460,
     "year": 273,
     "date": "西晋泰始九年（273年）",
     "title": "羊祜上疏请伐吴",
@@ -180,7 +180,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000460,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -188,10 +187,11 @@
       7000853,
       7000668,
       7000890
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0273-yang-hu-bu-shu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0276-fa-wu-zhun-bei",
+    "id": 3000461,
     "year": 276,
     "date": "西晋咸宁二年（276年）",
     "title": "晋武帝伐吴准备",
@@ -242,15 +242,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000461,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000853
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0276-fa-wu-zhun-bei"
   },
   {
-    "id": "jin-sixteen-kingdoms-0276-yanghu-petition-wu",
+    "id": 3000462,
     "year": 276,
     "date": "276年",
     "title": "羊祜请伐吴并筹划荆州水陆军",
@@ -306,17 +306,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000462,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000762,
       7000763,
       7000854
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0276-yanghu-petition-wu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0277-wang-kang-contest",
+    "id": 3000463,
     "year": 286,
     "date": "西晋太康年间（约286年）",
     "title": "石崇与王恺争豪",
@@ -369,17 +369,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000463,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000857,
       7000856,
       7000853
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0277-wang-kang-contest"
   },
   {
-    "id": "jin-sixteen-kingdoms-0279-ma-long-liangzhou",
+    "id": 3000464,
     "year": 279,
     "date": "279年正月至十二月（西晋咸宁五年）",
     "title": "马隆平定凉州树机能",
@@ -438,7 +438,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000464,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -448,10 +447,11 @@
       7000853,
       7000804,
       7000805
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0279-ma-long-liangzhou"
   },
   {
-    "id": "jin-sixteen-kingdoms-0280-du-yu-mie-wu",
+    "id": 3000465,
     "year": 280,
     "date": "西晋太康元年（280年）",
     "title": "杜预灭吴",
@@ -507,7 +507,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000465,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -515,10 +514,11 @@
       7000855,
       7000888,
       7000853
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0280-du-yu-mie-wu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0280-tai-kang-zhi-zhi",
+    "id": 3000466,
     "year": 280,
     "date": "西晋太康元年（280年）",
     "title": "太康之治",
@@ -570,15 +570,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000466,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000853
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0280-tai-kang-zhi-zhi"
   },
   {
-    "id": "jin-sixteen-kingdoms-0280-unification",
+    "id": 3000467,
     "year": 280,
     "date": "280年",
     "title": "西晋灭吴统一",
@@ -630,16 +630,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000467,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000853,
       7000855
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0280-unification"
   },
   {
-    "id": "jin-sixteen-kingdoms-0281-murong-ba-surrender",
+    "id": 3000468,
     "year": 289,
     "date": "西晋太康十年（289年）",
     "title": "慕容廆遣使请降，受拜鲜卑都督",
@@ -694,15 +694,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000468,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000719
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0281-murong-ba-surrender"
   },
   {
-    "id": "jin-sixteen-kingdoms-0288-wang-jun-shipbuilding",
+    "id": 3000469,
     "year": 272,
     "date": "西晋泰始八年（272年）",
     "title": "王濬受命大造舟舰于益州",
@@ -760,17 +760,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000469,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000855,
       7000762,
       7000853
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0288-wang-jun-shipbuilding"
   },
   {
-    "id": "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei",
+    "id": 3000470,
     "year": 290,
     "date": "西晋永熙元年（290年）",
     "title": "晋惠帝司马衷即位",
@@ -825,17 +825,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000470,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000810,
       7000853,
       7000692
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0290-si-ma-zhong-ji-wei"
   },
   {
-    "id": "jin-sixteen-kingdoms-0290-yang-jun-zhuan-quan",
+    "id": 3000471,
     "year": 290,
     "date": "西晋永熙元年（290年）",
     "title": "杨骏专权",
@@ -888,17 +888,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000471,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000811,
       7000810,
       7000692
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0290-yang-jun-zhuan-quan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0291-eight-princes",
+    "id": 3000472,
     "year": 291,
     "date": "291年",
     "title": "八王之乱起点",
@@ -948,15 +948,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000472,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000692
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0291-eight-princes"
   },
   {
-    "id": "jin-sixteen-kingdoms-0291-sima-wei-liang-guan",
+    "id": 3000473,
     "year": 291,
     "date": "291年六月（西晋元康元年）",
     "title": "楚王司马玮诛司马亮与卫瓘",
@@ -1014,7 +1014,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000473,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1024,10 +1023,11 @@
       7000808,
       7000809,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0291-sima-wei-liang-guan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0291-yang-jun-execution",
+    "id": 3000474,
     "year": 291,
     "date": "291年三月辛卯（西晋永平元年改元元康）",
     "title": "贾南风发动宫变诛杨骏",
@@ -1086,7 +1086,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000474,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1097,10 +1096,11 @@
       7000807,
       7000808,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0291-yang-jun-execution"
   },
   {
-    "id": "jin-sixteen-kingdoms-0292-jiang-tong-yilun",
+    "id": 3000475,
     "year": 299,
     "date": "西晋元康九年（299年）",
     "title": "江统作《徙戎论》",
@@ -1162,17 +1162,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000475,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000858,
       7000817,
       7000772
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0292-jiang-tong-yilun"
   },
   {
-    "id": "jin-sixteen-kingdoms-0294-hao-san-rebellion",
+    "id": 3000476,
     "year": 294,
     "date": "西晋元康四年（294年）",
     "title": "匈奴郝散起兵反晋",
@@ -1223,15 +1223,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000476,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000859
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0294-hao-san-rebellion"
   },
   {
-    "id": "jin-sixteen-kingdoms-0296-qi-wannian-jingyang",
+    "id": 3000477,
     "year": 296,
     "date": "296年八月（西晋元康六年）",
     "title": "齐万年起兵围泾阳",
@@ -1291,7 +1291,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000477,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1301,10 +1300,11 @@
       7000816,
       7000817,
       7000818
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0296-qi-wannian-jingyang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0296-yang-maosou-occupies-chouchi",
+    "id": 3000478,
     "regimeIds": [
       "yang-chouchi"
     ],
@@ -1362,16 +1362,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000478,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000771,
       7000772
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0296-yang-maosou-occupies-chouchi"
   },
   {
-    "id": "jin-sixteen-kingdoms-0299-crown-prince-deposed",
+    "id": 3000479,
     "year": 299,
     "date": "西晋元康九年（299年）",
     "title": "贾南风废太子司马遹为庶人",
@@ -1430,17 +1430,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000479,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000692,
       7000861,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0299-crown-prince-deposed"
   },
   {
-    "id": "jin-sixteen-kingdoms-0300-ba-wang-zhi-luan",
+    "id": 3000480,
     "year": 300,
     "date": "西晋永康元年（300年）",
     "title": "八王之乱扩大",
@@ -1496,7 +1496,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000480,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1504,10 +1503,11 @@
       7000692,
       7000820,
       7000821
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0300-ba-wang-zhi-luan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0300-crown-prince",
+    "id": 3000481,
     "year": 300,
     "date": "300年",
     "title": "太子司马遹被害",
@@ -1558,16 +1558,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000481,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000692,
       7000693
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0300-crown-prince"
   },
   {
-    "id": "jin-sixteen-kingdoms-0301-li-te-refugees",
+    "id": 3000482,
     "year": 301,
     "date": "301年",
     "title": "李特率巴氐流民拒西晋征发",
@@ -1622,17 +1622,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000482,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000713,
       7000764,
       7000712
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0301-li-te-refugees"
   },
   {
-    "id": "jin-sixteen-kingdoms-0301-sima-lun-usurpation",
+    "id": 3000483,
     "year": 301,
     "date": "301年正月乙丑（西晋永宁元年）",
     "title": "赵王司马伦篡位",
@@ -1693,7 +1693,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000483,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1704,10 +1703,11 @@
       7000821,
       7000822,
       7000823
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0301-sima-lun-usurpation"
   },
   {
-    "id": "jin-sixteen-kingdoms-0302-si-ma-ying-zhuan-quan",
+    "id": 3000484,
     "year": 302,
     "date": "西晋太安元年（302年）",
     "title": "司马颙专权",
@@ -1761,17 +1761,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000484,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000822,
       7000862,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0302-si-ma-ying-zhuan-quan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0302-sima-jiong-coalition",
+    "id": 3000485,
     "year": 301,
     "date": "西晋永宁元年（301年）",
     "title": "齐王司马冏起兵，诸王合讨司马伦",
@@ -1832,7 +1832,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000485,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1841,10 +1840,11 @@
       7000822,
       7000693,
       7000819
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0302-sima-jiong-coalition"
   },
   {
-    "id": "jin-sixteen-kingdoms-0303-li-te-death",
+    "id": 3000486,
     "year": 303,
     "date": "303年",
     "title": "李特败死与李雄续领巴氐流民",
@@ -1902,7 +1902,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000486,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -1910,10 +1909,11 @@
       7000712,
       7000714,
       7000781
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0303-li-te-death"
   },
   {
-    "id": "jin-sixteen-kingdoms-0303-liu-liu-zu",
+    "id": 3000487,
     "year": 303,
     "date": "西晋太安二年（303年）",
     "title": "李流卒",
@@ -1967,17 +1967,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000487,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000781,
       7000712,
       7000713
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0303-liu-liu-zu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0304-cheng-han",
+    "id": 3000488,
     "year": 304,
     "date": "304年",
     "title": "李雄据成都称成都王，成汉政权起始",
@@ -2031,17 +2031,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000488,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000712,
       7000713,
       7000714
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0304-cheng-han"
   },
   {
-    "id": "jin-sixteen-kingdoms-0304-liuyuan",
+    "id": 3000489,
     "year": 304,
     "date": "304年",
     "title": "刘渊建汉与北方分裂",
@@ -2091,15 +2091,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000489,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000694
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0304-liuyuan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0304-si-ma-yi-sha",
+    "id": 3000490,
     "year": 304,
     "date": "西晋永兴元年（304年）",
     "title": "司马乂被杀",
@@ -2152,17 +2152,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000490,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000823,
       7000822,
       7000821
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0304-si-ma-yi-sha"
   },
   {
-    "id": "jin-sixteen-kingdoms-0304-si-ma-ying-zhuan-quan",
+    "id": 3000491,
     "year": 304,
     "date": "西晋永兴元年（304年）",
     "title": "司马颖专权",
@@ -2215,16 +2215,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000491,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
       7000821,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0304-si-ma-ying-zhuan-quan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0304-zhang-fang-abduction",
+    "id": 3000492,
     "year": 304,
     "date": "西晋永兴元年（304年）",
     "title": "张方劫惠帝入长安",
@@ -2283,7 +2283,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000492,
     "dynastyId": 1000007,
     "periodId": 2000025,
     "peopleIds": [
@@ -2291,10 +2290,11 @@
       7000822,
       7000810,
       7000821
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0304-zhang-fang-abduction"
   },
   {
-    "id": "jin-sixteen-kingdoms-0305-chen-min-qi-bing",
+    "id": 3000493,
     "year": 305,
     "date": "西晋永兴二年（305年）",
     "title": "陈敏起兵",
@@ -2346,15 +2346,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000493,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000893
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0305-chen-min-qi-bing"
   },
   {
-    "id": "jin-sixteen-kingdoms-0305-sima-yue-rise",
+    "id": 3000494,
     "year": 305,
     "date": "西晋永兴二年（305年）",
     "title": "东海王司马越起兵讨司马颙",
@@ -2415,7 +2415,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000494,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -2423,10 +2422,11 @@
       7000822,
       7000862,
       7000865
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0305-sima-yue-rise"
   },
   {
-    "id": "jin-sixteen-kingdoms-0306-huai-emperor-accession",
+    "id": 3000495,
     "year": 306,
     "date": "西晋光熙元年十一月癸酉（传统年号纪年306年，公历约307年1月）",
     "title": "司马炽即晋怀帝位",
@@ -2481,17 +2481,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000495,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000828,
       7000810,
       7000824
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0306-huai-emperor-accession"
   },
   {
-    "id": "jin-sixteen-kingdoms-0306-li-xiong-cheng-di",
+    "id": 3000496,
     "year": 306,
     "date": "西晋光熙元年（306年）",
     "title": "李雄称帝建国号大成",
@@ -2545,17 +2545,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000496,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000712,
       7000713,
       7000714
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0306-li-xiong-cheng-di"
   },
   {
-    "id": "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan",
+    "id": 3000497,
     "year": 306,
     "date": "西晋光熙元年（306年）",
     "title": "司马越专权",
@@ -2608,16 +2608,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000497,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000824,
       7000810
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0306-si-ma-yue-zhuan-quan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0306-sima-yue-returns-hui",
+    "id": 3000498,
     "year": 306,
     "date": "306年五月至六月（西晋光熙元年）",
     "title": "东海王司马越迎惠帝还洛阳",
@@ -2677,7 +2677,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000498,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -2688,10 +2687,11 @@
       7000810,
       7000822,
       7000821
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0306-sima-yue-returns-hui"
   },
   {
-    "id": "jin-sixteen-kingdoms-0307-shi-le-kills-wang-mi",
+    "id": 3000499,
     "year": 311,
     "date": "西晋永嘉五年（311年）",
     "title": "石勒诱杀王弥并其部众",
@@ -2750,7 +2750,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000499,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -2758,10 +2757,11 @@
       7000863,
       7000717,
       7000695
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0307-shi-le-kills-wang-mi"
   },
   {
-    "id": "jin-sixteen-kingdoms-0307-wang-mi-qi-bing",
+    "id": 3000500,
     "year": 307,
     "date": "西晋永嘉元年（307年）",
     "title": "王弥起兵",
@@ -2813,16 +2813,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000500,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000863,
       7000694
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0307-wang-mi-qi-bing"
   },
   {
-    "id": "jin-sixteen-kingdoms-0308-liu-yuan-cheng-di",
+    "id": 3000501,
     "year": 308,
     "date": "西晋永嘉二年（308年）",
     "title": "刘渊称帝建国号汉",
@@ -2875,16 +2875,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000501,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000694,
       7000695
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0308-liu-yuan-cheng-di"
   },
   {
-    "id": "jin-sixteen-kingdoms-0309-wang-mi-luo-yang",
+    "id": 3000502,
     "year": 309,
     "date": "西晋永嘉三年（309年）",
     "title": "王弥攻洛阳",
@@ -2937,16 +2937,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000502,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000863,
       7000696
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0309-wang-mi-luo-yang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0310-liu-cong-succeeds",
+    "id": 3000503,
     "year": 310,
     "date": "西晋永嘉四年（310年）",
     "title": "刘聪即汉王位",
@@ -3001,17 +3001,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000503,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000695,
       7000694,
       7000864
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0310-liu-cong-succeeds"
   },
   {
-    "id": "jin-sixteen-kingdoms-0311-si-ma-yue-zu",
+    "id": 3000504,
     "year": 311,
     "date": "西晋永嘉五年（311年）",
     "title": "司马越卒",
@@ -3064,16 +3064,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000504,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000824,
       7000886
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0311-si-ma-yue-zu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0311-yongjia",
+    "id": 3000505,
     "year": 311,
     "date": "311年",
     "title": "永嘉之乱与洛阳陷落",
@@ -3129,17 +3129,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000505,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000695,
       7000696,
       7000716
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0311-yongjia"
   },
   {
-    "id": "jin-sixteen-kingdoms-0312-wang-jun-fails-zhouyou",
+    "id": 3000506,
     "year": 312,
     "date": "西晋永嘉六年（312年）",
     "title": "王浚遣段疾陆眷攻襄国，败于石勒",
@@ -3198,7 +3198,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000506,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -3206,10 +3205,11 @@
       7000866,
       7000715,
       7000717
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0312-wang-jun-fails-zhouyou"
   },
   {
-    "id": "jin-sixteen-kingdoms-0313-liu-kun-bingzhou",
+    "id": 3000507,
     "year": 307,
     "date": "西晋永嘉元年（307年）",
     "title": "刘琨出任并州刺史，入晋阳整顿州治",
@@ -3265,16 +3265,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000507,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000867,
       7000824
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0313-liu-kun-bingzhou"
   },
   {
-    "id": "jin-sixteen-kingdoms-0320-zuti-northern-expedition",
+    "id": 3000508,
     "year": 313,
     "date": "313—320年",
     "title": "祖逖渡江北伐至经营河南坞堡",
@@ -3335,17 +3335,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000508,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000765,
       7000766,
       7000715
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0320-zuti-northern-expedition"
   },
   {
-    "id": "jin-sixteen-kingdoms-0314-liu-yao-chang-an",
+    "id": 3000509,
     "year": 314,
     "date": "314年五月至冬（西晋建兴二年）",
     "title": "刘曜攻长安与麴允夜袭殷凯",
@@ -3405,7 +3405,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000509,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -3415,10 +3414,11 @@
       7000831,
       7000832,
       7000833
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0314-liu-yao-chang-an"
   },
   {
-    "id": "jin-sixteen-kingdoms-0315-simayi-changan",
+    "id": 3000510,
     "year": 312,
     "date": "西晋永嘉六年（312年）",
     "title": "秦王司马邺在长安被立为皇太子",
@@ -3475,13 +3475,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000510,
     "dynastyId": 1000007,
     "periodId": 2000026,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "jin-sixteen-kingdoms-0315-simayi-changan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0316-changan",
+    "id": 3000511,
     "year": 316,
     "date": "316年",
     "title": "长安陷落与西晋亡",
@@ -3532,16 +3532,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000511,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000697,
       7000695
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0316-changan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0317-eastern-jin",
+    "id": 3000512,
     "year": 317,
     "date": "317年",
     "title": "司马睿在建康称晋王",
@@ -3592,16 +3592,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000512,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000698,
       7000699
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0317-eastern-jin"
   },
   {
-    "id": "jin-sixteen-kingdoms-0317-zu-ti-qiao",
+    "id": 3000513,
     "year": 317,
     "date": "317年（东晋建武元年）",
     "title": "祖逖收复谯城",
@@ -3661,7 +3661,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000513,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -3671,10 +3670,11 @@
       7000836,
       7000837,
       7000838
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0317-zu-ti-qiao"
   },
   {
-    "id": "jin-sixteen-kingdoms-0318-liu-yao-succeeds",
+    "id": 3000514,
     "year": 318,
     "date": "东晋太兴元年（318年）",
     "title": "刘曜即皇帝位，迁都长安并改国号赵",
@@ -3733,15 +3733,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000514,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000716
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0318-liu-yao-succeeds"
   },
   {
-    "id": "jin-sixteen-kingdoms-0318-si-ma-rui-cheng-di",
+    "id": 3000515,
     "year": 318,
     "date": "东晋太兴元年（318年）",
     "title": "司马睿即皇帝位",
@@ -3793,16 +3793,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000515,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000698,
       7000699
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0318-si-ma-rui-cheng-di"
   },
   {
-    "id": "jin-sixteen-kingdoms-0318-wang-dao-fu-zheng",
+    "id": 3000516,
     "year": 318,
     "date": "东晋太兴元年（318年）",
     "title": "王导辅政",
@@ -3856,7 +3856,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000516,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -3864,10 +3863,11 @@
       7000885,
       7000869,
       7000698
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0318-wang-dao-fu-zheng"
   },
   {
-    "id": "jin-sixteen-kingdoms-0319-later-zhao",
+    "id": 3000517,
     "year": 319,
     "date": "319年",
     "title": "石勒称赵王，后赵建立",
@@ -3922,17 +3922,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000517,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000715,
       7000716,
       7000717
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0319-later-zhao"
   },
   {
-    "id": "jin-sixteen-kingdoms-0321-zu-ti-death",
+    "id": 3000518,
     "year": 321,
     "date": "东晋太兴四年（321年）",
     "title": "祖逖卒于雍丘，祖约继领豫州",
@@ -3991,7 +3991,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000518,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -3999,10 +3998,11 @@
       7000871,
       7000700,
       7000885
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0321-zu-ti-death"
   },
   {
-    "id": "jin-sixteen-kingdoms-0322-wangdun",
+    "id": 3000519,
     "year": 322,
     "date": "322年",
     "title": "王敦之乱",
@@ -4054,16 +4054,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000519,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000700,
       7000698
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0322-wangdun"
   },
   {
-    "id": "jin-sixteen-kingdoms-0324-wang-dun-suppression",
+    "id": 3000520,
     "year": 324,
     "date": "324年（东晋太宁二年）",
     "title": "王敦之乱平定",
@@ -4127,7 +4127,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000520,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -4140,10 +4139,11 @@
       7000701,
       7000844,
       7000699
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0324-wang-dun-suppression"
   },
   {
-    "id": "jin-sixteen-kingdoms-0325-simayan-accession",
+    "id": 3000521,
     "year": 325,
     "date": "东晋太宁三年（325年）",
     "title": "司马衍即皇帝位，庾太后临朝",
@@ -4199,7 +4199,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000521,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -4208,10 +4207,11 @@
       7000870,
       7000699,
       7000869
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0325-simayan-accession"
   },
   {
-    "id": "jin-sixteen-kingdoms-0327-sujun",
+    "id": 3000522,
     "year": 327,
     "date": "327年",
     "title": "苏峻之乱",
@@ -4263,16 +4263,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000522,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000701,
       7000702
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0327-sujun"
   },
   {
-    "id": "jin-sixteen-kingdoms-0328-shi-hu-defeats-su-jun",
+    "id": 3000523,
     "year": 327,
     "date": "东晋咸和二年（327年）",
     "title": "石虎击代王纥那，纥那迁大宁",
@@ -4329,16 +4329,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000523,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000715,
       7000838
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0328-shi-hu-defeats-su-jun"
   },
   {
-    "id": "jin-sixteen-kingdoms-0329-shi-le-captures-liu-yao",
+    "id": 3000524,
     "year": 329,
     "date": "329年",
     "title": "石勒洛阳击败并俘获刘曜",
@@ -4396,7 +4396,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000524,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -4404,10 +4403,11 @@
       7000716,
       7000782,
       7000783
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0329-shi-le-captures-liu-yao"
   },
   {
-    "id": "jin-sixteen-kingdoms-0329-su-jun-remnants",
+    "id": 3000525,
     "year": 329,
     "date": "329年二月（东晋咸和四年）",
     "title": "苏峻余党败亡与陶侃温峤清理石头",
@@ -4471,7 +4471,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000525,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -4485,10 +4484,11 @@
       7000850,
       7000851,
       7000852
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0329-su-jun-remnants"
   },
   {
-    "id": "jin-sixteen-kingdoms-0330-shi-le-dies",
+    "id": 3000526,
     "year": 330,
     "date": "东晋咸和五年（330年）",
     "title": "石勒即皇帝位，改元建平",
@@ -4546,17 +4546,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000526,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000715,
       7000838,
       7000783
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0330-shi-le-dies"
   },
   {
-    "id": "jin-sixteen-kingdoms-0335-shi-hu-moves-capital",
+    "id": 3000527,
     "year": 335,
     "date": "东晋咸康元年（335年）",
     "title": "石虎迁都邺城",
@@ -4611,15 +4611,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000527,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000838
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0335-shi-hu-moves-capital"
   },
   {
-    "id": "jin-sixteen-kingdoms-0337-former-yan",
+    "id": 3000528,
     "year": 337,
     "date": "337年",
     "title": "慕容皝称燕王，前燕建立",
@@ -4673,17 +4673,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000528,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000718,
       7000719,
       7000720
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0337-former-yan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0338-dai-shiyijian",
+    "id": 3000529,
     "year": 338,
     "date": "338年",
     "title": "拓跋什翼犍即代王位建国",
@@ -4737,16 +4737,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000529,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000767,
       7000768
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0338-dai-shiyijian"
   },
   {
-    "id": "jin-sixteen-kingdoms-0342-murong-jun-dies",
+    "id": 3000530,
     "year": 341,
     "date": "东晋咸康七年（341年）",
     "title": "慕容皝迁都龙城并攻高句丽",
@@ -4799,15 +4799,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000530,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000718
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0342-murong-jun-dies"
   },
   {
-    "id": "jin-sixteen-kingdoms-0347-cheng-han-fall",
+    "id": 3000531,
     "year": 347,
     "date": "347年",
     "title": "桓温入成都，成汉亡",
@@ -4861,16 +4861,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000531,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000721,
       7000722
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0347-cheng-han-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0348-shi-hu-death",
+    "id": 3000532,
     "year": 349,
     "date": "东晋永和五年（349年）",
     "title": "石虎死，石世继位",
@@ -4927,7 +4927,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000532,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -4937,10 +4936,11 @@
       7000873,
       7000723,
       7000785
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0348-shi-hu-death"
   },
   {
-    "id": "jin-sixteen-kingdoms-0350-ran-min-foundation",
+    "id": 3000533,
     "year": 350,
     "date": "350年",
     "title": "冉闵废石祗建魏并引发羯赵崩解",
@@ -4998,7 +4998,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000533,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5006,10 +5005,11 @@
       7000784,
       7000724,
       7000785
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0350-ran-min-foundation"
   },
   {
-    "id": "jin-sixteen-kingdoms-0351-later-zhao-fall",
+    "id": 3000534,
     "year": 351,
     "date": "永和七年（351年）",
     "title": "刘显弑石祗，后赵终结",
@@ -5063,17 +5063,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000534,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000723,
       7000724,
       7000725
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0351-later-zhao-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0352-fu-hong-founds-qin",
+    "id": 3000535,
     "year": 350,
     "date": "东晋永和六年（350年）",
     "title": "苻洪称三秦王，苻健继领部众",
@@ -5126,16 +5126,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000535,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000874,
       7000786
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0352-fu-hong-founds-qin"
   },
   {
-    "id": "jin-sixteen-kingdoms-0352-yan-min-kills-hu",
+    "id": 3000536,
     "year": 349,
     "date": "东晋永和五年（349年）",
     "title": "冉闵杀石鉴并杀胡羯",
@@ -5187,16 +5187,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000536,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000723,
       7000784
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0352-yan-min-kills-hu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0353-fu-jian-emperor",
+    "id": 3000537,
     "year": 352,
     "date": "东晋永和八年（352年）",
     "title": "苻健即皇帝位",
@@ -5254,17 +5254,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000537,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000786,
       7000788,
       7000789
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0353-fu-jian-emperor"
   },
   {
-    "id": "jin-sixteen-kingdoms-0354-huan-wen-bashang",
+    "id": 3000538,
     "year": 354,
     "date": "354年",
     "title": "桓温北伐入关至灞上，因粮尽南撤",
@@ -5325,7 +5325,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000538,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5334,10 +5333,11 @@
       7000787,
       7000788,
       7000789
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0354-huan-wen-bashang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0355-yao-xiang-killed",
+    "id": 3000539,
     "year": 357,
     "date": "东晋升平元年（357年）",
     "title": "姚襄战死于三原，姚苌降前秦",
@@ -5394,7 +5394,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000539,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5403,10 +5402,11 @@
       7000791,
       7000793,
       7000703
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0355-yao-xiang-killed"
   },
   {
-    "id": "jin-sixteen-kingdoms-0356-huanwen-recovers-luoyang",
+    "id": 3000540,
     "year": 356,
     "date": "356年",
     "title": "桓温北伐收复洛阳并修晋陵",
@@ -5462,17 +5462,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000540,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000721,
       7000790,
       7000787
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0356-huanwen-recovers-luoyang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0357-fujian-accession",
+    "id": 3000541,
     "year": 357,
     "date": "357年",
     "title": "苻坚废苻生并即前秦天王位",
@@ -5528,7 +5528,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000541,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5536,10 +5535,11 @@
       7000791,
       7000792,
       7000793
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0357-fujian-accession"
   },
   {
-    "id": "jin-sixteen-kingdoms-0360-murongjun-death",
+    "id": 3000542,
     "year": 360,
     "date": "360年",
     "title": "前燕慕容儁崩与慕容暐继位",
@@ -5595,7 +5595,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000542,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5603,10 +5602,11 @@
       7000727,
       7000795,
       7000796
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0360-murongjun-death"
   },
   {
-    "id": "jin-sixteen-kingdoms-0363-xie-an-rises",
+    "id": 3000543,
     "year": 366,
     "date": "东晋太和元年（366年）",
     "title": "谢安应桓温之请出任司马",
@@ -5659,16 +5659,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000543,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000876,
       7000721
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0363-xie-an-rises"
   },
   {
-    "id": "jin-sixteen-kingdoms-0365-aidi-death-simayi-accession",
+    "id": 3000544,
     "year": 365,
     "date": "365年",
     "title": "晋哀帝崩与司马奕即位",
@@ -5724,7 +5724,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000544,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5732,10 +5731,11 @@
       7000798,
       7000799,
       7000721
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0365-aidi-death-simayi-accession"
   },
   {
-    "id": "jin-sixteen-kingdoms-0366-zhang-tiansi-surrenders",
+    "id": 3000545,
     "year": 366,
     "date": "东晋太和元年（366年）",
     "title": "张天锡受晋命为凉州牧",
@@ -5788,16 +5788,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000545,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000729,
       7000703
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0366-zhang-tiansi-surrenders"
   },
   {
-    "id": "jin-sixteen-kingdoms-0367-murong-chui-xiangyang",
+    "id": 3000546,
     "year": 367,
     "date": "东晋太和二年（367年）",
     "title": "慕容恪卒后，前燕改任慕容垂",
@@ -5852,7 +5852,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000546,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5861,10 +5860,11 @@
       7000728,
       7000770,
       7000727
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0367-murong-chui-xiangyang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0369-fangtou-battle",
+    "id": 3000547,
     "year": 369,
     "date": "369年",
     "title": "桓温第三次北伐在枋头失利",
@@ -5921,7 +5921,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000547,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5929,10 +5928,11 @@
       7000705,
       7000737,
       7000800
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0369-fangtou-battle"
   },
   {
-    "id": "jin-sixteen-kingdoms-0370-former-yan-fall",
+    "id": 3000548,
     "year": 370,
     "date": "370年",
     "title": "前秦灭前燕，慕容暐出降",
@@ -5987,7 +5987,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000548,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -5995,10 +5994,11 @@
       7000726,
       7000727,
       7000728
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0370-former-yan-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0371-wang-meng-death",
+    "id": 3000549,
     "year": 375,
     "date": "东晋宁康三年（375年）",
     "title": "王猛卒，苻坚任苻融录尚书事",
@@ -6051,16 +6051,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000549,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000726,
       7000703
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0371-wang-meng-death"
   },
   {
-    "id": "jin-sixteen-kingdoms-0373-huan-wen-death",
+    "id": 3000550,
     "year": 373,
     "date": "东晋宁康元年（373年）",
     "title": "桓温卒，桓冲接领部众",
@@ -6113,16 +6113,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000550,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000721,
       7000877
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0373-huan-wen-death"
   },
   {
-    "id": "jin-sixteen-kingdoms-0374-fu-jian-conquers-shu",
+    "id": 3000551,
     "year": 373,
     "date": "东晋咸安三年（373年）",
     "title": "前秦攻取梁州、益州",
@@ -6180,16 +6180,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000551,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000703,
       7000878
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0374-fu-jian-conquers-shu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0375-fu-jian-destroys-dai",
+    "id": 3000552,
     "year": 376,
     "date": "东晋太元元年（376年）",
     "title": "前秦灭代，拓跋什翼犍被杀",
@@ -6244,17 +6244,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000552,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000703,
       7000767,
       7000879
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0375-fu-jian-destroys-dai"
   },
   {
-    "id": "jin-sixteen-kingdoms-0376-former-liang-fall",
+    "id": 3000553,
     "year": 376,
     "date": "376年",
     "title": "苻坚取姑臧，前凉亡",
@@ -6310,7 +6310,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000553,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
@@ -6318,10 +6317,11 @@
       7000729,
       7000730,
       7000731
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0376-former-liang-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0377-xie-xuan-beifu",
+    "id": 3000554,
     "year": 377,
     "date": "东晋太元二年（377年）",
     "title": "谢玄受任兖州刺史，招募北府兵",
@@ -6376,17 +6376,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000554,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000704,
       7000876,
       7000877
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0377-xie-xuan-beifu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0383-feishui",
+    "id": 3000555,
     "year": 383,
     "date": "383年",
     "title": "淝水之战，东晋击败前秦",
@@ -6443,16 +6443,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000555,
     "dynastyId": 1000007,
     "periodId": 2000026,
     "peopleIds": [
       7000703,
       7000704
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0383-feishui"
   },
   {
-    "id": "jin-sixteen-kingdoms-0384-later-yan",
+    "id": 3000556,
     "year": 384,
     "date": "384年",
     "title": "慕容垂建立后燕",
@@ -6502,15 +6502,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000556,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000705
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0384-later-yan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0384-qin-wa-jie",
+    "id": 3000557,
     "year": 384,
     "date": "东晋太元九年（384年）",
     "title": "前秦关东军镇分裂",
@@ -6565,17 +6565,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000557,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000703,
       7000705,
       7000706
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0384-qin-wa-jie"
   },
   {
-    "id": "jin-sixteen-kingdoms-0384-tuo-ba-gui-sheng-le",
+    "id": 3000558,
     "year": 386,
     "date": "东晋太元十一年（386年）",
     "title": "拓跋珪即代王位并居盛乐",
@@ -6627,15 +6627,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000558,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000707
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0384-tuo-ba-gui-sheng-le"
   },
   {
-    "id": "jin-sixteen-kingdoms-0384-western-yan-murong-hong",
+    "id": 3000559,
     "year": 384,
     "date": "384年",
     "title": "慕容泓据关中东部建西燕",
@@ -6690,17 +6690,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000559,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000769,
       7000770,
       7000703
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0384-western-yan-murong-hong"
   },
   {
-    "id": "jin-sixteen-kingdoms-0385-later-qin",
+    "id": 3000560,
     "year": 384,
     "date": "东晋太元九年（384年）",
     "title": "姚苌称万年秦王",
@@ -6751,16 +6751,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000560,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000706,
       7000703
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0385-later-qin"
   },
   {
-    "id": "jin-sixteen-kingdoms-0385-western-qin",
+    "id": 3000561,
     "year": 385,
     "date": "385年",
     "title": "乞伏国仁称大单于，西秦建立",
@@ -6815,17 +6815,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000561,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000732,
       7000703,
       7000733
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0385-western-qin"
   },
   {
-    "id": "jin-sixteen-kingdoms-0385-yao-chang-fu-jian",
+    "id": 3000562,
     "year": 385,
     "date": "东晋太元十年（385年）",
     "title": "姚苌缢杀苻坚于新平",
@@ -6878,16 +6878,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000562,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000706,
       7000703
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0385-yao-chang-fu-jian"
   },
   {
-    "id": "jin-sixteen-kingdoms-0386-later-liang",
+    "id": 3000563,
     "year": 386,
     "date": "386年",
     "title": "吕光据姑臧称酒泉公，后凉建立",
@@ -6942,17 +6942,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000563,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000734,
       7000703,
       7000731
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0386-later-liang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0386-northern-wei",
+    "id": 3000564,
     "year": 386,
     "date": "386年",
     "title": "拓跋珪改称魏王",
@@ -7002,15 +7002,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000564,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000707
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0386-northern-wei"
   },
   {
-    "id": "jin-sixteen-kingdoms-0395-muong-chui-po-wei",
+    "id": 3000565,
     "year": 395,
     "date": "北魏登国十年（395年）",
     "title": "拓跋珪大破后燕军于参合陂",
@@ -7066,17 +7066,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000565,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000707,
       7000738,
       7000705
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0395-muong-chui-po-wei"
   },
   {
-    "id": "jin-sixteen-kingdoms-0396-muong-chui-zu",
+    "id": 3000566,
     "year": 396,
     "date": "北魏登国十一年（396年）",
     "title": "慕容垂卒于沮阳，慕容宝继位",
@@ -7132,16 +7132,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000566,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000705,
       7000738
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0396-muong-chui-zu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0396-xiao-zhaowen-dies",
+    "id": 3000567,
     "year": 396,
     "date": "东晋太元二十一年（396年）",
     "title": "晋孝武帝崩，司马德宗即位",
@@ -7195,16 +7195,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000567,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000880,
       7000881
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0396-xiao-zhaowen-dies"
   },
   {
-    "id": "jin-sixteen-kingdoms-0397-southern-liang",
+    "id": 3000568,
     "year": 397,
     "date": "397年",
     "title": "秃发乌孤称西平王，南凉建立",
@@ -7259,17 +7259,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000568,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000735,
       7000734,
       7000736
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0397-southern-liang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0398-southern-yan",
+    "id": 3000569,
     "year": 398,
     "date": "398年",
     "title": "慕容德称燕王，南燕建立",
@@ -7324,17 +7324,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000569,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000737,
       7000738,
       7000739
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0398-southern-yan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0399-sunen",
+    "id": 3000570,
     "year": 399,
     "date": "399年",
     "title": "孙恩攻会稽，杀王凝之",
@@ -7391,15 +7391,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000570,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000708
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0399-sunen"
   },
   {
-    "id": "jin-sixteen-kingdoms-0400-western-liang",
+    "id": 3000571,
     "year": 400,
     "date": "400年",
     "title": "李暠据敦煌，西凉建立",
@@ -7454,17 +7454,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000571,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000740,
       7000741,
       7000742
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0400-western-liang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0401-northern-liang",
+    "id": 3000572,
     "year": 401,
     "date": "401年",
     "title": "沮渠蒙逊杀段业，北凉建立",
@@ -7518,17 +7518,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000572,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000742,
       7000741,
       7000743
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0401-northern-liang"
   },
   {
-    "id": "jin-sixteen-kingdoms-0403-huanxuan",
+    "id": 3000573,
     "year": 403,
     "date": "403年",
     "title": "桓玄受禅称帝，建国楚",
@@ -7585,16 +7585,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000573,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000710,
       7000881
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0403-huanxuan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0403-later-liang-fall",
+    "id": 3000574,
     "year": 403,
     "date": "403年",
     "title": "姚兴攻入姑臧，后凉亡",
@@ -7648,17 +7648,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000574,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000744,
       7000745,
       7000746
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0403-later-liang-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0404-liuxing-luxun",
+    "id": 3000575,
     "year": 404,
     "date": "东晋元兴三年（404年）",
     "title": "刘裕起兵讨桓玄，晋安帝复辟",
@@ -7719,7 +7719,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000575,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
@@ -7728,10 +7727,11 @@
       7000884,
       7000710,
       7000881
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0404-liuxing-luxun"
   },
   {
-    "id": "jin-sixteen-kingdoms-0405-qiao-zong-seizes-yizhou",
+    "id": 3000576,
     "regimeIds": [
       "qiao-shu"
     ],
@@ -7798,7 +7798,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000576,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
@@ -7810,10 +7809,11 @@
       7000778,
       7000779,
       7000780
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0405-qiao-zong-seizes-yizhou"
   },
   {
-    "id": "jin-sixteen-kingdoms-0407-hu-xia",
+    "id": 3000577,
     "year": 407,
     "date": "407年",
     "title": "赫连勃勃称天王、大单于，胡夏建立",
@@ -7867,16 +7867,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000577,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000747,
       7000744
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0407-hu-xia"
   },
   {
-    "id": "jin-sixteen-kingdoms-0407-northern-yan-gaoyun",
+    "id": 3000578,
     "year": 407,
     "date": "407年",
     "title": "高云即天王，北燕政权起始",
@@ -7930,17 +7930,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000578,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000760,
       7000758,
       7000761
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0407-northern-yan-gaoyun"
   },
   {
-    "id": "jin-sixteen-kingdoms-0409-liu-yu-nan-yan",
+    "id": 3000579,
     "year": 409,
     "date": "东晋义熙五年（409年）",
     "title": "刘裕北伐南燕，进围广固",
@@ -7995,16 +7995,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000579,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000709,
       7000739
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0409-liu-yu-nan-yan"
   },
   {
-    "id": "jin-sixteen-kingdoms-0410-southern-yan-fall",
+    "id": 3000580,
     "year": 410,
     "date": "410年",
     "title": "刘裕克广固，南燕亡",
@@ -8059,17 +8059,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000580,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000709,
       7000739,
       7000748
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0410-southern-yan-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0413-liu-yi-qiao-shu",
+    "id": 3000581,
     "year": 413,
     "date": "东晋义熙九年（413年）",
     "title": "朱龄石攻克成都，谯纵自缢",
@@ -8126,16 +8126,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000581,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000889,
       7000773
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0413-liu-yi-qiao-shu"
   },
   {
-    "id": "jin-sixteen-kingdoms-0414-southern-liang-fall",
+    "id": 3000582,
     "year": 414,
     "date": "414年",
     "title": "乞伏炽磐破乐都，南凉亡",
@@ -8188,16 +8188,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000582,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000749,
       7000750
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0414-southern-liang-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0416-liu-yu-later-qin-bei-fa",
+    "id": 3000583,
     "year": 416,
     "date": "东晋义熙十二年（416年）",
     "title": "刘裕发兵北伐后秦",
@@ -8255,17 +8255,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000583,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000709,
       7000892,
       7000891
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0416-liu-yu-later-qin-bei-fa"
   },
   {
-    "id": "jin-sixteen-kingdoms-0417-liu-yu-later-qin",
+    "id": 3000584,
     "year": 417,
     "date": "东晋义熙十三年（417年）",
     "title": "王镇恶入长安，姚泓出降",
@@ -8322,17 +8322,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000584,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000892,
       7000887,
       7000709
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0417-liu-yu-later-qin"
   },
   {
-    "id": "jin-sixteen-kingdoms-0421-western-liang-fall",
+    "id": 3000585,
     "year": 421,
     "date": "421年",
     "title": "沮渠蒙逊取酒泉，西凉亡",
@@ -8387,17 +8387,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000585,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000742,
       7000751,
       7000740
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0421-western-liang-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0427-bei-wei-xia",
+    "id": 3000586,
     "year": 427,
     "date": "北魏始光四年（427年）",
     "title": "北魏攻取统万城，赫连昌出走",
@@ -8453,16 +8453,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000586,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000711,
       7000755
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0427-bei-wei-xia"
   },
   {
-    "id": "jin-sixteen-kingdoms-0431-hu-xia-fall",
+    "id": 3000587,
     "year": 431,
     "date": "431年",
     "title": "吐谷浑半渡邀击俘赫连定，胡夏亡",
@@ -8517,17 +8517,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000587,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000753,
       7000755,
       7000756
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0431-hu-xia-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0431-western-qin-fall",
+    "id": 3000588,
     "year": 431,
     "date": "431年",
     "title": "胡夏迫乞伏暮末出降，西秦亡",
@@ -8582,17 +8582,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000588,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000752,
       7000753,
       7000754
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0431-western-qin-fall"
   },
   {
-    "id": "jin-sixteen-kingdoms-0436-northern-yan-fall",
+    "id": 3000589,
     "year": 436,
     "date": "436年",
     "title": "北魏取和龙，北燕亡",
@@ -8647,13 +8647,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000589,
     "dynastyId": 1000007,
     "periodId": 2000027,
     "peopleIds": [
       7000711,
       7000757,
       7000758
-    ]
+    ],
+    "eventSlug": "jin-sixteen-kingdoms-0436-northern-yan-fall"
   }
 ]

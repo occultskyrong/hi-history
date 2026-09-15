@@ -1,6 +1,171 @@
 {
-  "western-xia-1038-founding": {
-    "id": "western-xia-1038-founding",
+  "3001134": {
+    "id": 5001163,
+    "chronology": [
+      {
+        "marker": "1020·起点",
+        "title": "李继迁率军进攻灵州",
+        "text": "李继迁率军进攻灵州"
+      },
+      {
+        "marker": "1020·第2步",
+        "title": "攻克并改名西平府",
+        "text": "攻克灵州并改名西平府"
+      },
+      {
+        "marker": "1020·落点",
+        "title": "获得黄河灌区稳定据点",
+        "text": "党项政权获得稳定据点"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·李继迁攻陷灵州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》·李继迁攻陷灵州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001134,
+    "eventSlug": "western-xia-1020-李继迁攻陷灵州"
+  },
+  "3001135": {
+    "id": 5001150,
+    "chronology": [
+      {
+        "marker": "1032年·前提",
+        "title": "李继迁之死与德明继立的背景",
+        "text": "李继迁在攻打西凉府时受吐蕃潘罗支伏击伤重而死；其子李德明继位后调整策略，同时向宋、辽称臣，为西夏建国争取了和平发展的时间。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1032年·发生",
+        "title": "李继迁之死与德明继立的经过",
+        "text": "李继迁在攻打西凉府时受吐蕃潘罗支伏击伤重而死；其子李德明继位后调整策略，同时向宋、辽称臣，为西夏建国争取了和平发展的时间。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1032年·后续",
+        "title": "李继迁之死与德明继立的影响",
+        "text": "李继迁之死与德明继立之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001135,
+    "eventSlug": "western-xia-1032-lijiqian-si"
+  },
+  "3001136": {
+    "id": 5001164,
+    "chronology": [
+      {
+        "marker": "1032·起点",
+        "title": "宋仁宗册封李德明",
+        "text": "宋仁宗册封李德明为夏国公"
+      },
+      {
+        "marker": "1032·第2步",
+        "title": "李德明西攻凉州",
+        "text": "李德明继续向西拓展攻取凉州"
+      },
+      {
+        "marker": "1032·落点",
+        "title": "党项政权壮大",
+        "text": "党项政权在和平环境中壮大"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·李德明受宋封夏国公检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》·李德明受宋封夏国公检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001136,
+    "eventSlug": "western-xia-1032-李德明受宋封夏国公"
+  },
+  "3001137": {
+    "id": 5001165,
+    "chronology": [
+      {
+        "marker": "1035·起点",
+        "title": "李元昊继承父业",
+        "text": "李元昊继承父业后攻取甘州回鹘的凉州"
+      },
+      {
+        "marker": "1035·第2步",
+        "title": "控制河西走廊东端",
+        "text": "西夏控制河西走廊东端"
+      },
+      {
+        "marker": "1035·落点",
+        "title": "打开西域通道",
+        "text": "向西域扩展的通道被打开"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·李元昊攻取回鹘凉州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《西夏纪事本末》·李元昊攻取回鹘凉州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/西夏紀事本末/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001137,
+    "eventSlug": "western-xia-1035-李元昊攻取回鹘凉州"
+  },
+  "3001138": {
+    "id": 5001151,
+    "chronology": [
+      {
+        "marker": "1036年·前提",
+        "title": "宋封李德明为西平王的背景",
+        "text": "宋景李德明为西平王，承认其对夏、银、绥、宥等州的统治；李德明在此期间西攻回鹘、南击吐蕃，扩展了西夏的疆域。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1036年·发生",
+        "title": "宋封李德明为西平王的经过",
+        "text": "宋景李德明为西平王，承认其对夏、银、绥、宥等州的统治；李德明在此期间西攻回鹘、南击吐蕃，扩展了西夏的疆域。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1036年·后续",
+        "title": "宋封李德明为西平王的影响",
+        "text": "宋封李德明为西平王之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001138,
+    "eventSlug": "western-xia-1036-li-deming-shoufeng"
+  },
+  "3001139": {
+    "id": 5001134,
     "chronology": [
       {
         "marker": "1038年 · 起点",
@@ -29,11 +194,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001134,
-    "eventId": 3001139
+    "eventId": 3001139,
+    "eventSlug": "western-xia-1038-founding"
   },
-  "western-xia-1040-sanchuankou": {
-    "id": "western-xia-1040-sanchuankou",
+  "3001140": {
+    "id": 5001135,
     "chronology": [
       {
         "marker": "1040年 · 起点",
@@ -70,11 +235,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001135,
-    "eventId": 3001140
+    "eventId": 3001140,
+    "eventSlug": "western-xia-1040-sanchuankou"
   },
-  "western-xia-1041-haoshuichuan": {
-    "id": "western-xia-1041-haoshuichuan",
+  "3001141": {
+    "id": 5001136,
     "chronology": [
       {
         "marker": "1041年",
@@ -106,11 +271,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001136,
-    "eventId": 3001141
+    "eventId": 3001141,
+    "eventSlug": "western-xia-1041-haoshuichuan"
   },
-  "western-xia-1042-dingchuanzhai": {
-    "id": "western-xia-1042-dingchuanzhai",
+  "3001142": {
+    "id": 5001137,
     "chronology": [
       {
         "marker": "1042年 · 起点",
@@ -147,11 +312,81 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001137,
-    "eventId": 3001142
+    "eventId": 3001142,
+    "eventSlug": "western-xia-1042-dingchuanzhai"
   },
-  "western-xia-1048-xingqing-palace-murder": {
-    "id": "western-xia-1048-xingqing-palace-murder",
+  "3001143": {
+    "id": 5001166,
+    "chronology": [
+      {
+        "marker": "1044·起点",
+        "title": "创制西夏文字",
+        "text": "李元昊建立西夏后创制西夏文字"
+      },
+      {
+        "marker": "1044·第2步",
+        "title": "设立蕃字院汉字院",
+        "text": "设立蕃字院和汉字院分别处理对宋、辽及周边民族文书"
+      },
+      {
+        "marker": "1044·落点",
+        "title": "多文并行制度",
+        "text": "多文并行制度支撑多元外交"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·西夏设立蕃汉二字院检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《西夏书事》·西夏设立蕃汉二字院检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001143,
+    "eventSlug": "western-xia-1044-西夏设立蕃汉二字院"
+  },
+  "3001144": {
+    "id": 5001152,
+    "chronology": [
+      {
+        "marker": "1048年·前提",
+        "title": "没藏氏专权与谅祚幼年的背景",
+        "text": "李元昊被刺死后，没藏讹庞以国相身份总揽军政，尊没藏氏为太后；年幼的谅祚处于没藏氏集团控制之下，西夏进入外戚专权时期。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1048年·发生",
+        "title": "没藏氏专权与谅祚幼年的经过",
+        "text": "李元昊被刺死后，没藏讹庞以国相身份总揽军政，尊没藏氏为太后；年幼的谅祚处于没藏氏集团控制之下，西夏进入外戚专权时期。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1048年·后续",
+        "title": "没藏氏专权与谅祚幼年的影响",
+        "text": "没藏氏专权与谅祚幼年之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      },
+      {
+        "title": "《西夏书事》·谅祚出生与没藏氏专权延续检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001144,
+    "eventSlug": "western-xia-1048-liang-shi-zhuanzheng"
+  },
+  "3001145": {
+    "id": 5001138,
     "chronology": [
       {
         "marker": "1048年正月：宫廷积怨",
@@ -185,11 +420,209 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001138,
-    "eventId": 3001145
+    "eventId": 3001145,
+    "eventSlug": "western-xia-1048-xingqing-palace-murder"
   },
-  "western-xia-1081-song-columns-enter-xia": {
-    "id": "western-xia-1081-song-columns-enter-xia",
+  "3001146": {
+    "id": 5001167,
+    "chronology": [
+      {
+        "marker": "1056·起点",
+        "title": "没藏讹庞试图侵宋",
+        "text": "没藏讹庞试图侵宋扩大势力"
+      },
+      {
+        "marker": "1056·第2步",
+        "title": "宋军击退夏军",
+        "text": "宋军击退夏军"
+      },
+      {
+        "marker": "1056·落点",
+        "title": "内部矛盾加剧",
+        "text": "西夏内部矛盾加剧为日后谅祚亲政创造条件"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·没藏讹庞侵宋被击退检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》·没藏讹庞侵宋被击退检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001146,
+    "eventSlug": "western-xia-1056-没藏讹庞侵宋被击退"
+  },
+  "3001147": {
+    "id": 5001153,
+    "chronology": [
+      {
+        "marker": "1061年·前提",
+        "title": "谅祚亲政与梁氏崛起的背景",
+        "text": "李谅祚年长后诛杀没藏讹庞集团，开始亲政；此后梁氏（毅宗谅祚之妻）家族逐渐在西夏政治中占据重要地位。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1061年·发生",
+        "title": "谅祚亲政与梁氏崛起的经过",
+        "text": "李谅祚年长后诛杀没藏讹庞集团，开始亲政；此后梁氏（毅宗谅祚之妻）家族逐渐在西夏政治中占据重要地位。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1061年·后续",
+        "title": "谅祚亲政与梁氏崛起的影响",
+        "text": "谅祚亲政与梁氏崛起之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001147,
+    "eventSlug": "western-xia-1061-liang-zhengbian"
+  },
+  "3001148": {
+    "id": 5001154,
+    "chronology": [
+      {
+        "marker": "1067年·前提",
+        "title": "梁太后控制秉常与长期专权的背景",
+        "text": "李秉常幼年即位，梁太后及其弟梁乙埋长期把持朝政；梁氏集团推行蕃礼、恶化与宋关系，导致宋神宗时期五路伐夏。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1067年·发生",
+        "title": "梁太后控制秉常与长期专权的经过",
+        "text": "李秉常幼年即位，梁太后及其弟梁乙埋长期把持朝政；梁氏集团推行蕃礼、恶化与宋关系，导致宋神宗时期五路伐夏。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1067年·后续",
+        "title": "梁太后控制秉常与长期专权的影响",
+        "text": "梁太后控制秉常与长期专权之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001148,
+    "eventSlug": "western-xia-1067-liang-shi-kongzhi"
+  },
+  "3001149": {
+    "id": 5001168,
+    "chronology": [
+      {
+        "marker": "1068·起点",
+        "title": "李谅祚去世",
+        "text": "李谅祚去世，其子李秉常幼年即位"
+      },
+      {
+        "marker": "1068·第2步",
+        "title": "梁太后掌权",
+        "text": "梁太后与梁乙埋开始掌权"
+      },
+      {
+        "marker": "1068·落点",
+        "title": "进入外戚专权时期",
+        "text": "西夏进入新的外戚专权时期"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·谅祚去世秉常幼年即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《西夏书事》·谅祚去世秉常幼年即位检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001149,
+    "eventSlug": "western-xia-1068-谅祚去世秉常幼年即位"
+  },
+  "3001150": {
+    "id": 5001169,
+    "chronology": [
+      {
+        "marker": "1076·起点",
+        "title": "梁太后发动对宋战争",
+        "text": "梁太后为巩固权力发动对宋战争"
+      },
+      {
+        "marker": "1076·第2步",
+        "title": "夏军进攻兰州",
+        "text": "夏军进攻兰州方向"
+      },
+      {
+        "marker": "1076·落点",
+        "title": "宋军坚守",
+        "text": "宋军坚守城池，双方进入新一轮边境冲突"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·梁太后侵宋兰州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》·梁太后侵宋兰州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001150,
+    "eventSlug": "western-xia-1076-梁太后侵宋兰州"
+  },
+  "3001151": {
+    "id": 5001140,
+    "chronology": [
+      {
+        "marker": "1081年 · 起点",
+        "title": "宋神宗利用西夏内部继承危机 命五路军分别深入",
+        "text": "宋神宗利用西夏内部继承危机，命五路军分别深入。"
+      },
+      {
+        "marker": "1081年 · 第2步",
+        "title": "各军缺乏统一节制 补给线过长",
+        "text": "各军缺乏统一节制，补给线过长。"
+      },
+      {
+        "marker": "1081年 · 落点",
+        "title": "夏军坚壁并袭扰粮道 宋军撤退",
+        "text": "夏军坚壁并袭扰粮道，宋军撤退。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》 · 宋五路伐夏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7485"
+      },
+      {
+        "title": "《西夏纪事本末》 · 宋五路伐夏检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%A4%8F%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001151,
+    "eventSlug": "western-xia-1081-five-routes"
+  },
+  "3001152": {
+    "id": 5001139,
     "chronology": [
       {
         "marker": "1081年夏：宋廷发五路军",
@@ -223,44 +656,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001139,
-    "eventId": 3001152
+    "eventId": 3001152,
+    "eventSlug": "western-xia-1081-song-columns-enter-xia"
   },
-  "western-xia-1081-five-routes": {
-    "id": "western-xia-1081-five-routes",
-    "chronology": [
-      {
-        "marker": "1081年 · 起点",
-        "title": "宋神宗利用西夏内部继承危机 命五路军分别深入",
-        "text": "宋神宗利用西夏内部继承危机，命五路军分别深入。"
-      },
-      {
-        "marker": "1081年 · 第2步",
-        "title": "各军缺乏统一节制 补给线过长",
-        "text": "各军缺乏统一节制，补给线过长。"
-      },
-      {
-        "marker": "1081年 · 落点",
-        "title": "夏军坚壁并袭扰粮道 宋军撤退",
-        "text": "夏军坚壁并袭扰粮道，宋军撤退。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》 · 宋五路伐夏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7485"
-      },
-      {
-        "title": "《西夏纪事本末》 · 宋五路伐夏检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%A4%8F%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001140,
-    "eventId": 3001151
-  },
-  "western-xia-1082-battle-of-yongle": {
-    "id": "western-xia-1082-battle-of-yongle",
+  "3001153": {
+    "id": 5001141,
     "chronology": [
       {
         "marker": "宋军筑城",
@@ -294,44 +694,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001141,
-    "eventId": 3001153
+    "eventId": 3001153,
+    "eventSlug": "western-xia-1082-battle-of-yongle"
   },
-  "western-xia-1086-qianshun": {
-    "id": "western-xia-1086-qianshun",
-    "chronology": [
-      {
-        "marker": "1086年 · 起点",
-        "title": "李乾顺幼年即位 梁太后与外戚掌权",
-        "text": "李乾顺幼年即位，梁太后与外戚掌权。"
-      },
-      {
-        "marker": "1086年 · 第2步",
-        "title": "夏廷在辽宋之间调整外交",
-        "text": "夏廷在辽宋之间调整外交。"
-      },
-      {
-        "marker": "1086年 · 落点",
-        "title": "亲政后他削弱外戚并恢复王室控制",
-        "text": "亲政后他削弱外戚并恢复王室控制。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》 · 李乾顺亲政前的权力重组检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7485"
-      },
-      {
-        "title": "《西夏纪事本末》 · 李乾顺亲政前的权力重组检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%A4%8F%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001142,
-    "eventId": 3001155
-  },
-  "western-xia-1086-liang-regency-after-succession": {
-    "id": "western-xia-1086-liang-regency-after-succession",
+  "3001154": {
+    "id": 5001143,
     "chronology": [
       {
         "marker": "1086年春：李秉常去世",
@@ -365,11 +732,275 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001143,
-    "eventId": 3001154
+    "eventId": 3001154,
+    "eventSlug": "western-xia-1086-liang-regency-after-succession"
   },
-  "western-xia-1139-xingqing-rencheng-succession": {
-    "id": "western-xia-1139-xingqing-rencheng-succession",
+  "3001155": {
+    "id": 5001142,
+    "chronology": [
+      {
+        "marker": "1086年 · 起点",
+        "title": "李乾顺幼年即位 梁太后与外戚掌权",
+        "text": "李乾顺幼年即位，梁太后与外戚掌权。"
+      },
+      {
+        "marker": "1086年 · 第2步",
+        "title": "夏廷在辽宋之间调整外交",
+        "text": "夏廷在辽宋之间调整外交。"
+      },
+      {
+        "marker": "1086年 · 落点",
+        "title": "亲政后他削弱外戚并恢复王室控制",
+        "text": "亲政后他削弱外戚并恢复王室控制。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》 · 李乾顺亲政前的权力重组检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7485"
+      },
+      {
+        "title": "《西夏纪事本末》 · 李乾顺亲政前的权力重组检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%A4%8F%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001155,
+    "eventSlug": "western-xia-1086-qianshun"
+  },
+  "3001156": {
+    "id": 5001170,
+    "chronology": [
+      {
+        "marker": "1091·起点",
+        "title": "西夏修复洪州城堡",
+        "text": "西夏在边境修复洪州等城堡"
+      },
+      {
+        "marker": "1091·第2步",
+        "title": "宋军加强边防",
+        "text": "宋军加强边防"
+      },
+      {
+        "marker": "1091·落点",
+        "title": "横山方向对峙",
+        "text": "双方在横山方向持续对峙"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·西夏修复洪州与宋对峙检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》·西夏修复洪州与宋对峙检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001156,
+    "eventSlug": "western-xia-1091-西夏修复洪州与宋对峙"
+  },
+  "3001157": {
+    "id": 5001155,
+    "chronology": [
+      {
+        "marker": "1098年·前提",
+        "title": "辽国毒杀梁太后的背景",
+        "text": "辽道宗遣使至西夏，以毒酒杀害梁太后；此举意在结束梁氏专权、恢复李乾顺的独立统治，西夏与辽关系发生重要变化。"
+      },
+      {
+        "marker": "1098年·发生",
+        "title": "辽国毒杀梁太后的经过",
+        "text": "辽道宗遣使至西夏，以毒酒杀害梁太后；此举意在结束梁氏专权、恢复李乾顺的独立统治，西夏与辽关系发生重要变化。"
+      },
+      {
+        "marker": "1098年·后续",
+        "title": "辽国毒杀梁太后的影响",
+        "text": "辽国毒杀梁太后之后"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001157,
+    "eventSlug": "western-xia-1098-liao-du-shi"
+  },
+  "3001158": {
+    "id": 5001171,
+    "chronology": [
+      {
+        "marker": "1099·起点",
+        "title": "李乾顺亲政",
+        "text": "李乾顺亲政后击败辽军于洪州方向"
+      },
+      {
+        "marker": "1099·第2步",
+        "title": "辽夏关系裂痕",
+        "text": "西夏与辽关系出现裂痕"
+      },
+      {
+        "marker": "1099·落点",
+        "title": "寻求外交平衡",
+        "text": "西夏在辽金之间寻求新的外交平衡"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·李乾顺击败辽军于洪州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《西夏书事》·李乾顺击败辽军于洪州检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001158,
+    "eventSlug": "western-xia-1099-李乾顺击败辽军于洪州"
+  },
+  "3001159": {
+    "id": 5001156,
+    "chronology": [
+      {
+        "marker": "1108年·前提",
+        "title": "李乾顺亲政与汉制改革的背景",
+        "text": "辽国毒杀梁太后后，李乾顺开始亲政；他推行汉制、兴办学校、设立科举，试图以儒家礼制巩固皇权，西夏进入崇儒时期。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1108年·发生",
+        "title": "李乾顺亲政与汉制改革的经过",
+        "text": "辽国毒杀梁太后后，李乾顺开始亲政；他推行汉制、兴办学校、设立科举，试图以儒家礼制巩固皇权，西夏进入崇儒时期。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1108年·后续",
+        "title": "李乾顺亲政与汉制改革的影响",
+        "text": "李乾顺亲政与汉制改革之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001159,
+    "eventSlug": "western-xia-1108-li-qian-shun-qinzheng"
+  },
+  "3001160": {
+    "id": 5001172,
+    "chronology": [
+      {
+        "marker": "1114·起点",
+        "title": "金军攻辽",
+        "text": "金军攻辽，西夏出兵援辽"
+      },
+      {
+        "marker": "1114·第2步",
+        "title": "夏军与金军交战",
+        "text": "夏军在辽西方向与金军交战"
+      },
+      {
+        "marker": "1114·落点",
+        "title": "阻止金朝扩张",
+        "text": "西夏试图阻止金朝扩张"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《金史》·西夏助辽抗金检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
+      },
+      {
+        "title": "《宋史》·西夏助辽抗金检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001160,
+    "eventSlug": "western-xia-1114-西夏助辽抗金"
+  },
+  "3001161": {
+    "id": 5001173,
+    "chronology": [
+      {
+        "marker": "1123·起点",
+        "title": "辽朝灭亡",
+        "text": "辽朝灭亡后西夏向金朝称臣"
+      },
+      {
+        "marker": "1123·第2步",
+        "title": "金朝册封",
+        "text": "金朝册封李乾顺为夏国王"
+      },
+      {
+        "marker": "1123·落点",
+        "title": "建立宗藩关系",
+        "text": "西夏与金建立宗藩关系"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《金史》·西夏向金称臣检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
+      },
+      {
+        "title": "《宋史》·西夏向金称臣检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001161,
+    "eventSlug": "western-xia-1123-西夏向金称臣"
+  },
+  "3001162": {
+    "id": 5001174,
+    "chronology": [
+      {
+        "marker": "1125·起点",
+        "title": "趁宋金战争之机",
+        "text": "趁宋金战争之机西夏攻取宋朝天德、云内等地"
+      },
+      {
+        "marker": "1125·第2步",
+        "title": "疆域向东南扩展",
+        "text": "西夏疆域向东南扩展"
+      },
+      {
+        "marker": "1125·落点",
+        "title": "边境格局变化",
+        "text": "宋夏边境格局发生变化"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史》·西夏取宋天德云内检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《金史》·西夏取宋天德云内检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001162,
+    "eventSlug": "western-xia-1125-西夏取宋天德云内"
+  },
+  "3001163": {
+    "id": 5001144,
     "chronology": [
       {
         "marker": "1139年春：乾顺去世",
@@ -411,11 +1042,110 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001144,
-    "eventId": 3001163
+    "eventId": 3001163,
+    "eventSlug": "western-xia-1139-xingqing-rencheng-succession"
   },
-  "western-xia-1170-renxiaos-executes-rendejing": {
-    "id": "western-xia-1170-renxiaos-executes-rendejing",
+  "3001164": {
+    "id": 5001175,
+    "chronology": [
+      {
+        "marker": "1140·起点",
+        "title": "金朝划界",
+        "text": "金朝将陕西北部地界划归西夏"
+      },
+      {
+        "marker": "1140·第2步",
+        "title": "划定明确疆界",
+        "text": "西夏与金划定明确疆界"
+      },
+      {
+        "marker": "1140·落点",
+        "title": "长期和平相处",
+        "text": "双方进入长期和平相处阶段"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《金史》·西夏与金划定疆界检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
+      },
+      {
+        "title": "《宋史》·西夏与金划定疆界检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001164,
+    "eventSlug": "western-xia-1140-西夏与金划定疆界"
+  },
+  "3001165": {
+    "id": 5001157,
+    "chronology": [
+      {
+        "marker": "1149年·前提",
+        "title": "李仁孝时期的制度建设的背景",
+        "text": "李仁孝在位期间完善科举、学校、法律和祭祀制度，西夏达到全盛；他尊孔子为文宣帝，在全国各州县普遍设立学校。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1149年·发生",
+        "title": "李仁孝时期的制度建设的经过",
+        "text": "李仁孝在位期间完善科举、学校、法律和祭祀制度，西夏达到全盛；他尊孔子为文宣帝，在全国各州县普遍设立学校。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1149年·后续",
+        "title": "李仁孝时期的制度建设的影响",
+        "text": "李仁孝时期的制度建设之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001165,
+    "eventSlug": "western-xia-1149-li-ren-xiao-gaige"
+  },
+  "3001166": {
+    "id": 5001176,
+    "chronology": [
+      {
+        "marker": "1155·起点",
+        "title": "秘密联络通道",
+        "text": "西夏与南宋之间存在秘密联络通道"
+      },
+      {
+        "marker": "1155·第2步",
+        "title": "边境商人传递信息",
+        "text": "双方通过边境商人传递信息"
+      },
+      {
+        "marker": "1155·落点",
+        "title": "灵活外交",
+        "text": "西夏在宋金之间保持灵活外交"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《金史》·西夏与南宋秘密联络检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
+      },
+      {
+        "title": "《宋史》·西夏与南宋秘密联络检索入口",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001166,
+    "eventSlug": "western-xia-1155-西夏与南宋秘密联络"
+  },
+  "3001167": {
+    "id": 5001145,
     "chronology": [
       {
         "marker": "权臣专政",
@@ -457,11 +1187,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001145,
-    "eventId": 3001167
+    "eventId": 3001167,
+    "eventSlug": "western-xia-1170-renxiaos-executes-rendejing"
   },
-  "western-xia-1193-chunyou": {
-    "id": "western-xia-1193-chunyou",
+  "3001168": {
+    "id": 5001146,
     "chronology": [
       {
         "marker": "1193年 · 起点",
@@ -490,11 +1220,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001146,
-    "eventId": 3001168
+    "eventId": 3001168,
+    "eventSlug": "western-xia-1193-chunyou"
   },
-  "western-xia-1206-anquan": {
-    "id": "western-xia-1206-anquan",
+  "3001169": {
+    "id": 5001158,
+    "chronology": [
+      {
+        "marker": "1205年·前提",
+        "title": "蒙古首次入侵西夏的背景",
+        "text": "成吉思汗统一蒙古后首次攻夏，攻破力吉里寨；西夏向金朝求援被拒，从此陷入蒙古持续入侵的困境。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
+      },
+      {
+        "marker": "1205年·发生",
+        "title": "蒙古首次入侵西夏的经过",
+        "text": "成吉思汗统一蒙古后首次攻夏，攻破力吉里寨；西夏向金朝求援被拒，从此陷入蒙古持续入侵的困境。。这一事件直接改变了当时的力量对比和政治格局。"
+      },
+      {
+        "marker": "1205年·后续",
+        "title": "蒙古首次入侵西夏的影响",
+        "text": "蒙古首次入侵西夏之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《宋史·夏国传》",
+        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
+      },
+      {
+        "title": "《续资治通鉴长编》相关卷次",
+        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3001169,
+    "eventSlug": "western-xia-1205-lianmeng-shibai"
+  },
+  "3001170": {
+    "id": 5001147,
     "chronology": [
       {
         "marker": "1206年 · 起点",
@@ -523,11 +1286,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001147,
-    "eventId": 3001170
+    "eventId": 3001170,
+    "eventSlug": "western-xia-1206-anquan"
   },
-  "western-xia-1209-mongol-siege": {
-    "id": "western-xia-1209-mongol-siege",
+  "3001171": {
+    "id": 5001148,
     "chronology": [
       {
         "marker": "1209年 · 起点",
@@ -564,11 +1327,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001148,
-    "eventId": 3001171
+    "eventId": 3001171,
+    "eventSlug": "western-xia-1209-mongol-siege"
   },
-  "western-xia-1211-zunxu-accession": {
-    "id": "western-xia-1211-zunxu-accession",
+  "3001172": {
+    "id": 5001149,
     "chronology": [
       {
         "marker": "外患加剧",
@@ -602,312 +1365,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001149,
-    "eventId": 3001172
+    "eventId": 3001172,
+    "eventSlug": "western-xia-1211-zunxu-accession"
   },
-  "western-xia-1032-lijiqian-si": {
-    "id": "western-xia-1032-lijiqian-si",
-    "chronology": [
-      {
-        "marker": "1032年·前提",
-        "title": "李继迁之死与德明继立的背景",
-        "text": "李继迁在攻打西凉府时受吐蕃潘罗支伏击伤重而死；其子李德明继位后调整策略，同时向宋、辽称臣，为西夏建国争取了和平发展的时间。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1032年·发生",
-        "title": "李继迁之死与德明继立的经过",
-        "text": "李继迁在攻打西凉府时受吐蕃潘罗支伏击伤重而死；其子李德明继位后调整策略，同时向宋、辽称臣，为西夏建国争取了和平发展的时间。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1032年·后续",
-        "title": "李继迁之死与德明继立的影响",
-        "text": "李继迁之死与德明继立之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001150,
-    "eventId": 3001135
-  },
-  "western-xia-1036-li-deming-shoufeng": {
-    "id": "western-xia-1036-li-deming-shoufeng",
-    "chronology": [
-      {
-        "marker": "1036年·前提",
-        "title": "宋封李德明为西平王的背景",
-        "text": "宋景李德明为西平王，承认其对夏、银、绥、宥等州的统治；李德明在此期间西攻回鹘、南击吐蕃，扩展了西夏的疆域。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1036年·发生",
-        "title": "宋封李德明为西平王的经过",
-        "text": "宋景李德明为西平王，承认其对夏、银、绥、宥等州的统治；李德明在此期间西攻回鹘、南击吐蕃，扩展了西夏的疆域。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1036年·后续",
-        "title": "宋封李德明为西平王的影响",
-        "text": "宋封李德明为西平王之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001151,
-    "eventId": 3001138
-  },
-  "western-xia-1048-liang-shi-zhuanzheng": {
-    "id": "western-xia-1048-liang-shi-zhuanzheng",
-    "chronology": [
-      {
-        "marker": "1048年·前提",
-        "title": "没藏氏专权与谅祚幼年的背景",
-        "text": "李元昊被刺死后，没藏讹庞以国相身份总揽军政，尊没藏氏为太后；年幼的谅祚处于没藏氏集团控制之下，西夏进入外戚专权时期。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1048年·发生",
-        "title": "没藏氏专权与谅祚幼年的经过",
-        "text": "李元昊被刺死后，没藏讹庞以国相身份总揽军政，尊没藏氏为太后；年幼的谅祚处于没藏氏集团控制之下，西夏进入外戚专权时期。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1048年·后续",
-        "title": "没藏氏专权与谅祚幼年的影响",
-        "text": "没藏氏专权与谅祚幼年之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      },
-      {
-        "title": "《西夏书事》·谅祚出生与没藏氏专权延续检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001152,
-    "eventId": 3001144
-  },
-  "western-xia-1061-liang-zhengbian": {
-    "id": "western-xia-1061-liang-zhengbian",
-    "chronology": [
-      {
-        "marker": "1061年·前提",
-        "title": "谅祚亲政与梁氏崛起的背景",
-        "text": "李谅祚年长后诛杀没藏讹庞集团，开始亲政；此后梁氏（毅宗谅祚之妻）家族逐渐在西夏政治中占据重要地位。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1061年·发生",
-        "title": "谅祚亲政与梁氏崛起的经过",
-        "text": "李谅祚年长后诛杀没藏讹庞集团，开始亲政；此后梁氏（毅宗谅祚之妻）家族逐渐在西夏政治中占据重要地位。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1061年·后续",
-        "title": "谅祚亲政与梁氏崛起的影响",
-        "text": "谅祚亲政与梁氏崛起之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001153,
-    "eventId": 3001147
-  },
-  "western-xia-1067-liang-shi-kongzhi": {
-    "id": "western-xia-1067-liang-shi-kongzhi",
-    "chronology": [
-      {
-        "marker": "1067年·前提",
-        "title": "梁太后控制秉常与长期专权的背景",
-        "text": "李秉常幼年即位，梁太后及其弟梁乙埋长期把持朝政；梁氏集团推行蕃礼、恶化与宋关系，导致宋神宗时期五路伐夏。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1067年·发生",
-        "title": "梁太后控制秉常与长期专权的经过",
-        "text": "李秉常幼年即位，梁太后及其弟梁乙埋长期把持朝政；梁氏集团推行蕃礼、恶化与宋关系，导致宋神宗时期五路伐夏。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1067年·后续",
-        "title": "梁太后控制秉常与长期专权的影响",
-        "text": "梁太后控制秉常与长期专权之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001154,
-    "eventId": 3001148
-  },
-  "western-xia-1098-liao-du-shi": {
-    "id": "western-xia-1098-liao-du-shi",
-    "chronology": [
-      {
-        "marker": "1098年·前提",
-        "title": "辽国毒杀梁太后的背景",
-        "text": "辽道宗遣使至西夏，以毒酒杀害梁太后；此举意在结束梁氏专权、恢复李乾顺的独立统治，西夏与辽关系发生重要变化。"
-      },
-      {
-        "marker": "1098年·发生",
-        "title": "辽国毒杀梁太后的经过",
-        "text": "辽道宗遣使至西夏，以毒酒杀害梁太后；此举意在结束梁氏专权、恢复李乾顺的独立统治，西夏与辽关系发生重要变化。"
-      },
-      {
-        "marker": "1098年·后续",
-        "title": "辽国毒杀梁太后的影响",
-        "text": "辽国毒杀梁太后之后"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001155,
-    "eventId": 3001157
-  },
-  "western-xia-1108-li-qian-shun-qinzheng": {
-    "id": "western-xia-1108-li-qian-shun-qinzheng",
-    "chronology": [
-      {
-        "marker": "1108年·前提",
-        "title": "李乾顺亲政与汉制改革的背景",
-        "text": "辽国毒杀梁太后后，李乾顺开始亲政；他推行汉制、兴办学校、设立科举，试图以儒家礼制巩固皇权，西夏进入崇儒时期。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1108年·发生",
-        "title": "李乾顺亲政与汉制改革的经过",
-        "text": "辽国毒杀梁太后后，李乾顺开始亲政；他推行汉制、兴办学校、设立科举，试图以儒家礼制巩固皇权，西夏进入崇儒时期。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1108年·后续",
-        "title": "李乾顺亲政与汉制改革的影响",
-        "text": "李乾顺亲政与汉制改革之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001156,
-    "eventId": 3001159
-  },
-  "western-xia-1149-li-ren-xiao-gaige": {
-    "id": "western-xia-1149-li-ren-xiao-gaige",
-    "chronology": [
-      {
-        "marker": "1149年·前提",
-        "title": "李仁孝时期的制度建设的背景",
-        "text": "李仁孝在位期间完善科举、学校、法律和祭祀制度，西夏达到全盛；他尊孔子为文宣帝，在全国各州县普遍设立学校。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1149年·发生",
-        "title": "李仁孝时期的制度建设的经过",
-        "text": "李仁孝在位期间完善科举、学校、法律和祭祀制度，西夏达到全盛；他尊孔子为文宣帝，在全国各州县普遍设立学校。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1149年·后续",
-        "title": "李仁孝时期的制度建设的影响",
-        "text": "李仁孝时期的制度建设之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001157,
-    "eventId": 3001165
-  },
-  "western-xia-1205-lianmeng-shibai": {
-    "id": "western-xia-1205-lianmeng-shibai",
-    "chronology": [
-      {
-        "marker": "1205年·前提",
-        "title": "蒙古首次入侵西夏的背景",
-        "text": "成吉思汗统一蒙古后首次攻夏，攻破力吉里寨；西夏向金朝求援被拒，从此陷入蒙古持续入侵的困境。。在此之前，相关各方已在政治、军事或外交层面进行了长期的互动与博弈。"
-      },
-      {
-        "marker": "1205年·发生",
-        "title": "蒙古首次入侵西夏的经过",
-        "text": "成吉思汗统一蒙古后首次攻夏，攻破力吉里寨；西夏向金朝求援被拒，从此陷入蒙古持续入侵的困境。。这一事件直接改变了当时的力量对比和政治格局。"
-      },
-      {
-        "marker": "1205年·后续",
-        "title": "蒙古首次入侵西夏的影响",
-        "text": "蒙古首次入侵西夏之后，相关政策或军事态势延续了其影响，后续数年内相关各方围绕此事仍有持续互动。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史·夏国传》",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》相关卷次",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長編/卷001"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001158,
-    "eventId": 3001169
-  },
-  "western-xia-1217-xixia-touxiang-mengke": {
-    "id": "western-xia-1217-xixia-touxiang-mengke",
+  "3001173": {
+    "id": 5001159,
     "chronology": [
       {
         "marker": "1217年·前提",
@@ -936,11 +1398,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001159,
-    "eventId": 3001173
+    "eventId": 3001173,
+    "eventSlug": "western-xia-1217-xixia-touxiang-mengke"
   },
-  "western-xia-1223-zhongxing-weiji": {
-    "id": "western-xia-1223-zhongxing-weiji",
+  "3001174": {
+    "id": 5001160,
     "chronology": [
       {
         "marker": "1223年·前提",
@@ -969,11 +1431,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001160,
-    "eventId": 3001174
+    "eventId": 3001174,
+    "eventSlug": "western-xia-1223-zhongxing-weiji"
   },
-  "western-xia-1226-mengke-zuihou-jinzhan": {
-    "id": "western-xia-1226-mengke-zuihou-jinzhan",
+  "3001175": {
+    "id": 5001161,
     "chronology": [
       {
         "marker": "1226年·前提",
@@ -1002,11 +1464,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001161,
-    "eventId": 3001175
+    "eventId": 3001175,
+    "eventSlug": "western-xia-1226-mengke-zuihou-jinzhan"
   },
-  "western-xia-1227-zhongxing-touxiang": {
-    "id": "western-xia-1227-zhongxing-touxiang",
+  "3001176": {
+    "id": 5001162,
     "chronology": [
       {
         "marker": "1227年·前提",
@@ -1043,473 +1505,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001162,
-    "eventId": 3001176
+    "eventId": 3001176,
+    "eventSlug": "western-xia-1227-zhongxing-touxiang"
   },
-  "western-xia-1020-李继迁攻陷灵州": {
-    "id": "western-xia-1020-李继迁攻陷灵州",
-    "chronology": [
-      {
-        "marker": "1020·起点",
-        "title": "李继迁率军进攻灵州",
-        "text": "李继迁率军进攻灵州"
-      },
-      {
-        "marker": "1020·第2步",
-        "title": "攻克并改名西平府",
-        "text": "攻克灵州并改名西平府"
-      },
-      {
-        "marker": "1020·落点",
-        "title": "获得黄河灌区稳定据点",
-        "text": "党项政权获得稳定据点"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·李继迁攻陷灵州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》·李继迁攻陷灵州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001163,
-    "eventId": 3001134
-  },
-  "western-xia-1032-李德明受宋封夏国公": {
-    "id": "western-xia-1032-李德明受宋封夏国公",
-    "chronology": [
-      {
-        "marker": "1032·起点",
-        "title": "宋仁宗册封李德明",
-        "text": "宋仁宗册封李德明为夏国公"
-      },
-      {
-        "marker": "1032·第2步",
-        "title": "李德明西攻凉州",
-        "text": "李德明继续向西拓展攻取凉州"
-      },
-      {
-        "marker": "1032·落点",
-        "title": "党项政权壮大",
-        "text": "党项政权在和平环境中壮大"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·李德明受宋封夏国公检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》·李德明受宋封夏国公检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001164,
-    "eventId": 3001136
-  },
-  "western-xia-1035-李元昊攻取回鹘凉州": {
-    "id": "western-xia-1035-李元昊攻取回鹘凉州",
-    "chronology": [
-      {
-        "marker": "1035·起点",
-        "title": "李元昊继承父业",
-        "text": "李元昊继承父业后攻取甘州回鹘的凉州"
-      },
-      {
-        "marker": "1035·第2步",
-        "title": "控制河西走廊东端",
-        "text": "西夏控制河西走廊东端"
-      },
-      {
-        "marker": "1035·落点",
-        "title": "打开西域通道",
-        "text": "向西域扩展的通道被打开"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·李元昊攻取回鹘凉州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《西夏纪事本末》·李元昊攻取回鹘凉州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/西夏紀事本末/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001165,
-    "eventId": 3001137
-  },
-  "western-xia-1044-西夏设立蕃汉二字院": {
-    "id": "western-xia-1044-西夏设立蕃汉二字院",
-    "chronology": [
-      {
-        "marker": "1044·起点",
-        "title": "创制西夏文字",
-        "text": "李元昊建立西夏后创制西夏文字"
-      },
-      {
-        "marker": "1044·第2步",
-        "title": "设立蕃字院汉字院",
-        "text": "设立蕃字院和汉字院分别处理对宋、辽及周边民族文书"
-      },
-      {
-        "marker": "1044·落点",
-        "title": "多文并行制度",
-        "text": "多文并行制度支撑多元外交"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·西夏设立蕃汉二字院检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《西夏书事》·西夏设立蕃汉二字院检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001166,
-    "eventId": 3001143
-  },
-  "western-xia-1056-没藏讹庞侵宋被击退": {
-    "id": "western-xia-1056-没藏讹庞侵宋被击退",
-    "chronology": [
-      {
-        "marker": "1056·起点",
-        "title": "没藏讹庞试图侵宋",
-        "text": "没藏讹庞试图侵宋扩大势力"
-      },
-      {
-        "marker": "1056·第2步",
-        "title": "宋军击退夏军",
-        "text": "宋军击退夏军"
-      },
-      {
-        "marker": "1056·落点",
-        "title": "内部矛盾加剧",
-        "text": "西夏内部矛盾加剧为日后谅祚亲政创造条件"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·没藏讹庞侵宋被击退检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》·没藏讹庞侵宋被击退检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001167,
-    "eventId": 3001146
-  },
-  "western-xia-1068-谅祚去世秉常幼年即位": {
-    "id": "western-xia-1068-谅祚去世秉常幼年即位",
-    "chronology": [
-      {
-        "marker": "1068·起点",
-        "title": "李谅祚去世",
-        "text": "李谅祚去世，其子李秉常幼年即位"
-      },
-      {
-        "marker": "1068·第2步",
-        "title": "梁太后掌权",
-        "text": "梁太后与梁乙埋开始掌权"
-      },
-      {
-        "marker": "1068·落点",
-        "title": "进入外戚专权时期",
-        "text": "西夏进入新的外戚专权时期"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·谅祚去世秉常幼年即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《西夏书事》·谅祚去世秉常幼年即位检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001168,
-    "eventId": 3001149
-  },
-  "western-xia-1076-梁太后侵宋兰州": {
-    "id": "western-xia-1076-梁太后侵宋兰州",
-    "chronology": [
-      {
-        "marker": "1076·起点",
-        "title": "梁太后发动对宋战争",
-        "text": "梁太后为巩固权力发动对宋战争"
-      },
-      {
-        "marker": "1076·第2步",
-        "title": "夏军进攻兰州",
-        "text": "夏军进攻兰州方向"
-      },
-      {
-        "marker": "1076·落点",
-        "title": "宋军坚守",
-        "text": "宋军坚守城池，双方进入新一轮边境冲突"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·梁太后侵宋兰州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》·梁太后侵宋兰州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001169,
-    "eventId": 3001150
-  },
-  "western-xia-1091-西夏修复洪州与宋对峙": {
-    "id": "western-xia-1091-西夏修复洪州与宋对峙",
-    "chronology": [
-      {
-        "marker": "1091·起点",
-        "title": "西夏修复洪州城堡",
-        "text": "西夏在边境修复洪州等城堡"
-      },
-      {
-        "marker": "1091·第2步",
-        "title": "宋军加强边防",
-        "text": "宋军加强边防"
-      },
-      {
-        "marker": "1091·落点",
-        "title": "横山方向对峙",
-        "text": "双方在横山方向持续对峙"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·西夏修复洪州与宋对峙检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《续资治通鉴长编》·西夏修复洪州与宋对峙检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/續資治通鑑長编/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001170,
-    "eventId": 3001156
-  },
-  "western-xia-1099-李乾顺击败辽军于洪州": {
-    "id": "western-xia-1099-李乾顺击败辽军于洪州",
-    "chronology": [
-      {
-        "marker": "1099·起点",
-        "title": "李乾顺亲政",
-        "text": "李乾顺亲政后击败辽军于洪州方向"
-      },
-      {
-        "marker": "1099·第2步",
-        "title": "辽夏关系裂痕",
-        "text": "西夏与辽关系出现裂痕"
-      },
-      {
-        "marker": "1099·落点",
-        "title": "寻求外交平衡",
-        "text": "西夏在辽金之间寻求新的外交平衡"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·李乾顺击败辽军于洪州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《西夏书事》·李乾顺击败辽军于洪州检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/西夏書事/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001171,
-    "eventId": 3001158
-  },
-  "western-xia-1114-西夏助辽抗金": {
-    "id": "western-xia-1114-西夏助辽抗金",
-    "chronology": [
-      {
-        "marker": "1114·起点",
-        "title": "金军攻辽",
-        "text": "金军攻辽，西夏出兵援辽"
-      },
-      {
-        "marker": "1114·第2步",
-        "title": "夏军与金军交战",
-        "text": "夏军在辽西方向与金军交战"
-      },
-      {
-        "marker": "1114·落点",
-        "title": "阻止金朝扩张",
-        "text": "西夏试图阻止金朝扩张"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《金史》·西夏助辽抗金检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
-      },
-      {
-        "title": "《宋史》·西夏助辽抗金检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001172,
-    "eventId": 3001160
-  },
-  "western-xia-1123-西夏向金称臣": {
-    "id": "western-xia-1123-西夏向金称臣",
-    "chronology": [
-      {
-        "marker": "1123·起点",
-        "title": "辽朝灭亡",
-        "text": "辽朝灭亡后西夏向金朝称臣"
-      },
-      {
-        "marker": "1123·第2步",
-        "title": "金朝册封",
-        "text": "金朝册封李乾顺为夏国王"
-      },
-      {
-        "marker": "1123·落点",
-        "title": "建立宗藩关系",
-        "text": "西夏与金建立宗藩关系"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《金史》·西夏向金称臣检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
-      },
-      {
-        "title": "《宋史》·西夏向金称臣检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001173,
-    "eventId": 3001161
-  },
-  "western-xia-1125-西夏取宋天德云内": {
-    "id": "western-xia-1125-西夏取宋天德云内",
-    "chronology": [
-      {
-        "marker": "1125·起点",
-        "title": "趁宋金战争之机",
-        "text": "趁宋金战争之机西夏攻取宋朝天德、云内等地"
-      },
-      {
-        "marker": "1125·第2步",
-        "title": "疆域向东南扩展",
-        "text": "西夏疆域向东南扩展"
-      },
-      {
-        "marker": "1125·落点",
-        "title": "边境格局变化",
-        "text": "宋夏边境格局发生变化"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《宋史》·西夏取宋天德云内检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      },
-      {
-        "title": "《金史》·西夏取宋天德云内检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001174,
-    "eventId": 3001162
-  },
-  "western-xia-1140-西夏与金划定疆界": {
-    "id": "western-xia-1140-西夏与金划定疆界",
-    "chronology": [
-      {
-        "marker": "1140·起点",
-        "title": "金朝划界",
-        "text": "金朝将陕西北部地界划归西夏"
-      },
-      {
-        "marker": "1140·第2步",
-        "title": "划定明确疆界",
-        "text": "西夏与金划定明确疆界"
-      },
-      {
-        "marker": "1140·落点",
-        "title": "长期和平相处",
-        "text": "双方进入长期和平相处阶段"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《金史》·西夏与金划定疆界检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
-      },
-      {
-        "title": "《宋史》·西夏与金划定疆界检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001175,
-    "eventId": 3001164
-  },
-  "western-xia-1155-西夏与南宋秘密联络": {
-    "id": "western-xia-1155-西夏与南宋秘密联络",
-    "chronology": [
-      {
-        "marker": "1155·起点",
-        "title": "秘密联络通道",
-        "text": "西夏与南宋之间存在秘密联络通道"
-      },
-      {
-        "marker": "1155·第2步",
-        "title": "边境商人传递信息",
-        "text": "双方通过边境商人传递信息"
-      },
-      {
-        "marker": "1155·落点",
-        "title": "灵活外交",
-        "text": "西夏在宋金之间保持灵活外交"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《金史》·西夏与南宋秘密联络检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/金史/卷01"
-      },
-      {
-        "title": "《宋史》·西夏与南宋秘密联络检索入口",
-        "url": "https://zh.wikisource.org/zh-hans/宋史/卷485"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5001176,
-    "eventId": 3001166
-  },
-  "western-xia-1207-mongol-second-campaign": {
-    "id": "western-xia-1207-mongol-second-campaign",
+  "3001177": {
+    "id": 5001177,
     "chronology": [
       {
         "marker": "应天二年秋（1207）",
@@ -1543,11 +1543,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001177,
-    "eventId": 3001177
+    "eventId": 3001177,
+    "eventSlug": "western-xia-1207-mongol-second-campaign"
   },
-  "western-xia-1165-ren-dejing-xiping-palace": {
-    "id": "western-xia-1165-ren-dejing-xiping-palace",
+  "3001178": {
+    "id": 5001178,
     "chronology": [
       {
         "marker": "天盛十七年（1165）",
@@ -1581,7 +1581,7 @@
       }
     ],
     "disputes": [],
-    "detailId": 5001178,
-    "eventId": 3001178
+    "eventId": 3001178,
+    "eventSlug": "western-xia-1165-ren-dejing-xiping-palace"
   }
 }

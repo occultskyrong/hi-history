@@ -1,6 +1,6 @@
 [
   {
-    "id": "zhou--1050-kingwen-mandate",
+    "id": 3000041,
     "year": -1050,
     "date": "约公元前1050年",
     "title": "文王受命称王",
@@ -51,15 +51,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000041,
     "dynastyId": 1000003,
     "periodId": 2000007,
     "peopleIds": [
       7000205
-    ]
+    ],
+    "eventSlug": "zhou--1050-kingwen-mandate"
   },
   {
-    "id": "zhou--1049-kingwen-yuyu",
+    "id": 3000042,
     "year": -1049,
     "date": "约公元前1049年",
     "title": "虞芮质厥成文王蹶然受命",
@@ -111,15 +111,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000042,
     "dynastyId": 1000003,
     "periodId": 2000007,
     "peopleIds": [
       7000205
-    ]
+    ],
+    "eventSlug": "zhou--1049-kingwen-yuyu"
   },
   {
-    "id": "zhou--1048-kingwen-quanrong",
+    "id": 3000043,
     "year": -1048,
     "date": "约公元前1048年",
     "title": "文王伐犬戎",
@@ -170,15 +170,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000043,
     "dynastyId": 1000003,
     "periodId": 2000007,
     "peopleIds": [
       7000205
-    ]
+    ],
+    "eventSlug": "zhou--1048-kingwen-quanrong"
   },
   {
-    "id": "zhou--1048-wang-mengjin",
+    "id": 3000044,
     "year": -1048,
     "date": "约公元前1048年",
     "title": "武王孟津观兵",
@@ -228,15 +228,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000044,
     "dynastyId": 1000003,
     "periodId": 2000007,
     "peopleIds": [
       7000185
-    ]
+    ],
+    "eventSlug": "zhou--1048-wang-mengjin"
   },
   {
-    "id": "zhou--1047-kingwen-mixu",
+    "id": 3000045,
     "year": -1047,
     "date": "约公元前1047年",
     "title": "文王伐密须",
@@ -287,15 +287,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000045,
     "dynastyId": 1000003,
     "periodId": 2000007,
     "peopleIds": [
       7000205
-    ]
+    ],
+    "eventSlug": "zhou--1047-kingwen-mixu"
   },
   {
-    "id": "zhou--1047-wang-taishi-oath",
+    "id": 3000046,
     "year": -1047,
     "date": "约公元前1047年",
     "title": "武王太誓伐纣",
@@ -346,15 +346,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000046,
     "dynastyId": 1000003,
     "periodId": 2000007,
     "peopleIds": [
       7000185
-    ]
+    ],
+    "eventSlug": "zhou--1047-wang-taishi-oath"
   },
   {
-    "id": "zhou--1046-foundation",
+    "id": 3000047,
     "year": -1046,
     "date": "约公元前1046年",
     "title": "武王克商建周",
@@ -405,15 +405,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000047,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000185
-    ]
+    ],
+    "eventSlug": "zhou--1046-foundation"
   },
   {
-    "id": "zhou--1046-kingwen-chong",
+    "id": 3000048,
     "year": -1046,
     "date": "约公元前1046年",
     "title": "文王伐崇侯虎",
@@ -465,15 +465,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000048,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000205
-    ]
+    ],
+    "eventSlug": "zhou--1046-kingwen-chong"
   },
   {
-    "id": "zhou--1045-wang-feng-jizi",
+    "id": 3000049,
     "year": -1045,
     "date": "约公元前1045年",
     "title": "武王克商后封箕子于朝鲜",
@@ -524,16 +524,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000049,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000185,
       7000186
-    ]
+    ],
+    "eventSlug": "zhou--1045-wang-feng-jizi"
   },
   {
-    "id": "zhou--1044-zhougong-liyue",
+    "id": 3000050,
     "year": -1044,
     "date": "约公元前1044年",
     "title": "周公制礼作乐",
@@ -585,16 +585,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000050,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000043,
       7000187
-    ]
+    ],
+    "eventSlug": "zhou--1044-zhougong-liyue"
   },
   {
-    "id": "zhou--1043-wang-death",
+    "id": 3000051,
     "year": -1043,
     "date": "约公元前1043年",
     "title": "周武王去世",
@@ -645,16 +645,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000051,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000185,
       7000187
-    ]
+    ],
+    "eventSlug": "zhou--1043-wang-death"
   },
   {
-    "id": "zhou--1043-zhougong-regency",
+    "id": 3000052,
     "year": -1043,
     "date": "约公元前1043年",
     "title": "周公摄政",
@@ -704,15 +704,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000052,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000043
-    ]
+    ],
+    "eventSlug": "zhou--1043-zhougong-regency"
   },
   {
-    "id": "zhou--1041-sanjian-rebellion",
+    "id": 3000053,
     "year": -1041,
     "date": "约公元前1041年",
     "title": "管蔡叔与武庚联合叛乱",
@@ -767,7 +767,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000053,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
@@ -775,10 +774,11 @@
       7000189,
       7000190,
       7000043
-    ]
+    ],
+    "eventSlug": "zhou--1041-sanjian-rebellion"
   },
   {
-    "id": "zhou--1040-eastern-expedition",
+    "id": 3000054,
     "year": -1040,
     "date": "约公元前1040年",
     "title": "周公东征与营建洛邑",
@@ -829,15 +829,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000054,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000043
-    ]
+    ],
+    "eventSlug": "zhou--1040-eastern-expedition"
   },
   {
-    "id": "zhou--1038-chengwang-luoyi",
+    "id": 3000055,
     "year": -1038,
     "date": "约公元前1038年",
     "title": "成王营建成周",
@@ -890,17 +890,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000055,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000187,
       7000191,
       7000043
-    ]
+    ],
+    "eventSlug": "zhou--1038-chengwang-luoyi"
   },
   {
-    "id": "zhou--1033-zhougong-return",
+    "id": 3000056,
     "year": -1033,
     "date": "约公元前1033年",
     "title": "周公归政于成王",
@@ -951,16 +951,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000056,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000187,
       7000043
-    ]
+    ],
+    "eventSlug": "zhou--1033-zhougong-return"
   },
   {
-    "id": "zhou--1020-chengwang-personal-rule",
+    "id": 3000057,
     "year": -1020,
     "date": "约公元前1020年",
     "title": "成王成年亲政",
@@ -1011,16 +1011,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000057,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000187,
       7000043
-    ]
+    ],
+    "eventSlug": "zhou--1020-chengwang-personal-rule"
   },
   {
-    "id": "zhou--1000-kangwang-era",
+    "id": 3000058,
     "year": -1000,
     "date": "约公元前1000年",
     "title": "成康之治天下安宁",
@@ -1070,15 +1070,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000058,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000192
-    ]
+    ],
+    "eventSlug": "zhou--1000-kangwang-era"
   },
   {
-    "id": "zhou--995-kangwang-rule",
+    "id": 3000059,
     "year": -995,
     "date": "约公元前995年",
     "title": "康王继治与成康之治",
@@ -1128,15 +1128,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000059,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000192
-    ]
+    ],
+    "eventSlug": "zhou--995-kangwang-rule"
   },
   {
-    "id": "zhou--980-zhaowang-prepares",
+    "id": 3000060,
     "year": -980,
     "date": "约公元前980年",
     "title": "昭王筹备南征",
@@ -1187,15 +1187,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000060,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000044
-    ]
+    ],
+    "eventSlug": "zhou--980-zhaowang-prepares"
   },
   {
-    "id": "zhou--977-zhaowang-south",
+    "id": 3000061,
     "year": -977,
     "date": "约公元前977年",
     "title": "昭王南征失利",
@@ -1245,15 +1245,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000061,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000044
-    ]
+    ],
+    "eventSlug": "zhou--977-zhaowang-south"
   },
   {
-    "id": "zhou--960-zhaowang-first-south",
+    "id": 3000062,
     "year": -960,
     "date": "约公元前960年",
     "title": "昭王第一次南征",
@@ -1304,15 +1304,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000062,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000044
-    ]
+    ],
+    "eventSlug": "zhou--960-zhaowang-first-south"
   },
   {
-    "id": "zhou-0956-muwang-western-campaign",
+    "id": 3000063,
     "year": -956,
     "date": "周穆王二年（前956年，约年）",
     "title": "周穆王西征犬戎并分置五王",
@@ -1368,17 +1368,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000063,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000154,
       7000155,
       7000156
-    ]
+    ],
+    "eventSlug": "zhou-0956-muwang-western-campaign"
   },
   {
-    "id": "zhou--950-muwang-lvxing",
+    "id": 3000064,
     "year": -950,
     "date": "约公元前950年",
     "title": "穆王命吕侯作吕刑",
@@ -1429,16 +1429,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000064,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000154,
       7000206
-    ]
+    ],
+    "eventSlug": "zhou--950-muwang-lvxing"
   },
   {
-    "id": "zhou--950-muwang-rule",
+    "id": 3000065,
     "year": -950,
     "date": "约公元前950年",
     "title": "穆王在位与西征前准备",
@@ -1489,15 +1489,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000065,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000154
-    ]
+    ],
+    "eventSlug": "zhou--950-muwang-rule"
   },
   {
-    "id": "zhou--925-gongwang-mi",
+    "id": 3000066,
     "year": -925,
     "date": "约公元前925年",
     "title": "恭王灭密",
@@ -1548,15 +1548,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000066,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000193
-    ]
+    ],
+    "eventSlug": "zhou--925-gongwang-mi"
   },
   {
-    "id": "zhou-0922-gongwang-dismisses-mi",
+    "id": 3000067,
     "year": -922,
     "date": "周共王元年（前922年，约年）",
     "title": "周共王废黜密康公并没收密国",
@@ -1613,7 +1613,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000067,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
@@ -1621,10 +1620,11 @@
       7000158,
       7000159,
       7000160
-    ]
+    ],
+    "eventSlug": "zhou-0922-gongwang-dismisses-mi"
   },
   {
-    "id": "zhou--910-gongwang-rule",
+    "id": 3000068,
     "year": -910,
     "date": "约公元前910年",
     "title": "恭王时期王室控制力下降",
@@ -1674,15 +1674,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000068,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000193
-    ]
+    ],
+    "eventSlug": "zhou--910-gongwang-rule"
   },
   {
-    "id": "zhou--900-yiwang-move",
+    "id": 3000069,
     "year": -900,
     "date": "约公元前900年",
     "title": "懿王自宗周迁于犬丘",
@@ -1733,15 +1733,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000069,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000194
-    ]
+    ],
+    "eventSlug": "zhou--900-yiwang-move"
   },
   {
-    "id": "zhou--890-yiwang-rule",
+    "id": 3000070,
     "year": -890,
     "date": "约公元前890年",
     "title": "懿王时期王室衰微",
@@ -1792,15 +1792,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000070,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000194
-    ]
+    ],
+    "eventSlug": "zhou--890-yiwang-rule"
   },
   {
-    "id": "zhou--880-xiaowang-qin",
+    "id": 3000071,
     "year": -880,
     "date": "约公元前880年",
     "title": "孝王封非子于秦",
@@ -1852,16 +1852,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000071,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000195,
       7000207
-    ]
+    ],
+    "eventSlug": "zhou--880-xiaowang-qin"
   },
   {
-    "id": "zhou--870-xiaowang-rule",
+    "id": 3000072,
     "year": -870,
     "date": "约公元前870年",
     "title": "孝王非嫡继位",
@@ -1911,15 +1911,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000072,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000195
-    ]
+    ],
+    "eventSlug": "zhou--870-xiaowang-rule"
   },
   {
-    "id": "zhou--860-yiwang-rule",
+    "id": 3000073,
     "year": -860,
     "date": "约公元前860年",
     "title": "夷王下堂见诸侯",
@@ -1969,15 +1969,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000073,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000196
-    ]
+    ],
+    "eventSlug": "zhou--860-yiwang-rule"
   },
   {
-    "id": "zhou-0860-liwang-rongyigong-monopoly",
+    "id": 3000074,
     "year": -860,
     "date": "周厉王时期（前860年前后）",
     "title": "周厉王任荣夷公专利激化国人不满",
@@ -2034,7 +2034,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000074,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
@@ -2042,10 +2041,11 @@
       7000161,
       7000162,
       7000163
-    ]
+    ],
+    "eventSlug": "zhou-0860-liwang-rongyigong-monopoly"
   },
   {
-    "id": "zhou--841-gonghe",
+    "id": 3000075,
     "year": -841,
     "date": "约公元前841年",
     "title": "国人暴动与共和行政",
@@ -2096,15 +2096,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000075,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000045
-    ]
+    ],
+    "eventSlug": "zhou--841-gonghe"
   },
   {
-    "id": "zhou--830-liwang-patent",
+    "id": 3000076,
     "year": -830,
     "date": "约公元前830年",
     "title": "厉王专利荣夷公用事",
@@ -2155,16 +2155,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000076,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000045,
       7000161
-    ]
+    ],
+    "eventSlug": "zhou--830-liwang-patent"
   },
   {
-    "id": "zhou--828-gonghe-ends",
+    "id": 3000077,
     "year": -828,
     "date": "约公元前828年",
     "title": "共和行政结束与宣王继位",
@@ -2216,15 +2216,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000077,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000197
-    ]
+    ],
+    "eventSlug": "zhou--828-gonghe-ends"
   },
   {
-    "id": "zhou--810-xuanwang-rule",
+    "id": 3000078,
     "year": -810,
     "date": "约公元前810年",
     "title": "宣王中兴与诸侯来朝",
@@ -2275,15 +2275,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000078,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000197
-    ]
+    ],
+    "eventSlug": "zhou--810-xuanwang-rule"
   },
   {
-    "id": "zhou--790-xuanwang-jiangrong",
+    "id": 3000079,
     "year": -790,
     "date": "约公元前790年",
     "title": "宣王伐姜氏之戎于千亩",
@@ -2334,15 +2334,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000079,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000197
-    ]
+    ],
+    "eventSlug": "zhou--790-xuanwang-jiangrong"
   },
   {
-    "id": "zhou--775-huangwang-shenhou",
+    "id": 3000080,
     "year": -775,
     "date": "约公元前775年",
     "title": "幽王废申后及太子宜臼",
@@ -2394,17 +2394,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000080,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000046,
       7000198,
       7000199
-    ]
+    ],
+    "eventSlug": "zhou--775-huangwang-shenhou"
   },
   {
-    "id": "zhou--772-huangwang-baosi",
+    "id": 3000081,
     "year": -772,
     "date": "约公元前772年",
     "title": "幽王得褒姒",
@@ -2455,16 +2455,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000081,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000046,
       7000198
-    ]
+    ],
+    "eventSlug": "zhou--772-huangwang-baosi"
   },
   {
-    "id": "zhou--771-western-fall",
+    "id": 3000082,
     "year": -771,
     "date": "约公元前771年",
     "title": "犬戎破镐京",
@@ -2515,16 +2515,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000082,
     "dynastyId": 1000003,
     "periodId": 2000008,
     "peopleIds": [
       7000046,
       7000047
-    ]
+    ],
+    "eventSlug": "zhou--771-western-fall"
   },
   {
-    "id": "zhou--770-eastward",
+    "id": 3000083,
     "year": -770,
     "date": "约公元前770年",
     "title": "平王东迁洛邑",
@@ -2574,15 +2574,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000083,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000047
-    ]
+    ],
+    "eventSlug": "zhou--770-eastward"
   },
   {
-    "id": "zhou--770-qin-xianggong",
+    "id": 3000084,
     "year": -770,
     "date": "约公元前770年",
     "title": "秦襄公护送平王东迁并受封诸侯",
@@ -2634,16 +2634,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000084,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000166,
       7000047
-    ]
+    ],
+    "eventSlug": "zhou--770-qin-xianggong"
   },
   {
-    "id": "zhou--770-zheng-hugong",
+    "id": 3000085,
     "year": -770,
     "date": "约公元前770年",
     "title": "郑桓公为司徒国人爱之",
@@ -2695,15 +2695,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000085,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000046
-    ]
+    ],
+    "eventSlug": "zhou--770-zheng-hugong"
   },
   {
-    "id": "zhou-0770-jin-wenhou-receives-pingwang",
+    "id": 3000086,
     "year": -770,
     "date": "周平王元年（前770年）",
     "title": "晋文侯受周平王赐命协助东迁",
@@ -2761,7 +2761,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000086,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -2769,10 +2768,11 @@
       7000164,
       7000165,
       7000166
-    ]
+    ],
+    "eventSlug": "zhou-0770-jin-wenhou-receives-pingwang"
   },
   {
-    "id": "zhou-0763-qin-wengong-eastward-hunt",
+    "id": 3000087,
     "year": -763,
     "date": "秦文公十三年（前763年）",
     "title": "秦文公东猎至岐并营邑",
@@ -2830,7 +2830,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000087,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -2838,10 +2837,11 @@
       7000166,
       7000155,
       7000047
-    ]
+    ],
+    "eventSlug": "zhou-0763-qin-wengong-eastward-hunt"
   },
   {
-    "id": "zhou--760-qin-wengong-west",
+    "id": 3000088,
     "year": -760,
     "date": "约公元前760年",
     "title": "秦文公收周余民",
@@ -2892,15 +2892,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000088,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000167
-    ]
+    ],
+    "eventSlug": "zhou--760-qin-wengong-west"
   },
   {
-    "id": "zhou--760-zheng-wugong",
+    "id": 3000089,
     "year": -760,
     "date": "约公元前760年",
     "title": "郑武公辅佐平王东迁后政局",
@@ -2952,16 +2952,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000089,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000165,
       7000047
-    ]
+    ],
+    "eventSlug": "zhou--760-zheng-wugong"
   },
   {
-    "id": "zhou--750-quwo-grows",
+    "id": 3000090,
     "year": -750,
     "date": "约公元前750年",
     "title": "曲沃势力日盛",
@@ -3012,15 +3012,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000090,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000168
-    ]
+    ],
+    "eventSlug": "zhou--750-quwo-grows"
   },
   {
-    "id": "zhou-0745-quwo-huanshu-enters-yiyi",
+    "id": 3000091,
     "year": -745,
     "date": "晋昭侯七年（前745年）",
     "title": "曲沃桓叔入翼争晋而被迫退兵",
@@ -3077,7 +3077,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000091,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -3085,10 +3084,11 @@
       7000169,
       7000170,
       7000171
-    ]
+    ],
+    "eventSlug": "zhou-0745-quwo-huanshu-enters-yiyi"
   },
   {
-    "id": "zhou-0743-zheng-zhuanggong-succession",
+    "id": 3000092,
     "year": -743,
     "date": "郑庄公元年（前743年）",
     "title": "郑庄公即位并与共叔段形成继承冲突",
@@ -3148,7 +3148,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000092,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -3157,10 +3156,11 @@
       7000173,
       7000174,
       7000175
-    ]
+    ],
+    "eventSlug": "zhou-0743-zheng-zhuanggong-succession"
   },
   {
-    "id": "zhou--740-zheng-zhuang-growth",
+    "id": 3000093,
     "year": -740,
     "date": "约公元前740年",
     "title": "郑庄公经营东方",
@@ -3210,15 +3210,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000093,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000106
-    ]
+    ],
+    "eventSlug": "zhou--740-zheng-zhuang-growth"
   },
   {
-    "id": "zhou--720-huanwang-anger",
+    "id": 3000094,
     "year": -720,
     "date": "约公元前720年",
     "title": "周桓王恶郑庄公",
@@ -3270,16 +3270,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000094,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000105,
       7000106
-    ]
+    ],
+    "eventSlug": "zhou--720-huanwang-anger"
   },
   {
-    "id": "zhou-0720-pingwang-death-huanwang",
+    "id": 3000095,
     "year": -720,
     "date": "周平王五十一年（前720年）",
     "title": "周平王崩与周桓王继位",
@@ -3336,7 +3336,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000095,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -3344,10 +3343,11 @@
       7000105,
       7000106,
       7000176
-    ]
+    ],
+    "eventSlug": "zhou-0720-pingwang-death-huanwang"
   },
   {
-    "id": "zhou-0718-quwo-zhuangbo-attacks-yiyi",
+    "id": 3000096,
     "year": -718,
     "date": "鲁隐公五年（前718年）",
     "title": "曲沃庄伯伐翼失败后退守曲沃",
@@ -3404,7 +3404,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000096,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -3412,10 +3411,11 @@
       7000170,
       7000178,
       7000179
-    ]
+    ],
+    "eventSlug": "zhou-0718-quwo-zhuangbo-attacks-yiyi"
   },
   {
-    "id": "zhou-0712-zheng-captures-xu",
+    "id": 3000097,
     "year": -712,
     "date": "鲁隐公十一年（前712年）",
     "title": "郑庄公攻许并安置许庄公",
@@ -3475,7 +3475,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000097,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -3485,10 +3484,11 @@
       7000182,
       7000183,
       7000184
-    ]
+    ],
+    "eventSlug": "zhou-0712-zheng-captures-xu"
   },
   {
-    "id": "zhou-0707-xuge-battle",
+    "id": 3000098,
     "year": -707,
     "date": "前707年（鲁桓公五年）",
     "title": "繻葛之战中郑军击退周桓王",
@@ -3548,7 +3548,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000098,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -3559,10 +3558,11 @@
       7000109,
       7000110,
       7000111
-    ]
+    ],
+    "eventSlug": "zhou-0707-xuge-battle"
   },
   {
-    "id": "zhou-0704-chu-wang-proclamation",
+    "id": 3000099,
     "year": -704,
     "date": "前704年",
     "title": "楚武王熊通自尊为王",
@@ -3617,17 +3617,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000099,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000141,
       7000142,
       7000143
-    ]
+    ],
+    "eventSlug": "zhou-0704-chu-wang-proclamation"
   },
   {
-    "id": "zhou--700-qihuan-growth",
+    "id": 3000100,
     "year": -700,
     "date": "约公元前700年",
     "title": "齐桓公任用管仲为相",
@@ -3678,16 +3678,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000100,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048,
       7000049
-    ]
+    ],
+    "eventSlug": "zhou--700-qihuan-growth"
   },
   {
-    "id": "zhou--690-chu-wang-expansion",
+    "id": 3000101,
     "year": -690,
     "date": "约公元前690年",
     "title": "楚武王扩张汉东",
@@ -3738,15 +3738,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000101,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000141
-    ]
+    ],
+    "eventSlug": "zhou--690-chu-wang-expansion"
   },
   {
-    "id": "zhou--685-qihuan-gong",
+    "id": 3000102,
     "year": -685,
     "date": "约公元前685年",
     "title": "齐桓公即位与管仲改革",
@@ -3797,16 +3797,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000102,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048,
       7000049
-    ]
+    ],
+    "eventSlug": "zhou--685-qihuan-gong"
   },
   {
-    "id": "zhou--681-beixing",
+    "id": 3000103,
     "year": -681,
     "date": "约公元前681年",
     "title": "北杏会盟",
@@ -3857,16 +3857,16 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000103,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048,
       7000049
-    ]
+    ],
+    "eventSlug": "zhou--681-beixing"
   },
   {
-    "id": "zhou--680-jin-chaos",
+    "id": 3000104,
     "year": -680,
     "date": "约公元前680年",
     "title": "晋献公尽杀群公子",
@@ -3916,15 +3916,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000104,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000062
-    ]
+    ],
+    "eventSlug": "zhou--680-jin-chaos"
   },
   {
-    "id": "zhou--670-jin-liji",
+    "id": 3000105,
     "year": -670,
     "date": "约公元前670年",
     "title": "骊姬之乱太子申生自杀",
@@ -3977,17 +3977,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000105,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000062,
       7000208,
       7000209
-    ]
+    ],
+    "eventSlug": "zhou--670-jin-liji"
   },
   {
-    "id": "zhou--664-qihuan-shanrong",
+    "id": 3000106,
     "year": -664,
     "date": "约公元前664年",
     "title": "齐桓公伐山戎救燕",
@@ -4039,16 +4039,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000106,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048,
       7000200
-    ]
+    ],
+    "eventSlug": "zhou--664-qihuan-shanrong"
   },
   {
-    "id": "zhou--660-qi-huan-hegemony",
+    "id": 3000107,
     "year": -660,
     "date": "约公元前660年",
     "title": "齐桓公霸业始盛",
@@ -4099,15 +4099,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000107,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048
-    ]
+    ],
+    "eventSlug": "zhou--660-qi-huan-hegemony"
   },
   {
-    "id": "zhou--659-qihuan-xing-wei",
+    "id": 3000108,
     "year": -659,
     "date": "约公元前659年",
     "title": "齐桓公存邢救卫",
@@ -4160,15 +4160,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000108,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048
-    ]
+    ],
+    "eventSlug": "zhou--659-qihuan-xing-wei"
   },
   {
-    "id": "zhou-0656-shaoling-alliance",
+    "id": 3000109,
     "year": -656,
     "date": "前656年（鲁僖公四年）",
     "title": "齐桓公召陵会盟约束楚国北进",
@@ -4224,17 +4224,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000109,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000048,
       7000112,
       7000044
-    ]
+    ],
+    "eventSlug": "zhou-0656-shaoling-alliance"
   },
   {
-    "id": "zhou-0655-jin-borrows-road-destroys-guo",
+    "id": 3000110,
     "year": -655,
     "date": "公元前655年（鲁僖公五年）",
     "title": "晋献公假道于虞、灭虢",
@@ -4290,7 +4290,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000110,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -4298,10 +4297,11 @@
       7000063,
       7000064,
       7000065
-    ]
+    ],
+    "eventSlug": "zhou-0655-jin-borrows-road-destroys-guo"
   },
   {
-    "id": "zhou--651-jinhuigong-xudi",
+    "id": 3000111,
     "year": -651,
     "date": "约公元前651年",
     "title": "晋惠公许秦地以求入国",
@@ -4353,16 +4353,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000111,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000068,
       7000069
-    ]
+    ],
+    "eventSlug": "zhou--651-jinhuigong-xudi"
   },
   {
-    "id": "zhou-0651-kuiqiu-alliance",
+    "id": 3000112,
     "year": -651,
     "date": "公元前651年（鲁僖公九年）",
     "title": "齐桓公葵丘会盟",
@@ -4418,7 +4418,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000112,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -4426,10 +4425,11 @@
       7000049,
       7000066,
       7000067
-    ]
+    ],
+    "eventSlug": "zhou-0651-kuiqiu-alliance"
   },
   {
-    "id": "zhou-0645-hanyuan-battle-huiguo-captured",
+    "id": 3000113,
     "year": -645,
     "date": "公元前645年（鲁僖公十五年）",
     "title": "韩原之战与晋惠公被俘",
@@ -4486,7 +4486,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000113,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -4494,10 +4493,11 @@
       7000069,
       7000070,
       7000071
-    ]
+    ],
+    "eventSlug": "zhou-0645-hanyuan-battle-huiguo-captured"
   },
   {
-    "id": "zhou--639-xiang-gong-ba",
+    "id": 3000114,
     "year": -639,
     "date": "约公元前639年",
     "title": "宋襄公图霸与鹿上之盟",
@@ -4547,15 +4547,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000114,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000072
-    ]
+    ],
+    "eventSlug": "zhou--639-xiang-gong-ba"
   },
   {
-    "id": "zhou-0638-hong-river-song-xiang",
+    "id": 3000115,
     "year": -638,
     "date": "公元前638年（鲁僖公二十二年）",
     "title": "泓水之战与宋襄公受创",
@@ -4610,17 +4610,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000115,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000072,
       7000073,
       7000074
-    ]
+    ],
+    "eventSlug": "zhou-0638-hong-river-song-xiang"
   },
   {
-    "id": "zhou--636-jin-wengong-return",
+    "id": 3000116,
     "year": -636,
     "date": "约公元前636年",
     "title": "晋文公结束流亡回国即位",
@@ -4672,16 +4672,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000116,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000050,
       7000069
-    ]
+    ],
+    "eventSlug": "zhou--636-jin-wengong-return"
   },
   {
-    "id": "zhou--635-jin-wengong-yuan",
+    "id": 3000117,
     "year": -635,
     "date": "约公元前635年",
     "title": "晋文公伐原以示信",
@@ -4731,15 +4731,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000117,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000050
-    ]
+    ],
+    "eventSlug": "zhou--635-jin-wengong-yuan"
   },
   {
-    "id": "zhou-0635-jin-wengong-restores-king",
+    "id": 3000118,
     "year": -635,
     "date": "公元前635年（鲁僖公二十五年）",
     "title": "晋文公勤王复立周襄王",
@@ -4795,17 +4795,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000118,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000050,
       7000066,
       7000075
-    ]
+    ],
+    "eventSlug": "zhou-0635-jin-wengong-restores-king"
   },
   {
-    "id": "zhou--632-chengpu",
+    "id": 3000119,
     "year": -632,
     "date": "约公元前632年",
     "title": "城濮之战",
@@ -4856,15 +4856,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000119,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000050
-    ]
+    ],
+    "eventSlug": "zhou--632-chengpu"
   },
   {
-    "id": "zhou--630-chengpu-prep",
+    "id": 3000120,
     "year": -630,
     "date": "约公元前630年",
     "title": "城濮之战前奏",
@@ -4916,16 +4916,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000120,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000050,
       7000074
-    ]
+    ],
+    "eventSlug": "zhou--630-chengpu-prep"
   },
   {
-    "id": "zhou-0627-xiao-battle-qin-defeat",
+    "id": 3000121,
     "year": -627,
     "date": "公元前627年（鲁僖公三十三年）",
     "title": "崤之战与秦军覆没",
@@ -4982,7 +4982,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000121,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -4991,10 +4990,11 @@
       7000077,
       7000078,
       7000079
-    ]
+    ],
+    "eventSlug": "zhou-0627-xiao-battle-qin-defeat"
   },
   {
-    "id": "zhou--623-qin-mugong",
+    "id": 3000122,
     "year": -623,
     "date": "约公元前623年",
     "title": "秦穆公霸西戎",
@@ -5046,16 +5046,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000122,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000069,
       7000201
-    ]
+    ],
+    "eventSlug": "zhou--623-qin-mugong"
   },
   {
-    "id": "zhou--620-qin-jin-wars",
+    "id": 3000123,
     "year": -620,
     "date": "约公元前620年",
     "title": "秦晋争霸",
@@ -5107,16 +5107,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000123,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000069,
       7000077
-    ]
+    ],
+    "eventSlug": "zhou--620-qin-jin-wars"
   },
   {
-    "id": "zhou--611-zhuangwang-yong",
+    "id": 3000124,
     "year": -611,
     "date": "约公元前611年",
     "title": "楚庄王灭庸",
@@ -5167,15 +5167,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000124,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000051
-    ]
+    ],
+    "eventSlug": "zhou--611-zhuangwang-yong"
   },
   {
-    "id": "zhou--610-chu-zhuang-rise",
+    "id": 3000125,
     "year": -610,
     "date": "约公元前610年",
     "title": "楚庄王即位",
@@ -5227,17 +5227,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000125,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000051,
       7000210,
       7000211
-    ]
+    ],
+    "eventSlug": "zhou--610-chu-zhuang-rise"
   },
   {
-    "id": "zhou--606-zhuangwang-wending",
+    "id": 3000126,
     "year": -606,
     "date": "约公元前606年",
     "title": "楚庄王问鼎中原",
@@ -5288,15 +5288,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000126,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000051
-    ]
+    ],
+    "eventSlug": "zhou--606-zhuangwang-wending"
   },
   {
-    "id": "zhou--597-bi",
+    "id": 3000127,
     "year": -597,
     "date": "约公元前597年",
     "title": "邲之战",
@@ -5346,15 +5346,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000127,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000051
-    ]
+    ],
+    "eventSlug": "zhou--597-bi"
   },
   {
-    "id": "zhou--590-bi-prep",
+    "id": 3000128,
     "year": -590,
     "date": "约公元前590年",
     "title": "邲之战前奏",
@@ -5406,15 +5406,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000128,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000051
-    ]
+    ],
+    "eventSlug": "zhou--590-bi-prep"
   },
   {
-    "id": "zhou--579-jin-chu-mibing",
+    "id": 3000129,
     "year": -579,
     "date": "约公元前579年",
     "title": "晋楚第一次弭兵之盟",
@@ -5466,17 +5466,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000129,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000202,
       7000080,
       7000081
-    ]
+    ],
+    "eventSlug": "zhou--579-jin-chu-mibing"
   },
   {
-    "id": "zhou-0575-yanling-battle-jin-chu",
+    "id": 3000130,
     "year": -575,
     "date": "公元前575年（鲁成公十六年）",
     "title": "鄢陵之战与晋楚再决",
@@ -5532,7 +5532,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000130,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -5540,10 +5539,11 @@
       7000081,
       7000082,
       7000083
-    ]
+    ],
+    "eventSlug": "zhou-0575-yanling-battle-jin-chu"
   },
   {
-    "id": "zhou--570-yanling-prep",
+    "id": 3000131,
     "year": -570,
     "date": "约公元前570年",
     "title": "鄢陵之战前奏",
@@ -5595,16 +5595,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000131,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000080,
       7000081
-    ]
+    ],
+    "eventSlug": "zhou--570-yanling-prep"
   },
   {
-    "id": "zhou--560-song-mibing",
+    "id": 3000132,
     "year": -560,
     "date": "约公元前560年",
     "title": "宋向戌弭兵",
@@ -5654,15 +5654,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000132,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000052
-    ]
+    ],
+    "eventSlug": "zhou--560-song-mibing"
   },
   {
-    "id": "zhou--550-wu-rise",
+    "id": 3000133,
     "year": -550,
     "date": "约公元前550年",
     "title": "吴国崛起",
@@ -5713,15 +5713,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000133,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000212
-    ]
+    ],
+    "eventSlug": "zhou--550-wu-rise"
   },
   {
-    "id": "zhou--546-truce",
+    "id": 3000134,
     "year": -546,
     "date": "约公元前546年",
     "title": "弭兵之会",
@@ -5771,15 +5771,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000134,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000052
-    ]
+    ],
+    "eventSlug": "zhou--546-truce"
   },
   {
-    "id": "zhou--540-lu-three-huan",
+    "id": 3000135,
     "year": -540,
     "date": "约公元前540年",
     "title": "鲁国三桓专政",
@@ -5831,16 +5831,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000135,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000133,
       7000134
-    ]
+    ],
+    "eventSlug": "zhou--540-lu-three-huan"
   },
   {
-    "id": "zhou-0534-chu-destroys-chen",
+    "id": 3000136,
     "year": -534,
     "date": "公元前534年（鲁昭公八年）",
     "title": "楚灵王乘陈国内乱灭陈",
@@ -5897,7 +5897,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000136,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -5906,10 +5905,11 @@
       7000086,
       7000087,
       7000088
-    ]
+    ],
+    "eventSlug": "zhou-0534-chu-destroys-chen"
   },
   {
-    "id": "zhou--530-jin-six-ministers",
+    "id": 3000137,
     "year": -530,
     "date": "约公元前530年",
     "title": "晋国六卿专权",
@@ -5961,13 +5961,13 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000137,
     "dynastyId": 1000003,
     "periodId": 2000009,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "zhou--530-jin-six-ministers"
   },
   {
-    "id": "zhou-0522-wu-zixu-flees-to-wu",
+    "id": 3000138,
     "year": -522,
     "date": "公元前522年（鲁昭公二十年）",
     "title": "伍子胥出奔吴国",
@@ -6025,7 +6025,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000138,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -6034,10 +6033,11 @@
       7000090,
       7000091,
       7000092
-    ]
+    ],
+    "eventSlug": "zhou-0522-wu-zixu-flees-to-wu"
   },
   {
-    "id": "zhou--520-chu-bai-gong",
+    "id": 3000139,
     "year": -520,
     "date": "约公元前520年",
     "title": "楚白公胜之乱",
@@ -6088,16 +6088,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000139,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000213,
       7000214
-    ]
+    ],
+    "eventSlug": "zhou--520-chu-bai-gong"
   },
   {
-    "id": "zhou-0517-lu-zhaogong-flees-qi",
+    "id": 3000140,
     "regimeIds": [
       "lu-state"
     ],
@@ -6157,7 +6157,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000140,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -6166,10 +6165,11 @@
       7000133,
       7000134,
       7000135
-    ]
+    ],
+    "eventSlug": "zhou-0517-lu-zhaogong-flees-qi"
   },
   {
-    "id": "zhou--514-helu-enthroned",
+    "id": 3000141,
     "year": -514,
     "date": "约公元前514年",
     "title": "吴王阖闾即位与伍子胥入吴",
@@ -6221,17 +6221,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000141,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000053,
       7000054,
       7000203
-    ]
+    ],
+    "eventSlug": "zhou--514-helu-enthroned"
   },
   {
-    "id": "zhou--510-wu-reforms",
+    "id": 3000142,
     "year": -510,
     "date": "约公元前510年",
     "title": "吴王阖闾改革图强",
@@ -6283,17 +6283,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000142,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000053,
       7000054,
       7000203
-    ]
+    ],
+    "eventSlug": "zhou--510-wu-reforms"
   },
   {
-    "id": "zhou--506-boju",
+    "id": 3000143,
     "year": -506,
     "date": "约公元前506年",
     "title": "柏举之战",
@@ -6345,16 +6345,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000143,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000053,
       7000054
-    ]
+    ],
+    "eventSlug": "zhou--506-boju"
   },
   {
-    "id": "zhou--506-zhaohou-chu",
+    "id": 3000144,
     "year": -506,
     "date": "约公元前506年",
     "title": "蔡昭侯如楚被留与柏举前奏",
@@ -6405,15 +6405,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000144,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000204
-    ]
+    ],
+    "eventSlug": "zhou--506-zhaohou-chu"
   },
   {
-    "id": "zhou--500-yue-rise",
+    "id": 3000145,
     "year": -500,
     "date": "约公元前500年",
     "title": "越国崛起",
@@ -6464,15 +6464,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000145,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000215
-    ]
+    ],
+    "eventSlug": "zhou--500-yue-rise"
   },
   {
-    "id": "zhou-0494-yue-submits-after-fujiao",
+    "id": 3000146,
     "year": -494,
     "date": "公元前494年（鲁哀公元年）",
     "title": "越王勾践会稽受困而臣服吴",
@@ -6530,7 +6530,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000146,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -6539,10 +6538,11 @@
       7000095,
       7000096,
       7000097
-    ]
+    ],
+    "eventSlug": "zhou-0494-yue-submits-after-fujiao"
   },
   {
-    "id": "zhou--492-goujian-wu",
+    "id": 3000147,
     "year": -492,
     "date": "约公元前492年",
     "title": "勾践入吴服役三年",
@@ -6594,16 +6594,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000147,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000093,
       7000094
-    ]
+    ],
+    "eventSlug": "zhou--492-goujian-wu"
   },
   {
-    "id": "zhou--490-fuchai-enthroned",
+    "id": 3000148,
     "year": -490,
     "date": "约公元前490年",
     "title": "吴王夫差即位",
@@ -6653,15 +6653,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000148,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000094
-    ]
+    ],
+    "eventSlug": "zhou--490-fuchai-enthroned"
   },
   {
-    "id": "zhou--482-goujian-xin-dan",
+    "id": 3000149,
     "year": -482,
     "date": "约公元前482年",
     "title": "勾践卧薪尝胆与越国复兴",
@@ -6713,17 +6713,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000149,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000093,
       7000096,
       7000095
-    ]
+    ],
+    "eventSlug": "zhou--482-goujian-xin-dan"
   },
   {
-    "id": "zhou-0481-tian-chang-kills-qi-jian",
+    "id": 3000150,
     "year": -481,
     "date": "公元前481年（鲁哀公十四年）",
     "title": "田常弑齐简公并专齐政",
@@ -6778,7 +6778,6 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000150,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
@@ -6786,10 +6785,11 @@
       7000099,
       7000100,
       7000101
-    ]
+    ],
+    "eventSlug": "zhou-0481-tian-chang-kills-qi-jian"
   },
   {
-    "id": "zhou--480-tian-shi-grows",
+    "id": 3000151,
     "year": -480,
     "date": "约公元前480年",
     "title": "田氏在齐势力日盛",
@@ -6839,15 +6839,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000151,
     "dynastyId": 1000003,
     "periodId": 2000009,
     "peopleIds": [
       7000098
-    ]
+    ],
+    "eventSlug": "zhou--480-tian-shi-grows"
   },
   {
-    "id": "zhou--475-warring-start",
+    "id": 3000152,
     "year": -475,
     "date": "约公元前475年",
     "title": "战国时代的通行起点",
@@ -6895,13 +6895,13 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000152,
     "dynastyId": 1000003,
     "periodId": 2000010,
-    "peopleIds": []
+    "peopleIds": [],
+    "eventSlug": "zhou--475-warring-start"
   },
   {
-    "id": "zhou--473-fanli-retreat",
+    "id": 3000153,
     "year": -473,
     "date": "约公元前473年",
     "title": "范蠡功成身退与文种被杀",
@@ -6954,17 +6954,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000153,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000095,
       7000096,
       7000093
-    ]
+    ],
+    "eventSlug": "zhou--473-fanli-retreat"
   },
   {
-    "id": "zhou-0473-yue-destroys-wu",
+    "id": 3000154,
     "year": -473,
     "date": "前473年",
     "title": "越王勾践灭吴",
@@ -7021,7 +7021,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000154,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -7029,10 +7028,11 @@
       7000094,
       7000095,
       7000144
-    ]
+    ],
+    "eventSlug": "zhou-0473-yue-destroys-wu"
   },
   {
-    "id": "zhou--470-zhi-bo-rise",
+    "id": 3000155,
     "year": -470,
     "date": "约公元前470年",
     "title": "智伯专晋政",
@@ -7082,15 +7082,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000155,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000216
-    ]
+    ],
+    "eventSlug": "zhou--470-zhi-bo-rise"
   },
   {
-    "id": "zhou--460-zhao-wei-han-established",
+    "id": 3000156,
     "year": -460,
     "date": "约公元前460年",
     "title": "韩赵魏三家势成",
@@ -7142,15 +7142,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000156,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000055
-    ]
+    ],
+    "eventSlug": "zhou--460-zhao-wei-han-established"
   },
   {
-    "id": "zhou--453-zhi-clan",
+    "id": 3000157,
     "year": -453,
     "date": "约公元前453年",
     "title": "三家灭智",
@@ -7200,15 +7200,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000157,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000055
-    ]
+    ],
+    "eventSlug": "zhou--453-zhi-clan"
   },
   {
-    "id": "zhou--450-li-kui-wei",
+    "id": 3000158,
     "year": -450,
     "date": "约公元前450年",
     "title": "魏文侯任用李悝变法",
@@ -7259,16 +7259,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000158,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000217,
       7000218
-    ]
+    ],
+    "eventSlug": "zhou--450-li-kui-wei"
   },
   {
-    "id": "zhou--440-wu-qi-chu",
+    "id": 3000159,
     "year": -440,
     "date": "约公元前440年",
     "title": "吴起在楚变法",
@@ -7319,16 +7319,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000159,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000219,
       7000220
-    ]
+    ],
+    "eventSlug": "zhou--440-wu-qi-chu"
   },
   {
-    "id": "zhou--430-qi-weiwang-rise",
+    "id": 3000160,
     "year": -430,
     "date": "约公元前430年",
     "title": "齐威王即位",
@@ -7379,16 +7379,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000160,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000116,
       7000221
-    ]
+    ],
+    "eventSlug": "zhou--430-qi-weiwang-rise"
   },
   {
-    "id": "zhou--420-qin-xiangong-reforms",
+    "id": 3000161,
     "year": -420,
     "date": "约公元前420年",
     "title": "秦献公改革",
@@ -7438,15 +7438,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000161,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000222
-    ]
+    ],
+    "eventSlug": "zhou--420-qin-xiangong-reforms"
   },
   {
-    "id": "zhou--410-qin-xiaogong-seeks-talent",
+    "id": 3000162,
     "year": -410,
     "date": "约公元前410年",
     "title": "秦孝公求贤令",
@@ -7496,15 +7496,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000162,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000058
-    ]
+    ],
+    "eventSlug": "zhou--410-qin-xiaogong-seeks-talent"
   },
   {
-    "id": "zhou--403-three-jin",
+    "id": 3000163,
     "year": -403,
     "date": "约公元前403年",
     "title": "周室承认三家为诸侯",
@@ -7554,15 +7554,15 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000163,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000056
-    ]
+    ],
+    "eventSlug": "zhou--403-three-jin"
   },
   {
-    "id": "zhou--400-shang-yang-enters-qin",
+    "id": 3000164,
     "year": -400,
     "date": "约公元前400年",
     "title": "商鞅入秦",
@@ -7613,16 +7613,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000164,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000057,
       7000058
-    ]
+    ],
+    "eventSlug": "zhou--400-shang-yang-enters-qin"
   },
   {
-    "id": "zhou-0386-tian-he-expels-qi-kang",
+    "id": 3000165,
     "year": -386,
     "date": "公元前386年（周安王十六年）",
     "title": "周安王初命田和为齐侯",
@@ -7677,17 +7677,17 @@
     "afterEventIds": [],
     "kind": "point",
     "major": false,
-    "eventId": 3000165,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000102,
       7000103,
       7000104
-    ]
+    ],
+    "eventSlug": "zhou-0386-tian-he-expels-qi-kang"
   },
   {
-    "id": "zhou--380-shang-yang-second-reform",
+    "id": 3000166,
     "year": -380,
     "date": "约公元前380年",
     "title": "商鞅第二次变法",
@@ -7738,16 +7738,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000166,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000057,
       7000058
-    ]
+    ],
+    "eventSlug": "zhou--380-shang-yang-second-reform"
   },
   {
-    "id": "zhou--370-zhao-zhongshan-final",
+    "id": 3000167,
     "year": -370,
     "date": "约公元前370年",
     "title": "赵武灵王灭中山",
@@ -7798,15 +7798,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000167,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000119
-    ]
+    ],
+    "eventSlug": "zhou--370-zhao-zhongshan-final"
   },
   {
-    "id": "zhou--360-huiwen-king-qin",
+    "id": 3000168,
     "year": -360,
     "date": "约公元前360年",
     "title": "秦惠文王即位",
@@ -7857,16 +7857,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000168,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000223,
       7000057
-    ]
+    ],
+    "eventSlug": "zhou--360-huiwen-king-qin"
   },
   {
-    "id": "zhou--356-shangyang",
+    "id": 3000169,
     "year": -356,
     "date": "约公元前356年",
     "title": "商鞅第一次变法",
@@ -7919,16 +7919,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000169,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000057,
       7000058
-    ]
+    ],
+    "eventSlug": "zhou--356-shangyang"
   },
   {
-    "id": "zhou-0353-guiling-relief-of-zhao",
+    "id": 3000170,
     "year": -354,
     "date": "前354—前353年（桂陵交战在前353年）",
     "title": "齐军桂陵击败魏军解赵围",
@@ -7993,7 +7993,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000170,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -8003,10 +8002,11 @@
       7000116,
       7000117,
       7000118
-    ]
+    ],
+    "eventSlug": "zhou-0353-guiling-relief-of-zhao"
   },
   {
-    "id": "zhou--350-zhang-yi-horizontal-alliance",
+    "id": 3000171,
     "year": -350,
     "date": "约公元前350年",
     "title": "张仪相秦推行连横",
@@ -8057,16 +8057,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000171,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000147,
       7000223
-    ]
+    ],
+    "eventSlug": "zhou--350-zhang-yi-horizontal-alliance"
   },
   {
-    "id": "zhou-0342-maling-wei-defeat",
+    "id": 3000172,
     "year": -342,
     "date": "前342年",
     "title": "齐军马陵伏击魏军",
@@ -8122,7 +8122,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000172,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -8130,10 +8129,11 @@
       7000117,
       7000114,
       7000145
-    ]
+    ],
+    "eventSlug": "zhou-0342-maling-wei-defeat"
   },
   {
-    "id": "zhou--340-su-qin-vertical-alliance",
+    "id": 3000173,
     "year": -340,
     "date": "约公元前340年",
     "title": "苏秦合纵六国",
@@ -8183,15 +8183,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000173,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000224
-    ]
+    ],
+    "eventSlug": "zhou--340-su-qin-vertical-alliance"
   },
   {
-    "id": "zhou--330-qu-yuan-chu",
+    "id": 3000174,
     "year": -330,
     "date": "约公元前330年",
     "title": "屈原任楚左徒",
@@ -8242,16 +8242,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000174,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000225,
       7000226
-    ]
+    ],
+    "eventSlug": "zhou--330-qu-yuan-chu"
   },
   {
-    "id": "zhou--320-lord-mengchang",
+    "id": 3000175,
     "year": -320,
     "date": "约公元前320年",
     "title": "孟尝君田文养士",
@@ -8302,15 +8302,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000175,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000227
-    ]
+    ],
+    "eventSlug": "zhou--320-lord-mengchang"
   },
   {
-    "id": "zhou-0316-qin-annexes-ba-shu",
+    "id": 3000176,
     "year": -316,
     "date": "前316年",
     "title": "秦军灭蜀",
@@ -8367,7 +8367,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000176,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -8375,10 +8374,11 @@
       7000147,
       7000148,
       7000149
-    ]
+    ],
+    "eventSlug": "zhou-0316-qin-annexes-ba-shu"
   },
   {
-    "id": "zhou--310-king-zhaoxiang-qin",
+    "id": 3000177,
     "year": -310,
     "date": "约公元前310年",
     "title": "秦昭襄王即位",
@@ -8430,17 +8430,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000177,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000061,
       7000228,
       7000151
-    ]
+    ],
+    "eventSlug": "zhou--310-king-zhaoxiang-qin"
   },
   {
-    "id": "zhou-0307-zhao-wuling-hufu-reform",
+    "id": 3000178,
     "year": -307,
     "date": "约前307年（赵武灵王改革期）",
     "title": "赵武灵王推行胡服骑射",
@@ -8497,17 +8497,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000178,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000119,
       7000120,
       7000121
-    ]
+    ],
+    "eventSlug": "zhou-0307-zhao-wuling-hufu-reform"
   },
   {
-    "id": "zhou-0305-zhao-attacks-zhongshan",
+    "id": 3000179,
     "regimeIds": [
       "zhongshan-state"
     ],
@@ -8574,7 +8574,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000179,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -8584,10 +8583,11 @@
       7000138,
       7000139,
       7000140
-    ]
+    ],
+    "eventSlug": "zhou-0305-zhao-attacks-zhongshan"
   },
   {
-    "id": "zhou--300-lord-pingyuan",
+    "id": 3000180,
     "year": -300,
     "date": "约公元前300年",
     "title": "平原君赵胜养士",
@@ -8637,15 +8637,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000180,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000229
-    ]
+    ],
+    "eventSlug": "zhou--300-lord-pingyuan"
   },
   {
-    "id": "zhou-0293-yiqie-qin-han-wei",
+    "id": 3000181,
     "year": -293,
     "date": "前293年",
     "title": "伊阙之战秦军破韩魏",
@@ -8701,7 +8701,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000181,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -8709,10 +8708,11 @@
       7000150,
       7000151,
       7000152
-    ]
+    ],
+    "eventSlug": "zhou-0293-yiqie-qin-han-wei"
   },
   {
-    "id": "zhou--290-lord-chunshen",
+    "id": 3000182,
     "year": -290,
     "date": "约公元前290年",
     "title": "春申君黄歇相楚",
@@ -8763,16 +8763,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000182,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000230,
       7000231
-    ]
+    ],
+    "eventSlug": "zhou--290-lord-chunshen"
   },
   {
-    "id": "zhou-0284-yueyi-allied-campaign-qi",
+    "id": 3000183,
     "year": -284,
     "date": "前284年（战国中期）",
     "title": "乐毅统率燕赵韩魏联军伐齐",
@@ -8830,17 +8830,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000183,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000122,
       7000123,
       7000124
-    ]
+    ],
+    "eventSlug": "zhou-0284-yueyi-allied-campaign-qi"
   },
   {
-    "id": "zhou--280-yan-zhaowang-revenge",
+    "id": 3000184,
     "year": -280,
     "date": "约公元前280年",
     "title": "燕昭王筑黄金台招贤",
@@ -8891,16 +8891,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000184,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000122,
       7000232
-    ]
+    ],
+    "eventSlug": "zhou--280-yan-zhaowang-revenge"
   },
   {
-    "id": "zhou-0278-baiqi-captures-ying",
+    "id": 3000185,
     "year": -278,
     "date": "前278年",
     "title": "白起攻克郢并置南郡",
@@ -8956,17 +8956,17 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000185,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000059,
       7000150,
       7000153
-    ]
+    ],
+    "eventSlug": "zhou-0278-baiqi-captures-ying"
   },
   {
-    "id": "zhou--270-lord-xinling",
+    "id": 3000186,
     "year": -270,
     "date": "约公元前270年",
     "title": "信陵君魏无忌养士",
@@ -9016,15 +9016,15 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000186,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000233
-    ]
+    ],
+    "eventSlug": "zhou--270-lord-xinling"
   },
   {
-    "id": "zhou--260-changping",
+    "id": 3000187,
     "year": -260,
     "date": "约公元前260年",
     "title": "长平之战",
@@ -9075,16 +9075,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000187,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000059,
       7000060
-    ]
+    ],
+    "eventSlug": "zhou--260-changping"
   },
   {
-    "id": "zhou--260-zhao-xiaochengwang",
+    "id": 3000188,
     "year": -260,
     "date": "约公元前260年",
     "title": "赵孝成王用赵括代廉颇",
@@ -9137,16 +9137,16 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000188,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000130,
       7000060
-    ]
+    ],
+    "eventSlug": "zhou--260-zhao-xiaochengwang"
   },
   {
-    "id": "zhou-0257-xinlingjun-relieves-handan",
+    "id": 3000189,
     "year": -257,
     "date": "前257年（战国中期）",
     "title": "信陵君夺兵符救赵解邯郸围",
@@ -9206,7 +9206,6 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000189,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
@@ -9216,10 +9215,11 @@
       7000128,
       7000129,
       7000130
-    ]
+    ],
+    "eventSlug": "zhou-0257-xinlingjun-relieves-handan"
   },
   {
-    "id": "zhou--256-royal-end",
+    "id": 3000190,
     "year": -256,
     "date": "约公元前256年",
     "title": "周赧王去世与周王朝终结",
@@ -9270,11 +9270,11 @@
     },
     "afterEventIds": [],
     "kind": "point",
-    "eventId": 3000190,
     "dynastyId": 1000003,
     "periodId": 2000010,
     "peopleIds": [
       7000061
-    ]
+    ],
+    "eventSlug": "zhou--256-royal-end"
   }
 ]

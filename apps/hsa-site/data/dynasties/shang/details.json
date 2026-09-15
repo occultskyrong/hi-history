@@ -1,6 +1,81 @@
 {
-  "shang--1600-tang-conquest": {
-    "id": "shang--1600-tang-conquest",
+  "3000019": {
+    "id": 5000033,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1620，非精确纪年） · 起点",
+        "title": "成汤居亳",
+        "text": "成汤以亳为政治中心，并以诸侯不祭祀为由展开征讨。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1620，非精确纪年） · 第2步",
+        "title": "葛伯不祀",
+        "text": "传世记载称葛伯不祭祀神灵，成为成汤出兵的直接对象。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1620，非精确纪年） · 落点",
+        "title": "成汤伐葛",
+        "text": "《史记》称汤由伐葛开始征诸侯，《尚书·书序》把《汤征》篇系于此事。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《尚书·书序》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E6%9B%B8%E5%BA%8F"
+      }
+    ],
+    "disputes": [
+      "《汤征》正文已经亡佚，两部传世文献不能提供此次征伐的战场、兵力和结果细节。"
+    ],
+    "eventId": 3000019,
+    "eventSlug": "shang--1620-tang-enfeoff-ally"
+  },
+  "3000020": {
+    "id": 5000034,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 起点",
+        "title": "伊尹耕莘野",
+        "text": "《孟子·万章上》记伊尹在有莘之野耕作，以尧舜之道自任。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 第2步",
+        "title": "成汤遣使",
+        "text": "成汤派使者持币帛前往聘请，伊尹起初没有接受。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 第3步",
+        "title": "三聘受命",
+        "text": "《孟子》记成汤第三次派人聘请后，伊尹改变决定，前往辅佐成汤。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 落点",
+        "title": "异说流传",
+        "text": "《史记》同时记录伊尹背负鼎俎、以滋味游说成汤，以及成汤五次聘请后伊尹归商的两种说法。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《孟子·万章上》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A"
+      },
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      }
+    ],
+    "disputes": [
+      "负鼎俎、三聘与五聘是不同传世叙事，不能拼接成一条无分歧的任用过程。"
+    ],
+    "eventId": 3000020,
+    "eventSlug": "shang--1615-yiyin-joins-tang"
+  },
+  "3000021": {
+    "id": 5000019,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1600，非精确纪年） · 起点",
@@ -40,11 +115,51 @@
     "disputes": [
       "鸣条一带的战事细节及夏桀被放逐南巢的说法，传世材料记载不一。"
     ],
-    "detailId": 5000019,
-    "eventId": 3000021
+    "eventId": 3000021,
+    "eventSlug": "shang--1600-tang-conquest"
   },
-  "shang--1570-yiyin-exile-taijia": {
-    "id": "shang--1570-yiyin-exile-taijia",
+  "3000022": {
+    "id": 5000029,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 起点",
+        "title": "太丁未立而卒",
+        "text": "成汤去世时，太子太丁已经先于成汤去世，未能继承王位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 第2步",
+        "title": "外丙即位",
+        "text": "伊尹立太丁之弟外丙为王；《孟子》记外丙在位二年。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 第3步",
+        "title": "仲壬继位",
+        "text": "外丙去世后，其弟仲壬继位；《孟子》记仲壬在位四年。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 落点",
+        "title": "太甲继位",
+        "text": "仲壬去世后，伊尹立太丁之子太甲为王，王位回到太丁一系。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《孟子·万章上》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A"
+      }
+    ],
+    "disputes": [
+      "商初诸王在位年数与绝对年代不能由传世叙事精确换算。"
+    ],
+    "eventId": 3000022,
+    "eventSlug": "shang--1575-waibing-zhongren"
+  },
+  "3000023": {
+    "id": 5000020,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1570，非精确纪年） · 起点",
@@ -80,11 +195,51 @@
     "disputes": [
       "《今本竹书纪年疏证》所辑异文另称伊尹自立、太甲返国杀伊尹，与《史记》《孟子》的归政叙事相反。"
     ],
-    "detailId": 5000020,
-    "eventId": 3000023
+    "eventId": 3000023,
+    "eventSlug": "shang--1570-yiyin-exile-taijia"
   },
-  "shang--1500-taiwu-revival": {
-    "id": "shang--1500-taiwu-revival",
+  "3000024": {
+    "id": 5000030,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 起点",
+        "title": "沃丁继位",
+        "text": "太甲去世后，其子沃丁继承商王之位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 第2步",
+        "title": "伊尹去世",
+        "text": "《史记·殷本纪》把伊尹之死系于沃丁在位时期。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 第3步",
+        "title": "安葬于亳",
+        "text": "《史记》与《尚书·书序》都记伊尹安葬在亳。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 落点",
+        "title": "咎单作书",
+        "text": "《尚书·书序》称咎单追述伊尹事迹以训戒沃丁，并据此作《沃丁》，篇章正文后来亡佚。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《尚书·书序》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E6%9B%B8%E5%BA%8F"
+      }
+    ],
+    "disputes": [
+      "现存材料没有保存伊尹死因和卒年，《沃丁》正文也未传世。"
+    ],
+    "eventId": 3000024,
+    "eventSlug": "shang--1550-woding-yiyin-death"
+  },
+  "3000025": {
+    "id": 5000021,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1500，非精确纪年） · 起点",
@@ -120,11 +275,11 @@
     "disputes": [
       "桑谷祥异和“殷复兴”属于传世政治叙事，其具体年代与范围无法据此确定。"
     ],
-    "detailId": 5000021,
-    "eventId": 3000025
+    "eventId": 3000025,
+    "eventSlug": "shang--1500-taiwu-revival"
   },
-  "shang-1500-zhongding-relocates-ao": {
-    "id": "shang-1500-zhongding-relocates-ao",
+  "3000026": {
+    "id": 5000022,
     "chronology": [
       {
         "marker": "约前15世纪中叶（仲丁元年） · 起点",
@@ -155,11 +310,11 @@
     "disputes": [
       "隞与嚣是否同地及其具体地望尚有分歧，两条传世记录不能合成无争议的迁都路线。"
     ],
-    "detailId": 5000022,
-    "eventId": 3000026
+    "eventId": 3000026,
+    "eventSlug": "shang-1500-zhongding-relocates-ao"
   },
-  "shang-1480-hedanjia-relocates-xiang": {
-    "id": "shang-1480-hedanjia-relocates-xiang",
+  "3000027": {
+    "id": 5000023,
     "chronology": [
       {
         "marker": "约前15世纪中叶（河亶甲元年） · 起点",
@@ -190,11 +345,51 @@
     "disputes": [
       "传世材料只保存迁居信息，迁都具体年份以及嚣、相的地望仍有分歧。"
     ],
-    "detailId": 5000023,
-    "eventId": 3000027
+    "eventId": 3000027,
+    "eventSlug": "shang-1480-hedanjia-relocates-xiang"
   },
-  "shang--1350-zuyi-migration": {
-    "id": "shang--1350-zuyi-migration",
+  "3000028": {
+    "id": 5000035,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 起点",
+        "title": "祖丁继位",
+        "text": "祖辛去世后，其弟沃甲继位；沃甲之后，祖辛之子祖丁继位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 第2步",
+        "title": "南庚继位",
+        "text": "祖丁去世后，沃甲之子南庚继承王位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 第3步",
+        "title": "阳甲继位",
+        "text": "南庚去世后，祖丁之子阳甲继位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 落点",
+        "title": "殷衰与诸侯不朝",
+        "text": "《史记》把殷势衰弱系于阳甲时期，并以“九世乱”概括仲丁以来的更替，记诸侯不再朝见。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《今本竹书纪年疏证·卷上》",
+        "url": "https://zh.wikisource.org/wiki/%E4%BB%8A%E6%9C%AC%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4%E7%96%8F%E8%AD%89/%E5%8D%B7%E4%B8%8A"
+      }
+    ],
+    "disputes": [
+      "“九世乱”是后世文献的整体概括，不能据此逐王推定发生过具体继承战争。"
+    ],
+    "eventId": 3000028,
+    "eventSlug": "shang--1430-zuding-yangjia"
+  },
+  "3000029": {
+    "id": 5000024,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1350，非精确纪年） · 起点",
@@ -234,11 +429,46 @@
     "disputes": [
       "邢、耿、庇的对应关系以及祖乙迁都次数互有抵牾，现有材料不能确定单一路线。"
     ],
-    "detailId": 5000024,
-    "eventId": 3000029
+    "eventId": 3000029,
+    "eventSlug": "shang--1350-zuyi-migration"
   },
-  "shang--1300-pangeng-yin": {
-    "id": "shang--1300-pangeng-yin",
+  "3000030": {
+    "id": 5000031,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1330，非精确纪年） · 起点",
+        "title": "祖乙继位",
+        "text": "河亶甲去世后，祖乙继承商王之位；《史记》又记其将王都迁到邢。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1330，非精确纪年） · 第2步",
+        "title": "殷道复兴",
+        "text": "《史记·殷本纪》把“殷复兴”系于祖乙在位时期。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1330，非精确纪年） · 落点",
+        "title": "巫贤任职",
+        "text": "《史记》记巫贤在祖乙时任职，《尚书·君奭》也把祖乙与巫贤并列于先王得到辅臣的叙述中。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《尚书·君奭》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E5%90%9B%E5%A5%AD"
+      }
+    ],
+    "disputes": [
+      "《君奭》没有写明巫贤的官名，现存材料不足以把其职务固定写成宰相。"
+    ],
+    "eventId": 3000030,
+    "eventSlug": "shang--1330-zuyi-wuxian"
+  },
+  "3000031": {
+    "id": 5000025,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1300，非精确纪年） · 起点",
@@ -274,396 +504,11 @@
     "disputes": [
       "殷、亳、北蒙及其考古地望并非无争议的同一地点，传世记载也不能给出精确公元前年份。"
     ],
-    "detailId": 5000025,
-    "eventId": 3000031
+    "eventId": 3000031,
+    "eventSlug": "shang--1300-pangeng-yin"
   },
-  "shang--1250-wuding-enthroned": {
-    "id": "shang--1250-wuding-enthroned",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 起点",
-        "title": "武丁继位",
-        "text": "小乙去世后，其子武丁继承商王之位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 第2步",
-        "title": "三年不言",
-        "text": "《史记》记武丁即位后三年不发政令，国事交由冢宰处理，以观察国风。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 第3步",
-        "title": "命人访求",
-        "text": "武丁梦见名为说的贤者，依其形貌命百工在各地寻访。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 落点",
-        "title": "傅险得说",
-        "text": "百工在傅险找到傅说；武丁与之交谈后认为合意，举任为相，傅说随后参与商廷政务。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《清华大学藏战国竹简·傅说之命》研究资料",
-        "url": "https://www.ctwx.tsinghua.edu.cn/info/1081/2311.htm"
-      }
-    ],
-    "disputes": [
-      "梦得贤者、三年不言和傅险服役属于传世叙事；清华简篇名及文本关系仍在研究中。"
-    ],
-    "detailId": 5000026,
-    "eventId": 3000034
-  },
-  "shang--1230-fuhao-campaigns": {
-    "id": "shang--1230-fuhao-campaigns",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1230，非精确纪年） · 起点",
-        "title": "受命伐土方",
-        "text": "《甲骨文合集》6412相关卜辞记录商王命妇好参与征伐土方。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1230，非精确纪年） · 第2步",
-        "title": "参与伐巴方",
-        "text": "《甲骨文合集》6480相关卜辞又保存妇好参与征伐巴方的记录。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1230，非精确纪年） · 落点",
-        "title": "墓葬材料印证",
-        "text": "殷墟妇好墓出土多件带“妇好”铭文的器物以及兵器，与甲骨卜辞中的妇好称谓相互印证。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《甲骨文合集》6412释文资料",
-        "url": "https://www5.zzu.edu.cn/arts/info/1042/2892.htm"
-      },
-      {
-        "title": "《妇好相关甲骨与墓葬资料》",
-        "url": "https://museum.sinica.edu.tw/ja/knowledge-base/item/192/"
-      }
-    ],
-    "disputes": [
-      "不同卜辞之间的先后次序不能直接确定，现有记录也不足以给每次行动配置精确公元前年份。"
-    ],
-    "detailId": 5000027,
-    "eventId": 3000035
-  },
-  "shang--1046-muye": {
-    "id": "shang--1046-muye",
-    "chronology": [
-      {
-        "marker": "约公元前1046年 · 起点",
-        "title": "周军至牧野",
-        "text": "周武王率军到达商郊牧野，六师以及庸、蜀、羌、髳、微、卢、彭、濮等部众列阵。"
-      },
-      {
-        "marker": "约公元前1046年 · 第2步",
-        "title": "武王誓师",
-        "text": "武王在牧野发布誓辞，申明进军理由，告诫部众保持队列并按号令作战。"
-      },
-      {
-        "marker": "约公元前1046年 · 第3步",
-        "title": "商军战败",
-        "text": "《史记》记帝辛发兵在牧野抵御周军，交战后商军败退。"
-      },
-      {
-        "marker": "约公元前1046年 · 落点",
-        "title": "帝辛自焚",
-        "text": "帝辛返回鹿台，穿戴宝玉衣饰后投入火中自焚；周军随后进入商都。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《尚书·牧誓》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E7%89%A7%E8%AA%93"
-      }
-    ],
-    "disputes": [
-      "牧野之战的绝对年代存在不同推算；商军人数与临阵倒戈细节在后世叙述中多有增饰。"
-    ],
-    "detailId": 5000028,
-    "eventId": 3000038
-  },
-  "shang--1575-waibing-zhongren": {
-    "id": "shang--1575-waibing-zhongren",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 起点",
-        "title": "太丁未立而卒",
-        "text": "成汤去世时，太子太丁已经先于成汤去世，未能继承王位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 第2步",
-        "title": "外丙即位",
-        "text": "伊尹立太丁之弟外丙为王；《孟子》记外丙在位二年。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 第3步",
-        "title": "仲壬继位",
-        "text": "外丙去世后，其弟仲壬继位；《孟子》记仲壬在位四年。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1575，非精确纪年） · 落点",
-        "title": "太甲继位",
-        "text": "仲壬去世后，伊尹立太丁之子太甲为王，王位回到太丁一系。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《孟子·万章上》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A"
-      }
-    ],
-    "disputes": [
-      "商初诸王在位年数与绝对年代不能由传世叙事精确换算。"
-    ],
-    "detailId": 5000029,
-    "eventId": 3000022
-  },
-  "shang--1550-woding-yiyin-death": {
-    "id": "shang--1550-woding-yiyin-death",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 起点",
-        "title": "沃丁继位",
-        "text": "太甲去世后，其子沃丁继承商王之位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 第2步",
-        "title": "伊尹去世",
-        "text": "《史记·殷本纪》把伊尹之死系于沃丁在位时期。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 第3步",
-        "title": "安葬于亳",
-        "text": "《史记》与《尚书·书序》都记伊尹安葬在亳。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1550，非精确纪年） · 落点",
-        "title": "咎单作书",
-        "text": "《尚书·书序》称咎单追述伊尹事迹以训戒沃丁，并据此作《沃丁》，篇章正文后来亡佚。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《尚书·书序》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E6%9B%B8%E5%BA%8F"
-      }
-    ],
-    "disputes": [
-      "现存材料没有保存伊尹死因和卒年，《沃丁》正文也未传世。"
-    ],
-    "detailId": 5000030,
-    "eventId": 3000024
-  },
-  "shang--1330-zuyi-wuxian": {
-    "id": "shang--1330-zuyi-wuxian",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1330，非精确纪年） · 起点",
-        "title": "祖乙继位",
-        "text": "河亶甲去世后，祖乙继承商王之位；《史记》又记其将王都迁到邢。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1330，非精确纪年） · 第2步",
-        "title": "殷道复兴",
-        "text": "《史记·殷本纪》把“殷复兴”系于祖乙在位时期。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1330，非精确纪年） · 落点",
-        "title": "巫贤任职",
-        "text": "《史记》记巫贤在祖乙时任职，《尚书·君奭》也把祖乙与巫贤并列于先王得到辅臣的叙述中。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《尚书·君奭》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E5%90%9B%E5%A5%AD"
-      }
-    ],
-    "disputes": [
-      "《君奭》没有写明巫贤的官名，现存材料不足以把其职务固定写成宰相。"
-    ],
-    "detailId": 5000031,
-    "eventId": 3000030
-  },
-  "shang--1260-xiaoxin-xiaoyi": {
-    "id": "shang--1260-xiaoxin-xiaoyi",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 起点",
-        "title": "小辛继位",
-        "text": "盘庚去世后，其弟小辛继承商王之位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 第2步",
-        "title": "殷复衰",
-        "text": "《史记·殷本纪》把“殷复衰”系于小辛在位时期。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 第3步",
-        "title": "小乙继位",
-        "text": "小辛去世后，其弟小乙继位；传世王表与纪年辑文均把小乙排在小辛之后。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 落点",
-        "title": "传位武丁",
-        "text": "小乙去世后，其子武丁继承王位；《史记》随后接记武丁即位及求得傅说。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《今本竹书纪年疏证·卷上》",
-        "url": "https://zh.wikisource.org/wiki/%E4%BB%8A%E6%9C%AC%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4%E7%96%8F%E8%AD%89/%E5%8D%B7%E4%B8%8A"
-      }
-    ],
-    "disputes": [
-      "“殷复衰”是《史记》对小辛时期的概括，不能直接延伸为小乙时期同样衰弱。"
-    ],
-    "detailId": 5000032,
-    "eventId": 3000033
-  },
-  "shang--1620-tang-enfeoff-ally": {
-    "id": "shang--1620-tang-enfeoff-ally",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1620，非精确纪年） · 起点",
-        "title": "成汤居亳",
-        "text": "成汤以亳为政治中心，并以诸侯不祭祀为由展开征讨。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1620，非精确纪年） · 第2步",
-        "title": "葛伯不祀",
-        "text": "传世记载称葛伯不祭祀神灵，成为成汤出兵的直接对象。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1620，非精确纪年） · 落点",
-        "title": "成汤伐葛",
-        "text": "《史记》称汤由伐葛开始征诸侯，《尚书·书序》把《汤征》篇系于此事。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《尚书·书序》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E6%9B%B8%E5%BA%8F"
-      }
-    ],
-    "disputes": [
-      "《汤征》正文已经亡佚，两部传世文献不能提供此次征伐的战场、兵力和结果细节。"
-    ],
-    "detailId": 5000033,
-    "eventId": 3000019
-  },
-  "shang--1615-yiyin-joins-tang": {
-    "id": "shang--1615-yiyin-joins-tang",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 起点",
-        "title": "伊尹耕莘野",
-        "text": "《孟子·万章上》记伊尹在有莘之野耕作，以尧舜之道自任。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 第2步",
-        "title": "成汤遣使",
-        "text": "成汤派使者持币帛前往聘请，伊尹起初没有接受。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 第3步",
-        "title": "三聘受命",
-        "text": "《孟子》记成汤第三次派人聘请后，伊尹改变决定，前往辅佐成汤。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1615，非精确纪年） · 落点",
-        "title": "异说流传",
-        "text": "《史记》同时记录伊尹背负鼎俎、以滋味游说成汤，以及成汤五次聘请后伊尹归商的两种说法。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《孟子·万章上》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A"
-      },
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      }
-    ],
-    "disputes": [
-      "负鼎俎、三聘与五聘是不同传世叙事，不能拼接成一条无分歧的任用过程。"
-    ],
-    "detailId": 5000034,
-    "eventId": 3000020
-  },
-  "shang--1430-zuding-yangjia": {
-    "id": "shang--1430-zuding-yangjia",
-    "chronology": [
-      {
-        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 起点",
-        "title": "祖丁继位",
-        "text": "祖辛去世后，其弟沃甲继位；沃甲之后，祖辛之子祖丁继位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 第2步",
-        "title": "南庚继位",
-        "text": "祖丁去世后，沃甲之子南庚继承王位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 第3步",
-        "title": "阳甲继位",
-        "text": "南庚去世后，祖丁之子阳甲继位。"
-      },
-      {
-        "marker": "传统年表排序锚点（约前1430，非精确纪年） · 落点",
-        "title": "殷衰与诸侯不朝",
-        "text": "《史记》把殷势衰弱系于阳甲时期，并以“九世乱”概括仲丁以来的更替，记诸侯不再朝见。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《史记·殷本纪》",
-        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
-      },
-      {
-        "title": "《今本竹书纪年疏证·卷上》",
-        "url": "https://zh.wikisource.org/wiki/%E4%BB%8A%E6%9C%AC%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4%E7%96%8F%E8%AD%89/%E5%8D%B7%E4%B8%8A"
-      }
-    ],
-    "disputes": [
-      "“九世乱”是后世文献的整体概括，不能据此逐王推定发生过具体继承战争。"
-    ],
-    "detailId": 5000035,
-    "eventId": 3000028
-  },
-  "shang--1270-wuding-guifang": {
-    "id": "shang--1270-wuding-guifang",
+  "3000032": {
+    "id": 5000036,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1270，非精确纪年） · 起点",
@@ -699,11 +544,126 @@
     "disputes": [
       "两部文献不能确定行军路线、具体战场、鬼方地望和参战将领，也不能换算为精确公元前年份。"
     ],
-    "detailId": 5000036,
-    "eventId": 3000032
+    "eventId": 3000032,
+    "eventSlug": "shang--1270-wuding-guifang"
   },
-  "shang--1120-jizi-weizi": {
-    "id": "shang--1120-jizi-weizi",
+  "3000033": {
+    "id": 5000032,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 起点",
+        "title": "小辛继位",
+        "text": "盘庚去世后，其弟小辛继承商王之位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 第2步",
+        "title": "殷复衰",
+        "text": "《史记·殷本纪》把“殷复衰”系于小辛在位时期。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 第3步",
+        "title": "小乙继位",
+        "text": "小辛去世后，其弟小乙继位；传世王表与纪年辑文均把小乙排在小辛之后。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1260，非精确纪年） · 落点",
+        "title": "传位武丁",
+        "text": "小乙去世后，其子武丁继承王位；《史记》随后接记武丁即位及求得傅说。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《今本竹书纪年疏证·卷上》",
+        "url": "https://zh.wikisource.org/wiki/%E4%BB%8A%E6%9C%AC%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4%E7%96%8F%E8%AD%89/%E5%8D%B7%E4%B8%8A"
+      }
+    ],
+    "disputes": [
+      "“殷复衰”是《史记》对小辛时期的概括，不能直接延伸为小乙时期同样衰弱。"
+    ],
+    "eventId": 3000033,
+    "eventSlug": "shang--1260-xiaoxin-xiaoyi"
+  },
+  "3000034": {
+    "id": 5000026,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 起点",
+        "title": "武丁继位",
+        "text": "小乙去世后，其子武丁继承商王之位。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 第2步",
+        "title": "三年不言",
+        "text": "《史记》记武丁即位后三年不发政令，国事交由冢宰处理，以观察国风。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 第3步",
+        "title": "命人访求",
+        "text": "武丁梦见名为说的贤者，依其形貌命百工在各地寻访。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1250，非精确纪年） · 落点",
+        "title": "傅险得说",
+        "text": "百工在傅险找到傅说；武丁与之交谈后认为合意，举任为相，傅说随后参与商廷政务。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《清华大学藏战国竹简·傅说之命》研究资料",
+        "url": "https://www.ctwx.tsinghua.edu.cn/info/1081/2311.htm"
+      }
+    ],
+    "disputes": [
+      "梦得贤者、三年不言和傅险服役属于传世叙事；清华简篇名及文本关系仍在研究中。"
+    ],
+    "eventId": 3000034,
+    "eventSlug": "shang--1250-wuding-enthroned"
+  },
+  "3000035": {
+    "id": 5000027,
+    "chronology": [
+      {
+        "marker": "传统年表排序锚点（约前1230，非精确纪年） · 起点",
+        "title": "受命伐土方",
+        "text": "《甲骨文合集》6412相关卜辞记录商王命妇好参与征伐土方。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1230，非精确纪年） · 第2步",
+        "title": "参与伐巴方",
+        "text": "《甲骨文合集》6480相关卜辞又保存妇好参与征伐巴方的记录。"
+      },
+      {
+        "marker": "传统年表排序锚点（约前1230，非精确纪年） · 落点",
+        "title": "墓葬材料印证",
+        "text": "殷墟妇好墓出土多件带“妇好”铭文的器物以及兵器，与甲骨卜辞中的妇好称谓相互印证。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《甲骨文合集》6412释文资料",
+        "url": "https://www5.zzu.edu.cn/arts/info/1042/2892.htm"
+      },
+      {
+        "title": "《妇好相关甲骨与墓葬资料》",
+        "url": "https://museum.sinica.edu.tw/ja/knowledge-base/item/192/"
+      }
+    ],
+    "disputes": [
+      "不同卜辞之间的先后次序不能直接确定，现有记录也不足以给每次行动配置精确公元前年份。"
+    ],
+    "eventId": 3000035,
+    "eventSlug": "shang--1230-fuhao-campaigns"
+  },
+  "3000036": {
+    "id": 5000037,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1120，非精确纪年） · 起点",
@@ -739,11 +699,11 @@
     "disputes": [
       "《尚书·微子》称父师、少师而未在正文直书箕子、比干，三人行为的精确先后也有异说。"
     ],
-    "detailId": 5000037,
-    "eventId": 3000036
+    "eventId": 3000036,
+    "eventSlug": "shang--1120-jizi-weizi"
   },
-  "shang--1100-renfang-campaign": {
-    "id": "shang--1100-renfang-campaign",
+  "3000037": {
+    "id": 5000038,
     "chronology": [
       {
         "marker": "传统年表排序锚点（约前1100，非精确纪年） · 起点",
@@ -783,11 +743,51 @@
     "disputes": [
       "金文直接证明征人方，但未直接写明商王是帝乙或帝辛；人方与《左传》所称东夷是否对应同一战事仍有分歧。"
     ],
-    "detailId": 5000038,
-    "eventId": 3000037
+    "eventId": 3000037,
+    "eventSlug": "shang--1100-renfang-campaign"
   },
-  "shang--1240-wuding-qiang-campaign": {
-    "id": "shang--1240-wuding-qiang-campaign",
+  "3000038": {
+    "id": 5000028,
+    "chronology": [
+      {
+        "marker": "约公元前1046年 · 起点",
+        "title": "周军至牧野",
+        "text": "周武王率军到达商郊牧野，六师以及庸、蜀、羌、髳、微、卢、彭、濮等部众列阵。"
+      },
+      {
+        "marker": "约公元前1046年 · 第2步",
+        "title": "武王誓师",
+        "text": "武王在牧野发布誓辞，申明进军理由，告诫部众保持队列并按号令作战。"
+      },
+      {
+        "marker": "约公元前1046年 · 第3步",
+        "title": "商军战败",
+        "text": "《史记》记帝辛发兵在牧野抵御周军，交战后商军败退。"
+      },
+      {
+        "marker": "约公元前1046年 · 落点",
+        "title": "帝辛自焚",
+        "text": "帝辛返回鹿台，穿戴宝玉衣饰后投入火中自焚；周军随后进入商都。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《史记·殷本纪》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7003"
+      },
+      {
+        "title": "《尚书·牧誓》",
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8/%E7%89%A7%E8%AA%93"
+      }
+    ],
+    "disputes": [
+      "牧野之战的绝对年代存在不同推算；商军人数与临阵倒戈细节在后世叙述中多有增饰。"
+    ],
+    "eventId": 3000038,
+    "eventSlug": "shang--1046-muye"
+  },
+  "3000039": {
+    "id": 5000039,
     "chronology": [
       {
         "marker": "武丁中期",
@@ -819,11 +819,11 @@
       "事件绝对年代采用传统年表排序锚点，传世文献与卜辞均不能直接证明该公元前年份；羌方地望、具体路线与参战规模仍有异说。",
       "武丁伐羌的直接证据为殷墟卜辞，今本《竹书纪年·殷纪》仅以“氐羌来宾”反映羌在武丁经略中的归附，不能单独补全战事全程。"
     ],
-    "detailId": 5000039,
-    "eventId": 3000039
+    "eventId": 3000039,
+    "eventSlug": "shang--1240-wuding-qiang-campaign"
   },
-  "shang--1080-di-xin-wine-pool": {
-    "id": "shang--1080-di-xin-wine-pool",
+  "3000040": {
+    "id": 5000040,
     "chronology": [
       {
         "marker": "帝辛后期",
@@ -855,7 +855,7 @@
       "事件绝对年代采用传统年表排序锚点，传世文献不能直接证明该公元前年份；相关叙述的成书层次与考古对应仍有争议。",
       "酒池肉林与鹿台之筑带有后世总结与增饰色彩，不能单独据以还原宫室规模与具体年次。"
     ],
-    "detailId": 5000040,
-    "eventId": 3000040
+    "eventId": 3000040,
+    "eventSlug": "shang--1080-di-xin-wine-pool"
   }
 }

@@ -1,0 +1,416 @@
+[
+  {
+    "id": 8200391,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "朱友贞生于唐僖宗文德元年（888年）。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300385,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（末帝）生于……文德元年。”由《新五代史》卷三·梁本纪第三·末帝与《旧五代史》卷十·梁书末帝纪下记载。本轮仅核读维基文库转录，未与影印底本校勘，具体月日未见，来源独立性与证据链未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200392,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "朱友贞为后梁太祖朱温第三子，母为张氏（后追谥元贞皇后）。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300385,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“末帝，讳瑱，太祖第三子也，母曰元贞皇后张氏。”由《新五代史》卷三·梁本纪第三·末帝直接记载，《旧五代史》卷十·梁书末帝纪下亦记其母张氏。本轮仅核读转录，未校底本，序数（第三子）与嫡庶界线所据原书未逐字复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200393,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "朱温在位时，朱友贞受封均王，居东都开封，领开封尹。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300383,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（友贞）封均王，为左天兴军使、宣武节度副使。”见《旧五代史》卷八·梁书末帝纪上与《新五代史》卷三·梁本纪第三·末帝。受封具体年份本轮未系年（太祖开平、乾化之间），仅核转录未校底本，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200394,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "乾化二年（912年）六月，后梁太祖朱温为其子朱友珪所弑。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300383,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300387,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“乾化二年六月……友珪……弑太祖。”由《旧五代史》卷八·梁书末帝纪上、《新五代史》卷三·梁本纪第三·末帝与《资治通鉴》卷二百六十八·后梁纪三各自记载，三书于弑逆之事互证，作者所据史事一致，已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200395,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "朱友珪弑父后入洛阳自立为帝，次年改元凤历。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300387,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300383,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“友珪即皇帝位……明年，改元凤历。”见《资治通鉴》卷二百六十八·后梁纪三与《旧五代史》卷八·梁书末帝纪上。本轮仅核转录，未校底本，具体改元月份与凤历是否及于全年未逐条复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200396,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "乾化三年（913年），朱友贞起兵讨朱友珪，朱友珪自杀，朱友贞即后梁帝位。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300383,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300387,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“（友贞）乃遣赵岩……袁象先……杨师厚……讨友珪……友珪自杀，友贞即位。”由《旧五代史》卷八·梁书末帝纪上、《新五代史》卷三·梁本纪第三·末帝与《资治通鉴》卷二百六十八·后梁纪三互证，三书于即位之事一致，已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200397,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "贞明元年（915年），梁廷分魏博为两镇引发兵变，魏博将士降于晋王李存勖，河北重镇归晋。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300388,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300384,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（贞明元年）分魏博为两镇……军乱，张彦……挟银枪效节军……降于晋。”见《资治通鉴》卷二百六十九·后梁纪四、《旧五代史》卷九·梁书末帝纪中与《新五代史》卷三·梁本纪第三·末帝。本轮仅核转录，未校底本；魏博分镇之谋与兵变细节所据原书未逐字复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200398,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "贞明四年（918年），梁晋战于胡柳陂，晋王李存勖破梁军而大将周德威战死。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300389,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300384,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（贞明四年）晋王存勖攻梁……战于胡柳陂……周德威死之。”见《资治通鉴》卷二百七十·后梁纪五、《旧五代史》卷九·梁书末帝纪中与《新五代史》卷三·梁本纪第三·末帝。本轮仅核转录，未校底本；胡柳陂战之具体月日与伤亡数字未逐条复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200399,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "贞明五年至龙德年间（919—921），梁晋夹河相持于德胜等地，战线长期胶着。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300390,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300384,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（贞明五年）晋筑德胜城……与梁夹河相拒。”见《资治通鉴》卷二百七十一·后梁纪六与《旧五代史》卷九·梁书末帝纪中。本轮仅核转录，未校底本；德胜争夺之逐年细节与月日未逐条复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200400,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "朱友贞在位宠信赵岩、张汉杰等外戚，多疑宿将、屡更统帅（如刘鄩见疑赐死，段凝居方面），军政渐坏。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300385,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（友贞）宠信赵岩、张汉杰……屡易将帅。”见《新五代史》卷三·梁本纪第三·末帝与《旧五代史》卷十·梁书末帝纪下。本轮仅核转录，未校底本；刘鄩赐死、段凝任用之细节所据原书未逐条复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200401,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "龙德三年（923年），朱友贞起用王彦章拒后唐，王彦章连破德胜，旋于中都兵败被擒遇害。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300385,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300391,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“（龙德三年）以王彦章为北面招讨使……破德胜……战于中都，败绩，被执，不屈死。”见《旧五代史》卷十·梁书末帝纪下、《资治通鉴》卷二百七十二·后唐纪一与《新五代史》卷三·梁本纪第三·末帝。本轮仅核转录，未校底本；中都战之月日与具体过程未逐条复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200402,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "同光元年（923年）十月，后唐军入开封前夕，朱友贞命皇甫麟杀己，皇甫麟先杀帝而后自刎；朱友贞时年三十六，后梁亡。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300385,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300391,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300386,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "“（同光元年十月）帝谓皇甫麟曰：‘卿可断吾首！’麟遂弑帝，因自杀。时年三十六。”由《旧五代史》卷十·梁书末帝纪下、《资治通鉴》卷二百七十二·后唐纪一与《新五代史》卷三·梁本纪第三·末帝互证，三书于死状、年岁、亡国一贯，已检范围未见相反记载，证据充分。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200403,
+    "subjectIds": [
+      7001328
+    ],
+    "statement": "后唐庄宗李存勖入开封后收葬朱友贞；朱友贞后世称“末帝”，未立庙号。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300391,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300385,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "“庄宗入汴，命收（友贞）尸葬之。”见《资治通鉴》卷二百七十二·后唐纪一与《旧五代史》卷十·梁书末帝纪下；后世以“末帝”称之、无庙号，系史书通例。本轮仅核转录，未校底本，具体葬地与追谥所据未逐条复核，支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codebuddy-agent-bio",
+        "reviewedAt": "2026-09-15T11:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

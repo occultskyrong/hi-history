@@ -1,14 +1,14 @@
 {
-  "zhu-yuanzhang": {
+  "7001874": {
     "profile": {
-      "id": "zhu-yuanzhang",
+      "id": 7001874,
       "name": "朱元璋",
       "period": "明代",
       "identity": "明太祖 · 开国皇帝",
       "bio": "元末起兵，1368年建明，主持统一战争与制度重构。",
       "arc": "建国、废相与继承安排共同塑造明初政治。",
-      "personId": 7001874,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "zhu-yuanzhang"
     },
     "detail": {
       "id": "zhu-yuanzhang",
@@ -41,7 +41,7 @@
     },
     "story": [
       {
-        "id": "yuan-1352-zhu-yuanzhang-joins",
+        "id": 3001325,
         "year": 1352,
         "date": "1352年",
         "temporal": {
@@ -77,7 +77,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1356-jiqing",
+        "id": 3001329,
         "year": 1356,
         "date": "至正十六年 · 三月",
         "temporal": {
@@ -114,7 +114,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1360-longwan",
+        "id": 3001335,
         "year": 1360,
         "date": "元至正二十年（1360）",
         "temporal": {
@@ -152,7 +152,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1363-hongdu-siege",
+        "id": 3001338,
         "year": 1363,
         "date": "元至正二十三年（1363）",
         "temporal": {
@@ -190,7 +190,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1363-poyang",
+        "id": 3001339,
         "year": 1363,
         "date": "至正二十三年 · 七月至八月",
         "temporal": {
@@ -225,7 +225,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1364-wu-king",
+        "id": 3001340,
         "year": 1364,
         "date": "元至正二十四年（1364）",
         "temporal": {
@@ -263,7 +263,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1367-hubei-campaign",
+        "id": 3001344,
         "year": 1367,
         "date": "1367年",
         "temporal": {
@@ -300,7 +300,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1367-northern-expedition",
+        "id": 3001345,
         "year": 1367,
         "date": "至正二十七年 · 十月",
         "temporal": {
@@ -336,7 +336,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1367-pingjiang-fall",
+        "id": 3001346,
         "year": 1367,
         "date": "元至正二十七年（1367）",
         "temporal": {
@@ -375,7 +375,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1368-dadu-fall",
+        "id": 3001347,
         "year": 1368,
         "date": "至正二十八年 · 七月至八月",
         "temporal": {
@@ -466,16 +466,16 @@
       3001347
     ]
   },
-  "bayan-yuan": {
+  "7001875": {
     "profile": {
-      "id": "bayan-yuan",
+      "id": 7001875,
       "name": "伯颜",
       "period": "元初",
       "identity": "元军统帅",
       "bio": "蒙古八邻部人，忽必烈时期统率南征军，负责由襄阳战场转向长江下游并接收临安。",
       "arc": "他的故事线从组织大军沿江推进，到临安受降与南宋中央解体，呈现征服战争如何转为城市和官署接收。",
-      "personId": 7001875,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "bayan-yuan"
     },
     "detail": {
       "id": "bayan-yuan",
@@ -509,7 +509,7 @@
     },
     "story": [
       {
-        "id": "yuan-1273-xiangyang-fall",
+        "id": 3001268,
         "year": 1273,
         "date": "元至元十年（1273）",
         "temporal": {
@@ -554,7 +554,7 @@
         ]
       },
       {
-        "id": "yuan-1275-bayan-yangtze",
+        "id": 3001271,
         "year": 1275,
         "date": "1275年",
         "temporal": {
@@ -592,7 +592,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1276-linan-surrender",
+        "id": 3001272,
         "year": 1276,
         "date": "至元十三年 · 正月—二月",
         "temporal": {
@@ -637,7 +637,7 @@
         ]
       },
       {
-        "id": "yuan-1335-bayan-dictatorship",
+        "id": 3001313,
         "year": 1335,
         "date": "1335—1340年",
         "temporal": {
@@ -699,9 +699,9 @@
       3001313
     ]
   },
-  "temur-khan": {
+  "7001876": {
     "profile": {
-      "id": "temur-khan",
+      "id": 7001876,
       "name": "铁穆耳",
       "otherNames": [
         "元成宗"
@@ -710,8 +710,8 @@
       "identity": "元成宗",
       "bio": "忽必烈之孙，1294年在上都即位，延续大元政权并处理对外战争、财政与诸王关系。",
       "arc": "从世祖死后的继承会议到停止部分远征、维持帝国秩序，他的统治连接开国扩张与中期守成。",
-      "personId": 7001876,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "temur-khan"
     },
     "detail": {
       "id": "temur-khan",
@@ -744,7 +744,7 @@
     },
     "story": [
       {
-        "id": "yuan-1294-succession",
+        "id": 3001288,
         "year": 1294,
         "date": "至元三十一年 · 正月—四月",
         "temporal": {
@@ -779,7 +779,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1301-kaidu-end",
+        "id": 3001290,
         "year": 1301,
         "date": "大德五年",
         "temporal": {
@@ -814,7 +814,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1307-wuzong",
+        "id": 3001293,
         "year": 1307,
         "date": "大德十一年 · 春夏",
         "temporal": {
@@ -867,9 +867,9 @@
       3001293
     ]
   },
-  "ayurbarwada": {
+  "7001877": {
     "profile": {
-      "id": "ayurbarwada",
+      "id": 7001877,
       "name": "爱育黎拔力八达",
       "otherNames": [
         "元仁宗"
@@ -878,8 +878,8 @@
       "identity": "元仁宗",
       "bio": "元武宗之弟，1311年即位，重用儒臣并恢复科举制度，使经学与官僚选拔重新结合。",
       "arc": "他的故事线集中在兄弟继承、制度调整和科举恢复，反映元廷统治方式的再平衡。",
-      "personId": 7001877,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "ayurbarwada"
     },
     "detail": {
       "id": "ayurbarwada",
@@ -912,7 +912,7 @@
     },
     "story": [
       {
-        "id": "yuan-1307-wuzong",
+        "id": 3001293,
         "year": 1307,
         "date": "大德十一年 · 春夏",
         "temporal": {
@@ -948,7 +948,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1311-renzong",
+        "id": 3001296,
         "year": 1311,
         "date": "至大四年 · 正月—三月",
         "temporal": {
@@ -982,7 +982,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1313-restores-imperial-exams",
+        "id": 3001298,
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
         "temporal": {
@@ -1027,7 +1027,7 @@
         ]
       },
       {
-        "id": "yuan-1320-yingzong",
+        "id": 3001301,
         "year": 1320,
         "date": "延祐七年 · 正月—三月",
         "temporal": {
@@ -1079,9 +1079,9 @@
       3001301
     ]
   },
-  "shidebala": {
+  "7001878": {
     "profile": {
-      "id": "shidebala",
+      "id": 7001878,
       "name": "硕德八剌",
       "otherNames": [
         "元英宗"
@@ -1090,8 +1090,8 @@
       "identity": "元英宗",
       "bio": "元仁宗之子，1320年即位，推动财政与官僚整顿，1323年在南坡之变中遇害。",
       "arc": "从新政尝试到禁卫集团发动政变，他的短暂统治展示改革触动既得利益后的激烈反应。",
-      "personId": 7001878,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "shidebala"
     },
     "detail": {
       "id": "shidebala",
@@ -1124,7 +1124,7 @@
     },
     "story": [
       {
-        "id": "yuan-1320-yingzong",
+        "id": 3001301,
         "year": 1320,
         "date": "延祐七年 · 正月—三月",
         "temporal": {
@@ -1158,7 +1158,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1321-yingzong-new-deal",
+        "id": 3001302,
         "year": 1321,
         "date": "1321年",
         "temporal": {
@@ -1193,7 +1193,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1322-da-yuan-tong-zhi",
+        "id": 3001303,
         "year": 1322,
         "date": "1322年",
         "temporal": {
@@ -1228,7 +1228,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1323-nanpo",
+        "id": 3001304,
         "year": 1323,
         "date": "至治三年 · 八月初四",
         "temporal": {
@@ -1277,16 +1277,16 @@
       3001304
     ]
   },
-  "el-temur": {
+  "7001879": {
     "profile": {
-      "id": "el-temur",
+      "id": 7001879,
       "name": "燕帖木儿",
       "period": "元代",
       "identity": "枢密重臣 · 两都之战核心人物",
       "bio": "钦察贵族，1328年拥立图帖睦尔并控制大都军政，在两都之战及此后皇位更替中权势大增。",
       "arc": "他的故事线围绕军队、都城与皇位：由拥立者成为权力中枢，又深刻影响文宗、明宗之间的继承安排。",
-      "personId": 7001879,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "el-temur"
     },
     "detail": {
       "id": "el-temur",
@@ -1320,7 +1320,7 @@
     },
     "story": [
       {
-        "id": "yuan-1328-two-capitals",
+        "id": 3001307,
         "year": 1328,
         "date": "致和元年—天历元年 · 七月至十月",
         "temporal": {
@@ -1356,7 +1356,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1329-mingzong",
+        "id": 3001308,
         "year": 1329,
         "date": "天历二年 · 正月—八月",
         "temporal": {
@@ -1391,7 +1391,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1332-succession-crisis",
+        "id": 3001311,
         "year": 1332,
         "date": "至顺三年 · 八月至十一月",
         "temporal": {
@@ -1426,7 +1426,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1333-shundi",
+        "id": 3001312,
         "year": 1333,
         "date": "至顺四年 · 六月",
         "temporal": {
@@ -1476,9 +1476,9 @@
       3001312
     ]
   },
-  "toghon-temur": {
+  "7001880": {
     "profile": {
-      "id": "toghon-temur",
+      "id": 7001880,
       "name": "妥懽帖睦尔",
       "otherNames": [
         "元顺帝"
@@ -1487,8 +1487,8 @@
       "identity": "元顺帝",
       "bio": "1333年即位，是元朝最后一位统治全国的皇帝；在位期间经历财政失序、黄河灾害、红巾军起事和地方军阀化。",
       "arc": "从少年即位、脱脱改革与治河，到各地战争失控并北退出大都，他的故事线贯穿元朝末期结构性崩解。",
-      "personId": 7001880,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "toghon-temur"
     },
     "detail": {
       "id": "toghon-temur",
@@ -1522,7 +1522,7 @@
     },
     "story": [
       {
-        "id": "yuan-1332-succession-crisis",
+        "id": 3001311,
         "year": 1332,
         "date": "至顺三年 · 八月至十一月",
         "temporal": {
@@ -1557,7 +1557,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1333-shundi",
+        "id": 3001312,
         "year": 1333,
         "date": "至顺四年 · 六月",
         "temporal": {
@@ -1593,7 +1593,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1335-bayan-dictatorship",
+        "id": 3001313,
         "year": 1335,
         "date": "1335—1340年",
         "temporal": {
@@ -1633,7 +1633,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1340-tuotuo-reform",
+        "id": 3001315,
         "year": 1340,
         "date": "至元六年",
         "temporal": {
@@ -1668,7 +1668,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1344-yellow-river",
+        "id": 3001317,
         "year": 1344,
         "date": "至正四年 · 夏",
         "temporal": {
@@ -1705,7 +1705,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1351-red-turban",
+        "id": 3001318,
         "year": 1344,
         "date": "至正十一年 · 五月以后",
         "temporal": {
@@ -1748,7 +1748,7 @@
         "processCount": 6
       },
       {
-        "id": "yuan-1349-tuotuo-comeback",
+        "id": 3001321,
         "year": 1349,
         "date": "1349年",
         "temporal": {
@@ -1782,7 +1782,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1351-river-works",
+        "id": 3001323,
         "year": 1351,
         "date": "至正十一年 · 春夏",
         "temporal": {
@@ -1819,7 +1819,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1368-dadu-fall",
+        "id": 3001347,
         "year": 1368,
         "date": "至正二十八年 · 七月至八月",
         "temporal": {
@@ -1958,16 +1958,16 @@
       3001347
     ]
   },
-  "toqto-a": {
+  "7001881": {
     "profile": {
-      "id": "toqto-a",
+      "id": 7001881,
       "name": "脱脱",
       "period": "元末",
       "identity": "中书右丞相 · 治河与征讨主持者",
       "bio": "元顺帝时期重臣，主持修史、财政与黄河治理，并在红巾军战争初期统军镇压张士诚。",
       "arc": "他从改革与治河主导者转为前线统帅，随后在权力斗争中被解除兵权，显示中央动员与政治信任同时崩坏。",
-      "personId": 7001881,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "toqto-a"
     },
     "detail": {
       "id": "toqto-a",
@@ -2002,7 +2002,7 @@
     },
     "story": [
       {
-        "id": "yuan-1340-tuotuo-reform",
+        "id": 3001315,
         "year": 1340,
         "date": "至元六年",
         "temporal": {
@@ -2037,7 +2037,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1349-tuotuo-comeback",
+        "id": 3001321,
         "year": 1349,
         "date": "1349年",
         "temporal": {
@@ -2071,7 +2071,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1351-river-works",
+        "id": 3001323,
         "year": 1351,
         "date": "至正十一年 · 春夏",
         "temporal": {
@@ -2108,7 +2108,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1353-zhang-shicheng",
+        "id": 3001326,
         "year": 1353,
         "date": "元至正十三年（1353）",
         "temporal": {
@@ -2146,7 +2146,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1354-gaoyou-campaign",
+        "id": 3001327,
         "year": 1354,
         "date": "元至正十四年（1354）",
         "temporal": {
@@ -2211,16 +2211,16 @@
       3001327
     ]
   },
-  "liu-futong": {
+  "7001882": {
     "profile": {
-      "id": "liu-futong",
+      "id": 7001882,
       "name": "刘福通",
       "period": "元末",
       "identity": "红巾军首领",
       "bio": "颍州人，1351年发动红巾军起事，后来拥立韩林儿，组织北伐并建立与元廷对抗的政权网络。",
       "arc": "他的故事从白莲教网络与河工民变起步，经颍州起兵、拥立小明王到北伐受挫，贯穿元末战争前半程。",
-      "personId": 7001882,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "liu-futong"
     },
     "detail": {
       "id": "liu-futong",
@@ -2254,7 +2254,7 @@
     },
     "story": [
       {
-        "id": "yuan-1351-red-turban",
+        "id": 3001318,
         "year": 1344,
         "date": "至正十一年 · 五月以后",
         "temporal": {
@@ -2297,7 +2297,7 @@
         "processCount": 6
       },
       {
-        "id": "yuan-1355-han-liner",
+        "id": 3001328,
         "year": 1355,
         "date": "至正十五年 · 二月",
         "temporal": {
@@ -2332,7 +2332,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1357-three-north-expedition",
+        "id": 3001332,
         "year": 1357,
         "date": "1357年",
         "temporal": {
@@ -2370,7 +2370,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1359-bianliang-loss",
+        "id": 3001334,
         "year": 1359,
         "date": "1359年",
         "temporal": {
@@ -2485,9 +2485,9 @@
       3001334
     ]
   },
-  "han-liner": {
+  "7001883": {
     "profile": {
-      "id": "han-liner",
+      "id": 7001883,
       "name": "韩林儿",
       "otherNames": [
         "小明王"
@@ -2496,8 +2496,8 @@
       "identity": "宋政权皇帝",
       "bio": "韩山童之子，1355年被刘福通等拥立为帝，国号宋，成为多支红巾军共享的政治旗号。",
       "arc": "由宗教政治象征成为反元政权名义中心，后来在军势衰退中依附朱元璋，其命运映照联盟重组。",
-      "personId": 7001883,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "han-liner"
     },
     "detail": {
       "id": "han-liner",
@@ -2531,7 +2531,7 @@
     },
     "story": [
       {
-        "id": "yuan-1351-red-turban",
+        "id": 3001318,
         "year": 1344,
         "date": "至正十一年 · 五月以后",
         "temporal": {
@@ -2574,7 +2574,7 @@
         "processCount": 6
       },
       {
-        "id": "yuan-1355-han-liner",
+        "id": 3001328,
         "year": 1355,
         "date": "至正十五年 · 二月",
         "temporal": {
@@ -2609,7 +2609,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1356-jiqing",
+        "id": 3001329,
         "year": 1356,
         "date": "至正十六年 · 三月",
         "temporal": {
@@ -2646,7 +2646,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1357-three-north-expedition",
+        "id": 3001332,
         "year": 1357,
         "date": "1357年",
         "temporal": {
@@ -2684,7 +2684,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1359-bianliang-loss",
+        "id": 3001334,
         "year": 1359,
         "date": "1359年",
         "temporal": {
@@ -2804,16 +2804,16 @@
       3001334
     ]
   },
-  "corpus-90ed-5b88-656c": {
+  "7001884": {
     "profile": {
-      "id": "corpus-90ed-5b88-656c",
+      "id": 7001884,
       "name": "郭守敬",
       "period": "元",
       "identity": "历法、天文、科学技术相关人物",
       "bio": "郭守敬参与“郭守敬、王恂完成授时历”、“通惠河通航连接大都与通州”等事件。",
       "arc": "从1280年的“郭守敬、王恂完成授时历”延伸到1293年的“通惠河通航连接大都与通州”。",
-      "personId": 7001884,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-90ed-5b88-656c"
     },
     "detail": {
       "id": "corpus-90ed-5b88-656c",
@@ -2843,7 +2843,7 @@
     },
     "story": [
       {
-        "id": "yuan-1280-shoushi-calendar",
+        "id": 3001276,
         "year": 1280,
         "date": "元至元十七年（1280）",
         "temporal": {
@@ -2881,7 +2881,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1293-tonghui-canal",
+        "id": 3001287,
         "year": 1293,
         "date": "元至元三十年（1293）",
         "temporal": {
@@ -2935,16 +2935,16 @@
       3001287
     ]
   },
-  "corpus-738b-6042": {
+  "7001885": {
     "profile": {
-      "id": "corpus-738b-6042",
+      "id": 7001885,
       "name": "王恂",
       "period": "元",
       "identity": "历法、天文、科学技术相关人物",
       "bio": "王恂参与“郭守敬、王恂完成授时历”等事件。",
       "arc": "1280年参与“郭守敬、王恂完成授时历”。",
-      "personId": 7001885,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-738b-6042"
     },
     "detail": {
       "id": "corpus-738b-6042",
@@ -2968,7 +2968,7 @@
     },
     "story": [
       {
-        "id": "yuan-1280-shoushi-calendar",
+        "id": 3001276,
         "year": 1280,
         "date": "元至元十七年（1280）",
         "temporal": {
@@ -3021,16 +3021,16 @@
       3001276
     ]
   },
-  "corpus-6851-54e5": {
+  "7001886": {
     "profile": {
-      "id": "corpus-6851-54e5",
+      "id": 7001886,
       "name": "桑哥",
       "period": "元",
       "identity": "财政、中书省、政治斗争相关人物",
       "bio": "桑哥参与“桑哥入相与财政整顿”等事件。",
       "arc": "1287年参与“桑哥入相与财政整顿”。",
-      "personId": 7001886,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-6851-54e5"
     },
     "detail": {
       "id": "corpus-6851-54e5",
@@ -3054,7 +3054,7 @@
     },
     "story": [
       {
-        "id": "yuan-1287-sangge-finance",
+        "id": 3001284,
         "year": 1287,
         "date": "元至元二十四年（1287）",
         "temporal": {
@@ -3102,16 +3102,16 @@
       3001284
     ]
   },
-  "corpus-53f2-5f3c": {
+  "7001887": {
     "profile": {
-      "id": "corpus-53f2-5f3c",
+      "id": 7001887,
       "name": "史弼",
       "period": "元",
       "identity": "海外远征、海上交通、外交相关人物",
       "bio": "史弼参与“元军远征爪哇后撤回泉州”等事件。",
       "arc": "1293年参与“元军远征爪哇后撤回泉州”。",
-      "personId": 7001887,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-53f2-5f3c"
     },
     "detail": {
       "id": "corpus-53f2-5f3c",
@@ -3135,7 +3135,7 @@
     },
     "story": [
       {
-        "id": "yuan-1293-java-expedition",
+        "id": 3001286,
         "year": 1293,
         "date": "元至元三十年（1293）",
         "temporal": {
@@ -3193,16 +3193,16 @@
       3001286
     ]
   },
-  "corpus-9ad8-5174": {
+  "7001888": {
     "profile": {
-      "id": "corpus-9ad8-5174",
+      "id": 7001888,
       "name": "高兴",
       "period": "元",
       "identity": "海外远征、海上交通、外交相关人物",
       "bio": "高兴参与“元军远征爪哇后撤回泉州”等事件。",
       "arc": "1293年参与“元军远征爪哇后撤回泉州”。",
-      "personId": 7001888,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-9ad8-5174"
     },
     "detail": {
       "id": "corpus-9ad8-5174",
@@ -3226,7 +3226,7 @@
     },
     "story": [
       {
-        "id": "yuan-1293-java-expedition",
+        "id": 3001286,
         "year": 1293,
         "date": "元至元三十年（1293）",
         "temporal": {
@@ -3284,16 +3284,16 @@
       3001286
     ]
   },
-  "corpus-4ea6-9ed1-8ff7-5931": {
+  "7001889": {
     "profile": {
-      "id": "corpus-4ea6-9ed1-8ff7-5931",
+      "id": 7001889,
       "name": "亦黑迷失",
       "period": "元",
       "identity": "海外远征、海上交通、外交相关人物",
       "bio": "亦黑迷失参与“元军远征爪哇后撤回泉州”等事件。",
       "arc": "1293年参与“元军远征爪哇后撤回泉州”。",
-      "personId": 7001889,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-4ea6-9ed1-8ff7-5931"
     },
     "detail": {
       "id": "corpus-4ea6-9ed1-8ff7-5931",
@@ -3317,7 +3317,7 @@
     },
     "story": [
       {
-        "id": "yuan-1293-java-expedition",
+        "id": 3001286,
         "year": 1293,
         "date": "元至元三十年（1293）",
         "temporal": {
@@ -3375,16 +3375,16 @@
       3001286
     ]
   },
-  "corpus-6d77-90fd": {
+  "7001890": {
     "profile": {
-      "id": "corpus-6d77-90fd",
+      "id": 7001890,
       "name": "海都",
       "period": "元",
       "identity": "蒙古诸汗国、外交、边疆相关人物",
       "bio": "海都参与“海都系议和与蒙古诸汗关系缓和”等事件。",
       "arc": "1304年参与“海都系议和与蒙古诸汗关系缓和”。",
-      "personId": 7001890,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-6d77-90fd"
     },
     "detail": {
       "id": "corpus-6d77-90fd",
@@ -3408,7 +3408,7 @@
     },
     "story": [
       {
-        "id": "yuan-1304-chagatai-peace",
+        "id": 3001292,
         "year": 1304,
         "date": "元大德八年（1304）",
         "temporal": {
@@ -3466,16 +3466,16 @@
       3001292
     ]
   },
-  "corpus-5bdf-516b-513f": {
+  "7001891": {
     "profile": {
-      "id": "corpus-5bdf-516b-513f",
+      "id": 7001891,
       "name": "察八儿",
       "period": "元",
       "identity": "蒙古诸汗国、外交、边疆相关人物",
       "bio": "察八儿参与“海都系议和与蒙古诸汗关系缓和”等事件。",
       "arc": "1304年参与“海都系议和与蒙古诸汗关系缓和”。",
-      "personId": 7001891,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5bdf-516b-513f"
     },
     "detail": {
       "id": "corpus-5bdf-516b-513f",
@@ -3499,7 +3499,7 @@
     },
     "story": [
       {
-        "id": "yuan-1304-chagatai-peace",
+        "id": 3001292,
         "year": 1304,
         "date": "元大德八年（1304）",
         "temporal": {
@@ -3557,16 +3557,16 @@
       3001292
     ]
   },
-  "corpus-7b03-54c7": {
+  "7001892": {
     "profile": {
-      "id": "corpus-7b03-54c7",
+      "id": 7001892,
       "name": "笃哇",
       "period": "元",
       "identity": "蒙古诸汗国、外交、边疆相关人物",
       "bio": "笃哇参与“海都系议和与蒙古诸汗关系缓和”等事件。",
       "arc": "1304年参与“海都系议和与蒙古诸汗关系缓和”。",
-      "personId": 7001892,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-7b03-54c7"
     },
     "detail": {
       "id": "corpus-7b03-54c7",
@@ -3590,7 +3590,7 @@
     },
     "story": [
       {
-        "id": "yuan-1304-chagatai-peace",
+        "id": 3001292,
         "year": 1304,
         "date": "元大德八年（1304）",
         "temporal": {
@@ -3648,16 +3648,16 @@
       3001292
     ]
   },
-  "corpus-5143-6210-5b97": {
+  "7001893": {
     "profile": {
-      "id": "corpus-5143-6210-5b97",
+      "id": 7001893,
       "name": "元成宗",
       "period": "元",
       "identity": "蒙古诸汗国、外交、边疆相关人物",
       "bio": "元成宗参与“海都系议和与蒙古诸汗关系缓和”等事件。",
       "arc": "1304年参与“海都系议和与蒙古诸汗关系缓和”。",
-      "personId": 7001893,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5143-6210-5b97"
     },
     "detail": {
       "id": "corpus-5143-6210-5b97",
@@ -3681,7 +3681,7 @@
     },
     "story": [
       {
-        "id": "yuan-1304-chagatai-peace",
+        "id": 3001292,
         "year": 1304,
         "date": "元大德八年（1304）",
         "temporal": {
@@ -3739,16 +3739,16 @@
       3001292
     ]
   },
-  "corpus-5f90-5bff-8f89": {
+  "7001894": {
     "profile": {
-      "id": "corpus-5f90-5bff-8f89",
+      "id": 7001894,
       "name": "徐寿辉",
       "period": "元",
       "identity": "红巾军、地方政权、元末战争相关人物",
       "bio": "徐寿辉参与“徐寿辉建立天完政权”、“陈友谅取龙兴并扩大江西势力”等事件。",
       "arc": "从1351年的“徐寿辉建立天完政权”延伸到1358年的“陈友谅取龙兴并扩大江西势力”。",
-      "personId": 7001894,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5f90-5bff-8f89"
     },
     "detail": {
       "id": "corpus-5f90-5bff-8f89",
@@ -3778,7 +3778,7 @@
     },
     "story": [
       {
-        "id": "yuan-1351-tianwan",
+        "id": 3001324,
         "year": 1351,
         "date": "元至正十一年（1351）",
         "temporal": {
@@ -3816,7 +3816,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1358-chen-youliang-jiangxi",
+        "id": 3001333,
         "year": 1358,
         "date": "元至正十八年（1358）",
         "temporal": {
@@ -3873,16 +3873,16 @@
       3001333
     ]
   },
-  "corpus-90b9-666e-80dc": {
+  "7001895": {
     "profile": {
-      "id": "corpus-90b9-666e-80dc",
+      "id": 7001895,
       "name": "邹普胜",
       "period": "元",
       "identity": "红巾军、地方政权、元末战争相关人物",
       "bio": "邹普胜参与“徐寿辉建立天完政权”等事件。",
       "arc": "1351年参与“徐寿辉建立天完政权”。",
-      "personId": 7001895,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-90b9-666e-80dc"
     },
     "detail": {
       "id": "corpus-90b9-666e-80dc",
@@ -3906,7 +3906,7 @@
     },
     "story": [
       {
-        "id": "yuan-1351-tianwan",
+        "id": 3001324,
         "year": 1351,
         "date": "元至正十一年（1351）",
         "temporal": {
@@ -3959,16 +3959,16 @@
       3001324
     ]
   },
-  "corpus-5143-987a-5e1d": {
+  "7001896": {
     "profile": {
-      "id": "corpus-5143-987a-5e1d",
+      "id": 7001896,
       "name": "元顺帝",
       "period": "元",
       "identity": "红巾军、地方政权、元末战争相关人物",
       "bio": "元顺帝参与“徐寿辉建立天完政权”、“脱脱围攻高邮后被罢相”、“元顺帝北遁上都延续北元”等事件。",
       "arc": "从1351年的“徐寿辉建立天完政权”延伸到1368年的“元顺帝北遁上都延续北元”。",
-      "personId": 7001896,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5143-987a-5e1d"
     },
     "detail": {
       "id": "corpus-5143-987a-5e1d",
@@ -4003,7 +4003,7 @@
     },
     "story": [
       {
-        "id": "yuan-1351-tianwan",
+        "id": 3001324,
         "year": 1351,
         "date": "元至正十一年（1351）",
         "temporal": {
@@ -4041,7 +4041,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1354-gaoyou-campaign",
+        "id": 3001327,
         "year": 1354,
         "date": "元至正十四年（1354）",
         "temporal": {
@@ -4079,7 +4079,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1368-northern-yuan-shangdu",
+        "id": 3001348,
         "year": 1368,
         "date": "1368年",
         "temporal": {
@@ -4145,16 +4145,16 @@
       3001348
     ]
   },
-  "corpus-5f20-58eb-8bda": {
+  "7001897": {
     "profile": {
-      "id": "corpus-5f20-58eb-8bda",
+      "id": 7001897,
       "name": "张士诚",
       "period": "元",
       "identity": "盐运、元末群雄、江淮战争相关人物",
       "bio": "张士诚参与“张士诚在高邮起兵”、“脱脱围攻高邮后被罢相”、“平江陷落与张士诚败亡”等事件。",
       "arc": "从1353年的“张士诚在高邮起兵”延伸到1367年的“平江陷落与张士诚败亡”。",
-      "personId": 7001897,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5f20-58eb-8bda"
     },
     "detail": {
       "id": "corpus-5f20-58eb-8bda",
@@ -4189,7 +4189,7 @@
     },
     "story": [
       {
-        "id": "yuan-1353-zhang-shicheng",
+        "id": 3001326,
         "year": 1353,
         "date": "元至正十三年（1353）",
         "temporal": {
@@ -4227,7 +4227,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1354-gaoyou-campaign",
+        "id": 3001327,
         "year": 1354,
         "date": "元至正十四年（1354）",
         "temporal": {
@@ -4265,7 +4265,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1366-zhang-shicheng-king",
+        "id": 3001343,
         "year": 1366,
         "date": "1366年",
         "temporal": {
@@ -4301,7 +4301,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1367-pingjiang-fall",
+        "id": 3001346,
         "year": 1367,
         "date": "元至正二十七年（1367）",
         "temporal": {
@@ -4374,16 +4374,16 @@
       3001346
     ]
   },
-  "corpus-5f20-58eb-5fb7": {
+  "7001898": {
     "profile": {
-      "id": "corpus-5f20-58eb-5fb7",
+      "id": 7001898,
       "name": "张士德",
       "period": "元",
       "identity": "盐运、元末群雄、江淮战争相关人物",
       "bio": "张士德参与“张士诚在高邮起兵”等事件。",
       "arc": "1353年参与“张士诚在高邮起兵”。",
-      "personId": 7001898,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5f20-58eb-5fb7"
     },
     "detail": {
       "id": "corpus-5f20-58eb-5fb7",
@@ -4407,7 +4407,7 @@
     },
     "story": [
       {
-        "id": "yuan-1353-zhang-shicheng",
+        "id": 3001326,
         "year": 1353,
         "date": "元至正十三年（1353）",
         "temporal": {
@@ -4460,16 +4460,16 @@
       3001326
     ]
   },
-  "corpus-9648-53cb-8c05": {
+  "7001899": {
     "profile": {
-      "id": "corpus-9648-53cb-8c05",
+      "id": 7001899,
       "name": "陈友谅",
       "period": "元",
       "identity": "元末战争、水军、江西相关人物",
       "bio": "陈友谅参与“陈友谅取龙兴并扩大江西势力”、“龙湾之战朱元璋击退陈友谅”、“洪都之围与朱文正坚守”等事件。",
       "arc": "从1358年的“陈友谅取龙兴并扩大江西势力”延伸到1363年的“洪都之围与朱文正坚守”。",
-      "personId": 7001899,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-9648-53cb-8c05"
     },
     "detail": {
       "id": "corpus-9648-53cb-8c05",
@@ -4504,7 +4504,7 @@
     },
     "story": [
       {
-        "id": "yuan-1358-chen-youliang-jiangxi",
+        "id": 3001333,
         "year": 1358,
         "date": "元至正十八年（1358）",
         "temporal": {
@@ -4541,7 +4541,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1360-longwan",
+        "id": 3001335,
         "year": 1360,
         "date": "元至正二十年（1360）",
         "temporal": {
@@ -4579,7 +4579,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1363-hongdu-siege",
+        "id": 3001338,
         "year": 1363,
         "date": "元至正二十三年（1363）",
         "temporal": {
@@ -4617,7 +4617,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1365-chen-liang-emperor",
+        "id": 3001341,
         "year": 1365,
         "date": "1365年",
         "temporal": {
@@ -4679,16 +4679,16 @@
       3001341
     ]
   },
-  "corpus-5f90-8fbe": {
+  "7001900": {
     "profile": {
-      "id": "corpus-5f90-8fbe",
+      "id": 7001900,
       "name": "徐达",
       "period": "元",
       "identity": "元末战争、水战、应天保卫相关人物",
       "bio": "徐达参与“龙湾之战朱元璋击退陈友谅”、“朱元璋称吴王并重组政权”、“平江陷落与张士诚败亡”、“元顺帝北遁上都延续北元”等事件。",
       "arc": "从1360年的“龙湾之战朱元璋击退陈友谅”延伸到1368年的“元顺帝北遁上都延续北元”。",
-      "personId": 7001900,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5f90-8fbe"
     },
     "detail": {
       "id": "corpus-5f90-8fbe",
@@ -4728,7 +4728,7 @@
     },
     "story": [
       {
-        "id": "yuan-1360-longwan",
+        "id": 3001335,
         "year": 1360,
         "date": "元至正二十年（1360）",
         "temporal": {
@@ -4766,7 +4766,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1364-wu-king",
+        "id": 3001340,
         "year": 1364,
         "date": "元至正二十四年（1364）",
         "temporal": {
@@ -4804,7 +4804,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1367-pingjiang-fall",
+        "id": 3001346,
         "year": 1367,
         "date": "元至正二十七年（1367）",
         "temporal": {
@@ -4843,7 +4843,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1368-northern-yuan-shangdu",
+        "id": 3001348,
         "year": 1368,
         "date": "1368年",
         "temporal": {
@@ -4914,16 +4914,16 @@
       3001348
     ]
   },
-  "corpus-6731-6587-6b63": {
+  "7001901": {
     "profile": {
-      "id": "corpus-6731-6587-6b63",
+      "id": 7001901,
       "name": "朱文正",
       "period": "元",
       "identity": "元末战争、围城、江西相关人物",
       "bio": "朱文正参与“洪都之围与朱文正坚守”等事件。",
       "arc": "1363年参与“洪都之围与朱文正坚守”。",
-      "personId": 7001901,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-6731-6587-6b63"
     },
     "detail": {
       "id": "corpus-6731-6587-6b63",
@@ -4947,7 +4947,7 @@
     },
     "story": [
       {
-        "id": "yuan-1363-hongdu-siege",
+        "id": 3001338,
         "year": 1363,
         "date": "元至正二十三年（1363）",
         "temporal": {
@@ -5000,16 +5000,16 @@
       3001338
     ]
   },
-  "corpus-674e-5584-957f": {
+  "7001902": {
     "profile": {
-      "id": "corpus-674e-5584-957f",
+      "id": 7001902,
       "name": "李善长",
       "period": "元",
       "identity": "政权建设、官制、元末群雄相关人物",
       "bio": "李善长参与“朱元璋称吴王并重组政权”等事件。",
       "arc": "1364年参与“朱元璋称吴王并重组政权”。",
-      "personId": 7001902,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-674e-5584-957f"
     },
     "detail": {
       "id": "corpus-674e-5584-957f",
@@ -5033,7 +5033,7 @@
     },
     "story": [
       {
-        "id": "yuan-1364-wu-king",
+        "id": 3001340,
         "year": 1364,
         "date": "元至正二十四年（1364）",
         "temporal": {
@@ -5086,16 +5086,16 @@
       3001340
     ]
   },
-  "corpus-5e38-9047-6625": {
+  "7001903": {
     "profile": {
-      "id": "corpus-5e38-9047-6625",
+      "id": 7001903,
       "name": "常遇春",
       "period": "元",
       "identity": "元末战争、围城、江南统一相关人物",
       "bio": "常遇春参与“平江陷落与张士诚败亡”等事件。",
       "arc": "1367年参与“平江陷落与张士诚败亡”。",
-      "personId": 7001903,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5e38-9047-6625"
     },
     "detail": {
       "id": "corpus-5e38-9047-6625",
@@ -5119,7 +5119,7 @@
     },
     "story": [
       {
-        "id": "yuan-1367-pingjiang-fall",
+        "id": 3001346,
         "year": 1367,
         "date": "元至正二十七年（1367）",
         "temporal": {
@@ -5177,16 +5177,16 @@
       3001346
     ]
   },
-  "corpus-660e-7389-73cd": {
+  "7001904": {
     "profile": {
-      "id": "corpus-660e-7389-73cd",
+      "id": 7001904,
       "name": "明玉珍",
       "period": "元",
       "identity": "明夏、元末群雄、四川相关人物",
       "bio": "明玉珍参与“明玉珍入蜀控制重庆”、“明玉珍称帝建夏”等事件。",
       "arc": "从1357年的“明玉珍入蜀控制重庆”延伸到1362年的“明玉珍称帝建夏”。",
-      "personId": 7001904,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-660e-7389-73cd"
     },
     "detail": {
       "id": "corpus-660e-7389-73cd",
@@ -5216,7 +5216,7 @@
     },
     "story": [
       {
-        "id": "yuan-1357-mingxia-ming-yuzhen-chongqing",
+        "id": 3001331,
         "year": 1357,
         "date": "1357年",
         "temporal": {
@@ -5252,7 +5252,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1362-mingxia-founding",
+        "id": 3001337,
         "year": 1362,
         "date": "至正二十二年（1362年）",
         "temporal": {
@@ -5295,16 +5295,16 @@
       3001337
     ]
   },
-  "corpus-674e-6587-5fe0": {
+  "7001905": {
     "profile": {
-      "id": "corpus-674e-6587-5fe0",
+      "id": 7001905,
       "name": "李文忠",
       "period": "元",
       "identity": "北元、应昌之战、明蒙战争相关人物",
       "bio": "李文忠参与“应昌之战明军俘买的里八剌”等事件。",
       "arc": "1370年参与“应昌之战明军俘买的里八剌”。",
-      "personId": 7001905,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-674e-6587-5fe0"
     },
     "detail": {
       "id": "corpus-674e-6587-5fe0",
@@ -5328,7 +5328,7 @@
     },
     "story": [
       {
-        "id": "yuan-1370-northern-yuan-yingchang",
+        "id": 3001349,
         "year": 1370,
         "date": "1370年",
         "temporal": {
@@ -5381,16 +5381,16 @@
       3001349
     ]
   },
-  "corpus-4e70-7684-91cc-516b-524c": {
+  "7001906": {
     "profile": {
-      "id": "corpus-4e70-7684-91cc-516b-524c",
+      "id": 7001906,
       "name": "买的里八剌",
       "period": "元",
       "identity": "北元、应昌之战、明蒙战争相关人物",
       "bio": "买的里八剌参与“应昌之战明军俘买的里八剌”等事件。",
       "arc": "1370年参与“应昌之战明军俘买的里八剌”。",
-      "personId": 7001906,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-4e70-7684-91cc-516b-524c"
     },
     "detail": {
       "id": "corpus-4e70-7684-91cc-516b-524c",
@@ -5414,7 +5414,7 @@
     },
     "story": [
       {
-        "id": "yuan-1370-northern-yuan-yingchang",
+        "id": 3001349,
         "year": 1370,
         "date": "1370年",
         "temporal": {
@@ -5467,16 +5467,16 @@
       3001349
     ]
   },
-  "corpus-5143-662d-5b97": {
+  "7001907": {
     "profile": {
-      "id": "corpus-5143-662d-5b97",
+      "id": 7001907,
       "name": "元昭宗",
       "period": "元",
       "identity": "北元、应昌之战、明蒙战争相关人物",
       "bio": "元昭宗参与“应昌之战明军俘买的里八剌”等事件。",
       "arc": "1370年参与“应昌之战明军俘买的里八剌”。",
-      "personId": 7001907,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5143-662d-5b97"
     },
     "detail": {
       "id": "corpus-5143-662d-5b97",
@@ -5500,7 +5500,7 @@
     },
     "story": [
       {
-        "id": "yuan-1370-northern-yuan-yingchang",
+        "id": 3001349,
         "year": 1370,
         "date": "1370年",
         "temporal": {
@@ -5538,7 +5538,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1372-north-yuan-after-yingchang",
+        "id": 3001351,
         "year": 1372,
         "date": "1372年",
         "temporal": {
@@ -5591,16 +5591,16 @@
       3001351
     ]
   },
-  "corpus-738b-8457": {
+  "7001908": {
     "profile": {
-      "id": "corpus-738b-8457",
+      "id": 7001908,
       "name": "王著",
       "period": "元",
       "identity": "元朝财政、宫廷政变、中书省相关人物",
       "bio": "王著参与“王著在大都杀阿合马，元廷清查其党”等事件。",
       "arc": "1282年参与“王著在大都杀阿合马，元廷清查其党”。",
-      "personId": 7001908,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-738b-8457"
     },
     "detail": {
       "id": "corpus-738b-8457",
@@ -5624,7 +5624,7 @@
     },
     "story": [
       {
-        "id": "yuan-1282-wangzhu-kills-ahmad",
+        "id": 3001278,
         "year": 1282,
         "date": "1282年（元至元十九年）",
         "temporal": {
@@ -5687,16 +5687,16 @@
       3001278
     ]
   },
-  "corpus-963f-5408-9a6c": {
+  "7001909": {
     "profile": {
-      "id": "corpus-963f-5408-9a6c",
+      "id": 7001909,
       "name": "阿合马",
       "period": "元",
       "identity": "元朝财政、宫廷政变、中书省相关人物",
       "bio": "阿合马参与“王著在大都杀阿合马，元廷清查其党”等事件。",
       "arc": "1282年参与“王著在大都杀阿合马，元廷清查其党”。",
-      "personId": 7001909,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-963f-5408-9a6c"
     },
     "detail": {
       "id": "corpus-963f-5408-9a6c",
@@ -5720,7 +5720,7 @@
     },
     "story": [
       {
-        "id": "yuan-1282-wangzhu-kills-ahmad",
+        "id": 3001278,
         "year": 1282,
         "date": "1282年（元至元十九年）",
         "temporal": {
@@ -5783,16 +5783,16 @@
       3001278
     ]
   },
-  "corpus-9ad8-548c-5c1a": {
+  "7001910": {
     "profile": {
-      "id": "corpus-9ad8-548c-5c1a",
+      "id": 7001910,
       "name": "高和尚",
       "period": "元",
       "identity": "元朝财政、宫廷政变、中书省相关人物",
       "bio": "高和尚参与“王著在大都杀阿合马，元廷清查其党”等事件。",
       "arc": "1282年参与“王著在大都杀阿合马，元廷清查其党”。",
-      "personId": 7001910,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-9ad8-548c-5c1a"
     },
     "detail": {
       "id": "corpus-9ad8-548c-5c1a",
@@ -5816,7 +5816,7 @@
     },
     "story": [
       {
-        "id": "yuan-1282-wangzhu-kills-ahmad",
+        "id": 3001278,
         "year": 1282,
         "date": "1282年（元至元十九年）",
         "temporal": {
@@ -5879,16 +5879,16 @@
       3001278
     ]
   },
-  "corpus-548c-793c-970d-5b59": {
+  "7001911": {
     "profile": {
-      "id": "corpus-548c-793c-970d-5b59",
+      "id": 7001911,
       "name": "和礼霍孙",
       "period": "元",
       "identity": "元朝财政、宫廷政变、中书省相关人物",
       "bio": "和礼霍孙参与“王著在大都杀阿合马，元廷清查其党”等事件。",
       "arc": "1282年参与“王著在大都杀阿合马，元廷清查其党”。",
-      "personId": 7001911,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-548c-793c-970d-5b59"
     },
     "detail": {
       "id": "corpus-548c-793c-970d-5b59",
@@ -5912,7 +5912,7 @@
     },
     "story": [
       {
-        "id": "yuan-1282-wangzhu-kills-ahmad",
+        "id": 3001278,
         "year": 1282,
         "date": "1282年（元至元十九年）",
         "temporal": {
@@ -5975,16 +5975,16 @@
       3001278
     ]
   },
-  "corpus-5143-4ec1-5b97-7231-80b2-9ece-62d4-529b-516b-8fbe": {
+  "7001912": {
     "profile": {
-      "id": "corpus-5143-4ec1-5b97-7231-80b2-9ece-62d4-529b-516b-8fbe",
+      "id": 7001912,
       "name": "元仁宗爱育黎拔力八达",
       "period": "元",
       "identity": "元代科举、儒学教育、官员选拔相关人物",
       "bio": "元仁宗爱育黎拔力八达参与“元仁宗下诏恢复科举，颁行取士条制”等事件。",
       "arc": "1313年参与“元仁宗下诏恢复科举，颁行取士条制”。",
-      "personId": 7001912,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-5143-4ec1-5b97-7231-80b2-9ece-62d4-529b-516b-8fbe"
     },
     "detail": {
       "id": "corpus-5143-4ec1-5b97-7231-80b2-9ece-62d4-529b-516b-8fbe",
@@ -6008,7 +6008,7 @@
     },
     "story": [
       {
-        "id": "yuan-1313-restores-imperial-exams",
+        "id": 3001298,
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
         "temporal": {
@@ -6053,7 +6053,7 @@
         ]
       },
       {
-        "id": "yuan-1315-exam-first",
+        "id": 3001299,
         "year": 1315,
         "date": "1315年",
         "temporal": {
@@ -6108,16 +6108,16 @@
       3001299
     ]
   },
-  "corpus-59da-71e7": {
+  "7001913": {
     "profile": {
-      "id": "corpus-59da-71e7",
+      "id": 7001913,
       "name": "姚燧",
       "period": "元",
       "identity": "元代科举、儒学教育、官员选拔相关人物",
       "bio": "姚燧参与“元仁宗下诏恢复科举，颁行取士条制”等事件。",
       "arc": "1313年参与“元仁宗下诏恢复科举，颁行取士条制”。",
-      "personId": 7001913,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-59da-71e7"
     },
     "detail": {
       "id": "corpus-59da-71e7",
@@ -6141,7 +6141,7 @@
     },
     "story": [
       {
-        "id": "yuan-1313-restores-imperial-exams",
+        "id": 3001298,
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
         "temporal": {
@@ -6205,16 +6205,16 @@
       3001298
     ]
   },
-  "corpus-674e-5b5f": {
+  "7001914": {
     "profile": {
-      "id": "corpus-674e-5b5f",
+      "id": 7001914,
       "name": "李孟",
       "period": "元",
       "identity": "元代科举、儒学教育、官员选拔相关人物",
       "bio": "李孟参与“元仁宗下诏恢复科举，颁行取士条制”等事件。",
       "arc": "1313年参与“元仁宗下诏恢复科举，颁行取士条制”。",
-      "personId": 7001914,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-674e-5b5f"
     },
     "detail": {
       "id": "corpus-674e-5b5f",
@@ -6238,7 +6238,7 @@
     },
     "story": [
       {
-        "id": "yuan-1313-restores-imperial-exams",
+        "id": 3001298,
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
         "temporal": {
@@ -6302,16 +6302,16 @@
       3001298
     ]
   },
-  "corpus-6731-71b9": {
+  "7001915": {
     "profile": {
-      "id": "corpus-6731-71b9",
+      "id": 7001915,
       "name": "朱熹",
       "period": "元",
       "identity": "元代科举、儒学教育、官员选拔相关人物",
       "bio": "朱熹参与“元仁宗下诏恢复科举，颁行取士条制”等事件。",
       "arc": "1313年参与“元仁宗下诏恢复科举，颁行取士条制”。",
-      "personId": 7001915,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "corpus-6731-71b9"
     },
     "detail": {
       "id": "corpus-6731-71b9",
@@ -6335,7 +6335,7 @@
     },
     "story": [
       {
-        "id": "yuan-1313-restores-imperial-exams",
+        "id": 3001298,
         "year": 1313,
         "date": "1313年（元皇庆二年十月至十一月）",
         "temporal": {
@@ -6399,16 +6399,16 @@
       3001298
     ]
   },
-  "yuan-person-0d7d": {
+  "7001916": {
     "profile": {
-      "id": "yuan-person-0d7d",
+      "id": 7001916,
       "name": "成吉思汗",
       "period": "yuan",
       "identity": "成吉思汗",
       "bio": "成吉思汗，参与「铁木真统一蒙古各部建立大蒙古国」等事件。",
       "arc": "参与yuan-1206-genghis-khan等事件。",
-      "personId": 7001916,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-0d7d"
     },
     "detail": {
       "id": "yuan-person-0d7d",
@@ -6424,7 +6424,7 @@
     },
     "story": [
       {
-        "id": "yuan-1206-genghis-khan",
+        "id": 3001239,
         "year": 1206,
         "date": "1206年",
         "temporal": {
@@ -6458,7 +6458,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1218-western-liao",
+        "id": 3001242,
         "year": 1218,
         "date": "1218年",
         "temporal": {
@@ -6495,7 +6495,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1219-khwarazm",
+        "id": 3001243,
         "year": 1219,
         "date": "1219—1221年",
         "temporal": {
@@ -6537,7 +6537,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1227-xia-death",
+        "id": 3001245,
         "year": 1227,
         "date": "1227年",
         "temporal": {
@@ -6581,16 +6581,16 @@
       3001245
     ]
   },
-  "yuan-person-fc35": {
+  "7001917": {
     "profile": {
-      "id": "yuan-person-fc35",
+      "id": 7001917,
       "name": "哲别",
       "period": "yuan",
       "identity": "哲别",
       "bio": "哲别，参与「哲别灭西辽」等事件。",
       "arc": "参与yuan-1218-western-liao等事件。",
-      "personId": 7001917,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-fc35"
     },
     "detail": {
       "id": "yuan-person-fc35",
@@ -6606,7 +6606,7 @@
     },
     "story": [
       {
-        "id": "yuan-1218-western-liao",
+        "id": 3001242,
         "year": 1218,
         "date": "1218年",
         "temporal": {
@@ -6649,16 +6649,16 @@
       3001242
     ]
   },
-  "yuan-person-caff": {
+  "7001918": {
     "profile": {
-      "id": "yuan-person-caff",
+      "id": 7001918,
       "name": "窝阔台",
       "period": "yuan",
       "identity": "窝阔台",
       "bio": "窝阔台，参与「窝阔台联宋灭金」等事件。",
       "arc": "参与yuan-1234-jin-fall等事件。",
-      "personId": 7001918,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-caff"
     },
     "detail": {
       "id": "yuan-person-caff",
@@ -6674,7 +6674,7 @@
     },
     "story": [
       {
-        "id": "yuan-1234-jin-fall",
+        "id": 3001248,
         "year": 1234,
         "date": "1234年",
         "temporal": {
@@ -6708,7 +6708,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1235-karakorum",
+        "id": 3001249,
         "year": 1235,
         "date": "1235年",
         "temporal": {
@@ -6750,16 +6750,16 @@
       3001249
     ]
   },
-  "yuan-person-900e": {
+  "7001919": {
     "profile": {
-      "id": "yuan-person-900e",
+      "id": 7001919,
       "name": "阔端",
       "period": "yuan",
       "identity": "阔端",
       "bio": "阔端，参与「凉州会盟吐蕃归附蒙古」等事件。",
       "arc": "参与yuan-1247-tibet等事件。",
-      "personId": 7001919,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-900e"
     },
     "detail": {
       "id": "yuan-person-900e",
@@ -6775,7 +6775,7 @@
     },
     "story": [
       {
-        "id": "yuan-1247-tibet",
+        "id": 3001253,
         "year": 1247,
         "date": "1247年",
         "temporal": {
@@ -6818,16 +6818,16 @@
       3001253
     ]
   },
-  "yuan-person-a391": {
+  "7001920": {
     "profile": {
-      "id": "yuan-person-a391",
+      "id": 7001920,
       "name": "萨迦班智达",
       "period": "yuan",
       "identity": "萨迦班智达",
       "bio": "萨迦班智达，参与「凉州会盟吐蕃归附蒙古」等事件。",
       "arc": "参与yuan-1247-tibet等事件。",
-      "personId": 7001920,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-a391"
     },
     "detail": {
       "id": "yuan-person-a391",
@@ -6843,7 +6843,7 @@
     },
     "story": [
       {
-        "id": "yuan-1247-tibet",
+        "id": 3001253,
         "year": 1247,
         "date": "1247年",
         "temporal": {
@@ -6886,16 +6886,16 @@
       3001253
     ]
   },
-  "yuan-person-4130": {
+  "7001921": {
     "profile": {
-      "id": "yuan-person-4130",
+      "id": 7001921,
       "name": "蒙哥",
       "period": "yuan",
       "identity": "蒙哥",
       "bio": "蒙哥，参与「蒙哥即大汗位」等事件。",
       "arc": "参与yuan-1253-mongke等事件。",
-      "personId": 7001921,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-4130"
     },
     "detail": {
       "id": "yuan-person-4130",
@@ -6911,7 +6911,7 @@
     },
     "story": [
       {
-        "id": "yuan-1251-蒙哥即大汗位",
+        "id": 3001255,
         "year": 1251,
         "date": "蒙古宪宗元年",
         "temporal": {
@@ -6948,7 +6948,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1258-fish-mountain",
+        "id": 3001259,
         "year": 1259,
         "date": "1259年",
         "temporal": {
@@ -6991,16 +6991,16 @@
       3001259
     ]
   },
-  "yuan-person-06cd": {
+  "7001922": {
     "profile": {
-      "id": "yuan-person-06cd",
+      "id": 7001922,
       "name": "王坚",
       "period": "yuan",
       "identity": "王坚",
       "bio": "王坚，参与「蒙哥攻宋钓鱼城之战」等事件。",
       "arc": "参与yuan-1258-fish-mountain等事件。",
-      "personId": 7001922,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-06cd"
     },
     "detail": {
       "id": "yuan-person-06cd",
@@ -7016,7 +7016,7 @@
     },
     "story": [
       {
-        "id": "yuan-1258-fish-mountain",
+        "id": 3001259,
         "year": 1259,
         "date": "1259年",
         "temporal": {
@@ -7058,16 +7058,16 @@
       3001259
     ]
   },
-  "yuan-person-a79f": {
+  "7001923": {
     "profile": {
-      "id": "yuan-person-a79f",
+      "id": 7001923,
       "name": "忽必烈",
       "period": "yuan",
       "identity": "忽必烈",
       "bio": "忽必烈，参与「忽必烈即汗位与阿里不哥争位」等事件。",
       "arc": "参与yuan-1260-kublai-coronation等事件。",
-      "personId": 7001923,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-a79f"
     },
     "detail": {
       "id": "yuan-person-a79f",
@@ -7083,7 +7083,7 @@
     },
     "story": [
       {
-        "id": "yuan-1260-kublai-coronation",
+        "id": 3001260,
         "year": 1260,
         "date": "1260年",
         "temporal": {
@@ -7119,7 +7119,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1268-xiangyang-siege-start",
+        "id": 3001264,
         "year": 1268,
         "date": "1268—1273年",
         "temporal": {
@@ -7162,7 +7162,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1275-bayan-yangtze",
+        "id": 3001271,
         "year": 1275,
         "date": "1275年",
         "temporal": {
@@ -7200,7 +7200,7 @@
         "kind": "point"
       },
       {
-        "id": "yuan-1285-anam",
+        "id": 3001281,
         "year": 1285,
         "date": "1285—1288年",
         "temporal": {
@@ -7250,16 +7250,16 @@
       3001281
     ]
   },
-  "yuan-person-1ada": {
+  "7001924": {
     "profile": {
-      "id": "yuan-person-1ada",
+      "id": 7001924,
       "name": "阿里不哥",
       "period": "yuan",
       "identity": "阿里不哥",
       "bio": "阿里不哥，参与「忽必烈即汗位与阿里不哥争位」等事件。",
       "arc": "参与yuan-1260-kublai-coronation等事件。",
-      "personId": 7001924,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-1ada"
     },
     "detail": {
       "id": "yuan-person-1ada",
@@ -7275,7 +7275,7 @@
     },
     "story": [
       {
-        "id": "yuan-1260-kublai-coronation",
+        "id": 3001260,
         "year": 1260,
         "date": "1260年",
         "temporal": {
@@ -7317,16 +7317,16 @@
       3001260
     ]
   },
-  "yuan-person-157a": {
+  "7001925": {
     "profile": {
-      "id": "yuan-person-157a",
+      "id": 7001925,
       "name": "刘整",
       "period": "yuan",
       "identity": "刘整",
       "bio": "刘整，参与「元军围困襄樊」等事件。",
       "arc": "参与yuan-1268-xiangyang-siege-start等事件。",
-      "personId": 7001925,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-157a"
     },
     "detail": {
       "id": "yuan-person-157a",
@@ -7342,7 +7342,7 @@
     },
     "story": [
       {
-        "id": "yuan-1268-xiangyang-siege-start",
+        "id": 3001264,
         "year": 1268,
         "date": "1268—1273年",
         "temporal": {
@@ -7391,16 +7391,16 @@
       3001264
     ]
   },
-  "yuan-person-f0d9": {
+  "7001926": {
     "profile": {
-      "id": "yuan-person-f0d9",
+      "id": 7001926,
       "name": "阿术",
       "period": "yuan",
       "identity": "阿术",
       "bio": "阿术，参与「元军围困襄樊」等事件。",
       "arc": "参与yuan-1268-xiangyang-siege-start等事件。",
-      "personId": 7001926,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-f0d9"
     },
     "detail": {
       "id": "yuan-person-f0d9",
@@ -7416,7 +7416,7 @@
     },
     "story": [
       {
-        "id": "yuan-1268-xiangyang-siege-start",
+        "id": 3001264,
         "year": 1268,
         "date": "1268—1273年",
         "temporal": {
@@ -7465,16 +7465,16 @@
       3001264
     ]
   },
-  "yuan-person-8a2f": {
+  "7001927": {
     "profile": {
-      "id": "yuan-person-8a2f",
+      "id": 7001927,
       "name": "贾似道",
       "period": "yuan",
       "identity": "贾似道",
       "bio": "贾似道，参与「伯颜率军渡江南下」等事件。",
       "arc": "参与yuan-1275-bayan-yangtze等事件。",
-      "personId": 7001927,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-8a2f"
     },
     "detail": {
       "id": "yuan-person-8a2f",
@@ -7490,7 +7490,7 @@
     },
     "story": [
       {
-        "id": "yuan-1275-bayan-yangtze",
+        "id": 3001271,
         "year": 1275,
         "date": "1275年",
         "temporal": {
@@ -7534,16 +7534,16 @@
       3001271
     ]
   },
-  "yuan-person-5624": {
+  "7001928": {
     "profile": {
-      "id": "yuan-person-5624",
+      "id": 7001928,
       "name": "脱欢",
       "period": "yuan",
       "identity": "脱欢",
       "bio": "脱欢，参与「元军征安南」等事件。",
       "arc": "参与yuan-1285-anam等事件。",
-      "personId": 7001928,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-5624"
     },
     "detail": {
       "id": "yuan-person-5624",
@@ -7559,7 +7559,7 @@
     },
     "story": [
       {
-        "id": "yuan-1285-anam",
+        "id": 3001281,
         "year": 1285,
         "date": "1285—1288年",
         "temporal": {
@@ -7606,16 +7606,16 @@
       3001281
     ]
   },
-  "yuan-person-061a": {
+  "7001929": {
     "profile": {
-      "id": "yuan-person-061a",
+      "id": 7001929,
       "name": "拜住",
       "period": "yuan",
       "identity": "拜住",
       "bio": "拜住，参与「英宗新政与拜住辅政」等事件。",
       "arc": "参与yuan-1321-yingzong-new-deal等事件。",
-      "personId": 7001929,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-061a"
     },
     "detail": {
       "id": "yuan-person-061a",
@@ -7631,7 +7631,7 @@
     },
     "story": [
       {
-        "id": "yuan-1321-yingzong-new-deal",
+        "id": 3001302,
         "year": 1321,
         "date": "1321年",
         "temporal": {
@@ -7672,16 +7672,16 @@
       3001302
     ]
   },
-  "yuan-person-c412": {
+  "7001930": {
     "profile": {
-      "id": "yuan-person-c412",
+      "id": 7001930,
       "name": "郭子兴",
       "period": "yuan",
       "identity": "郭子兴",
       "bio": "郭子兴，参与「朱元璋加入红巾军」等事件。",
       "arc": "参与yuan-1352-zhu-yuanzhang-joins等事件。",
-      "personId": 7001930,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-c412"
     },
     "detail": {
       "id": "yuan-person-c412",
@@ -7697,7 +7697,7 @@
     },
     "story": [
       {
-        "id": "yuan-1352-zhu-yuanzhang-joins",
+        "id": 3001325,
         "year": 1352,
         "date": "1352年",
         "temporal": {
@@ -7739,16 +7739,16 @@
       3001325
     ]
   },
-  "yuan-person-a717": {
+  "7001931": {
     "profile": {
-      "id": "yuan-person-a717",
+      "id": 7001931,
       "name": "陈理",
       "period": "yuan",
       "identity": "陈理",
       "bio": "陈理，参与「朱元璋灭汉攻武昌」等事件。",
       "arc": "参与yuan-1367-hubei-campaign等事件。",
-      "personId": 7001931,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-a717"
     },
     "detail": {
       "id": "yuan-person-a717",
@@ -7764,7 +7764,7 @@
     },
     "story": [
       {
-        "id": "yuan-1367-hubei-campaign",
+        "id": 3001344,
         "year": 1367,
         "date": "1367年",
         "temporal": {
@@ -7807,16 +7807,16 @@
       3001344
     ]
   },
-  "yuan-person-40fa": {
+  "7001932": {
     "profile": {
-      "id": "yuan-person-40fa",
+      "id": 7001932,
       "name": "爱猷识理达腊",
       "period": "yuan",
       "identity": "爱猷识理达腊",
       "bio": "爱猷识理达腊，参与「北元昭宗即位与北元延续」等事件。",
       "arc": "参与yuan-1372-north-yuan-after-yingchang等事件。",
-      "personId": 7001932,
-      "dynastyId": 1000016
+      "dynastyId": 1000016,
+      "personSlug": "yuan-person-40fa"
     },
     "detail": {
       "id": "yuan-person-40fa",
@@ -7832,7 +7832,7 @@
     },
     "story": [
       {
-        "id": "yuan-1372-north-yuan-after-yingchang",
+        "id": 3001351,
         "year": 1372,
         "date": "1372年",
         "temporal": {

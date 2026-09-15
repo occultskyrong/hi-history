@@ -1,5 +1,1891 @@
 {
-  "song-1127-jingkang": {
+  "3001050": {
+    "eventId": 3001050,
+    "title": "禁军统帅外调与中央收兵权",
+    "span": "建隆二年（961）",
+    "overview": "宋太祖通过外调高级统帅、解除宿将典禁兵职务和继续分掌军令统兵，逐步改变开国禁军与皇权的关系；后世“杯酒释兵权”只覆盖其中的叙事层。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000161,
+        "parentEventId": 3001050,
+        "sequence": 1,
+        "phase": "开国军权问题",
+        "date": "960—961年初",
+        "title": "开国皇权面对禁军结构",
+        "summary": "宋朝由后周禁军拥立而来，开国将领仍直接掌握京师禁军。",
+        "narrative": "赵匡胤即位后保留开国宿将官爵；建隆二年，他先后外调慕容延钊、韩令坤，随后解除石守信等宿将典领禁兵的职务，并调整枢密院与禁军统帅之间的军令关系。",
+        "places": [
+          "开封",
+          "后周旧禁军"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001352,
+            "personName": "赵匡胤",
+            "role": "宋太祖",
+            "action": "保留宿将官爵，同时重新设计禁军统帅与皇帝的关系。",
+            "result": "军权调整从人事和制度两端展开。",
+            "personSlug": "zhao-kuangyin"
+          }
+        ],
+        "consequence": "赵匡胤开始调整开国将领与京师禁军的隶属关系。",
+        "evidence": [
+          {
+            "title": "《宋史》卷一 · 太祖本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
+          },
+          {
+            "title": "《宋史纪事本末》卷二 · 收兵权",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 960,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 961,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0961-military-command-01"
+      },
+      {
+        "id": 4000162,
+        "parentEventId": 3001050,
+        "sequence": 2,
+        "phase": "开国军权问题",
+        "date": "建隆二年闰三月",
+        "title": "慕容延钊、韩令坤外调",
+        "summary": "宋太祖把掌握禁军的高级将领改任地方节度使。",
+        "narrative": "外调使将领获得较高待遇，却离开京师禁军中枢。对宋廷而言，这一安排降低了将领在开封直接调动核心部队的能力；对将领而言，军功和政治地位并未被简单抹去。",
+        "places": [
+          "开封",
+          "真定",
+          "地方节镇"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001352,
+            "personName": "赵匡胤",
+            "role": "宋太祖",
+            "action": "先后调慕容延钊、韩令坤出任地方节度使。",
+            "result": "高级统帅不再直接掌握开封禁军。",
+            "personSlug": "zhao-kuangyin"
+          }
+        ],
+        "consequence": "外调是收兵权的第一层动作，兼顾了军队稳定与皇权控制。",
+        "evidence": [
+          {
+            "title": "《宋史》卷一 · 太祖本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
+          },
+          {
+            "title": "《宋史纪事本末》卷二 · 收兵权",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0961-military-command-02"
+      },
+      {
+        "id": 4000163,
+        "parentEventId": 3001050,
+        "sequence": 3,
+        "phase": "将领外调与分掌",
+        "date": "建隆二年七月",
+        "title": "石守信等宿将解除典禁兵职务",
+        "summary": "石守信等开国宿将不再担任直接统领禁兵的职位。",
+        "narrative": "宋太祖继续调整宿将的具体军职，使功臣保有荣宠但不再长期控制京师成建制禁军。这个变化比“是否饮酒”更适合成为过程化数据的事实骨架。",
+        "places": [
+          "开封",
+          "三衙"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001352,
+            "personName": "赵匡胤",
+            "role": "宋太祖",
+            "action": "解除石守信等宿将典领禁兵的职务。",
+            "result": "京师禁军的直接指挥权进一步回到皇帝和中枢机构。",
+            "personSlug": "zhao-kuangyin"
+          }
+        ],
+        "consequence": "开国宿将与实际兵权开始分离，中央收兵权进入可观察的人事阶段。",
+        "evidence": [
+          {
+            "title": "《宋史》卷一 · 太祖本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
+          },
+          {
+            "title": "《宋史纪事本末》卷二 · 收兵权",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0961-military-command-03"
+      },
+      {
+        "id": 4000164,
+        "parentEventId": 3001050,
+        "sequence": 4,
+        "phase": "将领外调与分掌",
+        "date": "961年后",
+        "title": "枢密与三衙形成分掌关系",
+        "summary": "军令、训练和统兵不再长期集中于同一名将领。",
+        "narrative": "宋初继续以枢密院掌军令、三衙掌训练和统兵等方式分散军权。分掌让调兵、训练、统领和财政供给彼此制约。",
+        "places": [
+          "开封",
+          "枢密院",
+          "三衙"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001352,
+            "personName": "赵匡胤",
+            "role": "宋太祖",
+            "action": "通过机构分掌控制调兵和禁军任命。",
+            "result": "高级将领难以凭单一职位独占军令与部队。",
+            "personSlug": "zhao-kuangyin"
+          }
+        ],
+        "consequence": "军制变化由多次任免和机构安排构成，不能压缩成一个政治传说。",
+        "evidence": [
+          {
+            "title": "《宋史》卷一 · 太祖本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
+          },
+          {
+            "title": "《宋史纪事本末》卷二 · 收兵权",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "制度分掌的具体成熟时间跨越宋初多年。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 961,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0961-military-command-04"
+      },
+      {
+        "id": 4000165,
+        "parentEventId": 3001050,
+        "sequence": 5,
+        "phase": "长期军制后果",
+        "date": "961年后数年",
+        "title": "功臣转入地方和荣养位置",
+        "summary": "宿将被保留在节度使、封爵和俸禄体系中，但与京师禁军直接控制分离。",
+        "narrative": "宋廷以外放、封爵和俸禄吸收开国功臣，减少清洗造成的军队震荡。与此同时，地方节镇仍是政治和财政资源中心，中央收兵权并非地方军政立即消失。",
+        "places": [
+          "开封",
+          "宋朝藩镇"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001352,
+            "personName": "赵匡胤",
+            "role": "宋太祖",
+            "action": "用封赏和外任安置开国将领。",
+            "result": "军队没有因大规模清洗而立即失序，皇权逐步获得直接控制。",
+            "personSlug": "zhao-kuangyin"
+          }
+        ],
+        "consequence": "这一安排兼有安全与妥协。",
+        "evidence": [
+          {
+            "title": "《宋史》卷一 · 太祖本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
+          },
+          {
+            "title": "《宋史纪事本末》卷二 · 收兵权",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0961-military-command-05"
+      },
+      {
+        "id": 4000166,
+        "parentEventId": 3001050,
+        "sequence": 6,
+        "phase": "长期军制后果",
+        "date": "宋初至后续朝代",
+        "title": "新军政结构在统一战争中被使用",
+        "summary": "宋廷在继续统一南方和处理北方边防时，沿用分掌、调兵和外任并行的框架。",
+        "narrative": "宋廷继续任用殿前司、侍卫司将领和地方军队作战，皇帝与枢密院掌握调兵和任免，三衙负责禁军日常统领；各地将领奉诏出征，战后再按中央命令调换驻地或职务。",
+        "places": [
+          "开封",
+          "南方战场",
+          "北方边防"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001352,
+            "personName": "赵匡胤",
+            "role": "宋太祖",
+            "action": "在军制重组后继续组织统一战争。",
+            "result": "新军政框架进入实际战争检验。",
+            "personSlug": "zhao-kuangyin"
+          }
+        ],
+        "consequence": "殿前司、侍卫司将领继续负责作战，皇帝和枢密院掌握调兵、任免，地方主帅不再长期控制同一支禁军。",
+        "evidence": [
+          {
+            "title": "《宋史》卷一 · 太祖本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
+          },
+          {
+            "title": "《宋史纪事本末》卷二 · 收兵权",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "后世将宋代军制的全部问题归因于一次收兵权，属于过度简化。"
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0961-military-command-06"
+      }
+    ],
+    "eventSlug": "song-0961-military-command",
+    "id": 6000026
+  },
+  "3001058": {
+    "eventId": 3001058,
+    "title": "北汉降宋：太原围城与河东接收",
+    "span": "太平兴国四年（979）",
+    "overview": "宋太宗集中兵力围攻太原，并在外围阻断辽援；刘继元出降后，宋廷接收河东，随后另行进攻幽州。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000167,
+        "parentEventId": 3001058,
+        "sequence": 1,
+        "phase": "北汉孤立",
+        "date": "976—978年",
+        "title": "南方统一后北汉被孤立",
+        "summary": "宋朝已经取得南方主要政权，北汉成为中原割据格局中最后的主要政权。",
+        "narrative": "北汉依托太原地形、河东军队和辽援延续。南唐等南方政权灭亡后，北汉难以依靠其他中原割据力量牵制宋军，宋廷能够把更多资源集中到太原方向。",
+        "places": [
+          "太原",
+          "河东",
+          "江南"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001353,
+            "personName": "赵光义",
+            "role": "宋太宗",
+            "action": "把统一战略重心转向北汉。",
+            "result": "宋廷形成集中围攻太原的政治和军事条件。",
+            "personSlug": "zhao-guangyi"
+          },
+          {
+            "personId": 7001351,
+            "personName": "刘继元",
+            "role": "北汉末帝",
+            "action": "依托太原和辽援维持政权。",
+            "result": "北汉继续存在但战略纵深缩小。",
+            "personSlug": "liu-jiyuan"
+          }
+        ],
+        "consequence": "北汉的孤立是围城前提。",
+        "evidence": [
+          {
+            "title": "《宋史》卷四 · 太宗本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
+          },
+          {
+            "title": "《宋史纪事本末》卷十二 · 平北汉",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 976,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 978,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0979-northern-han-01"
+      },
+      {
+        "id": 4000168,
+        "parentEventId": 3001058,
+        "sequence": 2,
+        "phase": "北汉孤立",
+        "date": "979年正月—春",
+        "title": "宋军部署围城与阻援",
+        "summary": "宋太宗调集诸军和军储，形成围攻太原、外围阻截辽援的部署。",
+        "narrative": "宋军的目标同时控制外围道路、粮运和辽军可能进入的方向。围城与阻援结合，逐步压缩北汉守军的选择。",
+        "places": [
+          "太原",
+          "石岭关",
+          "河东"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001353,
+            "personName": "赵光义",
+            "role": "宋太宗、围城决策者",
+            "action": "调集诸军并安排太原外围阻援。",
+            "result": "北汉难以通过外部援军打破围城。",
+            "personSlug": "zhao-guangyi"
+          }
+        ],
+        "consequence": "宋军的集中和阻援构成北汉最终出降的直接军事条件。",
+        "evidence": [
+          {
+            "title": "《宋史》卷四 · 太宗本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
+          },
+          {
+            "title": "《宋史纪事本末》卷十二 · 平北汉",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 979,
+            "month": 1,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0979-northern-han-02"
+      },
+      {
+        "id": 4000169,
+        "parentEventId": 3001058,
+        "sequence": 3,
+        "phase": "围城与阻援",
+        "date": "979年春",
+        "title": "太原长期受围",
+        "summary": "宋军压缩太原城外空间，北汉守军和城内资源持续消耗。",
+        "narrative": "宋军在太原城外维持营垒、粮运和攻城器械，并控制汾河沿线道路；刘继元组织守军据城防御，城内粮食与军用物资在持续围困中减少，辽军援救未能解除围城。",
+        "places": [
+          "太原",
+          "汾河",
+          "河东"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001351,
+            "personName": "刘继元",
+            "role": "北汉末帝",
+            "action": "在太原城中维持守城和政权运作。",
+            "result": "城内补给和继续抵抗的条件逐步下降。",
+            "personSlug": "liu-jiyuan"
+          },
+          {
+            "personId": 7001353,
+            "personName": "赵光义",
+            "role": "宋太宗",
+            "action": "持续推进围城而未立即转向其他战场。",
+            "result": "太原被置于宋军主攻范围内。",
+            "personSlug": "zhao-guangyi"
+          }
+        ],
+        "consequence": "围城持续消耗北汉守军和城内物资，辽军援救未能解除太原之围。",
+        "evidence": [
+          {
+            "title": "《宋史》卷四 · 太宗本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
+          },
+          {
+            "title": "《宋史纪事本末》卷十二 · 平北汉",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "太原守城持续时间、攻城细节和伤亡数字在不同记载中有差异。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 979,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0979-northern-han-03"
+      },
+      {
+        "id": 4000170,
+        "parentEventId": 3001058,
+        "sequence": 4,
+        "phase": "围城与阻援",
+        "date": "979年春夏",
+        "title": "辽援受阻，北汉外部通道关闭",
+        "summary": "宋军在太原外围应对辽军可能的援救，使北汉无法恢复稳定补给。",
+        "narrative": "辽援是北汉长期存在的重要条件。宋军把围城与阻援放在同一战区处理，北汉既不能等到可靠的外援，也难以从太原向外组织反攻。",
+        "places": [
+          "太原",
+          "石岭关",
+          "辽宋边境"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001353,
+            "personName": "赵光义",
+            "role": "宋太宗",
+            "action": "部署外围军队牵制或阻断辽援。",
+            "result": "北汉依赖外援的战略选择失效。",
+            "personSlug": "zhao-guangyi"
+          },
+          {
+            "personId": 7001351,
+            "personName": "刘继元",
+            "role": "北汉末帝",
+            "action": "在辽援未能解除围城的情况下继续守城。",
+            "result": "出降成为现实政治选项。",
+            "personSlug": "liu-jiyuan"
+          }
+        ],
+        "consequence": "北汉出降前的关键变化是外部支持不能转化为解围行动。",
+        "evidence": [
+          {
+            "title": "《宋史》卷四 · 太宗本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
+          },
+          {
+            "title": "《宋史纪事本末》卷十二 · 平北汉",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 979,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0979-northern-han-04"
+      },
+      {
+        "id": 4000171,
+        "parentEventId": 3001058,
+        "sequence": 5,
+        "phase": "出降与河东接收",
+        "date": "太平兴国四年五月",
+        "title": "刘继元出降，北汉政权终结",
+        "summary": "刘继元向宋军出降，北汉作为独立政权结束。",
+        "narrative": "太平兴国四年五月，太原长期受围、辽援未能入城，刘继元率北汉官属向宋军出降。赵光义接受降表，命宋军进入太原，接收北汉宫府、城门和军队。",
+        "places": [
+          "太原"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001351,
+            "personName": "刘继元",
+            "role": "北汉末帝",
+            "action": "向宋军出降。",
+            "result": "北汉皇统和太原独立政权终止。",
+            "personSlug": "liu-jiyuan"
+          },
+          {
+            "personId": 7001353,
+            "personName": "赵光义",
+            "role": "宋太宗",
+            "action": "接受刘继元出降并接收太原。",
+            "result": "宋廷取得河东中枢和北汉官署。",
+            "personSlug": "zhao-guangyi"
+          }
+        ],
+        "consequence": "五代十国主要割据政权收束，但宋辽边界问题仍然存在。",
+        "evidence": [
+          {
+            "title": "《宋史》卷四 · 太宗本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
+          },
+          {
+            "title": "《宋史纪事本末》卷十二 · 平北汉",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "“五代十国结束于960或979”取决于分期口径。"
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0979-northern-han-05"
+      },
+      {
+        "id": 4000172,
+        "parentEventId": 3001058,
+        "sequence": 6,
+        "phase": "出降与河东接收",
+        "date": "979年五月以后",
+        "title": "河东州县和军政资源转入宋朝",
+        "summary": "宋廷接管太原、河东州县、军队和城防，安置刘继元及北汉旧臣。",
+        "narrative": "刘继元出降后，宋军接管太原城防、府库和北汉军队，宋廷任命官员管理河东州县，并把刘继元及部分北汉旧臣迁往开封安置。北汉宗室不再保有独立军政权力。",
+        "places": [
+          "太原",
+          "河东州县"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001353,
+            "personName": "赵光义",
+            "role": "宋太宗",
+            "action": "安排河东州县和军政系统接收。",
+            "result": "北汉领地进入宋朝行政体系。",
+            "personSlug": "zhao-guangyi"
+          },
+          {
+            "personId": 7001351,
+            "personName": "刘继元",
+            "role": "降宋旧主",
+            "action": "接受宋廷安置。",
+            "result": "北汉宗室不再拥有独立政治权力。",
+            "personSlug": "liu-jiyuan"
+          }
+        ],
+        "consequence": "宋廷接管太原及河东州县、军队和城防，安置刘继元与北汉旧臣；随后宋军转向幽州。",
+        "evidence": [
+          {
+            "title": "《宋史》卷四 · 太宗本纪一",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
+          },
+          {
+            "title": "《宋史纪事本末》卷十二 · 平北汉",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-0979-northern-han-06"
+      }
+    ],
+    "eventSlug": "song-0979-northern-han",
+    "id": 6000027
+  },
+  "3001064": {
+    "eventId": 3001064,
+    "title": "澶渊议和：南下军事压力转为盟誓关系",
+    "span": "景德元年十二月—景德二年正月（1004—1005）",
+    "overview": "辽军南下至澶州附近，宋真宗亲临前线，双方经过使者往返形成包含岁币与撤军安排的盟誓；其后宋辽进入长期交往，但边界争议并未消失。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000173,
+        "parentEventId": 3001064,
+        "sequence": 1,
+        "phase": "辽军南下",
+        "date": "1004年秋",
+        "title": "辽军南下突破部分边境",
+        "summary": "辽军绕过部分堡寨南进，逼近黄河和澶州。",
+        "narrative": "辽军的推进把原本分散的边境冲突转成对宋都城和黄河防线的直接压力。宋廷需要在迁都、守御和议和之间作出选择，边境军事行动成为中枢决策的中心。",
+        "places": [
+          "燕云",
+          "河北",
+          "澶州"
+        ],
+        "actorActions": [],
+        "consequence": "辽军深入造成谈判压力。",
+        "evidence": [
+          {
+            "title": "《宋史》卷七 · 真宗本纪",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
+          },
+          {
+            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1004,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1004-chanyuan-01"
+      },
+      {
+        "id": 4000174,
+        "parentEventId": 3001064,
+        "sequence": 2,
+        "phase": "辽军南下",
+        "date": "1004年冬",
+        "title": "宋廷讨论迁都与迎战",
+        "summary": "宋廷内部出现南迁避战与继续守御两种方案。",
+        "narrative": "辽军逼近黄河后，部分臣僚在开封讨论迁都，寇准等人主张宋真宗前往澶州；宋真宗决定北上，朝廷随即安排车驾、宿卫、粮运和澶州前线的接应。",
+        "places": [
+          "开封",
+          "澶州"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001451,
+            "personName": "寇准",
+            "role": "枢密与宰相、主战决策参与者",
+            "action": "反对仓促南迁并推动真宗到澶州。",
+            "result": "宋廷保留在黄河防线迎战和谈判的政治姿态。",
+            "personSlug": "kou-zhun"
+          }
+        ],
+        "consequence": "宋真宗决定前往澶州后，宿卫、粮运和前线接应随车驾北上。",
+        "evidence": [
+          {
+            "title": "《宋史》卷七 · 真宗本纪",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
+          },
+          {
+            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "迁都讨论的参与者和表述有多种记载，不能用后世单一英雄叙事覆盖。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1004,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1004-chanyuan-02"
+      },
+      {
+        "id": 4000175,
+        "parentEventId": 3001064,
+        "sequence": 3,
+        "phase": "亲征与议和",
+        "date": "景德元年十二月",
+        "title": "真宗抵达澶州",
+        "summary": "宋真宗渡河抵达澶州，宋军继续依托城防和黄河组织抵抗。",
+        "narrative": "宋真宗渡过黄河抵达澶州，登城巡视守军。开封朝廷没有迁都，宋军继续依托澶州城防和黄河布置抵抗；宋辽使者在两军对峙期间开始往返交涉。",
+        "places": [
+          "澶州",
+          "黄河"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001451,
+            "personName": "寇准",
+            "role": "前线决策参与者",
+            "action": "协助维持皇帝亲征与守御方案。",
+            "result": "宋廷在谈判中避免立即接受单方面退让。",
+            "personSlug": "kou-zhun"
+          }
+        ],
+        "consequence": "亲征是谈判条件的一部分。",
+        "evidence": [
+          {
+            "title": "《宋史》卷七 · 真宗本纪",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
+          },
+          {
+            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1004-chanyuan-03"
+      },
+      {
+        "id": 4000176,
+        "parentEventId": 3001064,
+        "sequence": 4,
+        "phase": "亲征与议和",
+        "date": "景德元年十二月",
+        "title": "宋辽使者开始往返",
+        "summary": "双方在军事对峙仍未完全结束时，通过使者交换停战和边界条件。",
+        "narrative": "宋廷和辽军都面对继续进攻的成本：辽军深入后补给线拉长，宋朝则希望停止边境战争。使者往返把战场压力转成关于岁币、边界和双方称谓的谈判。",
+        "places": [
+          "澶州",
+          "黄河",
+          "辽宋边境"
+        ],
+        "actorActions": [],
+        "consequence": "盟誓形成于军事压力和双方成本共同作用，而非单方面馈赠。",
+        "evidence": [
+          {
+            "title": "《宋史》卷七 · 真宗本纪",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
+          },
+          {
+            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "具体条款的形成顺序和使者姓名在不同材料中有异文。"
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1004-chanyuan-04"
+      },
+      {
+        "id": 4000177,
+        "parentEventId": 3001064,
+        "sequence": 5,
+        "phase": "盟誓执行",
+        "date": "景德元年末",
+        "title": "岁币与盟誓条款确定",
+        "summary": "宋辽约定岁输银绢等安排，并确认停战、使节与边界关系。",
+        "narrative": "盟誓把一次战役危机转化为可持续执行的财政和外交制度。岁币是条款的一部分；它与宋辽边境名分、贸易和撤军安排一起构成交换。",
+        "places": [
+          "澶州",
+          "宋辽边境"
+        ],
+        "actorActions": [],
+        "consequence": "停战和关系制度化。",
+        "evidence": [
+          {
+            "title": "《宋史》卷七 · 真宗本纪",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
+          },
+          {
+            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "“岁币”数量、交付时间及双方称谓在不同史料中存在细节差异。"
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1004-chanyuan-05"
+      },
+      {
+        "id": 4000178,
+        "parentEventId": 3001064,
+        "sequence": 6,
+        "phase": "盟誓执行",
+        "date": "景德二年正月以后",
+        "title": "撤军与官方交往执行",
+        "summary": "辽军撤离，宋辽恢复使节、边贸和定期交往。",
+        "narrative": "盟誓需要通过撤军、交换文书和使节往来落地。澶州危机暂时结束，但燕云归属和边境堡寨问题没有在一纸盟誓中消失；此后仍有摩擦，只是总体战争频率下降。",
+        "places": [
+          "澶州",
+          "黄河",
+          "宋辽边境"
+        ],
+        "actorActions": [],
+        "consequence": "盟誓执行后辽军撤离，宋辽恢复使节和边贸，边境总体战争频率下降。",
+        "evidence": [
+          {
+            "title": "《宋史》卷七 · 真宗本纪",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
+          },
+          {
+            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1004-chanyuan-06"
+      }
+    ],
+    "eventSlug": "song-1004-chanyuan",
+    "id": 6000028
+  },
+  "3001076": {
+    "eventId": 3001076,
+    "title": "王安石变法：制度设计、地方执行与政策反复",
+    "span": "熙宁二年—元丰八年（1069—1085）",
+    "overview": "宋神宗支持王安石设制置三司条例司，青苗、免役、均输、保甲等新法陆续实施；改革改变国家介入财政、役法和基层组织的方式，也引发持续的官僚争论与政策反复。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000179,
+        "parentEventId": 3001076,
+        "sequence": 1,
+        "phase": "改革议程",
+        "date": "1060年代",
+        "title": "边防与财政压力进入改革议程",
+        "summary": "西夏战争、财政支出和役法、选官问题使国家调度能力受到讨论。",
+        "narrative": "熙宁变法并非在没有问题的环境中突然提出。边防支出、官僚考课、差役负担和政府财政调度等问题互相交织，宋神宗希望通过制度调整提高国家可支配能力。",
+        "places": [
+          "开封",
+          "西北边地",
+          "北宋州县"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "参知政事、改革主持者",
+            "action": "提出通过制度重整解决国家调度问题的方向。",
+            "result": "具体新法设计进入中枢议程。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "背景是多个行政问题的叠加，不能用“富国强兵”四字替代具体政策。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三百二十七 · 王安石传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
+          },
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-01"
+      },
+      {
+        "id": 4000180,
+        "parentEventId": 3001076,
+        "sequence": 2,
+        "phase": "改革议程",
+        "date": "熙宁二年（1069）",
+        "title": "制置三司条例司设立",
+        "summary": "宋神宗任命王安石并设制置三司条例司，改革进入专门设计和推动机构。",
+        "narrative": "制置三司条例司设立后，王安石在该机构组织官员拟定财政、役法等新法；法令经宋神宗批准后交由州县和转运机构执行，相关政务由零散奏议转入持续的机构运作。",
+        "places": [
+          "开封",
+          "制置三司条例司"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "参知政事、改革主持者",
+            "action": "在条例司组织政策设计和官员配置。",
+            "result": "改革从政治主张转为可执行法令。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "机构设置是改革过程节点。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三百二十七 · 王安石传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
+          },
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1069,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-02"
+      },
+      {
+        "id": 4000181,
+        "parentEventId": 3001076,
+        "sequence": 3,
+        "phase": "新法推行",
+        "date": "1069—1071年",
+        "title": "青苗等财政法令陆续推行",
+        "summary": "青苗、均输和市易等法令改变政府借贷、采购与市场介入方式。",
+        "narrative": "不同新法针对不同行政问题：青苗涉及官府借贷和农户资金，均输、市易涉及采购、转运和市场。它们需要地方官按规定执行，因此实际效果会随地区、资金和官员操作而变化。",
+        "places": [
+          "开封",
+          "北宋州县",
+          "各路转运机构"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "变法主持者",
+            "action": "推动青苗、均输、市易等法令进入州县执行。",
+            "result": "国家对信贷、采购和市场的直接介入增加。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "政策目标和地方执行不能混为一谈，数据应记录执行差异而非只写中央意图。",
+        "evidence": [
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          },
+          {
+            "title": "《宋史》卷三百二十七 · 王安石传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "青苗法利息、强制借贷和民间负担的实际情况在不同地区并不相同。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1069,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1071,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-03"
+      },
+      {
+        "id": 4000182,
+        "parentEventId": 3001076,
+        "sequence": 4,
+        "phase": "新法推行",
+        "date": "1070—1073年",
+        "title": "免役与保甲改变基层组织",
+        "summary": "免役法和保甲等措施陆续推行，差役、基层治安和军事动员关系发生变化。",
+        "narrative": "免役法试图以钱代役并重组地方负担，保甲则把基层编制与治安、训练和动员联系起来。两者都要求州县核定户等、收取费用或组织乡村，因此实施效果取决于地方行政能力。",
+        "places": [
+          "北宋州县",
+          "乡村基层"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "变法主持者",
+            "action": "推动免役、保甲等法令进入地方治理。",
+            "result": "役法和基层组织不再完全沿用旧有安排。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "基层法令的结果。",
+        "evidence": [
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "免役、保甲对不同户等和地区的影响存在差别。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1070,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1073,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-04"
+      },
+      {
+        "id": 4000183,
+        "parentEventId": 3001076,
+        "sequence": 5,
+        "phase": "政策反复与争论",
+        "date": "1070年代前期",
+        "title": "反对意见与官僚阵营形成",
+        "summary": "反对者从财政负担、法度程序、地方执行和政治联盟等方面批评新法。",
+        "narrative": "新法在执行中产生的信息和利益变化，推动官僚争论从单一法令转为对皇帝授权、任用方式和国家介入边界的争论。支持与反对阵营内部也并非始终同质。",
+        "places": [
+          "开封",
+          "北宋州县"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "变法主持者",
+            "action": "为新法辩护并调整反对官员的任用。",
+            "result": "改革与人事安排进一步绑定。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "党争并非单独的后世标签，而是政策、程序和人事冲突的叠加结果。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三百二十七 · 王安石传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
+          },
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "“新党”“旧党”内部立场会随法令和年份变化。"
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-05"
+      },
+      {
+        "id": 4000184,
+        "parentEventId": 3001076,
+        "sequence": 6,
+        "phase": "政策反复与争论",
+        "date": "熙宁七年—九年（1074—1076）",
+        "title": "王安石两度罢相，政策出现调整",
+        "summary": "王安石因政治压力和政策争论离开中枢，神宗仍保留部分新法并调整执行。",
+        "narrative": "改革没有在王安石离开时立即全部停止。神宗继续在财政、军政和人事之间作出选择，部分法令保留、修订或转换执行方式。",
+        "places": [
+          "开封",
+          "江宁"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "宰相、改革主持者",
+            "action": "两度离开中枢并退居江宁。",
+            "result": "新法继续存在，但失去原有主持者的直接推动。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "王安石罢相后，宋神宗继续保留并调整部分新法。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三百二十七 · 王安石传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
+          },
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1074,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1076,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-06"
+      },
+      {
+        "id": 4000185,
+        "parentEventId": 3001076,
+        "sequence": 7,
+        "phase": "政策反复与争论",
+        "date": "1085年",
+        "title": "神宗去世，政策授权发生变化",
+        "summary": "宋神宗去世后，皇位继承和辅政结构改变了新法的政治环境。",
+        "narrative": "改革的执行依赖皇帝支持和中枢联盟。神宗去世后，哲宗年幼、宣仁太后临朝，司马光等人进入政治核心，熙宁、元丰时期的法令被重新检讨。",
+        "places": [
+          "开封",
+          "北宋中枢"
+        ],
+        "actorActions": [],
+        "consequence": "神宗去世是政策环境转折。",
+        "evidence": [
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1085,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-07"
+      },
+      {
+        "id": 4000186,
+        "parentEventId": 3001076,
+        "sequence": 8,
+        "phase": "政策反复与争论",
+        "date": "1069年后数十年",
+        "title": "新旧法争论延续为长期政治问题",
+        "summary": "新法的保留、废改和再启用成为北宋后期官僚政治的持续争议。",
+        "narrative": "1085年宋神宗去世后，高太后临朝并起用司马光等人，免役、青苗等法陆续调整；宋哲宗亲政后又起用章惇等人，恢复部分熙宁、元丰法令。相关官员随政策更替而被召还、外放或贬逐。",
+        "places": [
+          "开封",
+          "北宋诸路"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001550,
+            "personName": "王安石",
+            "role": "变法主持者",
+            "action": "以制度改革方案重塑国家治理议程。",
+            "result": "其身后新旧法继续影响官僚人事和政策选择。",
+            "personSlug": "wang-anshi"
+          }
+        ],
+        "consequence": "高太后临朝和哲宗亲政期间，新法多次废改或恢复，官员任免也随之变动。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三百二十七 · 王安石传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
+          },
+          {
+            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
+            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
+          },
+          {
+            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
+            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1069-reforms-08"
+      }
+    ],
+    "eventSlug": "song-1069-reforms",
+    "id": 6000029
+  },
+  "3001091": {
+    "eventId": 3001091,
+    "title": "海上之盟：联金攻辽、燕京接收与联盟破裂",
+    "span": "政和五年—宣和七年（1115—1125）",
+    "overview": "宋金关系从共同敌人出现、海路议盟、两线攻辽、燕京交接争议，逐步转为辽亡后的边界和财物冲突。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000193,
+        "phase": "结盟与攻辽",
+        "date": "1115—1118年",
+        "title": "金政权兴起，宋廷重新评估辽朝北部防线",
+        "summary": "完颜阿骨打建立金政权并持续攻辽，赵佶朝廷看到借新兴力量收复燕云的可能，宋辽金三方关系由此重排。",
+        "narrative": "金最初是辽朝边部的反叛力量，连续胜利后才成为能够改变北方格局的政权。赵佶朝廷长期希望改变燕云归属，但宋军自身北进能力有限，因而把金的攻势视为外交机会；双方尚未建立稳定沟通和互信。",
+        "places": [
+          "辽东",
+          "上京",
+          "开封"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001453,
+            "personName": "完颜阿骨打",
+            "role": "金太祖",
+            "action": "整合女真诸部、建立金政权并向辽朝腹地推进。",
+            "result": "金从地方力量转为宋辽都必须重新评估的国家。",
+            "target": "辽朝",
+            "personSlug": "wanyan-aguda"
+          },
+          {
+            "personId": 7001551,
+            "personName": "赵佶",
+            "role": "宋徽宗",
+            "action": "命朝廷了解金的实力和攻辽进展，评估联合行动。",
+            "result": "宋廷开始把收复燕云与联金外交联系起来。",
+            "target": "宋朝决策集团",
+            "personSlug": "zhao-ji"
+          }
+        ],
+        "consequence": "共同攻辽成为可能，但双方对战后边界、实力和义务尚无共同理解。",
+        "transition": "宋方通过登州等海路派遣使者，避开辽境与金方直接接触。",
+        "disputes": [
+          "金建国初期的战果与宋廷获知信息存在时间差。"
+        ],
+        "parentEventId": 3001091,
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《宋史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史"
+          },
+          {
+            "title": "《宋史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1115,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1118,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-sea-01"
+      },
+      {
+        "id": 4000194,
+        "phase": "结盟与攻辽",
+        "date": "1118—1120年",
+        "title": "海路使节往返，双方形成共同攻辽框架",
+        "summary": "宋金使者经海路往返，围绕各自进军方向、燕云归属和原有岁币安排交涉，形成联合攻辽的外交框架。",
+        "narrative": "所谓海上之盟来自使节多轮往返。赵佶希望宋军取得燕京等地，完颜阿骨打则要求宋方承担进攻和财物义务；文字约定与双方实际军力之间存在明显落差，联盟从成立起就带有不同预期。",
+        "places": [
+          "登州",
+          "辽东海路",
+          "金廷"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001551,
+            "personName": "赵佶",
+            "role": "宋徽宗",
+            "action": "授权使者经海路与金交涉，提出共同攻辽和燕云安排。",
+            "result": "宋朝正式进入联金制辽的政策路径。",
+            "target": "金廷",
+            "personSlug": "zhao-ji"
+          },
+          {
+            "personId": 7001453,
+            "personName": "完颜阿骨打",
+            "role": "金太祖",
+            "action": "接受与宋合作的框架并继续要求双方分别承担军事义务。",
+            "result": "金获得南面外交缓冲，也保留对战果和地盘的主导权。",
+            "target": "宋使",
+            "personSlug": "wanyan-aguda"
+          }
+        ],
+        "consequence": "宋金从情报接触进入军事合作，但条款能否兑现取决于两军各自战果。",
+        "transition": "金军继续在北方快速推进，宋军则开始从南面进攻燕京方向。",
+        "disputes": [
+          "成约时间、具体条款和使者身份在不同材料中有差异，按多轮交涉表述。"
+        ],
+        "parentEventId": 3001091,
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《宋史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史"
+          },
+          {
+            "title": "《宋史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1118,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1120,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-sea-02"
+      },
+      {
+        "id": 4000195,
+        "phase": "结盟与攻辽",
+        "date": "1120—1122年",
+        "title": "金军连破辽地，宋军北进未能取得同等战果",
+        "summary": "金军在辽东、上京和中京方向扩大胜势，宋军向燕京推进却受指挥、粮运和辽军抵抗限制，双方实际贡献迅速失衡。",
+        "narrative": "联盟要求两面夹击，但两军并不共享统一指挥。完颜阿骨打率金军不断夺取辽朝核心地区，赵佶调动的宋军却在燕京方向受挫；宋方不得不依赖郭药师等降附力量和后续交涉，战场落差使金方更有能力决定燕云处置。",
+        "places": [
+          "辽上京",
+          "辽中京",
+          "燕京"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001453,
+            "personName": "完颜阿骨打",
+            "role": "金军最高统帅",
+            "action": "持续进攻辽朝核心地区并掌握北方战场主动。",
+            "result": "金方取得大部分实际战果，谈判地位显著提高。",
+            "target": "辽军",
+            "personSlug": "wanyan-aguda"
+          },
+          {
+            "personId": 7001551,
+            "personName": "赵佶",
+            "role": "宋徽宗",
+            "action": "命宋军从南面向燕京进攻，并要求实现盟约中的燕云目标。",
+            "result": "宋军未能独立取得稳定控制，宋廷转而依赖交涉接收。",
+            "target": "宋军与燕京方向",
+            "personSlug": "zhao-ji"
+          }
+        ],
+        "consequence": "共同敌人仍在，但宋金的军事实力和战后预期已明显不对称。",
+        "transition": "辽朝进一步崩溃后，双方围绕燕京由谁攻取、谁驻守和如何移交展开冲突。",
+        "disputes": [],
+        "parentEventId": 3001091,
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《宋史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史"
+          },
+          {
+            "title": "《宋史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1120,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1122,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-sea-03"
+      },
+      {
+        "id": 4000196,
+        "phase": "接收与裂痕",
+        "date": "1122—1123年",
+        "title": "燕京接收反复，地盘与财物预期开始错位",
+        "summary": "宋方试图接收燕京及燕云地区，金方凭军事控制提出财物和驻军条件；城市、人口和州县并未按最初设想完整移交。",
+        "narrative": "燕京的接收不是在空白地图上划线。金军掌握攻城和交通优势，宋廷则希望通过盟约取得名义与行政控制；双方围绕人口迁移、岁币、租税和具体州县反复交涉，宋军又缺少足以确保交接结果的独立军事力量。",
+        "places": [
+          "燕京",
+          "燕云州县",
+          "白沟"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001551,
+            "personName": "赵佶",
+            "role": "宋徽宗",
+            "action": "要求按联盟预期接收燕京和燕云州县，并安排官员、军队进入。",
+            "result": "宋朝取得部分名义和短期控制，却承担高额交涉与防守成本。",
+            "target": "燕京地区",
+            "personSlug": "zhao-ji"
+          },
+          {
+            "personId": 7001453,
+            "personName": "完颜阿骨打",
+            "role": "金太祖",
+            "action": "依据金军实际战果决定移交范围，并提出财物和边界条件。",
+            "result": "金方保留关键筹码，联盟关系由合作转向相互防范。",
+            "target": "宋廷",
+            "personSlug": "wanyan-aguda"
+          }
+        ],
+        "consequence": "燕京问题未形成双方都认可的稳定边界，联盟内部矛盾公开化。",
+        "transition": "辽朝彻底灭亡后，共同敌人消失，未解决的边界与财物问题直接成为宋金双边冲突。",
+        "disputes": [
+          "人口迁移、财物数额和州县交接先后在材料中差异显著。"
+        ],
+        "parentEventId": 3001091,
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《宋史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史"
+          },
+          {
+            "title": "《宋史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1122,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1123,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-sea-04"
+      },
+      {
+        "id": 4000197,
+        "phase": "接收与裂痕",
+        "date": "1123—1125年",
+        "title": "辽亡后宋金直接接壤，交涉转为边界竞争",
+        "summary": "辽朝中央瓦解后，宋金不再需要维持共同作战，双方围绕边界、降将、岁币和燕云实际控制继续争执。",
+        "narrative": "共同敌人的消失暴露了联盟原有的结构性矛盾。赵佶朝廷仍希望巩固燕云成果；完颜阿骨打于1123年去世后，金廷在继承中继续评估宋军能力、降将归属和边界承诺。到1125年末，太子赵桓也被迫进入迫近开封的边防危机，双方使者往返越来越像危机管理，而非继续合作。",
+        "places": [
+          "燕山府",
+          "河北",
+          "金廷"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001551,
+            "personName": "赵佶",
+            "role": "宋徽宗",
+            "action": "继续通过使者争取燕云控制并处理降将、边防。",
+            "result": "宋朝被迫在薄弱的新边界上承担防守，外交成本继续上升。",
+            "target": "金廷与燕云官员",
+            "personSlug": "zhao-ji"
+          },
+          {
+            "personId": 7001552,
+            "personName": "赵桓",
+            "role": "皇太子",
+            "action": "在1125年末战争警报迫近时进入储位与边防决策，准备接手危机中的朝廷。",
+            "result": "宋廷的外交争端与皇位交接合并为同一场紧急政治危机。",
+            "target": "宋朝中枢",
+            "personSlug": "zhao-huan"
+          }
+        ],
+        "consequence": "宋金关系失去共同目标，边境军事侦察和政治不信任持续积累。",
+        "transition": "1125年金军决定南下，外交裂痕转成对河北、河东和开封的直接军事行动。",
+        "disputes": [
+          "完颜阿骨打卒于1123年，后续金廷决策不得继续记作其本人行动。",
+          "金方南侵原因包括边界、降将、战略判断等多重因素。"
+        ],
+        "parentEventId": 3001091,
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《宋史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史"
+          },
+          {
+            "title": "《宋史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1123,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1125,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-sea-05"
+      },
+      {
+        "id": 4000198,
+        "phase": "联盟破裂",
+        "date": "1125年末",
+        "title": "金军南下，海上合作正式转为宋金战争",
+        "summary": "金廷分路南下，宋朝新接收的北部防线迅速承压；赵佶传位前后的决策把事件直接带入靖康危机。",
+        "narrative": "金军选择河北和河东两路推进，目标已经超出盟约争议。宋朝在燕云和北部边防未建立可长期阻挡金军的军政体系，赵佶朝廷在防守、迁避和议和之间摇摆。",
+        "places": [
+          "河北",
+          "河东",
+          "开封"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001551,
+            "personName": "赵佶",
+            "role": "宋徽宗",
+            "action": "在金军南下时调兵、议和并最终把皇位传给赵桓。",
+            "result": "宋廷进入皇位与边防同时紧急调整的状态。",
+            "target": "北部防线与太子",
+            "personSlug": "zhao-ji"
+          },
+          {
+            "personId": 7001552,
+            "personName": "赵桓",
+            "role": "皇太子、后为宋钦宗",
+            "action": "在战争警报中接受帝位并接管守城、调兵和议和决策。",
+            "result": "新朝廷未完成权力整合就直接进入开封防御危机。",
+            "target": "宋朝中枢",
+            "personSlug": "zhao-huan"
+          }
+        ],
+        "consequence": "宋金合作关系破裂，金军两路南下并开始进攻开封。",
+        "transition": "1125年末金军两路南下，宋廷随即进入开封守御与议和并行的靖康危机。",
+        "disputes": [
+          "金军南下是边界、降将、战略判断等复合因素作用。"
+        ],
+        "parentEventId": 3001091,
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《宋史》 · 本纪及相关列传",
+            "url": "https://zh.wikisource.org/zh-hans/宋史"
+          },
+          {
+            "title": "《宋史纪事本末》 · 相关卷",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 1125,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-sea-06"
+      }
+    ],
+    "eventSlug": "song-1120-haishang",
+    "id": 6000031
+  },
+  "3001095": {
     "eventId": 3001095,
     "title": "靖康危机：两次围城与北宋覆亡",
     "span": "宣和七年十二月—靖康二年北迁途中（1125—1127）",
@@ -7,7 +1893,7 @@
     "granularity": "deep",
     "subevents": [
       {
-        "id": "jingkang-01-invasion-abdication",
+        "id": 4000152,
         "parentEventId": 3001095,
         "sequence": 1,
         "phase": "第一次南下与京师应对",
@@ -94,10 +1980,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000152
+        "subEventSlug": "jingkang-01-invasion-abdication"
       },
       {
-        "id": "jingkang-02-first-siege",
+        "id": 4000153,
         "parentEventId": 3001095,
         "sequence": 2,
         "phase": "第一次南下与京师应对",
@@ -178,10 +2064,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000153
+        "subEventSlug": "jingkang-02-first-siege"
       },
       {
-        "id": "jingkang-03-night-raid-withdrawal",
+        "id": 4000154,
         "parentEventId": 3001095,
         "sequence": 3,
         "phase": "第一次南下与京师应对",
@@ -263,10 +2149,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000154
+        "subEventSlug": "jingkang-03-night-raid-withdrawal"
       },
       {
-        "id": "jingkang-04-taiyuan-fall",
+        "id": 4000155,
         "parentEventId": 3001095,
         "sequence": 4,
         "phase": "河东防线瓦解",
@@ -349,10 +2235,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000155
+        "subEventSlug": "jingkang-04-taiyuan-fall"
       },
       {
-        "id": "jingkang-05-second-invasion",
+        "id": 4000156,
         "parentEventId": 3001095,
         "sequence": 5,
         "phase": "第二次南下与开封失守",
@@ -437,10 +2323,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000156
+        "subEventSlug": "jingkang-05-second-invasion"
       },
       {
-        "id": "jingkang-06-capital-breached",
+        "id": 4000157,
         "parentEventId": 3001095,
         "sequence": 6,
         "phase": "第二次南下与开封失守",
@@ -521,10 +2407,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000157
+        "subEventSlug": "jingkang-06-capital-breached"
       },
       {
-        "id": "jingkang-07-emperor-detained",
+        "id": 4000158,
         "parentEventId": 3001095,
         "sequence": 7,
         "phase": "北宋中央被拆解",
@@ -598,10 +2484,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000158
+        "subEventSlug": "jingkang-07-emperor-detained"
       },
       {
-        "id": "jingkang-08-deposition-dachu",
+        "id": 4000159,
         "parentEventId": 3001095,
         "sequence": 8,
         "phase": "北宋中央被拆解",
@@ -699,10 +2585,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000159
+        "subEventSlug": "jingkang-08-deposition-dachu"
       },
       {
-        "id": "jingkang-09-deportation",
+        "id": 4000160,
         "parentEventId": 3001095,
         "sequence": 9,
         "phase": "北宋中央被拆解",
@@ -786,2263 +2672,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000160
+        "subEventSlug": "jingkang-09-deportation"
       }
     ],
-    "processId": 6000025
+    "eventSlug": "song-1127-jingkang",
+    "id": 6000025
   },
-  "song-0961-military-command": {
-    "eventId": 3001050,
-    "title": "禁军统帅外调与中央收兵权",
-    "span": "建隆二年（961）",
-    "overview": "宋太祖通过外调高级统帅、解除宿将典禁兵职务和继续分掌军令统兵，逐步改变开国禁军与皇权的关系；后世“杯酒释兵权”只覆盖其中的叙事层。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-0961-military-command-01",
-        "parentEventId": 3001050,
-        "sequence": 1,
-        "phase": "开国军权问题",
-        "date": "960—961年初",
-        "title": "开国皇权面对禁军结构",
-        "summary": "宋朝由后周禁军拥立而来，开国将领仍直接掌握京师禁军。",
-        "narrative": "赵匡胤即位后保留开国宿将官爵；建隆二年，他先后外调慕容延钊、韩令坤，随后解除石守信等宿将典领禁兵的职务，并调整枢密院与禁军统帅之间的军令关系。",
-        "places": [
-          "开封",
-          "后周旧禁军"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001352,
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "保留宿将官爵，同时重新设计禁军统帅与皇帝的关系。",
-            "result": "军权调整从人事和制度两端展开。",
-            "personSlug": "zhao-kuangyin"
-          }
-        ],
-        "consequence": "赵匡胤开始调整开国将领与京师禁军的隶属关系。",
-        "evidence": [
-          {
-            "title": "《宋史》卷一 · 太祖本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
-          },
-          {
-            "title": "《宋史纪事本末》卷二 · 收兵权",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 960,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 961,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000161
-      },
-      {
-        "id": "song-0961-military-command-02",
-        "parentEventId": 3001050,
-        "sequence": 2,
-        "phase": "开国军权问题",
-        "date": "建隆二年闰三月",
-        "title": "慕容延钊、韩令坤外调",
-        "summary": "宋太祖把掌握禁军的高级将领改任地方节度使。",
-        "narrative": "外调使将领获得较高待遇，却离开京师禁军中枢。对宋廷而言，这一安排降低了将领在开封直接调动核心部队的能力；对将领而言，军功和政治地位并未被简单抹去。",
-        "places": [
-          "开封",
-          "真定",
-          "地方节镇"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001352,
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "先后调慕容延钊、韩令坤出任地方节度使。",
-            "result": "高级统帅不再直接掌握开封禁军。",
-            "personSlug": "zhao-kuangyin"
-          }
-        ],
-        "consequence": "外调是收兵权的第一层动作，兼顾了军队稳定与皇权控制。",
-        "evidence": [
-          {
-            "title": "《宋史》卷一 · 太祖本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
-          },
-          {
-            "title": "《宋史纪事本末》卷二 · 收兵权",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000162
-      },
-      {
-        "id": "song-0961-military-command-03",
-        "parentEventId": 3001050,
-        "sequence": 3,
-        "phase": "将领外调与分掌",
-        "date": "建隆二年七月",
-        "title": "石守信等宿将解除典禁兵职务",
-        "summary": "石守信等开国宿将不再担任直接统领禁兵的职位。",
-        "narrative": "宋太祖继续调整宿将的具体军职，使功臣保有荣宠但不再长期控制京师成建制禁军。这个变化比“是否饮酒”更适合成为过程化数据的事实骨架。",
-        "places": [
-          "开封",
-          "三衙"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001352,
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "解除石守信等宿将典领禁兵的职务。",
-            "result": "京师禁军的直接指挥权进一步回到皇帝和中枢机构。",
-            "personSlug": "zhao-kuangyin"
-          }
-        ],
-        "consequence": "开国宿将与实际兵权开始分离，中央收兵权进入可观察的人事阶段。",
-        "evidence": [
-          {
-            "title": "《宋史》卷一 · 太祖本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
-          },
-          {
-            "title": "《宋史纪事本末》卷二 · 收兵权",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000163
-      },
-      {
-        "id": "song-0961-military-command-04",
-        "parentEventId": 3001050,
-        "sequence": 4,
-        "phase": "将领外调与分掌",
-        "date": "961年后",
-        "title": "枢密与三衙形成分掌关系",
-        "summary": "军令、训练和统兵不再长期集中于同一名将领。",
-        "narrative": "宋初继续以枢密院掌军令、三衙掌训练和统兵等方式分散军权。分掌让调兵、训练、统领和财政供给彼此制约。",
-        "places": [
-          "开封",
-          "枢密院",
-          "三衙"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001352,
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "通过机构分掌控制调兵和禁军任命。",
-            "result": "高级将领难以凭单一职位独占军令与部队。",
-            "personSlug": "zhao-kuangyin"
-          }
-        ],
-        "consequence": "军制变化由多次任免和机构安排构成，不能压缩成一个政治传说。",
-        "evidence": [
-          {
-            "title": "《宋史》卷一 · 太祖本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
-          },
-          {
-            "title": "《宋史纪事本末》卷二 · 收兵权",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "制度分掌的具体成熟时间跨越宋初多年。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 961,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000164
-      },
-      {
-        "id": "song-0961-military-command-05",
-        "parentEventId": 3001050,
-        "sequence": 5,
-        "phase": "长期军制后果",
-        "date": "961年后数年",
-        "title": "功臣转入地方和荣养位置",
-        "summary": "宿将被保留在节度使、封爵和俸禄体系中，但与京师禁军直接控制分离。",
-        "narrative": "宋廷以外放、封爵和俸禄吸收开国功臣，减少清洗造成的军队震荡。与此同时，地方节镇仍是政治和财政资源中心，中央收兵权并非地方军政立即消失。",
-        "places": [
-          "开封",
-          "宋朝藩镇"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001352,
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "用封赏和外任安置开国将领。",
-            "result": "军队没有因大规模清洗而立即失序，皇权逐步获得直接控制。",
-            "personSlug": "zhao-kuangyin"
-          }
-        ],
-        "consequence": "这一安排兼有安全与妥协。",
-        "evidence": [
-          {
-            "title": "《宋史》卷一 · 太祖本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
-          },
-          {
-            "title": "《宋史纪事本末》卷二 · 收兵权",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000165
-      },
-      {
-        "id": "song-0961-military-command-06",
-        "parentEventId": 3001050,
-        "sequence": 6,
-        "phase": "长期军制后果",
-        "date": "宋初至后续朝代",
-        "title": "新军政结构在统一战争中被使用",
-        "summary": "宋廷在继续统一南方和处理北方边防时，沿用分掌、调兵和外任并行的框架。",
-        "narrative": "宋廷继续任用殿前司、侍卫司将领和地方军队作战，皇帝与枢密院掌握调兵和任免，三衙负责禁军日常统领；各地将领奉诏出征，战后再按中央命令调换驻地或职务。",
-        "places": [
-          "开封",
-          "南方战场",
-          "北方边防"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001352,
-            "personName": "赵匡胤",
-            "role": "宋太祖",
-            "action": "在军制重组后继续组织统一战争。",
-            "result": "新军政框架进入实际战争检验。",
-            "personSlug": "zhao-kuangyin"
-          }
-        ],
-        "consequence": "殿前司、侍卫司将领继续负责作战，皇帝和枢密院掌握调兵、任免，地方主帅不再长期控制同一支禁军。",
-        "evidence": [
-          {
-            "title": "《宋史》卷一 · 太祖本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷001"
-          },
-          {
-            "title": "《宋史纪事本末》卷二 · 收兵权",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷02"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "后世将宋代军制的全部问题归因于一次收兵权，属于过度简化。"
-        ],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000166
-      }
-    ],
-    "processId": 6000026
-  },
-  "song-0979-northern-han": {
-    "eventId": 3001058,
-    "title": "北汉降宋：太原围城与河东接收",
-    "span": "太平兴国四年（979）",
-    "overview": "宋太宗集中兵力围攻太原，并在外围阻断辽援；刘继元出降后，宋廷接收河东，随后另行进攻幽州。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-0979-northern-han-01",
-        "parentEventId": 3001058,
-        "sequence": 1,
-        "phase": "北汉孤立",
-        "date": "976—978年",
-        "title": "南方统一后北汉被孤立",
-        "summary": "宋朝已经取得南方主要政权，北汉成为中原割据格局中最后的主要政权。",
-        "narrative": "北汉依托太原地形、河东军队和辽援延续。南唐等南方政权灭亡后，北汉难以依靠其他中原割据力量牵制宋军，宋廷能够把更多资源集中到太原方向。",
-        "places": [
-          "太原",
-          "河东",
-          "江南"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001353,
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "把统一战略重心转向北汉。",
-            "result": "宋廷形成集中围攻太原的政治和军事条件。",
-            "personSlug": "zhao-guangyi"
-          },
-          {
-            "personId": 7001351,
-            "personName": "刘继元",
-            "role": "北汉末帝",
-            "action": "依托太原和辽援维持政权。",
-            "result": "北汉继续存在但战略纵深缩小。",
-            "personSlug": "liu-jiyuan"
-          }
-        ],
-        "consequence": "北汉的孤立是围城前提。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四 · 太宗本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
-          },
-          {
-            "title": "《宋史纪事本末》卷十二 · 平北汉",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 976,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 978,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000167
-      },
-      {
-        "id": "song-0979-northern-han-02",
-        "parentEventId": 3001058,
-        "sequence": 2,
-        "phase": "北汉孤立",
-        "date": "979年正月—春",
-        "title": "宋军部署围城与阻援",
-        "summary": "宋太宗调集诸军和军储，形成围攻太原、外围阻截辽援的部署。",
-        "narrative": "宋军的目标同时控制外围道路、粮运和辽军可能进入的方向。围城与阻援结合，逐步压缩北汉守军的选择。",
-        "places": [
-          "太原",
-          "石岭关",
-          "河东"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001353,
-            "personName": "赵光义",
-            "role": "宋太宗、围城决策者",
-            "action": "调集诸军并安排太原外围阻援。",
-            "result": "北汉难以通过外部援军打破围城。",
-            "personSlug": "zhao-guangyi"
-          }
-        ],
-        "consequence": "宋军的集中和阻援构成北汉最终出降的直接军事条件。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四 · 太宗本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
-          },
-          {
-            "title": "《宋史纪事本末》卷十二 · 平北汉",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 979,
-            "month": 1,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000168
-      },
-      {
-        "id": "song-0979-northern-han-03",
-        "parentEventId": 3001058,
-        "sequence": 3,
-        "phase": "围城与阻援",
-        "date": "979年春",
-        "title": "太原长期受围",
-        "summary": "宋军压缩太原城外空间，北汉守军和城内资源持续消耗。",
-        "narrative": "宋军在太原城外维持营垒、粮运和攻城器械，并控制汾河沿线道路；刘继元组织守军据城防御，城内粮食与军用物资在持续围困中减少，辽军援救未能解除围城。",
-        "places": [
-          "太原",
-          "汾河",
-          "河东"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001351,
-            "personName": "刘继元",
-            "role": "北汉末帝",
-            "action": "在太原城中维持守城和政权运作。",
-            "result": "城内补给和继续抵抗的条件逐步下降。",
-            "personSlug": "liu-jiyuan"
-          },
-          {
-            "personId": 7001353,
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "持续推进围城而未立即转向其他战场。",
-            "result": "太原被置于宋军主攻范围内。",
-            "personSlug": "zhao-guangyi"
-          }
-        ],
-        "consequence": "围城持续消耗北汉守军和城内物资，辽军援救未能解除太原之围。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四 · 太宗本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
-          },
-          {
-            "title": "《宋史纪事本末》卷十二 · 平北汉",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "太原守城持续时间、攻城细节和伤亡数字在不同记载中有差异。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 979,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000169
-      },
-      {
-        "id": "song-0979-northern-han-04",
-        "parentEventId": 3001058,
-        "sequence": 4,
-        "phase": "围城与阻援",
-        "date": "979年春夏",
-        "title": "辽援受阻，北汉外部通道关闭",
-        "summary": "宋军在太原外围应对辽军可能的援救，使北汉无法恢复稳定补给。",
-        "narrative": "辽援是北汉长期存在的重要条件。宋军把围城与阻援放在同一战区处理，北汉既不能等到可靠的外援，也难以从太原向外组织反攻。",
-        "places": [
-          "太原",
-          "石岭关",
-          "辽宋边境"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001353,
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "部署外围军队牵制或阻断辽援。",
-            "result": "北汉依赖外援的战略选择失效。",
-            "personSlug": "zhao-guangyi"
-          },
-          {
-            "personId": 7001351,
-            "personName": "刘继元",
-            "role": "北汉末帝",
-            "action": "在辽援未能解除围城的情况下继续守城。",
-            "result": "出降成为现实政治选项。",
-            "personSlug": "liu-jiyuan"
-          }
-        ],
-        "consequence": "北汉出降前的关键变化是外部支持不能转化为解围行动。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四 · 太宗本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
-          },
-          {
-            "title": "《宋史纪事本末》卷十二 · 平北汉",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 979,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000170
-      },
-      {
-        "id": "song-0979-northern-han-05",
-        "parentEventId": 3001058,
-        "sequence": 5,
-        "phase": "出降与河东接收",
-        "date": "太平兴国四年五月",
-        "title": "刘继元出降，北汉政权终结",
-        "summary": "刘继元向宋军出降，北汉作为独立政权结束。",
-        "narrative": "太平兴国四年五月，太原长期受围、辽援未能入城，刘继元率北汉官属向宋军出降。赵光义接受降表，命宋军进入太原，接收北汉宫府、城门和军队。",
-        "places": [
-          "太原"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001351,
-            "personName": "刘继元",
-            "role": "北汉末帝",
-            "action": "向宋军出降。",
-            "result": "北汉皇统和太原独立政权终止。",
-            "personSlug": "liu-jiyuan"
-          },
-          {
-            "personId": 7001353,
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "接受刘继元出降并接收太原。",
-            "result": "宋廷取得河东中枢和北汉官署。",
-            "personSlug": "zhao-guangyi"
-          }
-        ],
-        "consequence": "五代十国主要割据政权收束，但宋辽边界问题仍然存在。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四 · 太宗本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
-          },
-          {
-            "title": "《宋史纪事本末》卷十二 · 平北汉",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "“五代十国结束于960或979”取决于分期口径。"
-        ],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000171
-      },
-      {
-        "id": "song-0979-northern-han-06",
-        "parentEventId": 3001058,
-        "sequence": 6,
-        "phase": "出降与河东接收",
-        "date": "979年五月以后",
-        "title": "河东州县和军政资源转入宋朝",
-        "summary": "宋廷接管太原、河东州县、军队和城防，安置刘继元及北汉旧臣。",
-        "narrative": "刘继元出降后，宋军接管太原城防、府库和北汉军队，宋廷任命官员管理河东州县，并把刘继元及部分北汉旧臣迁往开封安置。北汉宗室不再保有独立军政权力。",
-        "places": [
-          "太原",
-          "河东州县"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001353,
-            "personName": "赵光义",
-            "role": "宋太宗",
-            "action": "安排河东州县和军政系统接收。",
-            "result": "北汉领地进入宋朝行政体系。",
-            "personSlug": "zhao-guangyi"
-          },
-          {
-            "personId": 7001351,
-            "personName": "刘继元",
-            "role": "降宋旧主",
-            "action": "接受宋廷安置。",
-            "result": "北汉宗室不再拥有独立政治权力。",
-            "personSlug": "liu-jiyuan"
-          }
-        ],
-        "consequence": "宋廷接管太原及河东州县、军队和城防，安置刘继元与北汉旧臣；随后宋军转向幽州。",
-        "evidence": [
-          {
-            "title": "《宋史》卷四 · 太宗本纪一",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷004"
-          },
-          {
-            "title": "《宋史纪事本末》卷十二 · 平北汉",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷12"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000172
-      }
-    ],
-    "processId": 6000027
-  },
-  "song-1004-chanyuan": {
-    "eventId": 3001064,
-    "title": "澶渊议和：南下军事压力转为盟誓关系",
-    "span": "景德元年十二月—景德二年正月（1004—1005）",
-    "overview": "辽军南下至澶州附近，宋真宗亲临前线，双方经过使者往返形成包含岁币与撤军安排的盟誓；其后宋辽进入长期交往，但边界争议并未消失。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-1004-chanyuan-01",
-        "parentEventId": 3001064,
-        "sequence": 1,
-        "phase": "辽军南下",
-        "date": "1004年秋",
-        "title": "辽军南下突破部分边境",
-        "summary": "辽军绕过部分堡寨南进，逼近黄河和澶州。",
-        "narrative": "辽军的推进把原本分散的边境冲突转成对宋都城和黄河防线的直接压力。宋廷需要在迁都、守御和议和之间作出选择，边境军事行动成为中枢决策的中心。",
-        "places": [
-          "燕云",
-          "河北",
-          "澶州"
-        ],
-        "actorActions": [],
-        "consequence": "辽军深入造成谈判压力。",
-        "evidence": [
-          {
-            "title": "《宋史》卷七 · 真宗本纪",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
-          },
-          {
-            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1004,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000173
-      },
-      {
-        "id": "song-1004-chanyuan-02",
-        "parentEventId": 3001064,
-        "sequence": 2,
-        "phase": "辽军南下",
-        "date": "1004年冬",
-        "title": "宋廷讨论迁都与迎战",
-        "summary": "宋廷内部出现南迁避战与继续守御两种方案。",
-        "narrative": "辽军逼近黄河后，部分臣僚在开封讨论迁都，寇准等人主张宋真宗前往澶州；宋真宗决定北上，朝廷随即安排车驾、宿卫、粮运和澶州前线的接应。",
-        "places": [
-          "开封",
-          "澶州"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001451,
-            "personName": "寇准",
-            "role": "枢密与宰相、主战决策参与者",
-            "action": "反对仓促南迁并推动真宗到澶州。",
-            "result": "宋廷保留在黄河防线迎战和谈判的政治姿态。",
-            "personSlug": "kou-zhun"
-          }
-        ],
-        "consequence": "宋真宗决定前往澶州后，宿卫、粮运和前线接应随车驾北上。",
-        "evidence": [
-          {
-            "title": "《宋史》卷七 · 真宗本纪",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
-          },
-          {
-            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "迁都讨论的参与者和表述有多种记载，不能用后世单一英雄叙事覆盖。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1004,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000174
-      },
-      {
-        "id": "song-1004-chanyuan-03",
-        "parentEventId": 3001064,
-        "sequence": 3,
-        "phase": "亲征与议和",
-        "date": "景德元年十二月",
-        "title": "真宗抵达澶州",
-        "summary": "宋真宗渡河抵达澶州，宋军继续依托城防和黄河组织抵抗。",
-        "narrative": "宋真宗渡过黄河抵达澶州，登城巡视守军。开封朝廷没有迁都，宋军继续依托澶州城防和黄河布置抵抗；宋辽使者在两军对峙期间开始往返交涉。",
-        "places": [
-          "澶州",
-          "黄河"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001451,
-            "personName": "寇准",
-            "role": "前线决策参与者",
-            "action": "协助维持皇帝亲征与守御方案。",
-            "result": "宋廷在谈判中避免立即接受单方面退让。",
-            "personSlug": "kou-zhun"
-          }
-        ],
-        "consequence": "亲征是谈判条件的一部分。",
-        "evidence": [
-          {
-            "title": "《宋史》卷七 · 真宗本纪",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
-          },
-          {
-            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000175
-      },
-      {
-        "id": "song-1004-chanyuan-04",
-        "parentEventId": 3001064,
-        "sequence": 4,
-        "phase": "亲征与议和",
-        "date": "景德元年十二月",
-        "title": "宋辽使者开始往返",
-        "summary": "双方在军事对峙仍未完全结束时，通过使者交换停战和边界条件。",
-        "narrative": "宋廷和辽军都面对继续进攻的成本：辽军深入后补给线拉长，宋朝则希望停止边境战争。使者往返把战场压力转成关于岁币、边界和双方称谓的谈判。",
-        "places": [
-          "澶州",
-          "黄河",
-          "辽宋边境"
-        ],
-        "actorActions": [],
-        "consequence": "盟誓形成于军事压力和双方成本共同作用，而非单方面馈赠。",
-        "evidence": [
-          {
-            "title": "《宋史》卷七 · 真宗本纪",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
-          },
-          {
-            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "具体条款的形成顺序和使者姓名在不同材料中有异文。"
-        ],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000176
-      },
-      {
-        "id": "song-1004-chanyuan-05",
-        "parentEventId": 3001064,
-        "sequence": 5,
-        "phase": "盟誓执行",
-        "date": "景德元年末",
-        "title": "岁币与盟誓条款确定",
-        "summary": "宋辽约定岁输银绢等安排，并确认停战、使节与边界关系。",
-        "narrative": "盟誓把一次战役危机转化为可持续执行的财政和外交制度。岁币是条款的一部分；它与宋辽边境名分、贸易和撤军安排一起构成交换。",
-        "places": [
-          "澶州",
-          "宋辽边境"
-        ],
-        "actorActions": [],
-        "consequence": "停战和关系制度化。",
-        "evidence": [
-          {
-            "title": "《宋史》卷七 · 真宗本纪",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
-          },
-          {
-            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "“岁币”数量、交付时间及双方称谓在不同史料中存在细节差异。"
-        ],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000177
-      },
-      {
-        "id": "song-1004-chanyuan-06",
-        "parentEventId": 3001064,
-        "sequence": 6,
-        "phase": "盟誓执行",
-        "date": "景德二年正月以后",
-        "title": "撤军与官方交往执行",
-        "summary": "辽军撤离，宋辽恢复使节、边贸和定期交往。",
-        "narrative": "盟誓需要通过撤军、交换文书和使节往来落地。澶州危机暂时结束，但燕云归属和边境堡寨问题没有在一纸盟誓中消失；此后仍有摩擦，只是总体战争频率下降。",
-        "places": [
-          "澶州",
-          "黄河",
-          "宋辽边境"
-        ],
-        "actorActions": [],
-        "consequence": "盟誓执行后辽军撤离，宋辽恢复使节和边贸，边境总体战争频率下降。",
-        "evidence": [
-          {
-            "title": "《宋史》卷七 · 真宗本纪",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷007"
-          },
-          {
-            "title": "《宋史纪事本末》卷二十一 · 契丹盟好",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷21"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷十五 · 亲征契丹",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷015"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000178
-      }
-    ],
-    "processId": 6000028
-  },
-  "song-1069-reforms": {
-    "eventId": 3001076,
-    "title": "王安石变法：制度设计、地方执行与政策反复",
-    "span": "熙宁二年—元丰八年（1069—1085）",
-    "overview": "宋神宗支持王安石设制置三司条例司，青苗、免役、均输、保甲等新法陆续实施；改革改变国家介入财政、役法和基层组织的方式，也引发持续的官僚争论与政策反复。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-1069-reforms-01",
-        "parentEventId": 3001076,
-        "sequence": 1,
-        "phase": "改革议程",
-        "date": "1060年代",
-        "title": "边防与财政压力进入改革议程",
-        "summary": "西夏战争、财政支出和役法、选官问题使国家调度能力受到讨论。",
-        "narrative": "熙宁变法并非在没有问题的环境中突然提出。边防支出、官僚考课、差役负担和政府财政调度等问题互相交织，宋神宗希望通过制度调整提高国家可支配能力。",
-        "places": [
-          "开封",
-          "西北边地",
-          "北宋州县"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "参知政事、改革主持者",
-            "action": "提出通过制度重整解决国家调度问题的方向。",
-            "result": "具体新法设计进入中枢议程。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "背景是多个行政问题的叠加，不能用“富国强兵”四字替代具体政策。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三百二十七 · 王安石传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
-          },
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000179
-      },
-      {
-        "id": "song-1069-reforms-02",
-        "parentEventId": 3001076,
-        "sequence": 2,
-        "phase": "改革议程",
-        "date": "熙宁二年（1069）",
-        "title": "制置三司条例司设立",
-        "summary": "宋神宗任命王安石并设制置三司条例司，改革进入专门设计和推动机构。",
-        "narrative": "制置三司条例司设立后，王安石在该机构组织官员拟定财政、役法等新法；法令经宋神宗批准后交由州县和转运机构执行，相关政务由零散奏议转入持续的机构运作。",
-        "places": [
-          "开封",
-          "制置三司条例司"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "参知政事、改革主持者",
-            "action": "在条例司组织政策设计和官员配置。",
-            "result": "改革从政治主张转为可执行法令。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "机构设置是改革过程节点。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三百二十七 · 王安石传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
-          },
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1069,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000180
-      },
-      {
-        "id": "song-1069-reforms-03",
-        "parentEventId": 3001076,
-        "sequence": 3,
-        "phase": "新法推行",
-        "date": "1069—1071年",
-        "title": "青苗等财政法令陆续推行",
-        "summary": "青苗、均输和市易等法令改变政府借贷、采购与市场介入方式。",
-        "narrative": "不同新法针对不同行政问题：青苗涉及官府借贷和农户资金，均输、市易涉及采购、转运和市场。它们需要地方官按规定执行，因此实际效果会随地区、资金和官员操作而变化。",
-        "places": [
-          "开封",
-          "北宋州县",
-          "各路转运机构"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "变法主持者",
-            "action": "推动青苗、均输、市易等法令进入州县执行。",
-            "result": "国家对信贷、采购和市场的直接介入增加。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "政策目标和地方执行不能混为一谈，数据应记录执行差异而非只写中央意图。",
-        "evidence": [
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          },
-          {
-            "title": "《宋史》卷三百二十七 · 王安石传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "青苗法利息、强制借贷和民间负担的实际情况在不同地区并不相同。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1069,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1071,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000181
-      },
-      {
-        "id": "song-1069-reforms-04",
-        "parentEventId": 3001076,
-        "sequence": 4,
-        "phase": "新法推行",
-        "date": "1070—1073年",
-        "title": "免役与保甲改变基层组织",
-        "summary": "免役法和保甲等措施陆续推行，差役、基层治安和军事动员关系发生变化。",
-        "narrative": "免役法试图以钱代役并重组地方负担，保甲则把基层编制与治安、训练和动员联系起来。两者都要求州县核定户等、收取费用或组织乡村，因此实施效果取决于地方行政能力。",
-        "places": [
-          "北宋州县",
-          "乡村基层"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "变法主持者",
-            "action": "推动免役、保甲等法令进入地方治理。",
-            "result": "役法和基层组织不再完全沿用旧有安排。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "基层法令的结果。",
-        "evidence": [
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "免役、保甲对不同户等和地区的影响存在差别。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1070,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1073,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000182
-      },
-      {
-        "id": "song-1069-reforms-05",
-        "parentEventId": 3001076,
-        "sequence": 5,
-        "phase": "政策反复与争论",
-        "date": "1070年代前期",
-        "title": "反对意见与官僚阵营形成",
-        "summary": "反对者从财政负担、法度程序、地方执行和政治联盟等方面批评新法。",
-        "narrative": "新法在执行中产生的信息和利益变化，推动官僚争论从单一法令转为对皇帝授权、任用方式和国家介入边界的争论。支持与反对阵营内部也并非始终同质。",
-        "places": [
-          "开封",
-          "北宋州县"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "变法主持者",
-            "action": "为新法辩护并调整反对官员的任用。",
-            "result": "改革与人事安排进一步绑定。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "党争并非单独的后世标签，而是政策、程序和人事冲突的叠加结果。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三百二十七 · 王安石传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
-          },
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "“新党”“旧党”内部立场会随法令和年份变化。"
-        ],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000183
-      },
-      {
-        "id": "song-1069-reforms-06",
-        "parentEventId": 3001076,
-        "sequence": 6,
-        "phase": "政策反复与争论",
-        "date": "熙宁七年—九年（1074—1076）",
-        "title": "王安石两度罢相，政策出现调整",
-        "summary": "王安石因政治压力和政策争论离开中枢，神宗仍保留部分新法并调整执行。",
-        "narrative": "改革没有在王安石离开时立即全部停止。神宗继续在财政、军政和人事之间作出选择，部分法令保留、修订或转换执行方式。",
-        "places": [
-          "开封",
-          "江宁"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "宰相、改革主持者",
-            "action": "两度离开中枢并退居江宁。",
-            "result": "新法继续存在，但失去原有主持者的直接推动。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "王安石罢相后，宋神宗继续保留并调整部分新法。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三百二十七 · 王安石传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
-          },
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1074,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1076,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000184
-      },
-      {
-        "id": "song-1069-reforms-07",
-        "parentEventId": 3001076,
-        "sequence": 7,
-        "phase": "政策反复与争论",
-        "date": "1085年",
-        "title": "神宗去世，政策授权发生变化",
-        "summary": "宋神宗去世后，皇位继承和辅政结构改变了新法的政治环境。",
-        "narrative": "改革的执行依赖皇帝支持和中枢联盟。神宗去世后，哲宗年幼、宣仁太后临朝，司马光等人进入政治核心，熙宁、元丰时期的法令被重新检讨。",
-        "places": [
-          "开封",
-          "北宋中枢"
-        ],
-        "actorActions": [],
-        "consequence": "神宗去世是政策环境转折。",
-        "evidence": [
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1085,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000185
-      },
-      {
-        "id": "song-1069-reforms-08",
-        "parentEventId": 3001076,
-        "sequence": 8,
-        "phase": "政策反复与争论",
-        "date": "1069年后数十年",
-        "title": "新旧法争论延续为长期政治问题",
-        "summary": "新法的保留、废改和再启用成为北宋后期官僚政治的持续争议。",
-        "narrative": "1085年宋神宗去世后，高太后临朝并起用司马光等人，免役、青苗等法陆续调整；宋哲宗亲政后又起用章惇等人，恢复部分熙宁、元丰法令。相关官员随政策更替而被召还、外放或贬逐。",
-        "places": [
-          "开封",
-          "北宋诸路"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001550,
-            "personName": "王安石",
-            "role": "变法主持者",
-            "action": "以制度改革方案重塑国家治理议程。",
-            "result": "其身后新旧法继续影响官僚人事和政策选择。",
-            "personSlug": "wang-anshi"
-          }
-        ],
-        "consequence": "高太后临朝和哲宗亲政期间，新法多次废改或恢复，官员任免也随之变动。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三百二十七 · 王安石传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史/卷327"
-          },
-          {
-            "title": "《宋史纪事本末》卷三十七 · 王安石变法",
-            "url": "https://zh.wikisource.org/wiki/宋史紀事本末/卷37"
-          },
-          {
-            "title": "《皇宋通鉴长编纪事本末》卷五十九 · 王安石事迹上",
-            "url": "https://zh.wikisource.org/zh-hans/皇宋通鑑長編紀事本末/卷059"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000186
-      }
-    ],
-    "processId": 6000029
-  },
-  "song-1163-longxing": {
-    "eventId": 3001113,
-    "title": "隆兴北伐与和议转向",
-    "span": "隆兴元年—二年（1163—1164）",
-    "overview": "宋孝宗即位后任张浚整军北伐，宋军在符离受挫后转入谈判，隆兴二年形成新的宋金和议；恢复意图、军政约束和外交降阶必须分开记录。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-1163-longxing-01",
-        "parentEventId": 3001113,
-        "sequence": 1,
-        "phase": "传位与整军",
-        "date": "1162年",
-        "title": "高宗传位，孝宗即位",
-        "summary": "赵昚即位后，南宋朝廷出现重新讨论恢复中原的政治期待。",
-        "narrative": "高宗传位改变了最高皇权的年龄、政策表达和用人环境，但南宋既有军队、财政和边防结构没有同步改变。孝宗需要在恢复政治和继承高宗体制之间建立新的平衡。",
-        "places": [
-          "临安",
-          "建康"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001579,
-            "personName": "赵昚",
-            "role": "宋孝宗",
-            "action": "即位并把恢复问题重新放入朝廷议程。",
-            "result": "张浚等恢复派重新获得进入军政中枢的机会。",
-            "personSlug": "zhao-shen"
-          }
-        ],
-        "consequence": "皇帝更替提供政治窗口。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三十五 · 孝宗本纪",
-            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
-          },
-          {
-            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1162,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000187
-      },
-      {
-        "id": "song-1163-longxing-02",
-        "parentEventId": 3001113,
-        "sequence": 2,
-        "phase": "传位与整军",
-        "date": "1162—1163年",
-        "title": "张浚进入江淮军政核心",
-        "summary": "孝宗任张浚都督江淮军马，要求整合两淮军队、粮运和防务。",
-        "narrative": "北伐需要把沿江诸军、地方军镇和中央军令组织为较一致的战区。张浚的任命既是恢复政策的政治信号，也暴露出南宋文臣统军、将领协同和后勤准备的制度难题。",
-        "places": [
-          "建康",
-          "两淮",
-          "长江"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001580,
-            "personName": "张浚",
-            "role": "都督江淮军马",
-            "action": "在建康部署两淮军队和粮运。",
-            "result": "北伐计划获得战区指挥中心，但协同问题尚未解决。",
-            "personSlug": "zhang-jun"
-          },
-          {
-            "personId": 7001579,
-            "personName": "赵昚",
-            "role": "宋孝宗",
-            "action": "授权张浚整军并推动进取。",
-            "result": "恢复政策进入军事准备阶段。",
-            "personSlug": "zhao-shen"
-          }
-        ],
-        "consequence": "整军是战前过程，不能用后来符离结果倒推当时所有准备都无效。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三十五 · 孝宗本纪",
-            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
-          },
-          {
-            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1162,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1163,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000188
-      },
-      {
-        "id": "song-1163-longxing-03",
-        "parentEventId": 3001113,
-        "sequence": 3,
-        "phase": "北伐推进与失利",
-        "date": "隆兴元年（1163）春夏",
-        "title": "宋军向两淮北进",
-        "summary": "宋军以淮河和两淮州县为出发点向北推进，试图改变绍兴和议后的边界态势。",
-        "narrative": "北伐初期需要通过渡淮、接收州县和维持粮道把政治目标转成军事行动。宋军的推进受到金军反应、地形和各路部队协调影响。",
-        "places": [
-          "建康",
-          "两淮",
-          "淮河"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001580,
-            "personName": "张浚",
-            "role": "宋军政统帅",
-            "action": "组织两淮军队向北推进。",
-            "result": "战场从江淮防线前移，宋金再次进入公开战争。",
-            "personSlug": "zhang-jun"
-          },
-          {
-            "personId": 7001579,
-            "personName": "赵昚",
-            "role": "宋孝宗",
-            "action": "支持北进并承担最高决策责任。",
-            "result": "恢复议题获得军事实践。",
-            "personSlug": "zhao-shen"
-          }
-        ],
-        "consequence": "北进带来局部推进，但没有自动形成全面突破。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三十五 · 孝宗本纪",
-            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
-          },
-          {
-            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": 1163,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000189
-      },
-      {
-        "id": "song-1163-longxing-04",
-        "parentEventId": 3001113,
-        "sequence": 4,
-        "phase": "北伐推进与失利",
-        "date": "隆兴元年夏秋",
-        "title": "符离失利，宋军退回淮南",
-        "summary": "宋军在符离方向受挫，军队协同和后勤问题暴露。",
-        "narrative": "符离失利不是单一将领或单一战术的结果。前线部队、指挥关系、粮运和皇帝对进退的要求共同影响战局；失败后宋军需要重新守住淮南，并未继续按原计划深入。",
-        "places": [
-          "符离",
-          "两淮",
-          "淮河"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001580,
-            "personName": "张浚",
-            "role": "都督江淮军马",
-            "action": "承担北伐指挥并在失利后退守。",
-            "result": "北伐计划受挫，张浚政治地位下降。",
-            "personSlug": "zhang-jun"
-          },
-          {
-            "personId": 7001579,
-            "personName": "赵昚",
-            "role": "宋孝宗",
-            "action": "面对前线失利重新评估继续进攻的成本。",
-            "result": "朝廷从军事推进转向停战与谈判。",
-            "personSlug": "zhao-shen"
-          }
-        ],
-        "consequence": "符离使和议成为现实选项，但不能抹去前期局部战斗和军队行动。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三十五 · 孝宗本纪",
-            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
-          },
-          {
-            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "符离失利责任涉及统帅、部队协同、后勤和朝廷命令，不能归咎一人。"
-        ],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000190
-      },
-      {
-        "id": "song-1163-longxing-05",
-        "parentEventId": 3001113,
-        "sequence": 5,
-        "phase": "和议转向",
-        "date": "隆兴元年末",
-        "title": "张浚退居，朝廷转向议和",
-        "summary": "北伐受挫后，张浚退出中枢，宋廷与金朝恢复条款谈判。",
-        "narrative": "失败改变了朝廷内部力量对比。继续北伐可能扩大两淮风险，恢复派需要面对军费、粮运和金军反击能力；谈判成为重新稳定边界和降低战争成本的政策选择。",
-        "places": [
-          "临安",
-          "建康",
-          "两淮"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001580,
-            "personName": "张浚",
-            "role": "前都督江淮军马",
-            "action": "在北伐失利后退居。",
-            "result": "恢复派的直接军政影响下降。",
-            "personSlug": "zhang-jun"
-          },
-          {
-            "personId": 7001579,
-            "personName": "赵昚",
-            "role": "宋孝宗",
-            "action": "把朝廷重心转向议和和边防重整。",
-            "result": "宋金战争进入外交收束阶段。",
-            "personSlug": "zhao-shen"
-          }
-        ],
-        "consequence": "议和是战场和政治双重结果。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三十五 · 孝宗本纪",
-            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
-          },
-          {
-            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
-          }
-        ],
-        "certainty": "confirmed",
-        "disputes": [],
-        "temporal": {
-          "start": {
-            "year": null,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "relative",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000191
-      },
-      {
-        "id": "song-1163-longxing-06",
-        "parentEventId": 3001113,
-        "sequence": 6,
-        "phase": "和议转向",
-        "date": "隆兴二年（1164）",
-        "title": "隆兴和议形成",
-        "summary": "宋金重新议定称谓、岁币和边界关系，南宋停止大规模北进。",
-        "narrative": "隆兴和议调整了绍兴和议以来的部分名分和财政条件，但没有恢复中原，也没有消除边界军事压力。宋廷以较低的名分和财政成本换取长期对峙的稳定框架。",
-        "places": [
-          "临安",
-          "淮河",
-          "宋金边境"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001579,
-            "personName": "赵昚",
-            "role": "宋孝宗",
-            "action": "批准重新议和并接受新的宋金关系安排。",
-            "result": "南宋停止大规模北伐，边防重心回到两淮和长江。",
-            "personSlug": "zhao-shen"
-          },
-          {
-            "personId": 7001580,
-            "personName": "张浚",
-            "role": "恢复派旧任统帅",
-            "action": "在和议形成前后退出主要决策位置。",
-            "result": "军政路线由进取转为长期对峙。",
-            "personSlug": "zhang-jun"
-          }
-        ],
-        "consequence": "隆兴和议重定宋金称谓、岁币与边界关系，南宋停止大规模北进，边境转入长期对峙。",
-        "evidence": [
-          {
-            "title": "《宋史》卷三十五 · 孝宗本纪",
-            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
-          },
-          {
-            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
-          }
-        ],
-        "certainty": "probable",
-        "disputes": [
-          "“改臣称侄”等条款的文本、顺序和评价在宋金材料中存在差异。"
-        ],
-        "temporal": {
-          "start": {
-            "year": 1164,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000192
-      }
-    ],
-    "processId": 6000030
-  },
-  "song-1120-haishang": {
-    "eventId": 3001091,
-    "title": "海上之盟：联金攻辽、燕京接收与联盟破裂",
-    "span": "政和五年—宣和七年（1115—1125）",
-    "overview": "宋金关系从共同敌人出现、海路议盟、两线攻辽、燕京交接争议，逐步转为辽亡后的边界和财物冲突。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "song-sea-01",
-        "phase": "结盟与攻辽",
-        "date": "1115—1118年",
-        "title": "金政权兴起，宋廷重新评估辽朝北部防线",
-        "summary": "完颜阿骨打建立金政权并持续攻辽，赵佶朝廷看到借新兴力量收复燕云的可能，宋辽金三方关系由此重排。",
-        "narrative": "金最初是辽朝边部的反叛力量，连续胜利后才成为能够改变北方格局的政权。赵佶朝廷长期希望改变燕云归属，但宋军自身北进能力有限，因而把金的攻势视为外交机会；双方尚未建立稳定沟通和互信。",
-        "places": [
-          "辽东",
-          "上京",
-          "开封"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001453,
-            "personName": "完颜阿骨打",
-            "role": "金太祖",
-            "action": "整合女真诸部、建立金政权并向辽朝腹地推进。",
-            "result": "金从地方力量转为宋辽都必须重新评估的国家。",
-            "target": "辽朝",
-            "personSlug": "wanyan-aguda"
-          },
-          {
-            "personId": 7001551,
-            "personName": "赵佶",
-            "role": "宋徽宗",
-            "action": "命朝廷了解金的实力和攻辽进展，评估联合行动。",
-            "result": "宋廷开始把收复燕云与联金外交联系起来。",
-            "target": "宋朝决策集团",
-            "personSlug": "zhao-ji"
-          }
-        ],
-        "consequence": "共同攻辽成为可能，但双方对战后边界、实力和义务尚无共同理解。",
-        "transition": "宋方通过登州等海路派遣使者，避开辽境与金方直接接触。",
-        "disputes": [
-          "金建国初期的战果与宋廷获知信息存在时间差。"
-        ],
-        "parentEventId": 3001091,
-        "sequence": 1,
-        "evidence": [
-          {
-            "title": "《宋史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史"
-          },
-          {
-            "title": "《宋史纪事本末》 · 相关卷",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 1115,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1118,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000193
-      },
-      {
-        "id": "song-sea-02",
-        "phase": "结盟与攻辽",
-        "date": "1118—1120年",
-        "title": "海路使节往返，双方形成共同攻辽框架",
-        "summary": "宋金使者经海路往返，围绕各自进军方向、燕云归属和原有岁币安排交涉，形成联合攻辽的外交框架。",
-        "narrative": "所谓海上之盟来自使节多轮往返。赵佶希望宋军取得燕京等地，完颜阿骨打则要求宋方承担进攻和财物义务；文字约定与双方实际军力之间存在明显落差，联盟从成立起就带有不同预期。",
-        "places": [
-          "登州",
-          "辽东海路",
-          "金廷"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001551,
-            "personName": "赵佶",
-            "role": "宋徽宗",
-            "action": "授权使者经海路与金交涉，提出共同攻辽和燕云安排。",
-            "result": "宋朝正式进入联金制辽的政策路径。",
-            "target": "金廷",
-            "personSlug": "zhao-ji"
-          },
-          {
-            "personId": 7001453,
-            "personName": "完颜阿骨打",
-            "role": "金太祖",
-            "action": "接受与宋合作的框架并继续要求双方分别承担军事义务。",
-            "result": "金获得南面外交缓冲，也保留对战果和地盘的主导权。",
-            "target": "宋使",
-            "personSlug": "wanyan-aguda"
-          }
-        ],
-        "consequence": "宋金从情报接触进入军事合作，但条款能否兑现取决于两军各自战果。",
-        "transition": "金军继续在北方快速推进，宋军则开始从南面进攻燕京方向。",
-        "disputes": [
-          "成约时间、具体条款和使者身份在不同材料中有差异，按多轮交涉表述。"
-        ],
-        "parentEventId": 3001091,
-        "sequence": 2,
-        "evidence": [
-          {
-            "title": "《宋史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史"
-          },
-          {
-            "title": "《宋史纪事本末》 · 相关卷",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 1118,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1120,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000194
-      },
-      {
-        "id": "song-sea-03",
-        "phase": "结盟与攻辽",
-        "date": "1120—1122年",
-        "title": "金军连破辽地，宋军北进未能取得同等战果",
-        "summary": "金军在辽东、上京和中京方向扩大胜势，宋军向燕京推进却受指挥、粮运和辽军抵抗限制，双方实际贡献迅速失衡。",
-        "narrative": "联盟要求两面夹击，但两军并不共享统一指挥。完颜阿骨打率金军不断夺取辽朝核心地区，赵佶调动的宋军却在燕京方向受挫；宋方不得不依赖郭药师等降附力量和后续交涉，战场落差使金方更有能力决定燕云处置。",
-        "places": [
-          "辽上京",
-          "辽中京",
-          "燕京"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001453,
-            "personName": "完颜阿骨打",
-            "role": "金军最高统帅",
-            "action": "持续进攻辽朝核心地区并掌握北方战场主动。",
-            "result": "金方取得大部分实际战果，谈判地位显著提高。",
-            "target": "辽军",
-            "personSlug": "wanyan-aguda"
-          },
-          {
-            "personId": 7001551,
-            "personName": "赵佶",
-            "role": "宋徽宗",
-            "action": "命宋军从南面向燕京进攻，并要求实现盟约中的燕云目标。",
-            "result": "宋军未能独立取得稳定控制，宋廷转而依赖交涉接收。",
-            "target": "宋军与燕京方向",
-            "personSlug": "zhao-ji"
-          }
-        ],
-        "consequence": "共同敌人仍在，但宋金的军事实力和战后预期已明显不对称。",
-        "transition": "辽朝进一步崩溃后，双方围绕燕京由谁攻取、谁驻守和如何移交展开冲突。",
-        "disputes": [],
-        "parentEventId": 3001091,
-        "sequence": 3,
-        "evidence": [
-          {
-            "title": "《宋史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史"
-          },
-          {
-            "title": "《宋史纪事本末》 · 相关卷",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 1120,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1122,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000195
-      },
-      {
-        "id": "song-sea-04",
-        "phase": "接收与裂痕",
-        "date": "1122—1123年",
-        "title": "燕京接收反复，地盘与财物预期开始错位",
-        "summary": "宋方试图接收燕京及燕云地区，金方凭军事控制提出财物和驻军条件；城市、人口和州县并未按最初设想完整移交。",
-        "narrative": "燕京的接收不是在空白地图上划线。金军掌握攻城和交通优势，宋廷则希望通过盟约取得名义与行政控制；双方围绕人口迁移、岁币、租税和具体州县反复交涉，宋军又缺少足以确保交接结果的独立军事力量。",
-        "places": [
-          "燕京",
-          "燕云州县",
-          "白沟"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001551,
-            "personName": "赵佶",
-            "role": "宋徽宗",
-            "action": "要求按联盟预期接收燕京和燕云州县，并安排官员、军队进入。",
-            "result": "宋朝取得部分名义和短期控制，却承担高额交涉与防守成本。",
-            "target": "燕京地区",
-            "personSlug": "zhao-ji"
-          },
-          {
-            "personId": 7001453,
-            "personName": "完颜阿骨打",
-            "role": "金太祖",
-            "action": "依据金军实际战果决定移交范围，并提出财物和边界条件。",
-            "result": "金方保留关键筹码，联盟关系由合作转向相互防范。",
-            "target": "宋廷",
-            "personSlug": "wanyan-aguda"
-          }
-        ],
-        "consequence": "燕京问题未形成双方都认可的稳定边界，联盟内部矛盾公开化。",
-        "transition": "辽朝彻底灭亡后，共同敌人消失，未解决的边界与财物问题直接成为宋金双边冲突。",
-        "disputes": [
-          "人口迁移、财物数额和州县交接先后在材料中差异显著。"
-        ],
-        "parentEventId": 3001091,
-        "sequence": 4,
-        "evidence": [
-          {
-            "title": "《宋史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史"
-          },
-          {
-            "title": "《宋史纪事本末》 · 相关卷",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 1122,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1123,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000196
-      },
-      {
-        "id": "song-sea-05",
-        "phase": "接收与裂痕",
-        "date": "1123—1125年",
-        "title": "辽亡后宋金直接接壤，交涉转为边界竞争",
-        "summary": "辽朝中央瓦解后，宋金不再需要维持共同作战，双方围绕边界、降将、岁币和燕云实际控制继续争执。",
-        "narrative": "共同敌人的消失暴露了联盟原有的结构性矛盾。赵佶朝廷仍希望巩固燕云成果；完颜阿骨打于1123年去世后，金廷在继承中继续评估宋军能力、降将归属和边界承诺。到1125年末，太子赵桓也被迫进入迫近开封的边防危机，双方使者往返越来越像危机管理，而非继续合作。",
-        "places": [
-          "燕山府",
-          "河北",
-          "金廷"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001551,
-            "personName": "赵佶",
-            "role": "宋徽宗",
-            "action": "继续通过使者争取燕云控制并处理降将、边防。",
-            "result": "宋朝被迫在薄弱的新边界上承担防守，外交成本继续上升。",
-            "target": "金廷与燕云官员",
-            "personSlug": "zhao-ji"
-          },
-          {
-            "personId": 7001552,
-            "personName": "赵桓",
-            "role": "皇太子",
-            "action": "在1125年末战争警报迫近时进入储位与边防决策，准备接手危机中的朝廷。",
-            "result": "宋廷的外交争端与皇位交接合并为同一场紧急政治危机。",
-            "target": "宋朝中枢",
-            "personSlug": "zhao-huan"
-          }
-        ],
-        "consequence": "宋金关系失去共同目标，边境军事侦察和政治不信任持续积累。",
-        "transition": "1125年金军决定南下，外交裂痕转成对河北、河东和开封的直接军事行动。",
-        "disputes": [
-          "完颜阿骨打卒于1123年，后续金廷决策不得继续记作其本人行动。",
-          "金方南侵原因包括边界、降将、战略判断等多重因素。"
-        ],
-        "parentEventId": 3001091,
-        "sequence": 5,
-        "evidence": [
-          {
-            "title": "《宋史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史"
-          },
-          {
-            "title": "《宋史纪事本末》 · 相关卷",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 1123,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 1125,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000197
-      },
-      {
-        "id": "song-sea-06",
-        "phase": "联盟破裂",
-        "date": "1125年末",
-        "title": "金军南下，海上合作正式转为宋金战争",
-        "summary": "金廷分路南下，宋朝新接收的北部防线迅速承压；赵佶传位前后的决策把事件直接带入靖康危机。",
-        "narrative": "金军选择河北和河东两路推进，目标已经超出盟约争议。宋朝在燕云和北部边防未建立可长期阻挡金军的军政体系，赵佶朝廷在防守、迁避和议和之间摇摆。",
-        "places": [
-          "河北",
-          "河东",
-          "开封"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001551,
-            "personName": "赵佶",
-            "role": "宋徽宗",
-            "action": "在金军南下时调兵、议和并最终把皇位传给赵桓。",
-            "result": "宋廷进入皇位与边防同时紧急调整的状态。",
-            "target": "北部防线与太子",
-            "personSlug": "zhao-ji"
-          },
-          {
-            "personId": 7001552,
-            "personName": "赵桓",
-            "role": "皇太子、后为宋钦宗",
-            "action": "在战争警报中接受帝位并接管守城、调兵和议和决策。",
-            "result": "新朝廷未完成权力整合就直接进入开封防御危机。",
-            "target": "宋朝中枢",
-            "personSlug": "zhao-huan"
-          }
-        ],
-        "consequence": "宋金合作关系破裂，金军两路南下并开始进攻开封。",
-        "transition": "1125年末金军两路南下，宋廷随即进入开封守御与议和并行的靖康危机。",
-        "disputes": [
-          "金军南下是边界、降将、战略判断等复合因素作用。"
-        ],
-        "parentEventId": 3001091,
-        "sequence": 6,
-        "evidence": [
-          {
-            "title": "《宋史》 · 本纪及相关列传",
-            "url": "https://zh.wikisource.org/zh-hans/宋史"
-          },
-          {
-            "title": "《宋史纪事本末》 · 相关卷",
-            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 1125,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000198
-      }
-    ],
-    "processId": 6000031
-  },
-  "song-1141-shaoxing": {
+  "3001109": {
     "eventId": 3001109,
     "title": "绍兴和议、收兵权与岳飞案：战争转入长期对峙",
     "span": "绍兴十年—十二年（1140—1142）",
@@ -3050,7 +2686,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "song-shaoxing-01",
+        "id": 4000199,
         "phase": "战场与收兵权",
         "date": "1140年夏秋",
         "title": "河南战事提供谈判筹码，但未形成稳定收复",
@@ -3121,10 +2757,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000199
+        "subEventSlug": "song-shaoxing-01"
       },
       {
-        "id": "song-shaoxing-02",
+        "id": 4000200,
         "phase": "战场与收兵权",
         "date": "1141年春夏",
         "title": "高宗重组前线军职，岳飞、韩世忠等失去原有统兵权",
@@ -3193,10 +2829,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000200
+        "subEventSlug": "song-shaoxing-02"
       },
       {
-        "id": "song-shaoxing-03",
+        "id": 4000201,
         "phase": "和议与案件",
         "date": "1141年十一月",
         "title": "宋金确定绍兴和议的边界、岁币与名分安排",
@@ -3267,10 +2903,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000201
+        "subEventSlug": "song-shaoxing-03"
       },
       {
-        "id": "song-shaoxing-04",
+        "id": 4000202,
         "phase": "和议与案件",
         "date": "1141年十一—十二月",
         "title": "岳飞被拘押审讯，军政问题转为政治案件",
@@ -3340,10 +2976,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000202
+        "subEventSlug": "song-shaoxing-04"
       },
       {
-        "id": "song-shaoxing-05",
+        "id": 4000203,
         "phase": "案件与执行",
         "date": "1141年岁末—1142年初",
         "title": "岳飞死亡，主要前线集团被彻底拆解",
@@ -3413,10 +3049,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000203
+        "subEventSlug": "song-shaoxing-05"
       },
       {
-        "id": "song-shaoxing-06",
+        "id": 4000204,
         "phase": "案件与执行",
         "date": "1142年春以后",
         "title": "和议进入长期执行，宋金形成对峙边界",
@@ -3476,9 +3112,381 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000204
+        "subEventSlug": "song-shaoxing-06"
       }
     ],
-    "processId": 6000032
+    "eventSlug": "song-1141-shaoxing",
+    "id": 6000032
+  },
+  "3001113": {
+    "eventId": 3001113,
+    "title": "隆兴北伐与和议转向",
+    "span": "隆兴元年—二年（1163—1164）",
+    "overview": "宋孝宗即位后任张浚整军北伐，宋军在符离受挫后转入谈判，隆兴二年形成新的宋金和议；恢复意图、军政约束和外交降阶必须分开记录。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000187,
+        "parentEventId": 3001113,
+        "sequence": 1,
+        "phase": "传位与整军",
+        "date": "1162年",
+        "title": "高宗传位，孝宗即位",
+        "summary": "赵昚即位后，南宋朝廷出现重新讨论恢复中原的政治期待。",
+        "narrative": "高宗传位改变了最高皇权的年龄、政策表达和用人环境，但南宋既有军队、财政和边防结构没有同步改变。孝宗需要在恢复政治和继承高宗体制之间建立新的平衡。",
+        "places": [
+          "临安",
+          "建康"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001579,
+            "personName": "赵昚",
+            "role": "宋孝宗",
+            "action": "即位并把恢复问题重新放入朝廷议程。",
+            "result": "张浚等恢复派重新获得进入军政中枢的机会。",
+            "personSlug": "zhao-shen"
+          }
+        ],
+        "consequence": "皇帝更替提供政治窗口。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三十五 · 孝宗本纪",
+            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
+          },
+          {
+            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1162,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1163-longxing-01"
+      },
+      {
+        "id": 4000188,
+        "parentEventId": 3001113,
+        "sequence": 2,
+        "phase": "传位与整军",
+        "date": "1162—1163年",
+        "title": "张浚进入江淮军政核心",
+        "summary": "孝宗任张浚都督江淮军马，要求整合两淮军队、粮运和防务。",
+        "narrative": "北伐需要把沿江诸军、地方军镇和中央军令组织为较一致的战区。张浚的任命既是恢复政策的政治信号，也暴露出南宋文臣统军、将领协同和后勤准备的制度难题。",
+        "places": [
+          "建康",
+          "两淮",
+          "长江"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001580,
+            "personName": "张浚",
+            "role": "都督江淮军马",
+            "action": "在建康部署两淮军队和粮运。",
+            "result": "北伐计划获得战区指挥中心，但协同问题尚未解决。",
+            "personSlug": "zhang-jun"
+          },
+          {
+            "personId": 7001579,
+            "personName": "赵昚",
+            "role": "宋孝宗",
+            "action": "授权张浚整军并推动进取。",
+            "result": "恢复政策进入军事准备阶段。",
+            "personSlug": "zhao-shen"
+          }
+        ],
+        "consequence": "整军是战前过程，不能用后来符离结果倒推当时所有准备都无效。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三十五 · 孝宗本纪",
+            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
+          },
+          {
+            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1162,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 1163,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1163-longxing-02"
+      },
+      {
+        "id": 4000189,
+        "parentEventId": 3001113,
+        "sequence": 3,
+        "phase": "北伐推进与失利",
+        "date": "隆兴元年（1163）春夏",
+        "title": "宋军向两淮北进",
+        "summary": "宋军以淮河和两淮州县为出发点向北推进，试图改变绍兴和议后的边界态势。",
+        "narrative": "北伐初期需要通过渡淮、接收州县和维持粮道把政治目标转成军事行动。宋军的推进受到金军反应、地形和各路部队协调影响。",
+        "places": [
+          "建康",
+          "两淮",
+          "淮河"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001580,
+            "personName": "张浚",
+            "role": "宋军政统帅",
+            "action": "组织两淮军队向北推进。",
+            "result": "战场从江淮防线前移，宋金再次进入公开战争。",
+            "personSlug": "zhang-jun"
+          },
+          {
+            "personId": 7001579,
+            "personName": "赵昚",
+            "role": "宋孝宗",
+            "action": "支持北进并承担最高决策责任。",
+            "result": "恢复议题获得军事实践。",
+            "personSlug": "zhao-shen"
+          }
+        ],
+        "consequence": "北进带来局部推进，但没有自动形成全面突破。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三十五 · 孝宗本纪",
+            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
+          },
+          {
+            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": 1163,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1163-longxing-03"
+      },
+      {
+        "id": 4000190,
+        "parentEventId": 3001113,
+        "sequence": 4,
+        "phase": "北伐推进与失利",
+        "date": "隆兴元年夏秋",
+        "title": "符离失利，宋军退回淮南",
+        "summary": "宋军在符离方向受挫，军队协同和后勤问题暴露。",
+        "narrative": "符离失利不是单一将领或单一战术的结果。前线部队、指挥关系、粮运和皇帝对进退的要求共同影响战局；失败后宋军需要重新守住淮南，并未继续按原计划深入。",
+        "places": [
+          "符离",
+          "两淮",
+          "淮河"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001580,
+            "personName": "张浚",
+            "role": "都督江淮军马",
+            "action": "承担北伐指挥并在失利后退守。",
+            "result": "北伐计划受挫，张浚政治地位下降。",
+            "personSlug": "zhang-jun"
+          },
+          {
+            "personId": 7001579,
+            "personName": "赵昚",
+            "role": "宋孝宗",
+            "action": "面对前线失利重新评估继续进攻的成本。",
+            "result": "朝廷从军事推进转向停战与谈判。",
+            "personSlug": "zhao-shen"
+          }
+        ],
+        "consequence": "符离使和议成为现实选项，但不能抹去前期局部战斗和军队行动。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三十五 · 孝宗本纪",
+            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
+          },
+          {
+            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "符离失利责任涉及统帅、部队协同、后勤和朝廷命令，不能归咎一人。"
+        ],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1163-longxing-04"
+      },
+      {
+        "id": 4000191,
+        "parentEventId": 3001113,
+        "sequence": 5,
+        "phase": "和议转向",
+        "date": "隆兴元年末",
+        "title": "张浚退居，朝廷转向议和",
+        "summary": "北伐受挫后，张浚退出中枢，宋廷与金朝恢复条款谈判。",
+        "narrative": "失败改变了朝廷内部力量对比。继续北伐可能扩大两淮风险，恢复派需要面对军费、粮运和金军反击能力；谈判成为重新稳定边界和降低战争成本的政策选择。",
+        "places": [
+          "临安",
+          "建康",
+          "两淮"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001580,
+            "personName": "张浚",
+            "role": "前都督江淮军马",
+            "action": "在北伐失利后退居。",
+            "result": "恢复派的直接军政影响下降。",
+            "personSlug": "zhang-jun"
+          },
+          {
+            "personId": 7001579,
+            "personName": "赵昚",
+            "role": "宋孝宗",
+            "action": "把朝廷重心转向议和和边防重整。",
+            "result": "宋金战争进入外交收束阶段。",
+            "personSlug": "zhao-shen"
+          }
+        ],
+        "consequence": "议和是战场和政治双重结果。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三十五 · 孝宗本纪",
+            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
+          },
+          {
+            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
+          }
+        ],
+        "certainty": "confirmed",
+        "disputes": [],
+        "temporal": {
+          "start": {
+            "year": null,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "relative",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1163-longxing-05"
+      },
+      {
+        "id": 4000192,
+        "parentEventId": 3001113,
+        "sequence": 6,
+        "phase": "和议转向",
+        "date": "隆兴二年（1164）",
+        "title": "隆兴和议形成",
+        "summary": "宋金重新议定称谓、岁币和边界关系，南宋停止大规模北进。",
+        "narrative": "隆兴和议调整了绍兴和议以来的部分名分和财政条件，但没有恢复中原，也没有消除边界军事压力。宋廷以较低的名分和财政成本换取长期对峙的稳定框架。",
+        "places": [
+          "临安",
+          "淮河",
+          "宋金边境"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001579,
+            "personName": "赵昚",
+            "role": "宋孝宗",
+            "action": "批准重新议和并接受新的宋金关系安排。",
+            "result": "南宋停止大规模北伐，边防重心回到两淮和长江。",
+            "personSlug": "zhao-shen"
+          },
+          {
+            "personId": 7001580,
+            "personName": "张浚",
+            "role": "恢复派旧任统帅",
+            "action": "在和议形成前后退出主要决策位置。",
+            "result": "军政路线由进取转为长期对峙。",
+            "personSlug": "zhang-jun"
+          }
+        ],
+        "consequence": "隆兴和议重定宋金称谓、岁币与边界关系，南宋停止大规模北进，边境转入长期对峙。",
+        "evidence": [
+          {
+            "title": "《宋史》卷三十五 · 孝宗本纪",
+            "url": "https://zh.wikisource.org/zh-hant/宋史/卷035"
+          },
+          {
+            "title": "《宋史纪事本末》卷七十七 · 隆兴和议",
+            "url": "https://zh.wikisource.org/zh-hans/宋史紀事本末/卷77"
+          }
+        ],
+        "certainty": "probable",
+        "disputes": [
+          "“改臣称侄”等条款的文本、顺序和评价在宋金材料中存在差异。"
+        ],
+        "temporal": {
+          "start": {
+            "year": 1164,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "song-1163-longxing-06"
+      }
+    ],
+    "eventSlug": "song-1163-longxing",
+    "id": 6000030
   }
 }

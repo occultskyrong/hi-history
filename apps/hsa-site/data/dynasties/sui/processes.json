@@ -1,5 +1,5 @@
 {
-  "sui-0589-unification-chen": {
+  "3000721": {
     "eventId": 3000721,
     "title": "隋灭陈：渡江、攻城与江南州郡接收",
     "span": "开皇八年—十年（588—590）",
@@ -7,7 +7,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "sui-0589-unification-chen-process-01",
+        "id": 4000023,
         "phase": "北方集结与渡江准备",
         "date": "开皇八年（588）",
         "title": "隋廷集结多路军队，确定灭陈方向",
@@ -84,10 +84,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000023
+        "subEventSlug": "sui-0589-unification-chen-process-01"
       },
       {
-        "id": "sui-0589-unification-chen-process-02",
+        "id": 4000024,
         "phase": "渡江与外线突破",
         "date": "开皇九年正月",
         "title": "隋军多路渡江，陈朝外线被分割",
@@ -149,10 +149,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000024
+        "subEventSlug": "sui-0589-unification-chen-process-02"
       },
       {
-        "id": "sui-0589-unification-chen-process-03",
+        "id": 4000025,
         "phase": "建康外围战",
         "date": "开皇九年正月下旬",
         "title": "建康外围交战，陈军溃散，任忠降隋",
@@ -204,10 +204,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000025
+        "subEventSlug": "sui-0589-unification-chen-process-03"
       },
       {
-        "id": "sui-0589-unification-chen-process-04",
+        "id": 4000026,
         "phase": "建康陷落",
         "date": "开皇九年正月—四月（589）",
         "title": "韩擒虎进入建康，陈叔宝被俘北迁",
@@ -285,10 +285,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000026
+        "subEventSlug": "sui-0589-unification-chen-process-04"
       },
       {
-        "id": "sui-0589-unification-chen-process-05",
+        "id": 4000027,
         "phase": "江南接收",
         "date": "589年春—其后数月",
         "title": "江南州郡改受隋廷号令",
@@ -359,10 +359,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000027
+        "subEventSlug": "sui-0589-unification-chen-process-05"
       },
       {
-        "id": "sui-0589-unification-chen-process-06",
+        "id": 4000028,
         "phase": "江南接收",
         "date": "开皇九—十年（589—590）",
         "title": "隋廷接收陈境，平定江南起兵",
@@ -442,12 +442,802 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000028
+        "subEventSlug": "sui-0589-unification-chen-process-06"
       }
     ],
-    "processId": 6000004
+    "eventSlug": "sui-0589-unification-chen",
+    "id": 6000004
   },
-  "sui-0613-yangxuangan": {
+  "3000739": {
+    "eventId": 3000739,
+    "title": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
+    "span": "仁寿四年—大业九年（604—613）",
+    "overview": "604年至613年，隋廷以洛阳为调运枢纽，先后推进通济渠、永济渠和江南河，并把既有河道、仓储、舟楫和劳役组织接入国家运输。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000041,
+        "phase": "规划与通济渠",
+        "date": "仁寿四年—大业二年（604—606）",
+        "title": "洛阳营建东京，同时开通济渠",
+        "summary": "杨广营建东都并把黄河、淮河与江都方向的运输接续列为国家工程，洛阳成为军粮、贡赋和巡幸线路的汇合点。",
+        "narrative": "仁寿四年，杨广即位后到洛阳，下诏在伊、洛一带营建东京。大业元年三月，杨素、杨达、宇文恺受命主持工程，朝廷迁移洛州城内居民，并征调各地富商迁居新都，同时改开通行道路。宫殿工程之外，又在皂涧营建显仁宫，从南方征取木材、石材及园苑所需物品，运往洛阳。\n\n同月，朝廷征发河南、淮北民众开凿通济渠，西段由西苑引谷水、洛水入黄河，东段从板渚引黄河水进入汴、淮水道。东京营建与通济渠开凿同时进行。大业二年正月，东京建成，宇文恺受进位；四月，杨广由伊阙进入东京，在端门临朝并宣布赦免与免租。",
+        "places": [
+          "洛阳",
+          "西苑",
+          "皂涧",
+          "板渚",
+          "伊阙"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "下诏营建东京，迁居民、商人入城，并开通济渠。",
+            "result": "东京在大业二年建成，杨广由伊阙入城。",
+            "personSlug": "yang-guang"
+          },
+          {
+            "personId": 7001012,
+            "personName": "宇文恺",
+            "role": "将作大匠",
+            "action": "奉命与杨素、杨达营建东京。",
+            "result": "工程完成后获进位开府仪同三司。",
+            "personSlug": "yuwen-kai"
+          }
+        ],
+        "consequence": "洛阳被确立为水陆调运中心，下一步必须打通通往淮河的主要河段。",
+        "transition": "枢纽确定后，隋廷立即征发工程力量开凿通济渠，并整治与淮河相接的水路。",
+        "disputes": [],
+        "parentEventId": 3000739,
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《隋書》卷03·炀帝纪上",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
+          },
+          {
+            "title": "《資治通鑑》卷180·仁寿四年、大业元年至二年",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 604,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 606,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-canal-01"
+      },
+      {
+        "id": 4000042,
+        "phase": "规划与通济渠",
+        "date": "605年春夏",
+        "title": "通济渠与邗沟开凿，船队由洛口南行",
+        "summary": "隋廷征发沿线劳役开凿通济渠，并利用汴水等既有水系，使洛阳方向的船运能够进入淮河流域。",
+        "narrative": "大业元年三月，杨广命尚书右丞皇甫议征调河南、淮北诸郡民夫开通济渠。工程西段从洛阳西苑引谷水、洛水到黄河；东段则在板渚引黄河水，经过荥泽进入汴水，再由大梁以东把汴水引入泗水，通到淮河。朝廷同年另发淮南民众开邗沟，使船只由山阳向南到扬子、进入长江。\n\n河渠两旁修筑御道，种植柳树，从长安至江都沿途设置离宫。《资治通鉴》记通济渠、邗沟两项征发分别来自河南淮北和淮南。水道施工之际，王弘、于士澄等又奉命到江南采木，建造龙舟、黄龙船、赤舰、楼船等船只。至八月，王弘派船迎驾，杨广从洛阳漕渠出洛口，登上龙舟，沿新开水路前往江都。",
+        "places": [
+          "洛阳",
+          "板渚",
+          "荥泽",
+          "大梁",
+          "山阳",
+          "扬子",
+          "江都"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "命皇甫议征发民众开通济渠，并遣王弘等赴江南造船。",
+            "result": "八月从洛口登龙舟，沿水路赴江都。",
+            "personSlug": "yang-guang"
+          }
+        ],
+        "consequence": "洛阳至淮河方向可以水运衔接，江都成为更容易到达的南方节点。",
+        "transition": "通济渠投入使用后，隋廷通过巡幸和物资运输检验通道，同时发现黄河以北仍缺少连续水路。",
+        "disputes": [],
+        "parentEventId": 3000739,
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《隋書》卷03·炀帝纪上",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
+          },
+          {
+            "title": "《資治通鑑》卷180·大业元年三月至八月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 605,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": null,
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-canal-02"
+      },
+      {
+        "id": 4000043,
+        "phase": "通航与北伸",
+        "date": "605—606年",
+        "title": "杨广率船队赴江都，次年返东京",
+        "summary": "杨广沿新通道前往江都，沿线开始承担宫廷、军政和粮食运输；河堤、舟船和驿站的实际负担随通航显现。",
+        "narrative": "大业元年八月，杨广从显仁宫出发，先乘小朱航由漕渠到洛口，再登龙舟南下。皇后另乘专舟，后宫、诸王、公主、百官以及随行僧道、外国使者分乘不同船只，朝廷各部门的供奉物品也装船同行。郭衍统前军，李景统后军，随行骑兵沿两岸行进，船队首尾延绵。\n\n船只由征发的挽船人牵引，装载卫军、兵器和帐幕的军船则由士卒自行拉纤。沿途州县按命令准备食物供应，官员依品级乘楼船或其他小舟。杨广到江都后，何稠又奉命制作仪卫、车舆、官服等送来。大业二年三月，杨广离开江都返洛，四月从伊阙入东京，船队与朝廷人员随驾北返。",
+        "places": [
+          "显仁宫",
+          "洛口",
+          "江都",
+          "伊阙",
+          "东京"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "从洛口登龙舟南下，带宫廷、卫军与官署人员赴江都。",
+            "result": "次年三月离开江都，四月入东京。",
+            "personSlug": "yang-guang"
+          }
+        ],
+        "consequence": "通济渠的国家用途得到验证。",
+        "transition": "为把河北军粮和人员直接接入东都体系，隋廷在608年继续开凿永济渠。",
+        "disputes": [],
+        "parentEventId": 3000739,
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《隋書》卷03·炀帝纪上",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
+          },
+          {
+            "title": "《資治通鑑》卷180·大业元年八月至二年四月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 605,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 606,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-canal-03"
+      },
+      {
+        "id": 4000044,
+        "phase": "通航与北伸",
+        "date": "大业四—七年（608—611）",
+        "title": "永济渠通河北，杨广乘舟北赴涿郡",
+        "summary": "隋廷在黄河以北继续开渠和整治河道，把河北粮运、兵员与涿郡方向逐步接入东都交通网络。",
+        "narrative": "大业四年正月乙巳，杨广下诏征调河北诸郡民众开永济渠，引沁水向南接黄河，向北通至涿郡。男性役夫不足，又征用妇女参加。征发人数，《隋书·炀帝纪》记为河北诸郡男女百余万，《资治通鉴》记为五百余万。\n\n大业七年二月，杨广从江都出发，乘龙舟沿通济渠北上，渡黄河进入永济渠。选部、门下、内史、御史四司的官员在前方船只上办理选官，赴选者三千余人，有人一直未获任命，仍须徒步跟随船队数千里，途中出现冻饿死亡。四月，杨广到达涿郡临朔宫，九品以上随行文武官员获分宅安置，来自各地的军队也按诏书到涿郡集结。",
+        "places": [
+          "沁水",
+          "黄河",
+          "永济渠",
+          "涿郡",
+          "临朔宫"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "下诏开永济渠，后来乘龙舟经黄河进入该渠北行。",
+            "result": "大业七年四月到达涿郡临朔宫。",
+            "personSlug": "yang-guang"
+          }
+        ],
+        "consequence": "河北进入运河交通轴，后来东北远征可利用同一征发和运输网络。",
+        "transition": "北方河段接入后，隋廷继续处理江都以南的江南水系，形成另一段独立工程。",
+        "disputes": [
+          "永济渠征发人数，《隋书·炀帝纪》作河北诸郡男女百余万，《资治通鉴》作五百余万。"
+        ],
+        "parentEventId": 3000739,
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《隋書》卷03·炀帝纪上",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业四年正月、七年二月至四月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "contested",
+        "temporal": {
+          "start": {
+            "year": 608,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-canal-04"
+      },
+      {
+        "id": 4000045,
+        "phase": "江南延展与维护",
+        "date": "大业六—七年（610—611）",
+        "title": "江南河与巡幸设施营建，杨广转赴河北",
+        "summary": "隋廷继续疏浚、开凿江都以南河段，使长江下游与江南地区能够更直接进入北方调运体系。",
+        "narrative": "大业六年，杨广下令开凿江南河，北起京口，南到余杭，准备供龙舟通过。《资治通鉴》记河长八百余里、宽十余丈，工程还包括设置驿宫和草顿，作为沿途停驻、供应的设施。朝廷当时计划继续向东巡行会稽，河道与驻跸设施同时列入命令。\n\n同年杨广驻江都，江都宫也在施工，张衡受命督役。张衡此前曾请求减少连年的工程徭役，后来又因缩减江都供奉物品被王世充上奏；杨广将其拘送江都市，最终免官为民，改由王世充领江都宫监。六月，江都太守的官秩被提高至与京尹相同。次年二月，杨广没有继续向会稽进发，而是乘龙舟离开江都，取道通济渠、永济渠前往涿郡。",
+        "places": [
+          "京口",
+          "余杭",
+          "江都",
+          "会稽",
+          "涿郡"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "命开江南河并置驿宫、草顿，安排江都宫施工，处置督役张衡。",
+            "result": "张衡免为平民，王世充领江都宫监；次年杨广从江都北行。",
+            "personSlug": "yang-guang"
+          },
+          {
+            "personId": 7001006,
+            "personName": "王世充",
+            "role": "江都郡丞",
+            "action": "上奏张衡缩减江都供奉物品。",
+            "result": "张衡被免后，受命领江都宫监。",
+            "personSlug": "wang-shichong"
+          }
+        ],
+        "consequence": "分段工程基本接续，隋朝获得跨区域调运能力，同时承担更长河道的维护成本。",
+        "transition": "工程建设转入长期运行，劳役、堤防、粮运和军事调用的实际代价开始持续显现。",
+        "disputes": [],
+        "parentEventId": 3000739,
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《隋書》卷03·炀帝纪上",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业六年、七年",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 610,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-canal-05"
+      },
+      {
+        "id": 4000046,
+        "phase": "江南延展与维护",
+        "date": "大业七—九年（611—613）",
+        "title": "运河转输北征军粮，黎阳督运者起兵",
+        "summary": "新旧河道被持续用于粮运、军队调动和宫廷巡幸，沿线州县需要反复承担清淤、筑堤、舟船与供应。",
+        "narrative": "大业七年，朝廷为出征高句丽征集车辆、船只和军粮，令河南、淮南、江南制造戎车，送往高阳，装载衣甲、帐幕，再由士兵牵挽。同年七月，又征江淮以南民夫、船只，把黎阳仓和洛口仓的米运至涿郡，船队同时载运兵甲及攻城器具。运输人员在水陆道路往返，沿线出现拥塞和大量死亡。\n\n大业八年出征失败后，杨广没有停止北方转运，八月仍命把黎阳、洛阳、太原等仓粮运往望海顿，樊子盖留守涿郡。次年再征高句丽时，杨玄感奉命在黎阳督运，却故意延迟漕船，借粮运征集官吏和劳力，随后据黎阳起兵。来护儿的水军从东莱回师，杨广也从辽东撤回，改派各军进攻杨玄感。",
+        "places": [
+          "高阳",
+          "黎阳",
+          "洛口",
+          "涿郡",
+          "望海顿",
+          "东莱"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "征集车辆、船只和民夫，把仓粮运到涿郡及望海顿。",
+            "result": "粮运延续至次年再征，黎阳督运由杨玄感负责。",
+            "personSlug": "yang-guang"
+          },
+          {
+            "personId": 7001015,
+            "personName": "杨玄感",
+            "role": "礼部尚书",
+            "action": "在黎阳延迟漕船，借督运征集官吏和劳力。",
+            "result": "随后据黎阳起兵。",
+            "personSlug": "yang-xuangan"
+          }
+        ],
+        "consequence": "运河成为隋唐以后交通骨架之一，也成为理解隋朝财政、劳役和军事动员的具体制度条件。",
+        "transition": "下一条因果链将转向东北远征如何依赖这套运输能力，并进一步放大国家征发压力。",
+        "disputes": [],
+        "parentEventId": 3000739,
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《隋書》卷04·炀帝纪下",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业七、八年",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          },
+          {
+            "title": "《資治通鑑》卷182·大业九年",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷182"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-canal-06"
+      }
+    ],
+    "eventSlug": "sui-0605-grand-canal",
+    "id": 6000007
+  },
+  "3000750": {
+    "eventId": 3000750,
+    "title": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
+    "span": "大业七年—九年三月（611—613）",
+    "overview": "这次远征由涿郡长期集结、渡辽、辽东城围攻、水陆别路趋近平壤、萨水方向受挫和全线撤军组成；失败来自补给、指挥和战场抵抗的共同作用。",
+    "granularity": "standard",
+    "subevents": [
+      {
+        "id": 4000047,
+        "phase": "远征动员",
+        "date": "大业七年—八年正月（611—612）",
+        "title": "涿郡集结陆水军与远程粮运",
+        "summary": "杨广在涿郡方向集中多路陆军、水军和补给，准备跨越辽河进攻高句丽；超长距离征发在开战前已经形成巨大协调压力。",
+        "narrative": "大业七年，杨广先乘龙舟到涿郡，命各地军队集中于此。江淮以南的水手、弩手及岭南兵众被征调北上，东莱海口另造战船；河南、淮南、江南制造戎车，把衣甲、帐幕运到高阳，黎阳、洛口诸仓的粮食也用船运至涿郡。军队、运输人员和物资先后抵达，杨广驻临朔宫。\n\n大业八年正月，隋军正式出发，按诏令分左、右各十二军，规定各道最终会集平壤。每军有大将、亚将，骑步兵分团，不同团使用不同颜色旗帜；受降使者另奉诏命，不受大将节制。各军每天依次开拔，四十日后才全部出发。杨广率御营随后推进，并规定军事进退必须先行奏报，诸将不得擅自行动。",
+        "places": [
+          "涿郡",
+          "东莱",
+          "高阳",
+          "黎阳",
+          "洛口",
+          "临朔宫"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "征集水陆军与粮械至涿郡，编定左右各十二军，规定进退先奏。",
+            "result": "大业八年正月起，各军依次出发。",
+            "personSlug": "yang-guang"
+          }
+        ],
+        "consequence": "远征进入跨辽作战阶段，能否迅速攻破辽东城成为后续计划的关键。",
+        "transition": "隋军渡辽后未能立刻解决边城，主力被迫在围城与继续深进之间分配。",
+        "disputes": [],
+        "parentEventId": 3000750,
+        "sequence": 1,
+        "evidence": [
+          {
+            "title": "《隋書》卷04·炀帝纪下",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业七年、八年正月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 611,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 612,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-gaoli-01"
+      },
+      {
+        "id": 4000048,
+        "phase": "辽东围城",
+        "date": "大业八年三月（612）",
+        "title": "初渡辽水受挫，接长浮桥后进围辽东城",
+        "summary": "隋军跨越辽河并围攻辽东城，高句丽守军依城防抵抗；皇帝直接干预受降和攻城程序，使前线难以迅速形成突破。",
+        "narrative": "大业八年三月，隋军抵达辽水，高句丽军守住东岸，阻止渡河。杨广命宇文恺架设三道浮桥，桥体向东推出后，距岸仍差一丈多。麦铁杖自请先锋，与钱士雄、孟金叉等先行接战，士卒涉水登岸时受到高处守军攻击，三将战死，隋军被迫收兵，把浮桥拉回西岸。\n\n杨广追赠麦铁杖爵号，又命少府监何稠接长浮桥，两日完成，诸军才得以连续渡河。隋军在东岸击败守军，乘胜围攻辽东城，即汉代襄平。杨广过河后，带随行的突厥可汗、高昌王观看战场，命卫文升、刘士龙抚慰辽水以东居民，并宣布设置郡县、减免赋役。高句丽各城仍各自坚守，辽东城未被攻下。",
+        "places": [
+          "辽水",
+          "辽东城",
+          "襄平"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "命宇文恺造桥，初渡受挫后令何稠接长浮桥。",
+            "result": "大军渡河，围攻辽东城。",
+            "personSlug": "yang-guang"
+          },
+          {
+            "personId": 7001012,
+            "personName": "宇文恺",
+            "role": "工部尚书",
+            "action": "在辽水西岸架设三道浮桥。",
+            "result": "桥体未及东岸，初次渡河受阻。",
+            "personSlug": "yuwen-kai"
+          }
+        ],
+        "consequence": "主力被辽东诸城牵制，隋廷必须分出水陆别路寻找直接威胁平壤的办法。",
+        "transition": "辽东围攻未决时，水军与九军别路被命令继续向平壤方向推进。",
+        "disputes": [],
+        "parentEventId": 3000750,
+        "sequence": 2,
+        "evidence": [
+          {
+            "title": "《隋書》卷04·炀帝纪下",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业八年三月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 3,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-gaoli-02"
+      },
+      {
+        "id": 4000049,
+        "phase": "辽东围城",
+        "date": "大业八年春—六月（612）",
+        "title": "辽东守军反复请降，九军进至鸭绿水缺粮",
+        "summary": "隋军在多座城防前反复作战，未能建立稳定的前进基地；远离内地的粮运、道路和军令传递逐渐成为实质限制。",
+        "narrative": "隋军围辽东城前，杨广规定各路进攻必须互相通报，军事进退一律奏闻待批，又命高句丽军若请求投降，诸将必须接受，不得纵兵攻杀。辽东守军几次在城将失守时请降，隋将暂停进攻并派人报告；等回复到达，城中已补足守备，再次出兵抵抗，围城因而反复中断。\n\n六月，杨广亲到城南查看，斥责诸将作战不力，随后驻在城西数里的六合城。辽东及附近诸城继续固守。另一方面，宇文述、于仲文等九军从各道向鸭绿水西岸推进，出发时每人除兵器、衣装外，还须携带长时间口粮，负重过多。士卒夜间把粮食埋在帐下，以避开弃粮处斩的命令，军至中途已开始缺粮。",
+        "places": [
+          "辽东城",
+          "六合城",
+          "鸭绿水"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "要求受降、进退都须先奏报，后到辽东城责将并驻六合城。",
+            "result": "守军利用请降间隙修复防御，诸城仍未攻下。",
+            "personSlug": "yang-guang"
+          },
+          {
+            "personId": 7001035,
+            "personName": "宇文述",
+            "role": "扶余道将领",
+            "action": "领一路陆军向鸭绿水推进，部众携带长期口粮和军械。",
+            "result": "因负担过重，有士卒埋弃粮食，沿途出现缺粮。",
+            "personSlug": "corpus-5b87-6587-8ff0"
+          }
+        ],
+        "consequence": "正面主力无法及时到达平壤，别路军将承担脱离主力和补给深入的高风险。",
+        "transition": "隋廷仍命水军和陆上九军向平壤推进，希望绕过迟迟未下的辽东城防。",
+        "disputes": [],
+        "parentEventId": 3000750,
+        "sequence": 3,
+        "evidence": [
+          {
+            "title": "《隋書》卷04·炀帝纪下",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
+          },
+          {
+            "title": "《隋書》卷61·宇文述传",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷61"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业八年三月至六月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-gaoli-03"
+      },
+      {
+        "id": 4000050,
+        "phase": "别路深进",
+        "date": "大业八年六月—七月（612）",
+        "title": "来护儿水军败退，陆路九军深入平壤近郊",
+        "summary": "隋水军由海路接近平壤，陆上别路跨越长距离深入；两路到达、粮食和指挥无法稳定衔接，高句丽得以分别应对。",
+        "narrative": "来护儿率江淮水军由海路驶入浿水，在距平壤六十里处击败高句丽军。副总管周法尚劝他等待陆军会合，来护儿没有接受，选精兵直趋城下。高句丽军佯败，引隋军进入外城，伏兵从空寺等处出击，正在掠取财物的隋军失去队列，来护儿退回船边，靠周法尚整军接应才撤到海浦。\n\n陆路九军已经会于鸭绿水西岸，乙支文德前来隋营表示归降，于仲文想依密诏扣留，慰抚使刘士龙阻止，乙支文德得以返回。宇文述因缺粮主张撤兵，于仲文坚持继续进军，各部遂渡河追击。高句丽军屡战屡退，隋军不断深入，又东渡萨水，在距平壤三十里的山地扎营，仍未同水军会合。",
+        "places": [
+          "浿水",
+          "平壤",
+          "海浦",
+          "鸭绿水",
+          "萨水"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001035,
+            "personName": "宇文述",
+            "role": "隋军将领",
+            "action": "与诸将会于鸭绿水西岸，后随于仲文继续进军。",
+            "result": "九军渡萨水，在距平壤三十里的山地驻营，未与水军会合。",
+            "personSlug": "corpus-5b87-6587-8ff0"
+          }
+        ],
+        "consequence": "别路军无法依赖稳定后方，继续前进的军事收益开始低于粮食和撤退风险。",
+        "transition": "当陆军粮食和队形恶化后，平壤方向行动转为后撤，高句丽军队随即加大追击。",
+        "disputes": [],
+        "parentEventId": 3000750,
+        "sequence": 4,
+        "evidence": [
+          {
+            "title": "《隋書》卷61·宇文述传",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷61"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业八年六月、七月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 6,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-gaoli-04"
+      },
+      {
+        "id": 4000051,
+        "phase": "受挫与撤军",
+        "date": "大业八年七月（612）",
+        "title": "隋军撤退至萨水遭袭，各军溃回辽东",
+        "summary": "深入的陆军在补给不足和协同失败后退向辽东，高句丽军利用渡河与队形变化追击，隋军损失扩大。",
+        "narrative": "九军到平壤附近后，士卒已经疲乏缺粮，乙支文德再次派使者到宇文述营中，表示只要隋军退兵，就奉高句丽王高元到杨广行在朝见。宇文述见平壤城防坚固，难以立即攻下，接受这一说辞，下令撤军。各部排列方阵行进，高句丽军从四周追击，隋军边战边退。\n\n大业八年七月，隋军行至萨水，队伍渡河过半时，后军受到突击，辛世雄战死，各军随即溃散。败兵昼夜急行，退回鸭绿水；王仁恭领后队反击追兵，才使部分军队脱离追击。来护儿听说陆军战败，也带水军撤退。宇文述等回到辽东城，杨广大怒，将其拘押，次日下令班师，各路隋军开始撤出辽东。",
+        "places": [
+          "平壤",
+          "萨水",
+          "鸭绿水",
+          "辽东城"
+        ],
+        "actorActions": [
+          {
+            "personId": 7001035,
+            "personName": "宇文述",
+            "role": "隋军将领",
+            "action": "接受乙支文德提出的退兵朝见条件，领九军撤回。",
+            "result": "萨水渡河时遭袭，各军溃散，回到辽东后被拘。",
+            "personSlug": "corpus-5b87-6587-8ff0"
+          },
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "得知九军战败后拘押宇文述等，下令班师。",
+            "result": "各路隋军撤出辽东。",
+            "personSlug": "yang-guang"
+          }
+        ],
+        "consequence": "水陆别路失去进攻能力，隋军未能形成平壤围攻，整个远征目标落空。",
+        "transition": "别路重创后，杨广只能结束辽东围攻并令各军撤回，但并未放弃再次出兵。",
+        "disputes": [],
+        "parentEventId": 3000750,
+        "sequence": 5,
+        "evidence": [
+          {
+            "title": "《隋書》卷04·炀帝纪下",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
+          },
+          {
+            "title": "《隋書》卷61·宇文述传",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷61"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业八年七月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": 7,
+            "day": null,
+            "leapMonth": false
+          },
+          "end": null,
+          "calendar": "chinese-lunisolar",
+          "precision": "month",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-gaoli-05"
+      },
+      {
+        "id": 4000052,
+        "phase": "受挫与撤军",
+        "date": "大业八年七月—九年三月（612—613）",
+        "title": "隋廷处置败将，次年重新征军出辽东",
+        "summary": "隋军撤回辽西和内地，高句丽没有接受稳定臣服；杨广仍保留再征目标，军役、粮运和国内政治压力继续累积。",
+        "narrative": "大业八年七月，九军败回辽东，杨广下令班师。隋军退回时，所携粮食、器械大部遗失，宇文述、于仲文等被拘押。八月，朝廷仍命黎阳、洛阳、太原诸仓向望海顿运粮，留下樊子盖驻守涿郡。九月，杨广回到东都，十一月将宇文述、于仲文等免为平民，处死慰抚使刘士龙。\n\n各将把失利责任归于于仲文，其他人获释后，于仲文仍被囚，病重才出狱，随后死于家中。次年正月，杨广再次征集天下兵到涿郡，招募骁果，并整修辽东旧城以储粮。二月，朝廷以粮运核算失误不属宇文述本人之罪为由，恢复其官爵；三月，杨广再次赴辽东，留杨侗、樊子盖守洛阳，第二次亲征开始。",
+        "places": [
+          "辽东",
+          "望海顿",
+          "涿郡",
+          "东都"
+        ],
+        "actorActions": [
+          {
+            "personId": 7000914,
+            "personName": "杨广",
+            "role": "隋炀帝",
+            "action": "撤军后处置败将，仍令转运仓粮；次年再次征军，恢复宇文述官爵。",
+            "result": "大业九年三月又赴辽东。",
+            "personSlug": "yang-guang"
+          },
+          {
+            "personId": 7001035,
+            "personName": "宇文述",
+            "role": "隋军将领",
+            "action": "败回后被拘，免为平民，次年获复官爵。",
+            "result": "重新参与第二次亲征的军队部署。",
+            "personSlug": "corpus-5b87-6587-8ff0"
+          }
+        ],
+        "consequence": "第一次大规模远征失败，战争成本与国内兵力空虚成为613年危机的直接背景。",
+        "transition": "下一阶段是隋廷再次集结时杨玄感起兵，远征和内乱开始互相放大。",
+        "disputes": [],
+        "parentEventId": 3000750,
+        "sequence": 6,
+        "evidence": [
+          {
+            "title": "《隋書》卷04·炀帝纪下",
+            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
+          },
+          {
+            "title": "《資治通鑑》卷181·大业八年七月至十一月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
+          },
+          {
+            "title": "《資治通鑑》卷182·大业九年正月至三月",
+            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷182"
+          }
+        ],
+        "certainty": "confirmed",
+        "temporal": {
+          "start": {
+            "year": 612,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "end": {
+            "year": 613,
+            "month": null,
+            "day": null,
+            "leapMonth": null
+          },
+          "calendar": "unknown",
+          "precision": "year",
+          "certainty": "confirmed"
+        },
+        "afterEventIds": [],
+        "subEventSlug": "sui-gaoli-06"
+      }
+    ],
+    "eventSlug": "sui-0612-gaoli-first",
+    "id": 6000008
+  },
+  "3000752": {
     "eventId": 3000752,
     "title": "杨玄感起兵：远征空隙中的黎阳—洛阳攻防",
     "span": "大业九年（613）",
@@ -455,7 +1245,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "sui-0613-yangxuangan-process-01",
+        "id": 4000029,
         "phase": "远征空隙与起兵",
         "date": "大业九年六月（613）",
         "title": "杨玄感延迟漕运，在黎阳起兵",
@@ -522,10 +1312,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000029
+        "subEventSlug": "sui-0613-yangxuangan-process-01"
       },
       {
-        "id": "sui-0613-yangxuangan-process-02",
+        "id": 4000030,
         "phase": "进逼洛阳",
         "date": "大业九年六月（613）",
         "title": "杨玄感选择攻洛阳，渡河击败出城军",
@@ -587,10 +1377,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000030
+        "subEventSlug": "sui-0613-yangxuangan-process-02"
       },
       {
-        "id": "sui-0613-yangxuangan-process-03",
+        "id": 4000031,
         "phase": "进逼洛阳",
         "date": "大业九年六月—七月（613）",
         "title": "樊子盖守洛阳，卫文升援军转战邙山",
@@ -651,10 +1441,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000031
+        "subEventSlug": "sui-0613-yangxuangan-process-03"
       },
       {
-        "id": "sui-0613-yangxuangan-process-04",
+        "id": 4000032,
         "phase": "隋军回师",
         "date": "大业九年六月—七月（613）",
         "title": "杨广撤回辽东诸军，调兵援洛阳",
@@ -735,10 +1525,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000032
+        "subEventSlug": "sui-0613-yangxuangan-process-04"
       },
       {
-        "id": "sui-0613-yangxuangan-process-05",
+        "id": 4000033,
         "phase": "败退与终局",
         "date": "大业九年七月—八月（613）",
         "title": "杨玄感西撤，停攻弘农后被追军击溃",
@@ -811,10 +1601,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000033
+        "subEventSlug": "sui-0613-yangxuangan-process-05"
       },
       {
-        "id": "sui-0613-yangxuangan-process-06",
+        "id": 4000034,
         "phase": "败退与终局",
         "date": "大业九年八月—十二月（613）",
         "title": "杨玄感命弟杀己，隋廷追捕与处决党与",
@@ -888,12 +1678,13 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000034
+        "subEventSlug": "sui-0613-yangxuangan-process-06"
       }
     ],
-    "processId": 6000005
+    "eventSlug": "sui-0613-yangxuangan",
+    "id": 6000005
   },
-  "sui-0618-jiangdu-coup": {
+  "3000756": {
     "eventId": 3000756,
     "title": "江都政变：禁军离心与隋炀帝之死",
     "span": "大业十二年—十四年九月（616—618）",
@@ -901,7 +1692,7 @@
     "granularity": "standard",
     "subevents": [
       {
-        "id": "sui-0618-jiangdu-coup-process-01",
+        "id": 4000035,
         "phase": "江都滞留与军心变化",
         "date": "大业十二—十四年（616—618）初",
         "title": "杨广留江都，骁果逃亡与将领结谋",
@@ -961,10 +1752,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000035
+        "subEventSlug": "sui-0618-jiangdu-coup-process-01"
       },
       {
-        "id": "sui-0618-jiangdu-coup-process-02",
+        "id": 4000036,
         "phase": "密谋与宫城控制",
         "date": "大业十四年三月（618）",
         "title": "司马德戡等约定起兵，宇文化及接受推举",
@@ -1014,10 +1805,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000036
+        "subEventSlug": "sui-0618-jiangdu-coup-process-02"
       },
       {
-        "id": "sui-0618-jiangdu-coup-process-03",
+        "id": 4000037,
         "phase": "密谋与宫城控制",
         "date": "大业十四年三月",
         "title": "叛军替换宫门守卫，杨广被拘西阁",
@@ -1069,10 +1860,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000037
+        "subEventSlug": "sui-0618-jiangdu-coup-process-03"
       },
       {
-        "id": "sui-0618-jiangdu-coup-process-04",
+        "id": 4000038,
         "phase": "皇帝遇害",
         "date": "618年三月",
         "title": "杨广被缢杀，叛军拥立杨浩",
@@ -1130,10 +1921,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000038
+        "subEventSlug": "sui-0618-jiangdu-coup-process-04"
       },
       {
-        "id": "sui-0618-jiangdu-coup-process-05",
+        "id": 4000039,
         "phase": "皇帝遇害",
         "date": "618年三月—春末",
         "title": "江都军夺舟北行，宇文化及杀司马德戡",
@@ -1184,10 +1975,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000039
+        "subEventSlug": "sui-0618-jiangdu-coup-process-05"
       },
       {
-        "id": "sui-0618-jiangdu-coup-process-06",
+        "id": 4000040,
         "phase": "皇帝遇害",
         "date": "618年五月—九月",
         "title": "长安禅唐、洛阳立隋帝，宇文化及改号许",
@@ -1263,796 +2054,10 @@
           "certainty": "confirmed"
         },
         "afterEventIds": [],
-        "subEventId": 4000040
+        "subEventSlug": "sui-0618-jiangdu-coup-process-06"
       }
     ],
-    "processId": 6000006
-  },
-  "sui-0605-grand-canal": {
-    "eventId": 3000739,
-    "title": "隋代运河工程：洛阳枢纽、分段开渠与持续维护",
-    "span": "仁寿四年—大业九年（604—613）",
-    "overview": "604年至613年，隋廷以洛阳为调运枢纽，先后推进通济渠、永济渠和江南河，并把既有河道、仓储、舟楫和劳役组织接入国家运输。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "sui-canal-01",
-        "phase": "规划与通济渠",
-        "date": "仁寿四年—大业二年（604—606）",
-        "title": "洛阳营建东京，同时开通济渠",
-        "summary": "杨广营建东都并把黄河、淮河与江都方向的运输接续列为国家工程，洛阳成为军粮、贡赋和巡幸线路的汇合点。",
-        "narrative": "仁寿四年，杨广即位后到洛阳，下诏在伊、洛一带营建东京。大业元年三月，杨素、杨达、宇文恺受命主持工程，朝廷迁移洛州城内居民，并征调各地富商迁居新都，同时改开通行道路。宫殿工程之外，又在皂涧营建显仁宫，从南方征取木材、石材及园苑所需物品，运往洛阳。\n\n同月，朝廷征发河南、淮北民众开凿通济渠，西段由西苑引谷水、洛水入黄河，东段从板渚引黄河水进入汴、淮水道。东京营建与通济渠开凿同时进行。大业二年正月，东京建成，宇文恺受进位；四月，杨广由伊阙进入东京，在端门临朝并宣布赦免与免租。",
-        "places": [
-          "洛阳",
-          "西苑",
-          "皂涧",
-          "板渚",
-          "伊阙"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "下诏营建东京，迁居民、商人入城，并开通济渠。",
-            "result": "东京在大业二年建成，杨广由伊阙入城。",
-            "personSlug": "yang-guang"
-          },
-          {
-            "personId": 7001012,
-            "personName": "宇文恺",
-            "role": "将作大匠",
-            "action": "奉命与杨素、杨达营建东京。",
-            "result": "工程完成后获进位开府仪同三司。",
-            "personSlug": "yuwen-kai"
-          }
-        ],
-        "consequence": "洛阳被确立为水陆调运中心，下一步必须打通通往淮河的主要河段。",
-        "transition": "枢纽确定后，隋廷立即征发工程力量开凿通济渠，并整治与淮河相接的水路。",
-        "disputes": [],
-        "parentEventId": 3000739,
-        "sequence": 1,
-        "evidence": [
-          {
-            "title": "《隋書》卷03·炀帝纪上",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
-          },
-          {
-            "title": "《資治通鑑》卷180·仁寿四年、大业元年至二年",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 604,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 606,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000041
-      },
-      {
-        "id": "sui-canal-02",
-        "phase": "规划与通济渠",
-        "date": "605年春夏",
-        "title": "通济渠与邗沟开凿，船队由洛口南行",
-        "summary": "隋廷征发沿线劳役开凿通济渠，并利用汴水等既有水系，使洛阳方向的船运能够进入淮河流域。",
-        "narrative": "大业元年三月，杨广命尚书右丞皇甫议征调河南、淮北诸郡民夫开通济渠。工程西段从洛阳西苑引谷水、洛水到黄河；东段则在板渚引黄河水，经过荥泽进入汴水，再由大梁以东把汴水引入泗水，通到淮河。朝廷同年另发淮南民众开邗沟，使船只由山阳向南到扬子、进入长江。\n\n河渠两旁修筑御道，种植柳树，从长安至江都沿途设置离宫。《资治通鉴》记通济渠、邗沟两项征发分别来自河南淮北和淮南。水道施工之际，王弘、于士澄等又奉命到江南采木，建造龙舟、黄龙船、赤舰、楼船等船只。至八月，王弘派船迎驾，杨广从洛阳漕渠出洛口，登上龙舟，沿新开水路前往江都。",
-        "places": [
-          "洛阳",
-          "板渚",
-          "荥泽",
-          "大梁",
-          "山阳",
-          "扬子",
-          "江都"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "命皇甫议征发民众开通济渠，并遣王弘等赴江南造船。",
-            "result": "八月从洛口登龙舟，沿水路赴江都。",
-            "personSlug": "yang-guang"
-          }
-        ],
-        "consequence": "洛阳至淮河方向可以水运衔接，江都成为更容易到达的南方节点。",
-        "transition": "通济渠投入使用后，隋廷通过巡幸和物资运输检验通道，同时发现黄河以北仍缺少连续水路。",
-        "disputes": [],
-        "parentEventId": 3000739,
-        "sequence": 2,
-        "evidence": [
-          {
-            "title": "《隋書》卷03·炀帝纪上",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
-          },
-          {
-            "title": "《資治通鑑》卷180·大业元年三月至八月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 605,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": null,
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000042
-      },
-      {
-        "id": "sui-canal-03",
-        "phase": "通航与北伸",
-        "date": "605—606年",
-        "title": "杨广率船队赴江都，次年返东京",
-        "summary": "杨广沿新通道前往江都，沿线开始承担宫廷、军政和粮食运输；河堤、舟船和驿站的实际负担随通航显现。",
-        "narrative": "大业元年八月，杨广从显仁宫出发，先乘小朱航由漕渠到洛口，再登龙舟南下。皇后另乘专舟，后宫、诸王、公主、百官以及随行僧道、外国使者分乘不同船只，朝廷各部门的供奉物品也装船同行。郭衍统前军，李景统后军，随行骑兵沿两岸行进，船队首尾延绵。\n\n船只由征发的挽船人牵引，装载卫军、兵器和帐幕的军船则由士卒自行拉纤。沿途州县按命令准备食物供应，官员依品级乘楼船或其他小舟。杨广到江都后，何稠又奉命制作仪卫、车舆、官服等送来。大业二年三月，杨广离开江都返洛，四月从伊阙入东京，船队与朝廷人员随驾北返。",
-        "places": [
-          "显仁宫",
-          "洛口",
-          "江都",
-          "伊阙",
-          "东京"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "从洛口登龙舟南下，带宫廷、卫军与官署人员赴江都。",
-            "result": "次年三月离开江都，四月入东京。",
-            "personSlug": "yang-guang"
-          }
-        ],
-        "consequence": "通济渠的国家用途得到验证。",
-        "transition": "为把河北军粮和人员直接接入东都体系，隋廷在608年继续开凿永济渠。",
-        "disputes": [],
-        "parentEventId": 3000739,
-        "sequence": 3,
-        "evidence": [
-          {
-            "title": "《隋書》卷03·炀帝纪上",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
-          },
-          {
-            "title": "《資治通鑑》卷180·大业元年八月至二年四月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷180"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 605,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 606,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000043
-      },
-      {
-        "id": "sui-canal-04",
-        "phase": "通航与北伸",
-        "date": "大业四—七年（608—611）",
-        "title": "永济渠通河北，杨广乘舟北赴涿郡",
-        "summary": "隋廷在黄河以北继续开渠和整治河道，把河北粮运、兵员与涿郡方向逐步接入东都交通网络。",
-        "narrative": "大业四年正月乙巳，杨广下诏征调河北诸郡民众开永济渠，引沁水向南接黄河，向北通至涿郡。男性役夫不足，又征用妇女参加。征发人数，《隋书·炀帝纪》记为河北诸郡男女百余万，《资治通鉴》记为五百余万。\n\n大业七年二月，杨广从江都出发，乘龙舟沿通济渠北上，渡黄河进入永济渠。选部、门下、内史、御史四司的官员在前方船只上办理选官，赴选者三千余人，有人一直未获任命，仍须徒步跟随船队数千里，途中出现冻饿死亡。四月，杨广到达涿郡临朔宫，九品以上随行文武官员获分宅安置，来自各地的军队也按诏书到涿郡集结。",
-        "places": [
-          "沁水",
-          "黄河",
-          "永济渠",
-          "涿郡",
-          "临朔宫"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "下诏开永济渠，后来乘龙舟经黄河进入该渠北行。",
-            "result": "大业七年四月到达涿郡临朔宫。",
-            "personSlug": "yang-guang"
-          }
-        ],
-        "consequence": "河北进入运河交通轴，后来东北远征可利用同一征发和运输网络。",
-        "transition": "北方河段接入后，隋廷继续处理江都以南的江南水系，形成另一段独立工程。",
-        "disputes": [
-          "永济渠征发人数，《隋书·炀帝纪》作河北诸郡男女百余万，《资治通鉴》作五百余万。"
-        ],
-        "parentEventId": 3000739,
-        "sequence": 4,
-        "evidence": [
-          {
-            "title": "《隋書》卷03·炀帝纪上",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业四年正月、七年二月至四月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "contested",
-        "temporal": {
-          "start": {
-            "year": 608,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 611,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000044
-      },
-      {
-        "id": "sui-canal-05",
-        "phase": "江南延展与维护",
-        "date": "大业六—七年（610—611）",
-        "title": "江南河与巡幸设施营建，杨广转赴河北",
-        "summary": "隋廷继续疏浚、开凿江都以南河段，使长江下游与江南地区能够更直接进入北方调运体系。",
-        "narrative": "大业六年，杨广下令开凿江南河，北起京口，南到余杭，准备供龙舟通过。《资治通鉴》记河长八百余里、宽十余丈，工程还包括设置驿宫和草顿，作为沿途停驻、供应的设施。朝廷当时计划继续向东巡行会稽，河道与驻跸设施同时列入命令。\n\n同年杨广驻江都，江都宫也在施工，张衡受命督役。张衡此前曾请求减少连年的工程徭役，后来又因缩减江都供奉物品被王世充上奏；杨广将其拘送江都市，最终免官为民，改由王世充领江都宫监。六月，江都太守的官秩被提高至与京尹相同。次年二月，杨广没有继续向会稽进发，而是乘龙舟离开江都，取道通济渠、永济渠前往涿郡。",
-        "places": [
-          "京口",
-          "余杭",
-          "江都",
-          "会稽",
-          "涿郡"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "命开江南河并置驿宫、草顿，安排江都宫施工，处置督役张衡。",
-            "result": "张衡免为平民，王世充领江都宫监；次年杨广从江都北行。",
-            "personSlug": "yang-guang"
-          },
-          {
-            "personId": 7001006,
-            "personName": "王世充",
-            "role": "江都郡丞",
-            "action": "上奏张衡缩减江都供奉物品。",
-            "result": "张衡被免后，受命领江都宫监。",
-            "personSlug": "wang-shichong"
-          }
-        ],
-        "consequence": "分段工程基本接续，隋朝获得跨区域调运能力，同时承担更长河道的维护成本。",
-        "transition": "工程建设转入长期运行，劳役、堤防、粮运和军事调用的实际代价开始持续显现。",
-        "disputes": [],
-        "parentEventId": 3000739,
-        "sequence": 5,
-        "evidence": [
-          {
-            "title": "《隋書》卷03·炀帝纪上",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷03"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业六年、七年",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 610,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 611,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000045
-      },
-      {
-        "id": "sui-canal-06",
-        "phase": "江南延展与维护",
-        "date": "大业七—九年（611—613）",
-        "title": "运河转输北征军粮，黎阳督运者起兵",
-        "summary": "新旧河道被持续用于粮运、军队调动和宫廷巡幸，沿线州县需要反复承担清淤、筑堤、舟船与供应。",
-        "narrative": "大业七年，朝廷为出征高句丽征集车辆、船只和军粮，令河南、淮南、江南制造戎车，送往高阳，装载衣甲、帐幕，再由士兵牵挽。同年七月，又征江淮以南民夫、船只，把黎阳仓和洛口仓的米运至涿郡，船队同时载运兵甲及攻城器具。运输人员在水陆道路往返，沿线出现拥塞和大量死亡。\n\n大业八年出征失败后，杨广没有停止北方转运，八月仍命把黎阳、洛阳、太原等仓粮运往望海顿，樊子盖留守涿郡。次年再征高句丽时，杨玄感奉命在黎阳督运，却故意延迟漕船，借粮运征集官吏和劳力，随后据黎阳起兵。来护儿的水军从东莱回师，杨广也从辽东撤回，改派各军进攻杨玄感。",
-        "places": [
-          "高阳",
-          "黎阳",
-          "洛口",
-          "涿郡",
-          "望海顿",
-          "东莱"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "征集车辆、船只和民夫，把仓粮运到涿郡及望海顿。",
-            "result": "粮运延续至次年再征，黎阳督运由杨玄感负责。",
-            "personSlug": "yang-guang"
-          },
-          {
-            "personId": 7001015,
-            "personName": "杨玄感",
-            "role": "礼部尚书",
-            "action": "在黎阳延迟漕船，借督运征集官吏和劳力。",
-            "result": "随后据黎阳起兵。",
-            "personSlug": "yang-xuangan"
-          }
-        ],
-        "consequence": "运河成为隋唐以后交通骨架之一，也成为理解隋朝财政、劳役和军事动员的具体制度条件。",
-        "transition": "下一条因果链将转向东北远征如何依赖这套运输能力，并进一步放大国家征发压力。",
-        "disputes": [],
-        "parentEventId": 3000739,
-        "sequence": 6,
-        "evidence": [
-          {
-            "title": "《隋書》卷04·炀帝纪下",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业七、八年",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          },
-          {
-            "title": "《資治通鑑》卷182·大业九年",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷182"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 611,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 613,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000046
-      }
-    ],
-    "processId": 6000007
-  },
-  "sui-0612-gaoli-first": {
-    "eventId": 3000750,
-    "title": "隋第一次大规模征高句丽：集结、围城、别路推进与撤军",
-    "span": "大业七年—九年三月（611—613）",
-    "overview": "这次远征由涿郡长期集结、渡辽、辽东城围攻、水陆别路趋近平壤、萨水方向受挫和全线撤军组成；失败来自补给、指挥和战场抵抗的共同作用。",
-    "granularity": "standard",
-    "subevents": [
-      {
-        "id": "sui-gaoli-01",
-        "phase": "远征动员",
-        "date": "大业七年—八年正月（611—612）",
-        "title": "涿郡集结陆水军与远程粮运",
-        "summary": "杨广在涿郡方向集中多路陆军、水军和补给，准备跨越辽河进攻高句丽；超长距离征发在开战前已经形成巨大协调压力。",
-        "narrative": "大业七年，杨广先乘龙舟到涿郡，命各地军队集中于此。江淮以南的水手、弩手及岭南兵众被征调北上，东莱海口另造战船；河南、淮南、江南制造戎车，把衣甲、帐幕运到高阳，黎阳、洛口诸仓的粮食也用船运至涿郡。军队、运输人员和物资先后抵达，杨广驻临朔宫。\n\n大业八年正月，隋军正式出发，按诏令分左、右各十二军，规定各道最终会集平壤。每军有大将、亚将，骑步兵分团，不同团使用不同颜色旗帜；受降使者另奉诏命，不受大将节制。各军每天依次开拔，四十日后才全部出发。杨广率御营随后推进，并规定军事进退必须先行奏报，诸将不得擅自行动。",
-        "places": [
-          "涿郡",
-          "东莱",
-          "高阳",
-          "黎阳",
-          "洛口",
-          "临朔宫"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "征集水陆军与粮械至涿郡，编定左右各十二军，规定进退先奏。",
-            "result": "大业八年正月起，各军依次出发。",
-            "personSlug": "yang-guang"
-          }
-        ],
-        "consequence": "远征进入跨辽作战阶段，能否迅速攻破辽东城成为后续计划的关键。",
-        "transition": "隋军渡辽后未能立刻解决边城，主力被迫在围城与继续深进之间分配。",
-        "disputes": [],
-        "parentEventId": 3000750,
-        "sequence": 1,
-        "evidence": [
-          {
-            "title": "《隋書》卷04·炀帝纪下",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业七年、八年正月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 611,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 612,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000047
-      },
-      {
-        "id": "sui-gaoli-02",
-        "phase": "辽东围城",
-        "date": "大业八年三月（612）",
-        "title": "初渡辽水受挫，接长浮桥后进围辽东城",
-        "summary": "隋军跨越辽河并围攻辽东城，高句丽守军依城防抵抗；皇帝直接干预受降和攻城程序，使前线难以迅速形成突破。",
-        "narrative": "大业八年三月，隋军抵达辽水，高句丽军守住东岸，阻止渡河。杨广命宇文恺架设三道浮桥，桥体向东推出后，距岸仍差一丈多。麦铁杖自请先锋，与钱士雄、孟金叉等先行接战，士卒涉水登岸时受到高处守军攻击，三将战死，隋军被迫收兵，把浮桥拉回西岸。\n\n杨广追赠麦铁杖爵号，又命少府监何稠接长浮桥，两日完成，诸军才得以连续渡河。隋军在东岸击败守军，乘胜围攻辽东城，即汉代襄平。杨广过河后，带随行的突厥可汗、高昌王观看战场，命卫文升、刘士龙抚慰辽水以东居民，并宣布设置郡县、减免赋役。高句丽各城仍各自坚守，辽东城未被攻下。",
-        "places": [
-          "辽水",
-          "辽东城",
-          "襄平"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "命宇文恺造桥，初渡受挫后令何稠接长浮桥。",
-            "result": "大军渡河，围攻辽东城。",
-            "personSlug": "yang-guang"
-          },
-          {
-            "personId": 7001012,
-            "personName": "宇文恺",
-            "role": "工部尚书",
-            "action": "在辽水西岸架设三道浮桥。",
-            "result": "桥体未及东岸，初次渡河受阻。",
-            "personSlug": "yuwen-kai"
-          }
-        ],
-        "consequence": "主力被辽东诸城牵制，隋廷必须分出水陆别路寻找直接威胁平壤的办法。",
-        "transition": "辽东围攻未决时，水军与九军别路被命令继续向平壤方向推进。",
-        "disputes": [],
-        "parentEventId": 3000750,
-        "sequence": 2,
-        "evidence": [
-          {
-            "title": "《隋書》卷04·炀帝纪下",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业八年三月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 612,
-            "month": 3,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000048
-      },
-      {
-        "id": "sui-gaoli-03",
-        "phase": "辽东围城",
-        "date": "大业八年春—六月（612）",
-        "title": "辽东守军反复请降，九军进至鸭绿水缺粮",
-        "summary": "隋军在多座城防前反复作战，未能建立稳定的前进基地；远离内地的粮运、道路和军令传递逐渐成为实质限制。",
-        "narrative": "隋军围辽东城前，杨广规定各路进攻必须互相通报，军事进退一律奏闻待批，又命高句丽军若请求投降，诸将必须接受，不得纵兵攻杀。辽东守军几次在城将失守时请降，隋将暂停进攻并派人报告；等回复到达，城中已补足守备，再次出兵抵抗，围城因而反复中断。\n\n六月，杨广亲到城南查看，斥责诸将作战不力，随后驻在城西数里的六合城。辽东及附近诸城继续固守。另一方面，宇文述、于仲文等九军从各道向鸭绿水西岸推进，出发时每人除兵器、衣装外，还须携带长时间口粮，负重过多。士卒夜间把粮食埋在帐下，以避开弃粮处斩的命令，军至中途已开始缺粮。",
-        "places": [
-          "辽东城",
-          "六合城",
-          "鸭绿水"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "要求受降、进退都须先奏报，后到辽东城责将并驻六合城。",
-            "result": "守军利用请降间隙修复防御，诸城仍未攻下。",
-            "personSlug": "yang-guang"
-          },
-          {
-            "personId": 7001035,
-            "personName": "宇文述",
-            "role": "扶余道将领",
-            "action": "领一路陆军向鸭绿水推进，部众携带长期口粮和军械。",
-            "result": "因负担过重，有士卒埋弃粮食，沿途出现缺粮。",
-            "personSlug": "corpus-5b87-6587-8ff0"
-          }
-        ],
-        "consequence": "正面主力无法及时到达平壤，别路军将承担脱离主力和补给深入的高风险。",
-        "transition": "隋廷仍命水军和陆上九军向平壤推进，希望绕过迟迟未下的辽东城防。",
-        "disputes": [],
-        "parentEventId": 3000750,
-        "sequence": 3,
-        "evidence": [
-          {
-            "title": "《隋書》卷04·炀帝纪下",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
-          },
-          {
-            "title": "《隋書》卷61·宇文述传",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷61"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业八年三月至六月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 612,
-            "month": 6,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000049
-      },
-      {
-        "id": "sui-gaoli-04",
-        "phase": "别路深进",
-        "date": "大业八年六月—七月（612）",
-        "title": "来护儿水军败退，陆路九军深入平壤近郊",
-        "summary": "隋水军由海路接近平壤，陆上别路跨越长距离深入；两路到达、粮食和指挥无法稳定衔接，高句丽得以分别应对。",
-        "narrative": "来护儿率江淮水军由海路驶入浿水，在距平壤六十里处击败高句丽军。副总管周法尚劝他等待陆军会合，来护儿没有接受，选精兵直趋城下。高句丽军佯败，引隋军进入外城，伏兵从空寺等处出击，正在掠取财物的隋军失去队列，来护儿退回船边，靠周法尚整军接应才撤到海浦。\n\n陆路九军已经会于鸭绿水西岸，乙支文德前来隋营表示归降，于仲文想依密诏扣留，慰抚使刘士龙阻止，乙支文德得以返回。宇文述因缺粮主张撤兵，于仲文坚持继续进军，各部遂渡河追击。高句丽军屡战屡退，隋军不断深入，又东渡萨水，在距平壤三十里的山地扎营，仍未同水军会合。",
-        "places": [
-          "浿水",
-          "平壤",
-          "海浦",
-          "鸭绿水",
-          "萨水"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001035,
-            "personName": "宇文述",
-            "role": "隋军将领",
-            "action": "与诸将会于鸭绿水西岸，后随于仲文继续进军。",
-            "result": "九军渡萨水，在距平壤三十里的山地驻营，未与水军会合。",
-            "personSlug": "corpus-5b87-6587-8ff0"
-          }
-        ],
-        "consequence": "别路军无法依赖稳定后方，继续前进的军事收益开始低于粮食和撤退风险。",
-        "transition": "当陆军粮食和队形恶化后，平壤方向行动转为后撤，高句丽军队随即加大追击。",
-        "disputes": [],
-        "parentEventId": 3000750,
-        "sequence": 4,
-        "evidence": [
-          {
-            "title": "《隋書》卷61·宇文述传",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷61"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业八年六月、七月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 612,
-            "month": 6,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000050
-      },
-      {
-        "id": "sui-gaoli-05",
-        "phase": "受挫与撤军",
-        "date": "大业八年七月（612）",
-        "title": "隋军撤退至萨水遭袭，各军溃回辽东",
-        "summary": "深入的陆军在补给不足和协同失败后退向辽东，高句丽军利用渡河与队形变化追击，隋军损失扩大。",
-        "narrative": "九军到平壤附近后，士卒已经疲乏缺粮，乙支文德再次派使者到宇文述营中，表示只要隋军退兵，就奉高句丽王高元到杨广行在朝见。宇文述见平壤城防坚固，难以立即攻下，接受这一说辞，下令撤军。各部排列方阵行进，高句丽军从四周追击，隋军边战边退。\n\n大业八年七月，隋军行至萨水，队伍渡河过半时，后军受到突击，辛世雄战死，各军随即溃散。败兵昼夜急行，退回鸭绿水；王仁恭领后队反击追兵，才使部分军队脱离追击。来护儿听说陆军战败，也带水军撤退。宇文述等回到辽东城，杨广大怒，将其拘押，次日下令班师，各路隋军开始撤出辽东。",
-        "places": [
-          "平壤",
-          "萨水",
-          "鸭绿水",
-          "辽东城"
-        ],
-        "actorActions": [
-          {
-            "personId": 7001035,
-            "personName": "宇文述",
-            "role": "隋军将领",
-            "action": "接受乙支文德提出的退兵朝见条件，领九军撤回。",
-            "result": "萨水渡河时遭袭，各军溃散，回到辽东后被拘。",
-            "personSlug": "corpus-5b87-6587-8ff0"
-          },
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "得知九军战败后拘押宇文述等，下令班师。",
-            "result": "各路隋军撤出辽东。",
-            "personSlug": "yang-guang"
-          }
-        ],
-        "consequence": "水陆别路失去进攻能力，隋军未能形成平壤围攻，整个远征目标落空。",
-        "transition": "别路重创后，杨广只能结束辽东围攻并令各军撤回，但并未放弃再次出兵。",
-        "disputes": [],
-        "parentEventId": 3000750,
-        "sequence": 5,
-        "evidence": [
-          {
-            "title": "《隋書》卷04·炀帝纪下",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
-          },
-          {
-            "title": "《隋書》卷61·宇文述传",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷61"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业八年七月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 612,
-            "month": 7,
-            "day": null,
-            "leapMonth": false
-          },
-          "end": null,
-          "calendar": "chinese-lunisolar",
-          "precision": "month",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000051
-      },
-      {
-        "id": "sui-gaoli-06",
-        "phase": "受挫与撤军",
-        "date": "大业八年七月—九年三月（612—613）",
-        "title": "隋廷处置败将，次年重新征军出辽东",
-        "summary": "隋军撤回辽西和内地，高句丽没有接受稳定臣服；杨广仍保留再征目标，军役、粮运和国内政治压力继续累积。",
-        "narrative": "大业八年七月，九军败回辽东，杨广下令班师。隋军退回时，所携粮食、器械大部遗失，宇文述、于仲文等被拘押。八月，朝廷仍命黎阳、洛阳、太原诸仓向望海顿运粮，留下樊子盖驻守涿郡。九月，杨广回到东都，十一月将宇文述、于仲文等免为平民，处死慰抚使刘士龙。\n\n各将把失利责任归于于仲文，其他人获释后，于仲文仍被囚，病重才出狱，随后死于家中。次年正月，杨广再次征集天下兵到涿郡，招募骁果，并整修辽东旧城以储粮。二月，朝廷以粮运核算失误不属宇文述本人之罪为由，恢复其官爵；三月，杨广再次赴辽东，留杨侗、樊子盖守洛阳，第二次亲征开始。",
-        "places": [
-          "辽东",
-          "望海顿",
-          "涿郡",
-          "东都"
-        ],
-        "actorActions": [
-          {
-            "personId": 7000914,
-            "personName": "杨广",
-            "role": "隋炀帝",
-            "action": "撤军后处置败将，仍令转运仓粮；次年再次征军，恢复宇文述官爵。",
-            "result": "大业九年三月又赴辽东。",
-            "personSlug": "yang-guang"
-          },
-          {
-            "personId": 7001035,
-            "personName": "宇文述",
-            "role": "隋军将领",
-            "action": "败回后被拘，免为平民，次年获复官爵。",
-            "result": "重新参与第二次亲征的军队部署。",
-            "personSlug": "corpus-5b87-6587-8ff0"
-          }
-        ],
-        "consequence": "第一次大规模远征失败，战争成本与国内兵力空虚成为613年危机的直接背景。",
-        "transition": "下一阶段是隋廷再次集结时杨玄感起兵，远征和内乱开始互相放大。",
-        "disputes": [],
-        "parentEventId": 3000750,
-        "sequence": 6,
-        "evidence": [
-          {
-            "title": "《隋書》卷04·炀帝纪下",
-            "url": "https://zh.wikisource.org/zh-hans/隋書/卷04"
-          },
-          {
-            "title": "《資治通鑑》卷181·大业八年七月至十一月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷181"
-          },
-          {
-            "title": "《資治通鑑》卷182·大业九年正月至三月",
-            "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷182"
-          }
-        ],
-        "certainty": "confirmed",
-        "temporal": {
-          "start": {
-            "year": 612,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "end": {
-            "year": 613,
-            "month": null,
-            "day": null,
-            "leapMonth": null
-          },
-          "calendar": "unknown",
-          "precision": "year",
-          "certainty": "confirmed"
-        },
-        "afterEventIds": [],
-        "subEventId": 4000052
-      }
-    ],
-    "processId": 6000008
+    "eventSlug": "sui-0618-jiangdu-coup",
+    "id": 6000006
   }
 }

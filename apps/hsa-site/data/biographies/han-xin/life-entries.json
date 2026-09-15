@@ -1,0 +1,680 @@
+[
+  {
+    "id": 8100335,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "social",
+    "title": "淮阴出身与早年贫贱",
+    "dateLabel": "早年，约秦末（时间不详）",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "韩信为淮阴人，出身平民，家贫不能自振。",
+        "claimIds": [
+          8200342
+        ]
+      },
+      {
+        "text": "少时尝从南昌亭长寄食，亭长妻厌之，晨炊蓐食以避；又尝钓于城下，一漂母哀其饥，饭信数十日；淮阴屠中少年有侮信者，令其出胯下，信俯出袴下，市人皆笑其怯。",
+        "claimIds": [
+          8200343
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100336,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "初投项梁项羽，未得用",
+    "dateLabel": "秦末项梁项羽起事时（约前209—前206）",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100335
+    ],
+    "paragraphs": [
+      {
+        "text": "项梁渡淮，韩信杖剑从之，居戏下，未知名。项梁败死，韩信又属项羽，羽以为郎中。韩信数以其策干项羽，羽皆不用。",
+        "claimIds": [
+          8200344
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100337,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "亡楚归汉，坐法当斩，滕公释之",
+    "dateLabel": "汉元年（前206）",
+    "temporal": {
+      "start": {
+        "year": 206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100336
+    ],
+    "paragraphs": [
+      {
+        "text": "汉王刘邦入蜀，韩信亡楚归汉，未得知名，为连敖。坐法当斩，同列十三人已斩，次至信，信仰视，适见滕公夏侯婴，曰“上不欲就天下乎？何为斩壮士！”滕公壮其言，释不斩，与语大悦，言于汉王，汉王以为治粟都尉。",
+        "claimIds": [
+          8200345
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000237
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100338,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "萧何追韩信，登坛拜将",
+    "dateLabel": "汉元年（前206）",
+    "temporal": {
+      "start": {
+        "year": 206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100337
+    ],
+    "paragraphs": [
+      {
+        "text": "韩信数与萧何语，何奇之。至南郑，诸将道亡者数十人，信度何等已数言上而王不我用，即亡。何闻信亡，不及以闻，自追之。人来言王曰丞相何亡，王大怒；居一二日何来谒，王且怒且喜，何言所追者乃韩信，力荐“至如信，国士无双”，必欲争天下非信无所与计事者。王许拜大将，何又请择良日、斋戒、设坛具礼；及拜将，乃韩信，一军皆惊。",
+        "claimIds": [
+          8200346
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000237
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100339,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "汉中对：论天下形势与还定三秦",
+    "dateLabel": "汉元年（前206）",
+    "temporal": {
+      "start": {
+        "year": 206,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100338
+    ],
+    "paragraphs": [
+      {
+        "text": "拜礼毕，韩信为刘邦分析天下形势：项王虽强，然匹夫之勇、妇人之仁，所过残灭、不居关中而都彭城、背义帝约而侯王不平；刘邦可任天下武勇、以天下城邑封功臣、利用思东归之士，三秦可传檄而定。因献还定三秦之策。",
+        "claimIds": [
+          8200347
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000237
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100340,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "还定三秦",
+    "dateLabel": "汉元年八月（前206）",
+    "temporal": {
+      "start": {
+        "year": 206,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100339
+    ],
+    "paragraphs": [
+      {
+        "text": "汉王用韩信之策，自陈仓出，还定三秦，击降章邯等，关中归汉。",
+        "claimIds": [
+          8200348
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000237
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100341,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "破魏俘魏豹",
+    "dateLabel": "汉王二年八月（前205）",
+    "temporal": {
+      "start": {
+        "year": 205,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100340
+    ],
+    "paragraphs": [
+      {
+        "text": "汉王二年，魏王豹叛汉，汉王以韩信为左丞相，与曹参等击魏。韩信度魏聚兵蒲坂、塞临晋，乃增疑兵陈船欲渡临晋，而潜遣军从夏阳以木罂缻渡河，袭安邑。魏豹惊，引兵逆战，汉军虏豹，尽定魏地，置河东郡。",
+        "claimIds": [
+          8200349
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000239
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100342,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "背水一战破赵，斩陈余禽赵王歇",
+    "dateLabel": "汉高帝三年十月（前204）",
+    "temporal": {
+      "start": {
+        "year": 204,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100341
+    ],
+    "paragraphs": [
+      {
+        "text": "汉高帝三年十月，韩信与张耳率数万兵东下井陉击赵。赵王歇、成安君陈余聚兵井陉口，号二十万；广武君李左车请绝汉粮道、深沟高垒，陈余不用。信使万人先行，出背水为阵；赵军见而大笑，空壁争汉旗鼓。信所遣二千轻骑驰入赵壁，拔赵旗、立汉赤帜；赵军惊乱，汉兵夹击，斩陈余于泜水，禽赵王歇。",
+        "claimIds": [
+          8200350
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000240
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100343,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "请立张耳为赵王，镇抚赵地",
+    "dateLabel": "汉高帝三年（前204）",
+    "temporal": {
+      "start": {
+        "year": 204,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100342
+    ],
+    "paragraphs": [
+      {
+        "text": "破赵后，韩信遣使报汉王，请立故赵将张耳为赵王以镇抚其国，汉王许之。",
+        "claimIds": [
+          8200351
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100344,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "用李左车策，北举燕",
+    "dateLabel": "汉高帝三年（前204）",
+    "temporal": {
+      "start": {
+        "year": 204,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100343
+    ],
+    "paragraphs": [
+      {
+        "text": "李左车既擒，说韩信曰：“今将军涉西河、虏魏王、禽夏说、下井陉、诛成安君，名闻海内。然士卒罢敝，其实难用。当今之计，不如按甲休兵，镇赵、抚其孤，北首燕、代，东向齐。”韩信从其策，发使使燕，燕从风而靡，遣使请和。",
+        "claimIds": [
+          8200352
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100345,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "袭齐，齐王烹郦食其",
+    "dateLabel": "汉王三年末（前204）",
+    "temporal": {
+      "start": {
+        "year": 204,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100344
+    ],
+    "paragraphs": [
+      {
+        "text": "汉王使郦食其说齐，齐王田广听其计，撤历下守备、与郦生纵酒。韩信奉命东击齐，蒯通进言：“将军受诏击齐，而汉独发间使下齐，宁有诏止将军乎？”信以为然，遂渡河袭历下。齐无备，汉兵猝至，田广以为郦生卖己，烹之，走高密求救于楚；韩信遂定齐地。",
+        "claimIds": [
+          8200353
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000241
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100346,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "请为假齐王，刘邦立为真齐王",
+    "dateLabel": "汉高帝四年（前203）",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100345
+    ],
+    "paragraphs": [
+      {
+        "text": "韩信定齐，使人言汉王曰：“齐伪诈多变，反覆之国，南边楚，不为假王以镇之，其势不定，愿为假王便。”时楚方急围汉王于荥阳，张良、陈平蹑汉王足，附耳劝立信以安之。汉王悟，因骂曰“大丈夫定诸侯，即为真王耳，何以假为”，乃遣张良立信为齐王，征其兵击楚。",
+        "claimIds": [
+          8200354
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100347,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "潍水之战破楚将龙且",
+    "dateLabel": "汉高帝四年（前203）",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100346
+    ],
+    "paragraphs": [
+      {
+        "text": "齐王广奔彭城求救于楚，楚遣龙且将兵救齐，与信夹潍水而阵。信夜令人以万余囊盛沙，壅水上流，引半渡击龙且，佯不胜还走。龙且喜曰“固知信怯”，遂追信渡水；信使人决壅囊，水大至，楚军大半不得渡，汉兵急击，斩龙且，楚卒溃。",
+        "claimIds": [
+          8200355
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100348,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "垓下合围项羽",
+    "dateLabel": "汉高帝五年（前202）",
+    "temporal": {
+      "start": {
+        "year": 202,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100347
+    ],
+    "paragraphs": [
+      {
+        "text": "汉五年，汉王用张良计会诸侯兵，围项羽于垓下。韩信将三十万自当楚军，孔将军居左、费将军居右，刘邦在后。项羽兵约十万，夜闻汉军四面楚歌，知陷绝地，突围至乌江自刎，楚亡。",
+        "claimIds": [
+          8200356
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000242
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100349,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "徙封楚王，都下邳",
+    "dateLabel": "汉高帝五年—六年（前202—前201）",
+    "temporal": {
+      "start": {
+        "year": 202,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100348
+    ],
+    "paragraphs": [
+      {
+        "text": "项羽既破，天下定。汉王袭夺齐王信军，徙信为楚王，都下邳。",
+        "claimIds": [
+          8200357
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100350,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "云梦被执，降为淮阴侯",
+    "dateLabel": "汉高帝六年（前201）",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100349
+    ],
+    "paragraphs": [
+      {
+        "text": "有人上书告楚王信反。高帝用陈平计，伪游云梦，会诸侯于陈；楚王信往迎，即被执。至洛阳，赦信罪，封为淮阴侯。",
+        "claimIds": [
+          8200358
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100351,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "social",
+    "title": "居常鞅鞅，与刘邦论将兵",
+    "dateLabel": "淮阴侯时期（前201—前196）",
+    "temporal": {
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "relative",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100350
+    ],
+    "paragraphs": [
+      {
+        "text": "韩信知汉王畏恶其能，常称病不朝从，居常鞅鞅。上尝从容与信言诸将能不，各有差；问“如我能将几何”，信曰“陛下不过能将十万”，“于君何如”，曰“臣多多而益善耳”。上笑曰“多多益善，何为为我禽”，信曰“陛下不能将兵而善将将，此乃信之所以为陛下禽也”。",
+        "claimIds": [
+          8200359
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100352,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "谋反被诛于长乐钟室",
+    "dateLabel": "汉高帝十一年（前196）",
+    "temporal": {
+      "start": {
+        "year": 196,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100351
+    ],
+    "paragraphs": [
+      {
+        "text": "汉十一年，陈豨反，帝自将往讨，信病不从。信阴使人至豨所，相约举兵相应。其舍人得罪于信，信囚欲杀之，舍人弟上变，告信欲反。吕后欲召，恐其党不就，乃与萧何谋，诈令人从帝所来，言豨已得死，列侯群臣皆贺；相国绐信曰“虽病，强入贺”。信入，吕后使武士缚信，斩之长乐钟室。信方斩，叹曰“吾悔不用蒯通之计，乃为儿女子所诈，岂非天哉”，遂夷三族。",
+        "claimIds": [
+          8200360,
+          8200361
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000246
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100353,
+    "personId": 7000279,
+    "personSlug": "han-xin",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "身后：蒯通之辩、太史公评与汉初三杰",
+    "dateLabel": "身后（前196以后）",
+    "temporal": null,
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8100352
+    ],
+    "paragraphs": [
+      {
+        "text": "韩信既死，高祖还，闻蒯通曾教信反，诏齐捕蒯通。蒯通对曰各为其主、跖犬吠尧非不仁，高祖乃释之。",
+        "claimIds": [
+          8200362
+        ]
+      },
+      {
+        "text": "太史公司马迁读其传而感慨，谓若韩信学道谦让、不伐己功，则于汉家勋可方周、召、太公之徒；又记“吾如淮阴，淮阴人为余言”其故里事。",
+        "claimIds": [
+          8200363
+        ]
+      },
+      {
+        "text": "刘邦尝论张良、萧何、韩信，谓“此三者，皆人杰也”，后世因并称“汉初三杰”。",
+        "claimIds": [
+          8200364
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

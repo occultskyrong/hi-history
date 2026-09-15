@@ -1,6 +1,51 @@
 {
-  "tang-0618-gao-kaidao-proclaims-yan": {
-    "id": "tang-0618-gao-kaidao-proclaims-yan",
+  "3000764": {
+    "id": 5000768,
+    "chronology": [
+      {
+        "marker": "617",
+        "title": "晋阳起兵与拥立杨侑",
+        "text": "李渊起兵进入长安，拥立代王杨侑，使隋廷名义继续存在。"
+      },
+      {
+        "marker": "武德元年五月（618）",
+        "title": "杨侑让位",
+        "text": "杨侑在长安把帝位让给唐王李渊，随后降封为酅国公。"
+      },
+      {
+        "marker": "武德元年五月（618）",
+        "title": "李渊即皇帝位",
+        "text": "李渊在太极殿即位，改国号为唐、改元武德、以长安为都，并立李建成为皇太子、封李世民为秦王、李元吉为齐王。"
+      },
+      {
+        "marker": "建国之后",
+        "title": "新朝与地方政权并存",
+        "text": "唐朝先以关中为核心推进政务，同时面对洛阳、陇右、河北和江淮等方向的战争。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一 · 高祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71"
+      },
+      {
+        "title": "《新唐书》卷一 · 高祖本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7001"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7185"
+      }
+    ],
+    "disputes": [
+      "“唐朝建立”是政权名义成立的节点。"
+    ],
+    "originalQuote": "“隋帝逊位于别宫。甲子，高祖即皇帝位于太极殿。”",
+    "eventId": 3000764,
+    "eventSlug": "tang-0618-establishment"
+  },
+  "3000765": {
+    "id": 5000764,
     "chronology": [
       {
         "marker": "海滨重聚",
@@ -34,11 +79,52 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000764,
-    "eventId": 3000765
+    "eventId": 3000765,
+    "eventSlug": "tang-0618-gao-kaidao-proclaims-yan"
   },
-  "tang-0618-qianshuiyuan": {
-    "id": "tang-0618-qianshuiyuan",
+  "3000766": {
+    "id": 5000766,
+    "chronology": [
+      {
+        "marker": "武德元年九月（618）",
+        "title": "李密由河南归唐",
+        "text": "李密被王世充击败后由河南西入潼关，向唐投降并接受李渊授予的官爵。"
+      },
+      {
+        "marker": "武德元年秋",
+        "title": "请求东行招集旧部",
+        "text": "李密请求离开唐控制区域，准备向东联络和招集旧部。"
+      },
+      {
+        "marker": "武德元年十二月（618）",
+        "title": "脱离控制并趋向襄城",
+        "text": "李密行至桃林一带后脱离唐军控制，准备进入襄城方向。"
+      },
+      {
+        "marker": "武德元年十二月（618）",
+        "title": "熊耳山设伏",
+        "text": "盛彦师在熊耳山一带设伏，李密与王伯当被杀，原瓦岗部众随后分流到不同政权。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《资治通鉴》卷一百八十六",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7186"
+      },
+      {
+        "title": "《旧唐书》卷五十三 · 李密传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B753"
+      }
+    ],
+    "disputes": [
+      "李密东行的具体动机、路线节点和盛彦师预判路线的细节，正史与编年史侧重点不同；"
+    ],
+    "originalQuote": "“彦师伏兵于熊耳山，斩密及伯当。”",
+    "eventId": 3000766,
+    "eventSlug": "tang-0618-li-mi"
+  },
+  "3000767": {
+    "id": 5000765,
     "chronology": [
       {
         "marker": "武德元年七月（618）",
@@ -80,52 +166,11 @@
       "刘文静、殷开山的责任应放在李世民患病、前线军令和战场选择的共同背景中。"
     ],
     "originalQuote": "“文静、开山与秦州总管窦轨等将兵八万屯于高墌。”",
-    "detailId": 5000765,
-    "eventId": 3000767
+    "eventId": 3000767,
+    "eventSlug": "tang-0618-qianshuiyuan"
   },
-  "tang-0618-li-mi": {
-    "id": "tang-0618-li-mi",
-    "chronology": [
-      {
-        "marker": "武德元年九月（618）",
-        "title": "李密由河南归唐",
-        "text": "李密被王世充击败后由河南西入潼关，向唐投降并接受李渊授予的官爵。"
-      },
-      {
-        "marker": "武德元年秋",
-        "title": "请求东行招集旧部",
-        "text": "李密请求离开唐控制区域，准备向东联络和招集旧部。"
-      },
-      {
-        "marker": "武德元年十二月（618）",
-        "title": "脱离控制并趋向襄城",
-        "text": "李密行至桃林一带后脱离唐军控制，准备进入襄城方向。"
-      },
-      {
-        "marker": "武德元年十二月（618）",
-        "title": "熊耳山设伏",
-        "text": "盛彦师在熊耳山一带设伏，李密与王伯当被杀，原瓦岗部众随后分流到不同政权。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《资治通鉴》卷一百八十六",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7186"
-      },
-      {
-        "title": "《旧唐书》卷五十三 · 李密传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B753"
-      }
-    ],
-    "disputes": [
-      "李密东行的具体动机、路线节点和盛彦师预判路线的细节，正史与编年史侧重点不同；"
-    ],
-    "originalQuote": "“彦师伏兵于熊耳山，斩密及伯当。”",
-    "detailId": 5000766,
-    "eventId": 3000766
-  },
-  "tang-0618-xue-rengao": {
-    "id": "tang-0618-xue-rengao",
+  "3000768": {
+    "id": 5000767,
     "chronology": [
       {
         "marker": "武德元年（618）",
@@ -167,94 +212,11 @@
       "“州县随之归唐”表示政权转入唐方控制，不等于每个地方在同一日期完成官员、户籍和行政重编。"
     ],
     "originalQuote": "“仁杲穷蹙，率其伪百官出降。”",
-    "detailId": 5000767,
-    "eventId": 3000768
+    "eventId": 3000768,
+    "eventSlug": "tang-0618-xue-rengao"
   },
-  "tang-0618-establishment": {
-    "id": "tang-0618-establishment",
-    "chronology": [
-      {
-        "marker": "617",
-        "title": "晋阳起兵与拥立杨侑",
-        "text": "李渊起兵进入长安，拥立代王杨侑，使隋廷名义继续存在。"
-      },
-      {
-        "marker": "武德元年五月（618）",
-        "title": "杨侑让位",
-        "text": "杨侑在长安把帝位让给唐王李渊，随后降封为酅国公。"
-      },
-      {
-        "marker": "武德元年五月（618）",
-        "title": "李渊即皇帝位",
-        "text": "李渊在太极殿即位，改国号为唐、改元武德、以长安为都，并立李建成为皇太子、封李世民为秦王、李元吉为齐王。"
-      },
-      {
-        "marker": "建国之后",
-        "title": "新朝与地方政权并存",
-        "text": "唐朝先以关中为核心推进政务，同时面对洛阳、陇右、河北和江淮等方向的战争。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一 · 高祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B71"
-      },
-      {
-        "title": "《新唐书》卷一 · 高祖本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7001"
-      },
-      {
-        "title": "《资治通鉴》卷一百八十五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7185"
-      }
-    ],
-    "disputes": [
-      "“唐朝建立”是政权名义成立的节点。"
-    ],
-    "originalQuote": "“隋帝逊位于别宫。甲子，高祖即皇帝位于太极殿。”",
-    "detailId": 5000768,
-    "eventId": 3000764
-  },
-  "tang-0619-li-zitong-proclaims-wu": {
-    "id": "tang-0619-li-zitong-proclaims-wu",
-    "chronology": [
-      {
-        "marker": "围攻江都",
-        "title": "李子通自海陵进攻陈棱所守江都，迫使陈棱向两方求援",
-        "text": "李子通在海陵聚集兵众后，转而攻打江都太守陈棱。陈棱面对围攻，向沈法兴和杜伏威同时求救；杜伏威驻清流，沈法兴方面驻扬子，三支力量在江都附近彼此牵制，为李子通寻找离间和集中兵力的机会。"
-      },
-      {
-        "marker": "夜袭离间",
-        "title": "毛文深招募江南人伪作沈法兴部众，夜袭杜伏威军营制造猜忌",
-        "text": "李子通的纳言毛文深提出招募江南人伪装为沈法兴军队，在夜间袭击杜伏威营地。杜伏威未能识破来者身份，认为沈法兴先行侵害自己，随即回兵报复；这项欺敌行动使原先援助陈棱的两方无法合力迎击李子通。"
-      },
-      {
-        "marker": "精锐陷城",
-        "title": "杜伏威与沈法兴相互防备时，李子通集中精锐攻陷江都并收纳守军",
-        "text": "杜伏威报袭沈法兴后，两方都担心对方继续进攻，因而不敢先向李子通决战。李子通趁其相疑集中精锐攻入江都，陈棱逃往杜伏威处；城内兵众被收纳，江都的军政资源由原来的隋将守城体系转入李子通掌握。"
-      },
-      {
-        "marker": "称吴建元",
-        "title": "李子通在江都称帝建吴，任命降将和文士分掌尚书与礼乐",
-        "text": "李子通入据江都后僭即皇帝位，国号吴，年号明政。乐伯通率万余人归降后被任为尚书左仆射，李百药典文檄、殷芊掌礼乐；这些任命把陷城后的军队收纳、年号使用和官属分工连接起来，形成可辨认的政权运作起点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷五十六李子通传，夜袭离间与江都称吴",
-        "url": "https://zh.wikisource.org/wiki/舊唐書/卷56"
-      },
-      {
-        "title": "《新唐书》卷八十七李子通传，毛文深之计与建元明政",
-        "url": "https://zh.wikisource.org/wiki/新唐書/卷087"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000769,
-    "eventId": 3000771
-  },
-  "tang-0619-baibi": {
-    "id": "tang-0619-baibi",
+  "3000769": {
+    "id": 5000770,
     "chronology": [
       {
         "marker": "武德二年十一月（619）",
@@ -292,11 +254,11 @@
       "柏壁周边据点和粮道的具体次序在不同记载中有差异。"
     ],
     "originalQuote": "“进屯柏壁，与贼相持。”",
-    "detailId": 5000770,
-    "eventId": 3000769
+    "eventId": 3000769,
+    "eventSlug": "tang-0619-baibi"
   },
-  "tang-0619-li-gui": {
-    "id": "tang-0619-li-gui",
+  "3000770": {
+    "id": 5000771,
     "chronology": [
       {
         "marker": "618",
@@ -331,52 +293,49 @@
     ],
     "disputes": [],
     "originalQuote": "“李轨为其伪尚书安兴贵所执以降，河右平。”",
-    "detailId": 5000771,
-    "eventId": 3000770
+    "eventId": 3000770,
+    "eventSlug": "tang-0619-li-gui"
   },
-  "tang-0619-wang-shichong": {
-    "id": "tang-0619-wang-shichong",
+  "3000771": {
+    "id": 5000769,
     "chronology": [
       {
-        "marker": "618",
-        "title": "杨侗在洛阳即位",
-        "text": "隋炀帝死讯传到洛阳后，杨侗被拥立，年号皇泰；王世充逐步控制东都军政。"
+        "marker": "围攻江都",
+        "title": "李子通自海陵进攻陈棱所守江都，迫使陈棱向两方求援",
+        "text": "李子通在海陵聚集兵众后，转而攻打江都太守陈棱。陈棱面对围攻，向沈法兴和杜伏威同时求救；杜伏威驻清流，沈法兴方面驻扬子，三支力量在江都附近彼此牵制，为李子通寻找离间和集中兵力的机会。"
       },
       {
-        "marker": "武德二年四月（619）前后",
-        "title": "王世充受封郑王",
-        "text": "王世充先受封郑王，继续以洛阳为中心处理军政。"
+        "marker": "夜袭离间",
+        "title": "毛文深招募江南人伪作沈法兴部众，夜袭杜伏威军营制造猜忌",
+        "text": "李子通的纳言毛文深提出招募江南人伪装为沈法兴军队，在夜间袭击杜伏威营地。杜伏威未能识破来者身份，认为沈法兴先行侵害自己，随即回兵报复；这项欺敌行动使原先援助陈棱的两方无法合力迎击李子通。"
       },
       {
-        "marker": "武德二年四月（619）",
-        "title": "废皇泰主、建立郑政权",
-        "text": "王世充逼杨侗让位，自称皇帝，国号郑，洛阳及河南部分州县成为其核心区域。"
+        "marker": "精锐陷城",
+        "title": "杜伏威与沈法兴相互防备时，李子通集中精锐攻陷江都并收纳守军",
+        "text": "杜伏威报袭沈法兴后，两方都担心对方继续进攻，因而不敢先向李子通决战。李子通趁其相疑集中精锐攻入江都，陈棱逃往杜伏威处；城内兵众被收纳，江都的军政资源由原来的隋将守城体系转入李子通掌握。"
       },
       {
-        "marker": "其后",
-        "title": "洛阳成为主战场",
-        "text": "郑政权与西面的唐朝、东面的河北势力相对，最终把洛阳推入长期围城和援救战争。"
+        "marker": "称吴建元",
+        "title": "李子通在江都称帝建吴，任命降将和文士分掌尚书与礼乐",
+        "text": "李子通入据江都后僭即皇帝位，国号吴，年号明政。乐伯通率万余人归降后被任为尚书左仆射，李百药典文檄、殷芊掌礼乐；这些任命把陷城后的军队收纳、年号使用和官属分工连接起来，形成可辨认的政权运作起点。"
       }
     ],
     "evidence": [
       {
-        "title": "《资治通鉴》卷一百八十七",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7187"
+        "title": "《旧唐书》卷五十六李子通传，夜袭离间与江都称吴",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷56"
       },
       {
-        "title": "《旧唐书》卷五十四 · 王世充、窦建德传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B754"
+        "title": "《新唐书》卷八十七李子通传，毛文深之计与建元明政",
+        "url": "https://zh.wikisource.org/wiki/新唐書/卷087"
       }
     ],
-    "disputes": [
-      "王世充实际控制的州县范围、让位过程和政治动机在不同史书中详略不一。"
-    ],
-    "originalQuote": "“王世充废皇泰主，自称皇帝，国号郑。”",
-    "detailId": 5000772,
-    "eventId": 3000773
+    "disputes": [],
+    "eventId": 3000771,
+    "eventSlug": "tang-0619-li-zitong-proclaims-wu"
   },
-  "tang-0619-liu-wuzhou": {
-    "id": "tang-0619-liu-wuzhou",
+  "3000772": {
+    "id": 5000773,
     "chronology": [
       {
         "marker": "武德二年五月（619）",
@@ -414,52 +373,52 @@
       "“唐失晋阳与晋南”表示军事控制的阶段性丧失，不意味着所有河东地方在同一天改旗易帜。"
     ],
     "originalQuote": "“刘武周陷并州，齐王元吉奔还京师。”",
-    "detailId": 5000773,
-    "eventId": 3000772
+    "eventId": 3000772,
+    "eventSlug": "tang-0619-liu-wuzhou"
   },
-  "tang-0620-luoyang": {
-    "id": "tang-0620-luoyang",
+  "3000773": {
+    "id": 5000772,
     "chronology": [
       {
-        "marker": "武德三年七月（620）",
-        "title": "唐军出潼关东征",
-        "text": "李世民率军离开关中，经潼关向洛阳方向推进。"
+        "marker": "618",
+        "title": "杨侗在洛阳即位",
+        "text": "隋炀帝死讯传到洛阳后，杨侗被拥立，年号皇泰；王世充逐步控制东都军政。"
       },
       {
-        "marker": "武德三年夏秋（620）",
-        "title": "夺取慈涧与外围道路",
-        "text": "唐军先取慈涧，并分兵控制洛阳周围的北邙、河阳、回洛等通道。"
+        "marker": "武德二年四月（619）前后",
+        "title": "王世充受封郑王",
+        "text": "王世充先受封郑王，继续以洛阳为中心处理军政。"
       },
       {
-        "marker": "武德三年秋冬（620）",
-        "title": "郑军多次出城交战",
-        "text": "王世充试图以出城作战解除包围，但未能改变洛阳外围形势。"
+        "marker": "武德二年四月（619）",
+        "title": "废皇泰主、建立郑政权",
+        "text": "王世充逼杨侗让位，自称皇帝，国号郑，洛阳及河南部分州县成为其核心区域。"
       },
       {
-        "marker": "武德三年冬（620）",
-        "title": "洛阳收缩防御",
-        "text": "郑政权外围州县陆续降唐，城中军民集中到宫城附近守御，等待外部援军或转机。"
+        "marker": "其后",
+        "title": "洛阳成为主战场",
+        "text": "郑政权与西面的唐朝、东面的河北势力相对，最终把洛阳推入长期围城和援救战争。"
       }
     ],
     "evidence": [
       {
-        "title": "《旧唐书》卷二 · 太宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72"
+        "title": "《资治通鉴》卷一百八十七",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7187"
       },
       {
-        "title": "《资治通鉴》卷一百八十八",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7188"
+        "title": "《旧唐书》卷五十四 · 王世充、窦建德传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B754"
       }
     ],
     "disputes": [
-      "各史对唐军夺取外围据点的先后和洛阳粮运困难的程度记载不一。"
+      "王世充实际控制的州县范围、让位过程和政治动机在不同史书中详略不一。"
     ],
-    "originalQuote": "“率诸军攻王世充于洛邑。”",
-    "detailId": 5000774,
-    "eventId": 3000776
+    "originalQuote": "“王世充废皇泰主，自称皇帝，国号郑。”",
+    "eventId": 3000773,
+    "eventSlug": "tang-0619-wang-shichong"
   },
-  "tang-0620-hedong": {
-    "id": "tang-0620-hedong",
+  "3000774": {
+    "id": 5000775,
     "chronology": [
       {
         "marker": "武德三年春（620）",
@@ -496,11 +455,80 @@
       "“河东收复”指主要军事与州县控制恢复，不等于地方秩序、户籍和行政机构在同一时间完全重建。"
     ],
     "originalQuote": "“金刚众溃，武周奔突厥。”",
-    "detailId": 5000775,
-    "eventId": 3000774
+    "eventId": 3000774,
+    "eventSlug": "tang-0620-hedong"
   },
-  "tang-0621-dou-jiande": {
-    "id": "tang-0621-dou-jiande",
+  "3000775": {
+    "id": 5000918,
+    "chronology": [
+      {
+        "marker": "唐武德三年（620年）",
+        "title": "背景",
+        "text": "在唐武德三年（620年）之前，相关各方已在政治、军事或社会层面出现变化，构成了刘武周败亡，突厥杀之的历史背景。"
+      },
+      {
+        "marker": "唐武德三年（620年）",
+        "title": "经过",
+        "text": "刘武周败于李世民后北逃突厥，突厥杀之；唐军收复山西全境，北方突厥威胁暂时缓解。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+      },
+      {
+        "title": "《资治通鉴》唐纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000775,
+    "eventSlug": "tang-0620-liu-wuzhou-defeat"
+  },
+  "3000776": {
+    "id": 5000774,
+    "chronology": [
+      {
+        "marker": "武德三年七月（620）",
+        "title": "唐军出潼关东征",
+        "text": "李世民率军离开关中，经潼关向洛阳方向推进。"
+      },
+      {
+        "marker": "武德三年夏秋（620）",
+        "title": "夺取慈涧与外围道路",
+        "text": "唐军先取慈涧，并分兵控制洛阳周围的北邙、河阳、回洛等通道。"
+      },
+      {
+        "marker": "武德三年秋冬（620）",
+        "title": "郑军多次出城交战",
+        "text": "王世充试图以出城作战解除包围，但未能改变洛阳外围形势。"
+      },
+      {
+        "marker": "武德三年冬（620）",
+        "title": "洛阳收缩防御",
+        "text": "郑政权外围州县陆续降唐，城中军民集中到宫城附近守御，等待外部援军或转机。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二 · 太宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十八",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7188"
+      }
+    ],
+    "disputes": [
+      "各史对唐军夺取外围据点的先后和洛阳粮运困难的程度记载不一。"
+    ],
+    "originalQuote": "“率诸军攻王世充于洛邑。”",
+    "eventId": 3000776,
+    "eventSlug": "tang-0620-luoyang"
+  },
+  "3000777": {
+    "id": 5000776,
     "chronology": [
       {
         "marker": "武德四年二月至三月（621）",
@@ -537,50 +565,11 @@
       "本阶段不提前把虎牢战果写入西援事件；窦建德是否能突破虎牢，要在下一事件中叙述。"
     ],
     "originalQuote": "“世民将骁勇三千五百人东趣武牢。”",
-    "detailId": 5000776,
-    "eventId": 3000777
+    "eventId": 3000777,
+    "eventSlug": "tang-0621-dou-jiande"
   },
-  "tang-0621-xiao-xian": {
-    "id": "tang-0621-xiao-xian",
-    "chronology": [
-      {
-        "marker": "武德四年九—十月",
-        "title": "夔州出发",
-        "text": "李孝恭、李靖率军由夔州顺江东下。"
-      },
-      {
-        "marker": "沿江推进",
-        "title": "先破荆门、宜都",
-        "text": "唐军先击破荆门、宜都方向的守军，再沿三峡水路逼近江陵。"
-      },
-      {
-        "marker": "江陵城下",
-        "title": "援军未到",
-        "text": "萧铣召集的外援未能及时到达，江陵的守势受到直接压力。"
-      },
-      {
-        "marker": "随后",
-        "title": "开城投降",
-        "text": "萧铣开城出降，唐军接收城内仓库并招降长江沿线州县。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷五十六 · 萧铣传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B756"
-      },
-      {
-        "title": "《资治通鉴》卷一百八十九",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7189"
-      }
-    ],
-    "disputes": [],
-    "originalQuote": "“铣乃出降，孝恭以其属送于京师。”",
-    "detailId": 5000777,
-    "eventId": 3000780
-  },
-  "tang-0621-hulao": {
-    "id": "tang-0621-hulao",
+  "3000778": {
+    "id": 5000778,
     "chronology": [
       {
         "marker": "武德四年五月（621）",
@@ -622,11 +611,89 @@
       "“前后夹击”描述战场共同顺序。"
     ],
     "originalQuote": "“建德中槊，窜匿于牛口渚……武威下擒之。”",
-    "detailId": 5000778,
-    "eventId": 3000778
+    "eventId": 3000778,
+    "eventSlug": "tang-0621-hulao"
   },
-  "tang-0621-zheng-xia-end": {
-    "id": "tang-0621-zheng-xia-end",
+  "3000779": {
+    "id": 5000780,
+    "chronology": [
+      {
+        "marker": "武德四年七月",
+        "title": "漳南聚众",
+        "text": "刘黑闼在漳南聚集约二千名部众起兵。"
+      },
+      {
+        "marker": "其后",
+        "title": "向北向东扩展",
+        "text": "他击败前来镇压的唐军，陆续攻取洺州、相州、贝州等地。"
+      },
+      {
+        "marker": "起兵初期",
+        "title": "设置官属",
+        "text": "刘黑闼先称大将军，以洺州为中心设置官属，窦建德旧官和地方武装重新加入。"
+      },
+      {
+        "marker": "武德四年下半年",
+        "title": "唐军入河北",
+        "text": "唐廷先后派出多路军队进入河北，战事由局部聚众扩展为区域性争夺。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《资治通鉴》卷一百八十九",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7189"
+      },
+      {
+        "title": "《旧唐书》卷五十五 · 刘黑闼传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B755"
+      }
+    ],
+    "disputes": [],
+    "originalQuote": "“刘黑闼起兵于漳南，众至二千人。”",
+    "eventId": 3000779,
+    "eventSlug": "tang-0621-liu-heita-first"
+  },
+  "3000780": {
+    "id": 5000777,
+    "chronology": [
+      {
+        "marker": "武德四年九—十月",
+        "title": "夔州出发",
+        "text": "李孝恭、李靖率军由夔州顺江东下。"
+      },
+      {
+        "marker": "沿江推进",
+        "title": "先破荆门、宜都",
+        "text": "唐军先击破荆门、宜都方向的守军，再沿三峡水路逼近江陵。"
+      },
+      {
+        "marker": "江陵城下",
+        "title": "援军未到",
+        "text": "萧铣召集的外援未能及时到达，江陵的守势受到直接压力。"
+      },
+      {
+        "marker": "随后",
+        "title": "开城投降",
+        "text": "萧铣开城出降，唐军接收城内仓库并招降长江沿线州县。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷五十六 · 萧铣传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B756"
+      },
+      {
+        "title": "《资治通鉴》卷一百八十九",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7189"
+      }
+    ],
+    "disputes": [],
+    "originalQuote": "“铣乃出降，孝恭以其属送于京师。”",
+    "eventId": 3000780,
+    "eventSlug": "tang-0621-xiao-xian"
+  },
+  "3000781": {
+    "id": 5000779,
     "chronology": [
       {
         "marker": "武德四年五月（621）",
@@ -668,50 +735,39 @@
       "“郑、夏辖区并入唐朝”表示军事和政权归属变化，不等于所有州县在五月至七月内完成同一套户籍、官员和赋役重建。"
     ],
     "originalQuote": "“丙寅，世充素服帅其太子、群臣诣军门降。”",
-    "detailId": 5000779,
-    "eventId": 3000781
+    "eventId": 3000781,
+    "eventSlug": "tang-0621-zheng-xia-end"
   },
-  "tang-0621-liu-heita-first": {
-    "id": "tang-0621-liu-heita-first",
+  "3000782": {
+    "id": 5000919,
     "chronology": [
       {
-        "marker": "武德四年七月",
-        "title": "漳南聚众",
-        "text": "刘黑闼在漳南聚集约二千名部众起兵。"
+        "marker": "唐武德五年（622年）",
+        "title": "背景",
+        "text": "在唐武德五年（622年）之前，相关各方已在政治、军事或社会层面出现变化，构成了唐平李子通，吴政权灭亡的历史背景。"
       },
       {
-        "marker": "其后",
-        "title": "向北向东扩展",
-        "text": "他击败前来镇压的唐军，陆续攻取洺州、相州、贝州等地。"
-      },
-      {
-        "marker": "起兵初期",
-        "title": "设置官属",
-        "text": "刘黑闼先称大将军，以洺州为中心设置官属，窦建德旧官和地方武装重新加入。"
-      },
-      {
-        "marker": "武德四年下半年",
-        "title": "唐军入河北",
-        "text": "唐廷先后派出多路军队进入河北，战事由局部聚众扩展为区域性争夺。"
+        "marker": "唐武德五年（622年）",
+        "title": "经过",
+        "text": "唐军攻灭李子通，吴政权灭亡；李子通被俘送长安，淮南地区纳入唐朝版图。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
       }
     ],
     "evidence": [
       {
-        "title": "《资治通鉴》卷一百八十九",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7189"
+        "title": "《旧唐书》",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
       },
       {
-        "title": "《旧唐书》卷五十五 · 刘黑闼传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B755"
+        "title": "《资治通鉴》唐纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
       }
     ],
     "disputes": [],
-    "originalQuote": "“刘黑闼起兵于漳南，众至二千人。”",
-    "detailId": 5000780,
-    "eventId": 3000779
+    "eventId": 3000782,
+    "eventSlug": "tang-0622-li-xia-detail"
   },
-  "tang-0622-lin-shihong-flees-ancheng": {
-    "id": "tang-0622-lin-shihong-flees-ancheng",
+  "3000783": {
+    "id": 5000781,
     "chronology": [
       {
         "marker": "药师围循",
@@ -745,11 +801,52 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000781,
-    "eventId": 3000783
+    "eventId": 3000783,
+    "eventSlug": "tang-0622-lin-shihong-flees-ancheng"
   },
-  "tang-0622-liu-heita-second": {
-    "id": "tang-0622-liu-heita-second",
+  "3000784": {
+    "id": 5000784,
+    "chronology": [
+      {
+        "marker": "武德五年十二月",
+        "title": "馆陶交战",
+        "text": "李建成军与刘黑闼在馆陶附近交战，刘黑闼战败。"
+      },
+      {
+        "marker": "北撤途中",
+        "title": "部众散去",
+        "text": "刘黑闼因粮尽撤退，部众逐渐离散。"
+      },
+      {
+        "marker": "随后",
+        "title": "饶阳被擒",
+        "text": "刘黑闼准备再入突厥时，被其所署饶州刺史诸葛德威擒获并送往洺州。"
+      },
+      {
+        "marker": "武德五年十二月",
+        "title": "洺州处死",
+        "text": "李建成下令处死刘黑闼，唐廷重新任命河北州县官员。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《资治通鉴》卷一百九十",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7190"
+      },
+      {
+        "title": "《旧唐书》卷五十五 · 刘黑闼传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B755"
+      }
+    ],
+    "disputes": [
+      "史料原载武德五年十二月；换算为公历约在623年1月。"
+    ],
+    "originalQuote": "“德威执黑闼，送洺州，斩之。”",
+    "eventId": 3000784,
+    "eventSlug": "tang-0622-liu-heita-end"
+  },
+  "3000785": {
+    "id": 5000782,
     "chronology": [
       {
         "marker": "武德五年六月起",
@@ -789,11 +886,11 @@
     ],
     "disputes": [],
     "originalQuote": "“刘黑闼引突厥之众入寇山东。”",
-    "detailId": 5000782,
-    "eventId": 3000785
+    "eventId": 3000785,
+    "eventSlug": "tang-0622-liu-heita-second"
   },
-  "tang-0622-mingshui": {
-    "id": "tang-0622-mingshui",
+  "3000786": {
+    "id": 5000783,
     "chronology": [
       {
         "marker": "武德五年三月前",
@@ -830,52 +927,11 @@
       "史书对筑堰、决水的先后细节和两军伤亡数字记载不一；"
     ],
     "originalQuote": "“大破黑闼于洺水之上，黑闼亡奔突厥。”",
-    "detailId": 5000783,
-    "eventId": 3000786
+    "eventId": 3000786,
+    "eventSlug": "tang-0622-mingshui"
   },
-  "tang-0622-liu-heita-end": {
-    "id": "tang-0622-liu-heita-end",
-    "chronology": [
-      {
-        "marker": "武德五年十二月",
-        "title": "馆陶交战",
-        "text": "李建成军与刘黑闼在馆陶附近交战，刘黑闼战败。"
-      },
-      {
-        "marker": "北撤途中",
-        "title": "部众散去",
-        "text": "刘黑闼因粮尽撤退，部众逐渐离散。"
-      },
-      {
-        "marker": "随后",
-        "title": "饶阳被擒",
-        "text": "刘黑闼准备再入突厥时，被其所署饶州刺史诸葛德威擒获并送往洺州。"
-      },
-      {
-        "marker": "武德五年十二月",
-        "title": "洺州处死",
-        "text": "李建成下令处死刘黑闼，唐廷重新任命河北州县官员。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《资治通鉴》卷一百九十",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7190"
-      },
-      {
-        "title": "《旧唐书》卷五十五 · 刘黑闼传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B755"
-      }
-    ],
-    "disputes": [
-      "史料原载武德五年十二月；换算为公历约在623年1月。"
-    ],
-    "originalQuote": "“德威执黑闼，送洺州，斩之。”",
-    "detailId": 5000784,
-    "eventId": 3000784
-  },
-  "tang-0623-fu-gongshi": {
-    "id": "tang-0623-fu-gongshi",
+  "3000787": {
+    "id": 5000785,
     "chronology": [
       {
         "marker": "起兵前",
@@ -910,93 +966,11 @@
     ],
     "disputes": [],
     "originalQuote": "“辅公祏反于丹阳，僭称帝，国号宋。”",
-    "detailId": 5000785,
-    "eventId": 3000787
+    "eventId": 3000787,
+    "eventSlug": "tang-0623-fu-gongshi"
   },
-  "tang-0624-wude-code": {
-    "id": "tang-0624-wude-code",
-    "chronology": [
-      {
-        "marker": "建国后",
-        "title": "临时条格",
-        "text": "唐廷先以简要条格处理军政和州县事务，并命官员据《开皇律》修订。"
-      },
-      {
-        "marker": "武德七年",
-        "title": "新律令格式颁行",
-        "text": "唐廷颁行新律、令、格、式，形成较完整的法令组合。"
-      },
-      {
-        "marker": "制度分工",
-        "title": "明确治理范围",
-        "text": "律用于定罪量刑，令规定官制、户籍等制度，格与式补充行政规则和文书程式。"
-      },
-      {
-        "marker": "其后",
-        "title": "逐步落地州县",
-        "text": "新取得的州县逐步据此处理户籍、赋役、官吏和刑名事务。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷五十 · 刑法志",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B750"
-      },
-      {
-        "title": "《新唐书》卷五十六 · 刑法志",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7056"
-      }
-    ],
-    "disputes": [
-      "《旧唐书》《新唐书》均支持武德七年颁行新律令；"
-    ],
-    "originalQuote": "“武德七年，颁行新律令。”",
-    "detailId": 5000786,
-    "eventId": 3000789
-  },
-  "tang-0624-yang-wengan": {
-    "id": "tang-0624-yang-wengan",
-    "chronology": [
-      {
-        "marker": "武德七年六月",
-        "title": "运输被查",
-        "text": "东宫属官向庆州都督杨文干运送铠甲，途中事情泄露。"
-      },
-      {
-        "marker": "随后",
-        "title": "庆州起兵",
-        "text": "李渊召杨文干入朝，杨文干不从并在庆州起兵；李建成也被召到宫中接受处置。"
-      },
-      {
-        "marker": "平乱阶段",
-        "title": "秦王奉命出征",
-        "text": "李渊先命李世民统军讨伐，杨文干后来被部下杀死。"
-      },
-      {
-        "marker": "事后",
-        "title": "太子未被废",
-        "text": "太子与秦王属官多人遭贬逐，但李建成仍保有皇太子位。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《资治通鉴》卷一百九十一",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7191"
-      },
-      {
-        "title": "《新唐书》卷七十九 · 隐太子建成传",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7079"
-      }
-    ],
-    "disputes": [
-      "《旧唐书》《新唐书》《资治通鉴》对铠甲由谁授意、李渊是否一度许诺改立太子及事后责任归属的叙述不同；"
-    ],
-    "originalQuote": "“壬戌，庆州都督杨文干反。”",
-    "detailId": 5000787,
-    "eventId": 3000790
-  },
-  "tang-0624-danyang": {
-    "id": "tang-0624-danyang",
+  "3000788": {
+    "id": 5000788,
     "chronology": [
       {
         "marker": "武德七年三月",
@@ -1036,11 +1010,93 @@
     ],
     "disputes": [],
     "originalQuote": "“赵郡王孝恭大破辅公祏，擒之，丹阳平。”",
-    "detailId": 5000788,
-    "eventId": 3000788
+    "eventId": 3000788,
+    "eventSlug": "tang-0624-danyang"
   },
-  "tang-0625-turks": {
-    "id": "tang-0625-turks",
+  "3000789": {
+    "id": 5000786,
+    "chronology": [
+      {
+        "marker": "建国后",
+        "title": "临时条格",
+        "text": "唐廷先以简要条格处理军政和州县事务，并命官员据《开皇律》修订。"
+      },
+      {
+        "marker": "武德七年",
+        "title": "新律令格式颁行",
+        "text": "唐廷颁行新律、令、格、式，形成较完整的法令组合。"
+      },
+      {
+        "marker": "制度分工",
+        "title": "明确治理范围",
+        "text": "律用于定罪量刑，令规定官制、户籍等制度，格与式补充行政规则和文书程式。"
+      },
+      {
+        "marker": "其后",
+        "title": "逐步落地州县",
+        "text": "新取得的州县逐步据此处理户籍、赋役、官吏和刑名事务。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷五十 · 刑法志",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B750"
+      },
+      {
+        "title": "《新唐书》卷五十六 · 刑法志",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7056"
+      }
+    ],
+    "disputes": [
+      "《旧唐书》《新唐书》均支持武德七年颁行新律令；"
+    ],
+    "originalQuote": "“武德七年，颁行新律令。”",
+    "eventId": 3000789,
+    "eventSlug": "tang-0624-wude-code"
+  },
+  "3000790": {
+    "id": 5000787,
+    "chronology": [
+      {
+        "marker": "武德七年六月",
+        "title": "运输被查",
+        "text": "东宫属官向庆州都督杨文干运送铠甲，途中事情泄露。"
+      },
+      {
+        "marker": "随后",
+        "title": "庆州起兵",
+        "text": "李渊召杨文干入朝，杨文干不从并在庆州起兵；李建成也被召到宫中接受处置。"
+      },
+      {
+        "marker": "平乱阶段",
+        "title": "秦王奉命出征",
+        "text": "李渊先命李世民统军讨伐，杨文干后来被部下杀死。"
+      },
+      {
+        "marker": "事后",
+        "title": "太子未被废",
+        "text": "太子与秦王属官多人遭贬逐，但李建成仍保有皇太子位。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《资治通鉴》卷一百九十一",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7191"
+      },
+      {
+        "title": "《新唐书》卷七十九 · 隐太子建成传",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7079"
+      }
+    ],
+    "disputes": [
+      "《旧唐书》《新唐书》《资治通鉴》对铠甲由谁授意、李渊是否一度许诺改立太子及事后责任归属的叙述不同；"
+    ],
+    "originalQuote": "“壬戌，庆州都督杨文干反。”",
+    "eventId": 3000790,
+    "eventSlug": "tang-0624-yang-wengan"
+  },
+  "3000791": {
+    "id": 5000789,
     "chronology": [
       {
         "marker": "武德八年七—八月",
@@ -1075,11 +1131,54 @@
     ],
     "disputes": [],
     "originalQuote": "“突厥寇边，诏诸军分道御之。”",
-    "detailId": 5000789,
-    "eventId": 3000791
+    "eventId": 3000791,
+    "eventSlug": "tang-0625-turks"
   },
-  "tang-0626-wei-river": {
-    "id": "tang-0626-wei-river",
+  "3000792": {
+    "id": 5000791,
+    "chronology": [
+      {
+        "marker": "六月初七前后",
+        "title": "立为太子",
+        "text": "玄武门事变后三日，李渊立李世民为皇太子，并令军国事务由太子处理。"
+      },
+      {
+        "marker": "其后",
+        "title": "清理与再用",
+        "text": "东宫、齐王府属官及二王诸子受到清理，魏征等部分旧属后来重新任用。"
+      },
+      {
+        "marker": "武德九年八月",
+        "title": "高祖传位",
+        "text": "李渊让位为太上皇，李世民在东宫显德殿即皇帝位。"
+      },
+      {
+        "marker": "年号衔接",
+        "title": "沿用武德",
+        "text": "武德年号沿用至当年年底，次年改元贞观。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二 · 太宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72"
+      },
+      {
+        "title": "《新唐书》卷二 · 太宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7002"
+      },
+      {
+        "title": "《资治通鉴》卷一百九十一",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7191"
+      }
+    ],
+    "disputes": [],
+    "originalQuote": "“八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。”",
+    "eventId": 3000792,
+    "eventSlug": "tang-0626-taizong"
+  },
+  "3000793": {
+    "id": 5000790,
     "chronology": [
       {
         "marker": "武德九年八月",
@@ -1120,54 +1219,11 @@
       "史书对突厥兵力、李世民随从人数、赠送财物及颉利退兵原因的叙述差异较大；"
     ],
     "originalQuote": "“颉利请盟于便桥，杀白马而盟。”",
-    "detailId": 5000790,
-    "eventId": 3000793
+    "eventId": 3000793,
+    "eventSlug": "tang-0626-wei-river"
   },
-  "tang-0626-taizong": {
-    "id": "tang-0626-taizong",
-    "chronology": [
-      {
-        "marker": "六月初七前后",
-        "title": "立为太子",
-        "text": "玄武门事变后三日，李渊立李世民为皇太子，并令军国事务由太子处理。"
-      },
-      {
-        "marker": "其后",
-        "title": "清理与再用",
-        "text": "东宫、齐王府属官及二王诸子受到清理，魏征等部分旧属后来重新任用。"
-      },
-      {
-        "marker": "武德九年八月",
-        "title": "高祖传位",
-        "text": "李渊让位为太上皇，李世民在东宫显德殿即皇帝位。"
-      },
-      {
-        "marker": "年号衔接",
-        "title": "沿用武德",
-        "text": "武德年号沿用至当年年底，次年改元贞观。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二 · 太宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72"
-      },
-      {
-        "title": "《新唐书》卷二 · 太宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7002"
-      },
-      {
-        "title": "《资治通鉴》卷一百九十一",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7191"
-      }
-    ],
-    "disputes": [],
-    "originalQuote": "“八月癸亥，高祖传位于皇太子，太宗即位于东宫显德殿。”",
-    "detailId": 5000791,
-    "eventId": 3000792
-  },
-  "tang-0626-xuanwumen": {
-    "id": "tang-0626-xuanwumen",
+  "3000794": {
+    "id": 5000792,
     "chronology": [
       {
         "marker": "六月初四前",
@@ -1208,11 +1264,46 @@
       "两《唐书》和《资治通鉴》对奏告内容、李元吉死亡过程、伏兵人数及李渊所在位置记载不同；"
     ],
     "originalQuote": "“世民射建成，杀之；尉迟敬德将七十骑继至。”",
-    "detailId": 5000792,
-    "eventId": 3000794
+    "eventId": 3000794,
+    "eventSlug": "tang-0626-xuanwumen"
   },
-  "tang-0627-wei-zheng-remonstrance": {
-    "id": "tang-0627-wei-zheng-remonstrance",
+  "3000795": {
+    "id": 5000795,
+    "chronology": [
+      {
+        "marker": "贞观三年",
+        "title": "唐军北向经营",
+        "text": "唐廷在边境与漠南部署军事和招抚。"
+      },
+      {
+        "marker": "贞观四年",
+        "title": "颉利可汗被擒",
+        "text": "东突厥核心政权崩解。"
+      },
+      {
+        "marker": "战后",
+        "title": "分置与安置部众",
+        "text": "唐廷调整突厥部众居处、官号和边防关系。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷2",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72"
+      },
+      {
+        "title": "《资治通鉴》卷192",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7192"
+      }
+    ],
+    "disputes": [
+      "降部安置规模、政策效果和天可汗称号的实际含义需区别诏书语言与地方执行。"
+    ],
+    "eventId": 3000795,
+    "eventSlug": "tang-0630-eastern-tujue"
+  },
+  "3000796": {
+    "id": 5000793,
     "chronology": [
       {
         "marker": "贞观元年",
@@ -1241,11 +1332,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000793,
-    "eventId": 3000796
+    "eventId": 3000796,
+    "eventSlug": "tang-0627-wei-zheng-remonstrance"
   },
-  "tang-0628-liang-luoren-kills-shidu": {
-    "id": "tang-0628-liang-luoren-kills-shidu",
+  "3000797": {
+    "id": 5000868,
+    "chronology": [
+      {
+        "marker": "贞观元年（627）",
+        "title": "太宗即位推行新政",
+        "text": "李世民即位后，以隋亡为鉴，推行轻徭薄赋、与民休息的政策，任用房玄龄、杜如晦为相。"
+      },
+      {
+        "marker": "贞观四年（630）",
+        "title": "贞观之治初见成效",
+        "text": "全国大丰收，流民回归，米价稳定，史称贞观之治。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《贞观政要》卷一·君道",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B2%9E%E8%A7%80%E6%94%BF%E8%A6%81/%E5%8D%B701"
+      },
+      {
+        "title": "《资治通鉴》卷一百九十三",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7193"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000797,
+    "eventSlug": "tang-0627-zhenguan"
+  },
+  "3000798": {
+    "id": 5000794,
     "chronology": [
       {
         "marker": "朔方经略",
@@ -1279,46 +1398,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000794,
-    "eventId": 3000798
+    "eventId": 3000798,
+    "eventSlug": "tang-0628-liang-luoren-kills-shidu"
   },
-  "tang-0630-eastern-tujue": {
-    "id": "tang-0630-eastern-tujue",
+  "3000799": {
+    "id": 5000869,
     "chronology": [
       {
-        "marker": "贞观三年",
-        "title": "唐军北向经营",
-        "text": "唐廷在边境与漠南部署军事和招抚。"
+        "marker": "贞观四年（630）",
+        "title": "朝议安置突厥降众",
+        "text": "东突厥灭亡后，唐廷讨论如何安置十余万突厥降众，温彦博与魏征各执一词。"
       },
       {
-        "marker": "贞观四年",
-        "title": "颉利可汗被擒",
-        "text": "东突厥核心政权崩解。"
-      },
-      {
-        "marker": "战后",
-        "title": "分置与安置部众",
-        "text": "唐廷调整突厥部众居处、官号和边防关系。"
+        "marker": "贞观四年（630）",
+        "title": "太宗用温彦博策",
+        "text": "太宗用温彦博策，分突厥故地为六州，设羁縻府州以统之。"
       }
     ],
     "evidence": [
       {
-        "title": "《旧唐书》卷2",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B72"
+        "title": "《资治通鉴》卷一百九十三",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7193"
       },
       {
-        "title": "《资治通鉴》卷192",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7192"
+        "title": "《旧唐书》卷一百九十九下·北狄传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7199%E4%B8%8B"
       }
     ],
-    "disputes": [
-      "降部安置规模、政策效果和天可汗称号的实际含义需区别诏书语言与地方执行。"
-    ],
-    "detailId": 5000795,
-    "eventId": 3000795
+    "disputes": [],
+    "eventId": 3000799,
+    "eventSlug": "tang-0630-turkic-settle"
   },
-  "tang-0635-tuyuhun": {
-    "id": "tang-0635-tuyuhun",
+  "3000800": {
+    "id": 5000920,
+    "chronology": [
+      {
+        "marker": "唐贞观九年（635年）",
+        "title": "背景",
+        "text": "在唐贞观九年（635年）之前，相关各方已在政治、军事或社会层面出现变化，构成了阿史那社尔率众归唐，后成唐名将的历史背景。"
+      },
+      {
+        "marker": "唐贞观九年（635年）",
+        "title": "经过",
+        "text": "突厥处罗可汗之子阿史那社尔率众归附唐朝，尚衡阳公主，后成为唐太宗倚重的将领，参与征高昌、高句丽诸役。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+      },
+      {
+        "title": "《资治通鉴》唐纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000800,
+    "eventSlug": "tang-0635-ashina-she-er"
+  },
+  "3000801": {
+    "id": 5000796,
     "chronology": [
       {
         "marker": "635年",
@@ -1349,11 +1489,11 @@
     "disputes": [
       "吐谷浑王族结局、唐军控制范围和部众迁徙需以列传、地理志和考古材料补核。"
     ],
-    "detailId": 5000796,
-    "eventId": 3000801
+    "eventId": 3000801,
+    "eventSlug": "tang-0635-tuyuhun"
   },
-  "tang-0637-feudal-prefectures": {
-    "id": "tang-0637-feudal-prefectures",
+  "3000802": {
+    "id": 5000797,
     "chronology": [
       {
         "marker": "贞观十一年",
@@ -1382,11 +1522,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000797,
-    "eventId": 3000802
+    "eventId": 3000802,
+    "eventSlug": "tang-0637-feudal-prefectures"
   },
-  "tang-0638-songzhou-night-counterattack": {
-    "id": "tang-0638-songzhou-night-counterattack",
+  "3000803": {
+    "id": 5000798,
     "chronology": [
       {
         "marker": "638年八月：吐蕃进逼松州",
@@ -1420,11 +1560,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000798,
-    "eventId": 3000803
+    "eventId": 3000803,
+    "eventSlug": "tang-0638-songzhou-night-counterattack"
   },
-  "tang-0640-gaochang": {
-    "id": "tang-0640-gaochang",
+  "3000804": {
+    "id": 5000799,
     "chronology": [
       {
         "marker": "639—640",
@@ -1453,11 +1593,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000799,
-    "eventId": 3000804
+    "eventId": 3000804,
+    "eventSlug": "tang-0640-gaochang"
   },
-  "tang-0641-wencheng": {
-    "id": "tang-0641-wencheng",
+  "3000805": {
+    "id": 5000870,
+    "chronology": [
+      {
+        "marker": "贞观十四年（640）",
+        "title": "灭高昌",
+        "text": "侯君集率军西征攻下高昌，高昌王麴文泰惊惧而死，其子麴智盛出降。"
+      },
+      {
+        "marker": "贞观十四年（640）",
+        "title": "置安西都护府",
+        "text": "唐廷在西州设置安西都护府，治交河城，以郭孝恪为首任都护。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷八十·郭孝恪传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B780"
+      },
+      {
+        "title": "《资治通鉴》卷一百九十五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7195"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000805,
+    "eventSlug": "tang-0640-xi-duhu"
+  },
+  "3000806": {
+    "id": 5000800,
     "chronology": [
       {
         "marker": "634—640年",
@@ -1488,11 +1656,11 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5000800,
-    "eventId": 3000806
+    "eventId": 3000806,
+    "eventSlug": "tang-0641-wencheng"
   },
-  "tang-0643-chengqian-plot": {
-    "id": "tang-0643-chengqian-plot",
+  "3000807": {
+    "id": 5000801,
     "chronology": [
       {
         "marker": "贞观十七年四月前",
@@ -1521,11 +1689,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000801,
-    "eventId": 3000807
+    "eventId": 3000807,
+    "eventSlug": "tang-0643-chengqian-plot"
   },
-  "tang-0644-yenqi-night-capture": {
-    "id": "tang-0644-yenqi-night-capture",
+  "3000808": {
+    "id": 5000802,
     "chronology": [
       {
         "marker": "644年八月：唐廷确定出兵路线",
@@ -1559,11 +1727,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000802,
-    "eventId": 3000808
+    "eventId": 3000808,
+    "eventSlug": "tang-0644-yenqi-night-capture"
   },
-  "tang-0645-goguryeo-first": {
-    "id": "tang-0645-goguryeo-first",
+  "3000809": {
+    "id": 5000803,
     "chronology": [
       {
         "marker": "645年",
@@ -1594,11 +1762,11 @@
     "disputes": [
       "安市城守将、守城细节、唐军伤亡和退兵主因有异文。"
     ],
-    "detailId": 5000803,
-    "eventId": 3000809
+    "eventId": 3000809,
+    "eventSlug": "tang-0645-goguryeo-first"
   },
-  "tang-0646-xueyantuo-collapse": {
-    "id": "tang-0646-xueyantuo-collapse",
+  "3000810": {
+    "id": 5000804,
     "chronology": [
       {
         "marker": "贞观二十年前",
@@ -1627,11 +1795,44 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000804,
-    "eventId": 3000810
+    "eventId": 3000810,
+    "eventSlug": "tang-0646-xueyantuo-collapse"
   },
-  "tang-0649-taizong-gaozong": {
-    "id": "tang-0649-taizong-gaozong",
+  "3000811": {
+    "id": 5000921,
+    "chronology": [
+      {
+        "marker": "唐贞观二十二年（648年）",
+        "title": "背景",
+        "text": "在唐贞观二十二年（648年）之前，相关各方已在政治、军事或社会层面出现变化，构成了唐高宗李治被立为太子，贞观后期继承安排确定的历史背景。"
+      },
+      {
+        "marker": "唐贞观二十二年（648年）",
+        "title": "经过",
+        "text": "李承乾谋反被废后，唐太宗立晋王李治为太子；长孙无忌、褚遂良等受遗诏辅政，贞观后期的继承安排最终确定。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
+      },
+      {
+        "marker": "唐贞观二十二年（648年）稍后",
+        "title": "影响",
+        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》",
+        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
+      },
+      {
+        "title": "《资治通鉴》唐纪",
+        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000811,
+    "eventSlug": "tang-0648-gaozong-crown"
+  },
+  "3000812": {
+    "id": 5000805,
     "chronology": [
       {
         "marker": "649年",
@@ -1662,11 +1863,11 @@
     "disputes": [
       "太宗晚年疾病、继统安排和高宗与武后关系有不同叙事层次。"
     ],
-    "detailId": 5000805,
-    "eventId": 3000812
+    "eventId": 3000812,
+    "eventSlug": "tang-0649-taizong-gaozong"
   },
-  "tang-0655-wu-zhao-empress": {
-    "id": "tang-0655-wu-zhao-empress",
+  "3000813": {
+    "id": 5000806,
     "chronology": [
       {
         "marker": "永徽六年十月前",
@@ -1695,11 +1896,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000806,
-    "eventId": 3000813
+    "eventId": 3000813,
+    "eventSlug": "tang-0655-wu-zhao-empress"
   },
-  "tang-0657-western-turkic": {
-    "id": "tang-0657-western-turkic",
+  "3000814": {
+    "id": 5000871,
+    "chronology": [
+      {
+        "marker": "永徽六年（655）",
+        "title": "褚遂良被贬",
+        "text": "褚遂良因反对立武后，被贬为潭州都督，随后转桂州，再贬爱州。"
+      },
+      {
+        "marker": "显庆四年（659）",
+        "title": "长孙无忌被贬自尽",
+        "text": "许敬宗诬告长孙无忌谋反，高宗逼其自尽，关陇贵族集团失势。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷六十五·长孙无忌传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7065"
+      },
+      {
+        "title": "《资治通鉴》卷二百",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7200"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000814,
+    "eventSlug": "tang-0655-zhangsun-exiled"
+  },
+  "3000815": {
+    "id": 5000807,
     "chronology": [
       {
         "marker": "657年",
@@ -1728,11 +1957,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000807,
-    "eventId": 3000815
+    "eventId": 3000815,
+    "eventSlug": "tang-0657-western-turkic"
   },
-  "tang-0660-baekje-sabi-capture": {
-    "id": "tang-0660-baekje-sabi-capture",
+  "3000816": {
+    "id": 5000808,
     "chronology": [
       {
         "marker": "660年夏：苏定方会合水陆军",
@@ -1766,11 +1995,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000808,
-    "eventId": 3000816
+    "eventId": 3000816,
+    "eventSlug": "tang-0660-baekje-sabi-capture"
   },
-  "tang-0663-baekgang": {
-    "id": "tang-0663-baekgang",
+  "3000817": {
+    "id": 5000809,
     "chronology": [
       {
         "marker": "660—662年",
@@ -1801,11 +2030,39 @@
     "disputes": [
       "不同纪传对具体日次、规模与人物功过的侧重不一；"
     ],
-    "detailId": 5000809,
-    "eventId": 3000817
+    "eventId": 3000817,
+    "eventSlug": "tang-0663-baekgang"
   },
-  "tang-0668-goguryeo-end": {
-    "id": "tang-0668-goguryeo-end",
+  "3000818": {
+    "id": 5000872,
+    "chronology": [
+      {
+        "marker": "麟德元年（664）",
+        "title": "上官仪谋废后",
+        "text": "上官仪密谋废后，事泄被杀，其子上官庭芝亦死。"
+      },
+      {
+        "marker": "麟德元年（664）",
+        "title": "二圣临朝",
+        "text": "高宗因风眩头重，目不能视，百官奏事多由武后决断，内外称'二圣'。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷六·则天皇后本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴》卷二百一",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7201"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000818,
+    "eventSlug": "tang-0664-wu-regency"
+  },
+  "3000819": {
+    "id": 5000810,
     "chronology": [
       {
         "marker": "666—667",
@@ -1834,11 +2091,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000810,
-    "eventId": 3000819
+    "eventId": 3000819,
+    "eventSlug": "tang-0668-goguryeo-end"
   },
-  "tang-0670-dafeichuan-defeat": {
-    "id": "tang-0670-dafeichuan-defeat",
+  "3000820": {
+    "id": 5000811,
     "chronology": [
       {
         "marker": "咸亨元年",
@@ -1867,11 +2124,41 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000811,
-    "eventId": 3000820
+    "eventId": 3000820,
+    "eventSlug": "tang-0670-dafeichuan-defeat"
   },
-  "tang-0679-pei-xingjian-captures-western-turks": {
-    "id": "tang-0679-pei-xingjian-captures-western-turks",
+  "3000821": {
+    "id": 5000873,
+    "chronology": [
+      {
+        "marker": "上元二年（675）",
+        "title": "太子李弘暴卒",
+        "text": "太子李弘从上幸合壁宫，暴卒，时年二十四。"
+      },
+      {
+        "marker": "上元二年（675）",
+        "title": "追谥孝敬皇帝",
+        "text": "高宗悲痛，追谥李弘为孝敬皇帝。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷八十六·高宗中宗诸子传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7086"
+      },
+      {
+        "title": "《资治通鉴》卷二百二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7202"
+      }
+    ],
+    "disputes": [
+      "太子李弘之死是否为武后鸩杀，史料记载不一，时人疑之，但无确证。"
+    ],
+    "eventId": 3000821,
+    "eventSlug": "tang-0675-li-hong"
+  },
+  "3000822": {
+    "id": 5000812,
     "chronology": [
       {
         "marker": "679年夏：裴行俭改用使团路线",
@@ -1905,11 +2192,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000812,
-    "eventId": 3000822
+    "eventId": 3000822,
+    "eventSlug": "tang-0679-pei-xingjian-captures-western-turks"
   },
-  "tang-0682-second-turkic-restoration": {
-    "id": "tang-0682-second-turkic-restoration",
+  "3000823": {
+    "id": 5000874,
+    "chronology": [
+      {
+        "marker": "调露二年（680）",
+        "title": "搜东宫得皂甲",
+        "text": "武后命人发其事，遣人搜东宫，搜得皂甲数百具，反状已具。"
+      },
+      {
+        "marker": "调露二年（680）",
+        "title": "李贤被废",
+        "text": "武后不可赦，废李贤为庶人，押送长安幽禁，立李显为太子。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷八十六·高宗中宗诸子传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7086"
+      },
+      {
+        "title": "《资治通鉴》卷二百二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7202"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000823,
+    "eventSlug": "tang-0680-li-xian"
+  },
+  "3000824": {
+    "id": 5000813,
     "chronology": [
       {
         "marker": "降户不安",
@@ -1943,11 +2258,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000813,
-    "eventId": 3000824
+    "eventId": 3000824,
+    "eventSlug": "tang-0682-second-turkic-restoration"
   },
-  "tang-0683-gaozong-succession": {
-    "id": "tang-0683-gaozong-succession",
+  "3000825": {
+    "id": 5000814,
     "chronology": [
       {
         "marker": "弘道元年十二月",
@@ -1976,11 +2291,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000814,
-    "eventId": 3000825
+    "eventId": 3000825,
+    "eventSlug": "tang-0683-gaozong-succession"
   },
-  "tang-0684-xu-jingye": {
-    "id": "tang-0684-xu-jingye",
+  "3000826": {
+    "id": 5000875,
+    "chronology": [
+      {
+        "marker": "弘道元年（683）",
+        "title": "高宗病重立遗诏",
+        "text": "高宗病重，令裴炎等为辅政大臣，遗诏'军国大事有不决者，兼取天后进止'。"
+      },
+      {
+        "marker": "弘道元年（683）",
+        "title": "高宗去世",
+        "text": "高宗去世，太子L显即位，武则天以皇太后身份临朝称制。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷五·高宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7005"
+      },
+      {
+        "title": "《资治通鉴》卷二百三",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7203"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000826,
+    "eventSlug": "tang-0683-gaozong-testament"
+  },
+  "3000827": {
+    "id": 5000815,
     "chronology": [
       {
         "marker": "684年",
@@ -2009,11 +2352,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000815,
-    "eventId": 3000827
+    "eventId": 3000827,
+    "eventSlug": "tang-0684-xu-jingye"
   },
-  "tang-0689-wei-daijia-yishijiahe-defeat": {
-    "id": "tang-0689-wei-daijia-yishijiahe-defeat",
+  "3000828": {
+    "id": 5000876,
+    "chronology": [
+      {
+        "marker": "嗣圣元年（684）",
+        "title": "中宗欲以韦玄贞为侍中",
+        "text": "中宗即位后欲以韦后父韦玄贞为侍中，裴炎反对，中宗怒。"
+      },
+      {
+        "marker": "嗣圣元年（684）",
+        "title": "武后废中宗",
+        "text": "武后召集百官于乾元殿，宣太后令，废中宗为庐陵王，立豫王李旦为帝。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷七·中宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7007"
+      },
+      {
+        "title": "《资治通鉴》卷二百三",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7203"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000828,
+    "eventSlug": "tang-0684-zhongzong-deposed"
+  },
+  "3000829": {
+    "id": 5000877,
+    "chronology": [
+      {
+        "marker": "垂拱元年（685）",
+        "title": "置铜匦受密奏",
+        "text": "武则天于朝堂置铜匦，受天下密奏，人人自危。"
+      },
+      {
+        "marker": "天授元年（690）",
+        "title": "酷吏诛杀宗室",
+        "text": "丘神勣、周兴等先后诛杀李唐宗室及不附己者数百家。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百八十六上·酷吏传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7186%E4%B8%8A"
+      },
+      {
+        "title": "《资治通鉴》卷二百三",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7203"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000829,
+    "eventSlug": "tang-0685-wu-cruel"
+  },
+  "3000830": {
+    "id": 5000816,
     "chronology": [
       {
         "marker": "689年五月：韦待价受命西征",
@@ -2047,11 +2446,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000816,
-    "eventId": 3000830
+    "eventId": 3000830,
+    "eventSlug": "tang-0689-wei-daijia-yishijiahe-defeat"
   },
-  "tang-0690-wuzhou": {
-    "id": "tang-0690-wuzhou",
+  "3000831": {
+    "id": 5000878,
+    "chronology": [
+      {
+        "marker": "天授元年（690）",
+        "title": "改官制",
+        "text": "武则天改六曹、六部为周制六官，以吏部为天官、户部为地官等。"
+      },
+      {
+        "marker": "天授元年（690）",
+        "title": "迁都洛阳",
+        "text": "武则天迁都洛阳，改称神都，改旗帜为金色。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷六·则天皇后本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴》卷二百四",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7204"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000831,
+    "eventSlug": "tang-0690-wu-bureaucracy"
+  },
+  "3000832": {
+    "id": 5000817,
     "chronology": [
       {
         "marker": "684—689",
@@ -2082,11 +2509,39 @@
     "disputes": [
       "官员来源、酷吏作用和政策效果需分时期分析，避免单一善恶框架。"
     ],
-    "detailId": 5000817,
-    "eventId": 3000832
+    "eventId": 3000832,
+    "eventSlug": "tang-0690-wuzhou"
   },
-  "tang-0692-ansi-four-garrisons": {
-    "id": "tang-0692-ansi-four-garrisons",
+  "3000833": {
+    "id": 5000880,
+    "chronology": [
+      {
+        "marker": "天授二年（691）",
+        "title": "狄仁杰拜相",
+        "text": "武则天以狄仁杰为地官侍郎、同凤阁鸾台平章事。"
+      },
+      {
+        "marker": "天授二年（691）",
+        "title": "多所匡益",
+        "text": "狄仁杰为人正直，多所匡益，为武周时期良相。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷八十九·狄仁杰传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B789"
+      },
+      {
+        "title": "《资治通鉴》卷二百五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7205"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000833,
+    "eventSlug": "tang-0691-di-renjie"
+  },
+  "3000834": {
+    "id": 5000818,
     "chronology": [
       {
         "marker": "长寿元年",
@@ -2115,11 +2570,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000818,
-    "eventId": 3000834
+    "eventId": 3000834,
+    "eventSlug": "tang-0692-ansi-four-garrisons"
   },
-  "tang-0696-khitan-rebellion": {
-    "id": "tang-0696-khitan-rebellion",
+  "3000835": {
+    "id": 5000879,
+    "chronology": [
+      {
+        "marker": "长寿元年（692）",
+        "title": "推行殿试",
+        "text": "武则天推行殿试制度，亲自策问贡士，以文策定高下。"
+      },
+      {
+        "marker": "长寿元年（692）",
+        "title": "设武举",
+        "text": "武则天设武举，选拔军事人才，扩大科举取士范围。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷六·则天皇后本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
+      },
+      {
+        "title": "《通典》卷十五·选举",
+        "url": "https://zh.wikisource.org/zh-hans/%E9%80%9A%E5%85%B8/%E5%8D%B715"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000835,
+    "eventSlug": "tang-0692-wu-exam"
+  },
+  "3000836": {
+    "id": 5000819,
     "chronology": [
       {
         "marker": "万岁通天元年",
@@ -2148,11 +2631,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000819,
-    "eventId": 3000836
+    "eventId": 3000836,
+    "eventSlug": "tang-0696-khitan-rebellion"
   },
-  "tang-0698-balhae-jingguo": {
-    "id": "tang-0698-balhae-jingguo",
+  "3000837": {
+    "id": 5000881,
+    "chronology": [
+      {
+        "marker": "圣历元年（697）",
+        "title": "张昌宗得幸",
+        "text": "张昌宗以容貌得幸于武则天，贵宠无比，干预朝政。"
+      },
+      {
+        "marker": "圣历元年（697）",
+        "title": "编撰《三教珠英》",
+        "text": "武后命张昌宗主持编撰《三教珠英》，引文学之士张说、宋之问等参与。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷七十八·张行成传附张易之张昌宗",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B778"
+      },
+      {
+        "title": "《资治通鉴》卷二百六",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7206"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000837,
+    "eventSlug": "tang-0697-zhang-brothers"
+  },
+  "3000838": {
+    "id": 5000820,
     "chronology": [
       {
         "marker": "营州乱后",
@@ -2181,11 +2692,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000820,
-    "eventId": 3000838
+    "eventId": 3000838,
+    "eventSlug": "tang-0698-balhae-jingguo"
   },
-  "tang-0705-shenlong": {
-    "id": "tang-0705-shenlong",
+  "3000839": {
+    "id": 5000821,
     "chronology": [
       {
         "marker": "705年初",
@@ -2216,11 +2727,67 @@
     "disputes": [
       "政变动机、武则天退位过程与后世忠唐叙事有距离。"
     ],
-    "detailId": 5000821,
-    "eventId": 3000839
+    "eventId": 3000839,
+    "eventSlug": "tang-0705-shenlong"
   },
-  "tang-0707-li-chongjun-xuanwumen-defeat": {
-    "id": "tang-0707-li-chongjun-xuanwumen-defeat",
+  "3000840": {
+    "id": 5000883,
+    "chronology": [
+      {
+        "marker": "神龙元年（705）",
+        "title": "韦后专权",
+        "text": "中宗复位后，韦后专权，与武三思勾结，干预朝政。"
+      },
+      {
+        "marker": "景龙四年（710）",
+        "title": "韦后欲称帝",
+        "text": "韦后欲效仿武则天称帝，安乐公主请为皇太女。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷七·中宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7007"
+      },
+      {
+        "title": "《资治通鉴》卷二百八",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7208"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000840,
+    "eventSlug": "tang-0705-wei-regency"
+  },
+  "3000841": {
+    "id": 5000882,
+    "chronology": [
+      {
+        "marker": "神龙元年（705）",
+        "title": "斩张昌宗、张易之",
+        "text": "张柬之等斩张昌宗、张易之兄弟于廊下，逼武则天传位于太子L显。"
+      },
+      {
+        "marker": "神龙元年（705）",
+        "title": "武后退位",
+        "text": "武则天被迁往上阳宫，武周政权结束。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷六·则天皇后本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
+      },
+      {
+        "title": "《资治通鉴》卷二百七",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7207"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000841,
+    "eventSlug": "tang-0705-wu-retire"
+  },
+  "3000842": {
+    "id": 5000822,
     "chronology": [
       {
         "marker": "707年七月：李重俊调羽林军",
@@ -2254,46 +2821,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000822,
-    "eventId": 3000842
+    "eventId": 3000842,
+    "eventSlug": "tang-0707-li-chongjun-xuanwumen-defeat"
   },
-  "tang-0710-tanglong": {
-    "id": "tang-0710-tanglong",
-    "chronology": [
-      {
-        "marker": "景龙四年六月（710）",
-        "title": "中宗突然去世",
-        "text": "韦后拥立温王李重茂并以皇太后临朝，韦氏亲属掌握宫门和中枢人事，继承格局迅速紧张。"
-      },
-      {
-        "marker": "六月二十日前后",
-        "title": "李隆基联络禁军入宫",
-        "text": "临淄王李隆基与太平公主一方联系羽林军将领，夜入宫城，控制玄武门并杀韦后、安乐公主等。"
-      },
-      {
-        "marker": "政变以后",
-        "title": "睿宗复位",
-        "text": "少帝让位于相王李旦，李隆基被立为皇太子；李隆基与太平公主之间的权力竞争延续到713年。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
-      },
-      {
-        "title": "《资治通鉴》唐纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
-      }
-    ],
-    "disputes": [
-      "不同纪传对具体日次、规模与人物功过的侧重不一；"
-    ],
-    "detailId": 5000823,
-    "eventId": 3000845
-  },
-  "tang-0710-jincheng-princess-tibet": {
-    "id": "tang-0710-jincheng-princess-tibet",
+  "3000843": {
+    "id": 5000824,
     "chronology": [
       {
         "marker": "710年正月丁丑：确定送亲使",
@@ -2327,11 +2859,74 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000824,
-    "eventId": 3000843
+    "eventId": 3000843,
+    "eventSlug": "tang-0710-jincheng-princess-tibet"
   },
-  "tang-0712-xuanzong-accession": {
-    "id": "tang-0712-xuanzong-accession",
+  "3000844": {
+    "id": 5000884,
+    "chronology": [
+      {
+        "marker": "景云元年（710）",
+        "title": "太平公主争权",
+        "text": "睿宗即位后，太平公主与李隆基争权，引用萧至忠、窦怀贞等为相。"
+      },
+      {
+        "marker": "延和元年（712）",
+        "title": "睿宗传位",
+        "text": "睿宗最终传位李隆基，但太平公主仍干预朝政。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百八十三·外戚传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7183"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7210"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000844,
+    "eventSlug": "tang-0710-taiping-struggle"
+  },
+  "3000845": {
+    "id": 5000823,
+    "chronology": [
+      {
+        "marker": "景龙四年六月（710）",
+        "title": "中宗突然去世",
+        "text": "韦后拥立温王李重茂并以皇太后临朝，韦氏亲属掌握宫门和中枢人事，继承格局迅速紧张。"
+      },
+      {
+        "marker": "六月二十日前后",
+        "title": "李隆基联络禁军入宫",
+        "text": "临淄王李隆基与太平公主一方联系羽林军将领，夜入宫城，控制玄武门并杀韦后、安乐公主等。"
+      },
+      {
+        "marker": "政变以后",
+        "title": "睿宗复位",
+        "text": "少帝让位于相王李旦，李隆基被立为皇太子；李隆基与太平公主之间的权力竞争延续到713年。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8"
+      },
+      {
+        "title": "《资治通鉴》唐纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91"
+      }
+    ],
+    "disputes": [
+      "不同纪传对具体日次、规模与人物功过的侧重不一；"
+    ],
+    "eventId": 3000845,
+    "eventSlug": "tang-0710-tanglong"
+  },
+  "3000846": {
+    "id": 5000825,
     "chronology": [
       {
         "marker": "延和元年八月前",
@@ -2360,11 +2955,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000825,
-    "eventId": 3000846
+    "eventId": 3000846,
+    "eventSlug": "tang-0712-xuanzong-accession"
   },
-  "tang-0713-balhae-investiture": {
-    "id": "tang-0713-balhae-investiture",
+  "3000847": {
+    "id": 5000826,
     "chronology": [
       {
         "marker": "使节出发",
@@ -2393,11 +2988,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000826,
-    "eventId": 3000847
+    "eventId": 3000847,
+    "eventSlug": "tang-0713-balhae-investiture"
   },
-  "tang-0713-elimination-taiping": {
-    "id": "tang-0713-elimination-taiping",
+  "3000848": {
+    "id": 5000827,
     "chronology": [
       {
         "marker": "710—712年",
@@ -2431,11 +3026,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000827,
-    "eventId": 3000848
+    "eventId": 3000848,
+    "eventSlug": "tang-0713-elimination-taiping"
   },
-  "tang-0713-kaiyuan-realignment": {
-    "id": "tang-0713-kaiyuan-realignment",
+  "3000849": {
+    "id": 5000828,
     "chronology": [
       {
         "marker": "712—713",
@@ -2464,11 +3059,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000828,
-    "eventId": 3000849
+    "eventId": 3000849,
+    "eventSlug": "tang-0713-kaiyuan-realignment"
   },
-  "tang-0716-mochuo-death-bilga-succession": {
-    "id": "tang-0716-mochuo-death-bilga-succession",
+  "3000850": {
+    "id": 5000885,
+    "chronology": [
+      {
+        "marker": "开元元年（713）",
+        "title": "姚崇上十事要说",
+        "text": "姚崇因奏十事要说，包括行仁政、止边疆远政、去佞幸、抑宦官等。"
+      },
+      {
+        "marker": "开元元年（713）",
+        "title": "玄宗许之",
+        "text": "玄宗许之，姚崇拜相，这十事要说成为开元初年的施政纲领。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷九十六·姚崇传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B796"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7210"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000850,
+    "eventSlug": "tang-0713-yao-chong"
+  },
+  "3000851": {
+    "id": 5000829,
     "chronology": [
       {
         "marker": "716年六月：默啜攻九姓拔曳固",
@@ -2502,11 +3125,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000829,
-    "eventId": 3000851
+    "eventId": 3000851,
+    "eventSlug": "tang-0716-mochuo-death-bilga-succession"
   },
-  "tang-0725-taishan-fengshan": {
-    "id": "tang-0725-taishan-fengshan",
+  "3000852": {
+    "id": 5000886,
+    "chronology": [
+      {
+        "marker": "开元四年（716）",
+        "title": "姚崇罢相",
+        "text": "姚崇罢相，宋璟继之。"
+      },
+      {
+        "marker": "开元四年（716）",
+        "title": "宋璟执政",
+        "text": "宋璟守法持正，赏罚无私，对玄宗犯颜直谏，与姚崇并称开元贤相。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷九十六·宋璟传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B796"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十一",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7211"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000852,
+    "eventSlug": "tang-0716-song-jing"
+  },
+  "3000853": {
+    "id": 5000888,
+    "chronology": [
+      {
+        "marker": "开元九年（721）",
+        "title": "宇文融建议括户",
+        "text": "宇文融建议检括逃户，玄宗任为劝农使。"
+      },
+      {
+        "marker": "开元九年（721）",
+        "title": "括得逃户八十余万",
+        "text": "括得逃户八十余万，括得田亦称是，增加了国家财政收入。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百四·宇文融传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7104"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7212"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000853,
+    "eventSlug": "tang-0721-yuwen-rong"
+  },
+  "3000854": {
+    "id": 5000887,
+    "chronology": [
+      {
+        "marker": "开元十年（722）",
+        "title": "张说建议改革兵制",
+        "text": "张说建议改革兵制，募兵十二万，宿卫京师，名曰'长从宿卫'。"
+      },
+      {
+        "marker": "开元十年（722）",
+        "title": "府兵制瓦解",
+        "text": "府兵制因均田制破坏、农民逃亡而逐渐瓦解，募兵制取而代之。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷九十七·张说传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B797"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7212"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000854,
+    "eventSlug": "tang-0722-zhang-shuo"
+  },
+  "3000855": {
+    "id": 5000830,
     "chronology": [
       {
         "marker": "开元十三年",
@@ -2535,11 +3242,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000830,
-    "eventId": 3000855
+    "eventId": 3000855,
+    "eventSlug": "tang-0725-taishan-fengshan"
   },
-  "tang-0727-guazhou-changyue-defense": {
-    "id": "tang-0727-guazhou-changyue-defense",
+  "3000856": {
+    "id": 5000831,
     "chronology": [
       {
         "marker": "727年九月丙子：瓜州被陷",
@@ -2573,11 +3280,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000831,
-    "eventId": 3000856
+    "eventId": 3000856,
+    "eventSlug": "tang-0727-guazhou-changyue-defense"
   },
-  "tang-0729-liyi-shibao-fortress": {
-    "id": "tang-0729-liyi-shibao-fortress",
+  "3000857": {
+    "id": 5000832,
     "chronology": [
       {
         "marker": "729年春：石堡成为河右威胁",
@@ -2611,11 +3318,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000832,
-    "eventId": 3000857
+    "eventId": 3000857,
+    "eventSlug": "tang-0729-liyi-shibao-fortress"
   },
-  "tang-0732-liyi-xiqidan-victory": {
-    "id": "tang-0732-liyi-xiqidan-victory",
+  "3000858": {
+    "id": 5000833,
     "chronology": [
       {
         "marker": "732年正月：李祎受命北伐",
@@ -2649,11 +3356,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000833,
-    "eventId": 3000858
+    "eventId": 3000858,
+    "eventSlug": "tang-0732-liyi-xiqidan-victory"
   },
-  "tang-0738-nanzhao-unification": {
-    "id": "tang-0738-nanzhao-unification",
+  "3000859": {
+    "id": 5000890,
+    "chronology": [
+      {
+        "marker": "开元二十四年（736）",
+        "title": "李林甫专权",
+        "text": "李林甫为相十九年，专权朝政，排斥异己，杜绝言路。"
+      },
+      {
+        "marker": "天宝十一载（752）",
+        "title": "李林甫死",
+        "text": "李林甫死，杨国忠专权，朝政更加腐败。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百五·李林甫传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7105"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7215"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000859,
+    "eventSlug": "tang-0736-li-lin-fu"
+  },
+  "3000860": {
+    "id": 5000889,
+    "chronology": [
+      {
+        "marker": "开元二十四年（736）",
+        "title": "张九龄罢相",
+        "text": "张九龄因谏阻废太子、反对牛仙客入相、指斥李林甫，被玄宗罢相。"
+      },
+      {
+        "marker": "开元二十四年（736）",
+        "title": "李林甫专权",
+        "text": "李林甫自此专权，口蜜腹剑，排斥异己，朝政日非。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷九十九·张九龄传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7099"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十四",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7214"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000860,
+    "eventSlug": "tang-0736-zhang-jiuling"
+  },
+  "3000861": {
+    "id": 5000834,
     "chronology": [
       {
         "marker": "扩张阶段",
@@ -2682,11 +3445,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000834,
-    "eventId": 3000861
+    "eventId": 3000861,
+    "eventSlug": "tang-0738-nanzhao-unification"
   },
-  "tang-0742-tianbao-renaming": {
-    "id": "tang-0742-tianbao-renaming",
+  "3000862": {
+    "id": 5000892,
+    "chronology": [
+      {
+        "marker": "天宝元年（742）",
+        "title": "安禄山得宠",
+        "text": "安禄山以胡人身份得宠于玄宗，身兼范阳、平卢、河东三镇节度使。"
+      },
+      {
+        "marker": "天宝十四载（755）",
+        "title": "安史之乱爆发",
+        "text": "安禄山阳为愚忠，阴怀异志，暗中积蓄力量，最终发动安史之乱。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二百上·安禄山传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7200%E4%B8%8A"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7215"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000862,
+    "eventSlug": "tang-0742-an-lushan"
+  },
+  "3000863": {
+    "id": 5000835,
     "chronology": [
       {
         "marker": "天宝元年正月",
@@ -2715,11 +3506,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000835,
-    "eventId": 3000863
+    "eventId": 3000863,
+    "eventSlug": "tang-0742-tianbao-renaming"
   },
-  "tang-0747-pamir-expedition": {
-    "id": "tang-0747-pamir-expedition",
+  "3000864": {
+    "id": 5000891,
+    "chronology": [
+      {
+        "marker": "天宝四载（745）",
+        "title": "杨贵妃得宠",
+        "text": "玄宗纳杨玉环为贵妃，宠幸无比。"
+      },
+      {
+        "marker": "天宝四载（745）",
+        "title": "杨氏权倾天下",
+        "text": "杨氏权倾天下，杨国忠因裙带关系掌权，朝政腐败。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百八·杨贵妃传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7108"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7215"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000864,
+    "eventSlug": "tang-0745-yang-guifei"
+  },
+  "3000865": {
+    "id": 5000836,
     "chronology": [
       {
         "marker": "747年",
@@ -2748,11 +3567,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000836,
-    "eventId": 3000865
+    "eventId": 3000865,
+    "eventSlug": "tang-0747-pamir-expedition"
   },
-  "tang-0750-nanzhao-rebellion": {
-    "id": "tang-0750-nanzhao-rebellion",
+  "3000866": {
+    "id": 5000837,
     "chronology": [
       {
         "marker": "边郡摩擦",
@@ -2781,11 +3600,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000837,
-    "eventId": 3000866
+    "eventId": 3000866,
+    "eventSlug": "tang-0750-nanzhao-rebellion"
   },
-  "tang-0751-talas": {
-    "id": "tang-0751-talas",
+  "3000867": {
+    "id": 5000838,
     "chronology": [
       {
         "marker": "751年",
@@ -2816,11 +3635,39 @@
     "disputes": [
       "战役规模、参战民族、技术传播和唐失去中亚的时间点均有争议。"
     ],
-    "detailId": 5000838,
-    "eventId": 3000867
+    "eventId": 3000867,
+    "eventSlug": "tang-0751-talas"
   },
-  "tang-0755-anshi-start": {
-    "id": "tang-0755-anshi-start",
+  "3000868": {
+    "id": 5000893,
+    "chronology": [
+      {
+        "marker": "天宝十一载（752）",
+        "title": "杨国忠专权",
+        "text": "李林甫死后，杨国忠专权。"
+      },
+      {
+        "marker": "天宝十四载（755）",
+        "title": "与安禄山矛盾激化",
+        "text": "杨国忠与安禄山矛盾激化，多次言安禄山必反，加速了安史之乱的爆发。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百六·杨国忠传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7106"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十六",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7216"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000868,
+    "eventSlug": "tang-0752-yang-guo-zhong"
+  },
+  "3000869": {
+    "id": 5000839,
     "chronology": [
       {
         "marker": "755年十一月",
@@ -2851,11 +3698,67 @@
     "disputes": [
       "起兵主因、潼关责任和死亡数字存在叙事差异。"
     ],
-    "detailId": 5000839,
-    "eventId": 3000869
+    "eventId": 3000869,
+    "eventSlug": "tang-0755-anshi-start"
   },
-  "tang-0756-tongguan-fall": {
-    "id": "tang-0756-tongguan-fall",
+  "3000870": {
+    "id": 5000894,
+    "chronology": [
+      {
+        "marker": "至德元载（756）",
+        "title": "禁军杀杨国忠",
+        "text": "玄宗西逃途中，至马嵬坡，禁军杀杨国忠。"
+      },
+      {
+        "marker": "至德元载（756）",
+        "title": "杨贵妃被杀",
+        "text": "玄宗被迫赐杨贵妃自尽，太子李亨北上灵武即位。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百八·杨贵妃传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7108"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十八",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7218"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000870,
+    "eventSlug": "tang-0756-mawei"
+  },
+  "3000871": {
+    "id": 5000895,
+    "chronology": [
+      {
+        "marker": "至德元载（756）",
+        "title": "李亨北上灵武",
+        "text": "马嵬坡之变后，太子李亨北上灵武。"
+      },
+      {
+        "marker": "至德元载（756）",
+        "title": "肃宗即位",
+        "text": "在群臣劝进下即位，是为肃宗，玄宗被尊为太上皇。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷十·肃宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7010"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十八",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7218"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000871,
+    "eventSlug": "tang-0756-suzong"
+  },
+  "3000872": {
+    "id": 5000840,
     "chronology": [
       {
         "marker": "天宝十五载六月前",
@@ -2884,11 +3787,75 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000840,
-    "eventId": 3000872
+    "eventId": 3000872,
+    "eventSlug": "tang-0756-tongguan-fall"
   },
-  "tang-0759-shi-siming-usurpation": {
-    "id": "tang-0759-shi-siming-usurpation",
+  "3000873": {
+    "id": 5000897,
+    "chronology": [
+      {
+        "marker": "至德二载（757）",
+        "title": "收复长安",
+        "text": "郭子仪率唐军与回纥援军收复长安。"
+      },
+      {
+        "marker": "至德二载（757）",
+        "title": "收复洛阳",
+        "text": "郭子仪率唐军收复洛阳，肃宗、玄宗先后还京。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百二十·郭子仪传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7120"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十九",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7219"
+      },
+      {
+        "title": "《旧唐书》卷十·肃宗纪",
+        "url": "https://zh.wikisource.org/wiki/舊唐書/卷10"
+      },
+      {
+        "title": "《资治通鉴》卷二一九",
+        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷219"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000873,
+    "eventSlug": "tang-0757-guo-ziyi"
+  },
+  "3000874": {
+    "id": 5000896,
+    "chronology": [
+      {
+        "marker": "至德二载（757）",
+        "title": "张巡守睢阳",
+        "text": "张巡、许远守睢阳，与叛军交战四百余次，屏障江淮。"
+      },
+      {
+        "marker": "至德二载（757）",
+        "title": "城破就义",
+        "text": "城中食尽，城破，张巡等三十六人慷慨就义。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百八十七下·张巡传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7187%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百一十九",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7219"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000874,
+    "eventSlug": "tang-0757-zhang-xun"
+  },
+  "3000875": {
+    "id": 5000841,
     "chronology": [
       {
         "marker": "758—759年初",
@@ -2922,11 +3889,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000841,
-    "eventId": 3000875
+    "eventId": 3000875,
+    "eventSlug": "tang-0759-shi-siming-usurpation"
   },
-  "tang-0759-xiangzhou-nine-commanders-collapse": {
-    "id": "tang-0759-xiangzhou-nine-commanders-collapse",
+  "3000876": {
+    "id": 5000842,
     "chronology": [
       {
         "marker": "759年初：九节度围相州",
@@ -2960,11 +3927,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000842,
-    "eventId": 3000876
+    "eventId": 3000876,
+    "eventSlug": "tang-0759-xiangzhou-nine-commanders-collapse"
   },
-  "tang-0763-anshi-end": {
-    "id": "tang-0763-anshi-end",
+  "3000877": {
+    "id": 5000898,
+    "chronology": [
+      {
+        "marker": "上元二年（761）",
+        "title": "史思明欲废长子",
+        "text": "史思明欲废长子史朝义，立幼子史朝清。"
+      },
+      {
+        "marker": "上元二年（761）",
+        "title": "史朝义杀史思明",
+        "text": "史朝义遂率部杀史思明，自立为帝。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二百上·史思明传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7200%E4%B8%8A"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7222"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000877,
+    "eventSlug": "tang-0761-shi-siming"
+  },
+  "3000878": {
+    "id": 5000843,
     "chronology": [
       {
         "marker": "761—762",
@@ -2995,11 +3990,67 @@
     "disputes": [
       "安史结束年份可按主战事、降附或残部区分，763 年后仍有战事。"
     ],
-    "detailId": 5000843,
-    "eventId": 3000878
+    "eventId": 3000878,
+    "eventSlug": "tang-0763-anshi-end"
   },
-  "tang-0763-tubo-changan": {
-    "id": "tang-0763-tubo-changan",
+  "3000879": {
+    "id": 5000899,
+    "chronology": [
+      {
+        "marker": "广德元年（763）",
+        "title": "安史之乱平定",
+        "text": "安史之乱平定后，唐廷为安抚安史旧将，以河北藩镇节度使授之。"
+      },
+      {
+        "marker": "广德元年（763）",
+        "title": "藩镇割据格局形成",
+        "text": "田承嗣、L怀仙、李宝臣、薛嵩等割据河北，藩镇割据格局形成。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百四十一·田承嗣传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7141"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7222"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000879,
+    "eventSlug": "tang-0763-fanzhen"
+  },
+  "3000880": {
+    "id": 5000900,
+    "chronology": [
+      {
+        "marker": "广德元年（763）",
+        "title": "刘晏改革漕运",
+        "text": "刘晏改革漕运，疏通运河，分段运输，使江淮财赋得以运抵京师。"
+      },
+      {
+        "marker": "大历十四年（779）",
+        "title": "改革盐政",
+        "text": "刘晏改革盐政，实行专卖，增加国家财政收入。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百二十三·刘晏传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7123"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十六",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7226"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000880,
+    "eventSlug": "tang-0763-liu-yan"
+  },
+  "3000881": {
+    "id": 5000844,
     "chronology": [
       {
         "marker": "广德元年十月",
@@ -3028,11 +4079,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000844,
-    "eventId": 3000881
+    "eventId": 3000881,
+    "eventSlug": "tang-0763-tubo-changan"
   },
-  "tang-0780-two-tax": {
-    "id": "tang-0780-two-tax",
+  "3000882": {
+    "id": 5000845,
     "chronology": [
       {
         "marker": "780年",
@@ -3063,11 +4114,39 @@
     "disputes": [
       "以资产为宗的执行、税负增减及是否真正取代旧制，史料和研究均有差异。"
     ],
-    "detailId": 5000845,
-    "eventId": 3000882
+    "eventId": 3000882,
+    "eventSlug": "tang-0780-two-tax"
   },
-  "tang-0783-jingyuan-mutiny": {
-    "id": "tang-0783-jingyuan-mutiny",
+  "3000883": {
+    "id": 5000901,
+    "chronology": [
+      {
+        "marker": "建中元年（780）",
+        "title": "杨炎被贬",
+        "text": "杨炎因专权、陷害刘晏，被德宗贬为崖州司马。"
+      },
+      {
+        "marker": "建中元年（780）",
+        "title": "杨炎赐死",
+        "text": "杨炎途中赐死，卢杞专权，朝政日非。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百十八·杨炎传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7118"
+      },
+      {
+        "title": "《资治通鉴》卷二百二十七",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7227"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000883,
+    "eventSlug": "tang-0780-yang-yan-purge"
+  },
+  "3000884": {
+    "id": 5000846,
     "chronology": [
       {
         "marker": "783年前",
@@ -3101,11 +4180,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000846,
-    "eventId": 3000884
+    "eventId": 3000884,
+    "eventSlug": "tang-0783-jingyuan-mutiny"
   },
-  "tang-0787-pingliang-oath-ambush": {
-    "id": "tang-0787-pingliang-oath-ambush",
+  "3000885": {
+    "id": 5000902,
+    "chronology": [
+      {
+        "marker": "兴元元年（784）",
+        "title": "L晟收复长安",
+        "text": "L晟率唐军收复长安，朱泚败走。"
+      },
+      {
+        "marker": "兴元元年（784）",
+        "title": "朱泚败亡",
+        "text": "朱泚被部下所杀，德宗还京，唐朝中央政权得以恢复。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百三十三·李晟传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7133"
+      },
+      {
+        "title": "《资治通鉴》卷二百三十",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7230"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000885,
+    "eventSlug": "tang-0784-li-sheng"
+  },
+  "3000886": {
+    "id": 5000847,
     "chronology": [
       {
         "marker": "787年春：唐廷接受会盟",
@@ -3139,11 +4246,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000847,
-    "eventId": 3000886
+    "eventId": 3000886,
+    "eventSlug": "tang-0787-pingliang-oath-ambush"
   },
-  "tang-0792-wei-gao-weizhou-capture": {
-    "id": "tang-0792-wei-gao-weizhou-capture",
+  "3000887": {
+    "id": 5000848,
     "chronology": [
       {
         "marker": "792年夏：韦皋经营西川西山",
@@ -3177,11 +4284,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000848,
-    "eventId": 3000887
+    "eventId": 3000887,
+    "eventSlug": "tang-0792-wei-gao-weizhou-capture"
   },
-  "tang-0794-nanzhao-tang-alliance": {
-    "id": "tang-0794-nanzhao-tang-alliance",
+  "3000888": {
+    "id": 5000849,
     "chronology": [
       {
         "marker": "吐蕃驻军",
@@ -3210,11 +4317,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000849,
-    "eventId": 3000888
+    "eventId": 3000888,
+    "eventSlug": "tang-0794-nanzhao-tang-alliance"
   },
-  "tang-0805-yongzhen": {
-    "id": "tang-0805-yongzhen",
+  "3000889": {
+    "id": 5000850,
     "chronology": [
       {
         "marker": "805年初",
@@ -3245,11 +4352,67 @@
     "disputes": [
       "顺宗是否支持全部改革、王叔文集团内部关系和退位细节有不同叙述。"
     ],
-    "detailId": 5000850,
-    "eventId": 3000889
+    "eventId": 3000889,
+    "eventSlug": "tang-0805-yongzhen"
   },
-  "tang-0814-wuyuanji-seizes-huai-xi": {
-    "id": "tang-0814-wuyuanji-seizes-huai-xi",
+  "3000890": {
+    "id": 5000904,
+    "chronology": [
+      {
+        "marker": "永贞元年（805）",
+        "title": "宪宗即位",
+        "text": "唐宪宗即位后，任用杜黄裳、裴度等，推行削藩政策。"
+      },
+      {
+        "marker": "元和十五年（820）",
+        "title": "元和中兴",
+        "text": "先后平定西川、夏绥、镇海、淮西、淄青等藩镇，实现短暂复兴。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷十五·宪宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7015"
+      },
+      {
+        "title": "《资治通鉴》卷二百三十七",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7237"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000890,
+    "eventSlug": "tang-0805-yuanhe"
+  },
+  "3000891": {
+    "id": 5000903,
+    "chronology": [
+      {
+        "marker": "元和三年（808）",
+        "title": "制科考试",
+        "text": "牛僧孺、李宗闵在制科考试中直言时政，宰相李吉甫恶之。"
+      },
+      {
+        "marker": "元和十四年（819）",
+        "title": "牛李党争开始",
+        "text": "李德裕与牛僧孺、李宗闵形成牛李党争，持续近四十年。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百七十二·牛僧孺传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7172"
+      },
+      {
+        "title": "《资治通鉴》卷二百三十七",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7237"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000891,
+    "eventSlug": "tang-0808-niu-li"
+  },
+  "3000892": {
+    "id": 5000851,
     "chronology": [
       {
         "marker": "814年闰八月丙辰：吴少阳卒",
@@ -3283,11 +4446,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000851,
-    "eventId": 3000892
+    "eventId": 3000892,
+    "eventSlug": "tang-0814-wuyuanji-seizes-huai-xi"
   },
-  "tang-0819-hanyu-buddha-relic-remonstrance": {
-    "id": "tang-0819-hanyu-buddha-relic-remonstrance",
+  "3000893": {
+    "id": 5000905,
+    "chronology": [
+      {
+        "marker": "元和十二年（817）",
+        "title": "裴度赴淮西督战",
+        "text": "裴度赴淮西督战，L愬雪夜入蔡州。"
+      },
+      {
+        "marker": "元和十二年（817）",
+        "title": "擒吴元济",
+        "text": "L愬擒吴元济，淮西平定，中央取得重要藩镇收复成果。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百七十·裴度传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7170"
+      },
+      {
+        "title": "《资治通鉴》卷二百四十",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7240"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000893,
+    "eventSlug": "tang-0817-pei-du"
+  },
+  "3000894": {
+    "id": 5000852,
     "chronology": [
       {
         "marker": "819年：缘起",
@@ -3321,11 +4512,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000852,
-    "eventId": 3000894
+    "eventId": 3000894,
+    "eventSlug": "tang-0819-hanyu-buddha-relic-remonstrance"
   },
-  "tang-0821-changqing-tibet-oath": {
-    "id": "tang-0821-changqing-tibet-oath",
+  "3000895": {
+    "id": 5000906,
+    "chronology": [
+      {
+        "marker": "元和十五年（820）",
+        "title": "宪宗服食金丹",
+        "text": "宪宗晚年迷信方士，服食金丹，性躁怒。"
+      },
+      {
+        "marker": "元和十五年（820）",
+        "title": "宪宗被弑",
+        "text": "宦官陈弘志弑之，穆宗即位，元和中兴结束。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷十六·穆宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7016"
+      },
+      {
+        "title": "《资治通鉴》卷二百四十一",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7241"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000895,
+    "eventSlug": "tang-0820-xianzong-death"
+  },
+  "3000896": {
+    "id": 5000907,
+    "chronology": [
+      {
+        "marker": "长庆元年（821）",
+        "title": "销兵之策",
+        "text": "穆宗即位后，采纳萧俛、段文昌之策，销兵十分之一。"
+      },
+      {
+        "marker": "长庆元年（821）",
+        "title": "河朔再叛",
+        "text": "河朔藩镇因销兵而再叛，元和中兴成果丧失。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百六十二·萧俛传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7162"
+      },
+      {
+        "title": "《资治通鉴》卷二百四十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7242"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000896,
+    "eventSlug": "tang-0821-changqing-reduction"
+  },
+  "3000897": {
+    "id": 5000853,
     "chronology": [
       {
         "marker": "821年夏秋：论讷罗入朝求盟",
@@ -3359,11 +4606,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000853,
-    "eventId": 3000897
+    "eventId": 3000897,
+    "eventSlug": "tang-0821-changqing-tibet-oath"
   },
-  "tang-0835-sweet-dew-incident": {
-    "id": "tang-0835-sweet-dew-incident",
+  "3000898": {
+    "id": 5000854,
     "chronology": [
       {
         "marker": "835年：缘起",
@@ -3405,11 +4652,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000854,
-    "eventId": 3000898
+    "eventId": 3000898,
+    "eventSlug": "tang-0835-sweet-dew-incident"
   },
-  "tang-0840-wuzong-accession": {
-    "id": "tang-0840-wuzong-accession",
+  "3000899": {
+    "id": 5000855,
     "chronology": [
       {
         "marker": "840年：缘起",
@@ -3443,11 +4690,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000855,
-    "eventId": 3000899
+    "eventId": 3000899,
+    "eventSlug": "tang-0840-wuzong-accession"
   },
-  "tang-0842-huichang-buddhism": {
-    "id": "tang-0842-huichang-buddhism",
+  "3000900": {
+    "id": 5000856,
     "chronology": [
       {
         "marker": "842年起",
@@ -3478,11 +4725,67 @@
     "disputes": [
       "数量、财产规模和地方执行有夸张成分；政策主因也有财政、反佛和宫廷因素之争。"
     ],
-    "detailId": 5000856,
-    "eventId": 3000900
+    "eventId": 3000900,
+    "eventSlug": "tang-0842-huichang-buddhism"
   },
-  "tang-0851-zhangyichao-eleven-prefectures": {
-    "id": "tang-0851-zhangyichao-eleven-prefectures",
+  "3000901": {
+    "id": 5000908,
+    "chronology": [
+      {
+        "marker": "会昌六年（846）",
+        "title": "武宗暴卒",
+        "text": "武宗服食金丹暴卒，宣宗即位。"
+      },
+      {
+        "marker": "大中元年（847）",
+        "title": "恢复佛教",
+        "text": "宣宗一反武宗之政，恢复佛教，诛杀道士赵归真等。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷十八下·宣宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7018%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百四十八",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7248"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000901,
+    "eventSlug": "tang-0846-xuanzong-buddhism"
+  },
+  "3000902": {
+    "id": 5000909,
+    "chronology": [
+      {
+        "marker": "大中元年（846）",
+        "title": "宣宗即位",
+        "text": "宣宗即位后，明察沉断，用法无私，从谏如流。"
+      },
+      {
+        "marker": "大中十三年（859）",
+        "title": "大中暂治",
+        "text": "时人谓之'小太宗'，唐朝出现短暂复兴。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷十八下·宣宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7018%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百四十九",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7249"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000902,
+    "eventSlug": "tang-0846-xuanzong-revival"
+  },
+  "3000903": {
+    "id": 5000857,
     "chronology": [
       {
         "marker": "851年上半年：张义潮整合河西",
@@ -3516,11 +4819,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000857,
-    "eventId": 3000903
+    "eventId": 3000903,
+    "eventSlug": "tang-0851-zhangyichao-eleven-prefectures"
   },
-  "tang-0863-nanzhao-jiaozhi-fall": {
-    "id": "tang-0863-nanzhao-jiaozhi-fall",
+  "3000904": {
+    "id": 5000858,
     "chronology": [
       {
         "marker": "862年冬：南诏围交趾",
@@ -3554,11 +4857,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000858,
-    "eventId": 3000904
+    "eventId": 3000904,
+    "eventSlug": "tang-0863-nanzhao-jiaozhi-fall"
   },
-  "tang-0868-pangxun-guilin-mutiny": {
-    "id": "tang-0868-pangxun-guilin-mutiny",
+  "3000905": {
+    "id": 5000859,
     "chronology": [
       {
         "marker": "868年：缘起",
@@ -3592,11 +4895,95 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000859,
-    "eventId": 3000905
+    "eventId": 3000905,
+    "eventSlug": "tang-0868-pangxun-guilin-mutiny"
   },
-  "tang-0875-huangchao-uprising": {
-    "id": "tang-0875-huangchao-uprising",
+  "3000906": {
+    "id": 5000910,
+    "chronology": [
+      {
+        "marker": "咸通九年（869）",
+        "title": "庞勋兵变",
+        "text": "庞勋兵变被康承训、朱邪赤心等平定。"
+      },
+      {
+        "marker": "咸通十年（870）",
+        "title": "唐末民变频起",
+        "text": "唐末民变频起，社会矛盾激化，为后来的黄巢起义埋下伏笔。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷十九上·懿宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7019%E4%B8%8A"
+      },
+      {
+        "title": "《资治通鉴》卷二百五十一",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7251"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000906,
+    "eventSlug": "tang-0869-pang-xun-defeat"
+  },
+  "3000907": {
+    "id": 5000911,
+    "chronology": [
+      {
+        "marker": "乾符元年（874）",
+        "title": "王仙芝起兵",
+        "text": "王仙芝起兵于长垣，传檄诸道，言吏贪赋重，赏罚不平。"
+      },
+      {
+        "marker": "乾符二年（875）",
+        "title": "黄巢响应",
+        "text": "黄巢聚众响应，唐末大规模动乱开始。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二十下·僖宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百五十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7252"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000907,
+    "eventSlug": "tang-0874-wang-xian-zhi"
+  },
+  "3000908": {
+    "id": 5000912,
+    "chronology": [
+      {
+        "marker": "乾符二年（875）",
+        "title": "高骈镇淮南",
+        "text": "高骈以镇海节度使移镇淮南，抵御黄巢。"
+      },
+      {
+        "marker": "乾符六年（879）",
+        "title": "军政日弛",
+        "text": "他重用吕用之等方士，军政日弛，淮南军政日益腐败。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷一百八十二·高骈传",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7182"
+      },
+      {
+        "title": "《资治通鉴》卷二百五十三",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7253"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000908,
+    "eventSlug": "tang-0875-gao-pian"
+  },
+  "3000909": {
+    "id": 5000860,
     "chronology": [
       {
         "marker": "875年",
@@ -3625,11 +5012,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000860,
-    "eventId": 3000909
+    "eventId": 3000909,
+    "eventSlug": "tang-0875-huangchao-uprising"
   },
-  "tang-0880-changan": {
-    "id": "tang-0880-changan",
+  "3000910": {
+    "id": 5000913,
+    "chronology": [
+      {
+        "marker": "乾符六年（879）",
+        "title": "黄巢渡江南下",
+        "text": "黄巢军突破淮南防线，渡江南下，进广州。"
+      },
+      {
+        "marker": "乾符六年（879）",
+        "title": "北上直指长安",
+        "text": "随后北上，渡淮入颍宋，直指长安。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二十下·僖宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百五十四",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7254"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000910,
+    "eventSlug": "tang-0879-huang-chao-south"
+  },
+  "3000911": {
+    "id": 5000861,
     "chronology": [
       {
         "marker": "880年",
@@ -3660,11 +5075,74 @@
     "disputes": [
       "长安人口伤亡、大齐行政能力和入城政策有不同叙述。"
     ],
-    "detailId": 5000861,
-    "eventId": 3000911
+    "eventId": 3000911,
+    "eventSlug": "tang-0880-changan"
   },
-  "tang-0882-zhuwen-tongzhou-surrender": {
-    "id": "tang-0882-zhuwen-tongzhou-surrender",
+  "3000912": {
+    "id": 5000914,
+    "chronology": [
+      {
+        "marker": "广明元年（881）",
+        "title": "黄巢称帝",
+        "text": "黄巢在长安即皇帝位，国号大齐，建元金统。"
+      },
+      {
+        "marker": "广明元年（881）",
+        "title": "未能有效控制",
+        "text": "唐朝官员多降，但黄巢军未能有效控制长安以外地区。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二十下·僖宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百五十四",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7254"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000912,
+    "eventSlug": "tang-0881-huang-chao-emper"
+  },
+  "3000913": {
+    "id": 5000863,
+    "chronology": [
+      {
+        "marker": "883年",
+        "title": "反攻长安",
+        "text": "李克用等进入关中。"
+      },
+      {
+        "marker": "883年",
+        "title": "黄巢撤离",
+        "text": "黄巢沿中原和山东转战。"
+      },
+      {
+        "marker": "884年左右",
+        "title": "黄巢败亡",
+        "text": "起义主力瓦解。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷19",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A"
+      },
+      {
+        "title": "《资治通鉴》卷226",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7226"
+      }
+    ],
+    "disputes": [
+      "黄巢死亡地点与方式有异文，长安秩序也非立即恢复。"
+    ],
+    "eventId": 3000913,
+    "eventSlug": "tang-0883-huangchao-defeat"
+  },
+  "3000914": {
+    "id": 5000862,
     "chronology": [
       {
         "marker": "882年夏：朱温受严实监临",
@@ -3698,46 +5176,67 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000862,
-    "eventId": 3000914
+    "eventId": 3000914,
+    "eventSlug": "tang-0882-zhuwen-tongzhou-surrender"
   },
-  "tang-0883-huangchao-defeat": {
-    "id": "tang-0883-huangchao-defeat",
+  "3000915": {
+    "id": 5000915,
     "chronology": [
       {
-        "marker": "883年",
-        "title": "反攻长安",
-        "text": "李克用等进入关中。"
-      },
-      {
-        "marker": "883年",
-        "title": "黄巢撤离",
-        "text": "黄巢沿中原和山东转战。"
-      },
-      {
-        "marker": "884年左右",
+        "marker": "中和四年（884）",
         "title": "黄巢败亡",
-        "text": "起义主力瓦解。"
+        "text": "黄巢败亡后，朱温以宣武节度使镇汴州。"
+      },
+      {
+        "marker": "中和四年（884）",
+        "title": "朱温崛起",
+        "text": "朱温与李克用争霸中原，成为五代十国时期最重要的军阀之一。"
       }
     ],
     "evidence": [
       {
-        "title": "《旧唐书》卷19",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B719%E4%B8%8A"
+        "title": "《旧唐书》卷二十上·昭宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8A"
       },
       {
-        "title": "《资治通鉴》卷226",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7226"
+        "title": "《资治通鉴》卷二百五十六",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7256"
       }
     ],
-    "disputes": [
-      "黄巢死亡地点与方式有异文，长安秩序也非立即恢复。"
-    ],
-    "detailId": 5000863,
-    "eventId": 3000913
+    "disputes": [],
+    "eventId": 3000915,
+    "eventSlug": "tang-0884-zhu-wen-rise"
   },
-  "tang-0903-zhuwen-massacres-eunuchs": {
-    "id": "tang-0903-zhuwen-massacres-eunuchs",
+  "3000916": {
+    "id": 5000916,
+    "chronology": [
+      {
+        "marker": "天复元年（901）",
+        "title": "宦官劫迁",
+        "text": "宦官韩全诲等劫唐昭宗往凤翔，依李茂贞。"
+      },
+      {
+        "marker": "天复元年（901）",
+        "title": "朱全忠进军",
+        "text": "朱全忠以讨李茂贞为名，进军关中。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二十上·昭宗本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8A"
+      },
+      {
+        "title": "《资治通鉴》卷二百六十二",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7262"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000916,
+    "eventSlug": "tang-0901-zhao-zhong-eunuch"
+  },
+  "3000917": {
+    "id": 5000864,
     "chronology": [
       {
         "marker": "903年：缘起",
@@ -3771,11 +5270,11 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000864,
-    "eventId": 3000917
+    "eventId": 3000917,
+    "eventSlug": "tang-0903-zhuwen-massacres-eunuchs"
   },
-  "tang-0904-zhu-wen-changan": {
-    "id": "tang-0904-zhu-wen-changan",
+  "3000918": {
+    "id": 5000865,
     "chronology": [
       {
         "marker": "903—904",
@@ -3806,11 +5305,11 @@
     "disputes": [
       "迁都诏令、昭宗态度和朝臣死难人数有异文。"
     ],
-    "detailId": 5000865,
-    "eventId": 3000918
+    "eventId": 3000918,
+    "eventSlug": "tang-0904-zhu-wen-changan"
   },
-  "tang-0905-baimayi-officials-killed": {
-    "id": "tang-0905-baimayi-officials-killed",
+  "3000919": {
+    "id": 5000866,
     "chronology": [
       {
         "marker": "905年春夏：朱全忠锁定旧臣",
@@ -3844,11 +5343,39 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000866,
-    "eventId": 3000919
+    "eventId": 3000919,
+    "eventSlug": "tang-0905-baimayi-officials-killed"
   },
-  "tang-0907-abdication": {
-    "id": "tang-0907-abdication",
+  "3000920": {
+    "id": 5000917,
+    "chronology": [
+      {
+        "marker": "天祐三年（906）",
+        "title": "朱温控制河南",
+        "text": "朱温通过多年征战，控制河南地区。"
+      },
+      {
+        "marker": "天祐三年（906）",
+        "title": "置四镇",
+        "text": "朱温置宣武、天平、护国、宣义四镇，成为唐朝最强大的藩镇。"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "《旧唐书》卷二十下·哀帝本纪",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
+      },
+      {
+        "title": "《资治通鉴》卷二百六十五",
+        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7265"
+      }
+    ],
+    "disputes": [],
+    "eventId": 3000920,
+    "eventSlug": "tang-0906-zhu-wen-henan"
+  },
+  "3000921": {
+    "id": 5000867,
     "chronology": [
       {
         "marker": "904—906",
@@ -3877,1534 +5404,7 @@
       }
     ],
     "disputes": [],
-    "detailId": 5000867,
-    "eventId": 3000921
-  },
-  "tang-0627-zhenguan": {
-    "id": "tang-0627-zhenguan",
-    "chronology": [
-      {
-        "marker": "贞观元年（627）",
-        "title": "太宗即位推行新政",
-        "text": "李世民即位后，以隋亡为鉴，推行轻徭薄赋、与民休息的政策，任用房玄龄、杜如晦为相。"
-      },
-      {
-        "marker": "贞观四年（630）",
-        "title": "贞观之治初见成效",
-        "text": "全国大丰收，流民回归，米价稳定，史称贞观之治。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《贞观政要》卷一·君道",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B2%9E%E8%A7%80%E6%94%BF%E8%A6%81/%E5%8D%B701"
-      },
-      {
-        "title": "《资治通鉴》卷一百九十三",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7193"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000868,
-    "eventId": 3000797
-  },
-  "tang-0630-turkic-settle": {
-    "id": "tang-0630-turkic-settle",
-    "chronology": [
-      {
-        "marker": "贞观四年（630）",
-        "title": "朝议安置突厥降众",
-        "text": "东突厥灭亡后，唐廷讨论如何安置十余万突厥降众，温彦博与魏征各执一词。"
-      },
-      {
-        "marker": "贞观四年（630）",
-        "title": "太宗用温彦博策",
-        "text": "太宗用温彦博策，分突厥故地为六州，设羁縻府州以统之。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《资治通鉴》卷一百九十三",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7193"
-      },
-      {
-        "title": "《旧唐书》卷一百九十九下·北狄传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7199%E4%B8%8B"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000869,
-    "eventId": 3000799
-  },
-  "tang-0640-xi-duhu": {
-    "id": "tang-0640-xi-duhu",
-    "chronology": [
-      {
-        "marker": "贞观十四年（640）",
-        "title": "灭高昌",
-        "text": "侯君集率军西征攻下高昌，高昌王麴文泰惊惧而死，其子麴智盛出降。"
-      },
-      {
-        "marker": "贞观十四年（640）",
-        "title": "置安西都护府",
-        "text": "唐廷在西州设置安西都护府，治交河城，以郭孝恪为首任都护。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷八十·郭孝恪传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B780"
-      },
-      {
-        "title": "《资治通鉴》卷一百九十五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7195"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000870,
-    "eventId": 3000805
-  },
-  "tang-0655-zhangsun-exiled": {
-    "id": "tang-0655-zhangsun-exiled",
-    "chronology": [
-      {
-        "marker": "永徽六年（655）",
-        "title": "褚遂良被贬",
-        "text": "褚遂良因反对立武后，被贬为潭州都督，随后转桂州，再贬爱州。"
-      },
-      {
-        "marker": "显庆四年（659）",
-        "title": "长孙无忌被贬自尽",
-        "text": "许敬宗诬告长孙无忌谋反，高宗逼其自尽，关陇贵族集团失势。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷六十五·长孙无忌传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7065"
-      },
-      {
-        "title": "《资治通鉴》卷二百",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7200"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000871,
-    "eventId": 3000814
-  },
-  "tang-0664-wu-regency": {
-    "id": "tang-0664-wu-regency",
-    "chronology": [
-      {
-        "marker": "麟德元年（664）",
-        "title": "上官仪谋废后",
-        "text": "上官仪密谋废后，事泄被杀，其子上官庭芝亦死。"
-      },
-      {
-        "marker": "麟德元年（664）",
-        "title": "二圣临朝",
-        "text": "高宗因风眩头重，目不能视，百官奏事多由武后决断，内外称'二圣'。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷六·则天皇后本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴》卷二百一",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7201"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000872,
-    "eventId": 3000818
-  },
-  "tang-0675-li-hong": {
-    "id": "tang-0675-li-hong",
-    "chronology": [
-      {
-        "marker": "上元二年（675）",
-        "title": "太子李弘暴卒",
-        "text": "太子李弘从上幸合壁宫，暴卒，时年二十四。"
-      },
-      {
-        "marker": "上元二年（675）",
-        "title": "追谥孝敬皇帝",
-        "text": "高宗悲痛，追谥李弘为孝敬皇帝。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷八十六·高宗中宗诸子传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7086"
-      },
-      {
-        "title": "《资治通鉴》卷二百二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7202"
-      }
-    ],
-    "disputes": [
-      "太子李弘之死是否为武后鸩杀，史料记载不一，时人疑之，但无确证。"
-    ],
-    "detailId": 5000873,
-    "eventId": 3000821
-  },
-  "tang-0680-li-xian": {
-    "id": "tang-0680-li-xian",
-    "chronology": [
-      {
-        "marker": "调露二年（680）",
-        "title": "搜东宫得皂甲",
-        "text": "武后命人发其事，遣人搜东宫，搜得皂甲数百具，反状已具。"
-      },
-      {
-        "marker": "调露二年（680）",
-        "title": "李贤被废",
-        "text": "武后不可赦，废李贤为庶人，押送长安幽禁，立李显为太子。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷八十六·高宗中宗诸子传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7086"
-      },
-      {
-        "title": "《资治通鉴》卷二百二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7202"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000874,
-    "eventId": 3000823
-  },
-  "tang-0683-gaozong-testament": {
-    "id": "tang-0683-gaozong-testament",
-    "chronology": [
-      {
-        "marker": "弘道元年（683）",
-        "title": "高宗病重立遗诏",
-        "text": "高宗病重，令裴炎等为辅政大臣，遗诏'军国大事有不决者，兼取天后进止'。"
-      },
-      {
-        "marker": "弘道元年（683）",
-        "title": "高宗去世",
-        "text": "高宗去世，太子L显即位，武则天以皇太后身份临朝称制。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷五·高宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7005"
-      },
-      {
-        "title": "《资治通鉴》卷二百三",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7203"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000875,
-    "eventId": 3000826
-  },
-  "tang-0684-zhongzong-deposed": {
-    "id": "tang-0684-zhongzong-deposed",
-    "chronology": [
-      {
-        "marker": "嗣圣元年（684）",
-        "title": "中宗欲以韦玄贞为侍中",
-        "text": "中宗即位后欲以韦后父韦玄贞为侍中，裴炎反对，中宗怒。"
-      },
-      {
-        "marker": "嗣圣元年（684）",
-        "title": "武后废中宗",
-        "text": "武后召集百官于乾元殿，宣太后令，废中宗为庐陵王，立豫王李旦为帝。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷七·中宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7007"
-      },
-      {
-        "title": "《资治通鉴》卷二百三",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7203"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000876,
-    "eventId": 3000828
-  },
-  "tang-0685-wu-cruel": {
-    "id": "tang-0685-wu-cruel",
-    "chronology": [
-      {
-        "marker": "垂拱元年（685）",
-        "title": "置铜匦受密奏",
-        "text": "武则天于朝堂置铜匦，受天下密奏，人人自危。"
-      },
-      {
-        "marker": "天授元年（690）",
-        "title": "酷吏诛杀宗室",
-        "text": "丘神勣、周兴等先后诛杀李唐宗室及不附己者数百家。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百八十六上·酷吏传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7186%E4%B8%8A"
-      },
-      {
-        "title": "《资治通鉴》卷二百三",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7203"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000877,
-    "eventId": 3000829
-  },
-  "tang-0690-wu-bureaucracy": {
-    "id": "tang-0690-wu-bureaucracy",
-    "chronology": [
-      {
-        "marker": "天授元年（690）",
-        "title": "改官制",
-        "text": "武则天改六曹、六部为周制六官，以吏部为天官、户部为地官等。"
-      },
-      {
-        "marker": "天授元年（690）",
-        "title": "迁都洛阳",
-        "text": "武则天迁都洛阳，改称神都，改旗帜为金色。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷六·则天皇后本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴》卷二百四",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7204"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000878,
-    "eventId": 3000831
-  },
-  "tang-0692-wu-exam": {
-    "id": "tang-0692-wu-exam",
-    "chronology": [
-      {
-        "marker": "长寿元年（692）",
-        "title": "推行殿试",
-        "text": "武则天推行殿试制度，亲自策问贡士，以文策定高下。"
-      },
-      {
-        "marker": "长寿元年（692）",
-        "title": "设武举",
-        "text": "武则天设武举，选拔军事人才，扩大科举取士范围。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷六·则天皇后本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
-      },
-      {
-        "title": "《通典》卷十五·选举",
-        "url": "https://zh.wikisource.org/zh-hans/%E9%80%9A%E5%85%B8/%E5%8D%B715"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000879,
-    "eventId": 3000835
-  },
-  "tang-0691-di-renjie": {
-    "id": "tang-0691-di-renjie",
-    "chronology": [
-      {
-        "marker": "天授二年（691）",
-        "title": "狄仁杰拜相",
-        "text": "武则天以狄仁杰为地官侍郎、同凤阁鸾台平章事。"
-      },
-      {
-        "marker": "天授二年（691）",
-        "title": "多所匡益",
-        "text": "狄仁杰为人正直，多所匡益，为武周时期良相。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷八十九·狄仁杰传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B789"
-      },
-      {
-        "title": "《资治通鉴》卷二百五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7205"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000880,
-    "eventId": 3000833
-  },
-  "tang-0697-zhang-brothers": {
-    "id": "tang-0697-zhang-brothers",
-    "chronology": [
-      {
-        "marker": "圣历元年（697）",
-        "title": "张昌宗得幸",
-        "text": "张昌宗以容貌得幸于武则天，贵宠无比，干预朝政。"
-      },
-      {
-        "marker": "圣历元年（697）",
-        "title": "编撰《三教珠英》",
-        "text": "武后命张昌宗主持编撰《三教珠英》，引文学之士张说、宋之问等参与。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷七十八·张行成传附张易之张昌宗",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B778"
-      },
-      {
-        "title": "《资治通鉴》卷二百六",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7206"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000881,
-    "eventId": 3000837
-  },
-  "tang-0705-wu-retire": {
-    "id": "tang-0705-wu-retire",
-    "chronology": [
-      {
-        "marker": "神龙元年（705）",
-        "title": "斩张昌宗、张易之",
-        "text": "张柬之等斩张昌宗、张易之兄弟于廊下，逼武则天传位于太子L显。"
-      },
-      {
-        "marker": "神龙元年（705）",
-        "title": "武后退位",
-        "text": "武则天被迁往上阳宫，武周政权结束。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷六·则天皇后本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7006"
-      },
-      {
-        "title": "《资治通鉴》卷二百七",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7207"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000882,
-    "eventId": 3000841
-  },
-  "tang-0705-wei-regency": {
-    "id": "tang-0705-wei-regency",
-    "chronology": [
-      {
-        "marker": "神龙元年（705）",
-        "title": "韦后专权",
-        "text": "中宗复位后，韦后专权，与武三思勾结，干预朝政。"
-      },
-      {
-        "marker": "景龙四年（710）",
-        "title": "韦后欲称帝",
-        "text": "韦后欲效仿武则天称帝，安乐公主请为皇太女。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷七·中宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7007"
-      },
-      {
-        "title": "《资治通鉴》卷二百八",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7208"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000883,
-    "eventId": 3000840
-  },
-  "tang-0710-taiping-struggle": {
-    "id": "tang-0710-taiping-struggle",
-    "chronology": [
-      {
-        "marker": "景云元年（710）",
-        "title": "太平公主争权",
-        "text": "睿宗即位后，太平公主与李隆基争权，引用萧至忠、窦怀贞等为相。"
-      },
-      {
-        "marker": "延和元年（712）",
-        "title": "睿宗传位",
-        "text": "睿宗最终传位李隆基，但太平公主仍干预朝政。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百八十三·外戚传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7183"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7210"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000884,
-    "eventId": 3000844
-  },
-  "tang-0713-yao-chong": {
-    "id": "tang-0713-yao-chong",
-    "chronology": [
-      {
-        "marker": "开元元年（713）",
-        "title": "姚崇上十事要说",
-        "text": "姚崇因奏十事要说，包括行仁政、止边疆远政、去佞幸、抑宦官等。"
-      },
-      {
-        "marker": "开元元年（713）",
-        "title": "玄宗许之",
-        "text": "玄宗许之，姚崇拜相，这十事要说成为开元初年的施政纲领。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷九十六·姚崇传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B796"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7210"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000885,
-    "eventId": 3000850
-  },
-  "tang-0716-song-jing": {
-    "id": "tang-0716-song-jing",
-    "chronology": [
-      {
-        "marker": "开元四年（716）",
-        "title": "姚崇罢相",
-        "text": "姚崇罢相，宋璟继之。"
-      },
-      {
-        "marker": "开元四年（716）",
-        "title": "宋璟执政",
-        "text": "宋璟守法持正，赏罚无私，对玄宗犯颜直谏，与姚崇并称开元贤相。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷九十六·宋璟传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B796"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十一",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7211"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000886,
-    "eventId": 3000852
-  },
-  "tang-0722-zhang-shuo": {
-    "id": "tang-0722-zhang-shuo",
-    "chronology": [
-      {
-        "marker": "开元十年（722）",
-        "title": "张说建议改革兵制",
-        "text": "张说建议改革兵制，募兵十二万，宿卫京师，名曰'长从宿卫'。"
-      },
-      {
-        "marker": "开元十年（722）",
-        "title": "府兵制瓦解",
-        "text": "府兵制因均田制破坏、农民逃亡而逐渐瓦解，募兵制取而代之。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷九十七·张说传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B797"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7212"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000887,
-    "eventId": 3000854
-  },
-  "tang-0721-yuwen-rong": {
-    "id": "tang-0721-yuwen-rong",
-    "chronology": [
-      {
-        "marker": "开元九年（721）",
-        "title": "宇文融建议括户",
-        "text": "宇文融建议检括逃户，玄宗任为劝农使。"
-      },
-      {
-        "marker": "开元九年（721）",
-        "title": "括得逃户八十余万",
-        "text": "括得逃户八十余万，括得田亦称是，增加了国家财政收入。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百四·宇文融传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7104"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7212"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000888,
-    "eventId": 3000853
-  },
-  "tang-0736-zhang-jiuling": {
-    "id": "tang-0736-zhang-jiuling",
-    "chronology": [
-      {
-        "marker": "开元二十四年（736）",
-        "title": "张九龄罢相",
-        "text": "张九龄因谏阻废太子、反对牛仙客入相、指斥李林甫，被玄宗罢相。"
-      },
-      {
-        "marker": "开元二十四年（736）",
-        "title": "李林甫专权",
-        "text": "李林甫自此专权，口蜜腹剑，排斥异己，朝政日非。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷九十九·张九龄传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7099"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十四",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7214"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000889,
-    "eventId": 3000860
-  },
-  "tang-0736-li-lin-fu": {
-    "id": "tang-0736-li-lin-fu",
-    "chronology": [
-      {
-        "marker": "开元二十四年（736）",
-        "title": "李林甫专权",
-        "text": "李林甫为相十九年，专权朝政，排斥异己，杜绝言路。"
-      },
-      {
-        "marker": "天宝十一载（752）",
-        "title": "李林甫死",
-        "text": "李林甫死，杨国忠专权，朝政更加腐败。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百五·李林甫传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7105"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7215"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000890,
-    "eventId": 3000859
-  },
-  "tang-0745-yang-guifei": {
-    "id": "tang-0745-yang-guifei",
-    "chronology": [
-      {
-        "marker": "天宝四载（745）",
-        "title": "杨贵妃得宠",
-        "text": "玄宗纳杨玉环为贵妃，宠幸无比。"
-      },
-      {
-        "marker": "天宝四载（745）",
-        "title": "杨氏权倾天下",
-        "text": "杨氏权倾天下，杨国忠因裙带关系掌权，朝政腐败。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百八·杨贵妃传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7108"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7215"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000891,
-    "eventId": 3000864
-  },
-  "tang-0742-an-lushan": {
-    "id": "tang-0742-an-lushan",
-    "chronology": [
-      {
-        "marker": "天宝元年（742）",
-        "title": "安禄山得宠",
-        "text": "安禄山以胡人身份得宠于玄宗，身兼范阳、平卢、河东三镇节度使。"
-      },
-      {
-        "marker": "天宝十四载（755）",
-        "title": "安史之乱爆发",
-        "text": "安禄山阳为愚忠，阴怀异志，暗中积蓄力量，最终发动安史之乱。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二百上·安禄山传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7200%E4%B8%8A"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7215"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000892,
-    "eventId": 3000862
-  },
-  "tang-0752-yang-guo-zhong": {
-    "id": "tang-0752-yang-guo-zhong",
-    "chronology": [
-      {
-        "marker": "天宝十一载（752）",
-        "title": "杨国忠专权",
-        "text": "李林甫死后，杨国忠专权。"
-      },
-      {
-        "marker": "天宝十四载（755）",
-        "title": "与安禄山矛盾激化",
-        "text": "杨国忠与安禄山矛盾激化，多次言安禄山必反，加速了安史之乱的爆发。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百六·杨国忠传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7106"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十六",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7216"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000893,
-    "eventId": 3000868
-  },
-  "tang-0756-mawei": {
-    "id": "tang-0756-mawei",
-    "chronology": [
-      {
-        "marker": "至德元载（756）",
-        "title": "禁军杀杨国忠",
-        "text": "玄宗西逃途中，至马嵬坡，禁军杀杨国忠。"
-      },
-      {
-        "marker": "至德元载（756）",
-        "title": "杨贵妃被杀",
-        "text": "玄宗被迫赐杨贵妃自尽，太子李亨北上灵武即位。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百八·杨贵妃传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7108"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十八",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7218"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000894,
-    "eventId": 3000870
-  },
-  "tang-0756-suzong": {
-    "id": "tang-0756-suzong",
-    "chronology": [
-      {
-        "marker": "至德元载（756）",
-        "title": "李亨北上灵武",
-        "text": "马嵬坡之变后，太子李亨北上灵武。"
-      },
-      {
-        "marker": "至德元载（756）",
-        "title": "肃宗即位",
-        "text": "在群臣劝进下即位，是为肃宗，玄宗被尊为太上皇。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷十·肃宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7010"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十八",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7218"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000895,
-    "eventId": 3000871
-  },
-  "tang-0757-zhang-xun": {
-    "id": "tang-0757-zhang-xun",
-    "chronology": [
-      {
-        "marker": "至德二载（757）",
-        "title": "张巡守睢阳",
-        "text": "张巡、许远守睢阳，与叛军交战四百余次，屏障江淮。"
-      },
-      {
-        "marker": "至德二载（757）",
-        "title": "城破就义",
-        "text": "城中食尽，城破，张巡等三十六人慷慨就义。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百八十七下·张巡传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7187%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十九",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7219"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000896,
-    "eventId": 3000874
-  },
-  "tang-0757-guo-ziyi": {
-    "id": "tang-0757-guo-ziyi",
-    "chronology": [
-      {
-        "marker": "至德二载（757）",
-        "title": "收复长安",
-        "text": "郭子仪率唐军与回纥援军收复长安。"
-      },
-      {
-        "marker": "至德二载（757）",
-        "title": "收复洛阳",
-        "text": "郭子仪率唐军收复洛阳，肃宗、玄宗先后还京。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百二十·郭子仪传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7120"
-      },
-      {
-        "title": "《资治通鉴》卷二百一十九",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7219"
-      },
-      {
-        "title": "《旧唐书》卷十·肃宗纪",
-        "url": "https://zh.wikisource.org/wiki/舊唐書/卷10"
-      },
-      {
-        "title": "《资治通鉴》卷二一九",
-        "url": "https://zh.wikisource.org/wiki/資治通鑑/卷219"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000897,
-    "eventId": 3000873
-  },
-  "tang-0761-shi-siming": {
-    "id": "tang-0761-shi-siming",
-    "chronology": [
-      {
-        "marker": "上元二年（761）",
-        "title": "史思明欲废长子",
-        "text": "史思明欲废长子史朝义，立幼子史朝清。"
-      },
-      {
-        "marker": "上元二年（761）",
-        "title": "史朝义杀史思明",
-        "text": "史朝义遂率部杀史思明，自立为帝。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二百上·史思明传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7200%E4%B8%8A"
-      },
-      {
-        "title": "《资治通鉴》卷二百二十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7222"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000898,
-    "eventId": 3000877
-  },
-  "tang-0763-fanzhen": {
-    "id": "tang-0763-fanzhen",
-    "chronology": [
-      {
-        "marker": "广德元年（763）",
-        "title": "安史之乱平定",
-        "text": "安史之乱平定后，唐廷为安抚安史旧将，以河北藩镇节度使授之。"
-      },
-      {
-        "marker": "广德元年（763）",
-        "title": "藩镇割据格局形成",
-        "text": "田承嗣、L怀仙、李宝臣、薛嵩等割据河北，藩镇割据格局形成。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百四十一·田承嗣传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7141"
-      },
-      {
-        "title": "《资治通鉴》卷二百二十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7222"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000899,
-    "eventId": 3000879
-  },
-  "tang-0763-liu-yan": {
-    "id": "tang-0763-liu-yan",
-    "chronology": [
-      {
-        "marker": "广德元年（763）",
-        "title": "刘晏改革漕运",
-        "text": "刘晏改革漕运，疏通运河，分段运输，使江淮财赋得以运抵京师。"
-      },
-      {
-        "marker": "大历十四年（779）",
-        "title": "改革盐政",
-        "text": "刘晏改革盐政，实行专卖，增加国家财政收入。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百二十三·刘晏传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7123"
-      },
-      {
-        "title": "《资治通鉴》卷二百二十六",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7226"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000900,
-    "eventId": 3000880
-  },
-  "tang-0780-yang-yan-purge": {
-    "id": "tang-0780-yang-yan-purge",
-    "chronology": [
-      {
-        "marker": "建中元年（780）",
-        "title": "杨炎被贬",
-        "text": "杨炎因专权、陷害刘晏，被德宗贬为崖州司马。"
-      },
-      {
-        "marker": "建中元年（780）",
-        "title": "杨炎赐死",
-        "text": "杨炎途中赐死，卢杞专权，朝政日非。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百十八·杨炎传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7118"
-      },
-      {
-        "title": "《资治通鉴》卷二百二十七",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7227"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000901,
-    "eventId": 3000883
-  },
-  "tang-0784-li-sheng": {
-    "id": "tang-0784-li-sheng",
-    "chronology": [
-      {
-        "marker": "兴元元年（784）",
-        "title": "L晟收复长安",
-        "text": "L晟率唐军收复长安，朱泚败走。"
-      },
-      {
-        "marker": "兴元元年（784）",
-        "title": "朱泚败亡",
-        "text": "朱泚被部下所杀，德宗还京，唐朝中央政权得以恢复。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百三十三·李晟传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7133"
-      },
-      {
-        "title": "《资治通鉴》卷二百三十",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7230"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000902,
-    "eventId": 3000885
-  },
-  "tang-0808-niu-li": {
-    "id": "tang-0808-niu-li",
-    "chronology": [
-      {
-        "marker": "元和三年（808）",
-        "title": "制科考试",
-        "text": "牛僧孺、李宗闵在制科考试中直言时政，宰相李吉甫恶之。"
-      },
-      {
-        "marker": "元和十四年（819）",
-        "title": "牛李党争开始",
-        "text": "李德裕与牛僧孺、李宗闵形成牛李党争，持续近四十年。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百七十二·牛僧孺传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7172"
-      },
-      {
-        "title": "《资治通鉴》卷二百三十七",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7237"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000903,
-    "eventId": 3000891
-  },
-  "tang-0805-yuanhe": {
-    "id": "tang-0805-yuanhe",
-    "chronology": [
-      {
-        "marker": "永贞元年（805）",
-        "title": "宪宗即位",
-        "text": "唐宪宗即位后，任用杜黄裳、裴度等，推行削藩政策。"
-      },
-      {
-        "marker": "元和十五年（820）",
-        "title": "元和中兴",
-        "text": "先后平定西川、夏绥、镇海、淮西、淄青等藩镇，实现短暂复兴。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷十五·宪宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7015"
-      },
-      {
-        "title": "《资治通鉴》卷二百三十七",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7237"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000904,
-    "eventId": 3000890
-  },
-  "tang-0817-pei-du": {
-    "id": "tang-0817-pei-du",
-    "chronology": [
-      {
-        "marker": "元和十二年（817）",
-        "title": "裴度赴淮西督战",
-        "text": "裴度赴淮西督战，L愬雪夜入蔡州。"
-      },
-      {
-        "marker": "元和十二年（817）",
-        "title": "擒吴元济",
-        "text": "L愬擒吴元济，淮西平定，中央取得重要藩镇收复成果。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百七十·裴度传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7170"
-      },
-      {
-        "title": "《资治通鉴》卷二百四十",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7240"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000905,
-    "eventId": 3000893
-  },
-  "tang-0820-xianzong-death": {
-    "id": "tang-0820-xianzong-death",
-    "chronology": [
-      {
-        "marker": "元和十五年（820）",
-        "title": "宪宗服食金丹",
-        "text": "宪宗晚年迷信方士，服食金丹，性躁怒。"
-      },
-      {
-        "marker": "元和十五年（820）",
-        "title": "宪宗被弑",
-        "text": "宦官陈弘志弑之，穆宗即位，元和中兴结束。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷十六·穆宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7016"
-      },
-      {
-        "title": "《资治通鉴》卷二百四十一",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7241"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000906,
-    "eventId": 3000895
-  },
-  "tang-0821-changqing-reduction": {
-    "id": "tang-0821-changqing-reduction",
-    "chronology": [
-      {
-        "marker": "长庆元年（821）",
-        "title": "销兵之策",
-        "text": "穆宗即位后，采纳萧俛、段文昌之策，销兵十分之一。"
-      },
-      {
-        "marker": "长庆元年（821）",
-        "title": "河朔再叛",
-        "text": "河朔藩镇因销兵而再叛，元和中兴成果丧失。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百六十二·萧俛传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7162"
-      },
-      {
-        "title": "《资治通鉴》卷二百四十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7242"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000907,
-    "eventId": 3000896
-  },
-  "tang-0846-xuanzong-buddhism": {
-    "id": "tang-0846-xuanzong-buddhism",
-    "chronology": [
-      {
-        "marker": "会昌六年（846）",
-        "title": "武宗暴卒",
-        "text": "武宗服食金丹暴卒，宣宗即位。"
-      },
-      {
-        "marker": "大中元年（847）",
-        "title": "恢复佛教",
-        "text": "宣宗一反武宗之政，恢复佛教，诛杀道士赵归真等。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷十八下·宣宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7018%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百四十八",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7248"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000908,
-    "eventId": 3000901
-  },
-  "tang-0846-xuanzong-revival": {
-    "id": "tang-0846-xuanzong-revival",
-    "chronology": [
-      {
-        "marker": "大中元年（846）",
-        "title": "宣宗即位",
-        "text": "宣宗即位后，明察沉断，用法无私，从谏如流。"
-      },
-      {
-        "marker": "大中十三年（859）",
-        "title": "大中暂治",
-        "text": "时人谓之'小太宗'，唐朝出现短暂复兴。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷十八下·宣宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7018%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百四十九",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7249"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000909,
-    "eventId": 3000902
-  },
-  "tang-0869-pang-xun-defeat": {
-    "id": "tang-0869-pang-xun-defeat",
-    "chronology": [
-      {
-        "marker": "咸通九年（869）",
-        "title": "庞勋兵变",
-        "text": "庞勋兵变被康承训、朱邪赤心等平定。"
-      },
-      {
-        "marker": "咸通十年（870）",
-        "title": "唐末民变频起",
-        "text": "唐末民变频起，社会矛盾激化，为后来的黄巢起义埋下伏笔。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷十九上·懿宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7019%E4%B8%8A"
-      },
-      {
-        "title": "《资治通鉴》卷二百五十一",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7251"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000910,
-    "eventId": 3000906
-  },
-  "tang-0874-wang-xian-zhi": {
-    "id": "tang-0874-wang-xian-zhi",
-    "chronology": [
-      {
-        "marker": "乾符元年（874）",
-        "title": "王仙芝起兵",
-        "text": "王仙芝起兵于长垣，传檄诸道，言吏贪赋重，赏罚不平。"
-      },
-      {
-        "marker": "乾符二年（875）",
-        "title": "黄巢响应",
-        "text": "黄巢聚众响应，唐末大规模动乱开始。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二十下·僖宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百五十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7252"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000911,
-    "eventId": 3000907
-  },
-  "tang-0875-gao-pian": {
-    "id": "tang-0875-gao-pian",
-    "chronology": [
-      {
-        "marker": "乾符二年（875）",
-        "title": "高骈镇淮南",
-        "text": "高骈以镇海节度使移镇淮南，抵御黄巢。"
-      },
-      {
-        "marker": "乾符六年（879）",
-        "title": "军政日弛",
-        "text": "他重用吕用之等方士，军政日弛，淮南军政日益腐败。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷一百八十二·高骈传",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7182"
-      },
-      {
-        "title": "《资治通鉴》卷二百五十三",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7253"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000912,
-    "eventId": 3000908
-  },
-  "tang-0879-huang-chao-south": {
-    "id": "tang-0879-huang-chao-south",
-    "chronology": [
-      {
-        "marker": "乾符六年（879）",
-        "title": "黄巢渡江南下",
-        "text": "黄巢军突破淮南防线，渡江南下，进广州。"
-      },
-      {
-        "marker": "乾符六年（879）",
-        "title": "北上直指长安",
-        "text": "随后北上，渡淮入颍宋，直指长安。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二十下·僖宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百五十四",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7254"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000913,
-    "eventId": 3000910
-  },
-  "tang-0881-huang-chao-emper": {
-    "id": "tang-0881-huang-chao-emper",
-    "chronology": [
-      {
-        "marker": "广明元年（881）",
-        "title": "黄巢称帝",
-        "text": "黄巢在长安即皇帝位，国号大齐，建元金统。"
-      },
-      {
-        "marker": "广明元年（881）",
-        "title": "未能有效控制",
-        "text": "唐朝官员多降，但黄巢军未能有效控制长安以外地区。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二十下·僖宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百五十四",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7254"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000914,
-    "eventId": 3000912
-  },
-  "tang-0884-zhu-wen-rise": {
-    "id": "tang-0884-zhu-wen-rise",
-    "chronology": [
-      {
-        "marker": "中和四年（884）",
-        "title": "黄巢败亡",
-        "text": "黄巢败亡后，朱温以宣武节度使镇汴州。"
-      },
-      {
-        "marker": "中和四年（884）",
-        "title": "朱温崛起",
-        "text": "朱温与李克用争霸中原，成为五代十国时期最重要的军阀之一。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二十上·昭宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8A"
-      },
-      {
-        "title": "《资治通鉴》卷二百五十六",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7256"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000915,
-    "eventId": 3000915
-  },
-  "tang-0901-zhao-zhong-eunuch": {
-    "id": "tang-0901-zhao-zhong-eunuch",
-    "chronology": [
-      {
-        "marker": "天复元年（901）",
-        "title": "宦官劫迁",
-        "text": "宦官韩全诲等劫唐昭宗往凤翔，依李茂贞。"
-      },
-      {
-        "marker": "天复元年（901）",
-        "title": "朱全忠进军",
-        "text": "朱全忠以讨李茂贞为名，进军关中。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二十上·昭宗本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8A"
-      },
-      {
-        "title": "《资治通鉴》卷二百六十二",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7262"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000916,
-    "eventId": 3000916
-  },
-  "tang-0906-zhu-wen-henan": {
-    "id": "tang-0906-zhu-wen-henan",
-    "chronology": [
-      {
-        "marker": "天祐三年（906）",
-        "title": "朱温控制河南",
-        "text": "朱温通过多年征战，控制河南地区。"
-      },
-      {
-        "marker": "天祐三年（906）",
-        "title": "置四镇",
-        "text": "朱温置宣武、天平、护国、宣义四镇，成为唐朝最强大的藩镇。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》卷二十下·哀帝本纪",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7020%E4%B8%8B"
-      },
-      {
-        "title": "《资治通鉴》卷二百六十五",
-        "url": "https://zh.wikisource.org/zh-hans/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7265"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000917,
-    "eventId": 3000920
-  },
-  "tang-0620-liu-wuzhou-defeat": {
-    "id": "tang-0620-liu-wuzhou-defeat",
-    "chronology": [
-      {
-        "marker": "唐武德三年（620年）",
-        "title": "背景",
-        "text": "在唐武德三年（620年）之前，相关各方已在政治、军事或社会层面出现变化，构成了刘武周败亡，突厥杀之的历史背景。"
-      },
-      {
-        "marker": "唐武德三年（620年）",
-        "title": "经过",
-        "text": "刘武周败于李世民后北逃突厥，突厥杀之；唐军收复山西全境，北方突厥威胁暂时缓解。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》",
-        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
-      },
-      {
-        "title": "《资治通鉴》唐纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000918,
-    "eventId": 3000775
-  },
-  "tang-0622-li-xia-detail": {
-    "id": "tang-0622-li-xia-detail",
-    "chronology": [
-      {
-        "marker": "唐武德五年（622年）",
-        "title": "背景",
-        "text": "在唐武德五年（622年）之前，相关各方已在政治、军事或社会层面出现变化，构成了唐平李子通，吴政权灭亡的历史背景。"
-      },
-      {
-        "marker": "唐武德五年（622年）",
-        "title": "经过",
-        "text": "唐军攻灭李子通，吴政权灭亡；李子通被俘送长安，淮南地区纳入唐朝版图。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》",
-        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
-      },
-      {
-        "title": "《资治通鉴》唐纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000919,
-    "eventId": 3000782
-  },
-  "tang-0635-ashina-she-er": {
-    "id": "tang-0635-ashina-she-er",
-    "chronology": [
-      {
-        "marker": "唐贞观九年（635年）",
-        "title": "背景",
-        "text": "在唐贞观九年（635年）之前，相关各方已在政治、军事或社会层面出现变化，构成了阿史那社尔率众归唐，后成唐名将的历史背景。"
-      },
-      {
-        "marker": "唐贞观九年（635年）",
-        "title": "经过",
-        "text": "突厥处罗可汗之子阿史那社尔率众归附唐朝，尚衡阳公主，后成为唐太宗倚重的将领，参与征高昌、高句丽诸役。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》",
-        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
-      },
-      {
-        "title": "《资治通鉴》唐纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000920,
-    "eventId": 3000800
-  },
-  "tang-0648-gaozong-crown": {
-    "id": "tang-0648-gaozong-crown",
-    "chronology": [
-      {
-        "marker": "唐贞观二十二年（648年）",
-        "title": "背景",
-        "text": "在唐贞观二十二年（648年）之前，相关各方已在政治、军事或社会层面出现变化，构成了唐高宗李治被立为太子，贞观后期继承安排确定的历史背景。"
-      },
-      {
-        "marker": "唐贞观二十二年（648年）",
-        "title": "经过",
-        "text": "李承乾谋反被废后，唐太宗立晋王李治为太子；长孙无忌、褚遂良等受遗诏辅政，贞观后期的继承安排最终确定。相关史料对具体细节的记载有所不同，需参照原始文献加以辨析。"
-      },
-      {
-        "marker": "唐贞观二十二年（648年）稍后",
-        "title": "影响",
-        "text": "此事对后续政治格局、军事部署或社会结构产生了影响，成为理解该时期历史演变的重要节点。"
-      }
-    ],
-    "evidence": [
-      {
-        "title": "《旧唐书》",
-        "url": "https://zh.wikisource.org/zh-hans/舊唐書"
-      },
-      {
-        "title": "《资治通鉴》唐纪",
-        "url": "https://zh.wikisource.org/zh-hans/資治通鑑"
-      }
-    ],
-    "disputes": [],
-    "detailId": 5000921,
-    "eventId": 3000811
+    "eventId": 3000921,
+    "eventSlug": "tang-0907-abdication"
   }
 }

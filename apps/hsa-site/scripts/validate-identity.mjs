@@ -63,15 +63,15 @@ const personNameById = new Map();
 
 const manifest = await readJson(path.join(DATA_ROOT, 'manifest.json'));
 for (const dynasty of manifest.dynasties) {
-  claimId('dynasty', dynasty.dynastyId, `manifest/dynasties/${dynasty.id}`, seen.dynasty);
+  claimId('dynasty', dynasty.id, `manifest/dynasties/${dynasty.slug}`, seen.dynasty);
   for (const period of dynasty.periods) {
-    claimId('period', period.periodId, `manifest/dynasties/${dynasty.id}/periods/${period.id}`, seen.period);
+    claimId('period', period.id, `manifest/dynasties/${dynasty.slug}/periods/${period.id}`, seen.period);
   }
 }
 
-const dynastyDirs = [...manifest.dynasties.map((d) => d.id), 'shared'].filter((id) => existsSync(path.join(DATA_ROOT, id)));
-const dynastyIdBySlug = new Map(manifest.dynasties.map((d) => [d.id, d.dynastyId]));
-const periodIdsByDynasty = new Map(manifest.dynasties.map((d) => [d.id, new Set(d.periods.map((p) => p.periodId))]));
+const dynastyDirs = [...manifest.dynasties.map((d) => d.slug), 'shared'].filter((id) => existsSync(path.join(DATA_ROOT, id)));
+const dynastyIdBySlug = new Map(manifest.dynasties.map((d) => [d.slug, d.id]));
+const periodIdsByDynasty = new Map(manifest.dynasties.map((d) => [d.slug, new Set(d.periods.map((p) => p.id))]));
 
 const files = { events: [], details: [], processes: [], people: [] };
 for (const dir of dynastyDirs) {
@@ -85,7 +85,7 @@ for (const dir of dynastyDirs) {
 for (const [dir, events] of files.events) {
   for (const event of events) {
     const label = `${dir}/events/${event.id}`;
-    claimId('event', event.eventId, label, seen.event);
+    claimId('event', event.id, label, seen.event);
     if (event.dynastyId !== undefined && !dynastyIdBySlug.has(dir)) {
       if (!dynastyIds.has(event.dynastyId)) fail(`${label}: dynastyId ${event.dynastyId} 不存在`);
     } else if (event.dynastyId !== undefined && event.dynastyId !== dynastyIdBySlug.get(dir)) {
@@ -98,14 +98,14 @@ for (const [dir, events] of files.events) {
     for (const id of event.afterEventIds || []) {
       if (!isInt(id)) fail(`${label}: afterEventIds 含非整型 ${JSON.stringify(id)}`);
     }
-    if ((event.afterEventIds || []).includes(event.eventId)) fail(`${label}: afterEventIds 自环`);
+    if ((event.afterEventIds || []).includes(event.id)) fail(`${label}: afterEventIds 自环`);
   }
 }
 
 for (const [dir, details] of files.details) {
   for (const [eventSlug, detail] of Object.entries(details)) {
     const label = `${dir}/details/${eventSlug}`;
-    claimId('detail', detail.detailId, label, seen.detail);
+    claimId('detail', detail.id, label, seen.detail);
     if (!isInt(detail.eventId)) fail(`${label}: eventId 必须是整型`);
   }
 }
@@ -113,15 +113,15 @@ for (const [dir, details] of files.details) {
 for (const [dir, processes] of files.processes) {
   for (const [eventSlug, process] of Object.entries(processes)) {
     const label = `${dir}/processes/${eventSlug}`;
-    claimId('process', process.processId, label, seen.process);
+    claimId('process', process.id, label, seen.process);
     if (!isInt(process.eventId)) fail(`${label}: eventId 必须是整型`);
     for (const sub of process.subevents || []) {
       const subLabel = `${label}/subevents/${sub.id}`;
-      claimId('subEvent', sub.subEventId, subLabel, seen.subEvent);
+      claimId('subEvent', sub.id, subLabel, seen.subEvent);
       if (!isInt(sub.parentEventId)) fail(`${subLabel}: parentEventId 必须是整型`);
       if (sub.parentEventId !== process.eventId) fail(`${subLabel}: parentEventId 与所属过程 eventId 不一致`);
       for (const id of sub.afterEventIds || []) if (!isInt(id)) fail(`${subLabel}: afterEventIds 含非整型 ${JSON.stringify(id)}`);
-      if ((sub.afterEventIds || []).includes(sub.subEventId)) fail(`${subLabel}: afterEventIds 自环`);
+      if ((sub.afterEventIds || []).includes(sub.id)) fail(`${subLabel}: afterEventIds 自环`);
       for (const action of sub.actorActions || []) {
         if (action.personId === null || action.personId === undefined) {
           fail(`${subLabel}: actorActions.personId 未解析（personSlug=${action.personSlug}）`);
@@ -137,9 +137,9 @@ for (const [dir, people] of files.people) {
   for (const [key, record] of Object.entries(people)) {
     const profile = record.profile || {};
     const label = `${dir}/people/${key}`;
-    claimId('person', profile.personId, label, seen.person);
-    if (profile.personId !== undefined) personNameById.set(profile.personId, profile.name);
-    if (record.detail?.personId !== undefined && record.detail.personId !== profile.personId) {
+    claimId('person', profile.id, label, seen.person);
+    if (profile.id !== undefined) personNameById.set(profile.id, profile.name);
+    if (record.detail?.personId !== undefined && record.detail.personId !== profile.id) {
       fail(`${label}: detail.personId 与 profile.personId 不一致`);
     }
     for (const id of record.storyEventIds || []) if (!isInt(id)) fail(`${label}: storyEventIds 含非整型 ${JSON.stringify(id)}`);
@@ -201,15 +201,15 @@ if (existsSync(BIOS_ROOT)) {
     const claims = (await read('claims.json')) || [];
     const citations = (await read('citations.json')) || [];
     const sources = (await read('sources.json')) || [];
-    for (const item of lifeEntries) claimId('lifeEntry', item.lifeEntryId, `biographies/${entry.name}/life-entries/${item.id}`, seenIds.lifeEntry);
-    for (const item of claims) claimId('claim', item.claimId, `biographies/${entry.name}/claims/${item.id}`, seenIds.claim);
-    for (const item of citations) claimId('citation', item.citationId, `biographies/${entry.name}/citations/${item.id}`, seenIds.citation);
-    for (const item of sources) claimId('source', item.sourceId, `biographies/${entry.name}/sources/${item.id}`, seenIds.source);
+    for (const item of lifeEntries) claimId('lifeEntry', item.id, `biographies/${entry.name}/life-entries/${item.id}`, seenIds.lifeEntry);
+    for (const item of claims) claimId('claim', item.id, `biographies/${entry.name}/claims/${item.id}`, seenIds.claim);
+    for (const item of citations) claimId('citation', item.id, `biographies/${entry.name}/citations/${item.id}`, seenIds.citation);
+    for (const item of sources) claimId('source', item.id, `biographies/${entry.name}/sources/${item.id}`, seenIds.source);
 
-    const lifeEntryIdSet = new Set(lifeEntries.map((i) => i.lifeEntryId));
-    const claimIdSet = new Set(claims.map((i) => i.claimId));
-    const citationIdSet = new Set(citations.map((i) => i.citationId));
-    const sourceIdSet = new Set(sources.map((i) => i.sourceId));
+    const lifeEntryIdSet = new Set(lifeEntries.map((i) => i.id));
+    const claimIdSet = new Set(claims.map((i) => i.id));
+    const citationIdSet = new Set(citations.map((i) => i.id));
+    const sourceIdSet = new Set(sources.map((i) => i.id));
     for (const id of bio.entryIds || []) if (!lifeEntryIdSet.has(id)) fail(`biographies/${entry.name}: entryIds 指向不存在条目 ${id}`);
     for (const chapter of bio.chapters || []) for (const id of chapter.entryIds || []) if (!lifeEntryIdSet.has(id)) fail(`biographies/${entry.name}/chapters/${chapter.id}: entryIds 指向不存在条目 ${id}`);
     for (const item of lifeEntries) {

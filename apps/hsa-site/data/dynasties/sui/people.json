@@ -1,7 +1,7 @@
 {
-  "li-yuan": {
+  "7001002": {
     "profile": {
-      "id": "li-yuan",
+      "id": 7001002,
       "name": "李渊",
       "otherNames": [
         "唐高祖"
@@ -10,8 +10,8 @@
       "identity": "唐王 · 唐高祖 · 太上皇",
       "bio": "原隋唐国公、太原留守，隋末起兵进入长安。618年受禅建立唐朝，以长安为都，并在武德年间推进统一与制度建设。",
       "arc": "他的故事从建国与分封诸子开始，随后贯穿东宫、秦王府之间的权力平衡，最终在玄武门事变后让位为太上皇。",
-      "personId": 7001002,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "li-yuan"
     },
     "detail": {
       "id": "li-yuan",
@@ -57,7 +57,7 @@
     },
     "story": [
       {
-        "id": "sui-0617-changan",
+        "id": 3000757,
         "year": 617,
         "date": "义宁元年十一月",
         "temporal": {
@@ -93,7 +93,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0617-liyuan-jinyang",
+        "id": 3000758,
         "year": 617,
         "date": "大业十三年",
         "temporal": {
@@ -207,9 +207,9 @@
       3000758
     ]
   },
-  "yang-you": {
+  "7001003": {
     "profile": {
-      "id": "yang-you",
+      "id": 7001003,
       "name": "杨侑",
       "otherNames": [
         "隋恭帝"
@@ -218,8 +218,8 @@
       "identity": "隋恭帝 · 酅国公",
       "bio": "隋炀帝之孙。617年被李渊拥立于长安，次年将帝位让给李渊，唐建立后被降封为酅国公。",
       "arc": "在本站现有编年里，他的故事集中于隋唐易代：被拥立、让位，以及旧王朝名义在长安的终结。",
-      "personId": 7001003,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yang-you"
     },
     "detail": {
       "id": "yang-you",
@@ -259,7 +259,7 @@
     },
     "story": [
       {
-        "id": "sui-0617-changan",
+        "id": 3000757,
         "year": 617,
         "date": "义宁元年十一月",
         "temporal": {
@@ -343,16 +343,16 @@
       3000757
     ]
   },
-  "yang-tong": {
+  "7001004": {
     "profile": {
-      "id": "yang-tong",
+      "id": 7001004,
       "name": "杨侗",
       "period": "隋末",
       "identity": "隋越王 · 皇泰主",
       "bio": "隋炀帝之孙。炀帝死后在洛阳即位，年号皇泰，后来受制于控制东都军政的王世充。",
       "arc": "他的故事线与洛阳政权相连：在唐已建立的同时维持隋号，随后被王世充逼迫让位。",
-      "personId": 7001004,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yang-tong"
     },
     "detail": {
       "id": "yang-tong",
@@ -392,7 +392,7 @@
     },
     "story": [
       {
-        "id": "sui-0618-luoyang-court",
+        "id": 3000760,
         "year": 618,
         "date": "义宁二年至皇泰元年",
         "temporal": {
@@ -479,9 +479,9 @@
       3000760
     ]
   },
-  "li-mi": {
+  "7001005": {
     "profile": {
-      "id": "li-mi",
+      "id": 7001005,
       "name": "李密",
       "otherNames": [
         "魏公"
@@ -490,8 +490,8 @@
       "identity": "瓦岗军首领 · 魏公",
       "bio": "隋末瓦岗军首领，曾在河南形成强大势力。被王世充击败后归唐，随后试图东行招集旧部。",
       "arc": "他的本站故事从败归唐朝开始，在出关途中被盛彦师截杀结束，旧部则分散进入唐、郑与河北各军。",
-      "personId": 7001005,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "li-mi"
     },
     "detail": {
       "id": "li-mi",
@@ -531,7 +531,7 @@
     },
     "story": [
       {
-        "id": "sui-0616-wagang",
+        "id": 3000755,
         "year": 616,
         "date": "大业十二年",
         "temporal": {
@@ -568,7 +568,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0617-liyuan-jinyang",
+        "id": 3000758,
         "year": 617,
         "date": "大业十三年",
         "temporal": {
@@ -611,7 +611,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0617-wagang-luokou",
+        "id": 3000759,
         "year": 617,
         "date": "大业十三年春",
         "temporal": {
@@ -711,16 +711,16 @@
       3000759
     ]
   },
-  "wang-shichong": {
+  "7001006": {
     "profile": {
-      "id": "wang-shichong",
+      "id": 7001006,
       "name": "王世充",
       "period": "隋末—唐初",
       "identity": "洛阳军政首领 · 郑帝",
       "bio": "原隋官员，隋末控制洛阳军政，击败李密后逼杨侗让位，建立郑政权。",
       "arc": "从击败李密、在洛阳称帝，到被唐军围困、失去窦建德外援并出降，他的故事线是洛阳政权兴亡的主轴。",
-      "personId": 7001006,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "wang-shichong"
     },
     "detail": {
       "id": "wang-shichong",
@@ -761,7 +761,7 @@
     },
     "story": [
       {
-        "id": "sui-0618-luoyang-court",
+        "id": 3000760,
         "year": 618,
         "date": "义宁二年至皇泰元年",
         "temporal": {
@@ -886,16 +886,16 @@
       3000760
     ]
   },
-  "tuli-qaghan": {
+  "7001007": {
     "profile": {
-      "id": "tuli-qaghan",
+      "id": 7001007,
       "name": "突利可汗",
       "period": "唐初",
       "identity": "东突厥小可汗",
       "bio": "东突厥小可汗，是颉利可汗的侄辈与部属首领，并非颉利的别名。",
       "arc": "他的故事线与颉利并行：参与边州进攻与渭水交涉，体现突厥内部并非单一首领结构。",
-      "personId": 7001007,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "tuli-qaghan"
     },
     "detail": {
       "id": "tuli-qaghan",
@@ -930,7 +930,7 @@
     },
     "story": [
       {
-        "id": "sui-0599-qimin-tujue",
+        "id": 3000733,
         "year": 599,
         "date": "开皇十九年冬",
         "temporal": {
@@ -1041,16 +1041,16 @@
       3000733
     ]
   },
-  "yuwen-chan": {
+  "7001008": {
     "profile": {
-      "id": "yuwen-chan",
+      "id": 7001008,
       "name": "宇文阐",
       "period": "北周",
       "identity": "北周静帝 · 隋唐易代的名义君主",
       "bio": "北周末代皇帝，581 年将帝位让给杨坚，随后降封。",
       "arc": "他的故事线很短，却是隋以禅让形式建立合法性的关键节点。",
-      "personId": 7001008,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yuwen-chan"
     },
     "detail": {
       "id": "yuwen-chan",
@@ -1084,7 +1084,7 @@
     },
     "story": [
       {
-        "id": "sui-0581-establishment",
+        "id": 3000711,
         "year": 581,
         "date": "开皇元年·二月",
         "temporal": {
@@ -1136,16 +1136,16 @@
       3000711
     ]
   },
-  "gao-jiong": {
+  "7001009": {
     "profile": {
-      "id": "gao-jiong",
+      "id": 7001009,
       "name": "高颎",
       "period": "北周—隋",
       "identity": "隋初宰相 · 制度与军事重臣",
       "bio": "隋初重臣，参与受禅后政务、律令和灭陈战争，晚年因政治关系失势。",
       "arc": "从辅佐杨坚到参与统一与户籍财政整顿，他代表隋初制度化的一条线索。",
-      "personId": 7001009,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "gao-jiong"
     },
     "detail": {
       "id": "gao-jiong",
@@ -1185,7 +1185,7 @@
     },
     "story": [
       {
-        "id": "sui-0583-kaihuang-law",
+        "id": 3000713,
         "year": 583,
         "date": "开皇初年·约开皇三年",
         "temporal": {
@@ -1220,7 +1220,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0589-unification-chen",
+        "id": 3000721,
         "year": 588,
         "date": "开皇九年·正月至二月",
         "temporal": {
@@ -1264,7 +1264,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0594-supply-register",
+        "id": 3000728,
         "year": 594,
         "date": "开皇十四年（594）前后",
         "temporal": {
@@ -1342,16 +1342,16 @@
       3000728
     ]
   },
-  "yang-yong": {
+  "7001010": {
     "profile": {
-      "id": "yang-yong",
+      "id": 7001010,
       "name": "杨勇",
       "period": "隋",
       "identity": "隋文帝长子 · 废太子",
       "bio": "隋文帝长子，曾为太子，后被废，604 年前后在宫廷继统叙事中去世。",
       "arc": "他的故事线反映隋代储位重排，以及杨广即位前的宗室政治。",
-      "personId": 7001010,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yang-yong"
     },
     "detail": {
       "id": "yang-yong",
@@ -1385,7 +1385,7 @@
     },
     "story": [
       {
-        "id": "sui-0581-lihou-lichu",
+        "id": 3000762,
         "year": 581,
         "date": "开皇元年（581年）",
         "temporal": {
@@ -1421,7 +1421,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0600-yangyong-deposed",
+        "id": 3000734,
         "year": 600,
         "date": "开皇二十年十一月",
         "temporal": {
@@ -1461,7 +1461,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0604-yangdi-succession",
+        "id": 3000738,
         "year": 604,
         "date": "仁寿四年·七月",
         "temporal": {
@@ -1522,16 +1522,16 @@
       3000738
     ]
   },
-  "chen-shubao": {
+  "7001011": {
     "profile": {
-      "id": "chen-shubao",
+      "id": 7001011,
       "name": "陈叔宝",
       "period": "陈—隋",
       "identity": "陈后主 · 南陈末代皇帝",
       "bio": "陈宣帝之子，582 年即位，589 年隋灭陈时被俘，后迁居长安。",
       "arc": "他的故事线连接建康政权的末期运作、隋灭陈和南北统一后的降者处置。",
-      "personId": 7001011,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "chen-shubao"
     },
     "detail": {
       "id": "chen-shubao",
@@ -1566,7 +1566,7 @@
     },
     "story": [
       {
-        "id": "sui-0589-unification-chen",
+        "id": 3000721,
         "year": 588,
         "date": "开皇九年·正月至二月",
         "temporal": {
@@ -1670,16 +1670,16 @@
       3000721
     ]
   },
-  "yuwen-kai": {
+  "7001012": {
     "profile": {
-      "id": "yuwen-kai",
+      "id": 7001012,
       "name": "宇文恺",
       "period": "隋",
       "identity": "隋代城市与水利工程规划者",
       "bio": "隋代工官与建筑规划者，参与大兴、东都及运河相关工程。",
       "arc": "他的故事线把炀帝时代的城市、宫殿和交通工程连接起来，但工程责任需按项目区分。",
-      "personId": 7001012,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yuwen-kai"
     },
     "detail": {
       "id": "yuwen-kai",
@@ -1713,7 +1713,7 @@
     },
     "story": [
       {
-        "id": "sui-0584-guangtong-canal",
+        "id": 3000714,
         "year": 584,
         "date": "开皇四年",
         "temporal": {
@@ -1751,7 +1751,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0605-grand-canal",
+        "id": 3000739,
         "year": 604,
         "date": "大业元年起",
         "temporal": {
@@ -1795,7 +1795,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0605-dongdu",
+        "id": 3000740,
         "year": 605,
         "date": "大业元年",
         "temporal": {
@@ -1869,16 +1869,16 @@
       3000740
     ]
   },
-  "murong-fuyun": {
+  "7001013": {
     "profile": {
-      "id": "murong-fuyun",
+      "id": 7001013,
       "name": "慕容伏允",
       "period": "吐谷浑—隋唐",
       "identity": "吐谷浑可汗",
       "bio": "吐谷浑王族首领，隋大业年间面对隋军进入河湟，后在唐初继续与唐交战。",
       "arc": "他的故事线体现河湟部族政权在隋唐边疆压力下的迁徙、抵抗与政治转折。",
-      "personId": 7001013,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "murong-fuyun"
     },
     "detail": {
       "id": "murong-fuyun",
@@ -1912,7 +1912,7 @@
     },
     "story": [
       {
-        "id": "sui-0608-tuyuhun",
+        "id": 3000744,
         "year": 608,
         "date": "大业四年",
         "temporal": {
@@ -1963,16 +1963,16 @@
       3000744
     ]
   },
-  "gao-yuan": {
+  "7001014": {
     "profile": {
-      "id": "gao-yuan",
+      "id": 7001014,
       "name": "高元",
       "period": "高句丽",
       "identity": "高句丽婴阳王 · 隋高句丽战争时期君主",
       "bio": "高句丽平原王之子，约590年即位；在隋文帝、隋炀帝多次东征期间组织高句丽城防与纵深应对，618年去世。",
       "arc": "他的故事线连接598年隋文帝出兵、612—614年隋炀帝远征与高句丽在辽东、平壤方向的持续防御。",
-      "personId": 7001014,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "gao-yuan"
     },
     "detail": {
       "id": "gao-yuan",
@@ -2006,7 +2006,7 @@
     },
     "story": [
       {
-        "id": "sui-0598-goguryeo",
+        "id": 3000732,
         "year": 598,
         "date": "开皇十八年",
         "temporal": {
@@ -2042,7 +2042,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0612-gaoli-first",
+        "id": 3000750,
         "year": 611,
         "date": "大业八年",
         "temporal": {
@@ -2084,7 +2084,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0614-gaoli-third-peace",
+        "id": 3000753,
         "year": 614,
         "date": "隋大业十年（614年）",
         "temporal": {
@@ -2143,16 +2143,16 @@
       3000753
     ]
   },
-  "yang-xuangan": {
+  "7001015": {
     "profile": {
-      "id": "yang-xuangan",
+      "id": 7001015,
       "name": "杨玄感",
       "period": "隋末",
       "identity": "隋勋贵 · 613 年起兵者",
       "bio": "杨素之子，隋军征高句丽期间在黎阳起兵，进逼洛阳失败后自杀。",
       "arc": "他的故事线把勋贵网络、远征空隙和隋末政治反叛连接起来。",
-      "personId": 7001015,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yang-xuangan"
     },
     "detail": {
       "id": "yang-xuangan",
@@ -2186,7 +2186,7 @@
     },
     "story": [
       {
-        "id": "sui-0613-yangxuangan",
+        "id": 3000752,
         "year": 613,
         "date": "大业九年",
         "temporal": {
@@ -2306,16 +2306,16 @@
       3000752
     ]
   },
-  "yuwen-huaji": {
+  "7001016": {
     "profile": {
-      "id": "yuwen-huaji",
+      "id": 7001016,
       "name": "宇文化及",
       "period": "隋末",
       "identity": "隋禁军将领 · 江都政变首领",
       "bio": "宇文述之子，618 年在江都发动政变并杀隋炀帝，后北上建立短暂政权。",
       "arc": "他的故事线以江都军队离心和隋皇帝中心分裂为核心，而非单一个人野心叙事。",
-      "personId": 7001016,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "yuwen-huaji"
     },
     "detail": {
       "id": "yuwen-huaji",
@@ -2349,7 +2349,7 @@
     },
     "story": [
       {
-        "id": "sui-0618-jiangdu-coup",
+        "id": 3000756,
         "year": 616,
         "date": "大业十四年·三月",
         "temporal": {
@@ -2390,7 +2390,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0618-yuwen-north",
+        "id": 3000761,
         "year": 618,
         "date": "大业十四年夏秋",
         "temporal": {
@@ -2479,16 +2479,16 @@
       3000761
     ]
   },
-  "corpus-6768-7d20": {
+  "7001017": {
     "profile": {
-      "id": "corpus-6768-7d20",
+      "id": 7001017,
       "name": "杨素",
       "period": "隋",
       "identity": "平叛、江南、州县治理相关人物",
       "bio": "杨素参与“杨素分路平定江南州县反叛”、“隋文帝幸仁寿宫与离宫政治”、“杨坚废杨勇，立杨广为太子”等事件。",
       "arc": "从590年的“杨素分路平定江南州县反叛”延伸到600年的“杨坚废杨勇，立杨广为太子”。",
-      "personId": 7001017,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-6768-7d20"
     },
     "detail": {
       "id": "corpus-6768-7d20",
@@ -2523,7 +2523,7 @@
     },
     "story": [
       {
-        "id": "sui-0590-jiangnan-rebellions",
+        "id": 3000723,
         "year": 590,
         "date": "开皇十年十一月",
         "temporal": {
@@ -2563,7 +2563,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0595-renshou-palace-completion",
+        "id": 3000729,
         "year": 595,
         "date": "595年",
         "temporal": {
@@ -2601,7 +2601,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0600-yangyong-deposed",
+        "id": 3000734,
         "year": 600,
         "date": "开皇二十年十一月",
         "temporal": {
@@ -2685,16 +2685,16 @@
       3000734
     ]
   },
-  "corpus-738b-56fd-5e86": {
+  "7001018": {
     "profile": {
-      "id": "corpus-738b-56fd-5e86",
+      "id": 7001018,
       "name": "王国庆",
       "period": "隋",
       "identity": "平叛、江南、州县治理相关人物",
       "bio": "王国庆参与“杨素分路平定江南州县反叛”等事件。",
       "arc": "590年参与“杨素分路平定江南州县反叛”。",
-      "personId": 7001018,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-738b-56fd-5e86"
     },
     "detail": {
       "id": "corpus-738b-56fd-5e86",
@@ -2718,7 +2718,7 @@
     },
     "story": [
       {
-        "id": "sui-0590-jiangnan-rebellions",
+        "id": 3000723,
         "year": 590,
         "date": "开皇十年十一月",
         "temporal": {
@@ -2777,16 +2777,16 @@
       3000723
     ]
   },
-  "corpus-9ad8-667a-6167": {
+  "7001019": {
     "profile": {
-      "id": "corpus-9ad8-667a-6167",
+      "id": 7001019,
       "name": "高智慧",
       "period": "隋",
       "identity": "平叛、江南、州县治理相关人物",
       "bio": "高智慧参与“杨素分路平定江南州县反叛”等事件。",
       "arc": "590年参与“杨素分路平定江南州县反叛”。",
-      "personId": 7001019,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-9ad8-667a-6167"
     },
     "detail": {
       "id": "corpus-9ad8-667a-6167",
@@ -2810,7 +2810,7 @@
     },
     "story": [
       {
-        "id": "sui-0590-jiangnan-rebellions",
+        "id": 3000723,
         "year": 590,
         "date": "开皇十年十一月",
         "temporal": {
@@ -2869,16 +2869,16 @@
       3000723
     ]
   },
-  "corpus-542f-6c11-53ef-6c57": {
+  "7001020": {
     "profile": {
-      "id": "corpus-542f-6c11-53ef-6c57",
+      "id": 7001020,
       "name": "启民可汗",
       "period": "隋",
       "identity": "突厥、册封、边防相关人物",
       "bio": "启民可汗参与“隋朝接纳突利，扶立启民可汗”、“隋炀帝巡幸榆林与启民可汗迎谒”等事件。",
       "arc": "从599年的“隋朝接纳突利，扶立启民可汗”延伸到607年的“隋炀帝巡幸榆林与启民可汗迎谒”。",
-      "personId": 7001020,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-542f-6c11-53ef-6c57"
     },
     "detail": {
       "id": "corpus-542f-6c11-53ef-6c57",
@@ -2908,7 +2908,7 @@
     },
     "story": [
       {
-        "id": "sui-0599-qimin-tujue",
+        "id": 3000733,
         "year": 599,
         "date": "开皇十九年冬",
         "temporal": {
@@ -2949,7 +2949,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0601-qimin-kehan-ru-sui",
+        "id": 3000763,
         "year": 601,
         "date": "仁寿元年（601年）",
         "temporal": {
@@ -2985,7 +2985,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0607-yulin-qimin-audience",
+        "id": 3000743,
         "year": 607,
         "date": "607年",
         "temporal": {
@@ -3058,16 +3058,16 @@
       3000743
     ]
   },
-  "corpus-8fbe-5934-53ef-6c57": {
+  "7001021": {
     "profile": {
-      "id": "corpus-8fbe-5934-53ef-6c57",
+      "id": 7001021,
       "name": "达头可汗",
       "period": "隋",
       "identity": "突厥、册封、边防相关人物",
       "bio": "达头可汗参与“隋朝接纳突利，扶立启民可汗”等事件。",
       "arc": "599年参与“隋朝接纳突利，扶立启民可汗”。",
-      "personId": 7001021,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-8fbe-5934-53ef-6c57"
     },
     "detail": {
       "id": "corpus-8fbe-5934-53ef-6c57",
@@ -3091,7 +3091,7 @@
     },
     "story": [
       {
-        "id": "sui-0599-qimin-tujue",
+        "id": 3000733,
         "year": 599,
         "date": "开皇十九年冬",
         "temporal": {
@@ -3155,16 +3155,16 @@
       3000733
     ]
   },
-  "corpus-957f-5b59-665f": {
+  "7001022": {
     "profile": {
-      "id": "corpus-957f-5b59-665f",
+      "id": 7001022,
       "name": "长孙晟",
       "period": "隋",
       "identity": "突厥、册封、边防相关人物",
       "bio": "长孙晟参与“隋朝接纳突利，扶立启民可汗”等事件。",
       "arc": "599年参与“隋朝接纳突利，扶立启民可汗”。",
-      "personId": 7001022,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-957f-5b59-665f"
     },
     "detail": {
       "id": "corpus-957f-5b59-665f",
@@ -3188,7 +3188,7 @@
     },
     "story": [
       {
-        "id": "sui-0599-qimin-tujue",
+        "id": 3000733,
         "year": 599,
         "date": "开皇十九年冬",
         "temporal": {
@@ -3229,7 +3229,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0601-qimin-kehan-ru-sui",
+        "id": 3000763,
         "year": 601,
         "date": "仁寿元年（601年）",
         "temporal": {
@@ -3289,16 +3289,16 @@
       3000763
     ]
   },
-  "corpus-72ec-5b64-7687-540e": {
+  "7001023": {
     "profile": {
-      "id": "corpus-72ec-5b64-7687-540e",
+      "id": 7001023,
       "name": "独孤皇后",
       "period": "隋",
       "identity": "隋文帝、仁寿宫、杨素相关人物",
       "bio": "独孤皇后参与“隋文帝幸仁寿宫与离宫政治”、“杨坚废杨勇，立杨广为太子”等事件。",
       "arc": "从595年的“隋文帝幸仁寿宫与离宫政治”延伸到600年的“杨坚废杨勇，立杨广为太子”。",
-      "personId": 7001023,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-72ec-5b64-7687-540e"
     },
     "detail": {
       "id": "corpus-72ec-5b64-7687-540e",
@@ -3328,7 +3328,7 @@
     },
     "story": [
       {
-        "id": "sui-0581-lihou-lichu",
+        "id": 3000762,
         "year": 581,
         "date": "开皇元年（581年）",
         "temporal": {
@@ -3364,7 +3364,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0595-renshou-palace-completion",
+        "id": 3000729,
         "year": 595,
         "date": "595年",
         "temporal": {
@@ -3402,7 +3402,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0600-yangyong-deposed",
+        "id": 3000734,
         "year": 600,
         "date": "开皇二十年十一月",
         "temporal": {
@@ -3467,16 +3467,16 @@
       3000734
     ]
   },
-  "corpus-9648-68f1": {
+  "7001024": {
     "profile": {
-      "id": "corpus-9648-68f1",
+      "id": 7001024,
       "name": "陈棱",
       "period": "隋",
       "identity": "海军、海外、军事相关人物",
       "bio": "陈棱参与“陈棱率舟师至流求，掠还俘获”、“李子通入据江都，称帝建吴”等事件。",
       "arc": "从610年的“陈棱率舟师至流求，掠还俘获”延伸到619年的“李子通入据江都，称帝建吴”。",
-      "personId": 7001024,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-9648-68f1"
     },
     "detail": {
       "id": "corpus-9648-68f1",
@@ -3506,7 +3506,7 @@
     },
     "story": [
       {
-        "id": "sui-0610-liuqiu-expedition",
+        "id": 3000748,
         "year": 610,
         "date": "大业六年春",
         "temporal": {
@@ -3584,16 +3584,16 @@
       3000748
     ]
   },
-  "corpus-5f20-9547-5468": {
+  "7001025": {
     "profile": {
-      "id": "corpus-5f20-9547-5468",
+      "id": 7001025,
       "name": "张镇周",
       "period": "隋",
       "identity": "海军、海外、军事相关人物",
       "bio": "张镇周参与“陈棱率舟师至流求，掠还俘获”等事件。",
       "arc": "610年参与“陈棱率舟师至流求，掠还俘获”。",
-      "personId": 7001025,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-5f20-9547-5468"
     },
     "detail": {
       "id": "corpus-5f20-9547-5468",
@@ -3617,7 +3617,7 @@
     },
     "story": [
       {
-        "id": "sui-0610-liuqiu-expedition",
+        "id": 3000748,
         "year": 610,
         "date": "大业六年春",
         "temporal": {
@@ -3671,16 +3671,16 @@
       3000748
     ]
   },
-  "corpus-738b-8584": {
+  "7001026": {
     "profile": {
-      "id": "corpus-738b-8584",
+      "id": 7001026,
       "name": "王薄",
       "period": "隋",
       "identity": "民变、徭役、隋末相关人物",
       "bio": "王薄参与“王薄据长白山起兵，作《无向辽东浪死歌》”等事件。",
       "arc": "611年参与“王薄据长白山起兵，作《无向辽东浪死歌》”。",
-      "personId": 7001026,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-738b-8584"
     },
     "detail": {
       "id": "corpus-738b-8584",
@@ -3704,7 +3704,7 @@
     },
     "story": [
       {
-        "id": "sui-0611-wangbo-uprising",
+        "id": 3000749,
         "year": 611,
         "date": "大业七年春",
         "temporal": {
@@ -3753,16 +3753,16 @@
       3000749
     ]
   },
-  "corpus-59cb-6bd5-53ef-6c57": {
+  "7001027": {
     "profile": {
-      "id": "corpus-59cb-6bd5-53ef-6c57",
+      "id": 7001027,
       "name": "始毕可汗",
       "period": "隋",
       "identity": "突厥、围城、隋末相关人物",
       "bio": "始毕可汗参与“始毕可汗围雁门，隋炀帝突围南返”等事件。",
       "arc": "615年参与“始毕可汗围雁门，隋炀帝突围南返”。",
-      "personId": 7001027,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-59cb-6bd5-53ef-6c57"
     },
     "detail": {
       "id": "corpus-59cb-6bd5-53ef-6c57",
@@ -3786,7 +3786,7 @@
     },
     "story": [
       {
-        "id": "sui-0615-yanmen-siege",
+        "id": 3000754,
         "year": 615,
         "date": "大业十一年八月",
         "temporal": {
@@ -3844,16 +3844,16 @@
       3000754
     ]
   },
-  "corpus-4e49-6210-516c-4e3b": {
+  "7001028": {
     "profile": {
-      "id": "corpus-4e49-6210-516c-4e3b",
+      "id": 7001028,
       "name": "义成公主",
       "period": "隋",
       "identity": "突厥、围城、隋末相关人物",
       "bio": "义成公主参与“始毕可汗围雁门，隋炀帝突围南返”等事件。",
       "arc": "615年参与“始毕可汗围雁门，隋炀帝突围南返”。",
-      "personId": 7001028,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-4e49-6210-516c-4e3b"
     },
     "detail": {
       "id": "corpus-4e49-6210-516c-4e3b",
@@ -3877,7 +3877,7 @@
     },
     "story": [
       {
-        "id": "sui-0615-yanmen-siege",
+        "id": 3000754,
         "year": 615,
         "date": "大业十一年八月",
         "temporal": {
@@ -3935,16 +3935,16 @@
       3000754
     ]
   },
-  "corpus-8427-7687-540e": {
+  "7001029": {
     "profile": {
-      "id": "corpus-8427-7687-540e",
+      "id": 7001029,
       "name": "萧皇后",
       "period": "隋",
       "identity": "突厥、围城、隋末相关人物",
       "bio": "萧皇后参与“始毕可汗围雁门，隋炀帝突围南返”等事件。",
       "arc": "615年参与“始毕可汗围雁门，隋炀帝突围南返”。",
-      "personId": 7001029,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-8427-7687-540e"
     },
     "detail": {
       "id": "corpus-8427-7687-540e",
@@ -3968,7 +3968,7 @@
     },
     "story": [
       {
-        "id": "sui-0615-yanmen-siege",
+        "id": 3000754,
         "year": 615,
         "date": "大业十一年八月",
         "temporal": {
@@ -4026,16 +4026,16 @@
       3000754
     ]
   },
-  "corpus-968b-6587-5e1d": {
+  "7001030": {
     "profile": {
-      "id": "corpus-968b-6587-5e1d",
+      "id": 7001030,
       "name": "隋文帝",
       "period": "隋",
       "identity": "义仓、隋代经济、救荒相关人物",
       "bio": "隋文帝参与“长孙平建议置义仓，隋文帝下诏施行”等事件。",
       "arc": "585年参与“长孙平建议置义仓，隋文帝下诏施行”。",
-      "personId": 7001030,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-968b-6587-5e1d"
     },
     "detail": {
       "id": "corpus-968b-6587-5e1d",
@@ -4060,7 +4060,7 @@
     },
     "story": [
       {
-        "id": "sui-0585-yicang-system",
+        "id": 3000715,
         "year": 585,
         "date": "585年（隋开皇五年五月）",
         "temporal": {
@@ -4109,16 +4109,16 @@
       3000715
     ]
   },
-  "corpus-957f-5b59-5e73": {
+  "7001031": {
     "profile": {
-      "id": "corpus-957f-5b59-5e73",
+      "id": 7001031,
       "name": "长孙平",
       "period": "隋",
       "identity": "义仓、隋代经济、救荒相关人物",
       "bio": "长孙平参与“长孙平建议置义仓，隋文帝下诏施行”等事件。",
       "arc": "585年参与“长孙平建议置义仓，隋文帝下诏施行”。",
-      "personId": 7001031,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-957f-5b59-5e73"
     },
     "detail": {
       "id": "corpus-957f-5b59-5e73",
@@ -4143,7 +4143,7 @@
     },
     "story": [
       {
-        "id": "sui-0585-yicang-system",
+        "id": 3000715,
         "year": 585,
         "date": "585年（隋开皇五年五月）",
         "temporal": {
@@ -4192,16 +4192,16 @@
       3000715
     ]
   },
-  "corpus-968b-7080-5e1d": {
+  "7001032": {
     "profile": {
-      "id": "corpus-968b-7080-5e1d",
+      "id": 7001032,
       "name": "隋炀帝",
       "period": "隋",
       "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
       "bio": "隋炀帝参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
       "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。",
-      "personId": 7001032,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-968b-7080-5e1d"
     },
     "detail": {
       "id": "corpus-968b-7080-5e1d",
@@ -4226,7 +4226,7 @@
     },
     "story": [
       {
-        "id": "sui-0609-yangdi-hexi-tour",
+        "id": 3000746,
         "year": 609,
         "date": "609年",
         "temporal": {
@@ -4286,16 +4286,16 @@
       3000746
     ]
   },
-  "corpus-4f0f-5141": {
+  "7001033": {
     "profile": {
-      "id": "corpus-4f0f-5141",
+      "id": 7001033,
       "name": "伏允",
       "period": "隋",
       "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
       "bio": "伏允参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
       "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。",
-      "personId": 7001033,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-4f0f-5141"
     },
     "detail": {
       "id": "corpus-4f0f-5141",
@@ -4320,7 +4320,7 @@
     },
     "story": [
       {
-        "id": "sui-0609-yangdi-hexi-tour",
+        "id": 3000746,
         "year": 609,
         "date": "609年",
         "temporal": {
@@ -4380,16 +4380,16 @@
       3000746
     ]
   },
-  "corpus-88f4-77e9": {
+  "7001034": {
     "profile": {
-      "id": "corpus-88f4-77e9",
+      "id": 7001034,
       "name": "裴矩",
       "period": "隋",
       "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
       "bio": "裴矩参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
       "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。",
-      "personId": 7001034,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-88f4-77e9"
     },
     "detail": {
       "id": "corpus-88f4-77e9",
@@ -4414,7 +4414,7 @@
     },
     "story": [
       {
-        "id": "sui-0609-yangdi-hexi-tour",
+        "id": 3000746,
         "year": 609,
         "date": "609年",
         "temporal": {
@@ -4474,16 +4474,16 @@
       3000746
     ]
   },
-  "corpus-5b87-6587-8ff0": {
+  "7001035": {
     "profile": {
-      "id": "corpus-5b87-6587-8ff0",
+      "id": 7001035,
       "name": "宇文述",
       "period": "隋",
       "identity": "隋炀帝西巡、河西、吐谷浑相关人物",
       "bio": "宇文述参与“隋炀帝西巡河西与吐谷浑归附”等事件。",
       "arc": "609年参与“隋炀帝西巡河西与吐谷浑归附”。",
-      "personId": 7001035,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-5b87-6587-8ff0"
     },
     "detail": {
       "id": "corpus-5b87-6587-8ff0",
@@ -4508,7 +4508,7 @@
     },
     "story": [
       {
-        "id": "sui-0609-yangdi-hexi-tour",
+        "id": 3000746,
         "year": 609,
         "date": "609年",
         "temporal": {
@@ -4639,16 +4639,16 @@
       3000746
     ]
   },
-  "corpus-968b-7080-5e1d-6768-5e7f": {
+  "7001036": {
     "profile": {
-      "id": "corpus-968b-7080-5e1d-6768-5e7f",
+      "id": 7001036,
       "name": "隋炀帝杨广",
       "period": "隋",
       "identity": "隋炀帝北巡、榆林、启民可汗相关人物",
       "bio": "隋炀帝杨广参与“隋炀帝巡幸榆林与启民可汗迎谒”等事件。",
       "arc": "607年参与“隋炀帝巡幸榆林与启民可汗迎谒”。",
-      "personId": 7001036,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-968b-7080-5e1d-6768-5e7f"
     },
     "detail": {
       "id": "corpus-968b-7080-5e1d-6768-5e7f",
@@ -4673,7 +4673,7 @@
     },
     "story": [
       {
-        "id": "sui-0607-yulin-qimin-audience",
+        "id": 3000743,
         "year": 607,
         "date": "607年",
         "temporal": {
@@ -4728,16 +4728,16 @@
       3000743
     ]
   },
-  "corpus-968b-671d-968f-884c-5b98-5458": {
+  "7001037": {
     "profile": {
-      "id": "corpus-968b-671d-968f-884c-5b98-5458",
+      "id": 7001037,
       "name": "隋朝随行官员",
       "period": "隋",
       "identity": "隋炀帝北巡、榆林、启民可汗相关人物",
       "bio": "隋朝随行官员参与“隋炀帝巡幸榆林与启民可汗迎谒”等事件。",
       "arc": "607年参与“隋炀帝巡幸榆林与启民可汗迎谒”。",
-      "personId": 7001037,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "corpus-968b-671d-968f-884c-5b98-5458"
     },
     "detail": {
       "id": "corpus-968b-671d-968f-884c-5b98-5458",
@@ -4762,7 +4762,7 @@
     },
     "story": [
       {
-        "id": "sui-0607-yulin-qimin-audience",
+        "id": 3000743,
         "year": 607,
         "date": "607年",
         "temporal": {
@@ -4817,16 +4817,16 @@
       3000743
     ]
   },
-  "completion-sui-581-fd26dbeb4e2a": {
+  "7001038": {
     "profile": {
-      "id": "completion-sui-581-fd26dbeb4e2a",
+      "id": 7001038,
       "name": "杨坚",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "杨坚在本库Sui时间线中参与杨坚受禅，隋朝建立等节点。",
       "arc": "故事线从\"杨坚受禅，隋朝建立\"延伸到\"杨广即位，隋进入炀帝时期\"。",
-      "personId": 7001038,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-581-fd26dbeb4e2a"
     },
     "detail": {
       "id": "completion-sui-581-fd26dbeb4e2a",
@@ -4860,7 +4860,7 @@
     },
     "story": [
       {
-        "id": "sui-0581-establishment",
+        "id": 3000711,
         "year": 581,
         "date": "开皇元年·二月",
         "temporal": {
@@ -4901,7 +4901,7 @@
         ]
       },
       {
-        "id": "sui-0582-embassy-to-tujue",
+        "id": 3000712,
         "year": 582,
         "date": "隋开皇二年（582年）",
         "temporal": {
@@ -4937,7 +4937,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0583-kaihuang-law",
+        "id": 3000713,
         "year": 583,
         "date": "开皇初年·约开皇三年",
         "temporal": {
@@ -4972,7 +4972,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0584-guangtong-canal",
+        "id": 3000714,
         "year": 584,
         "date": "开皇四年",
         "temporal": {
@@ -5010,7 +5010,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0585-yulin-tuyuhun",
+        "id": 3000716,
         "year": 585,
         "date": "隋开皇五年（585年）",
         "temporal": {
@@ -5045,7 +5045,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0586-palace-huizu",
+        "id": 3000717,
         "year": 586,
         "date": "隋开皇六年（586年）",
         "temporal": {
@@ -5081,7 +5081,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0587-western-liang",
+        "id": 3000718,
         "year": 587,
         "date": "开皇七年",
         "temporal": {
@@ -5122,7 +5122,7 @@
         ]
       },
       {
-        "id": "sui-0589-unification-chen",
+        "id": 3000721,
         "year": 588,
         "date": "开皇九年·正月至二月",
         "temporal": {
@@ -5166,7 +5166,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0589-chen-di-captured",
+        "id": 3000722,
         "year": 589,
         "date": "隋开皇九年（589年）",
         "temporal": {
@@ -5203,7 +5203,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0590-jiangnan-rebellions",
+        "id": 3000723,
         "year": 590,
         "date": "开皇十年十一月",
         "temporal": {
@@ -5243,7 +5243,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0591-yitong-china",
+        "id": 3000725,
         "year": 591,
         "date": "隋开皇十一年（591年）",
         "temporal": {
@@ -5278,7 +5278,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0592-census-increase",
+        "id": 3000726,
         "year": 592,
         "date": "隋开皇十二年（592年）",
         "temporal": {
@@ -5312,7 +5312,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0594-supply-register",
+        "id": 3000728,
         "year": 594,
         "date": "开皇十四年（594）前后",
         "temporal": {
@@ -5348,7 +5348,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0595-renshou-palace-completion",
+        "id": 3000729,
         "year": 595,
         "date": "595年",
         "temporal": {
@@ -5386,7 +5386,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0596-feng-di-dies",
+        "id": 3000730,
         "year": 596,
         "date": "隋开皇十六年（596年）",
         "temporal": {
@@ -5420,7 +5420,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0597-wendi-paranoia",
+        "id": 3000731,
         "year": 597,
         "date": "隋开皇十七年（597年）",
         "temporal": {
@@ -5459,7 +5459,7 @@
         ]
       },
       {
-        "id": "sui-0598-goguryeo",
+        "id": 3000732,
         "year": 598,
         "date": "开皇十八年",
         "temporal": {
@@ -5495,7 +5495,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0599-qimin-tujue",
+        "id": 3000733,
         "year": 599,
         "date": "开皇十九年冬",
         "temporal": {
@@ -5536,7 +5536,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0600-yangyong-deposed",
+        "id": 3000734,
         "year": 600,
         "date": "开皇二十年十一月",
         "temporal": {
@@ -5576,7 +5576,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0601-gaoli-tension",
+        "id": 3000735,
         "year": 601,
         "date": "隋仁寿元年（601年）",
         "temporal": {
@@ -5614,7 +5614,7 @@
         ]
       },
       {
-        "id": "sui-0602-yong-dethroned-preliminary",
+        "id": 3000736,
         "year": 602,
         "date": "隋仁寿二年（602年）",
         "temporal": {
@@ -5650,7 +5650,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0604-yangdi-succession",
+        "id": 3000738,
         "year": 604,
         "date": "仁寿四年·七月",
         "temporal": {
@@ -5713,16 +5713,16 @@
       3000738
     ]
   },
-  "completion-sui-589-898f211d57d5": {
+  "7001039": {
     "profile": {
-      "id": "completion-sui-589-898f211d57d5",
+      "id": 7001039,
       "name": "杨广",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "杨广在本库Sui时间线中参与隋灭陈，南北再次统一等节点。",
       "arc": "故事线从\"隋灭陈，南北再次统一\"延伸到\"宇文化及挟江都军北上，隋末力量再分流\"。",
-      "personId": 7001039,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-589-898f211d57d5"
     },
     "detail": {
       "id": "completion-sui-589-898f211d57d5",
@@ -5756,7 +5756,7 @@
     },
     "story": [
       {
-        "id": "sui-0589-unification-chen",
+        "id": 3000721,
         "year": 588,
         "date": "开皇九年·正月至二月",
         "temporal": {
@@ -5800,7 +5800,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0589-chen-di-captured",
+        "id": 3000722,
         "year": 589,
         "date": "隋开皇九年（589年）",
         "temporal": {
@@ -5837,7 +5837,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0600-yangyong-deposed",
+        "id": 3000734,
         "year": 600,
         "date": "开皇二十年十一月",
         "temporal": {
@@ -5877,7 +5877,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0602-yong-dethroned-preliminary",
+        "id": 3000736,
         "year": 602,
         "date": "隋仁寿二年（602年）",
         "temporal": {
@@ -5913,7 +5913,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0604-yangdi-succession",
+        "id": 3000738,
         "year": 604,
         "date": "仁寿四年·七月",
         "temporal": {
@@ -5949,7 +5949,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0605-grand-canal",
+        "id": 3000739,
         "year": 604,
         "date": "大业元年起",
         "temporal": {
@@ -5993,7 +5993,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0605-dongdu",
+        "id": 3000740,
         "year": 605,
         "date": "大业元年",
         "temporal": {
@@ -6029,7 +6029,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0606-yangdi-expedition-tuyuhun-second",
+        "id": 3000741,
         "year": 606,
         "date": "隋大业二年（606年）",
         "temporal": {
@@ -6064,7 +6064,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0607-jun-county-reform",
+        "id": 3000742,
         "year": 607,
         "date": "大业三年",
         "temporal": {
@@ -6100,7 +6100,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0608-tuyuhun",
+        "id": 3000744,
         "year": 608,
         "date": "大业四年",
         "temporal": {
@@ -6136,7 +6136,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0610-dongdu-grand-canal",
+        "id": 3000747,
         "year": 610,
         "date": "隋大业六年（610年）",
         "temporal": {
@@ -6173,7 +6173,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0610-liuqiu-expedition",
+        "id": 3000748,
         "year": 610,
         "date": "大业六年春",
         "temporal": {
@@ -6212,7 +6212,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0611-wangbo-uprising",
+        "id": 3000749,
         "year": 611,
         "date": "大业七年春",
         "temporal": {
@@ -6250,7 +6250,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0612-gaoli-first",
+        "id": 3000750,
         "year": 611,
         "date": "大业八年",
         "temporal": {
@@ -6292,7 +6292,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0612-yang-xuangan-second",
+        "id": 3000751,
         "year": 612,
         "date": "隋大业八年（612年）",
         "temporal": {
@@ -6329,7 +6329,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0613-yangxuangan",
+        "id": 3000752,
         "year": 613,
         "date": "大业九年",
         "temporal": {
@@ -6367,7 +6367,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0614-gaoli-third-peace",
+        "id": 3000753,
         "year": 614,
         "date": "隋大业十年（614年）",
         "temporal": {
@@ -6409,7 +6409,7 @@
         ]
       },
       {
-        "id": "sui-0615-yanmen-siege",
+        "id": 3000754,
         "year": 615,
         "date": "大业十一年八月",
         "temporal": {
@@ -6448,7 +6448,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0616-wagang",
+        "id": 3000755,
         "year": 616,
         "date": "大业十二年",
         "temporal": {
@@ -6485,7 +6485,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0618-jiangdu-coup",
+        "id": 3000756,
         "year": 616,
         "date": "大业十四年·三月",
         "temporal": {
@@ -6526,7 +6526,7 @@
         "processCount": 6
       },
       {
-        "id": "sui-0617-wagang-luokou",
+        "id": 3000759,
         "year": 617,
         "date": "大业十三年春",
         "temporal": {
@@ -6566,7 +6566,7 @@
         "kind": "point"
       },
       {
-        "id": "sui-0618-yuwen-north",
+        "id": 3000761,
         "year": 618,
         "date": "大业十四年夏秋",
         "temporal": {
@@ -6629,16 +6629,16 @@
       3000761
     ]
   },
-  "completion-sui-582-d169e63ac598": {
+  "7001040": {
     "profile": {
-      "id": "completion-sui-582-d169e63ac598",
+      "id": 7001040,
       "name": "佗钵可汗",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "佗钵可汗在本库Sui时间线中参与隋文帝与突厥和亲等节点。",
       "arc": "故事线从\"隋文帝与突厥和亲\"延伸到\"隋文帝与突厥和亲\"。",
-      "personId": 7001040,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-582-d169e63ac598"
     },
     "detail": {
       "id": "completion-sui-582-d169e63ac598",
@@ -6673,7 +6673,7 @@
     },
     "story": [
       {
-        "id": "sui-0582-embassy-to-tujue",
+        "id": 3000712,
         "year": 582,
         "date": "隋开皇二年（582年）",
         "temporal": {
@@ -6715,16 +6715,16 @@
       3000712
     ]
   },
-  "completion-sui-597-8e41b90836c8": {
+  "7001041": {
     "profile": {
-      "id": "completion-sui-597-8e41b90836c8",
+      "id": 7001041,
       "name": "虞庆则",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "虞庆则在本库Sui时间线中参与隋文帝猜忌功臣等节点。",
       "arc": "故事线从\"隋文帝猜忌功臣\"延伸到\"隋文帝猜忌功臣\"。",
-      "personId": 7001041,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-597-8e41b90836c8"
     },
     "detail": {
       "id": "completion-sui-597-8e41b90836c8",
@@ -6759,7 +6759,7 @@
     },
     "story": [
       {
-        "id": "sui-0597-wendi-paranoia",
+        "id": 3000731,
         "year": 597,
         "date": "隋开皇十七年（597年）",
         "temporal": {
@@ -6804,16 +6804,16 @@
       3000731
     ]
   },
-  "completion-sui-597-656f01a690b5": {
+  "7001042": {
     "profile": {
-      "id": "completion-sui-597-656f01a690b5",
+      "id": 7001042,
       "name": "史万岁",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "史万岁在本库Sui时间线中参与隋文帝猜忌功臣等节点。",
       "arc": "故事线从\"隋文帝猜忌功臣\"延伸到\"隋文帝猜忌功臣\"。",
-      "personId": 7001042,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-597-656f01a690b5"
     },
     "detail": {
       "id": "completion-sui-597-656f01a690b5",
@@ -6848,7 +6848,7 @@
     },
     "story": [
       {
-        "id": "sui-0597-wendi-paranoia",
+        "id": 3000731,
         "year": 597,
         "date": "隋开皇十七年（597年）",
         "temporal": {
@@ -6893,16 +6893,16 @@
       3000731
     ]
   },
-  "completion-sui-601-4807a2f36052": {
+  "7001043": {
     "profile": {
-      "id": "completion-sui-601-4807a2f36052",
+      "id": 7001043,
       "name": "高阳",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "高阳在本库Sui时间线中参与高句丽不服隋诏等节点。",
       "arc": "故事线从\"高句丽不服隋诏\"延伸到\"高句丽不服隋诏\"。",
-      "personId": 7001043,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-601-4807a2f36052"
     },
     "detail": {
       "id": "completion-sui-601-4807a2f36052",
@@ -6937,7 +6937,7 @@
     },
     "story": [
       {
-        "id": "sui-0601-gaoli-tension",
+        "id": 3000735,
         "year": 601,
         "date": "隋仁寿元年（601年）",
         "temporal": {
@@ -6981,16 +6981,16 @@
       3000735
     ]
   },
-  "completion-sui-612-65461e025d15": {
+  "7001044": {
     "profile": {
-      "id": "completion-sui-612-65461e025d15",
+      "id": 7001044,
       "name": "乙支文德",
       "period": "Sui",
       "identity": "Sui时期政治、军事或社会事件参与者",
       "bio": "乙支文德在本库Sui时间线中参与隋军征高句丽惨败于萨水等节点。",
       "arc": "故事线从\"隋军征高句丽惨败于萨水\"延伸到\"隋军征高句丽惨败于萨水\"。",
-      "personId": 7001044,
-      "dynastyId": 1000009
+      "dynastyId": 1000009,
+      "personSlug": "completion-sui-612-65461e025d15"
     },
     "detail": {
       "id": "completion-sui-612-65461e025d15",
@@ -7025,7 +7025,7 @@
     },
     "story": [
       {
-        "id": "sui-0612-yang-xuangan-second",
+        "id": 3000751,
         "year": 612,
         "date": "隋大业八年（612年）",
         "temporal": {
