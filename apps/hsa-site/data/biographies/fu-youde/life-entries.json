@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100805,
+    "personId": 7001958,
+    "personSlug": "fu-youde",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "转战并归附朱元璋",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "曾在多支军队中活动，后进入朱元璋军，参加江淮和北方战事。",
+        "claimIds": [
+          8200943
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100806,
+    "personId": 7001958,
+    "personSlug": "fu-youde",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "统率云南远征",
+    "dateLabel": "1381年",
+    "temporal": {
+      "start": {
+        "year": 1381,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以征南将军率蓝玉、沐英等由湖广、四川进入云南，攻取曲靖、昆明等地。",
+        "claimIds": [
+          8200944
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100807,
+    "personId": 7001958,
+    "personSlug": "fu-youde",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "功臣政治中的结局",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "继续承担军务并受封，1394年被赐死；案件原因与责任不能仅据后世传闻定论。",
+        "claimIds": [
+          8200945
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

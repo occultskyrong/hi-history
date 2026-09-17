@@ -1,0 +1,194 @@
+[
+  {
+    "id": 8100642,
+    "personId": 7000564,
+    "personSlug": "corpus-9a6c-8c21",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "以丞相参军受任",
+    "dateLabel": "约228年前",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "马谡以丞相参军身份随诸葛亮北伐。",
+        "claimIds": [
+          8200752
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：本传未记马谡任丞相参军的具体年月，仅知其于街亭事件中以参军身份督军；据其参与第一次北伐在建兴六年（228年），推定在此前后。"
+  },
+  {
+    "id": 8100643,
+    "personId": 7000564,
+    "personSlug": "corpus-9a6c-8c21",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "受命督军守街亭",
+    "dateLabel": "约228年春（建兴六年）",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100642
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮率蜀军攻祁山时，未用魏延、吴懿为前锋，而命马谡为前锋督军前往街亭抵御魏军。马谡因而承担守御街亭的职责。",
+        "claimIds": [
+          8200753,
+          8200754
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》载建兴六年，诸葛亮出祁山北伐；据其叙次，马谡受命守街亭当在建兴六年春。"
+  },
+  {
+    "id": 8100644,
+    "personId": 7000564,
+    "personSlug": "corpus-9a6c-8c21",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "街亭被围，舍水上山致败",
+    "dateLabel": "约228年春（建兴六年）",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100643
+    ],
+    "paragraphs": [
+      {
+        "text": "马谡到达街亭后，违背诸葛亮的部署，舍不下据城，将主力部署在山上，而未控制山下城郭与水源。王平屡次规劝，马谡未予采纳。魏将张郃到达后，先截断蜀军的水源，使山上部队无法取水。",
+        "claimIds": [
+          8200755,
+          8200756,
+          8200757
+        ]
+      },
+      {
+        "text": "张郃乘蜀军缺水之机发动进攻，马谡所部溃败。王平率领本部千余人鸣鼓坚守，张郃疑有伏兵，未敢逼近。王平随后收拢各营败退的士兵，整队撤回。",
+        "claimIds": [
+          8200758,
+          8200759
+        ]
+      },
+      {
+        "text": "街亭失守后，蜀军主力失去在陇右的前进据点，无法继续维持攻势。诸葛亮被迫率军撤退，并迁西县千余家百姓一同返回汉中。",
+        "claimIds": [
+          8200760,
+          8200761
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》载此事在建兴六年春；张郃断汲道、王平收合散兵等细节见《张郃传》《王平传》叙次。"
+  },
+  {
+    "id": 8100645,
+    "personId": 7000564,
+    "personSlug": "corpus-9a6c-8c21",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "下狱被诛",
+    "dateLabel": "约228年",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100644
+    ],
+    "paragraphs": [
+      {
+        "text": "街亭败后，诸葛亮返回汉中，依军法将马谡下狱处死。",
+        "claimIds": [
+          8200762,
+          8200763
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》载「戮谡以谢众」，《资治通鉴》卷七十一叙于建兴六年；未记具体月日。"
+  },
+  {
+    "id": 8100646,
+    "personId": 7000564,
+    "personSlug": "corpus-9a6c-8c21",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "诸葛亮上疏自贬",
+    "dateLabel": "约228年",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100645
+    ],
+    "paragraphs": [
+      {
+        "text": "处死马谡后，诸葛亮向後主刘禅上疏，承认自己任用马谡失当，请求自贬三等。刘禅下诏以诸葛亮为右将军，仍行丞相事。",
+        "claimIds": [
+          8200764,
+          8200765
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《诸葛亮传》载「上疏请自贬三等」在建兴六年戮谡之后；刘禅以右将军行丞相事见《後主传》。"
+  }
+]

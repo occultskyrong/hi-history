@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8200779,
+    "subjectIds": [
+      7000555
+    ],
+    "statement": "高定响应雍闿的反叛。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300659,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "unassessed",
+      "disputeStatus": "unchecked",
+      "reason": null,
+      "review": {
+        "reviewerId": "batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200780,
+    "subjectIds": [
+      7000555
+    ],
+    "statement": "建兴三年诸葛亮南征时，高定在作战中被蜀军击破。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300660,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "unassessed",
+      "disputeStatus": "unchecked",
+      "reason": null,
+      "review": {
+        "reviewerId": "batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

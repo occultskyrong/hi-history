@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101650,
+    "personId": 7001322,
+    "personSlug": "tang-person-22f8",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "为高骈所信",
+    "dateLabel": "875年",
+    "temporal": {
+      "start": {
+        "year": 875,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "吕用之为方士，为高骈所信，干预淮南军政。",
+        "claimIds": [
+          8201828
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

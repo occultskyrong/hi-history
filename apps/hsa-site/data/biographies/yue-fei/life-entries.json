@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101930,
+    "personId": 7001554,
+    "personSlug": "yue-fei",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "从军与独立成军",
+    "dateLabel": "1103年",
+    "temporal": {
+      "start": {
+        "year": 1103,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "靖康前后从军，在南渡战事中逐步形成所部。",
+        "claimIds": [
+          8202140
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101931,
+    "personId": 7001554,
+    "personSlug": "yue-fei",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "襄阳与北伐战线",
+    "dateLabel": "1134年",
+    "temporal": {
+      "start": {
+        "year": 1134,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "收复襄阳六郡，并多次向河南推进。",
+        "claimIds": [
+          8202141
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101932,
+    "personId": 7001554,
+    "personSlug": "yue-fei",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "罢兵权与遇害",
+    "dateLabel": "1141年",
+    "temporal": {
+      "start": {
+        "year": 1141,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "被召回、罢兵权、下狱并死于狱中。",
+        "claimIds": [
+          8202142
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

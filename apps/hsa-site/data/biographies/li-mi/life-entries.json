@@ -1,0 +1,402 @@
+[
+  {
+    "id": 8101035,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "出身长安，以父荫为左亲侍，受杨素赏识",
+    "dateLabel": "隋开皇二年（582年）—约大业九年（613年）前",
+    "temporal": {
+      "start": {
+        "year": 582,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未明文系年；据《旧唐书·李密传》载本辽东襄平人，后徙京兆长安，父李宽为隋上柱国、蒲山公，密以父荫为左亲侍。李密参与杨玄感起兵在大业九年（613年），其早年成长约在582—613年间。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李密字玄邃，本辽东襄平人，祖先为北周、隋高门军功家族。其曾祖李弼为北魏司徒，北周时赐姓徒何氏；祖父李曜为北周太保、魏国公；父亲李宽为隋朝上柱国、蒲山公，举家迁居京兆长安。李密出身显贵，以父荫入仕，在宫中担任左亲侍。",
+        "claimIds": []
+      },
+      {
+        "text": "李密曾在炀帝仪仗下值班，炀帝注意到他神色不凡，询问后得知他是蒲山公李宽之子，认为此儿不可再让他宿卫。之后他向宇文述表示，李密聪颖，应当以才学取官，三卫琐事不是养贤之所。李密听后大喜，于是称病专心读书，当时人很少见到他的面。",
+        "claimIds": []
+      },
+      {
+        "text": "他曾去拜访包恺，骑着一头黄牛，腰间挂着《汉书》一卷，一手牵牛缰，一手翻书阅读。尚书令、越国公杨素在后面见到他，追上后问他：何处的书生如此好学？李密认得越公，下牛自报姓名，并说在读《项羽传》。杨素与他交谈后大为惊奇，对儿子杨玄感等人说：我看李密的识度，你们都不及他。杨玄感于是与李密倾心结交。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101036,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "education",
+    "title": "专心读书，博学强记",
+    "dateLabel": "约开皇末—大业九年（613年）前",
+    "temporal": {
+      "start": {
+        "year": 605,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未明文系年；据《旧唐书·李密传》载，李密称病读书、杨素追随等事发生在大业九年（613年）前，推定约在大业元年前后。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李密专心读书，涉猎百家，尤其熟读《汉书》中的《项羽传》。他性好沉静，不事交游，专注于经史学问，时人评价他才识深远。这段治学经历为他日后参与政治与军事谋略奠定了基础。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101037,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "投奔杨玄感，任谋主献策",
+    "dateLabel": "大业九年六月—八月（613年）",
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": {
+        "year": 613,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101035
+    ],
+    "paragraphs": [
+      {
+        "text": "大业九年，隋炀帝第一次征高句丽，派杨玄感在黎阳督运军粮。杨玄感暗中策划起兵反隋，派人入关迎接李密，以其为谋主。李密到后，向杨玄感献上中下三策：上策是长驱入蓟，扼住炀帝咽喉，使其前有高丽、退无归路；中策是西入长安，占据险要，万全之势；下策是先攻东都洛阳，胜负难料。杨玄感认为下策才是上策，选择东攻洛阳。李密的计策不被采纳，但他仍尽力辅佐。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [
+      3000752
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101038,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "杨玄感败后逃亡",
+    "dateLabel": "大业九年八月—十二月（613年）",
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": {
+        "year": 613,
+        "month": 12,
+        "day": null,
+        "leapMonth": false
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101037
+    ],
+    "paragraphs": [
+      {
+        "text": "杨玄感兵败后，李密在押送途中以财物和酒食松懈守卒，夜间穿墙逃走，最终脱离隋廷追捕。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [
+      3000752
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101039,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "加入瓦岗军，取洛口仓后称魏公",
+    "dateLabel": "约大业十二年（616年）—大业十三年（617年）",
+    "temporal": {
+      "start": {
+        "year": 616,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未明文系年；据《旧唐书·李密传》载，李密先至阳城，后投奔翟让瓦岗军。大业十二年（616年）翟让起事，李密约此时加入；大业十三年（617年）李密攻克洛口仓后称魏公。",
+    "afterEntryIds": [
+      8101038
+    ],
+    "paragraphs": [
+      {
+        "text": "李密出狱后辗转投到翟让帐下，为其出谋划策。大业十二年（616年），瓦岗军在河南荥阳一带崛起，李密劝说翟让夺取大型官仓以扩充势力，而非只在乡间流动作战。大业十三年春（617年），李密与翟让率瓦岗军攻取洛口仓。洛口仓是隋朝在河南最大的漕粮仓储之所在。",
+        "claimIds": []
+      },
+      {
+        "text": "仓城既下，李密下令开仓放粮，附近饥民与小股武装归附如云。随后他在巩县南设坛场，即皇帝位不称，自称魏公，建元永平，设置官署。以房彦藻为左长史、邴元真为右长史、杨得方为左司马、郑德韬为右司马，拜翟让为司徒，封东郡公，单雄信为左武侯大将军，徐世绩为右武侯大将军。瓦岗军由此从地方武装转为与隋朝争夺中原的政权。",
+        "claimIds": []
+      },
+      {
+        "text": "李密据洛口仓后，各地反隋武装纷纷东海、岱南、江淮一带纷纷遣使归附，朱粲、窦建德、杨士林、孟海公、徐圆朗等人皆上表劝进。李密回应以檄文，历数隋炀帝十大罪状，并派人联络李渊。李渊厚加笼络，以卑辞推奖，使其为唐军牵制东都。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [
+      3000755,
+      3000759
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101040,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "先发制人袭杀翟让，统一瓦岗军权",
+    "dateLabel": "约大业十三年（617年）",
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未明文系年；据《旧唐书·李密传》载，李密与翟让之间矛盾渐生，李密一次宴请翟让时以弓展示，趁翟让拉弓时将其袭杀，同时杀其兄翟宽及王儒信。此事发生在洛口仓攻陷之后、与东都作战期间。",
+    "afterEntryIds": [
+      8101039
+    ],
+    "paragraphs": [
+      {
+        "text": "随着瓦岗军势力扩张，李密与翟让之间矛盾加深。翟让部将徐世劻曾在宴上讥讽李密短处，李密不悦，调其出镇黎阳。同时李密厚待新附之人，疏远旧部，瓦岗内部人心浮动。后来李密宴请翟让，席间以良弓展示，翟让方才拉满弓时，李密派壮士从后将其斩杀，同时杀其兄长翟宽及王儒信。",
+        "claimIds": []
+      },
+      {
+        "text": "事后李密前往翟让营中，向其部众宣示原委，诸将无人敢动。他于是命徐世劻（徐世绩）、单雄信、王伯当分别统领其众，瓦岗军权由此统一于李密之手，但也埋下了内部离心的隐患。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101041,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "偃师之战败于王世充",
+    "dateLabel": "武德元年八月（618年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101039,
+      8101040
+    ],
+    "paragraphs": [
+      {
+        "text": "王世充在洛阳专权，与李密对峙。最初双方互有胜负，王世充曾与李密交换衣粮。宇文化及率禁军北上后，王世充请李密出击宇文化及，李密军与宇文化及交战，损失惨重。王世充随后调集精锐二万余人，诈称周公托梦令击李密。李密留王伯当守卫金墉城，自己率军在偃师北阻邙山。",
+        "claimIds": []
+      },
+      {
+        "text": "交战之中，王世充于夜间伏兵于北山，次日清晨诈称已获李密，伏兵尽起，李密军大溃，众奔洛口。洛口守将邴元真暗中与王世充勾结，开城引世充军渡河，据守的单雄信等将领亦各自为战。李密兵力不支，奔虎牢而走。邴元真旋即举城降于王世充。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101042,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "率众降唐，受封邢国公",
+    "dateLabel": "武德元年十月（618年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 10,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101041
+    ],
+    "paragraphs": [
+      {
+        "text": "李密兵败后，部众离散，仅余二万人左右。诸将劝他南据黄河、北守太行，聚集部众另图发展。李密一度欲自刎以谢部众，王伯当抱住他大哭阻止。李密听从柳燮建议，以其曾据洛口、阻东都，使李渊得据长安有功，遂决定入关投降唐朝。",
+        "claimIds": []
+      },
+      {
+        "text": "李密至长安后，有司对其部众供给微薄，士兵多日不得食物。李密授光禄卿之职，加上柱国，赐爵邢国公。他对所授官爵低于预期感到失望。朝臣中有轻视他或向他索贿者，只有唐高祖李渊以礼相待，称呼他为弟，并将独孤氏许配给他为妻。",
+        "claimIds": []
+      },
+      {
+        "text": "李密降唐的同时，其旧部陆续归唐：李育德以武陟降，刘德威、贾闰甫、高季辅等相继来降。李渊对李密笼络有加，然李密郁郁不乐，常感负功屈辱。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [
+      3000756
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101043,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "再谋出关招集旧部",
+    "dateLabel": "武德元年十一月—十二月（619年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": {
+        "year": 618,
+        "month": 12,
+        "day": null,
+        "leapMonth": false
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101042
+    ],
+    "paragraphs": [
+      {
+        "text": "李密降唐后恃功郁郁，见大朝会时进食排位为耻，与王伯当商议对策。他向李渊献策，请求前往山东招抚旧部，说取王世充如同拾芥。李渊同意遣他前往，群臣纷纷劝阻，称这是投鱼于泉。李渊以帝王自有天命不听。武德元年十一月辛末，李密奉命出关，贾闰甫、王伯当为其副手。李渊赐御榻同饮，说三人同饮明同心。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101044,
+    "personId": 7001005,
+    "personSlug": "li-mi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "稠桑反叛，熊耳山被盛彦师截杀",
+    "dateLabel": "武德元年十二月（619年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 12,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101043
+    ],
+    "paragraphs": [
+      {
+        "text": "李渊下令将李密部众分留华州、半出关，长史张宝德恐李密叛变受连坐，上封事言李密必叛。李渊中途改变主意，令李密单骑入朝。李密行至稠桑时接到敕书，对贾闰甫说：谗言已行矣。他想要攻破桃林县后北走，贾闰甫流泪劝阻不听。",
+        "claimIds": []
+      },
+      {
+        "text": "于是李密斩杀使者，欺骗桃林县官，冒充妇人夺城，带着部众赶往熊州。熊州守将史万宝主张不可硬挡，盛彦师请求率数千众前往截击。盛彦师料定李密计划是声东击西，要前往襄城投奔张善相，于是率众翻越南山，占据要道，在李密半渡时发起攻击。",
+        "claimIds": []
+      },
+      {
+        "text": "李密军队大乱，他本人与王伯当一并被斩杀，首级被送往长安。李渊赐盛彦师葛国公。李密旧部徐世绩（李世绩）在黎阳，李渊令人将首级出示，李世绩北面号恸，上表请求收葬，李渊下诏归还尸体。全军着白色丧服，将李密安葬于黎阳山南，送葬的人多有哭出血者。",
+        "claimIds": []
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

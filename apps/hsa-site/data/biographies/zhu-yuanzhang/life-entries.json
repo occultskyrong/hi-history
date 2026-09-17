@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102043,
+    "personId": 7001874,
+    "personSlug": "zhu-yuanzhang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "起兵与建国",
+    "dateLabel": "1328年",
+    "temporal": {
+      "start": {
+        "year": 1328,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "由濠州起兵，控制江南并在应天即位。",
+        "claimIds": [
+          8202255
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102044,
+    "personId": 7001874,
+    "personSlug": "zhu-yuanzhang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "统一与建制",
+    "dateLabel": "1368年",
+    "temporal": {
+      "start": {
+        "year": 1368,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "推进北伐、接收州县和官制调整。",
+        "claimIds": [
+          8202256
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102045,
+    "personId": 7001874,
+    "personSlug": "zhu-yuanzhang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "集权与继承",
+    "dateLabel": "1380年",
+    "temporal": {
+      "start": {
+        "year": 1380,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "废相并安排皇位继承。",
+        "claimIds": [
+          8202257
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

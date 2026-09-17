@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8201503,
+    "subjectIds": [
+      7002090
+    ],
+    "statement": "朱高炽：东宫监国（1404—1424。永乐年间多次奉命监国，裁决庶政。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301319,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "朱高炽：东宫监国（1404—1424。永乐年间多次奉命监国，裁决庶政。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201504,
+    "subjectIds": [
+      7002090
+    ],
+    "statement": "朱高炽：洪熙即位（1424—1425。朱棣崩后即位，改元洪熙。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301320,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "朱高炽：洪熙即位（1424—1425。朱棣崩后即位，改元洪熙。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

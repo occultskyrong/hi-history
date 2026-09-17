@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100736,
+    "personId": 7001380,
+    "personSlug": "five-dynasties-person-0e24",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位",
+    "dateLabel": "942年",
+    "temporal": {
+      "start": {
+        "year": 942,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "石重贵为后晋出帝，对契丹改称孙而不称臣，双方关系恶化。",
+        "claimIds": [
+          8200874
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

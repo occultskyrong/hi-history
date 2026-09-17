@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100055,
+    "personId": 7001044,
+    "personSlug": "completion-sui-612-65461e025d15",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"隋军征高句丽惨败于萨水\"",
+    "dateLabel": "612年",
+    "temporal": {
+      "start": {
+        "year": 612,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治由此动摇。",
+        "claimIds": [
+          8200088
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100056,
+    "personId": 7001044,
+    "personSlug": "completion-sui-612-65461e025d15",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "620年",
+    "temporal": {
+      "start": {
+        "year": 620,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "乙支文德的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200089
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100057,
+    "personId": 7001044,
+    "personSlug": "completion-sui-612-65461e025d15",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "故事线当前终点：隋军征高句丽惨败于萨水",
+    "dateLabel": "612年",
+    "temporal": {
+      "start": {
+        "year": 612,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "隋炀帝第一次征高句丽，于萨水（清川江）遭高句丽乙支文德截击，隋军大败，资储器械损失惨重；隋朝统治由此动摇。",
+        "claimIds": [
+          8200090
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

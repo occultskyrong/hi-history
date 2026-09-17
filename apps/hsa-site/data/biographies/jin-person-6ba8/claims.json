@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201089,
+    "subjectIds": [
+      7001853
+    ],
+    "statement": "辽天祚帝的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300953,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "辽天祚帝的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

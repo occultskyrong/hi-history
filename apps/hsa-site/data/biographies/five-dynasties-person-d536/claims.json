@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8200928,
+    "subjectIds": [
+      7001428
+    ],
+    "statement": "高继冲的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300792,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "高继冲的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

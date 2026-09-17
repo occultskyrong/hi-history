@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8201880,
+    "subjectIds": [
+      7000511
+    ],
+    "statement": "刘表：刘备投奔刘表并驻屯新野（建安六年（201年）。201年，刘备再为曹操击败后南奔荆州。刘表亲至郊外迎接，以宾客之礼相待，增给兵员，使刘备驻屯新野。刘备此后在荆州居留数年。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301670,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "刘表：刘备投奔刘表并驻屯新野（建安六年（201年）。201年，刘备再为曹操击败后南奔荆州。刘表亲至郊外迎接，以宾客之礼相待，增给兵员，使刘备驻屯新野。刘备此后在荆州居留数年。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201881,
+    "subjectIds": [
+      7000511
+    ],
+    "statement": "刘表：曹操南征与赤壁交战（建安十三年。公元208年，曹操取得荆州后率水陆军沿江东进；刘备退到夏口，孙权命周瑜、程普等率水军迎战。曹军在赤壁、乌林一线失利，随后北撤。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301671,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "刘表：曹操南征与赤壁交战（建安十三年。公元208年，曹操取得荆州后率水陆军沿江东进；刘备退到夏口，孙权命周瑜、程普等率水军迎战。曹军在赤壁、乌林一线失利，随后北撤。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

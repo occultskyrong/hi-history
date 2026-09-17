@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101657,
+    "personId": 7001313,
+    "personSlug": "tang-person-6341",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "参与平定朱泚",
+    "dateLabel": "784年",
+    "temporal": {
+      "start": {
+        "year": 784,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李怀光为唐将，参与平定朱泚之乱。",
+        "claimIds": [
+          8201835
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

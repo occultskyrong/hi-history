@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101354,
+    "personId": 7001953,
+    "personSlug": "nurhaci",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "整合建州",
+    "dateLabel": "1559年",
+    "temporal": {
+      "start": {
+        "year": 1559,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "扩张并建立后金。",
+        "claimIds": [
+          8201524
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101355,
+    "personId": 7001953,
+    "personSlug": "nurhaci",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "对明开战",
+    "dateLabel": "1618年",
+    "temporal": {
+      "start": {
+        "year": 1618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "发布七大恨，萨尔浒获胜。",
+        "claimIds": [
+          8201525
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101356,
+    "personId": 7001953,
+    "personSlug": "nurhaci",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "辽东推进",
+    "dateLabel": "1620年",
+    "temporal": {
+      "start": {
+        "year": 1620,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与明争夺辽东，宁远后不久去世。",
+        "claimIds": [
+          8201526
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

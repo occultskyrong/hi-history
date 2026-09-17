@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101374,
+    "personId": 7001350,
+    "personSlug": "qian-chu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "吴越宗室",
+    "dateLabel": "929年",
+    "temporal": {
+      "start": {
+        "year": 929,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "经历王位更替。",
+        "claimIds": [
+          8201544
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101375,
+    "personId": 7001350,
+    "personSlug": "qian-chu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "吴越王",
+    "dateLabel": "948年",
+    "temporal": {
+      "start": {
+        "year": 948,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "维持两浙稳定并奉中原正朔。",
+        "claimIds": [
+          8201545
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101376,
+    "personId": 7001350,
+    "personSlug": "qian-chu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "纳土后",
+    "dateLabel": "978年",
+    "temporal": {
+      "start": {
+        "year": 978,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "居宋廷并获优待。",
+        "claimIds": [
+          8201546
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

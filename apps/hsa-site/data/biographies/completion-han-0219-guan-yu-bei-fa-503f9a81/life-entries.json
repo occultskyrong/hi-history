@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100024,
+    "personId": 7000477,
+    "personSlug": "completion-han-0219-guan-yu-bei-fa-503f9a81",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“关羽围樊与吕蒙袭取南郡”",
+    "dateLabel": "219年",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建安二十四年，关羽率荆州军围攻樊城，汉水暴涨后于禁所部覆没并投降。孙权命吕蒙乘关羽主力在北方时沿江进军，接收公安、江陵；关羽回军途中部众离散。",
+        "claimIds": [
+          8200051
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

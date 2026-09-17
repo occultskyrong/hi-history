@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101566,
+    "personId": 7001705,
+    "personSlug": "song-person-7ff6",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "张弘范的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "张弘范",
+        "claimIds": [
+          8201744
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

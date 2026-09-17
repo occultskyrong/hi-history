@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101985,
+    "personId": 7001551,
+    "personSlug": "zhao-ji",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与即位",
+    "dateLabel": "1082年",
+    "temporal": {
+      "start": {
+        "year": 1082,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以端王身份成长，哲宗去世后入继帝位。",
+        "claimIds": [
+          8202195
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101986,
+    "personId": 7001551,
+    "personSlug": "zhao-ji",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "在位与内外政策",
+    "dateLabel": "1100年",
+    "temporal": {
+      "start": {
+        "year": 1100,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朝政、财政与边疆决策长期累积风险，联金灭辽后宋金冲突升级。",
+        "claimIds": [
+          8202196
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101987,
+    "personId": 7001551,
+    "personSlug": "zhao-ji",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "禅位、被俘与北迁",
+    "dateLabel": "1125年",
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "金军南下后禅位给赵桓，靖康二年被押北去，后死于金境。",
+        "claimIds": [
+          8202197
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

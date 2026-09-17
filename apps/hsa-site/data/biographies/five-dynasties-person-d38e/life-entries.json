@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100788,
+    "personId": 7001376,
+    "personSlug": "five-dynasties-person-d38e",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "建立后周",
+    "dateLabel": "951年",
+    "temporal": {
+      "start": {
+        "year": 951,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "郭威为后汉将领，起兵进入开封，建立后周。",
+        "claimIds": [
+          8200926
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

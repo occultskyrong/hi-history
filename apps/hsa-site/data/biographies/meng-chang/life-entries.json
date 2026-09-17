@@ -1,0 +1,194 @@
+[
+  {
+    "id": 8101295,
+    "personId": 7001335,
+    "personSlug": "meng-chang",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "身世与出生",
+    "dateLabel": "919年",
+    "temporal": {
+      "start": {
+        "year": 919,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "据人物档案 lifeStages 与 lifespan 所记生年919；本轮未核对原始纪年换算链条。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "孟昶（919—965）为后蜀高祖孟知祥之子，后世称后蜀后主。",
+        "claimIds": [
+          8201458,
+          8201459,
+          8201460
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101296,
+    "personId": 7001335,
+    "personSlug": "meng-chang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "监国与嗣位",
+    "dateLabel": "934年（后唐应顺元年／后蜀明德元年）",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《新五代史》后蜀世家：孟知祥于明德元年七月去世，孟昶继位；孟知祥称帝在应顺元年闰正月，四月改元明德，故明德元年即934年。",
+    "afterEntryIds": [
+      8101295
+    ],
+    "paragraphs": [
+      {
+        "text": "934年孟知祥病重，命孟昶为皇太子并监国。",
+        "claimIds": [
+          8201461
+        ]
+      },
+      {
+        "text": "同年七月孟知祥去世，孟昶承袭后蜀帝位，仍沿用明德年号。",
+        "claimIds": [
+          8201462
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101297,
+    "personId": 7001335,
+    "personSlug": "meng-chang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "在位守成",
+    "dateLabel": "934—964（在位期间）",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 964,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "人物档案 lifeStages 记其在位为934—964；本轮未核对逐年纪年。",
+    "afterEntryIds": [
+      8101296
+    ],
+    "paragraphs": [
+      {
+        "text": "孟昶在位期间（约934—964）维持四川地区独立，统治三十余年。",
+        "claimIds": [
+          8201463
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101298,
+    "personId": 7001335,
+    "personSlug": "meng-chang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "宋伐蜀与降宋",
+    "dateLabel": "965年",
+    "temporal": {
+      "start": {
+        "year": 965,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "宋灭后蜀在乾德二年至三年，孟昶出降在965年；本轮未核对原始纪月。",
+    "afterEntryIds": [
+      8101297
+    ],
+    "paragraphs": [
+      {
+        "text": "宋太祖命王全斌、刘光义等分路伐蜀，宋军自凤州、归州入蜀，后蜀军节节败退。",
+        "claimIds": [
+          8201464
+        ]
+      },
+      {
+        "text": "965年成都开城，孟昶降宋，随后被迁往开封。",
+        "claimIds": [
+          8201465
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101299,
+    "personId": 7001335,
+    "personSlug": "meng-chang",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "去世",
+    "dateLabel": "965年",
+    "temporal": {
+      "start": {
+        "year": 965,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "据人物档案 lifespan 919—965 所记卒年965；本轮未核对原始纪月与死因细节。",
+    "afterEntryIds": [
+      8101298
+    ],
+    "paragraphs": [
+      {
+        "text": "孟昶于965年去世。",
+        "claimIds": [
+          8201466
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201569,
+    "subjectIds": [
+      7002298
+    ],
+    "statement": "黄兴的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301377,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "黄兴的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

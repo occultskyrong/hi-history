@@ -1,0 +1,80 @@
+[
+  {
+    "id": 8201280,
+    "subjectIds": [
+      7001556
+    ],
+    "statement": "梁氏：进入韩世忠家庭（北宋末，具体时间未详。正史未详其早年与婚姻时间，不以戏曲传说补写。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301120,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "梁氏：进入韩世忠家庭（北宋末，具体时间未详。正史未详其早年与婚姻时间，不以戏曲传说补写。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201281,
+    "subjectIds": [
+      7001556
+    ],
+    "statement": "梁氏：黄天荡亲执桴鼓（1130。《宋史·韩世忠传》记其在战事中亲自击鼓助战。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301121,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "梁氏：黄天荡亲执桴鼓（1130。《宋史·韩世忠传》记其在战事中亲自击鼓助战。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201282,
+    "subjectIds": [
+      7001556
+    ],
+    "statement": "梁氏：正史记录边界（1130以后。后续生平记载稀少；后世扩写的战斗动作、姓名来历需另作史源辨析。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301122,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "梁氏：正史记录边界（1130以后。后续生平记载稀少；后世扩写的战斗动作、姓名来历需另作史源辨析。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

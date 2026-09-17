@@ -1,0 +1,338 @@
+[
+  {
+    "id": 8100406,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "被刘备擢为太子舍人、庶子",
+    "dateLabel": "刘备为汉中王时（约219年）",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《费祎传》记「先主立太子，禕與允為舍人，遷庶子」，未直接系年；《先主传》刘备自立为汉中王在建安二十四年（219年），立太子刘禅当在此后不久，推定于219年。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "费祎字文伟，江夏鄳人。刘备立太子时，费祎与董允一同被擢为太子舍人，后迁庶子。",
+        "claimIds": [
+          8200480,
+          8200481
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100407,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "刘禅即位后迁黄门侍郎",
+    "dateLabel": "建兴元年（223年）",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《费祎传》记「後主踐位，為黃門侍郎」，未直接系年；刘禅即位在建兴元年（223年），推定于此。",
+    "afterEntryIds": [
+      8100406
+    ],
+    "paragraphs": [
+      {
+        "text": "后主刘禅即位后，费祎迁任黄门侍郎。",
+        "claimIds": [
+          8200482
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100408,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "出使东吴，以辩才获孙权器重",
+    "dateLabel": "建兴三年（225年）诸葛亮南征还后",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：《费祎传》记「丞相亮南征還，群僚於數十里逢迎，年位多在禕右，而亮特命禕同載，由是眾人莫不易觀。亮以初從南歸，以禕為昭信校尉使吳」；诸葛亮南征在建兴三年（225年），还朝后即遣费祎使吴，推定于225年。",
+    "afterEntryIds": [
+      8100407
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮南征返回成都时，群臣远出迎接，多数人年资、官位都在费祎之上，诸葛亮却特意命费祎同乘一车，众人因此刮目相看。诸葛亮随即以昭信校尉之职派遣费祎出使东吴。",
+        "claimIds": [
+          8200483,
+          8200484
+        ]
+      },
+      {
+        "text": "孙权性情诙谐，嘲弄无方，诸葛恪、羊衜等人博学善辩、论难频至，费祎辞顺义笃、据理作答，始终不为所屈。孙权十分器重他，称其为「君天下淑德，必当股肱蜀朝」，并赠以佩刀。费祎因奉使称旨，屡次出使东吴。",
+        "claimIds": [
+          8200485,
+          8200486,
+          8200487
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100409,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "被诸葛亮召为参军，迁侍中",
+    "dateLabel": "建兴五年（227年）诸葛亮北驻汉中后",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：《费祎传》记「還，遷為侍中。亮住北住漢中，請禕為參軍」；诸葛亮北驻汉中在建兴五年（227年），推定于此。",
+    "afterEntryIds": [
+      8100408
+    ],
+    "paragraphs": [
+      {
+        "text": "费祎出使东吴返回后，迁任侍中。诸葛亮北驻汉中时，召费祎为参军。",
+        "claimIds": [
+          8200488,
+          8200489
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100410,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "诸葛亮去世后任后军师",
+    "dateLabel": "建兴十二年（234年）诸葛亮去世后",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：《费祎传》记「亮卒，禕為後軍師」；诸葛亮去世在建兴十二年（234年），推定于此。",
+    "afterEntryIds": [
+      8100409
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮病逝后，费祎被任命为后军师。",
+        "claimIds": [
+          8200490
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0234-wuzhang"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100411,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "接替蒋琬为尚书令",
+    "dateLabel": "延熙元年（238年）前后",
+    "temporal": {
+      "start": {
+        "year": 238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《费祎传》记「頃之，代蔣琬為尚書令」；《蒋琬传》记延熙元年（238年）蒋琬还涪、费祎接任尚书令，推定于238年。",
+    "afterEntryIds": [
+      8100410
+    ],
+    "paragraphs": [
+      {
+        "text": "不久，费祎接替蒋琬担任尚书令，掌管朝廷文书与军政协调。",
+        "claimIds": [
+          8200491
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100412,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "蒋琬去世后迁大将军、录尚书事，领益州刺史",
+    "dateLabel": "延熙九年（246年）蒋琬病卒后",
+    "temporal": {
+      "start": {
+        "year": 246,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：《费祎传》记「琬自漢中還涪，禕遷大將軍，錄尚書事」；《蒋琬传》记蒋琬延熙九年（246年）卒，推定费祎迁大将军在246年。",
+    "afterEntryIds": [
+      8100411
+    ],
+    "paragraphs": [
+      {
+        "text": "蒋琬从汉中还涪后，费祎迁任大将军、录尚书事。蒋琬固让州职后，费祎又兼领益州刺史。费祎当国期间的功名，大致与蒋琬相当。",
+        "claimIds": [
+          8200492,
+          8200493
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0246-jiangwan-feiyi"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100413,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "兴势之战奉节赴援，进据三岭截魏军归路",
+    "dateLabel": "延熙七年（244年）",
+    "temporal": {
+      "start": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100412
+    ],
+    "paragraphs": [
+      {
+        "text": "魏大将军曹爽与夏侯玄率十余万人由骆谷入汉中，汉中守军不足三万。王平与刘敏先据兴势，多张旗帜绵延百余里以造成兵力充实的态势。费祎奉节从成都率援军赶赴，进据三岭以截断魏军归路。魏军苦战才得以通过险道，伤亡甚众。蜀汉守住汉中。",
+        "claimIds": [
+          8200494,
+          8200495
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0244-xingshi-defense"
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100414,
+    "personId": 7000561,
+    "personSlug": "corpus-8d39-794e",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "延熙十六岁首在汉寿遇刺",
+    "dateLabel": "延熙十六年正月（253年）",
+    "temporal": {
+      "start": {
+        "year": 253,
+        "month": 1,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100413
+    ],
+    "paragraphs": [
+      {
+        "text": "延熙十六年岁首，费祎在汉寿与诸将大会。魏降人郭循在座。费祎欢饮沉醉后，郭循起身亲手刺杀费祎。费祎被追谥为敬侯。",
+        "claimIds": [
+          8200496,
+          8200497,
+          8200498
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0253-fei-yi-assassination-and-jiang-wei-command"
+    ],
+    "relatedSubEventIds": []
+  }
+]

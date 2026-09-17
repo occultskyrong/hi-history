@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100766,
+    "personId": 7001372,
+    "personSlug": "five-dynasties-person-84c9",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "唐封杨行密为吴王",
+    "dateLabel": "902年",
+    "temporal": {
+      "start": {
+        "year": 902,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨行密为唐末淮南节度使，据扬州、庐州等淮南州镇，受唐封为吴王。",
+        "claimIds": [
+          8200904
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

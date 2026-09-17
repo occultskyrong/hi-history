@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100660,
+    "personId": 7000555,
+    "personSlug": "corpus-9ad8-5b9a",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "响应雍闿叛乱，于越嶲被诸葛亮击破",
+    "dateLabel": "建兴三年（225年）",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "高定响应雍闿的反叛。建兴三年，诸葛亮由越巂方向南征，高定在作战中被蜀军击破。",
+        "claimIds": [
+          8200779,
+          8200780
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

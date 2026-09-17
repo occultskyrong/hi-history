@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100242,
+    "personId": 7001786,
+    "personSlug": "corpus-79cd-8c14",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宋军分路入夏与灵州受阻",
+    "dateLabel": "1081年",
+    "temporal": {
+      "start": {
+        "year": 1081,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "宋神宗命五路大军分道攻夏，意图以多路合击夺取横山；夏主李秉常受梁太后集团控制，命各军坚守和袭扰；宋军各路进展不一，难以在沙漠山地按期会师；夏军避开正面决战，攻击粮道与孤军；宋军因补给、地形和指挥分散陆续撤退；西夏保住核心地区；宋朝没有实现迅速灭夏的目标；此役改变了双方对西北军费和城堡布局的判断；1081年夏，宋神宗下令五路大军自不同边路进入夏境，计划夺取横山并牵制灵州。西夏方面由梁太后等掌握军政，命守军固守要地，不在宋军预设地点决战；宋军虽兵力多，却要在山地和沙漠中保持远距离协同；宋军进入夏境后，西夏军没有按宋方期待集中主力交战，而是依城堡、水源和熟悉道路分散防守。夏军对粮道、后队进行袭扰，各路宋军难获相互支援；宋军的进攻速度因此下降，原定会师计划开始失去时间条件。",
+        "claimIds": [
+          8200302
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100243,
+    "personId": 7001786,
+    "personSlug": "corpus-79cd-8c14",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "永乐城之战",
+    "dateLabel": "202年",
+    "temporal": {
+      "start": {
+        "year": 202,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元丰五年，宋神宗命徐禧、李舜举等在横山附近修筑永乐城；种谔指出永乐依山缺水，徐禧等继续筑城；西夏梁氏调集十二监军司兵力，叶悖麻等率军从多路逼近，封锁水源和道路；宋军出城交战失利，徐禧退入城内，援军和粮运被截断；西夏军攻破永乐城，徐禧等人战死，大量宋军、役夫及随军居民伤亡或被俘。",
+        "claimIds": [
+          8200303
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

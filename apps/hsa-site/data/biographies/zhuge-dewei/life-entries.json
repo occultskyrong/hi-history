@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102055,
+    "personId": 7001074,
+    "personSlug": "zhuge-dewei",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "由旧部受署地方官",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "原属刘黑闼，后来由刘黑闼署为饶州刺史；当前资料不能据此认定其此前已经归唐。",
+        "claimIds": [
+          8202267
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102056,
+    "personId": 7001074,
+    "personSlug": "zhuge-dewei",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "擒获刘黑闼",
+    "dateLabel": "622年",
+    "temporal": {
+      "start": {
+        "year": 622,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘黑闼战败北撤、准备再入突厥时，诸葛德威将其擒获并送往洺州。",
+        "claimIds": [
+          8202268
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102057,
+    "personId": 7001074,
+    "personSlug": "zhuge-dewei",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "归属与结局未详",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "当前材料未说明他此前是否已归唐，也未交代擒获刘黑闼后的官职与结局。",
+        "claimIds": [
+          8202269
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

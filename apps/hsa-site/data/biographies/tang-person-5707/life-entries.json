@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101656,
+    "personId": 7001300,
+    "personSlug": "tang-person-5707",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "杨贵妃得宠",
+    "dateLabel": "745年",
+    "temporal": {
+      "start": {
+        "year": 745,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨贵妃为唐玄宗贵妃，宠幸无比。",
+        "claimIds": [
+          8201834
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

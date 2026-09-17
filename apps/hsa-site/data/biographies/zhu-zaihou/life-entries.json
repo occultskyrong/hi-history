@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102049,
+    "personId": 7001948,
+    "personSlug": "zhu-zaihou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "裕王时期",
+    "dateLabel": "1537年",
+    "temporal": {
+      "start": {
+        "year": 1537,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "长期以裕王身份居京。",
+        "claimIds": [
+          8202261
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102050,
+    "personId": 7001948,
+    "personSlug": "zhu-zaihou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位与开关",
+    "dateLabel": "1567年",
+    "temporal": {
+      "start": {
+        "year": 1567,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "改元隆庆，许可月港贸易。",
+        "claimIds": [
+          8202262
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102051,
+    "personId": 7001948,
+    "personSlug": "zhu-zaihou",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "封贡与去世",
+    "dateLabel": "1571年",
+    "temporal": {
+      "start": {
+        "year": 1571,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "北边互市形成，在位不久去世。",
+        "claimIds": [
+          8202263
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

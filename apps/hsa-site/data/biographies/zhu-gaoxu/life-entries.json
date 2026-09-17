@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8102008,
+    "personId": 7002117,
+    "personSlug": "zhu-gaoxu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "徙封乐安",
+    "dateLabel": "1417年",
+    "temporal": {
+      "start": {
+        "year": 1417,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "由青州改封乐安州。",
+        "claimIds": [
+          8202218
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102009,
+    "personId": 7002117,
+    "personSlug": "zhu-gaoxu",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "乐安起兵",
+    "dateLabel": "1426年",
+    "temporal": {
+      "start": {
+        "year": 1426,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "宣德元年八月起兵，后向朱瞻基出降。",
+        "claimIds": [
+          8202219
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

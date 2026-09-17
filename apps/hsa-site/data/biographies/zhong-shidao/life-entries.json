@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101997,
+    "personId": 7001566,
+    "personSlug": "zhong-shidao",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "西北军旅",
+    "dateLabel": "1051年",
+    "temporal": {
+      "start": {
+        "year": 1051,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "长期在西北边地任职，积累城防、调兵与边军统率经验。",
+        "claimIds": [
+          8202207
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101998,
+    "personId": 7001566,
+    "personSlug": "zhong-shidao",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入援开封",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "率泾原、秦凤等军进入京畿，成为第一次围城期间的重要外援。",
+        "claimIds": [
+          8202208
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101999,
+    "personId": 7001566,
+    "personSlug": "zhong-shidao",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宣抚与去世",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "参与河北、河东防务安排，因朝廷和战、人事反复未能形成长期统一指挥，同年去世。",
+        "claimIds": [
+          8202209
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

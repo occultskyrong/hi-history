@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100058,
+    "personId": 7000512,
+    "personSlug": "completion-three-kingdoms-0207-cao-cao-bei-fa-612f4f1d",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "官渡之战",
+    "dateLabel": "101年",
+    "temporal": {
+      "start": {
+        "year": 101,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "公元200年，袁绍军从黎阳南下，曹操先后在白马、延津迎击，随后退守官渡。两军相持数月后，曹操袭击乌巢粮营，袁绍军撤回河北。",
+        "claimIds": [
+          8200091
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100059,
+    "personId": 7000512,
+    "personSlug": "completion-three-kingdoms-0207-cao-cao-bei-fa-612f4f1d",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹操北征乌桓",
+    "dateLabel": "207年",
+    "temporal": {
+      "start": {
+        "year": 207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "207年，曹操出卢龙塞北征乌桓，行军经白檀、平冈而向柳城。八月，曹军在白狼山与蹋顿等部相遇，张辽为先锋击破乌桓军，蹋顿被斩，袁尚、袁熙逃往辽东。",
+        "claimIds": [
+          8200092
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

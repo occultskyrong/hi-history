@@ -1,0 +1,37 @@
+[
+  {
+    "id": 8100226,
+    "personId": 7000576,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "劝曹爽急还",
+    "dateLabel": "公元244年（蜀汉延熙七年、魏正始五年）",
+    "temporal": {
+      "start": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "244年，魏大将军曹爽与夏侯玄率十余万人由骆谷入汉中，意图以大军压迫蜀汉北部。蜀汉守军不足三万，王平与刘敏先据兴势，多张旗帜绵延百余里以造成兵力充实的态势。魏军在兴势不能推进，关中与氐羌地区的转输难以支持，牛马骡驴多死，兵民疲困。杨伟以进退形势劝曹爽急还，司马懿也写信提醒兴势险要、蜀军已先据，进退都可能造成覆军和后路被截。曹爽军最终苦战退回，蜀汉守住汉中。",
+        "claimIds": [
+          8200286
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000434
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-6768-4f1f",
+    "temporalBasis": null
+  }
+]

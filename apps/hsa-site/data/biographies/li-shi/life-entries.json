@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101051,
+    "personId": 7001096,
+    "personSlug": "li-shi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与太子",
+    "dateLabel": "742年",
+    "temporal": {
+      "start": {
+        "year": 742,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在代宗朝成长并承继皇位。",
+        "claimIds": [
+          8201199
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101052,
+    "personId": 7001096,
+    "personSlug": "li-shi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位与财政重整",
+    "dateLabel": "779年",
+    "temporal": {
+      "start": {
+        "year": 779,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "即位后接受两税法及战后财政框架。",
+        "claimIds": [
+          8201200
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101053,
+    "personId": 7001096,
+    "personSlug": "li-shi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "藩镇与宫廷政治",
+    "dateLabel": "781年",
+    "temporal": {
+      "start": {
+        "year": 781,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "经历建中兵变、奉天危机和宦官军权重组。",
+        "claimIds": [
+          8201201
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

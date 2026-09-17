@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100109,
+    "personId": 7000667,
+    "personSlug": "completion-three-kingdoms-0258-zhuge-dan-bai-wang-b7c42b8b",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"诸葛诞败亡与淮南三叛终结\"",
+    "dateLabel": "258年",
+    "temporal": {
+      "start": {
+        "year": 258,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "258年，司马昭调集军队长期围困寿春，切断诸葛诞与孙吴援军联系；诸葛诞与吴将朱异等冲突，又杀文钦，钦子文鸯、文虎逾城出降。城中粮尽，诞欲开门突围，与临阵战，死；传首，夷三族。淮南三叛（王凌、毌丘俭、诸葛诞）至此全部平定，司马昭对淮南的控制完全确立。",
+        "claimIds": [
+          8200143
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100110,
+    "personId": 7000667,
+    "personSlug": "completion-three-kingdoms-0258-zhuge-dan-bai-wang-b7c42b8b",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "文虎的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200144
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

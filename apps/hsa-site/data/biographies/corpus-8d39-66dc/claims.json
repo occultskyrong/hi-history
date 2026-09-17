@@ -1,0 +1,434 @@
+[
+  {
+    "id": 8200464,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "张进等在酒泉反叛，曹真遣费曜讨破之，斩进等。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300407,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《三国志·曹真传》载此事于文帝即王位后、黄初三年之前，仅有结果记录，未详年月与具体经过，亦无旁证。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200465,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "费曜在黄初元年（220年）或稍后参与平定酒泉张进之乱。",
+    "kind": "inference",
+    "evidence": [
+      {
+        "citationId": 8300407,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "年份据《曹真传》叙次推算：文帝即王位在建安二十五年（220年），黄初三年曹真还京都前；具体年份无旁证。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200466,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "凉州卢水胡治元多反叛，文帝以张既为凉州刺史，遣护军夏侯儒、将军费曜等继其后；张既至武威，费曜兵先到，夏侯儒等后至；十一月张既破叛胡。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300408,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《三国志·张既传》载于黄初二年十一月，记事完整但无旁证，费曜所统兵数不详。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200467,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "黄初二年（221年）十一月，费曜参与平定凉州卢水胡之乱。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300408,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "年份据《张既传》明确系于黄初二年十一月，费曜角色为接应。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200468,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "太和二年（228年）十二月，诸葛亮围陈仓，曹真遣将军费曜等拒之。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300409,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《三国志·明帝纪》系年于太和二年十二月，但未详费曜具体战果与兵数；陈仓守城之功另归郝昭。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200469,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "费曜官至后将军，时间不晚于太和四年（230年）。",
+    "kind": "inference",
+    "evidence": [
+      {
+        "citationId": 8300410,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300412,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《晋书·宣帝纪》于太和四年阳谿之战已称费曜为后将军；《张既传》称将军费曜。中间迁转无考。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200470,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "太和四年（230年），蜀将魏延、吴懿西入羌中，费曜与雍州刺史郭淮在阳谿与魏延交战，魏军大败。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300410,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300411,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《华阳国志》与《晋书·宣帝纪》互见，载太和四年费曜、郭淮于阳谿大败；但《郭淮传》不载此败，属单方面记录。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200471,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "太和四年（230年），费曜以后将军身份参与阳谿之战。",
+    "kind": "inference",
+    "evidence": [
+      {
+        "citationId": 8300410,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《晋书·宣帝纪》于太和四年条明确称费曜为后将军，与《魏延传》费瑶为同一人。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200472,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "太和五年（231年）二月，诸葛亮围祁山，魏明帝命司马懿西屯长安，督张郃、费曜、戴陵、郭淮等御之。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300412,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300413,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《晋书·宣帝纪》与《汉晋春秋》皆载此事，所督将相同；但《明帝纪》略载，互有详略。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200473,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "费曜太和五年（231年）以后将军身份受司马懿统属抵御诸葛亮。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300412,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《晋书·宣帝纪》明确记载司马懿督费曜，官为后将军。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200474,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "司马懿派费曜、戴陵留精兵四千守上邽，自率余众西救祁山。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300412,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《晋书·宣帝纪》载此事，《汉晋春秋》同；《明帝纪》略载。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200475,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "诸葛亮至上邽，郭淮、费曜等截击诸葛亮，被诸葛亮击破。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300414,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "contested",
+      "reason": "《汉晋春秋》载郭淮、费曜等徼亮，亮破之；《晋书·宣帝纪》则记帝攻拔其围、亮宵遁。两书记载胜负相反，择取《汉晋春秋》与《资治通鉴》叙事路径。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200476,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "诸葛亮击破郭淮、费曜后，割取了上邽附近的麦田。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300414,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《汉晋春秋》载亮破淮、曜等，因大芟刈其麦；《晋书·宣帝纪》不载此事。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200477,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "太和五年（231年）五月，魏军出击诸葛亮，魏延、高翔、吴班迎战，魏军大败。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300414,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "contested",
+      "reason": "《汉晋春秋》《资治通鉴》记魏兵大败，获甲三千；《晋书·宣帝纪》记攻拔其围、亮宵遁、俘斩万计。两书记载胜负相反，择取《汉晋春秋》《资治通鉴》叙事路径。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200478,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "太和五年（231年）六月，诸葛亮因粮尽退军，张郃追至木门中箭战死。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300414,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《汉晋春秋》《资治通鉴》及《张郃传》互载此事，可相互参照。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200479,
+    "subjectIds": [
+      7000573
+    ],
+    "statement": "费曜于太和五年（231年）上邽之战后事迹失载，此后仕历与去世时间均不详。",
+    "kind": "inference",
+    "evidence": [
+      {
+        "citationId": 8300412,
+        "relation": "mention"
+      },
+      {
+        "citationId": 8300414,
+        "relation": "mention"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "费曜在《三国志》《晋书》《资治通鉴》中最后见于太和五年（231年）上邽之战，此后无任何记载；此claim为据史料检索结果所作的推断，所引citation为提及费曜的最后文献。",
+      "review": {
+        "reviewerId": "agent-batch-13-three-kingdoms-p01",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

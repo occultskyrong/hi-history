@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100860,
+    "personId": 7000518,
+    "personSlug": "han-projection-38ee10e5",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "孔融被曹操处死",
+    "dateLabel": "208年",
+    "temporal": {
+      "start": {
+        "year": 208,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "208年，路粹上书列举孔融罪状，曹操下令收捕孔融。孔融被处死，其妻子儿女亦遭杀害。孔融当时担任少府；路粹的奏章还指称孔融招合徒众、欲图不轨。",
+        "claimIds": [
+          8200998
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

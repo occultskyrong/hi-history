@@ -1,0 +1,36 @@
+[
+  {
+    "id": 8100637,
+    "personId": 7000557,
+    "personSlug": "corpus-9a6c-5fe0",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "参与诸葛亮南征，由牂柯进军",
+    "dateLabel": "建兴三年（225年）",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建兴三年，诸葛亮南征南中，马忠奉命由牂柯方向进军，与由越巂入南中的诸葛亮、自益州进发的李恢分路推进，参与平定南中叛乱的军事行动。",
+        "claimIds": [
+          8200746,
+          8200747
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

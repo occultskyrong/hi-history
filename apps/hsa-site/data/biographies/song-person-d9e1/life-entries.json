@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101612,
+    "personId": 7001692,
+    "personSlug": "song-person-d9e1",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "完颜珣的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "完颜珣",
+        "claimIds": [
+          8201790
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

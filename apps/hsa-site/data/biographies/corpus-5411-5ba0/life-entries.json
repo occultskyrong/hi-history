@@ -1,0 +1,37 @@
+[
+  {
+    "id": 8100160,
+    "personId": 7000563,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "被诸葛亮举荐主持军营事务",
+    "dateLabel": "建兴五年（227年），诸葛亮北驻汉中临行上表时",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建兴五年，诸葛亮率诸军北驻汉中，临行向后主刘禅上表，表中推举向宠主持军营事务，称其性行淑均、晓畅军事，昔日试用先帝刘备曾称赞其能，因此众人推举向宠为督；诸葛亮建议军营之事悉以咨之，认为如此必能使行阵和睦、优劣得所。",
+        "claimIds": [
+          8200202
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial"
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-5411-5ba0",
+    "temporalBasis": null
+  }
+]

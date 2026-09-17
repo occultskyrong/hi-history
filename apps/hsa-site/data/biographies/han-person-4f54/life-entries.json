@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100849,
+    "personId": 7000493,
+    "personSlug": "han-person-4f54",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "进入“王莽进封安汉公并受九锡”",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元始五年，朝廷加王莽九锡，并以安汉公身份提高其礼遇和权位。九锡文列举其辅政功劳及所受车马、衣服、乐器等礼物；平帝去世与王莽居摄发生在此后。",
+        "claimIds": [
+          8200987
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

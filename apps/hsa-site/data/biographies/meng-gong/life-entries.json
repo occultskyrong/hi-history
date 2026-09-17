@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101300,
+    "personId": 7001583,
+    "personSlug": "meng-gong",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "家世与边军成长",
+    "dateLabel": "1195年",
+    "temporal": {
+      "start": {
+        "year": 1195,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "随父在枣阳、襄阳方向抗金，熟悉汉水城防与机动作战。",
+        "claimIds": [
+          8201467
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101301,
+    "personId": 7001583,
+    "personSlug": "meng-gong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "蔡州灭金",
+    "dateLabel": "1231年",
+    "temporal": {
+      "start": {
+        "year": 1231,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在蒙古南侵、金退守河南的背景下参与围蔡州，宋军从南面攻破城池。",
+        "claimIds": [
+          8201468
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101302,
+    "personId": 7001583,
+    "personSlug": "meng-gong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "经营荆襄与西南",
+    "dateLabel": "1234年",
+    "temporal": {
+      "start": {
+        "year": 1234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "主持京湖、四川防务，重建屯田、城隘和降人军队以应对蒙古。",
+        "claimIds": [
+          8201469
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

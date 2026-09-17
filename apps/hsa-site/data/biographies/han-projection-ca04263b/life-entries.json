@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100874,
+    "personId": 7000533,
+    "personSlug": "han-projection-ca04263b",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹丕被立为魏太子",
+    "dateLabel": "217年",
+    "temporal": {
+      "start": {
+        "year": 217,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "217年，曹操立曹丕为魏太子。曹丕此前任五官中郎将，与曹植之间已有宾客、文学之士分别依附的局面；册立后，魏国继承人确定为曹丕。",
+        "claimIds": [
+          8201012
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100875,
+    "personId": 7000533,
+    "personSlug": "han-projection-ca04263b",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "杨修被曹操处死",
+    "dateLabel": "219年",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "219年，曹操以杨修泄露教令、私下交结诸侯为由，将杨修收捕并处死。杨修之父杨彪因而受到牵连，后来获准免罪。此事发生在曹操从汉中还师以后。",
+        "claimIds": [
+          8201013
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

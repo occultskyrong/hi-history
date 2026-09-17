@@ -1,0 +1,41 @@
+[
+  {
+    "id": 8100159,
+    "personId": 7000575,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "与王平先据兴势，多张旗帜",
+    "dateLabel": "延熙七年（244年）",
+    "temporal": {
+      "start": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "魏大将军曹爽与夏侯玄率十余万人由骆谷入汉中，汉中守军不足三万。蜀汉方面有人主张闭城待援，王平认为若任敌军越过关口，百姓和田谷将直接暴露。刘敏与王平先据兴势，多张旗帜绵延百余里，造成兵力充实的态势。曹爽军到兴势后难以前进，关中及氐羌地区的转运输送又不能持续供给，牲畜死亡、道路疲弊。费祎奉节自成都赴援，推进到三岭，准备截击魏军退路。魏军争险苦战，方得退还。",
+        "claimIds": [
+          8200196,
+          8200197,
+          8200198,
+          8200199,
+          8200200,
+          8200201
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000434
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-5218-654f"
+  }
+]

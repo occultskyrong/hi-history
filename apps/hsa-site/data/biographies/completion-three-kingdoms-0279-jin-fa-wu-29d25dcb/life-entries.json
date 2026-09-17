@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100139,
+    "personId": 7000686,
+    "personSlug": "completion-three-kingdoms-0279-jin-fa-wu-29d25dcb",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"晋武帝六路伐吴\"",
+    "dateLabel": "279年",
+    "temporal": {
+      "start": {
+        "year": 279,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "279年，晋武帝司马炎发兵二十余万，分六路伐吴：镇军将军司马伷出涂中，安东将军王浑出江西，建威将军王戎出武昌，平南将军胡奋出夏口，镇南大将军杜预出江陵，龙骧将军王濬、广武将军唐彬下巴蜀，东西凡二十余万。王濬率水军自巴蜀顺流而下，吴人以铁锁横截江险，又作铁锥长丈余，暗置江中，以逆拒舟舰；王濬乃作大筏数",
+        "claimIds": [
+          8200173
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100140,
+    "personId": 7000686,
+    "personSlug": "completion-three-kingdoms-0279-jin-fa-wu-29d25dcb",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "司马伷的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200174
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

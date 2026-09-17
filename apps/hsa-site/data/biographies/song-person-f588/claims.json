@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8201809,
+    "subjectIds": [
+      7001637
+    ],
+    "statement": "赵昀：进入本站宋朝时间线（生平主要活动期。赵昀在本站宋朝时间线中参与端平入洛节点。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301599,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "赵昀：进入本站宋朝时间线（生平主要活动期。赵昀在本站宋朝时间线中参与端平入洛节点。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201810,
+    "subjectIds": [
+      7001637
+    ],
+    "statement": "赵昀：行动与选择（事件推进中。赵昀的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301600,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "赵昀：行动与选择（事件推进中。赵昀的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

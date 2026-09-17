@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8101333,
+    "personId": 7002090,
+    "personSlug": "ming-person-8105",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "东宫监国",
+    "dateLabel": "1404年",
+    "temporal": {
+      "start": {
+        "year": 1404,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "永乐年间多次奉命监国，裁决庶政。",
+        "claimIds": [
+          8201503
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101334,
+    "personId": 7002090,
+    "personSlug": "ming-person-8105",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "洪熙即位",
+    "dateLabel": "1424年",
+    "temporal": {
+      "start": {
+        "year": 1424,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朱棣崩后即位，改元洪熙。",
+        "claimIds": [
+          8201504
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

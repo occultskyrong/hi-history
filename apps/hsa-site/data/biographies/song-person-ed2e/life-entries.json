@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101621,
+    "personId": 7001704,
+    "personSlug": "song-person-ed2e",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "陆秀夫的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "陆秀夫",
+        "claimIds": [
+          8201799
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

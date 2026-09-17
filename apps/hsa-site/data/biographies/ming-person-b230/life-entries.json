@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101342,
+    "personId": 7002100,
+    "personSlug": "ming-person-b230",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "朱纨的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朱纨",
+        "claimIds": [
+          8201512
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100585,
+    "personId": 7000597,
+    "personSlug": "corpus-9648-6cf0",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "费祎遇刺与姜维扩军北出",
+    "dateLabel": "253年",
+    "temporal": {
+      "start": {
+        "year": 253,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "253年正月，蜀汉大将军费祎在汉寿与诸将大会，魏降人郭循在席间刺杀费祎；费祎去世后，姜维率数万人从石营出发，经董亭进围南安；魏雍州刺史陈泰率军到洛门解围，姜维因粮尽撤军。",
+        "claimIds": [
+          8200682
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100586,
+    "personId": 7000597,
+    "personSlug": "corpus-9648-6cf0",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "洮西之战与围狄道",
+    "dateLabel": "255年",
+    "temporal": {
+      "start": {
+        "year": 255,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "255年，姜维与夏侯霸出狄道北伐，在洮西击败魏雍州刺史王经；魏军死者甚众，王经退入狄道城固守，姜维随即围城；蜀汉方面把洮西胜利视为向陇右扩张的机会，但魏方并未放弃西线，陈泰率军赴救；邓艾在战后分析中指出魏军兵器、兵员、仓廪和四郡守备皆受损，却仍认为姜维会再来，反映魏军正在重整而非已失去陇右；陈泰推进到狄道附近后，姜维没有攻克城池而退住钟题；围城因此被魏军增援终止，未形成新郡治控制；战役的直接结果是蜀军取得野战优势和俘获、杀伤，却未能将围城转为占领狄道。",
+        "claimIds": [
+          8200683
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

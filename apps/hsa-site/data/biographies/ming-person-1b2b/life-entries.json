@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101320,
+    "personId": 7002086,
+    "personSlug": "ming-person-1b2b",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "徐达的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "徐达",
+        "claimIds": [
+          8201490
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "personId": 7000554,
+  "revision": 1,
+  "entryIds": [
+    8100596,
+    8100597,
+    8100598,
+    8100599
+  ],
+  "chapters": [
+    {
+      "id": "lifetime",
+      "title": "生平",
+      "entryIds": [
+        8100596,
+        8100597,
+        8100598
+      ]
+    },
+    {
+      "id": "death",
+      "title": "死亡",
+      "entryIds": [
+        8100599
+      ]
+    }
+  ],
+  "biographyId": 8007345,
+  "personSlug": "corpus-96cd-95ff"
+}

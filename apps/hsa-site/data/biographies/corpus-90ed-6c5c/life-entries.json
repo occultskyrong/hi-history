@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100514,
+    "personId": 7000320,
+    "personSlug": "corpus-90ed-6c5c",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入“王允吕布杀董卓并接管长安朝廷”",
+    "dateLabel": "192年",
+    "temporal": {
+      "start": {
+        "year": 192,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "初平三年，董卓控制长安朝廷，废立、迁都和私兵使王允等朝臣难以直接约束其行动。王允判断董卓与吕布之间因侍从、赏赐和私怨已有裂痕，便联结吕布及宫中卫士策划伏击；四月，董卓入朝时经过长安宫门，吕布率兵刺杀董卓，随即向朝廷宣布奉诏诛贼；王允以尚书、司徒等官署名义接管诏令，命军队搜捕董卓宗族、部曲和城内亲信；董卓旧将李傕、郭汜等此前受命在陕地与关中东缘活动，得知长安清洗后返回并集结凉州兵向都城推进；",
+        "claimIds": [
+          8200611
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100515,
+    "personId": 7000320,
+    "personSlug": "corpus-90ed-6c5c",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "故事线当前终点：李傕郭汜攻入长安夺取朝廷",
+    "dateLabel": "192年",
+    "temporal": {
+      "start": {
+        "year": 192,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "初平三年，王允与吕布杀董卓后掌握长安朝廷，却未能妥善安置董卓旧部；李傕、郭汜等求赦未获，本想解散逃亡，贾诩则劝其收集凉州兵西攻长安以求自保；王允依赖吕布守城，试图以朝廷诏令和城防阻止旧部回攻；李傕、郭汜在进军途中联络董卓旧部，兵力扩大后持续围攻长安；城中守军压力加大，吕布出战失利后离开；李傕、郭汜攻入长安，杀王允并控制献帝与百官；董卓被杀后短暂由王允主持的中枢随即被另一批军阀取代；",
+        "claimIds": [
+          8200612
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

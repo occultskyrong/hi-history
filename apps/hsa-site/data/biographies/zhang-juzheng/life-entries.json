@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101955,
+    "personId": 7001949,
+    "personSlug": "zhang-juzheng",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "科举与入阁",
+    "dateLabel": "1525年",
+    "temporal": {
+      "start": {
+        "year": 1525,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "嘉靖进士，隆庆时入内阁。",
+        "claimIds": [
+          8202165
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101956,
+    "personId": 7001949,
+    "personSlug": "zhang-juzheng",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "辅政改革",
+    "dateLabel": "1572年",
+    "temporal": {
+      "start": {
+        "year": 1572,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "推行考成和赋役整饬。",
+        "claimIds": [
+          8202166
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101957,
+    "personId": 7001949,
+    "personSlug": "zhang-juzheng",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "身后清算",
+    "dateLabel": "1582年",
+    "temporal": {
+      "start": {
+        "year": 1582,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "去世后遭政治清算。",
+        "claimIds": [
+          8202167
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

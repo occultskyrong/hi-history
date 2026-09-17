@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101357,
+    "personId": 7001099,
+    "personSlug": "pei-du",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举入仕",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在中唐官僚体系中积累资历。",
+        "claimIds": [
+          8201527
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101358,
+    "personId": 7001099,
+    "personSlug": "pei-du",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "主持淮西战事",
+    "dateLabel": "817年",
+    "temporal": {
+      "start": {
+        "year": 817,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "协调军粮、将领和地方分化，推动吴元济败降。",
+        "claimIds": [
+          8201528
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101359,
+    "personId": 7001099,
+    "personSlug": "pei-du",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "中晚唐重臣",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在多次朝廷与藩镇事务中继续任职。",
+        "claimIds": [
+          8201529
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

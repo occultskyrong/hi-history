@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100864,
+    "personId": 7000537,
+    "personSlug": "han-projection-5a313409",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "刘备取得汉中并进位汉中王",
+    "dateLabel": "219年",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "219年，刘备在定军山击败曹军，夏侯渊战死。曹操自长安出斜谷增援，刘备据险不战；曹操退军后，刘备取得汉中，并进位汉中王。",
+        "claimIds": [
+          8201002
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

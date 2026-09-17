@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101678,
+    "personId": 7001314,
+    "personSlug": "tang-person-e44a",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "卢杞专权",
+    "dateLabel": "780年",
+    "temporal": {
+      "start": {
+        "year": 780,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "卢杞在唐德宗朝任宰相，专权，朝政日非。",
+        "claimIds": [
+          8201856
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

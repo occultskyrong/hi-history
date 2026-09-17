@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101725,
+    "personId": 7001569,
+    "personSlug": "wang-bing",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "军旅任职",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在北宋军队中任职，早年经历不以未经核实的传说补写。",
+        "claimIds": [
+          8201903
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101726,
+    "personId": 7001569,
+    "personSlug": "wang-bing",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "太原守城",
+    "dateLabel": "1125年",
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与张孝纯等维持太原防御，长期承受围城和补给压力。",
+        "claimIds": [
+          8201904
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101727,
+    "personId": 7001569,
+    "personSlug": "wang-bing",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "城陷战死",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "太原被金军攻陷时战死，未随守臣出降。",
+        "claimIds": [
+          8201905
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

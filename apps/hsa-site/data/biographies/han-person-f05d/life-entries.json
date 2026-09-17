@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100857,
+    "personId": 7000481,
+    "personSlug": "han-person-f05d",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“匈奴围马邑与韩王信降胡”",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "高帝七年，匈奴围攻韩王信驻守的马邑。韩王信多次遣使向匈奴求和，汉廷因此怀疑他有二心并派人责让；韩王信担心被诛，遂以马邑投降匈奴。",
+        "claimIds": [
+          8200995
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

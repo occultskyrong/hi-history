@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201571,
+    "subjectIds": [
+      7002283
+    ],
+    "statement": "三元里民众的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301379,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "三元里民众的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

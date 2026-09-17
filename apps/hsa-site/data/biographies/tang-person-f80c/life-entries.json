@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8101681,
+    "personId": 7001289,
+    "personSlug": "tang-person-f80c",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入'贞观之治'",
+    "dateLabel": "627年",
+    "temporal": {
+      "start": {
+        "year": 627,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "温彦博在唐太宗朝任中书令，参与朝政决策。",
+        "claimIds": [
+          8201859
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101682,
+    "personId": 7001289,
+    "personSlug": "tang-person-f80c",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "建议安置突厥降众",
+    "dateLabel": "630年",
+    "temporal": {
+      "start": {
+        "year": 630,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "温彦博建议将突厥降众迁于河北，全其部落，顺其土俗。",
+        "claimIds": [
+          8201860
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100061,
+    "personId": 7000514,
+    "personSlug": "completion-three-kingdoms-0207-cao-cao-bei-fa-bb071796",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹操北征乌桓",
+    "dateLabel": "207年",
+    "temporal": {
+      "start": {
+        "year": 207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "207年，曹操出卢龙塞北征乌桓，行军经白檀、平冈而向柳城。八月，曹军在白狼山与蹋顿等部相遇，张辽为先锋击破乌桓军，蹋顿被斩，袁尚、袁熙逃往辽东。",
+        "claimIds": [
+          8200094
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

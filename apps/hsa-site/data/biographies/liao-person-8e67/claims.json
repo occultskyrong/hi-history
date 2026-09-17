@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201317,
+    "subjectIds": [
+      7001517
+    ],
+    "statement": "辽世宗耶律阮的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301157,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "辽世宗耶律阮的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

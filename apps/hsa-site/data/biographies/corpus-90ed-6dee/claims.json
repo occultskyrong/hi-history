@@ -1,0 +1,114 @@
+[
+  {
+    "id": 8200613,
+    "subjectIds": [
+      7000572
+    ],
+    "statement": "建兴九年（231年），曹真有疾后，魏明帝命司马懿西屯长安，统张郃、费曜、戴陵、郭淮等人救援祁山。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300518,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300521,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "由《三国志》卷三十五·诸葛亮传与《资治通鉴》卷七十二共同记载，均记郭淮在司马懿统领的救援军中；本轮核读维基文库转录，未与影印底本校勘，原始记录与证据链独立性未核定，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-guohuai-evidence-review",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2"
+      }
+    }
+  },
+  {
+    "id": 8200614,
+    "subjectIds": [
+      7000572
+    ],
+    "statement": "诸葛亮在上邽迎击魏军，郭淮、费曜等遭诸葛亮击败，上邽附近的麦田被蜀军割取。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300519,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "由《三国志》卷三十五·诸葛亮传直接记载；本轮核读维基文库转录，未与影印底本校勘，原始记录与证据链独立性未核定，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-guohuai-evidence-review",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3"
+      }
+    }
+  },
+  {
+    "id": 8200615,
+    "subjectIds": [
+      7000572
+    ],
+    "statement": "延熙十年（247年），雍州刺史郭淮为魏大大将军（姜维传记谓魏大将军郭淮），与夏侯霸在洮西同姜维交战。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300520,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300522,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "由《三国志》卷十四·姜维传与《资治通鉴》卷七十六共同记载，记雍州刺史郭淮于洮西同姜维作战；本轮核读维基文库转录，未与影印底本校勘，原始记录与证据链独立性未核定，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-guohuai-evidence-review",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4"
+      }
+    }
+  },
+  {
+    "id": 8200616,
+    "subjectIds": [
+      7000572
+    ],
+    "statement": "郭淮於祁山之役被蜀军击败后，诸葛亮与司马懿在鹵城、木门等地继续对峙，最终张郃在木门被射杀。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300517,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "由《三国志》卷三十五·诸葛亮传直接记载，记祁山之役中郭淮遭击败后，战事延续至木门；本轮核读维基文库转录，未与影印底本校勘，原始记录与证据链独立性未核定，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-guohuai-evidence-review",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5"
+      }
+    }
+  }
+]

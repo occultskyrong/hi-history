@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100839,
+    "personId": 7000489,
+    "personSlug": "han-person-066a",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“颜异腹诽案与张汤治狱”",
+    "dateLabel": "117年",
+    "temporal": {
+      "start": {
+        "year": 117,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元狩年间，御史大夫颜异在客人议论新法令时没有应答，只微微动唇。张汤据此认定颜异心中非议朝廷，以“腹诽”奏罪，颜异被处死。",
+        "claimIds": [
+          8200977
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

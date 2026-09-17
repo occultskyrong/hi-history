@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100840,
+    "personId": 7000496,
+    "personSlug": "han-person-1e06",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "进入“主父偃建言推恩分封诸侯子弟”",
+    "dateLabel": "127年",
+    "temporal": {
+      "start": {
+        "year": 127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元朔二年，主父偃建议诸侯王以私恩把王国土地分封给其他子弟，受封者由汉廷定侯号，所置侯国隶属所在郡。武帝采纳其议，诸侯王可以主动请封子弟。",
+        "claimIds": [
+          8200978
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101907,
+    "personId": 7001558,
+    "personSlug": "yu-yunwen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "科举与文臣生涯",
+    "dateLabel": "1110年",
+    "temporal": {
+      "start": {
+        "year": 1110,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "进士入仕，历任地方与中央文职，并参与对金交涉。",
+        "claimIds": [
+          8202117
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101908,
+    "personId": 7001558,
+    "personSlug": "yu-yunwen",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "采石临战整军",
+    "dateLabel": "1161年",
+    "temporal": {
+      "start": {
+        "year": 1161,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "奉命劳军时面对主将未至、部队分散的局面，组织江防并阻止金军渡江。",
+        "claimIds": [
+          8202118
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101909,
+    "personId": 7001558,
+    "personSlug": "yu-yunwen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "枢密与宰相",
+    "dateLabel": "1162年",
+    "temporal": {
+      "start": {
+        "year": 1162,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "战后继续参与军政与蜀地防务，后入相。",
+        "claimIds": [
+          8202119
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

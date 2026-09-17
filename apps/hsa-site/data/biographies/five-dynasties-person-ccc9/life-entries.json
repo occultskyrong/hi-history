@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100787,
+    "personId": 7001383,
+    "personSlug": "five-dynasties-person-ccc9",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "降宋",
+    "dateLabel": "960年",
+    "temporal": {
+      "start": {
+        "year": 960,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "范质为后周宰相，赵匡胤建立宋朝后降宋。",
+        "claimIds": [
+          8200925
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102005,
+    "personId": 7001936,
+    "personSlug": "zhu-di",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "燕王经营",
+    "dateLabel": "1360年",
+    "temporal": {
+      "start": {
+        "year": 1360,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "长期驻守北平。",
+        "claimIds": [
+          8202215
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102006,
+    "personId": 7001936,
+    "personSlug": "zhu-di",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "靖难",
+    "dateLabel": "1399年",
+    "temporal": {
+      "start": {
+        "year": 1399,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "起兵并攻入南京。",
+        "claimIds": [
+          8202216
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102007,
+    "personId": 7001936,
+    "personSlug": "zhu-di",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "永乐统治",
+    "dateLabel": "1402年",
+    "temporal": {
+      "start": {
+        "year": 1402,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "迁都、北征并派遣海上使团。",
+        "claimIds": [
+          8202217
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

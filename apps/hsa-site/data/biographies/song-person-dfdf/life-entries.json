@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101614,
+    "personId": 7001697,
+    "personSlug": "song-person-dfdf",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "吕文焕的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "吕文焕",
+        "claimIds": [
+          8201792
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

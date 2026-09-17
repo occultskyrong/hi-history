@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101889,
+    "personId": 7001567,
+    "personSlug": "yao-pingzhong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "西北从军",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "随家族在西北军中成长，因敢战受到朝廷注意。",
+        "claimIds": [
+          8202099
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101890,
+    "personId": 7001567,
+    "personSlug": "yao-pingzhong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "夜袭金营",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "率军袭击金营，未能达成目标，部队受挫。",
+        "claimIds": [
+          8202100
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101891,
+    "personId": 7001567,
+    "personSlug": "yao-pingzhong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "离开军中",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "夜袭失败后未再回到开封指挥体系，后续经历材料说法不一。",
+        "claimIds": [
+          8202101
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

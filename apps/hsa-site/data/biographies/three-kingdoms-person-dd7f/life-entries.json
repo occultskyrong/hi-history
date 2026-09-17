@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101710,
+    "personId": 7000500,
+    "personSlug": "three-kingdoms-person-dd7f",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "孙策渡江攻取丹阳诸县",
+    "dateLabel": "195年",
+    "temporal": {
+      "start": {
+        "year": 195,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "195年，孙策率军渡江进攻刘繇，军至曲阿后击破其部。刘繇弃城离去，孙策又分兵攻击笮融、薛礼等部，取得丹阳一带若干城邑。",
+        "claimIds": [
+          8201888
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

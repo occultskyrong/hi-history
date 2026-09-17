@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101412,
+    "personId": 7002287,
+    "personSlug": "qing-person-9915",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "桂良的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "桂良",
+        "claimIds": [
+          8201584
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

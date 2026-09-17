@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101866,
+    "personId": 7001015,
+    "personSlug": "yang-xuangan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "勋贵子弟",
+    "dateLabel": "619年",
+    "temporal": {
+      "start": {
+        "year": 619,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "承继杨素家族声望，具体早年事迹不以传闻补写。",
+        "claimIds": [
+          8202072
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101867,
+    "personId": 7001015,
+    "personSlug": "yang-xuangan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入朝任职",
+    "dateLabel": "620年",
+    "temporal": {
+      "start": {
+        "year": 620,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在隋廷拥有官职与政治关系。",
+        "claimIds": [
+          8202073
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101868,
+    "personId": 7001015,
+    "personSlug": "yang-xuangan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "黎阳起兵",
+    "dateLabel": "613年",
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "趁远征主力在外进逼洛阳，失败后自杀。",
+        "claimIds": [
+          8202074
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

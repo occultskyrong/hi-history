@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101173,
+    "personId": 7001527,
+    "personSlug": "liao-person-e0c3",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "萧绰的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "萧绰",
+        "claimIds": [
+          8201331
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "id": 8101303,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "邢州龙冈出身，字保胤",
+    "dateLabel": "约874年（生年；据生卒 874—934）",
+    "temporal": {
+      "start": {
+        "year": 874,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "据《新五代史》卷六十四·后蜀世家所记生卒（874—934）及卒于明德元年（934）回推生年；具体月日无考。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "孟知祥字保胤，籍贯为邢州龙冈。他少时进入李克用集团，由此步入河东军政网络。",
+        "claimIds": [
+          8201470
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101304,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "娶李克用侄女，联姻河东李氏",
+    "dateLabel": "早年，婚年不详",
+    "temporal": {
+      "start": {
+        "year": 900,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 915,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "孟知祥娶李克用侄女为妻，因而与河东李氏家族联姻，成为后唐的外戚。",
+        "claimIds": [
+          8201471
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang",
+    "temporalBasis": "B级：婚年未载；依孟知祥早年入河东李氏幕（其生于874年，约900年代）推定区间。"
+  },
+  {
+    "id": 8101305,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "同光三年受命入镇西川",
+    "dateLabel": "同光三年（925年）",
+    "temporal": {
+      "start": {
+        "year": 925,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101304
+    ],
+    "paragraphs": [
+      {
+        "text": "同光三年（925年），后唐灭前蜀后，朝廷以孟知祥为成都尹、剑南西川节度副大使，命其率众入蜀镇守。",
+        "claimIds": [
+          8201472
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101306,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "据成都整饬军府，渐离中央节制",
+    "dateLabel": "后唐内乱后，约926—929年，具体年份不详",
+    "temporal": {
+      "start": {
+        "year": 926,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 929,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101305
+    ],
+    "paragraphs": [
+      {
+        "text": "孟知祥入蜀后据成都整饬军府、积蓄实力，与后唐中央渐行渐远，为日后割据两川奠定根基。",
+        "claimIds": [
+          8201473
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang",
+    "temporalBasis": "B级：本传未系年；依后唐内乱（926年）后其入蜀据成都整饬军府、至929年前后渐离中央节制推定区间。"
+  },
+  {
+    "id": 8101307,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "与董璋联兵抗命，安重诲督师讨伐",
+    "dateLabel": "长兴元年至二年（930—931）",
+    "temporal": {
+      "start": {
+        "year": 930,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 931,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101306
+    ],
+    "paragraphs": [
+      {
+        "text": "长兴元年（930年），孟知祥与东川节度使董璋因盐利与领地矛盾，一度联兵反抗后唐削藩。",
+        "claimIds": [
+          8201474
+        ]
+      },
+      {
+        "text": "后唐枢密使安重诲主持讨伐孟知祥、董璋之役；安重诲后于长兴二年（931年）在河中被杀。",
+        "claimIds": [
+          8201475
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101308,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "攻杀董璋，兼并东川",
+    "dateLabel": "长兴元年至三年（930—932）",
+    "temporal": {
+      "start": {
+        "year": 930,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 932,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "孟知祥与董璋联兵在长兴元年（930），攻杀董璋、兼并东川在长兴三年（932）；取两事起讫系年，具体月日无考。",
+    "afterEntryIds": [
+      8101307
+    ],
+    "paragraphs": [
+      {
+        "text": "孟知祥攻杀东川节度使董璋，兼并东川，两川尽归孟氏，为建立后蜀奠定基础。",
+        "claimIds": [
+          8201476
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101309,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "成都即帝位，国号蜀",
+    "dateLabel": "应顺元年闰正月（934年）",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": 1,
+        "day": null,
+        "leapMonth": true
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101308
+    ],
+    "paragraphs": [
+      {
+        "text": "应顺元年闰正月（934年），孟知祥在成都即皇帝位，国号蜀，。",
+        "claimIds": [
+          8201477
+        ]
+      },
+      {
+        "text": "即位后，孟知祥任赵季良为司空兼门下侍郎同平章事，王处回为中门使，李昊为翰林学士。",
+        "claimIds": [
+          8201478
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101310,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "health",
+    "title": "明德元年病重，命孟昶监国",
+    "dateLabel": "明德元年六月（934年）",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101309
+    ],
+    "paragraphs": [
+      {
+        "text": "明德元年（934年）六月，孟知祥病重，命其子孟昶为皇太子并监国。",
+        "claimIds": [
+          8201479
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101311,
+    "personId": 7001334,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "明德元年七月去世，孟昶继位",
+    "dateLabel": "明德元年七月（934年）",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": 7,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101310
+    ],
+    "paragraphs": [
+      {
+        "text": "明德元年（934年）七月，孟知祥去世；王处回、赵季良先立孟昶，随后发丧，孟昶沿用明德年号。",
+        "claimIds": [
+          8201480,
+          8201481
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  },
+  {
+    "id": 8101312,
+    "personId": 7001334,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "追谥与庙号",
+    "dateLabel": "934年七月后（身后），具体月日不详",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "谥号、庙号定于孟知祥卒后（934年七月），具体月日无考。",
+    "afterEntryIds": [
+      8101311
+    ],
+    "paragraphs": [
+      {
+        "text": "孟知祥死后获谥文武圣德英烈明孝皇帝，庙号高祖。",
+        "claimIds": [
+          8201482
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "meng-zhixiang"
+  }
+]

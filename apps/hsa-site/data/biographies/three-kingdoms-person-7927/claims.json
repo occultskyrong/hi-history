@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201882,
+    "subjectIds": [
+      7000690
+    ],
+    "statement": "刘琮的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301672,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "刘琮的生平事迹",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

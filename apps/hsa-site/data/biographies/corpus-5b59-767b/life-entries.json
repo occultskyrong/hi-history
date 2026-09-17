@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100206,
+    "personId": 7000627,
+    "personSlug": "corpus-5b59-767b",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "孙权迁都建业",
+    "dateLabel": "229年",
+    "temporal": {
+      "start": {
+        "year": 229,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "黄龙元年九月，孙权在武昌完成称帝后的礼制与政务安排，决定把吴都从武昌迁往建业；迁都诏令同时牵动宫城、府署和长江交通，吴廷需要让新都能够承接皇帝日常政务；建业位于江东腹心，便于孙权把江东旧治、江南水道和京师官署连接起来；孙权命上大将军陆逊留镇武昌，辅佐太子孙登并掌握武昌留事；这一人事安排使武昌继续承担荆州方向的军政警戒，避免迁都造成西线空虚；吴廷由武昌主治转为建业主都、武昌留镇的分工，军政重心随之重新配置；迁都以后，孙权仍须面对魏军临江窥伺，故没有撤掉武昌和沿江守备；建业自此成为吴国政治中心，孙权以都城搬迁和辅政配置同时回应皇权继承与北方压力",
+        "claimIds": [
+          8200266
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

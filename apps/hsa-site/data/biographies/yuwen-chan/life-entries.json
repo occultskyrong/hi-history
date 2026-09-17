@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101933,
+    "personId": 7001008,
+    "personSlug": "yuwen-chan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "北周宗室",
+    "dateLabel": "573年",
+    "temporal": {
+      "start": {
+        "year": 573,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "作为周宣帝之子成长于宫廷，早年实际事迹材料有限。",
+        "claimIds": [
+          8202143
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101934,
+    "personId": 7001008,
+    "personSlug": "yuwen-chan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "幼年即位",
+    "dateLabel": "579年",
+    "temporal": {
+      "start": {
+        "year": 579,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "周宣帝去世后即位，朝政由辅政集团掌握。",
+        "claimIds": [
+          8202144
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101935,
+    "personId": 7001008,
+    "personSlug": "yuwen-chan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "禅让与降封",
+    "dateLabel": "581年",
+    "temporal": {
+      "start": {
+        "year": 581,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "把帝位让给杨坚，隋建立后退出皇位。",
+        "claimIds": [
+          8202145
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

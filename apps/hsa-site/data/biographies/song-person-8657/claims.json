@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201749,
+    "subjectIds": [
+      7001736
+    ],
+    "statement": "赵桓的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301539,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "赵桓的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

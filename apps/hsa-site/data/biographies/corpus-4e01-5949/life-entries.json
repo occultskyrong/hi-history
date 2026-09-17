@@ -1,0 +1,114 @@
+[
+  {
+    "id": 8100149,
+    "personId": 7000585,
+    "personSlug": "corpus-4e01-5949",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "前部急赴东兴",
+    "dateLabel": "建兴元年（252年）冬",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "诸葛恪率军救援东兴，以丁奉、吕据、留赞、唐咨为前部。丁奉让诸军走下道，自己率三千人疾进，借北风扬帆两日抵东关。魏军当时天雪寒冷、正在置酒，未及时严整前屯和浮桥防务。",
+        "claimIds": [
+          8200183,
+          8200184
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000440
+    ],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100150,
+    "personId": 7000585,
+    "personSlug": "corpus-4e01-5949",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "轻装攀堤破魏前屯",
+    "dateLabel": "建兴元年（252年）冬",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100149
+    ],
+    "paragraphs": [
+      {
+        "text": "丁奉命士卒轻装攀堤，攻破魏军前屯，吕据等继至。",
+        "claimIds": [
+          8200185,
+          8200186
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000440
+    ],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100151,
+    "personId": 7000585,
+    "personSlug": "corpus-4e01-5949",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "魏军溃退，东兴保全",
+    "dateLabel": "建兴元年（252年）冬",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100150
+    ],
+    "paragraphs": [
+      {
+        "text": "魏军惊扰退走，大量士卒争渡浮桥，桥断后投水相践，前部将校被俘或战死。吴军因此保住东兴据点，魏军主攻计划失败并撤离战场。",
+        "claimIds": [
+          8200187,
+          8200188
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000440
+    ],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101513,
+    "personId": 7001735,
+    "personSlug": "song-person-2bfd",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "李纲的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李纲",
+        "claimIds": [
+          8201691
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

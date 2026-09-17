@@ -1,0 +1,472 @@
+[
+  {
+    "id": 8100477,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "汉末入蜀依附庞羲",
+    "dateLabel": "汉末；约196年至214年，具体年月不详",
+    "temporal": {
+      "start": {
+        "year": 196,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：原文「汉末入蜀，未见知待……往依焉」未系年；汉末一般指中平元年（184年）黄巾起事后至建安年间，庞羲任巴西太守约在建安初年（196年）至刘备定益州（214年）间，故推定于此区间。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "邓芝于汉末入蜀，不被人赏识礼遇。当时益州从事张裕善于相面，邓芝前往请他看相，张裕说：「您年过七十后，官会做到大将军，封侯。」邓芝听说巴西太守庞羲喜爱人才，就前往依附。",
+        "claimIds": [
+          8200568,
+          8200569,
+          8200570,
+          8200571
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100478,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "刘备定益州后为郫邸阁督",
+    "dateLabel": "建安十九年（214年）刘备定益州后",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100477
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备平定益州后，邓芝任郫县邸阁督。刘备出巡到郫县，与邓芝交谈，对他的才识大为惊异，当即提升他为郫县令，后升为广汉太守。",
+        "claimIds": [
+          8200572
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100479,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入为尚书",
+    "dateLabel": "建安十九年（214年）后至章武三年（223年）前，具体年月不详",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：原文「所在清严有治绩，入为尚书」未系年；邓芝任广汉太守后入为尚书，当在刘备在位期间（214-223年）。",
+    "afterEntryIds": [
+      8100478
+    ],
+    "paragraphs": [
+      {
+        "text": "邓芝凡到任之处都清正严明有政绩，后入朝廷任尚书。",
+        "claimIds": [
+          8200573
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100480,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "刘备薨后建议诸葛亮遣使东吴",
+    "dateLabel": "章武三年（223年）",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100479
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备薨于永安。此前吴王孙权已请和，刘备多次派遣宋玮、费祎等与孙权往来回应。丞相诸葛亮忧虑孙权听闻刘备死讯后恐有异计。邓芝进见诸葛亮说：「今主上幼弱，初在位，宜遣大使重申吴好。」诸葛亮说：「吾思之久矣，未得其人耳，今日始得之。」邓芝问是谁，诸葛亮说：「即使君也。」于是派遣邓芝前往东吴修好。",
+        "claimIds": [
+          8200574
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100481,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "出使东吴说服孙权绝魏连蜀",
+    "dateLabel": "章武三年（223年）",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100480
+    ],
+    "paragraphs": [
+      {
+        "text": "孙权果然狐疑，不立即接见邓芝。邓芝上表请求见孙权，说：「臣今来亦欲为吴，非但为蜀也。」孙权于是接见他，说：「孤诚愿与蜀和亲，然恐蜀主幼弱，国小势逼，为魏所乘，不自保全，以此犹豫耳。」邓芝对答说：「吴、蜀二国四州之地，大王命世之英，诸葛亮亦一时之杰也。蜀有重险之固，吴有三江之阻，合此二长，共为唇齿，进可并兼天下，退可鼎足而立，此理之自然也。大王今若委质于魏，魏必上望大王之入朝，下求太子之内侍。若不从命，则未辞伐叛，蜀必顺流见可而进。如此，江南之地非复大王之有也。」孙权默然良久说：「君言是也。」于是自绝魏国，与蜀连和，派遣张温赴蜀报聘。",
+        "claimIds": [
+          8200575,
+          8200576,
+          8200577
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100482,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "蜀复令邓芝重往东吴",
+    "dateLabel": "章武三年（223年）后至建兴三年（225年）前，具体年月不详",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：原文「蜀复令芝重往」未系年；在孙权遣张温报聘（223年）之后，邓芝任中监军（227年）之前，约在此区间。",
+    "afterEntryIds": [
+      8100481
+    ],
+    "paragraphs": [
+      {
+        "text": "蜀汉再次令邓芝前往东吴。孙权对邓芝说：「若天下太平，二主分治，不亦乐乎！」邓芝对答说：「夫天无二日，土无二王，如并魏之后，大王未深识天命者也，君各茂其德，臣各尽其忠，将提枹鼓，则战争方始耳。」孙权大笑说：「君之诚款，乃当尔邪！」孙权后与诸葛亮书信中说：「丁厷掞张，阴化不尽；和合二国，唯有邓芝。」",
+        "claimIds": [
+          8200578
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100483,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "诸葛亮北住汉中时任中监军扬武将军",
+    "dateLabel": "建兴五年（227年）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100482
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮北驻汉中时，以邓芝为中监军、扬武将军。",
+        "claimIds": [
+          8200579
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100484,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "诸葛亮去世后迁前军师前将军",
+    "dateLabel": "建兴十二年（234年）诸葛亮卒后",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100483
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮去世后，邓芝迁前军师、前将军，领兖州刺史，封阳武亭侯，不久督江州。",
+        "claimIds": [
+          8200580
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100485,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "social",
+    "title": "孙权与邓芝持续往来馈赠",
+    "dateLabel": "建兴十二年（234年）后至延熙十四年（251年）邓芝卒",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 251,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：原文「顷之为督江州。权数与芝相闻，馈遗优渥」；邓芝督江州在亮卒（234年）后，卒于延熙十四年（251年），孙权卒于神凤元年（252年），故此交往持续于234-251年间。",
+    "afterEntryIds": [
+      8100484
+    ],
+    "paragraphs": [
+      {
+        "text": "邓芝督江州后，孙权多次与邓芝通信往来，赠送丰厚礼物。",
+        "claimIds": [
+          8200581
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100486,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "延熙六年迁为车骑将军假节",
+    "dateLabel": "延熙六年（243年）",
+    "temporal": {
+      "start": {
+        "year": 243,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100485
+    ],
+    "paragraphs": [
+      {
+        "text": "延熙六年，邓芝就地迁为车骑将军，后假节。",
+        "claimIds": [
+          8200582
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100487,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "延熙十一年率军征讨涪陵反叛",
+    "dateLabel": "延熙十一年（248年）",
+    "temporal": {
+      "start": {
+        "year": 248,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100486
+    ],
+    "paragraphs": [
+      {
+        "text": "延熙十一年，涪陵国人杀都尉反叛，邓芝率军征讨，即刻斩杀其首领，百姓安居。",
+        "claimIds": [
+          8200583
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100488,
+    "personId": 7000568,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "延熙十四年卒",
+    "dateLabel": "延熙十四年（251年）",
+    "temporal": {
+      "start": {
+        "year": 251,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100487
+    ],
+    "paragraphs": [
+      {
+        "text": "延熙十四年，邓芝去世。邓芝为大将军二十余年，赏罚分明，善于体恤士卒。衣食仰赖官府供给，不追求奢华，但始终不治私产，妻子不免饥寒，死之日家无余财。性刚直简约，不掩饰喜怒，不得士人敬重。当时人少有敬贵者，唯独器重姜维。",
+        "claimIds": [
+          8200584,
+          8200585
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  },
+  {
+    "id": 8100489,
+    "personId": 7000568,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "子邓良袭爵仕晋",
+    "dateLabel": "延熙十四年（251年）邓芝卒后",
+    "temporal": {
+      "start": {
+        "year": 251,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100488
+    ],
+    "paragraphs": [
+      {
+        "text": "邓芝子良袭爵，景耀中任尚书左选郎，后仕晋朝为广汉太守。",
+        "claimIds": [
+          8200586
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9093-829d"
+  }
+]

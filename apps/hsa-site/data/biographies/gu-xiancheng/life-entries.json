@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100830,
+    "personId": 7001952,
+    "personSlug": "gu-xiancheng",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举仕宦",
+    "dateLabel": "1550年",
+    "temporal": {
+      "start": {
+        "year": 1550,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "万历进士，历任京官。",
+        "claimIds": [
+          8200968
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100831,
+    "personId": 7001952,
+    "personSlug": "gu-xiancheng",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "复建东林",
+    "dateLabel": "1604年",
+    "temporal": {
+      "start": {
+        "year": 1604,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与高攀龙等重建书院。",
+        "claimIds": [
+          8200969
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100832,
+    "personId": 7001952,
+    "personSlug": "gu-xiancheng",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "讲学与网络",
+    "dateLabel": "1604年",
+    "temporal": {
+      "start": {
+        "year": 1604,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "影响延续至天启党争。",
+        "claimIds": [
+          8200970
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 8200746,
+    "subjectIds": [
+      7000557
+    ],
+    "statement": "马忠参与了诸葛亮南征，由牂柯方向进军南中。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300635,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300636,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "「马忠参与了诸葛亮南征，由牂柯方向进军南中。」由《三国志·诸葛亮传》与《资治通鉴·卷七十》对南征分路推进的直接记载支持。本轮核读维基文库转录，未与影印底本校勘；马忠本人传记简略，独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-mzhong-evidence-review",
+        "reviewedAt": "2026-09-16T18:30:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200747,
+    "subjectIds": [
+      7000557
+    ],
+    "statement": "诸葛亮南征在建兴三年（225年），马忠的进军时间与此相同。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300635,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300636,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "「诸葛亮南征在建兴三年（225年），马忠的进军时间与此相同。」由《三国志·诸葛亮传》与《资治通鉴·卷七十》对南征年份的直接记载支持。本轮核读维基文库转录，未与影印底本校勘；作者所据具体原始记录及证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-mzhong-evidence-review",
+        "reviewedAt": "2026-09-16T18:30:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

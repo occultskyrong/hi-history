@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101331,
+    "personId": 7002112,
+    "personSlug": "ming-person-5e63",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "杨嗣昌的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨嗣昌",
+        "claimIds": [
+          8201501
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

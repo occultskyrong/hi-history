@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101587,
+    "personId": 7001667,
+    "personSlug": "song-person-aff5",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "赵佶的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "赵佶",
+        "claimIds": [
+          8201765
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

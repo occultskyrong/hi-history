@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101602,
+    "personId": 7001742,
+    "personSlug": "song-person-c61b",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "岳飞的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "岳飞",
+        "claimIds": [
+          8201780
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

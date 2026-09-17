@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8101467,
+    "personId": 7002120,
+    "personSlug": "si-jifa",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "再征麓川",
+    "dateLabel": "1443年",
+    "temporal": {
+      "start": {
+        "year": 1443,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "蒋贵、王骥再征，思机发请降后复遁；其家属被明军俘获。",
+        "claimIds": [
+          8201645
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101468,
+    "personId": 7002120,
+    "personSlug": "si-jifa",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "孟养再起",
+    "dateLabel": "1448年",
+    "temporal": {
+      "start": {
+        "year": 1448,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "正统十三年仍据孟养活动，王骥第三次征讨。",
+        "claimIds": [
+          8201646
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

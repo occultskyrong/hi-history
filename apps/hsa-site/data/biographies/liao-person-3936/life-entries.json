@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101136,
+    "personId": 7001500,
+    "personSlug": "liao-person-3936",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "在燕京拥立耶律淳",
+    "dateLabel": "1122年",
+    "temporal": {
+      "start": {
+        "year": 1122,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "萧普贤女为辽天祚帝妃，在燕京拥立耶律淳。",
+        "claimIds": [
+          8201294
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

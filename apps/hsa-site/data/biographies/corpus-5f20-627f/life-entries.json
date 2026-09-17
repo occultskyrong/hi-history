@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100212,
+    "personId": 7000622,
+    "personSlug": "corpus-5f20-627f",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹丕广陵伐吴与孙权江防",
+    "dateLabel": "224年",
+    "temporal": {
+      "start": {
+        "year": 224,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "魏文帝黄初五年、吴黄武三年九月，曹丕亲临广陵并在江北部署大军；魏军以广陵为前进支点，沿淮水和江岸观察渡江条件，显露南下伐吴意图；孙权没有把主力引出江面决战，而命将领在广陵对岸、石头和江乘一线加强警戒；吴军连夜修筑疑城、设置木栅，使北岸望见连续防御设施和严整队列；江风水势、江面距离与吴军守备让魏军找不到可以迅速突破的渡口；曹丕登高远望长江，承认江东有能守之人，未再贸然强渡；魏军既不能迫使孙权接受会战，也未能夺取吴方江防据点；曹丕遂于当年退还，广陵行动以吴军守住长江、魏军无功收兵告终，吴方舟师始终据险待敌，北岸未得立营",
+        "claimIds": [
+          8200272
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

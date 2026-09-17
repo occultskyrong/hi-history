@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101506,
+    "personId": 7001648,
+    "personSlug": "song-person-215a",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "刘平的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘平",
+        "claimIds": [
+          8201684
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

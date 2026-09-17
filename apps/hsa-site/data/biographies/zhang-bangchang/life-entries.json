@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101942,
+    "personId": 7001572,
+    "personSlug": "zhang-bangchang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "北宋官僚生涯",
+    "dateLabel": "1081年",
+    "temporal": {
+      "start": {
+        "year": 1081,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "经科举入仕并进入中枢，北宋末官至执政。",
+        "claimIds": [
+          8202152
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101943,
+    "personId": 7001572,
+    "personSlug": "zhang-bangchang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "议和与入金营",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "第一次围城期间与康王赵构进入金营，作为议和安排中的重要官员。",
+        "claimIds": [
+          8202153
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101944,
+    "personId": 7001572,
+    "personSlug": "zhang-bangchang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "被立大楚与结局",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在金军控制开封时接受帝号，后向赵构政权交还名义权力，同年被赐死。",
+        "claimIds": [
+          8202154
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": 8100378,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "出身与早年知名",
+    "dateLabel": "具体年份不详；本传未系年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传仅记「诸葛恪字元逊，瑾长子也。少知名」，未系年；据其活跃于赤乌年间（238—251），推定其少年知名约在203年前后。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "诸葛恪字元逊，是诸葛瑾的长子。他年少时便已知名。",
+        "claimIds": [
+          8200440
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100379,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "弱冠拜骑都尉，侍太子孙登",
+    "dateLabel": "具体年份不详；本传未系年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传仅记「弱冠拜骑都尉，与顾谭、张休等侍太子登讲论道艺，并为宾友」，未系年；据孙权称吴王在222年、太子登立于此年前后，推定诸葛恪弱冠（约20岁）侍太子在222年前后。",
+    "afterEntryIds": [
+      8100378
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛恪弱冠时被授予骑都尉之职，与顾谭、张休等人一同侍奉太子孙登，讲论道艺，并被引为宾友。",
+        "claimIds": [
+          8200441
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100380,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "daily-life",
+    "title": "面驴之对与应对孙权问对",
+    "dateLabel": "具体年份不详；本传未系年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传叙于侍太子之后、行酒之前，未系年；据其侍太子在222年前后，推定此事在222年之后。",
+    "afterEntryIds": [
+      8100379
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛恪的父亲诸葛瑾面部长得像驴。孙权大会群臣时，命人牵一头驴进来，在驴脸上贴了标签，写着「诸葛子瑜」（诸葛瑾的字）。诸葛恪跪下请求说：「请让我添两个字。」孙权听后给了他笔。诸葛恪在下面续写了「之驴」二字。在座的人都欢笑起来，于是孙权把驴赐给了诸葛恪。",
+        "claimIds": [
+          8200442
+        ]
+      },
+      {
+        "text": "后来孙权又见到诸葛恪，问他：「你的父亲与叔父哪个更贤能？」诸葛恪回答：「我的父亲更优。」孙权问他原因，诸葛恪说：「我的父亲知道该侍奉谁（指孙权），而叔父不知道，因此我认为父亲更优。」孙权听后大笑。",
+        "claimIds": [
+          8200443
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100381,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "social",
+    "title": "行酒难张昭",
+    "dateLabel": "具体年份不详；本传未系年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传叙于面驴之后、出使蜀之前，未系年；据其侍太子在222年前后，推定此事在222年之后。",
+    "afterEntryIds": [
+      8100380
+    ],
+    "paragraphs": [
+      {
+        "text": "孙权命诸葛恪行酒。到了张昭面前，张昭先前已有酒意，不肯饮酒，说：「这并非养老的礼节。」孙权说：「你如果能让张公理屈词穷，他就会喝。」诸葛恪便责难张昭说：「姜太公九十岁时，尚且秉旄仗钺，没有告老。如今军旅之事，将军在后；酒食之事，将军在先。这怎么能说不养老呢？」张昭无言以对，于是饮尽了杯中酒。",
+        "claimIds": [
+          8200444
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100382,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "出使蜀汉应答孙权",
+    "dateLabel": "具体年份不详；本传未系年",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传叙于行酒之后、孙权异之试守节度之前，未系年；据蜀汉诸葛亮主政时期（223—234），推定此事约在225年前后。",
+    "afterEntryIds": [
+      8100381
+    ],
+    "paragraphs": [
+      {
+        "text": "后来蜀汉通好，群臣一同集会。孙权对使者说：「诸葛恪素来喜欢骑马，回去告诉丞相，让他送些好马过来。」诸葛恪随即下拜致谢。孙权说：「马还没到，谢什么呢？」诸葛恪回答：「蜀汉是陛下的外厩，如今有了恩诏，马一定会送到，我怎敢不谢呢？」",
+        "claimIds": [
+          8200445
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100383,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "孙权试以节度之职",
+    "dateLabel": "具体年份不详；本传未系年",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传叙于出使蜀之后，未系年；据其出使蜀约在225年，推定此事在225年之后。",
+    "afterEntryIds": [
+      8100382
+    ],
+    "paragraphs": [
+      {
+        "text": "孙权对诸葛恪的才智感到惊异，想试用他处理政事，命他代理节度之职。节度掌管军粮谷，文书繁杂琐碎，诸葛恪并不以此为乐。",
+        "claimIds": [
+          8200453
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100384,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "赤乌四年攻六安",
+    "dateLabel": "赤乌四年四月（241年）",
+    "temporal": {
+      "start": {
+        "year": 241,
+        "month": 4,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100383
+    ],
+    "paragraphs": [
+      {
+        "text": "赤乌四年四月，孙权派全琮向芍陂推进，命诸葛恪另率军进攻六安，同时令朱然围樊、诸葛瑾取柤中，试图使魏军分散到淮南与荆襄两面。诸葛恪率军攻六安，但未能迫使魏军弃城。吴军两路都没有取得稳定的北岸据点。",
+        "claimIds": [
+          8200446,
+          8200447
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000433
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100385,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "东兴筑堤置城",
+    "dateLabel": "建兴元年冬十月（252年）",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": 10,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100384
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴元年冬十月，诸葛恪在东兴聚集众人，重新修筑大堤，左右依山筑了两座城，各留千人驻守，命将军全端守西城、都尉留略守东城，然后率军返回。",
+        "claimIds": [
+          8200448
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000440
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  },
+  {
+    "id": 8100386,
+    "personId": 7000584,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "东兴之战：率军救援大破魏军",
+    "dateLabel": "建兴元年十二月（252年）",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": 12,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100385
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴元年冬十一月，魏诏王昶攻南郡、毌丘俭向武昌、胡遵与诸葛诞率众七万攻东兴。十二月，诸葛恪率四万兵晨夜兼行救援东兴，以丁奉、吕据、留赞、唐咨为前部。",
+        "claimIds": [
+          8200449,
+          8200450
+        ]
+      },
+      {
+        "text": "丁奉率部三千人趁北风举帆二日抵达东关，趁天雪地寒、魏军正在置酒高会时发起突击，攻破魏军前屯。吕据等继至，魏军惊扰散走，争渡浮桥，桥断后士卒投水相践，死者数万。",
+        "claimIds": [
+          8200451
+        ]
+      },
+      {
+        "text": "诸葛恪在东关大破魏军，魏军军资器仗尽为吴军所得，吴军振旅而还。",
+        "claimIds": [
+          8200452
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000440
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8bf8-845b-606a"
+  }
+]

@@ -1,0 +1,151 @@
+[
+  {
+    "id": 8100596,
+    "personId": 7000554,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "殺太守正昂，據益州叛",
+    "dateLabel": "約建安十九年（214年）前後，確實年份無考",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B級：此事記於資治通鑑卷七十，未繫具體年份；推定約於建安十九年（214年）前後，實際年份無考。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "益州郡耆帥雍闓殺太守正昂，據益州反叛。",
+        "claimIds": [
+          8200693
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-96cd-95ff"
+  },
+  {
+    "id": 8100597,
+    "personId": 7000554,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "附吳，執送太守張裔",
+    "dateLabel": "建安末年至章武年間（約214–222年），確實年份無考",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B級：此事記於資治通鑑卷七十，未繫具體年份；當在劉備定益州之後、诸葛亮南征之前。",
+    "afterEntryIds": [
+      8100596
+    ],
+    "paragraphs": [
+      {
+        "text": "雍闓因士燮向孫權求附，又執益州太守成都張裔送往東吳。孫權以雍闓為永昌太守。",
+        "claimIds": [
+          8200694,
+          8200695
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-96cd-95ff"
+  },
+  {
+    "id": 8100598,
+    "personId": 7000554,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "使孟獲誘扇諸夷，聯絡牂柯、越巂叛應",
+    "dateLabel": "約章武年間至建興初年（約221–224年），確實年份無考",
+    "temporal": {
+      "start": {
+        "year": 221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 224,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B級：此事記於資治通鑑卷七十，未繫具體年份；在诸葛亮南征之前、劉備去世前後。",
+    "afterEntryIds": [
+      8100597
+    ],
+    "paragraphs": [
+      {
+        "text": "永昌功曹呂凱、府丞王伉閉境抗拒，雍闓無法前進。雍闓使郡人孟獲誘扇諸夷，諸夷皆從之。牂柯太守朱褒、越巂夷王高定皆叛變響應雍闓。",
+        "claimIds": [
+          8200696,
+          8200697
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-96cd-95ff"
+  },
+  {
+    "id": 8100599,
+    "personId": 7000554,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "被蜀軍斬殺",
+    "dateLabel": "建興三年（225年）",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100598
+    ],
+    "paragraphs": [
+      {
+        "text": "建興三年春，諸葛亮率眾南征。亮由越巂入，斬雍闓及高定。孟獲收雍闓餘眾繼續抵抗。",
+        "claimIds": [
+          8200698
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-96cd-95ff"
+  }
+]

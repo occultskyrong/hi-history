@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101667,
+    "personId": 7001324,
+    "personSlug": "tang-person-92b6",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "劫持唐昭宗",
+    "dateLabel": "901年",
+    "temporal": {
+      "start": {
+        "year": 901,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李茂贞为唐末军阀，控制凤翔，劫持唐昭宗。",
+        "claimIds": [
+          8201845
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

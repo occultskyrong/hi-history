@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100853,
+    "personId": 7000486,
+    "personSlug": "han-person-cfab",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "进入“卢芳请降受封后复入匈奴”",
+    "dateLabel": "101年",
+    "temporal": {
+      "start": {
+        "year": 101,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建武年间，割据北边的卢芳遣使向东汉请降，光武帝封他为代王，命其返回封地。卢芳后来再次反叛，所部逐渐离散，最终逃入匈奴境内。",
+        "claimIds": [
+          8200991
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

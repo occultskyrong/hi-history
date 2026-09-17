@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101901,
+    "personId": 7001947,
+    "personSlug": "yu-dayou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "从军与海防",
+    "dateLabel": "1503年",
+    "temporal": {
+      "start": {
+        "year": 1503,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "由武科入仕，参与东南防务。",
+        "claimIds": [
+          8202111
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101902,
+    "personId": 7001947,
+    "personSlug": "yu-dayou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "抗倭协同",
+    "dateLabel": "1550年",
+    "temporal": {
+      "start": {
+        "year": 1550,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在浙闽与多路军协作。",
+        "claimIds": [
+          8202112
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101903,
+    "personId": 7001947,
+    "personSlug": "yu-dayou",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "边防任职",
+    "dateLabel": "1570年",
+    "temporal": {
+      "start": {
+        "year": 1570,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "继续军政生涯。",
+        "claimIds": [
+          8202113
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

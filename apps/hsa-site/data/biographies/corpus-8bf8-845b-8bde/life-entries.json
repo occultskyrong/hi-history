@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100389,
+    "personId": 7000590,
+    "personSlug": "corpus-8bf8-845b-8bde",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "东兴之战",
+    "dateLabel": "252年",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "252年冬，诸葛恪在东兴重修大堤，并在堤两侧筑城，留全端、留略分守；魏方面把这一水陆据点视为可趁吴军未及救援时夺取的目标，王昶、毌丘俭、胡遵、诸葛诞等分三路进攻；胡遵与诸葛诞率约七万人攻东兴，架设浮桥并分兵攻两城；诸葛恪率军急赴救援，以丁奉、吕据、留赞、唐咨为前部；丁奉主动令所部走近道，趁北风举帆二日到东关，又在大雪严寒中趁魏军置酒未备发起突击；吴军突破魏军前屯后，吕据等继至，魏军争渡浮桥而桥断，死者与溺者众多；魏军撤退，东兴守备得以保全。",
+        "claimIds": [
+          8200456
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100390,
+    "personId": 7000590,
+    "personSlug": "corpus-8bf8-845b-8bde",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "诸葛诞据寿春起兵反司马昭",
+    "dateLabel": "257年",
+    "temporal": {
+      "start": {
+        "year": 257,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "257年，镇东大将军诸葛诞在寿春接到征召入朝的诏令后，判断司马昭将夺其兵权，遂杀扬州刺史乐綝、据城起兵；他以保卫魏室为名，联络吴国并招纳淮南士民，寿春由魏国东南军镇转为反司马氏的据点；司马昭亲率大军围攻，试图以兵力、断粮和离间而非急攻收束叛乱；东吴遣朱异等救援，后又派全怿等入淮，但未能解除寿春包围；诸葛诞初期拥有数万部众和城防，却因长期围困、补给紧张与吴魏协调困难逐步失去支持；258年城破后诸葛诞被杀，司马昭完成对淮南的第三次大规模镇压。",
+        "claimIds": [
+          8200457
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

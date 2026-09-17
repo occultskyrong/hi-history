@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101171,
+    "personId": 7001501,
+    "personSlug": "liao-person-db36",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "建立金朝",
+    "dateLabel": "1114年",
+    "temporal": {
+      "start": {
+        "year": 1114,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "完颜阿骨打为女真完颜部首领，建立金朝，率军攻辽。",
+        "claimIds": [
+          8201329
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101886,
+    "personId": 7001089,
+    "personSlug": "yao-chong",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "仕途起步",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在武周和中宗时期任职，积累行政经验。",
+        "claimIds": [
+          8202096
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101887,
+    "personId": 7001089,
+    "personSlug": "yao-chong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "入相整顿",
+    "dateLabel": "713年",
+    "temporal": {
+      "start": {
+        "year": 713,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李隆基政局稳定后主持开元初期施政。",
+        "claimIds": [
+          8202097
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101888,
+    "personId": 7001089,
+    "personSlug": "yao-chong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "政策与退位",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "推动吏治、财政和灾害应对，后离开中枢。",
+        "claimIds": [
+          8202098
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

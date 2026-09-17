@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101390,
+    "personId": 7002284,
+    "personSlug": "qing-person-02ca",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "林凤祥的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "林凤祥",
+        "claimIds": [
+          8201562
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

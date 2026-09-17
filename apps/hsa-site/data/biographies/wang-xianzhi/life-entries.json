@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101756,
+    "personId": 7001103,
+    "personSlug": "wang-xianzhi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "地方聚众",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在山东一带聚众，具体社会身份有不同记载。",
+        "claimIds": [
+          8201948
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101757,
+    "personId": 7001103,
+    "personSlug": "wang-xianzhi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "跨区域流动",
+    "dateLabel": "875年",
+    "temporal": {
+      "start": {
+        "year": 875,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与黄巢等分合，进入河南、江淮等地。",
+        "claimIds": [
+          8201949
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101758,
+    "personId": 7001103,
+    "personSlug": "wang-xianzhi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "战败身亡",
+    "dateLabel": "878年",
+    "temporal": {
+      "start": {
+        "year": 878,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在官军压力下败亡，起义由黄巢等继续。",
+        "claimIds": [
+          8201950
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

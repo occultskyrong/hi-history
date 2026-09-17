@@ -1,0 +1,189 @@
+[
+  {
+    "id": 8101881,
+    "personId": 7001003,
+    "personSlug": "yang-you",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "出生与受封代王",
+    "dateLabel": "约605年出生；受封代王时间未详",
+    "temporal": {
+      "start": {
+        "year": 605,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：杨侑生年据《隋书·恭帝纪》记载推算；受封代王时间史料未系年，依其在隋宗室体系中的成长阶段推定。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨侑，元德太子杨昭之子，隋炀帝之孙。生于约605年，早年受封代王，居于长安。",
+        "claimIds": [
+          8202087,
+          8202088
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101882,
+    "personId": 7001003,
+    "personSlug": "yang-you",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "杨玄感起兵时期命卫文升救援东都",
+    "dateLabel": "大业九年（613年）",
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "大业九年六月，杨玄感在黎阳起兵，进逼东都洛阳。代王杨侑命卫文升从关中领兵救东都。援军进至洛阳城北，转战邙山。",
+        "claimIds": [
+          8202089
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000752
+    ],
+    "relatedSubEventIds": [
+      4000031
+    ]
+  },
+  {
+    "id": 8101883,
+    "personId": 7001003,
+    "personSlug": "yang-you",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "被李渊拥立为帝",
+    "dateLabel": "义宁元年十一月（617年）",
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101881
+    ],
+    "paragraphs": [
+      {
+        "text": "大业十三年十一月，李渊率军攻入长安后，拥立代王杨侑为帝，改元义宁，本人自任大丞相、唐王，掌控实际权力。",
+        "claimIds": [
+          8202090,
+          8202091
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000757
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101884,
+    "personId": 7001003,
+    "personSlug": "yang-you",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "禅位于唐，降封酅国公",
+    "dateLabel": "武德元年五月（618年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101883
+    ],
+    "paragraphs": [
+      {
+        "text": "义宁二年五月，杨侑将帝位禅让给李渊。李渊在太极殿即皇帝位，国号唐，改元武德。杨侑被降封为酅国公。",
+        "claimIds": [
+          8202092,
+          8202093,
+          8202094
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000756
+    ],
+    "relatedSubEventIds": [
+      4000040
+    ]
+  },
+  {
+    "id": 8101885,
+    "personId": 7001003,
+    "personSlug": "yang-you",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "去世",
+    "dateLabel": "约619年",
+    "temporal": {
+      "start": {
+        "year": 619,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：杨侑卒年据《隋书·恭帝纪》等史料推算；具体死因史料未明，不宜写成确定的谋杀结论。",
+    "afterEntryIds": [
+      8101884
+    ],
+    "paragraphs": [
+      {
+        "text": "禅位后不久，杨侑于约619年去世。具体死因史料未明。",
+        "claimIds": [
+          8202095
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

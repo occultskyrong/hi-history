@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101125,
+    "personId": 7001503,
+    "personSlug": "liao-person-082a",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "弑杀穆宗",
+    "dateLabel": "959年",
+    "temporal": {
+      "start": {
+        "year": 959,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "花哥为辽穆宗近侍，与小哥等弑杀穆宗。",
+        "claimIds": [
+          8201283
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

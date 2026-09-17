@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101045,
+    "personId": 7001571,
+    "personSlug": "li-ruoshui",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举与入仕",
+    "dateLabel": "1093年",
+    "temporal": {
+      "start": {
+        "year": 1093,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "经科举进入官僚体系，历任地方和中央职务。",
+        "claimIds": [
+          8201193
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101046,
+    "personId": 7001571,
+    "personSlug": "li-ruoshui",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "随钦宗赴金营",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "参与议和与降表相关事务，随皇帝被留在青城金营。",
+        "claimIds": [
+          8201194
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101047,
+    "personId": 7001571,
+    "personSlug": "li-ruoshui",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "拒绝改立而死",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在二帝被废及金方谋立异姓时拒绝屈服，持续抗争后被杀。",
+        "claimIds": [
+          8201195
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101275,
+    "personId": 7001564,
+    "personSlug": "lu-xiufu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举入仕",
+    "dateLabel": "1275年",
+    "temporal": {
+      "start": {
+        "year": 1275,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "进士及第后进入南宋官僚体系。",
+        "claimIds": [
+          8201437
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101276,
+    "personId": 7001564,
+    "personSlug": "lu-xiufu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "护送宗室南撤",
+    "dateLabel": "1276年",
+    "temporal": {
+      "start": {
+        "year": 1276,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "临安出降后参与拥立和维持流亡朝廷。",
+        "claimIds": [
+          8201438
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101277,
+    "personId": 7001564,
+    "personSlug": "lu-xiufu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "崖山终局",
+    "dateLabel": "1279年",
+    "temporal": {
+      "start": {
+        "year": 1279,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "海战失败后负幼帝赵昺投海。",
+        "claimIds": [
+          8201439
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

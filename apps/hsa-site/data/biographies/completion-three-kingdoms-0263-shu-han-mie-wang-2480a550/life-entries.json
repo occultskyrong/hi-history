@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100121,
+    "personId": 7000675,
+    "personSlug": "completion-three-kingdoms-0263-shu-han-mie-wang-2480a550",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"魏灭蜀汉与邓艾偷渡阴平\"",
+    "dateLabel": "263年",
+    "temporal": {
+      "start": {
+        "year": 263,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "263年，司马昭遣钟会、邓艾、诸葛绪等分路攻蜀；钟会率十余万攻汉中，邓艾率三万牵制姜维于沓中，诸葛绪断姜维归路。姜维摆脱诸葛绪，还守剑阁，拒钟会；会不能克，议退军。邓艾乃自阴平道行无人之地七百余里，凿山通道，造作桥阁，山高谷深，至为艰险；艾以毡自裹，推转而下；将士皆攀木缘崖，鱼贯而进。艾先至江油，蜀",
+        "claimIds": [
+          8200155
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100122,
+    "personId": 7000675,
+    "personSlug": "completion-three-kingdoms-0263-shu-han-mie-wang-2480a550",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "马邈的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200156
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8200609,
+    "subjectIds": [
+      7000560
+    ],
+    "statement": "建兴五年（227年），诸葛亮北驻汉中前上《出师表》，表文中推荐郭攸之，称其「性情淑均，晓畅军事」，建议后主刘禅在宫府事务上咨询郭攸之、费祎、董允。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300513,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "「郭攸之见荐于《出师表》」由《三国志》卷三十五《诸葛亮传》所载《出师表》原文直接记载。本轮核读维基文库转录，未与影印底本校勘；作者所据具体原始记录及证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-guoyouzhi-evidence-review",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

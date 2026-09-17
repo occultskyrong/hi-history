@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100998,
+    "personId": 7001102,
+    "personSlug": "li-deyu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入仕与党争",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在朝廷和地方任职，卷入牛李党争。",
+        "claimIds": [
+          8201145
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100999,
+    "personId": 7001102,
+    "personSlug": "li-deyu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "武宗朝执政",
+    "dateLabel": "840年",
+    "temporal": {
+      "start": {
+        "year": 840,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与武宗合作处理藩镇和会昌宗教政策。",
+        "claimIds": [
+          8201146
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101000,
+    "personId": 7001102,
+    "personSlug": "li-deyu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "失势与外任",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "政治路线变化后被贬，卒于外任。",
+        "claimIds": [
+          8201147
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

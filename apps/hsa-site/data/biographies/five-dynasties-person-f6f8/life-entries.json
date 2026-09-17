@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100799,
+    "personId": 7001374,
+    "personSlug": "five-dynasties-person-f6f8",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "建立后晋",
+    "dateLabel": "936年",
+    "temporal": {
+      "start": {
+        "year": 936,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "石敬瑭为后唐河东节度使，反后唐，向契丹求援，割让燕云十六州，建立后晋。",
+        "claimIds": [
+          8200937
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

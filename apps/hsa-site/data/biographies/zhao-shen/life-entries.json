@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101991,
+    "personId": 7001579,
+    "personSlug": "zhao-shen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与皇位继承",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在高宗无子的背景下入宫受养，成为皇太子并承继大统。",
+        "claimIds": [
+          8202201
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101992,
+    "personId": 7001579,
+    "personSlug": "zhao-shen",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "即位与隆兴北伐",
+    "dateLabel": "1162年",
+    "temporal": {
+      "start": {
+        "year": 1162,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "即位初任用张浚整军北伐，符离失利后接受重新议和。",
+        "claimIds": [
+          8202202
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101993,
+    "personId": 7001579,
+    "personSlug": "zhao-shen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "长期统治与传位",
+    "dateLabel": "1164年",
+    "temporal": {
+      "start": {
+        "year": 1164,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在隆兴和议后维持南宋制度与边防，晚年传位给光宗。",
+        "claimIds": [
+          8202203
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "id": 8101100,
+    "personId": 7001002,
+    "personSlug": "li-yuan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "世袭唐国公，任太原留守",
+    "dateLabel": "隋末；大业年间任太原留守",
+    "temporal": {
+      "start": {
+        "year": 616,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未明文系年；据《隋书》纪传及《资治通鉴》卷185，李渊于大业末年任太原留守，李世民、裴寂等劝其起兵在大业十三年（617年），推定其任官在大业十三年前后。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李渊出身陇西成纪李氏，父死后袭爵唐国公。他历任隋朝地方与中央职务，大业末年出任太原留守。在任期间与李世民、裴寂、刘文静等人往来密切，为日后起兵积累了人事与军事条件。",
+        "claimIds": [
+          8201249,
+          8201250
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101101,
+    "personId": 7001002,
+    "personSlug": "li-yuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "晋阳起兵，向长安推进并攻入长安",
+    "dateLabel": "大业十三年（617年）",
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 617,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101100
+    ],
+    "paragraphs": [
+      {
+        "text": "大业十三年在晋阳，李世民与裴寂、刘文静等劝说李渊起兵。李渊与王威、高君雅商议后决意南下，先遣使突厥以安后方，随即率主力自晋阳向关中推进。大军渡黄河后取得河东与关中外围响应，沿途收编部众、控制仓储。",
+        "claimIds": [
+          8201251,
+          8201252
+        ]
+      },
+      {
+        "text": "同年十一月，李渊军围攻长安并进入城内，接收宫城、府库和中央官署，关中军政权力转手。",
+        "claimIds": [
+          8201253
+        ]
+      },
+      {
+        "text": "入城以后，李渊拥立代王杨侑为隋帝，改元义宁；自任大丞相、唐王，为次年受禅保留名义继承链。",
+        "claimIds": [
+          8201254
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000757,
+      3000758
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101102,
+    "personId": 7001002,
+    "personSlug": "li-yuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "受禅建立唐朝",
+    "dateLabel": "义宁二年五月—武德元年（618年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101101
+    ],
+    "paragraphs": [
+      {
+        "text": "义宁二年五月，杨侑将帝位禅让给李渊。李渊在太极殿即皇帝位，国号唐，年号武德，以长安为都。杨侑被降封为酅国公。",
+        "claimIds": [
+          8201255,
+          8201256
+        ]
+      },
+      {
+        "text": "武德年间，唐朝推进河西、河东、洛阳、河北、江南等地的统一，并颁行律令，建立中央与州县制度。东宫由李建成、秦王府由李世民居之，储位之争随之展开。",
+        "claimIds": [
+          8201257,
+          8201258
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000756
+    ],
+    "relatedSubEventIds": [
+      4000040
+    ]
+  },
+  {
+    "id": 8101103,
+    "personId": 7001002,
+    "personSlug": "li-yuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "玄武门之变中面对既成事实",
+    "dateLabel": "武德九年六月初四（626年）",
+    "temporal": {
+      "start": {
+        "year": 626,
+        "month": 6,
+        "day": 4,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "day",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101102
+    ],
+    "paragraphs": [
+      {
+        "text": "武德九年六月初四，李世民在玄武门设伏，李建成、李元吉入宫城后在交战中被杀。尉迟敬德携甲入太极宫向李渊报告两名皇子已死。李渊在得知李建成、李元吉死亡后召集大臣，确认必须重新安排太子和朝政；皇帝名义仍在，但实际权力平衡已被秦王府改写。",
+        "claimIds": [
+          8201259,
+          8201260
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000794
+    ],
+    "relatedSubEventIds": [
+      4000069
+    ]
+  },
+  {
+    "id": 8101104,
+    "personId": 7001002,
+    "personSlug": "li-yuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "立李世民为太子并退位为太上皇",
+    "dateLabel": "武德九年六月—八月（626年）",
+    "temporal": {
+      "start": {
+        "year": 626,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": {
+        "year": 626,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101103
+    ],
+    "paragraphs": [
+      {
+        "text": "玄武门事变后，李渊先立李世民为皇太子；两个月后，又以禅让方式将帝位传给李世民。李渊退位后称太上皇，保留尊号，唐朝最高名义权力转入李世民手中。",
+        "claimIds": [
+          8201261,
+          8201262
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000794
+    ],
+    "relatedSubEventIds": [
+      4000070
+    ]
+  }
+]

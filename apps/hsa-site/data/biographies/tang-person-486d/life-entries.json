@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101654,
+    "personId": 7001299,
+    "personSlug": "tang-person-486d",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "李林甫专权",
+    "dateLabel": "736年",
+    "temporal": {
+      "start": {
+        "year": 736,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李林甫为相十九年，专权朝政，排斥异己，杜绝言路。",
+        "claimIds": [
+          8201832
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

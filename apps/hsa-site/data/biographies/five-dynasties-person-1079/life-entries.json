@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100737,
+    "personId": 7001429,
+    "personSlug": "five-dynasties-person-1079",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "李煜的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李煜",
+        "claimIds": [
+          8200875
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

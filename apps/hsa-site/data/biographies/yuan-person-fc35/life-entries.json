@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101926,
+    "personId": 7001917,
+    "personSlug": "yuan-person-fc35",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "哲别的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "哲别",
+        "claimIds": [
+          8202136
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

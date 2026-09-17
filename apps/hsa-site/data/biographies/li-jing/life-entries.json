@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101021,
+    "personId": 7001069,
+    "personSlug": "li-jing",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "顺江逼降萧铣",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与李孝恭从夔州顺江东进，借江水上涨快速逼近江陵，参与萧铣政权的降服。",
+        "claimIds": [
+          8201168
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101022,
+    "personId": 7001069,
+    "personSlug": "li-jing",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "参与丹阳战役",
+    "dateLabel": "624年",
+    "temporal": {
+      "start": {
+        "year": 624,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与李孝恭率水军沿长江东进，攻破辅公祏营栅并推进至丹阳。",
+        "claimIds": [
+          8201169
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101023,
+    "personId": 7001069,
+    "personSlug": "li-jing",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "仅收长江战线",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "本站当前只核对江陵、丹阳两个节点；其北方战事和后期仕途须由相关列传另行扩充。",
+        "claimIds": [
+          8201170
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

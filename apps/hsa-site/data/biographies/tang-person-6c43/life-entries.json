@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101659,
+    "personId": 7001316,
+    "personSlug": "tang-person-6c43",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "制科考试",
+    "dateLabel": "808年",
+    "temporal": {
+      "start": {
+        "year": 808,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李宗闵在制科考试中直言时政，与牛僧孺形成牛李党争中的牛党。",
+        "claimIds": [
+          8201837
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

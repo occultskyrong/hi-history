@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101912,
+    "personId": 7001916,
+    "personSlug": "yuan-person-0d7d",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "成吉思汗的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "成吉思汗",
+        "claimIds": [
+          8202122
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

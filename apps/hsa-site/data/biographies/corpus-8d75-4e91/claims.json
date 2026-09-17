@@ -1,0 +1,32 @@
+[
+  {
+    "id": 8200513,
+    "subjectIds": [
+      7000567
+    ],
+    "statement": "建兴六年春，诸葛亮率蜀军攻祁山，扬言由斜谷取郿，命赵云、邓芝率偏军据箕谷为疑军。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300436,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300437,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "建兴六年春诸葛亮命赵云、邓芝率偏军据箕谷为疑军，由《三国志》卷三十五·诸葛亮传与《资治通鉴》卷七十一共同记载。本轮核读维基文库转录，未与影印底本校勘；两条来源存在承袭关系，独立性未完全核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-zhaoyun-evidence-review",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

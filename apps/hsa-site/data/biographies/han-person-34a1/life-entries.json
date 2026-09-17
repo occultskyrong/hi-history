@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100844,
+    "personId": 7000487,
+    "personSlug": "han-person-34a1",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“司马相如出使西南夷并置县”",
+    "dateLabel": "126年",
+    "temporal": {
+      "start": {
+        "year": 126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元朔三年，司马相如奉命出使巴蜀以西，与邛、筰、冉、駹等部君长交涉。相关部族请求归附后，汉廷撤去旧关，设置一都尉和十余县，隶属于蜀郡。",
+        "claimIds": [
+          8200982
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

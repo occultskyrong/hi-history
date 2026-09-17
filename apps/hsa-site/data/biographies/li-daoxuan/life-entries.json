@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100995,
+    "personId": 7001072,
+    "personSlug": "li-daoxuan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "唐宗室将领",
+    "dateLabel": "622年",
+    "temporal": {
+      "start": {
+        "year": 622,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以唐宗室身份参与地方军事行动；当前资料未提供其早年经历。",
+        "claimIds": [
+          8201142
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100996,
+    "personId": 7001072,
+    "personSlug": "li-daoxuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "第二次河北战事中战死",
+    "dateLabel": "622年",
+    "temporal": {
+      "start": {
+        "year": 622,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘黑闼借突厥兵再次进入河北时，李道玄在战斗中战死。",
+        "claimIds": [
+          8201143
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100997,
+    "personId": 7001072,
+    "personSlug": "li-daoxuan",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "早年仕历未详",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "现有证据只确认宗室身份与河北战死；早年受封、其他军职和具体战斗地点暂不补写。",
+        "claimIds": [
+          8201144
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

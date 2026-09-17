@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8200159,
+    "subjectIds": [
+      7000674
+    ],
+    "statement": "诸葛瞻：进入\"魏灭蜀汉与邓艾偷渡阴平\"（景元四年（263年）。263年，司马昭遣钟会、邓艾、诸葛绪等分路攻蜀；钟会率十余万攻汉中，邓艾率三万牵制姜维于沓中，诸葛绪断姜维归路。姜维摆脱诸葛绪，还守剑阁，拒钟会；会不能克，议退军。邓艾乃自阴平道行无人之地七百余里，凿",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300137,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "诸葛瞻：进入\"魏灭蜀汉与邓艾偷渡阴平\"（景元四年（263年）。263年，司马昭遣钟会、邓艾、诸葛绪等分路攻蜀；钟会率十余万攻汉中，邓艾率三万牵制姜维于沓中，诸葛绪断姜维归路。姜维摆脱诸葛绪，还守剑阁，拒钟会；会不能克，议退军。邓艾乃自阴平道行无人之地七百余里，凿",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200160,
+    "subjectIds": [
+      7000674
+    ],
+    "statement": "诸葛瞻：行动与选择（事件推进中。诸葛瞻的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300138,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "诸葛瞻：行动与选择（事件推进中。诸葛瞻的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

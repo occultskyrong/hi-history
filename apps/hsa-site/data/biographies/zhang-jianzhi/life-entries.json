@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101948,
+    "personId": 7001087,
+    "personSlug": "zhang-jianzhi",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举入仕",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "通过文官体系进入中央，早期经历以为准。",
+        "claimIds": [
+          8202158
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101949,
+    "personId": 7001087,
+    "personSlug": "zhang-jianzhi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "组织政变",
+    "dateLabel": "705年",
+    "temporal": {
+      "start": {
+        "year": 705,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与敬晖等协调禁军控制宫城。",
+        "claimIds": [
+          8202159
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101950,
+    "personId": 7001087,
+    "personSlug": "zhang-jianzhi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "复唐后失势",
+    "dateLabel": "705年",
+    "temporal": {
+      "start": {
+        "year": 705,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "政变功臣短期入相，随后在宫廷政治中被排挤。",
+        "claimIds": [
+          8202160
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

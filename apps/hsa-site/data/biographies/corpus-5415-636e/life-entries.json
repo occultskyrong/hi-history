@@ -1,0 +1,349 @@
+[
+  {
+    "id": 8100161,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "以父任为郎，袭封南昌侯",
+    "dateLabel": "黄武七年（228年）",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "吕范寝疾时，吕据被拜为副军校尉，佐领军事。黄武七年，吕范薨，吕据袭父爵南昌侯。其兄吕早逝，故由吕据嗣爵。吕据以父任为郎，后迁安军中郎将。",
+        "claimIds": [
+          8200203,
+          8200204
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100162,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "数讨山越，所击皆破",
+    "dateLabel": "黄武七年后（228年后）",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100161
+    ],
+    "paragraphs": [
+      {
+        "text": "吕据迁安军中郎将后，多次率军征讨丹阳、豫章等地的山越势力。凡深险剧难以攻取之地，吕据所至皆破。",
+        "claimIds": [
+          8200205
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100163,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "随太常潘濬讨五溪蛮",
+    "dateLabel": "黄龙三年（231年）",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100162
+    ],
+    "paragraphs": [
+      {
+        "text": "黄龙三年，吕据随太常潘濬出征武陵五溪蛮夷，在南路战事中立有军功。",
+        "claimIds": [
+          8200206
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100164,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "与朱异破樊城外围，拜偏将军",
+    "dateLabel": "赤乌四年（241年）",
+    "temporal": {
+      "start": {
+        "year": 241,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100163
+    ],
+    "paragraphs": [
+      {
+        "text": "赤乌四年，车骑将军朱然率众进攻曹魏樊城。吕据与朱异奉命破樊城外围防御，立有战功。还师后，吕据迁偏将军，入补马闲右部督，迁越骑校尉。",
+        "claimIds": [
+          8200207
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000433
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100165,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "太元元年备船防魏，拜荡魏将军",
+    "dateLabel": "太元元年（251年）",
+    "temporal": {
+      "start": {
+        "year": 251,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100164
+    ],
+    "paragraphs": [
+      {
+        "text": "太元元年，大风，江水溢流，渐淹城门。孙权使人视水，独见吕据已使人取大船以备非常。孙权嘉其深虑，拜吕据为荡魏将军。",
+        "claimIds": [
+          8200208
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100166,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "权寝疾，以为太子右部督，受遗辅政",
+    "dateLabel": "太元二年（252年）",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100165
+    ],
+    "paragraphs": [
+      {
+        "text": "孙权寝疾，以吕据为太子右部督。孙权临终前，以诸葛恪、滕胤、孙峻、孙弘、吕据五人受遗辅佐太子孙亮。",
+        "claimIds": [
+          8200209,
+          8200210
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100167,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "东兴之战，破魏军有功",
+    "dateLabel": "建兴元年冬（252年）",
+    "temporal": {
+      "start": {
+        "year": 252,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100166
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴元年冬，魏以诸葛诞、胡遵等步骑七万攻东兴。太傅诸葛恪率军赴敌，命丁奉、吕据、留赞、唐咨为前部。吴军大破魏军，斩获万余人。吕据以军功迁右将军。",
+        "claimIds": [
+          8200211
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000440
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100168,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "孙峻杀诸葛恪，迁据为骠骑将军",
+    "dateLabel": "建兴二年（253年）",
+    "temporal": {
+      "start": {
+        "year": 253,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100167
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴二年冬十月，武卫将军孙峻伏兵杀诸葛恪于殿堂。孙峻迁丞相，为拉拢军方，迁吕据为骠骑将军，平西宫事。",
+        "claimIds": [
+          8200212
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100169,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "假节袭寿春，破魏将曹珍",
+    "dateLabel": "五凤二年（255年）",
+    "temporal": {
+      "start": {
+        "year": 255,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100168
+    ],
+    "paragraphs": [
+      {
+        "text": "五凤二年春正月，孙峻遣文钦、骠骑将军吕据、车骑将军刘纂、镇南将军朱异、前将军唐咨等袭寿春。军及东兴，闻文钦等败于魏。吕据与魏将军曹珍遇于高亭，破之。留赞为魏别将蒋班所败于菰陂，赞遇害。",
+        "claimIds": [
+          8200213
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100170,
+    "personId": 7000586,
+    "personSlug": "corpus-5415-636e",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "闻孙峻死，引军还欲废綝，耻为叛臣自杀",
+    "dateLabel": "太平元年冬（256年）",
+    "temporal": {
+      "start": {
+        "year": 256,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100169
+    ],
+    "paragraphs": [
+      {
+        "text": "太平元年九月，孙峻卒，以从弟偏将军孙綝自代，领中外诸军事。吕据时在淮南北伐，闻孙綝代峻，大怒，与诸督将联名表荐滕胤为丞相。孙綝不听，更以胤为大司马，代吕岱驻武昌。吕据引军还，欲讨孙綝。孙綝遣中书奉诏，诏文钦、刘纂、唐咨等使取据，又遣从兄孙宪以都下兵逆据于江都。左右劝吕据降魏，吕据曰：「耻为叛臣。」遂自杀。孙綝夷其三族。",
+        "claimIds": [
+          8200214,
+          8200215,
+          8200216,
+          8200217
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

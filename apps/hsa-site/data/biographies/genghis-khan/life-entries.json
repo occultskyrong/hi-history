@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100827,
+    "personId": 7001582,
+    "personSlug": "genghis-khan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "统一蒙古诸部",
+    "dateLabel": "1160年",
+    "temporal": {
+      "start": {
+        "year": 1160,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在部族竞争中逐步扩大联盟，1206 年在斡难河源被推举为成吉思汗。",
+        "claimIds": [
+          8200965
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100828,
+    "personId": 7001582,
+    "personSlug": "genghis-khan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "对外扩张",
+    "dateLabel": "1207年",
+    "temporal": {
+      "start": {
+        "year": 1207,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "征西夏、金等周边政权，建立跨草原和中原北部的军事体系。",
+        "claimIds": [
+          8200966
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100829,
+    "personId": 7001582,
+    "personSlug": "genghis-khan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "攻金、灭夏与继承",
+    "dateLabel": "1211年",
+    "temporal": {
+      "start": {
+        "year": 1211,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "大举攻金并在 1227 年灭西夏，去世前后蒙古继续转向金和中原。",
+        "claimIds": [
+          8200967
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

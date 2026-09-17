@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101485,
+    "personId": 7001706,
+    "personSlug": "song-person-0c2d",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "赵匡胤的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "赵匡胤",
+        "claimIds": [
+          8201663
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

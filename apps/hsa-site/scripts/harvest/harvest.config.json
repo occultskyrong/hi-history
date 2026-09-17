@@ -1,0 +1,54 @@
+{
+  "people": [
+    {
+      "slug": "han-xin",
+      "name": "韩信",
+      "dynasty": "西汉",
+      "birthYear": -231,
+      "deathYear": -196
+    },
+    {
+      "slug": "liu-bang",
+      "name": "刘邦",
+      "dynasty": "西汉",
+      "birthYear": -256,
+      "deathYear": -195
+    }
+  ],
+  "scope": {
+    "domain": "中国古代军事政治人物",
+    "timeRange": {
+      "from": -770,
+      "to": 1912
+    }
+  },
+  "retriever": {
+    "mode": "corpus",
+    "corpusDir": "corpus",
+    "minItems": 1,
+    "maxItems": 8
+  },
+  "model": {
+    "id": "LongCat-2.0",
+    "timeoutMs": 90000,
+    "maxTokens": 8000,
+    "temperature": 0,
+    "configPath": "~/.workbuddy/models.json"
+  },
+  "schedule": {
+    "batchSize": 4,
+    "concurrency": 4,
+    "rateLimitPerMin": 20,
+    "maxRetries": 3,
+    "retryBaseMs": 1000,
+    "taskTimeoutMs": 300000,
+    "checkpointEvery": 1
+  },
+  "output": {
+    "dir": "out/harvest",
+    "formats": [
+      "json",
+      "csv"
+    ]
+  }
+}

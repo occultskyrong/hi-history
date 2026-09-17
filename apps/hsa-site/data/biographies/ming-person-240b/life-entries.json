@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101322,
+    "personId": 7002103,
+    "personSlug": "ming-person-240b",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "胡宗宪的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "胡宗宪",
+        "claimIds": [
+          8201492
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

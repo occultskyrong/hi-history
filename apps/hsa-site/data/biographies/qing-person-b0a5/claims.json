@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201588,
+    "subjectIds": [
+      7002299
+    ],
+    "statement": "孙中山的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301396,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "孙中山的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

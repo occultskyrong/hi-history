@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100968,
+    "personId": 7001451,
+    "personSlug": "kou-zhun",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入仕与升迁",
+    "dateLabel": "980年",
+    "temporal": {
+      "start": {
+        "year": 980,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "由地方官进入中央，参与边防和财政议论。",
+        "claimIds": [
+          8201110
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100969,
+    "personId": 7001451,
+    "personSlug": "kou-zhun",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "澶州危机",
+    "dateLabel": "1004年",
+    "temporal": {
+      "start": {
+        "year": 1004,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "主张真宗亲临前线，参与和战决策。",
+        "claimIds": [
+          8201111
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100970,
+    "personId": 7001451,
+    "personSlug": "kou-zhun",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "数度起落",
+    "dateLabel": "1005年",
+    "temporal": {
+      "start": {
+        "year": 1005,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "盟后政治生涯反复，晚年被贬。",
+        "claimIds": [
+          8201112
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

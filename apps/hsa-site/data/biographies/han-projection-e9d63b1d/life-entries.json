@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100877,
+    "personId": 7000510,
+    "personSlug": "han-projection-e9d63b1d",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "孙策遇刺后孙权继统江东",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "200年，孙策出猎时遇许贡旧客袭击，受伤后去世。临终前，孙策命张昭等辅佐孙权；孙权继统孙策部众，以讨虏将军领会稽太守，张昭、周瑜共同辅政。",
+        "claimIds": [
+          8201015
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100878,
+    "personId": 7000510,
+    "personSlug": "han-projection-e9d63b1d",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "周瑜病逝并举荐鲁肃",
+    "dateLabel": "210年",
+    "temporal": {
+      "start": {
+        "year": 210,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "210年，周瑜在巴丘病逝，年三十六。周瑜临终向孙权推荐鲁肃接替其军政职任，孙权为周瑜举哀。鲁肃随后接管周瑜所领部众。",
+        "claimIds": [
+          8201016
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100879,
+    "personId": 7000510,
+    "personSlug": "han-projection-e9d63b1d",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "鲁肃与关羽会谈荆州归属",
+    "dateLabel": "215年",
+    "temporal": {
+      "start": {
+        "year": 215,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "215年，孙权命鲁肃与关羽会面商议荆州归属。双方军队相隔百步驻扎，鲁肃要求各自只带单刀相会；会面中鲁肃责问关羽，关羽以军国事务作答。",
+        "claimIds": [
+          8201017
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

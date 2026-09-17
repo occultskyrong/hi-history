@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101831,
+    "personId": 7001085,
+    "personSlug": "xu-jingye",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "功臣后裔",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "承继李勣家族政治声望，具体任职需核对。",
+        "claimIds": [
+          8202027
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101832,
+    "personId": 7001085,
+    "personSlug": "xu-jingye",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "扬州起兵",
+    "dateLabel": "684年",
+    "temporal": {
+      "start": {
+        "year": 684,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以恢复唐室为名聚众并发布檄文。",
+        "claimIds": [
+          8202028
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101833,
+    "personId": 7001085,
+    "personSlug": "xu-jingye",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "败亡",
+    "dateLabel": "684年",
+    "temporal": {
+      "start": {
+        "year": 684,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐军平叛后败走，起兵集团瓦解。",
+        "claimIds": [
+          8202029
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

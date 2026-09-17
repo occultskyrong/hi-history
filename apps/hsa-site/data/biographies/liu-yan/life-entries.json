@@ -1,0 +1,404 @@
+[
+  {
+    "id": 8101261,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "出身岭南军镇家族",
+    "dateLabel": "唐昭宗龙纪元年（889年）",
+    "temporal": {
+      "start": {
+        "year": 889,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《新五代史》卷六十五《南汉世家》及站存生卒资料记刘龑生年889、卒942；本轮依史传与站存资料定位，未独立换算原始纪年。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘龑祖籍蔡州上蔡，其家族自祖父刘安仁起经营岭南。父刘谦在唐末任封州刺史、贺江镇遏使，据有岭表；兄刘隐继掌清海军，受封南平王。刘龑为刘谦第三子，生于889年。",
+        "claimIds": [
+          8201422
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101262,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "随兄刘隐经营清海军",
+    "dateLabel": "约唐末（889—911年），本传未系年",
+    "temporal": {
+      "start": {
+        "year": 889,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 911,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101261
+    ],
+    "paragraphs": [
+      {
+        "text": "刘龑早年随兄长刘隐经营岭南军政。刘隐助唐平定割据、保据广州，被任为清海军节度使；刘龑参预其幕府事务，积累岭南根基。",
+        "claimIds": [
+          8201423
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：本传未系年；依刘隐保据广州、任清海军节度使（约889年）至卒（911年）推定区间。"
+  },
+  {
+    "id": 8101263,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "继兄刘隐掌岭南",
+    "dateLabel": "后梁乾化元年（911年）",
+    "temporal": {
+      "start": {
+        "year": 911,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101262
+    ],
+    "paragraphs": [
+      {
+        "text": "911年，刘隐去世，刘龑（时名刘岩）继领清海军节度使，接管广州与岭南军政，成为岭南的实际统治者。",
+        "claimIds": [
+          8201424
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101264,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "番禺称帝，建国大越",
+    "dateLabel": "后梁贞明三年（917年）",
+    "temporal": {
+      "start": {
+        "year": 917,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101263
+    ],
+    "paragraphs": [
+      {
+        "text": "917年，刘岩在广州番禺即皇帝位，国号大越，改元乾亨；设置百官、建立三庙，以广州为兴王府，并追尊祖父刘安仁、父刘谦与兄刘隐。",
+        "claimIds": [
+          8201425
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101265,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "改国号汉",
+    "dateLabel": "乾亨二年（918年）",
+    "temporal": {
+      "start": {
+        "year": 918,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101264
+    ],
+    "paragraphs": [
+      {
+        "text": "918年，刘岩改国号为汉（，沿用乾亨年号。",
+        "claimIds": [
+          8201426
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101266,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "屡更名，终名龑",
+    "dateLabel": "约乾亨九年至大有初（925—928年），具体年份不详",
+    "temporal": {
+      "start": {
+        "year": 925,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 928,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101265
+    ],
+    "paragraphs": [
+      {
+        "text": "刘龑曾多次改名，先后名岩、龚，最终自造“龑”字为名，取。其在位期间改元乾亨、白龙、大有。",
+        "claimIds": [
+          8201427,
+          8201428
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：本传未系年；依其在位改元乾亨、白龙、大有，取乾亨九年（925年）至大有初（928年）为区间。"
+  },
+  {
+    "id": 8101267,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "经营南海贸易",
+    "dateLabel": "在位期间（917—942年）",
+    "temporal": {
+      "start": {
+        "year": 917,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 942,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101265
+    ],
+    "paragraphs": [
+      {
+        "text": "刘龑重视海上贸易，招徕大食、诃陵、占城等南海诸国商舶至广州互市，以珍珠、犀象、香料等珍宝充实府库，广州成为岭南通商要港。",
+        "claimIds": [
+          8201429
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：本传记其在位期间经营南海贸易，未逐条系年；取南汉建国（917年）至其卒（942年）为区间。"
+  },
+  {
+    "id": 8101268,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "daily-life",
+    "title": "营建玉堂珠殿",
+    "dateLabel": "在位期间（917—942年）",
+    "temporal": {
+      "start": {
+        "year": 917,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 942,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘龑在兴王府大建宫殿，以珍珠、琥珀、玳瑁装饰玉堂珠殿。",
+        "claimIds": [
+          8201430
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：本传记其在位期间营建宫殿，未系年；取917—942年为区间。"
+  },
+  {
+    "id": 8101269,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "用法严酷",
+    "dateLabel": "在位期间（917—942年）",
+    "temporal": {
+      "start": {
+        "year": 917,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 942,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘龑治岭南用法严酷，设灌鼻、割舌、支解及汤镬、铁床等酷刑，以威刑慑服境内。",
+        "claimIds": [
+          8201431
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：本传记其在位期间用法严酷，未系年；取917—942年为区间。"
+  },
+  {
+    "id": 8101270,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "大有十五年卒，子玢继",
+    "dateLabel": "南汉大有十五年（942年）",
+    "temporal": {
+      "start": {
+        "year": 942,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101269,
+      8101267
+    ],
+    "paragraphs": [
+      {
+        "text": "942年，刘龑去世，庙号高祖；其子刘玢（弘度）继位，是为南汉殇帝。",
+        "claimIds": [
+          8201432
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101271,
+    "personId": 7001331,
+    "personSlug": "liu-yan",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "史书评价与后世形象",
+    "dateLabel": "身后记载，未系年",
+    "temporal": {
+      "start": {
+        "year": 1053,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101270
+    ],
+    "paragraphs": [
+      {
+        "text": "，记其据岭南立国、通海贸而用法酷；。后世多以岭南割据之主、海贸之君视之。",
+        "claimIds": [
+          8201433
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：条目所述为《新五代史》《十国春秋》等后世评述，非事件系年；依《新五代史》成书（北宋嘉祐五年，1053年）推定。"
+  }
+]

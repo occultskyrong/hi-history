@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101223,
+    "personId": 7001351,
+    "personSlug": "liu-jiyuan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与养子",
+    "dateLabel": "950年",
+    "temporal": {
+      "start": {
+        "year": 950,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "进入继承序列。",
+        "claimIds": [
+          8201381
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101224,
+    "personId": 7001351,
+    "personSlug": "liu-jiyuan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "北汉国主",
+    "dateLabel": "968年",
+    "temporal": {
+      "start": {
+        "year": 968,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "依托太原和辽援维持。",
+        "claimIds": [
+          8201382
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101225,
+    "personId": 7001351,
+    "personSlug": "liu-jiyuan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "降宋",
+    "dateLabel": "979年",
+    "temporal": {
+      "start": {
+        "year": 979,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "北汉灭亡后受宋安置。",
+        "claimIds": [
+          8201383
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

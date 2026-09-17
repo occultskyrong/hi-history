@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100854,
+    "personId": 7000488,
+    "personSlug": "han-person-d593",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "进入“司马迁继任太史令”",
+    "dateLabel": "110年",
+    "temporal": {
+      "start": {
+        "year": 110,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元封年间，司马谈去世，司马迁依父亲遗命继任太史令，掌管天文、历法和国家典籍。他利用任官、出使所见及宫廷藏书，继续搜集和整理历史材料。",
+        "claimIds": [
+          8200992
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

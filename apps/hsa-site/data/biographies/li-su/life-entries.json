@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101080,
+    "personId": 7001100,
+    "personSlug": "li-su",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "将门成长",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "作为李晟之子进入军政体系。",
+        "claimIds": [
+          8201229
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101081,
+    "personId": 7001100,
+    "personSlug": "li-su",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "淮西战事",
+    "dateLabel": "817年",
+    "temporal": {
+      "start": {
+        "year": 817,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "利用降将情报和天气夜袭蔡州。",
+        "claimIds": [
+          8201230
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101082,
+    "personId": 7001100,
+    "personSlug": "li-su",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "战后任职",
+    "dateLabel": "819年",
+    "temporal": {
+      "start": {
+        "year": 819,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "因平淮西功受任，继续在藩镇体系中任职。",
+        "claimIds": [
+          8201231
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

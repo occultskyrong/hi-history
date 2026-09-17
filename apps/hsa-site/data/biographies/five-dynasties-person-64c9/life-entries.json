@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100755,
+    "personId": 7001390,
+    "personSlug": "five-dynasties-person-64c9",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "唐昭宗的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐昭宗",
+        "claimIds": [
+          8200893
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

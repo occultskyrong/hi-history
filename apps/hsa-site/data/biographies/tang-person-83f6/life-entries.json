@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101662,
+    "personId": 7001301,
+    "personSlug": "tang-person-83f6",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "张巡守睢阳",
+    "dateLabel": "757年",
+    "temporal": {
+      "start": {
+        "year": 757,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "张巡守睢阳，与叛军交战四百余次，屏障江淮。",
+        "claimIds": [
+          8201840
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

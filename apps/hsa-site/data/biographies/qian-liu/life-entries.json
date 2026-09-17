@@ -1,0 +1,336 @@
+[
+  {
+    "id": 8101377,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "生于杭州临安",
+    "dateLabel": "852年（据本传生年，具体月日无考）",
+    "temporal": {
+      "start": {
+        "year": 852,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "本传生卒作“852—932”，生年系于唐大中六年；具体月日无考，不换算。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "钱镠，杭州临安人，生于852年。",
+        "claimIds": [
+          8201547,
+          8201548
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101378,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "乡兵起家，参加两浙战争",
+    "dateLabel": "852—887年（据本传“乡兵起家”阶段，非精确任免年份）",
+    "temporal": {
+      "start": {
+        "year": 852,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 887,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "本传lifeStages以852—887为“乡兵起家，参加两浙战争”阶段；起讫为阶段序号，非精确年份。",
+    "afterEntryIds": [
+      8101377
+    ],
+    "paragraphs": [
+      {
+        "text": "唐末两浙战乱，钱镠以乡兵起家，参与地方战事，逐步积累兵权。",
+        "claimIds": [
+          8201549
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101379,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "控制两浙，获节度使与王爵",
+    "dateLabel": "887—907年（据本传“控制两浙”阶段，非精确任免年份）",
+    "temporal": {
+      "start": {
+        "year": 887,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 907,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "本传lifeStages以887—907为“控制两浙，获节度使和王爵”阶段；节度使与王爵具体受封年份未逐项核定。",
+    "afterEntryIds": [
+      8101378
+    ],
+    "paragraphs": [
+      {
+        "text": "钱镠在887—907年间逐步控制两浙，获任节度使并受封王爵，奠定吴越根基。",
+        "claimIds": [
+          8201550
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101380,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "受封吴越王",
+    "dateLabel": "907年（后梁开平元年）",
+    "temporal": {
+      "start": {
+        "year": 907,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "后梁开平元年（907）朱温代唐建后梁，封钱镠为吴越王；见《新五代史》卷六七《吴越世家》。封王具体月日无考。",
+    "afterEntryIds": [
+      8101379
+    ],
+    "paragraphs": [
+      {
+        "text": "907年，朱温代唐建立后梁，钱镠受中原王朝册封为吴越王。",
+        "claimIds": [
+          8201551
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101381,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "立元帅府，改由海道入贡",
+    "dateLabel": "918年（后梁贞明四年）",
+    "temporal": {
+      "start": {
+        "year": 918,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101380
+    ],
+    "paragraphs": [
+      {
+        "text": "918年，钱镠在吴越初立元帅府，设置官属。",
+        "claimIds": [
+          8201552
+        ]
+      },
+      {
+        "text": "吴军攻取虔州后，吴越原经虔州入贡中原的道路受阻，钱镠改由海道经登、莱二州抵达大梁入贡。",
+        "claimIds": [
+          8201553
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101382,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "经营水利、海贸与外交",
+    "dateLabel": "907—932年（吴越王任内，据本传阶段概括）",
+    "temporal": {
+      "start": {
+        "year": 907,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 932,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "本传lifeStages以907—932为“吴越王，经营水利、海贸与外交”阶段；具体工程与贸易条目未逐项核定。",
+    "afterEntryIds": [
+      8101381
+    ],
+    "paragraphs": [
+      {
+        "text": "钱镠在吴越王任内，经营境内水利、发展海外贸易，并维持对中原王朝的称臣朝贡外交。",
+        "claimIds": [
+          8201554
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101383,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "social",
+    "title": "被后唐指为安重诲离间对象",
+    "dateLabel": "后唐长兴二年（931年）前后",
+    "temporal": {
+      "start": {
+        "year": 931,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《新五代史》安重诲传叙李嗣源诏称安重诲离间孟知祥、董璋、钱镠，事在安重诲被诛之岁（931）。",
+    "afterEntryIds": [
+      8101380
+    ],
+    "paragraphs": [
+      {
+        "text": "后唐明宗李嗣源下诏，称枢密使安重诲离间孟知祥、董璋与钱镠；钱镠作为吴越之主，被中原朝廷列为安重诲构衅的对象之一。",
+        "claimIds": [
+          8201555
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101384,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "钱镠去世",
+    "dateLabel": "932年（后唐长兴三年）",
+    "temporal": {
+      "start": {
+        "year": 932,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "本传生卒作“852—932”，卒于932年；具体月日无考。",
+    "afterEntryIds": [
+      8101383
+    ],
+    "paragraphs": [
+      {
+        "text": "钱镠于932年去世，结束对吴越的统治。",
+        "claimIds": [
+          8201556
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101385,
+    "personId": 7001332,
+    "personSlug": "qian-liu",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "谥武肃王",
+    "dateLabel": "去世后（具体年份无考）",
+    "temporal": {
+      "start": {
+        "year": 932,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101384
+    ],
+    "paragraphs": [
+      {
+        "text": "钱镠去世后，获谥武肃王，后世称吴越武肃王。",
+        "claimIds": [
+          8201557
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "A级：钱镠卒于后唐长兴三年（932年）；谥武肃王在其后，同年。"
+  }
+]

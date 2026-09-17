@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101598,
+    "personId": 7001722,
+    "personSlug": "song-person-c1ed",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "苏轼的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "苏轼",
+        "claimIds": [
+          8201776
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

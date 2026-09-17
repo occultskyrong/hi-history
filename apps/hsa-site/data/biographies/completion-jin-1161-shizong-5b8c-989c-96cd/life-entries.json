@@ -1,6 +1,6 @@
 [
   {
-    "id": 8100313,
+    "id": 8100037,
     "personId": 7001819,
     "personSlug": "completion-jin-1161-shizong-5b8c-989c-96cd",
     "scope": "lifetime",
@@ -25,8 +25,8 @@
       {
         "text": "完颜雍，女真名乌禄，为金太祖完颜阿骨打之孙、睿宗完颜宗辅（宗尧）之子。海陵王完颜亮大举南侵宋朝期间，完颜雍以东京留守镇守辽阳。",
         "claimIds": [
-          8200316,
-          8200317
+          8200067,
+          8200068
         ]
       }
     ],
@@ -34,7 +34,7 @@
     "relatedSubEventIds": []
   },
   {
-    "id": 8100314,
+    "id": 8100038,
     "personId": 7001819,
     "personSlug": "completion-jin-1161-shizong-5b8c-989c-96cd",
     "scope": "lifetime",
@@ -55,13 +55,13 @@
     },
     "temporalBasis": "《金史》卷六·本纪第六·世宗上载其于大定元年即位于辽阳、改元大定。",
     "afterEntryIds": [
-      8100313
+      8100037
     ],
     "paragraphs": [
       {
         "text": "大定元年（1161年），完颜雍在辽阳被宗室、女真贵族与地方军队拥立为帝，改元大定。",
         "claimIds": [
-          8200318
+          8200069
         ]
       }
     ],
@@ -71,7 +71,7 @@
     "relatedSubEventIds": []
   },
   {
-    "id": 8100315,
+    "id": 8100039,
     "personId": 7001819,
     "personSlug": "completion-jin-1161-shizong-5b8c-989c-96cd",
     "scope": "lifetime",
@@ -92,19 +92,19 @@
     },
     "temporalBasis": "《金史》海陵本纪载大定元年海陵在瓜洲被部将所杀，世宗本纪叙其随后入中都即位。",
     "afterEntryIds": [
-      8100314
+      8100038
     ],
     "paragraphs": [
       {
         "text": "海陵王完颜亮在瓜洲被其部将杀死，南侵军心动摇。",
         "claimIds": [
-          8200319
+          8200070
         ]
       },
       {
         "text": "完颜亮死后，完颜雍进入中都即位，转向休养与稳定统治。",
         "claimIds": [
-          8200320
+          8200071
         ]
       }
     ],
@@ -114,7 +114,7 @@
     "relatedSubEventIds": []
   },
   {
-    "id": 8100316,
+    "id": 8100040,
     "personId": 7001819,
     "personSlug": "completion-jin-1161-shizong-5b8c-989c-96cd",
     "scope": "lifetime",
@@ -140,13 +140,13 @@
     },
     "temporalBasis": "《金史》世宗本纪纪年自大定元年至大定二十九年，凡二十九年。",
     "afterEntryIds": [
-      8100315
+      8100039
     ],
     "paragraphs": [
       {
         "text": "金世宗在位自大定元年至大定二十九年（1161—1189），凡二十九年，推行休养生息、整顿吏治，史称大定之治。",
         "claimIds": [
-          8200321
+          8200072
         ]
       }
     ],
@@ -154,7 +154,7 @@
     "relatedSubEventIds": []
   },
   {
-    "id": 8100317,
+    "id": 8100041,
     "personId": 7001819,
     "personSlug": "completion-jin-1161-shizong-5b8c-989c-96cd",
     "scope": "lifetime",
@@ -175,19 +175,19 @@
     },
     "temporalBasis": "《金史》卷八·本纪第八·世宗下载其于大定二十九年崩。",
     "afterEntryIds": [
-      8100316
+      8100040
     ],
     "paragraphs": [
       {
         "text": "金世宗于大定二十九年（1189年）去世。",
         "claimIds": [
-          8200322
+          8200073
         ]
       },
       {
         "text": "其庙号世宗，谥号仁孝皇帝。",
         "claimIds": [
-          8200323
+          8200074
         ]
       }
     ],
@@ -195,7 +195,7 @@
     "relatedSubEventIds": []
   },
   {
-    "id": 8100318,
+    "id": 8100042,
     "personId": 7001819,
     "personSlug": "completion-jin-1161-shizong-5b8c-989c-96cd",
     "scope": "posthumous",
@@ -216,13 +216,13 @@
     },
     "temporalBasis": "《金史》章宗本纪叙世宗崩后皇太孙完颜璟即位。",
     "afterEntryIds": [
-      8100317
+      8100041
     ],
     "paragraphs": [
       {
         "text": "金世宗去世后，皇太孙完颜璟（金章宗）继位。",
         "claimIds": [
-          8200324
+          8200075
         ]
       }
     ],

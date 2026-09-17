@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101116,
+    "personId": 7001109,
+    "personSlug": "li-zhu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与继承",
+    "dateLabel": "892年",
+    "temporal": {
+      "start": {
+        "year": 892,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在昭宗晚年宫廷中成长，具体早年材料有限。",
+        "claimIds": [
+          8201274
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101117,
+    "personId": 7001109,
+    "personSlug": "li-zhu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "受控即位",
+    "dateLabel": "904年",
+    "temporal": {
+      "start": {
+        "year": 904,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朱温控制洛阳后扶立为帝，皇帝自主性有限。",
+        "claimIds": [
+          8201275
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101118,
+    "personId": 7001109,
+    "personSlug": "li-zhu",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "禅让与退位",
+    "dateLabel": "907年",
+    "temporal": {
+      "start": {
+        "year": 907,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "把帝位让给朱温，唐亡后被迁置并去世。",
+        "claimIds": [
+          8201276
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

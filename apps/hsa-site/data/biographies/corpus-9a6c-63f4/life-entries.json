@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100639,
+    "personId": 7000333,
+    "personSlug": "corpus-9a6c-63f4",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“马援平定交趾征氏姐妹起事”",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建武十九年，交趾征侧、征贰起事后控制郡县，东汉在岭南的官吏和交通受阻；光武帝命伏波将军马援统兵南下，并令其处理军队、舟楫与炎热湿地中的行军；马援进入交趾后先整合沿途归附者，避免各郡分别应战；汉军在浪泊等地同征氏军交锋，逐步夺回城邑；征侧、征贰战败后被杀，起事军的指挥中心瓦解；马援继续南进至九真，追击尚未降服的部众；他在平乱后恢复郡县官吏和道路水运，使岭南重新能接收朝廷文书与赋役；",
+        "claimIds": [
+          8200749
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100640,
+    "personId": 7000333,
+    "personSlug": "corpus-9a6c-63f4",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "故事线当前终点：马援进军武陵并病卒壶头",
+    "dateLabel": "202年",
+    "temporal": {
+      "start": {
+        "year": 202,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "公元49年，马援率马武、耿舒等进攻武陵地区起事部众。军至下雋后，马援选择水险路近的壶头道，部队在河岸筑营；暑热疫病流行，马援病卒。",
+        "claimIds": [
+          8200750
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

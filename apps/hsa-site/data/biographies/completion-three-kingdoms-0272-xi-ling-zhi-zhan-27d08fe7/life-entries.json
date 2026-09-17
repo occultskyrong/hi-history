@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100127,
+    "personId": 7000680,
+    "personSlug": "completion-three-kingdoms-0272-xi-ling-zhi-zhan-27d08fe7",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"西陵之战与陆抗守城\"",
+    "dateLabel": "272年",
+    "temporal": {
+      "start": {
+        "year": 272,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "272年，吴西陵督步阐据城降晋；晋遣荆州刺史杨肇率步骑三万救阐，车骑将军羊祜率步骑五万攻江陵，巴东监军徐胤率水军攻建平，以救阐。吴陆抗乃令公安督孙遵循南岸御羊祜，水军督留虑拒徐胤，自将大军对杨肇。西陵城处下流，抗敕军营更筑严围，自赤溪至故市，内以围阐，外以御晋兵，昼夜催切，如敌已至，众甚苦之；诸将谏",
+        "claimIds": [
+          8200161
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100128,
+    "personId": 7000680,
+    "personSlug": "completion-three-kingdoms-0272-xi-ling-zhi-zhan-27d08fe7",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "留虑的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200162
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

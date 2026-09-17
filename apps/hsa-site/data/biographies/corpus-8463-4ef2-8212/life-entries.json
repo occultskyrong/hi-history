@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100326,
+    "personId": 7000428,
+    "personSlug": "corpus-8463-4ef2-8212",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入“汉武帝策问贤良董仲舒入对”",
+    "dateLabel": "140年",
+    "temporal": {
+      "start": {
+        "year": 140,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "前140年，武帝诏举贤良文学并亲自策问。董仲舒以，随后受任江都相；丞相卫绾又奏请罢黜研习申不害、韩非、苏秦、张仪之言者。",
+        "claimIds": [
+          8200388
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100327,
+    "personId": 7000428,
+    "personSlug": "corpus-8463-4ef2-8212",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "故事线当前终点：董仲舒应诏对策",
+    "dateLabel": "134年",
+    "temporal": {
+      "start": {
+        "year": 134,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元光初年，武帝诏举贤良文学，董仲舒连续回答有关天人关系、君主政事、教化和制度的问题。现存，后世合称“天人三策”。",
+        "claimIds": [
+          8200389
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

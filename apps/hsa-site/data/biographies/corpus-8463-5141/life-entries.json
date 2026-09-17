@@ -1,0 +1,37 @@
+[
+  {
+    "id": 8100328,
+    "personId": 7000562,
+    "personSlug": "corpus-8463-5141",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "获荐于北伐出师表",
+    "dateLabel": "蜀汉建兴五年（227年）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "董允在宫中任侍郎时，于建兴五年被诸葛亮上表推荐。表中将其与郭攸之、费祎并称，评以良实忠纯，凡宫中事务均应咨询后再施行。",
+        "claimIds": [
+          8200390
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial"
+    ],
+    "relatedSubEventIds": []
+  }
+]

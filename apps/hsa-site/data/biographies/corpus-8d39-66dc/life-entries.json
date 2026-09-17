@@ -1,0 +1,337 @@
+[
+  {
+    "id": 8100397,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "从曹真讨酒泉张进",
+    "dateLabel": "黄初元年（220年）或稍后；《曹真传》系于黄初三年前",
+    "temporal": {
+      "start": {
+        "year": 220,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "文帝即王位后，张进等人在酒泉反叛。镇西将军曹真派遣费曜率军讨伐，击破叛军，斩杀了张进等人。",
+        "claimIds": [
+          8200464,
+          8200465
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc",
+    "temporalBasis": "B级：《曹真传》载此事在文帝即位后、黄初三年曹真还京都之前；文帝即王位在建安二十五年（220年），推定于此或稍后。"
+  },
+  {
+    "id": 8100398,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "从张既讨凉州卢水胡",
+    "dateLabel": "黄初二年（221年）",
+    "temporal": {
+      "start": {
+        "year": 221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100397
+    ],
+    "paragraphs": [
+      {
+        "text": "凉州卢水胡治元多等反叛，河西大扰。魏文帝以张既为凉州刺史，遣护军夏侯儒与将军费曜等领兵继其后。张既率军进至武威，占据姑臧，费曜的接应部队随后抵达，而夏侯儒等还未到达。十一月，张既打败叛胡。",
+        "claimIds": [
+          8200466,
+          8200467
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc"
+  },
+  {
+    "id": 8100399,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "拒诸葛亮于陈仓",
+    "dateLabel": "太和二年（228年）十二月",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": 12,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100398
+    ],
+    "paragraphs": [
+      {
+        "text": "蜀汉丞相诸葛亮出兵散关，围攻陈仓。大将军曹真派遣将军费曜等率军前往抵御。蜀军因粮尽退兵。",
+        "claimIds": [
+          8200468
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc"
+  },
+  {
+    "id": 8100400,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "任后将军",
+    "dateLabel": "太和四年（230年）之前",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 230,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100399
+    ],
+    "paragraphs": [
+      {
+        "text": "费曜官至后将军。",
+        "claimIds": [
+          8200469
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc",
+    "temporalBasis": "B级：《晋书·宣帝纪》于太和四年（230年）阳谿之战已称费曜为后将军，推定其任后将军在太和二年至太和四年之间。"
+  },
+  {
+    "id": 8100401,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "阳谿之战被魏延、吴懿击破",
+    "dateLabel": "太和四年（230年）",
+    "temporal": {
+      "start": {
+        "year": 230,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100400
+    ],
+    "paragraphs": [
+      {
+        "text": "蜀汉关中都督吴懿与镇北将军、领丞相司马、凉州刺史魏延奉命引军西入羌中，攻击曹魏凉州地区。时为后将军的费曜与雍州刺史郭淮在阳谿一带遭遇蜀军，两军会战，魏军大败。",
+        "claimIds": [
+          8200470,
+          8200471
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc"
+  },
+  {
+    "id": 8100402,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "从司马懿抵御诸葛亮北伐",
+    "dateLabel": "太和五年（231年）二月",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100401
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮率诸军北伐，包围祁山。大司马曹真有疾，魏明帝命大将军司马懿西屯长安，都督雍、凉二州诸军事，督车骑将军张郃、后将军费曜、征蜀护军戴陵、雍州刺史郭淮等抵御蜀军。",
+        "claimIds": [
+          8200472,
+          8200473
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000427
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc"
+  },
+  {
+    "id": 8100403,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "守上邽时被诸葛亮击破",
+    "dateLabel": "太和五年（231年）三月",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 3,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100402
+    ],
+    "paragraphs": [
+      {
+        "text": "司马懿派费曜、戴陵留精兵四千守上邽，其余兵马向西救援祁山。诸葛亮分兵继续围攻祁山，亲自率军到上邽迎战。郭淮、费曜等截击诸葛亮，被诸葛亮击破，蜀军趁机割取了上邽附近的麦田。",
+        "claimIds": [
+          8200474,
+          8200475,
+          8200476
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000427
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc"
+  },
+  {
+    "id": 8100404,
+    "personId": 7000573,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "鹵城追击与木门之败",
+    "dateLabel": "太和五年（231年）五月至六月",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": {
+        "year": 231,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100403
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮从上邽以东引军后退，司马懿率军追至卤城。五月，魏军在诸将请战压力下出击，诸葛亮派魏延、高翔、吴班迎战，魏军大败。六月，诸葛亮因粮尽退军，司马懿令张郃追击至木门，张郃在蜀军伏弩中箭战死。",
+        "claimIds": [
+          8200477,
+          8200478
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000427
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc"
+  },
+  {
+    "id": 8100405,
+    "personId": 7000573,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "去职与事迹不详",
+    "dateLabel": "太和五年（231年）之后事迹失载",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100404
+    ],
+    "paragraphs": [
+      {
+        "text": "太和五年（231年）上邽之战后，史书中不再有费曜事迹的记载，其此后仕历与去世时间均不详。",
+        "claimIds": [
+          8200479
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-8d39-66dc",
+    "temporalBasis": "B级：据《三国志》《晋书》《资治通鉴》检索，费曜于太和五年后无任何记载，其去职与卒年均无法定年，仅可推定在此后。"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101683,
+    "personId": 7001321,
+    "personSlug": "tang-person-f87e",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "高骈镇淮南",
+    "dateLabel": "875年",
+    "temporal": {
+      "start": {
+        "year": 875,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "高骈以镇海节度使移镇淮南，抵御黄巢。",
+        "claimIds": [
+          8201861
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

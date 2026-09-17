@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102016,
+    "personId": 7001939,
+    "personSlug": "zhu-qizhen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "正统在位",
+    "dateLabel": "1435年",
+    "temporal": {
+      "start": {
+        "year": 1435,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "亲征瓦剌前长期由内廷辅政。",
+        "claimIds": [
+          8202226
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102017,
+    "personId": 7001939,
+    "personSlug": "zhu-qizhen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "被俘归还",
+    "dateLabel": "1449年",
+    "temporal": {
+      "start": {
+        "year": 1449,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "土木后被俘，次年归国。",
+        "claimIds": [
+          8202227
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102018,
+    "personId": 7001939,
+    "personSlug": "zhu-qizhen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "天顺复辟",
+    "dateLabel": "1457年",
+    "temporal": {
+      "start": {
+        "year": 1457,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "夺门后再即位。",
+        "claimIds": [
+          8202228
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

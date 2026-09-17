@@ -1,0 +1,80 @@
+[
+  {
+    "id": 8202255,
+    "subjectIds": [
+      7001874
+    ],
+    "statement": "朱元璋：起兵与建国（1328—1368。由濠州起兵，控制江南并在应天即位。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301999,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "朱元璋：起兵与建国（1328—1368。由濠州起兵，控制江南并在应天即位。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202256,
+    "subjectIds": [
+      7001874
+    ],
+    "statement": "朱元璋：统一与建制（1368—1380。推进北伐、接收州县和官制调整。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8302000,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "朱元璋：统一与建制（1368—1380。推进北伐、接收州县和官制调整。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202257,
+    "subjectIds": [
+      7001874
+    ],
+    "statement": "朱元璋：集权与继承（1380—1398。废相并安排皇位继承。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8302001,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "朱元璋：集权与继承（1380—1398。废相并安排皇位继承。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

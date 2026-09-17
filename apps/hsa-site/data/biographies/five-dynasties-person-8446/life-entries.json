@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100765,
+    "personId": 7001386,
+    "personSlug": "five-dynasties-person-8446",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位",
+    "dateLabel": "937年",
+    "temporal": {
+      "start": {
+        "year": 937,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李璟为南唐中主，对后周称臣。",
+        "claimIds": [
+          8200903
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

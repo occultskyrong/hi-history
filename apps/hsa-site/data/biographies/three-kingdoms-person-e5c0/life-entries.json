@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101711,
+    "personId": 7000519,
+    "personSlug": "three-kingdoms-person-e5c0",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "刘备取荆南四郡并驻公安",
+    "dateLabel": "209年",
+    "temporal": {
+      "start": {
+        "year": 209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "209年，刘备表刘琦为荆州刺史后，南下攻取武陵、长沙、桂阳、零陵四郡。刘琦去世后，荆州部众推刘备为荆州牧，刘备驻公安，并向孙权请求统督荆州。",
+        "claimIds": [
+          8201889
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

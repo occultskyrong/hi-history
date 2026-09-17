@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100245,
+    "personId": 7001836,
+    "personSlug": "corpus-79fb-524c-84b2-963f",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "三峰山之战金军主力覆败",
+    "dateLabel": "1232年",
+    "temporal": {
+      "start": {
+        "year": 1232,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "金哀宗从南京开封调集援军，完颜合达、移剌蒲阿率军北上迎击蒙古；拖雷军利用严寒、雪地和连续袭扰消耗金军，金军在三峰山附近被迫展开疲惫的决战；金军主力崩溃后，蒙古军重新包围南京，金朝失去在河南组织大规模野战的能力。",
+        "claimIds": [
+          8200305
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

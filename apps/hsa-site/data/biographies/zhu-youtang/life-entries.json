@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102040,
+    "personId": 7001942,
+    "personSlug": "zhu-youtang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "皇子与太子",
+    "dateLabel": "1470年",
+    "temporal": {
+      "start": {
+        "year": 1470,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在宫廷中成长并继承皇位。",
+        "claimIds": [
+          8202252
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102041,
+    "personId": 7001942,
+    "personSlug": "zhu-youtang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位",
+    "dateLabel": "1488年",
+    "temporal": {
+      "start": {
+        "year": 1488,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "改元弘治。",
+        "claimIds": [
+          8202253
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102042,
+    "personId": 7001942,
+    "personSlug": "zhu-youtang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "弘治治理",
+    "dateLabel": "1488年",
+    "temporal": {
+      "start": {
+        "year": 1488,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "调整内廷和官僚任用。",
+        "claimIds": [
+          8202254
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100852,
+    "personId": 7000483,
+    "personSlug": "han-person-a2b3",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "进入“山阳王刘荆谋反案发而徙封”",
+    "dateLabel": "101年",
+    "temporal": {
+      "start": {
+        "year": 101,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建武末年，山阳王刘荆被控以匿名书信煽动东海王刘彊起兵。案件交有司审理后，官员请求处死刘荆；光武帝没有批准死刑，把他改封为广陵王。",
+        "claimIds": [
+          8200990
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

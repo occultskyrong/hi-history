@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101828,
+    "personId": 7001071,
+    "personSlug": "xiao-xian",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "据江陵建立梁政权",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以江陵为中心，控制荆州、长江中游及部分岭南地区。",
+        "claimIds": [
+          8202024
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101829,
+    "personId": 7001071,
+    "personSlug": "xiao-xian",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "江陵开城投降",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐军由夔州顺江而下，外地援军未及到达，萧铣最终开城投降。",
+        "claimIds": [
+          8202025
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101830,
+    "personId": 7001071,
+    "personSlug": "xiao-xian",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "降后结局待补",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "现有条目支持建国与投降两个节点；投降动机、押送和最终结局不在当前证据范围内。",
+        "claimIds": [
+          8202026
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

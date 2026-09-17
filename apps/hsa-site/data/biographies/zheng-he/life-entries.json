@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101994,
+    "personId": 7001937,
+    "personSlug": "zheng-he",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入宫与任用",
+    "dateLabel": "1371年",
+    "temporal": {
+      "start": {
+        "year": 1371,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "入宫后受燕王朱棣信任。",
+        "claimIds": [
+          8202204
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101995,
+    "personId": 7001937,
+    "personSlug": "zheng-he",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "多次下西洋",
+    "dateLabel": "1405年",
+    "temporal": {
+      "start": {
+        "year": 1405,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "组织多次远洋使团。",
+        "claimIds": [
+          8202205
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101996,
+    "personId": 7001937,
+    "personSlug": "zheng-he",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "末次航行",
+    "dateLabel": "1430年",
+    "temporal": {
+      "start": {
+        "year": 1430,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "宣德朝再出使，返程前后去世。",
+        "claimIds": [
+          8202206
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

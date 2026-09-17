@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101542,
+    "personId": 7001684,
+    "personSlug": "song-person-55f4",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "虞允文的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "虞允文",
+        "claimIds": [
+          8201720
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

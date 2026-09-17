@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101952,
+    "personId": 7001580,
+    "personSlug": "zhang-jun",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入仕与靖康勤王",
+    "dateLabel": "1097年",
+    "temporal": {
+      "start": {
+        "year": 1097,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "进士入仕，靖康初参与中央政务，北宋覆亡后赴高宗行在。",
+        "claimIds": [
+          8202162
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101953,
+    "personId": 7001580,
+    "personSlug": "zhang-jun",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "建炎军政与政治起落",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "参与江淮、陕西与行在军政，多次因和战与将领问题被罢黜。",
+        "claimIds": [
+          8202163
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101954,
+    "personId": 7001580,
+    "personSlug": "zhang-jun",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "孝宗朝北伐",
+    "dateLabel": "1162年",
+    "temporal": {
+      "start": {
+        "year": 1162,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "复出任枢密、都督江淮军马，主持隆兴北伐，符离失利后罢职。",
+        "claimIds": [
+          8202164
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

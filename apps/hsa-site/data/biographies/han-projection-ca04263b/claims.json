@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8201012,
+    "subjectIds": [
+      7000533
+    ],
+    "statement": "杨修：曹丕被立为魏太子（建安二十二年（217年）。217年，曹操立曹丕为魏太子。曹丕此前任五官中郎将，与曹植之间已有宾客、文学之士分别依附的局面；册立后，魏国继承人确定为曹丕。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300876,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "杨修：曹丕被立为魏太子（建安二十二年（217年）。217年，曹操立曹丕为魏太子。曹丕此前任五官中郎将，与曹植之间已有宾客、文学之士分别依附的局面；册立后，魏国继承人确定为曹丕。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201013,
+    "subjectIds": [
+      7000533
+    ],
+    "statement": "杨修：杨修被曹操处死（建安二十四年（219年）。219年，曹操以杨修泄露教令、私下交结诸侯为由，将杨修收捕并处死。杨修之父杨彪因而受到牵连，后来获准免罪。此事发生在曹操从汉中还师以后。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300877,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "杨修：杨修被曹操处死（建安二十四年（219年）。219年，曹操以杨修泄露教令、私下交结诸侯为由，将杨修收捕并处死。杨修之父杨彪因而受到牵连，后来获准免罪。此事发生在曹操从汉中还师以后。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

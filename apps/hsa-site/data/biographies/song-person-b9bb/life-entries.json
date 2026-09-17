@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101590,
+    "personId": 7001753,
+    "personSlug": "song-person-b9bb",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "赵扩的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "赵扩",
+        "claimIds": [
+          8201768
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

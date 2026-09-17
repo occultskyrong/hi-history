@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101226,
+    "personId": 7000282,
+    "personSlug": "liu-qi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入“文帝去世，景帝继位”",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "前157年六月，汉文帝刘恒在未央宫去世，太子刘启即皇帝位，是为汉景帝。朝廷依文帝遗诏缩短丧服期限，并继续原有官僚体系。",
+        "claimIds": [
+          8201384
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101227,
+    "personId": 7000282,
+    "personSlug": "liu-qi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "晁错推动削藩",
+    "dateLabel": "155年",
+    "temporal": {
+      "start": {
+        "year": 155,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "前155年前后，晁错建议按诸侯王违法事项削减封地。景帝先后削楚、赵、胶西等国支郡，并准备削吴；前154年，吴王刘濞联合六国起兵。",
+        "claimIds": [
+          8201385
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101228,
+    "personId": 7000282,
+    "personSlug": "liu-qi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "故事线当前终点：吴楚七国起兵与平定",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "景帝三年，吴、楚、赵、胶西、胶东、菑川、济南七王以诛晁错为名起兵；朝廷遣周亚夫等出军，汉军据昌邑并切断吴楚粮道，七国军队先后败亡。",
+        "claimIds": [
+          8201386
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

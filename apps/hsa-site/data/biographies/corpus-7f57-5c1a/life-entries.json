@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100263,
+    "personId": 7000714,
+    "personSlug": "corpus-7f57-5c1a",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "李特败死与李雄续领巴氐流民",
+    "dateLabel": "303年",
+    "temporal": {
+      "start": {
+        "year": 303,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "303年，西晋益州刺史罗尚仍以成都为据点调兵；罗尚军趁李特部众分驻各处时突袭其营地；李特战败被杀，首级被送往成都；李特之弟李流收集余众继续作战；李雄随后接掌部众并继续与晋军争夺成都周边。",
+        "claimIds": [
+          8200323
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100264,
+    "personId": 7000714,
+    "personSlug": "corpus-7f57-5c1a",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "李雄据成都称成都王，成汉政权起始",
+    "dateLabel": "304年",
+    "temporal": {
+      "start": {
+        "year": 304,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "益州刺史罗尚与流民集团长期争夺成都周边，巴氐首领李特、李流先后战死；李雄继承部众，攻入成都并控制州府与仓廪；他在建兴元年称成都王，以蜀地州县、流民武装和旧有官吏组织政权；这一称号尚非后来改国号为汉的完整帝制，却构成成汉统治的明确起点，并改变益州与晋廷的隶属关系。",
+        "claimIds": [
+          8200324
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

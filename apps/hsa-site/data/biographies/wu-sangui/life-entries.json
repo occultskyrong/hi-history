@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101821,
+    "personId": 7001961,
+    "personSlug": "wu-sangui",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "辽东边将",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在关宁军体系中任职，1644年受命入卫北京，途中因京师失守返回山海关。",
+        "claimIds": [
+          8202017
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101822,
+    "personId": 7001961,
+    "personSlug": "wu-sangui",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "引清军入关",
+    "dateLabel": "1644年",
+    "temporal": {
+      "start": {
+        "year": 1644,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与李自成政权谈判破裂后向多尔衮求援，接受清方条件并共同参加山海关战役。",
+        "claimIds": [
+          8202018
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101823,
+    "personId": 7001961,
+    "personSlug": "wu-sangui",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "西南封王与反清",
+    "dateLabel": "1644年",
+    "temporal": {
+      "start": {
+        "year": 1644,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "随清军作战并镇守云南，后因撤藩起兵，建立周政权，死于三藩战争期间。",
+        "claimIds": [
+          8202019
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

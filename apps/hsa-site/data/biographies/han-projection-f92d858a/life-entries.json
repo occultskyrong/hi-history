@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100881,
+    "personId": 7000520,
+    "personSlug": "han-projection-f92d858a",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹操破马超、韩遂联军于关中",
+    "dateLabel": "211年",
+    "temporal": {
+      "start": {
+        "year": 211,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "211年，曹操遣钟繇西向讨张鲁，马超、韩遂等关中将领因而聚兵反抗。曹操亲率军队进入关中，在潼关、渭水一带与联军交战，马超、韩遂部众溃散。",
+        "claimIds": [
+          8201019
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

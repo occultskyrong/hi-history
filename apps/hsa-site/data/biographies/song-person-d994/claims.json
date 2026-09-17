@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8201787,
+    "subjectIds": [
+      7001634
+    ],
+    "statement": "向太后：进入本站宋朝时间线（生平主要活动期。向太后在本站宋朝时间线中参与宋徽宗即位与向太后垂帘节点。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301577,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "向太后：进入本站宋朝时间线（生平主要活动期。向太后在本站宋朝时间线中参与宋徽宗即位与向太后垂帘节点。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201788,
+    "subjectIds": [
+      7001634
+    ],
+    "statement": "向太后：行动与选择（事件推进中。向太后的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301578,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "向太后：行动与选择（事件推进中。向太后的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

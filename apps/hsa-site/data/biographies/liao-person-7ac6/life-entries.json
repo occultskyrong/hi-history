@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101153,
+    "personId": 7001511,
+    "personSlug": "liao-person-7ac6",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "韩延徽的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "韩延徽",
+        "claimIds": [
+          8201311
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

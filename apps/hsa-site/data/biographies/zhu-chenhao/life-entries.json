@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102002,
+    "personId": 7001943,
+    "personSlug": "zhu-chenhao",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "封国经营",
+    "dateLabel": "1479年",
+    "temporal": {
+      "start": {
+        "year": 1479,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在南昌积累封国网络。",
+        "claimIds": [
+          8202212
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102003,
+    "personId": 7001943,
+    "personSlug": "zhu-chenhao",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "起兵失败",
+    "dateLabel": "1519年",
+    "temporal": {
+      "start": {
+        "year": 1519,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "公开反叛后被擒。",
+        "claimIds": [
+          8202213
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102004,
+    "personId": 7001943,
+    "personSlug": "zhu-chenhao",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "伏诛",
+    "dateLabel": "1521年",
+    "temporal": {
+      "start": {
+        "year": 1521,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在正德帝死后被处决。",
+        "claimIds": [
+          8202214
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

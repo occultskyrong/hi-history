@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100760,
+    "personId": 7001375,
+    "personSlug": "five-dynasties-person-75f7",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "建立后汉",
+    "dateLabel": "947年",
+    "temporal": {
+      "start": {
+        "year": 947,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘知远为后晋河东节度使，趁辽军北撤进入开封，建立后汉。",
+        "claimIds": [
+          8200898
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

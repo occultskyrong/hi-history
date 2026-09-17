@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101967,
+    "personId": 7001568,
+    "personSlug": "zhang-xiaochun",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "北宋地方任职",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在北宋地方官僚体系中任职，具体早年履历以列传和职官材料为准。",
+        "claimIds": [
+          8202177
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101968,
+    "personId": 7001568,
+    "personSlug": "zhang-xiaochun",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "长期守太原",
+    "dateLabel": "1125年",
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "太原遭金西路军围困时主持州府守御，等待朝廷援军。",
+        "claimIds": [
+          8202178
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101969,
+    "personId": 7001568,
+    "personSlug": "zhang-xiaochun",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "城破被俘",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "太原陷落后被金军俘获，后续在金境活动的细节不纳入当前靖康资料范围。",
+        "claimIds": [
+          8202179
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

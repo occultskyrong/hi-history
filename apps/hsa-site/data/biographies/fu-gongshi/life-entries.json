@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100802,
+    "personId": 7001075,
+    "personSlug": "fu-gongshi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "留守丹阳",
+    "dateLabel": "623年",
+    "temporal": {
+      "start": {
+        "year": 623,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杜伏威入朝留在长安后，辅公祏留守丹阳并掌握其旧部。",
+        "claimIds": [
+          8200940
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100803,
+    "personId": 7001075,
+    "personSlug": "fu-gongshi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "丹阳起兵建宋",
+    "dateLabel": "623年",
+    "temporal": {
+      "start": {
+        "year": 623,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杀死反对起兵的将领，在丹阳起兵、称帝并以宋为国号，控制江南部分州县。",
+        "claimIds": [
+          8200941
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100804,
+    "personId": 7001075,
+    "personSlug": "fu-gongshi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "丹阳败亡",
+    "dateLabel": "624年",
+    "temporal": {
+      "start": {
+        "year": 624,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐军沿长江东进攻入丹阳，辅公祏向东南逃亡，最终被擒并处死。",
+        "claimIds": [
+          8200942
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

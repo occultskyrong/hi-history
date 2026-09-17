@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101638,
+    "personId": 7001082,
+    "personSlug": "su-dingfang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "地方武装与归唐",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "早年从军并在唐初进入军事体系。",
+        "claimIds": [
+          8201816
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101639,
+    "personId": 7001082,
+    "personSlug": "su-dingfang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "击破西突厥",
+    "dateLabel": "657年",
+    "temporal": {
+      "start": {
+        "year": 657,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "率军在葱岭方向取胜，扩大唐的西域影响。",
+        "claimIds": [
+          8201817
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101640,
+    "personId": 7001082,
+    "personSlug": "su-dingfang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "东北与西域战事",
+    "dateLabel": "660年",
+    "temporal": {
+      "start": {
+        "year": 660,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "参与百济、高句丽和相关边疆行动，卒于军政生涯后期。",
+        "claimIds": [
+          8201818
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

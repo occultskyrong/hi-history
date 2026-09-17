@@ -1,0 +1,328 @@
+[
+  {
+    "id": 8100623,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "出身吴郡顾氏",
+    "dateLabel": "约建安十年（205年）前后",
+    "temporal": {
+      "start": {
+        "year": 205,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "顾谭出身吴郡顾氏，为豫章太守顾邵之子、丞相顾雍之孙。其父顾邵字孝则，年二十七起家为豫章太守，后在任上去世。顾谭字默。",
+        "claimIds": [
+          8200728
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：本传未载生年及出生年份；据《三国志》顾谭传『弱冠與諸葛恪等爲太子四友』，结合诸葛恪入东宫时间（黄武三年/224年前后）反推其生年约在建安十年（205年）前后。"
+  },
+  {
+    "id": 8100624,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入为太子四友，转辅正都尉",
+    "dateLabel": "黄武三年（224年）前后；弱冠入仕",
+    "temporal": {
+      "start": {
+        "year": 224,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100623
+    ],
+    "paragraphs": [
+      {
+        "text": "顾谭弱冠时与诸葛恪、张休、陈表等同为太子孙登的学友，号为太子四友。顾谭从中庶子转任辅正都尉。",
+        "claimIds": [
+          8200729
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传仅记『弱冠與諸葛恪等爲太子四友』，未系年；据诸葛恪入东宫时间及孙权立太子孙登的时间（黄武元年/222年），推定在黄武三年（224年）前后。"
+  },
+  {
+    "id": 8100625,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "代诸葛恪为左节度，加奉车都尉，代薛综为选曹尚书",
+    "dateLabel": "赤乌年间（约238—243年）",
+    "temporal": {
+      "start": {
+        "year": 238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 243,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100624
+    ],
+    "paragraphs": [
+      {
+        "text": "赤乌年间，顾谭代诸葛恪为左节度。每次审阅账簿，未曾下筹计算，只靠屈指心计，就能全部找出其中错谬之处，属下都佩服他的才能。孙权对他的才能极为认可，多次给予赏赐和特别召见。后加任奉车都尉。薛综为选曹尚书时，坚持让位给顾谭，称顾谭『心精体密，贯道达微，才照人物，德允众望』，自己不如他。后来顾谭终于替代薛综为选曹尚书。",
+        "claimIds": [
+          8200730,
+          8200731
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传记『赤烏中，代恪爲左節度』，又记代薛综为选曹尚书；赤乌元年为238年，结合顾雍卒于赤乌六年（243年）及谭拜太常时间，推定此段仕宦在赤乌年间（约238—243年）。"
+  },
+  {
+    "id": 8100626,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "拜太常，代顾雍平尚书事",
+    "dateLabel": "赤乌六年（243年）顾雍卒后数月",
+    "temporal": {
+      "start": {
+        "year": 243,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100625
+    ],
+    "paragraphs": [
+      {
+        "text": "祖父顾雍去世后数月，顾谭被拜为太常，接替顾雍平尚书事。",
+        "claimIds": [
+          8200732
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传记『祖父雍卒數月，拜太常，代雍平尚書事』；据顾雍卒于赤乌六年（243年），推定顾谭拜太常在此年。"
+  },
+  {
+    "id": 8100627,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "上疏论嫡庶之别，与鲁王孙霸有隙",
+    "dateLabel": "赤乌七年（244年）",
+    "temporal": {
+      "start": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100626
+    ],
+    "paragraphs": [
+      {
+        "text": "当时鲁王孙霸深受孙权恩宠，与太子孙和名位相等。顾谭上疏，援引汉代贾谊、袁盎之例，强调应明辨嫡庶尊卑之别，使太子有磐石之固、鲁王为藩臣当使宠秩有差。上疏结论称自己并非偏袒，而是为了安定太子同时也便利鲁王。由此鲁王孙霸与顾谭产生嫌隙。",
+        "claimIds": [
+          8200733
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传记『是時魯王霸有盛寵，與太子和齊衡，譚上疏曰……』；结合资治通鉴系上疏于正始六年（245年）及芍陂之役后全琮构陷时间，推定上疏在赤乌七年（244年）。"
+  },
+  {
+    "id": 8100628,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "芍陂之战后全琮父子构陷顾谭",
+    "dateLabel": "赤乌七年（244年），芍陂之役（赤乌四年/241年）后数年",
+    "temporal": {
+      "start": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100627
+    ],
+    "paragraphs": [
+      {
+        "text": "此前芍陂之役（赤乌四年/241年），顾谭之弟顾承与张休俱北征寿春，全琮时为大都督，与魏将王凌战于芍陂。战事不利，魏兵乘胜陷没五营将秦晃之军。张休、顾承奋力抗击，遂遏制住魏师。全琮诸子全绪、全端见敌军已停，进击之，王凌军退。论功行赏时，朝廷以驻敌之功大于退敌之功，张休、顾承并为杂号将军，全绪、全端仅为偏裨。长公主婿全琮之子全寄为鲁王宾客，向来倾邪，为顾谭所不容。全琮父子因此更加愤恨，共同构陷顾谭，称芍陂之役张休、顾承与典军陈恂通情诈增功劳。",
+        "claimIds": [
+          8200734
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传记芍陂之役后全琮父子『益恨，共構會譚』，结合芍陂之战在赤乌四年（241年），推定构陷在赤乌七年（244年）。"
+  },
+  {
+    "id": 8100629,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "下狱与流放交州",
+    "dateLabel": "赤乌八年（245年）",
+    "temporal": {
+      "start": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100628
+    ],
+    "paragraphs": [
+      {
+        "text": "张休因狱案被关押，孙权因顾谭的缘故沈吟不决，想让顾谭道歉后借故释放他。等到大会时，孙权为此事询问顾谭，顾谭不道歉，回答道：『陛下，谗言其兴起乎！』有关官吏奏称顾谭诬陷毁谤、对国君大不敬，依法应当处死。孙权看在顾雍的份上没有实行死刑，将顾谭与其弟顾承、张休一同流放到交州。顾谭为陆逊之外甥，亦因数与陆逊亲近而被牵连。",
+        "claimIds": [
+          8200735,
+          8200739,
+          8200740
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d"
+  },
+  {
+    "id": 8100630,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "works",
+    "title": "在交州撰《新言》二十篇",
+    "dateLabel": "赤乌八年（245年）至赤乌九年（246年）",
+    "temporal": {
+      "start": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 246,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100629
+    ],
+    "paragraphs": [
+      {
+        "text": "顾谭被流放交州后，幽居发愤，撰作，其中。",
+        "claimIds": [
+          8200736
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传记『譚坐徙交州，幽而發憤，著《新言》仁十篇。其《知難篇》蓋以自悼傷也。見流二年』，结合流放时间（245年），推定在交州著书时间为245—246年。"
+  },
+  {
+    "id": 8100631,
+    "personId": 7000581,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "卒于交阯",
+    "dateLabel": "赤乌九年（246年）",
+    "temporal": {
+      "start": {
+        "year": 246,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100630
+    ],
+    "paragraphs": [
+      {
+        "text": "顾谭被流放两年后，年四十二，在交阯去世。陈寿评价顾谭『献纳在公，有忠贞之节』。",
+        "claimIds": [
+          8200737,
+          8200738
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-8c2d",
+    "temporalBasis": "B级：《三国志》顾谭传记『見流二年，年四十二，卒於交阯』；结合流放时间（245年），推定卒于赤乌九年（246年）。"
+  }
+]

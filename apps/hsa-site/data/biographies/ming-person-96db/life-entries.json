@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101338,
+    "personId": 7002095,
+    "personSlug": "ming-person-96db",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "朱祁钰的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朱祁钰",
+        "claimIds": [
+          8201508
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100573,
+    "personId": 7000402,
+    "personSlug": "corpus-9647-897f-592a-5b88",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入“张衡制候风地动仪以报京师地震”",
+    "dateLabel": "132年",
+    "temporal": {
+      "start": {
+        "year": 132,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "公元132年，太史令张衡制成候风地动仪，以铜壶、八龙八蟾和内部机关指示地动方向。仪器曾先于陇西驿报发生动作，数日后地方奏报抵达洛阳。",
+        "claimIds": [
+          8200670
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

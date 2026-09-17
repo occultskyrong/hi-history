@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101543,
+    "personId": 7001723,
+    "personSlug": "song-person-569f",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "李定的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李定",
+        "claimIds": [
+          8201721
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

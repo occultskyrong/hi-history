@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101393,
+    "personId": 7002256,
+    "personSlug": "qing-person-066b",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "杨镐的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨镐",
+        "claimIds": [
+          8201565
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

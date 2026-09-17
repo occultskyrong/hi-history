@@ -1,0 +1,566 @@
+[
+  {
+    "id": 8100678,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "以部曲随刘备入蜀，迁牙门将军",
+    "dateLabel": "建安十九年（214年）前后",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "魏延字文长，义阳人。他以部曲身份随刘备入蜀，数有战功，迁任牙门将军。",
+        "claimIds": [
+          8200809
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6",
+    "temporalBasis": "B级：本传仅记「以部曲随先主入蜀，数有战功，迁牙门将军」；据刘备入蜀在建安十九年，推定于此。"
+  },
+  {
+    "id": 8100679,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "为督汉中镇远将军、领汉中太守",
+    "dateLabel": "建安二十四年（219年）",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100678
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备为汉中王，迁治成都，择重将镇守汉川。众人以为必由张飞担任，张飞亦自许。刘备却提拔魏延为督汉中镇远将军、领汉中太守，全军震惊。",
+        "claimIds": [
+          8200810
+        ]
+      },
+      {
+        "text": "刘备大会群臣，问魏延镇守之志。魏延答称，若曹操举天下之众来攻，愿为大王拒之；若偏将十万之众来犯，愿为大王吞之。刘备称善，众皆壮其言。",
+        "claimIds": [
+          8200811
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100680,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "进拜镇北将军",
+    "dateLabel": "建安二十四年（219年）或章武元年（221年）",
+    "temporal": {
+      "start": {
+        "year": 221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100679
+    ],
+    "paragraphs": [
+      {
+        "text": "刘备称帝践尊号后，进拜魏延为镇北将军。",
+        "claimIds": [
+          8200812
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6",
+    "temporalBasis": "B级：「先主践尊号」即刘备称帝，据《先主传》在建安二十五年夏改元章武元年，推定章武元年（221年）。"
+  },
+  {
+    "id": 8100681,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "建兴元年封都亭侯",
+    "dateLabel": "建兴元年（223年）",
+    "temporal": {
+      "start": {
+        "year": 223,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100680
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴元年，魏延被封为都亭侯。",
+        "claimIds": [
+          8200813
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100682,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "建兴五年为督前部、领丞相司马、凉州刺史",
+    "dateLabel": "建兴五年（227年）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100681
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴五年，诸葛亮驻汉中，以魏延为督前部、领丞相司马、凉州刺史。",
+        "claimIds": [
+          8200814
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100683,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "阳谡之战大破郭淮、费瑶，迁前军师征西大将军",
+    "dateLabel": "建兴八年（230年）",
+    "temporal": {
+      "start": {
+        "year": 230,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100682
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴八年，魏延奉命西入羌中，在阳谡与魏后将军费瑶、雍州刺史郭淮交战，大破魏军。因功迁任前军师、征西大将军，假节，进封南郑侯。",
+        "claimIds": [
+          8200815
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100684,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "卤城之战与高翔、吴班大破魏军",
+    "dateLabel": "建兴九年五月（231年）",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100683
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴九年五月，诸葛亮再出祁山，魏延与高翔、吴班在卤城迎击魏军，大破之，获甲首三千级、玄铠五千领、角弩三千一百张。",
+        "claimIds": [
+          8200816
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100685,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "请兵万人异道会于潼关，诸葛亮不许",
+    "dateLabel": "建兴五年至十二年（227—234年）间",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100682
+    ],
+    "paragraphs": [
+      {
+        "text": "魏延每次随诸葛亮出兵，辄欲请兵万人，与亮异道会于潼关，如韩信故事。诸葛亮制而不许。",
+        "claimIds": [
+          8200817
+        ]
+      },
+      {
+        "text": "魏延常称诸葛亮为怯，叹恨己才用之不尽。",
+        "claimIds": [
+          8200818
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6",
+    "temporalBasis": "B级：本传记「延每随亮出」，未系年；据诸葛亮北伐在建兴五年至十二年，推定此区间。"
+  },
+  {
+    "id": 8100686,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "social",
+    "title": "与杨仪不和，势如水火",
+    "dateLabel": "建兴五年至十二年（227—234年）间",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100682
+    ],
+    "paragraphs": [
+      {
+        "text": "魏延善养士卒，勇猛过人，又性矜高，当时皆避下之。唯杨仪不假借延，延以为至忿，有如水火。",
+        "claimIds": [
+          8200819
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6",
+    "temporalBasis": "B级：本传记「延既善养士卒……唯杨仪不假借延」，未系年；据魏延与杨仪同在诸葛亮幕府，推定在建兴五年至十二年间。"
+  },
+  {
+    "id": 8100687,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "建兴十二年出北谷口为前锋，梦头上生角",
+    "dateLabel": "建兴十二年（234年）",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100685
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴十二年，诸葛亮出北谷口，魏延为前锋。出亮营十里，魏延梦见头上生角，问占梦赵直。赵直诈称此为不战而贼欲自破之象。退而对人说：「角」字为刀下用，头上用刀甚凶。",
+        "claimIds": [
+          8200820
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100688,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "诸葛亮病困安排退军，魏延拒为断后",
+    "dateLabel": "建兴十二年秋（234年）",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100687
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴十二年秋，诸葛亮病困，密与长史杨仪、司马费祎、护军姜维等安排退军节度，令魏延断后，姜维次之；若魏延不从命，军便自发。",
+        "claimIds": [
+          8200821
+        ]
+      },
+      {
+        "text": "诸葛亮病逝，秘不发丧。杨仪令费祎往揣魏延意指。魏延表示丞相虽亡而自己尚在，可率诸军击贼，不当为杨仪所部勒作断后。",
+        "claimIds": [
+          8200822
+        ]
+      },
+      {
+        "text": "魏延与费祎共作行留部分，令费祎手书与己连名告下诸将。费祎诈称当为魏延还解杨仪，出门驰马而去。魏延寻悔，追之不及。",
+        "claimIds": [
+          8200823
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100689,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "南归烧阁道，据南谷口逆击杨仪",
+    "dateLabel": "建兴十二年（234年）秋",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100688
+    ],
+    "paragraphs": [
+      {
+        "text": "魏延大怒，在杨仪未发时率所领径先南归，所过烧绝阁道。延、仪各相表叛逆，一日之中羽檄交至。",
+        "claimIds": [
+          8200824
+        ]
+      },
+      {
+        "text": "后主以问侍中董允、留府长史蒋琬，蒋琬、董允皆保杨仪而疑魏延。",
+        "claimIds": [
+          8200825
+        ]
+      },
+      {
+        "text": "魏延先至，据南谷口，遣兵逆击杨仪等。何平在前叱魏延，言「公亡身尚未寒，汝辈何敢乃尔」，延士众知曲在延，军皆散。",
+        "claimIds": [
+          8200826
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100690,
+    "personId": 7000569,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "逃亡奔汉中，被马岱追斩，夷三族",
+    "dateLabel": "建兴十二年（234年）秋",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100689
+    ],
+    "paragraphs": [
+      {
+        "text": "魏延独与其子数人逃亡奔汉中。杨仪遣马岱追斩之。",
+        "claimIds": [
+          8200827
+        ]
+      },
+      {
+        "text": "杨仪起踏魏延首，曰「庸奴！复能作恶不？」，遂夷延三族。",
+        "claimIds": [
+          8200828
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100691,
+    "personId": 7000569,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "蒋琬原其意以为不便背叛",
+    "dateLabel": "建兴十二年（234年）秋",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100690
+    ],
+    "paragraphs": [
+      {
+        "text": "蒋琬原魏延之意，以为其不北降魏而南还者，但欲除杀杨仪等。平日诸将素不同，冀时论必当以代亮。本指如此，不便背叛。",
+        "claimIds": [
+          8200829
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  },
+  {
+    "id": 8100692,
+    "personId": 7000569,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "魏略异说：杨仪张言延欲北附而攻之",
+    "dateLabel": "建兴十二年（234年）秋",
+    "temporal": {
+      "start": {
+        "year": 234,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100690
+    ],
+    "paragraphs": [
+      {
+        "text": "据魏略异说，诸葛亮病时令魏延摄行己事、密持丧去，行至褒口乃发丧。杨仪惧为魏延所害，张言延欲举众北附，攻延。延本无此心，不战军走，追而杀之。，不得与。",
+        "claimIds": [
+          8200830
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-9b4f-5ef6"
+  }
+]

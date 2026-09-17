@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100818,
+    "personId": 7001090,
+    "personSlug": "gao-xianzhi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "安西军中成长",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "出身边军系统，早年生年和籍贯有异文。",
+        "claimIds": [
+          8200956
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100819,
+    "personId": 7001090,
+    "personSlug": "gao-xianzhi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "经营帕米尔",
+    "dateLabel": "747年",
+    "temporal": {
+      "start": {
+        "year": 747,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "推进葱岭并与中亚城国、阿拔斯势力接触。",
+        "claimIds": [
+          8200957
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100820,
+    "personId": 7001090,
+    "personSlug": "gao-xianzhi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "战后与内地战争",
+    "dateLabel": "751年",
+    "temporal": {
+      "start": {
+        "year": 751,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "怛罗斯后仍任军职，安史爆发后回援关中并死于潼关。",
+        "claimIds": [
+          8200958
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

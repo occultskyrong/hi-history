@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100977,
+    "personId": 7001337,
+    "personSlug": "li-congke",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "后唐将领",
+    "dateLabel": "885年",
+    "temporal": {
+      "start": {
+        "year": 885,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "随李嗣源征战并镇守地方。",
+        "claimIds": [
+          8201119
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100978,
+    "personId": 7001337,
+    "personSlug": "li-congke",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "起兵即位",
+    "dateLabel": "934年",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "反对潞王调动并进入洛阳。",
+        "claimIds": [
+          8201120
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100979,
+    "personId": 7001337,
+    "personSlug": "li-congke",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "河东战争与败亡",
+    "dateLabel": "936年",
+    "temporal": {
+      "start": {
+        "year": 936,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "围攻太原失败，后晋军逼近洛阳后自焚。",
+        "claimIds": [
+          8201121
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

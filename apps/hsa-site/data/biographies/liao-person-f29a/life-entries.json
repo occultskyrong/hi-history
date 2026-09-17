@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101179,
+    "personId": 7001499,
+    "personSlug": "liao-person-f29a",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "被耶律乙辛构陷",
+    "dateLabel": "1077年",
+    "temporal": {
+      "start": {
+        "year": 1077,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "耶律濬为辽道宗皇太子，被耶律乙辛构陷，被废。",
+        "claimIds": [
+          8201337
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

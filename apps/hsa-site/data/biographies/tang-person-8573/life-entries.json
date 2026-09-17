@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101664,
+    "personId": 7001293,
+    "personSlug": "tang-person-8573",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "太子李贤被废",
+    "dateLabel": "680年",
+    "temporal": {
+      "start": {
+        "year": 680,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李贤为唐高宗太子，明达，作，被废为庶人。",
+        "claimIds": [
+          8201842
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

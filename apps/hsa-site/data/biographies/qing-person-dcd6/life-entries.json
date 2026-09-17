@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101428,
+    "personId": 7002261,
+    "personSlug": "qing-person-dcd6",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "袁崇焕的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "袁崇焕",
+        "claimIds": [
+          8201600
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

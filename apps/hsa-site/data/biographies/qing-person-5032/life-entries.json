@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101400,
+    "personId": 7002285,
+    "personSlug": "qing-person-5032",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "李开芳的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李开芳",
+        "claimIds": [
+          8201572
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

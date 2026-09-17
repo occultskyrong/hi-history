@@ -1,0 +1,181 @@
+[
+  {
+    "id": 8100618,
+    "personId": 7000582,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "嘉禾中被礼征，拜骑都尉",
+    "dateLabel": "嘉禾中（约嘉禾元年，232年）",
+    "temporal": {
+      "start": {
+        "year": 232,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "顾承字子直。嘉禾中，他与舅舅陆瑁一同被孙权以礼征召。孙权赐书丞相顾雍，称其孙顾承'令问休休，至与相见，过于所闻'，深为嘉许。顾承被拜为骑都尉，统领羽林兵。",
+        "claimIds": [
+          8200717,
+          8200718,
+          8200719,
+          8200720
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-627f",
+    "temporalBasis": "B级：《三国志》卷五十二·顾雍传·邵子承仅记'嘉禾中以礼征'，未系具体年月；嘉禾年号始于232年，推定约嘉禾元年。"
+  },
+  {
+    "id": 8100619,
+    "personId": 7000582,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "任吴郡西部都尉，平山越",
+    "dateLabel": "嘉禾末年至赤乌初年（约238年）",
+    "temporal": {
+      "start": {
+        "year": 238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100618
+    ],
+    "paragraphs": [
+      {
+        "text": "顾承任吴郡西部都尉，与诸葛恪等人共同平定山越，另得精兵八千人。回师后屯驻章阬，被拜为昭义中郎将，入朝任侍中。",
+        "claimIds": [
+          8200721,
+          8200722
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-627f",
+    "temporalBasis": "B级：《三国志》卷五十二·顾雍传·邵子承记'后为吴郡西部都尉'，未系年月；叙次在嘉禾被征之后、芍陂之役之前，推定约238年。"
+  },
+  {
+    "id": 8100620,
+    "personId": 7000582,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "芍陂之役，拜奋威将军",
+    "dateLabel": "赤乌四年（241年）",
+    "temporal": {
+      "start": {
+        "year": 241,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100619
+    ],
+    "paragraphs": [
+      {
+        "text": "赤乌四年，芍陂之役爆发。顾承被拜为奋威将军，出领京下督。他与张休在战场上奋力作战，击退魏军，立下战功。",
+        "claimIds": [
+          8200723,
+          8200724
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-627f",
+    "temporalBasis": null
+  },
+  {
+    "id": 8100621,
+    "personId": 7000582,
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "被谮，与兄顾谭等徙交州",
+    "dateLabel": "赤乌四年后（约242年）",
+    "temporal": {
+      "start": {
+        "year": 242,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100620
+    ],
+    "paragraphs": [
+      {
+        "text": "芍陂之役后，全琮之子全端、全绪与顾承争功，向孙权诬陷顾承与张休。孙权将顾承与其兄顾谭、张休一同流徙交州。",
+        "claimIds": [
+          8200725,
+          8200726
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-627f",
+    "temporalBasis": "B级：《资治通鉴》卷七十四记芍陂争功流徙于正始六年（245年）叙事中，但《三国志》卷五十八·陆逊传以此事与陆逊上疏谏争太子事相连；推定约242年，在芍陂之战后数年。"
+  },
+  {
+    "id": 8100622,
+    "personId": 7000582,
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "卒于交州，年三十七",
+    "dateLabel": "流徙交州后（约245年前后）",
+    "temporal": {
+      "start": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100621
+    ],
+    "paragraphs": [
+      {
+        "text": "顾承在交州去世，时年三十七岁。",
+        "claimIds": [
+          8200727
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-987e-627f",
+    "temporalBasis": "B级：《三国志》卷五十二·顾雍传·邵子承记'年三十七卒'，未系年月；推定在流徙交州后，约245年前后。"
+  }
+]

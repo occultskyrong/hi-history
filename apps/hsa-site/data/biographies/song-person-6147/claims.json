@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8201726,
+    "subjectIds": [
+      7001638
+    ],
+    "statement": "赵葵：进入本站宋朝时间线（生平主要活动期。赵葵在本站宋朝时间线中参与端平入洛节点。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301516,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "赵葵：进入本站宋朝时间线（生平主要活动期。赵葵在本站宋朝时间线中参与端平入洛节点。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8201727,
+    "subjectIds": [
+      7001638
+    ],
+    "statement": "赵葵：行动与选择（事件推进中。赵葵的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301517,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "赵葵：行动与选择（事件推进中。赵葵的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

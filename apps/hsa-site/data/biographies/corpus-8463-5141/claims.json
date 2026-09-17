@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8200390,
+    "subjectIds": [
+      7000562
+    ],
+    "statement": "董允于建兴五年被诸葛亮推荐，与郭攸之、费祎同被视为良实忠纯之臣，宫中事务悉应咨询。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300337,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "unassessed",
+      "disputeStatus": "unchecked",
+      "reason": null,
+      "review": {
+        "reviewerId": "dong-yun-biography-initial",
+        "reviewedAt": "2026-09-16T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100429,
+    "personId": 7000567,
+    "personSlug": "corpus-8d75-4e91",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "建兴六年春率偏军据箕谷为疑军",
+    "dateLabel": "建兴六年（228年）春",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建兴六年春，诸葛亮率蜀军攻祁山，扬言由斜谷取郿。赵云与邓芝率领偏军据守箕谷，作为疑兵牵制曹真所部魏军。",
+        "claimIds": [
+          8200513
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,527 @@
+[
+  {
+    "id": 8101450,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "家世与出生",
+    "dateLabel": "唐景福元年（892年）",
+    "temporal": {
+      "start": {
+        "year": 892,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "石敬瑭，太原人，其先出于西夷，姓石氏，属沙陀部。",
+        "claimIds": [
+          8201622
+        ]
+      },
+      {
+        "text": "石敬瑭生于唐景福元年（892年）。其父名臬捩鸡（一作臬鸡），家世出自沙陀军镇。",
+        "claimIds": [
+          8201623,
+          8201624
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101451,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "尚后唐明宗女",
+    "dateLabel": "后唐明宗即位（926年）前；具体年份不详",
+    "temporal": {
+      "start": {
+        "year": 915,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 925,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101450
+    ],
+    "paragraphs": [
+      {
+        "text": "石敬瑭娶后唐明宗李嗣源之女（即日后的永宁公主、后晋皇后），因此成为明宗女婿，得以进入河东军镇核心。",
+        "claimIds": [
+          8201625
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：婚年未载；本记在明宗即位（926年）前，依其早年入河东军镇（约915—925年）推定区间。"
+  },
+  {
+    "id": 8101452,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "早年从征，以军功进",
+    "dateLabel": "后唐庄宗、明宗时期（具体起讫不详）",
+    "temporal": {
+      "start": {
+        "year": 923,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 933,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101451
+    ],
+    "paragraphs": [
+      {
+        "text": "石敬瑭骁勇善战，早年随岳父李嗣源征讨，在梁晋战争中屡立军功，因战功逐步升迁，成为河东军镇中的重要将领。",
+        "claimIds": [
+          8201626
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：依后唐庄宗（923年称帝）至明宗（933年卒）时期推定区间。"
+  },
+  {
+    "id": 8101453,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "参与两川之役并请罢兵",
+    "dateLabel": "后唐长兴元年至二年（930—931年）",
+    "temporal": {
+      "start": {
+        "year": 930,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 931,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101452
+    ],
+    "paragraphs": [
+      {
+        "text": "后唐长兴年间，明宗命石敬瑭与康义诚、药彦稠等出兵讨伐据两川反叛的孟知祥、董璋；枢密使安重诲亲赴军前督战。西征军进展不顺，石敬瑭乘机上表请求停止对两川用兵。",
+        "claimIds": [
+          8201627
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101454,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "镇守河东",
+    "dateLabel": "后唐清泰元年（934年）后",
+    "temporal": {
+      "start": {
+        "year": 934,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "李从珂于清泰元年（934年）即位，石敬瑭以河东节度使镇晋阳，见《旧五代史》卷七十五·晋书高祖纪一系年。",
+    "afterEntryIds": [
+      8101453
+    ],
+    "paragraphs": [
+      {
+        "text": "后唐末帝李从珂即位后，石敬瑭出任河东节度使，镇守晋阳，握有河东军镇兵权。",
+        "claimIds": [
+          8201628
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101455,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "晋阳拒命，起兵反唐",
+    "dateLabel": "后唐清泰三年（936年）",
+    "temporal": {
+      "start": {
+        "year": 936,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101454
+    ],
+    "paragraphs": [
+      {
+        "text": "清泰三年，后唐末帝李从珂议徙石敬瑭镇郓州，又以张敬达为太原四面招讨使；石敬瑭据晋阳拒绝赴镇。",
+        "claimIds": [
+          8201629
+        ]
+      },
+      {
+        "text": "刘知远、桑维翰劝石敬瑭凭借河东地势与兵力起兵，石敬瑭遂决意反唐。",
+        "claimIds": [
+          8201630
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101456,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "称臣契丹，许割燕云十六州",
+    "dateLabel": "后唐清泰三年（936年）",
+    "temporal": {
+      "start": {
+        "year": 936,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101455
+    ],
+    "paragraphs": [
+      {
+        "text": "石敬瑭遣桑维翰草表，向契丹主耶律德光称臣，并约为父子之国（石敬瑭以父礼事耶律德光），许诺事成后割让卢龙一道及雁门关以北诸州，岁输帛三十万匹。",
+        "claimIds": [
+          8201631
+        ]
+      },
+      {
+        "text": "依约所割为燕云十六州：幽、蓟、瀛、莫、涿、檀、顺、新、妫、儒、武、云、应、寰、朔、蔚。",
+        "claimIds": [
+          8201632
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101457,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "柳林受册，建立后晋",
+    "dateLabel": "后唐清泰三年十一月（936年）",
+    "temporal": {
+      "start": {
+        "year": 936,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101456
+    ],
+    "paragraphs": [
+      {
+        "text": "契丹主耶律德光亲率骑军南下，至汾北击败围困晋阳的后唐张敬达军，解太原之围。",
+        "claimIds": [
+          8201633
+        ]
+      },
+      {
+        "text": "清泰三年十一月，耶律德光于柳林筑坛，册立石敬瑭为大晋皇帝；石敬瑭改清泰七年为天福元年。",
+        "claimIds": [
+          8201634
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101458,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入洛阳，后唐灭亡",
+    "dateLabel": "后唐清泰三年末（936年冬）",
+    "temporal": {
+      "start": {
+        "year": 936,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101457
+    ],
+    "paragraphs": [
+      {
+        "text": "后唐援军在团柏战败，杨光远等降晋；末帝李从珂携曹太后、刘皇后、雍王重美登玄武楼自焚。石敬瑭进入洛阳，接收宫城与官署，后唐灭亡，石敬瑭追废末帝为庶人。",
+        "claimIds": [
+          8201635
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101459,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "称儿皇帝与岁输契丹",
+    "dateLabel": "后晋天福三年起（938年后）",
+    "temporal": {
+      "start": {
+        "year": 938,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101458
+    ],
+    "paragraphs": [
+      {
+        "text": "后晋依约向契丹输送岁帛；石敬瑭在致契丹的文书中自称儿皇帝，称耶律德光为父皇帝。",
+        "claimIds": [
+          8201636
+        ]
+      },
+      {
+        "text": "天福年间起，后晋每年按约备办绢帛并遣使北上交割，君臣往来围绕岁输、册命与边州事务展开。",
+        "claimIds": [
+          8201637
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101460,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "讨平安重荣之叛",
+    "dateLabel": "后晋天福六年（941年）",
+    "temporal": {
+      "start": {
+        "year": 941,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101459
+    ],
+    "paragraphs": [
+      {
+        "text": "成德节度使安重荣不满石敬瑭对契丹的臣属政策，暗中联络吐谷浑等部族起兵反晋；石敬瑭遣杜重威讨伐，安重荣兵败被斩。",
+        "claimIds": [
+          8201638
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101461,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "病逝与继统",
+    "dateLabel": "后晋天福七年六月（942年）",
+    "temporal": {
+      "start": {
+        "year": 942,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8101460
+    ],
+    "paragraphs": [
+      {
+        "text": "天福七年（942年）石敬瑭病逝，重臣以幼主难任为由，拥立其侄齐王石重贵继位；石重贵即位后改称孙而不称臣，调整对契丹的国书礼仪。",
+        "claimIds": [
+          8201639
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101462,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "追谥高祖",
+    "dateLabel": "后晋时期（具体年份不详）",
+    "temporal": {
+      "start": {
+        "year": 942,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101461
+    ],
+    "paragraphs": [
+      {
+        "text": "石敬瑭去世后被追谥为圣文章武明德孝皇帝，庙号高祖。",
+        "claimIds": [
+          8201640
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "A级：石敬瑭卒于天福七年（942年）；追谥庙号高祖在其后，同年。"
+  },
+  {
+    "id": 8101463,
+    "personId": 7001336,
+    "personSlug": "shi-jingtang",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "后世评价与形象",
+    "dateLabel": "后世（非史实系年）",
+    "temporal": {
+      "start": {
+        "year": 1053,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8101461
+    ],
+    "paragraphs": [
+      {
+        "text": "后世多以割让燕云十六州与对契丹称儿皇帝二事评价石敬瑭，视其为屈辱性君主，相关叙述多见于正史论赞与通俗史学，属后世形象建构而非其本人经历。",
+        "claimIds": [
+          8201641
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "B级：条目为后世评价，非事件系年；依主要史评来源《新五代史》成书（1053年）推定。"
+  }
+]

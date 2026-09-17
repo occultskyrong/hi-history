@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100721,
+    "personId": 7001067,
+    "personSlug": "dugu-xiude",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "洛阳政权归唐后的复仇背景",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "王世充投降后被废为庶人并迁往蜀地；独孤修德的父仇成为其后行动的背景。",
+        "claimIds": [
+          8200859
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100722,
+    "personId": 7001067,
+    "personSlug": "dugu-xiude",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "押送途中杀死王世充",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "王世充被迁往蜀地途中，独孤修德将其杀死。当前资料未提供更完整的个人经历。",
+        "claimIds": [
+          8200860
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100723,
+    "personId": 7001067,
+    "personSlug": "dugu-xiude",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动前后未详",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "当前史料只确认父仇背景与杀死王世充这一节点；其生卒、官职及事后处置不作推断。",
+        "claimIds": [
+          8200861
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

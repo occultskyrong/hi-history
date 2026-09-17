@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101094,
+    "personId": 7001108,
+    "personSlug": "li-ye",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与继统",
+    "dateLabel": "867年",
+    "temporal": {
+      "start": {
+        "year": 867,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在晚唐宫廷中成长，黄巢战争后即位。",
+        "claimIds": [
+          8201243
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101095,
+    "personId": 7001108,
+    "personSlug": "li-ye",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "尝试重建中央",
+    "dateLabel": "888年",
+    "temporal": {
+      "start": {
+        "year": 888,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在长安与地方军镇、宦官和朝臣反复博弈。",
+        "claimIds": [
+          8201244
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101096,
+    "personId": 7001108,
+    "personSlug": "li-ye",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "迁洛与遇害",
+    "dateLabel": "904年",
+    "temporal": {
+      "start": {
+        "year": 904,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "被朱温控制并迁往洛阳，后被杀。",
+        "claimIds": [
+          8201245
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

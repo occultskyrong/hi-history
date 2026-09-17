@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101444,
+    "personId": 7001093,
+    "personSlug": "shi-chaoyi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "叛军将门",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在史思明集团中成长，早年资料有限。",
+        "claimIds": [
+          8201616
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101445,
+    "personId": 7001093,
+    "personSlug": "shi-chaoyi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "继承叛军",
+    "dateLabel": "761年",
+    "temporal": {
+      "start": {
+        "year": 761,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "史思明死后取得叛军领导权。",
+        "claimIds": [
+          8201617
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101446,
+    "personId": 7001093,
+    "personSlug": "shi-chaoyi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "败亡",
+    "dateLabel": "763年",
+    "temporal": {
+      "start": {
+        "year": 763,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐军和回纥压力下失去据点，逃亡并自杀。",
+        "claimIds": [
+          8201618
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

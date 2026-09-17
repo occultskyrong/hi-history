@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101904,
+    "personId": 7001940,
+    "personSlug": "yu-qian",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举与仕宦",
+    "dateLabel": "1398年",
+    "temporal": {
+      "start": {
+        "year": 1398,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "永乐进士，历任地方和中央官职。",
+        "claimIds": [
+          8202114
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101905,
+    "personId": 7001940,
+    "personSlug": "yu-qian",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "京师守御",
+    "dateLabel": "1449年",
+    "temporal": {
+      "start": {
+        "year": 1449,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "主持调兵、城防和军饷。",
+        "claimIds": [
+          8202115
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101906,
+    "personId": 7001940,
+    "personSlug": "yu-qian",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "复辟后遇害",
+    "dateLabel": "1457年",
+    "temporal": {
+      "start": {
+        "year": 1457,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以谋逆罪被处死。",
+        "claimIds": [
+          8202116
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

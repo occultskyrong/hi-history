@@ -1,0 +1,286 @@
+[
+  {
+    "id": 8101850,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "受封越王",
+    "dateLabel": "约606年；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 606,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：杨侗为元德太子杨昭之子，《隋书》《资治通鉴》记其在杨昭死后封越王；杨昭卒于大业二年（606年），推定封王在该年前后。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨侗字仁谨，是元德太子杨昭之子、隋炀帝杨广之孙。杨昭去世后，杨侗受封越王，后以越王身份留守东都洛阳。",
+        "claimIds": [
+          8202046,
+          8202047
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101851,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "东都留守期间应对杨玄感进军",
+    "dateLabel": "大业九年六月（613年）",
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": 6,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": "《资治通鉴》卷182系于大业九年六月，杨玄感起兵后唐祎奔告东都，杨侗与樊子盖筹备守御。",
+    "afterEntryIds": [
+      8101850
+    ],
+    "paragraphs": [
+      {
+        "text": "大业九年六月，杨玄感在黎阳起兵，派家奴诈称来护儿反叛，封闭黎阳城。河内郡主簿唐祎逃回河内，派人向东都越王杨侗和留守樊子盖报告。杨侗收到唐祎报告后，与樊子盖准备城防，东都因此开始戒备。",
+        "claimIds": [
+          8202048,
+          8202049
+        ]
+      },
+      {
+        "text": "其后杨玄感率军进逼洛阳，东都承压。杨侗与樊子盖负责留守事宜，抵御杨玄感的进攻。",
+        "claimIds": [
+          8202050
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000752
+    ],
+    "relatedSubEventIds": [
+      4000029
+    ]
+  },
+  {
+    "id": 8101852,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "第二次征高句丽期间留守洛阳",
+    "dateLabel": "大业九年（613年）三月至四月前后",
+    "temporal": {
+      "start": {
+        "year": 613,
+        "month": 3,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《资治通鉴》卷182记大业九年三月杨广再赴辽东，留杨侗、樊子盖守洛阳；以同年三月为留守期间起点。",
+    "afterEntryIds": [
+      8101851
+    ],
+    "paragraphs": [
+      {
+        "text": "大业九年三月，隋炀帝再次亲征高句丽，留越王杨侗与樊子盖留守洛阳。杨侗以越王身份承担东都留守之责。",
+        "claimIds": [
+          8202051
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000750
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101853,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "在洛阳即位，改元皇泰",
+    "dateLabel": "大业十四年（618年）五月",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": "《资治通鉴》卷185记义宁二年（即大业十四年）五月隋炀帝死后，洛阳留守官员奉越王杨侗为帝，改元皇泰。",
+    "afterEntryIds": [
+      8101852
+    ],
+    "paragraphs": [
+      {
+        "text": "大业十四年三月，隋炀帝在江都被杀。凶讯传到洛阳后，洛阳留守官员奉越王杨侗为帝，改元皇泰。杨侗即位后，由元文都、王世充、段达等共掌朝政，仍以隋朝名义发号施令。",
+        "claimIds": [
+          8202052,
+          8202053
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000760
+    ],
+    "relatedSubEventIds": [
+      4000040
+    ]
+  },
+  {
+    "id": 8101854,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "授李密官职，命其讨伐宇文化及",
+    "dateLabel": "皇泰元年（618年），炀帝死讯到达洛阳后",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": "《资治通鉴》卷185系此事于义宁二年（618年）杨侗即位后、宇文化及北上期间。",
+    "afterEntryIds": [
+      8101853
+    ],
+    "paragraphs": [
+      {
+        "text": "杨侗即位后，皇泰朝廷派使者招降李密，授其太尉、尚书令等官职，命其先讨宇文化及。李密接受任命，以皇泰朝廷所授名义继续作战。",
+        "claimIds": [
+          8202054,
+          8202055
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000760
+    ],
+    "relatedSubEventIds": [
+      4000040
+    ]
+  },
+  {
+    "id": 8101855,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "王世充击败李密，独掌洛阳军政",
+    "dateLabel": "皇泰元年（618年）至皇泰二年（619年）",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 619,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": "《资治通鉴》卷186—187记皇泰元年至二年，王世充在与李密的交战中逐步取胜，掌握东都军政实权。",
+    "afterEntryIds": [
+      8101854
+    ],
+    "paragraphs": [
+      {
+        "text": "王世充在与李密的交战中取胜，击败李密后，逐步掌握洛阳的实际军政大权。杨侗虽居帝位，但实际权力逐渐被王世充所控制。",
+        "claimIds": [
+          8202056,
+          8202057
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000760
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101856,
+    "personId": 7001004,
+    "personSlug": "yang-tong",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "被迫禅位于王世充，降封潞国公后遇害",
+    "dateLabel": "皇泰二年（619年）五月前后",
+    "temporal": {
+      "start": {
+        "year": 619,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《资治通鉴》卷187记皇泰二年五月王世充逼杨侗禅位；《隋书·恭帝纪》《旧唐书·王世充传》亦记逼禅事，月份系于通鉴。",
+    "afterEntryIds": [
+      8101855
+    ],
+    "paragraphs": [
+      {
+        "text": "皇泰二年五月前后，王世充逼迫杨侗禅位。杨侗被迫将帝位让给王世充，王世充建立郑政权。杨侗先被降封为潞国公，随后不久遇害。",
+        "claimIds": [
+          8202058,
+          8202059
+        ]
+      },
+      {
+        "text": "杨侗死后，具体行刑细节诸书记载有所不同，其受制程度、让位过程和后续死因存在多种叙述。",
+        "claimIds": [
+          8202060
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000760
+    ],
+    "relatedSubEventIds": []
+  }
+]

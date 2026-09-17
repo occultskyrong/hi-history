@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101077,
+    "personId": 7001098,
+    "personSlug": "li-song",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "东宫时期",
+    "dateLabel": "761年",
+    "temporal": {
+      "start": {
+        "year": 761,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "长期担任太子，形成与王叔文等人的政治联系。",
+        "claimIds": [
+          8201226
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101078,
+    "personId": 7001098,
+    "personSlug": "li-song",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位与改革",
+    "dateLabel": "805年",
+    "temporal": {
+      "start": {
+        "year": 805,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "即位后任用革新集团，推动短期政治调整。",
+        "claimIds": [
+          8201227
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101079,
+    "personId": 7001098,
+    "personSlug": "li-song",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "退位与病逝",
+    "dateLabel": "805年",
+    "temporal": {
+      "start": {
+        "year": 805,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在宫廷压力和健康问题下传位，随后去世。",
+        "claimIds": [
+          8201228
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

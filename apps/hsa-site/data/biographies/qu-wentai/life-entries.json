@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101437,
+    "personId": 7001080,
+    "personSlug": "qu-wentai",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "高昌王族",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "继承高昌王位，早年生平材料有限。",
+        "claimIds": [
+          8201609
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101438,
+    "personId": 7001080,
+    "personSlug": "qu-wentai",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "维持高昌政权",
+    "dateLabel": "624年",
+    "temporal": {
+      "start": {
+        "year": 624,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在唐、突厥及西域城国之间处理外交。",
+        "claimIds": [
+          8201610
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101439,
+    "personId": 7001080,
+    "personSlug": "qu-wentai",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "高昌覆亡",
+    "dateLabel": "640年",
+    "temporal": {
+      "start": {
+        "year": 640,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐军抵达高昌前后病死，中央政权随即终止。",
+        "claimIds": [
+          8201611
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100821,
+    "personId": 7001014,
+    "personSlug": "gao-yuan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "即位与隋朝册封",
+    "dateLabel": "590年",
+    "temporal": {
+      "start": {
+        "year": 590,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "继承王位后与隋朝维持册封关系，边境关系随后转趋紧张。",
+        "claimIds": [
+          8200959
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100822,
+    "personId": 7001014,
+    "personSlug": "gao-yuan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "应对隋文帝出兵",
+    "dateLabel": "598年",
+    "temporal": {
+      "start": {
+        "year": 598,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "高句丽进入辽西方向的军事冲突后，隋军因海况、疫病与补给等因素退兵。",
+        "claimIds": [
+          8200960
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100823,
+    "personId": 7001014,
+    "personSlug": "gao-yuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "抵御隋炀帝远征",
+    "dateLabel": "611年",
+    "temporal": {
+      "start": {
+        "year": 611,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "依托辽东诸城和纵深防御应对隋军水陆进攻，并以请降交涉促成阶段性撤军。",
+        "claimIds": [
+          8200961
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

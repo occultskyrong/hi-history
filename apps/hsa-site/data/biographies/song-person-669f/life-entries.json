@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101554,
+    "personId": 7001769,
+    "personSlug": "song-person-669f",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "丁谓的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "丁谓",
+        "claimIds": [
+          8201732
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

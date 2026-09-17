@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101706,
+    "personId": 7000502,
+    "personSlug": "three-kingdoms-person-b972",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹操败张绣于宛城",
+    "dateLabel": "197年",
+    "temporal": {
+      "start": {
+        "year": 197,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "197年，曹操进攻宛城，张绣先降后反。张绣夜袭曹营，曹操军败退，曹昂、曹安民和典韦死于战事，曹操率余部撤出。张绣仍控制宛城。",
+        "claimIds": [
+          8201884
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

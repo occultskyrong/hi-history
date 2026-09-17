@@ -1,0 +1,36 @@
+[
+  {
+    "id": 8100512,
+    "personId": 7000560,
+    "personSlug": "corpus-90ed-6538-4e4b",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "诸葛亮上《出师表》推荐郭攸之",
+    "dateLabel": "建兴五年（227年）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建兴五年，诸葛亮率诸军北驻汉中，临行前向后主刘禅上表。表文中提到郭攸之，认为他性情淑均，晓畅军事，适合担任宫中之事。诸葛亮在表中建议刘禅在宫府事务上咨询郭攸之、费祎、董允等人，以弥补缺失、有所广益。",
+        "claimIds": [
+          8200609
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      "three-kingdoms-0227-zhuge-liang-northern-base-and-memorial"
+    ],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101857,
+    "personId": 7001077,
+    "personSlug": "yang-wengan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "庆州都督与铠甲运输事件",
+    "dateLabel": "624年",
+    "temporal": {
+      "start": {
+        "year": 624,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "东宫属官向庆州运送铠甲，途中事情泄露；现有资料未确定运输究竟由谁授意。",
+        "claimIds": [
+          8202061
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101858,
+    "personId": 7001077,
+    "personSlug": "yang-wengan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "受召不从并在庆州起兵",
+    "dateLabel": "624年",
+    "temporal": {
+      "start": {
+        "year": 624,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李渊召其入朝后，杨文干拒不受召并起兵，后被部下杀死。",
+        "claimIds": [
+          8202062
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101859,
+    "personId": 7001077,
+    "personSlug": "yang-wengan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "责任归属存异",
+    "dateLabel": "203年",
+    "temporal": {
+      "start": {
+        "year": 203,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "铠甲运输、东宫关系与起兵动机在不同史书中叙述不一；不补写未经互证的密谋过程。",
+        "claimIds": [
+          8202063
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

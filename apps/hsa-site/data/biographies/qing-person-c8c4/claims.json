@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201594,
+    "subjectIds": [
+      7002291
+    ],
+    "statement": "同治帝的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301402,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "同治帝的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

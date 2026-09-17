@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101122,
+    "personId": 7001556,
+    "personSlug": "liang-shi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入韩世忠家庭",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "正史未详其早年与婚姻时间，不以戏曲传说补写。",
+        "claimIds": [
+          8201280
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101123,
+    "personId": 7001556,
+    "personSlug": "liang-shi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "黄天荡亲执桴鼓",
+    "dateLabel": "1130年",
+    "temporal": {
+      "start": {
+        "year": 1130,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "。",
+        "claimIds": [
+          8201281
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101124,
+    "personId": 7001556,
+    "personSlug": "liang-shi",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "正史记录边界",
+    "dateLabel": "1130年",
+    "temporal": {
+      "start": {
+        "year": 1130,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "后续生平记载稀少；后世扩写的战斗动作、姓名来历需另作史源辨析。",
+        "claimIds": [
+          8201282
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

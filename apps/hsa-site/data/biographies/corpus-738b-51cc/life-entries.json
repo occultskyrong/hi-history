@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100234,
+    "personId": 7000609,
+    "personSlug": "corpus-738b-51cc",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "全琮芍陂战王凌与诸葛恪攻六安",
+    "dateLabel": "241年",
+    "temporal": {
+      "start": {
+        "year": 241,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "赤乌四年四月，孙权令全琮率军进攻淮南芍陂，命诸葛恪另向六安推进，吴军同时把压力放到淮南多个节点；全琮部队先破坏芍陂堤塘，焚烧安城积谷并掠取居民，意在削弱王凌所守淮南的粮道；王凌率魏军迎击，全琮军在堤塘一带交锋，秦晃等吴将战死；诸葛恪攻六安却未能迫使魏军弃城，吴军两路都没有取得稳定的北岸据点；孙权又令朱然攻樊、诸葛瑾取柤中，试图使魏军分散到淮南与荆襄两面；王凌守住主要防线后，吴军撤回江东，芍陂和六安仍在魏国控制之下；吴军虽造成仓储和民户损失，却没有改变魏国在寿春周边的驻防格局",
+        "claimIds": [
+          8200294
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100235,
+    "personId": 7000609,
+    "personSlug": "corpus-738b-51cc",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "司马懿平定王凌淮南起兵",
+    "dateLabel": "251年",
+    "temporal": {
+      "start": {
+        "year": 251,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "251年，太尉王凌因不满魏帝曹芳及司马氏辅政，联络兖州刺史令狐愚，谋立楚王曹彪；密谋泄露后，司马懿奉魏帝诏令率军东出，直趋王凌所在的寿春与项城方向；王凌原拟依淮南兵力据守并等待内应，却在司马懿快速抵达、部众动摇后选择投降；司马懿受降后遣其赴京，王凌途中服毒而死；曹彪随后被迫自尽，令狐愚虽已病死，其宗族与党羽仍受追究；《资治通鉴》补足王凌谋立楚王、司马懿疾进和处置曹彪的先后；高平陵政变后的曹魏宗室与地方都督，已把对司马氏辅政的抵抗转化为公开军事风险；平乱未改变曹魏名义皇统，却进一步强化了司马懿对禁军、诏令和地方军政的掌握；王凌案也成为其后淮南三叛连续链条的第一个关键节点。",
+        "claimIds": [
+          8200295
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100087,
+    "personId": 7000656,
+    "personSlug": "completion-three-kingdoms-0249-gao-ping-ling-zhi-bian-62b7d3b0",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"高平陵之变与司马懿夺权\"",
+    "dateLabel": "249年",
+    "temporal": {
+      "start": {
+        "year": 249,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "249年正月，曹爽与弟曹羲、曹训、曹彦从魏帝曹芳谒高平陵；司马懿与子司马师、司马昭谋诛曹爽；以太后令召司徒高柔行大将军事，据爽营；太仆王观行中领军事，据羲营；司马懿召公卿朝臣，列阵阙下；奏爽兄弟罪恶，于是收爽、羲、训、彦及何晏、邓飏、丁谧、毕轨、李胜、桓范等，皆伏诛，夷三族。高平陵之变使司马氏掌握魏",
+        "claimIds": [
+          8200121
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100088,
+    "personId": 7000656,
+    "personSlug": "completion-three-kingdoms-0249-gao-ping-ling-zhi-bian-62b7d3b0",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "邓飏的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200122
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

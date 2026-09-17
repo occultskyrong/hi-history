@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101278,
+    "personId": 7001586,
+    "personSlug": "lv-wenhuan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "荆湖军中任职",
+    "dateLabel": "1260年",
+    "temporal": {
+      "start": {
+        "year": 1260,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在吕文德家族军政网络中任将，参与襄阳、荆湖防务。",
+        "claimIds": [
+          8201440
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101279,
+    "personId": 7001586,
+    "personSlug": "lv-wenhuan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "长期守襄阳",
+    "dateLabel": "1267年",
+    "temporal": {
+      "start": {
+        "year": 1267,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "面对元军堡垒、炮具与水陆封锁，反复向朝廷请求援救。",
+        "claimIds": [
+          8201441
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101280,
+    "personId": 7001586,
+    "personSlug": "lv-wenhuan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "出降与助元南征",
+    "dateLabel": "1273年",
+    "temporal": {
+      "start": {
+        "year": 1273,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "樊城、襄阳援绝后出降，向元廷提供荆湖地理和宋军信息并参与后续南征。",
+        "claimIds": [
+          8201442
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

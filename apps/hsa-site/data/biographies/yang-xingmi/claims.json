@@ -1,0 +1,222 @@
+[
+  {
+    "id": 8202064,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "杨行密为庐州合淝（合肥）人。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301819,
+        "relation": "support"
+      },
+      {
+        "citationId": 8301826,
+        "relation": "mention"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一吴世家本传首句即记「庐州合淝人也」，为直接记载；十国春秋吴卷亦列杨行密为吴主（据 profile sourceNote，本轮未取原文，仅作提及）。所据为单一可定位正史本传，未另查独立互证，故评为 limited。已检范围内未见异说。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202065,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "杨行密字化源。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301819,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一吴世家本传首句「杨行密字化源」，为直接记载；单一可定位正史本传，未另查互证，评为 limited。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202066,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "杨行密约生于852年（唐宣宗大中六年）。",
+    "kind": "inference",
+    "evidence": [
+      {
+        "citationId": 8301823,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一记其天祐二年（905）卒、年五十四；以传统虚岁计，由卒年与年龄逆推生年为852年。此为由本传所载卒年与寿数之推算，非原书直书之生年，故 kind=inference，评为 limited。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202067,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "唐僖宗中和年间，杨行密起兵，自号八营都知兵马使，遂据庐州。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301820,
+        "relation": "support"
+      },
+      {
+        "citationId": 8301826,
+        "relation": "mention"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一本传记「因起兵为乱，自号八营都知兵马使……行密遂据庐州」，直接支持；十国春秋吴卷据 profile sourceNote 提及（未取原文）。所引段落未明载起兵确年，约系于中和年间。单一可定位正史本传，评为 limited。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202068,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "高骈死后，杨行密攻入扬州。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301821,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一本传记「行密闻骈死，缟军向城哭三日，攻其西门……行密遂入扬州」，直接支持。入扬州之年所引段落未明载，约系高骈死后（光启三年，887）。单一可定位正史本传，评为 limited。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202069,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "天复二年（902），唐昭宗遣江淮宣谕使李俨拜杨行密为东面诸道行营都统、检校太师、中书令，封吴王，使讨朱全忠。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301822,
+        "relation": "support"
+      },
+      {
+        "citationId": 8301825,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "两部独立北宋史料互证：新五代史卷六十一记「遣江淮宣谕使李俨拜行密东面诸道行营都统、检校太师、中书令，封吴王」；资治通鉴卷二百六十三唐纪七十九天复二年记「拜行密东面行营都统、中书令、吴王，以讨朱全忠」。二者分别为纪传体与编年体，记载一致且细节互补（李俨、御衣书、讨朱全忠），作者与成书条件具相应见闻，关键事实无缺口，评为 sufficient。已检范围未见异说。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202070,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "天祐二年（905）十一月，杨行密卒，年五十四，谥曰武忠。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301823,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一本传记「十一月，行密卒，年五十四，谥曰武忠」，为直接记载；单一可定位正史本传，未另查互证，评为 limited。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8202071,
+    "subjectIds": [
+      7001330
+    ],
+    "statement": "杨溥僭号称帝后，追尊杨行密为太祖武皇帝，陵曰兴陵。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301824,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "新五代史卷六十一本传记「溥僭号，追尊行密为太祖武皇帝，陵曰兴陵」，直接支持。追尊之年所引段落未明载，约在杨溥称帝（919）后。单一可定位正史本传，评为 limited。",
+      "review": {
+        "reviewerId": "agent-yang-xingmi",
+        "reviewedAt": "2026-09-15T10:47:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

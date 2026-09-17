@@ -1,0 +1,217 @@
+[
+  {
+    "id": 8101860,
+    "personId": 7001330,
+    "personSlug": "yang-xingmi",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "庐州合肥出生",
+    "dateLabel": "唐宣宗大中六年（852年，推定的生年）",
+    "temporal": {
+      "start": {
+        "year": 852,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "新五代史卷六十一吴世家载杨行密天祐二年（905）卒、年五十四；以中国传统虚岁计，卒年减寿数逆推其生年为852年（唐宣宗大中六年）。原书未直书生年，故此为由卒年与年龄推算之结果。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨行密，字化源，庐州合淝（今安徽合肥）人。其天祐二年（905）卒，年五十四，逆推约生于852年（唐宣宗大中六年）。",
+        "claimIds": [
+          8202065,
+          8202064,
+          8202066
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101861,
+    "personId": 7001330,
+    "personSlug": "yang-xingmi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "起兵据庐州",
+    "dateLabel": "唐僖宗中和年间（约882—883年，所引段落未明载确年）",
+    "temporal": {
+      "start": {
+        "year": 882,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 883,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：dateLabel 引唐僖宗中和年间（882—883年）起兵据庐州，原文未明载确年，取中和二至三年。",
+    "afterEntryIds": [
+      8101860
+    ],
+    "paragraphs": [
+      {
+        "text": "唐僖宗中和年间，杨行密奋起斩杀对方、携首而出，因起兵为乱，自号八营都知兵马使；刺史郎幼复弃城走，行密遂据庐州。",
+        "claimIds": [
+          8202067
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101862,
+    "personId": 7001330,
+    "personSlug": "yang-xingmi",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "入据扬州",
+    "dateLabel": "高骈死后（约唐僖宗光启三年，887年）",
+    "temporal": {
+      "start": {
+        "year": 887,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：高骈死于光启三年（887年），杨行密入扬州在该年。",
+    "afterEntryIds": [
+      8101861
+    ],
+    "paragraphs": [
+      {
+        "text": "淮南节度使高骈死后，杨行密缟军向扬州城哭三日，攻其西门，守将秦彦、毕师铎奔于东塘，行密遂入扬州。",
+        "claimIds": [
+          8202068
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101863,
+    "personId": 7001330,
+    "personSlug": "yang-xingmi",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "唐封吴王",
+    "dateLabel": "天复二年（902年）",
+    "temporal": {
+      "start": {
+        "year": 902,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101862
+    ],
+    "paragraphs": [
+      {
+        "text": "天复二年（902），唐昭宗遣江淮宣谕使李俨拜杨行密为东面诸道行营都统、检校太师、中书令，封吴王，使讨朱全忠。新五代史与资治通鉴俱载其事。",
+        "claimIds": [
+          8202069
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101864,
+    "personId": 7001330,
+    "personSlug": "yang-xingmi",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "天祐二年去世",
+    "dateLabel": "天祐二年十一月（905年）",
+    "temporal": {
+      "start": {
+        "year": 905,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101863
+    ],
+    "paragraphs": [
+      {
+        "text": "天祐二年（905）十一月，杨行密卒，年五十四，谥曰武忠；子杨渥立。",
+        "claimIds": [
+          8202070
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101865,
+    "personId": 7001330,
+    "personSlug": "yang-xingmi",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "追尊太祖武皇帝",
+    "dateLabel": "杨溥僭号称帝后（约919年，所引段落未明载确年）",
+    "temporal": {
+      "start": {
+        "year": 919,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：杨溥称帝在武义二年（919年），追尊太祖武皇帝在其后，推定于同年。",
+    "afterEntryIds": [
+      8101864
+    ],
+    "paragraphs": [
+      {
+        "text": "杨溥僭号称帝后，追尊杨行密为太祖武皇帝，陵曰兴陵。",
+        "claimIds": [
+          8202071
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

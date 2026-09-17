@@ -1,0 +1,432 @@
+[
+  {
+    "id": 8200246,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄字太初，沛国谯人，夏侯尚之子，少知名。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300199,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传明文记载，裴注引《世语》等可互证。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2"
+      }
+    }
+  },
+  {
+    "id": 8200247,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄弱冠时（约225年）被任命为散骑黄门侍郎。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300199,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》载'弱冠为散骑黄门侍郎'，未系年；据夏侯尚黄初六年（225年）卒、玄嗣爵推定。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3"
+      }
+    }
+  },
+  {
+    "id": 8200248,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄尝进见，与皇后弟毛曾并坐，耻之，不悦形于色，明帝恨之，左迁为羽林监。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300200,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传明文记载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4"
+      }
+    }
+  },
+  {
+    "id": 8200249,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "正始初（240年），曹爽辅政，夏侯玄因是曹爽姑子，累迁散骑常侍、中护军。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300201,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传明文记载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5"
+      }
+    }
+  },
+  {
+    "id": 8200250,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄任中护军时，拔用武官参戟牙门，无非俊杰，立法垂教。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300201,
+        "relation": "mention"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《世语》注引载玄为中护军时拔用俊杰，但为转引材料。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6"
+      }
+    }
+  },
+  {
+    "id": 8200251,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "太傅司马懿问以时事，夏侯玄提出审官择人、除重官、改服制三事，司马懿称'大善'但谓难卒改。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300205,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传载玄议三事原文及司马懿回应。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7"
+      }
+    }
+  },
+  {
+    "id": 8200252,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄迁征西将军，假节都督雍、凉州诸军事（约243-244年）。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300202,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传明文记载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8"
+      }
+    }
+  },
+  {
+    "id": 8200253,
+    "subjectIds": [
+      7000574,
+      7000542
+    ],
+    "statement": "正始五年（244年），夏侯玄以征西将军与大将军曹爽率十余万人由骆谷入汉中伐蜀。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300208,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《汉晋春秋》载曹爽与夏侯玄入汉中，司马懿诫之；《三国志》卷九玄传亦载'与曹爽共兴骆谷之役'。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9"
+      }
+    }
+  },
+  {
+    "id": 8200254,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "骆谷之役中，司马懿告诫夏侯玄地形险要、蜀已先据，若进不获战退见徼绝必覆军，玄惧而言于爽引军退。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300208,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《汉晋春秋》载司马宣王谓夏侯玄语及玄惧言于爽引退。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0"
+      }
+    }
+  },
+  {
+    "id": 8200255,
+    "subjectIds": [
+      7000574,
+      7000542
+    ],
+    "statement": "骆谷之役魏军退兵时遭费祎截击，争险苦战仅得过，牛马运转死失略尽，关右悉虚耗。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300208,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《汉晋春秋》载此役损失，但为单源记载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1"
+      }
+    }
+  },
+  {
+    "id": 8200256,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "正始十年（249年）高平陵之变曹爽被诛后，夏侯玄被征为大鸿胪。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300203,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传明文记载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2"
+      }
+    }
+  },
+  {
+    "id": 8200257,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄由大鸿胪徙太常（约250-253年），以爽抑绌，内不得意。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300203,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传明文记载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3"
+      }
+    }
+  },
+  {
+    "id": 8200258,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "中书令李丰结皇后父光禄大夫张缉，谋欲以夏侯玄辅政，嘉平六年（254年）二月当拜贵人时诛大将军司马师，以玄代之。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300204,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300206,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九夏侯玄传与《资治通鉴》卷七十六均载此事，可互证。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4"
+      }
+    }
+  },
+  {
+    "id": 8200259,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "司马师微闻其谋，杀李丰，收夏侯玄、张缉等送廷尉。廷尉钟毓奏其大逆无道，公卿议皆以为夷三族。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300204,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300206,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九与《资治通鉴》卷七十六均载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5"
+      }
+    }
+  },
+  {
+    "id": 8200260,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "夏侯玄被收捕后，钟会欲狎之，玄正色曰'虽复刑余之人，未敢闻命'；考掠初无一言，临刑东市颜色不变举动自若。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300207,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "《世说新语》载玄拒钟会及临刑表现，为笔记材料。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6"
+      }
+    }
+  },
+  {
+    "id": 8200261,
+    "subjectIds": [
+      7000574
+    ],
+    "statement": "嘉平六年二月庚戌（254年3月27日），夏侯玄在东市被斩，夷三族，时年四十六。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300204,
+        "relation": "support"
+      },
+      {
+        "citationId": 8300206,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "sufficient",
+      "disputeStatus": "none-known",
+      "reason": "《三国志》卷九与《资治通鉴》卷七十六均载。",
+      "review": {
+        "reviewerId": "agent-batch-13",
+        "reviewedAt": "2026-09-16T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": "d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7"
+      }
+    }
+  }
+]

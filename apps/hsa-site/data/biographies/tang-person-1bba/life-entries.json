@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101649,
+    "personId": 7001291,
+    "personSlug": "tang-person-1bba",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "密谋废武后",
+    "dateLabel": "664年",
+    "temporal": {
+      "start": {
+        "year": 664,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "上官仪在唐高宗朝任宰相，因密谋废武后，事泄被杀。",
+        "claimIds": [
+          8201827
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

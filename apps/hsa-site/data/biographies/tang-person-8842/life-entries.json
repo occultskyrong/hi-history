@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101665,
+    "personId": 7001310,
+    "personSlug": "tang-person-8842",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "参与肃宗即位",
+    "dateLabel": "756年",
+    "temporal": {
+      "start": {
+        "year": 756,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "张良娣为唐肃宗皇后，与李辅国勾结。",
+        "claimIds": [
+          8201843
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

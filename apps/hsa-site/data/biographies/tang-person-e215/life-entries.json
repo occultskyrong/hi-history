@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101677,
+    "personId": 7001298,
+    "personSlug": "tang-person-e215",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "张九龄罢相",
+    "dateLabel": "736年",
+    "temporal": {
+      "start": {
+        "year": 736,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "张九龄因谏阻废太子、反对牛仙客入相、指斥李林甫，被玄宗罢相。",
+        "claimIds": [
+          8201855
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

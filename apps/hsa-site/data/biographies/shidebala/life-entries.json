@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101464,
+    "personId": 7001878,
+    "personSlug": "shidebala",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "确立储位",
+    "dateLabel": "1316年",
+    "temporal": {
+      "start": {
+        "year": 1316,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "被立为皇太子，成为仁宗之后的法定继承人。",
+        "claimIds": [
+          8201642
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101465,
+    "personId": 7001878,
+    "personSlug": "shidebala",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位与新政",
+    "dateLabel": "1320年",
+    "temporal": {
+      "start": {
+        "year": 1320,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "即位后试图整顿财政、裁减冗官，并依靠拜住等推进政务。",
+        "claimIds": [
+          8201643
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101466,
+    "personId": 7001878,
+    "personSlug": "shidebala",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "南坡遇害",
+    "dateLabel": "1323年",
+    "temporal": {
+      "start": {
+        "year": 1323,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "自上都南返途中，铁失等禁卫和官员发动政变，英宗与拜住被杀。",
+        "claimIds": [
+          8201644
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

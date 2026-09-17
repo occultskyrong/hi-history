@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100880,
+    "personId": 7000532,
+    "personSlug": "han-projection-ee2be711",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "曹丕被立为魏太子",
+    "dateLabel": "217年",
+    "temporal": {
+      "start": {
+        "year": 217,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "217年，曹操立曹丕为魏太子。曹丕此前任五官中郎将，与曹植之间已有宾客、文学之士分别依附的局面；册立后，魏国继承人确定为曹丕。",
+        "claimIds": [
+          8201018
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

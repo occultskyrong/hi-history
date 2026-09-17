@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101753,
+    "personId": 7001097,
+    "personSlug": "wang-shuwen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "进入东宫",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "与顺宗建立政治关系，具体早年任职需核对。",
+        "claimIds": [
+          8201945
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101754,
+    "personId": 7001097,
+    "personSlug": "wang-shuwen",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "推动革新",
+    "dateLabel": "805年",
+    "temporal": {
+      "start": {
+        "year": 805,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "参与宫市、财政、宦官与官员任用改革。",
+        "claimIds": [
+          8201946
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101755,
+    "personId": 7001097,
+    "personSlug": "wang-shuwen",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "失败与死亡",
+    "dateLabel": "805年",
+    "temporal": {
+      "start": {
+        "year": 805,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "顺宗退位后被贬，最终处死。",
+        "claimIds": [
+          8201947
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

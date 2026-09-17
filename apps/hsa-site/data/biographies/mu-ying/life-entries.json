@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101348,
+    "personId": 7001959,
+    "personSlug": "mu-ying",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "军中成长",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在朱元璋军中成长并参与福建、西北等地战事，形成独立统兵经验。",
+        "claimIds": [
+          8201518
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101349,
+    "personId": 7001959,
+    "personSlug": "mu-ying",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "参与云南平定",
+    "dateLabel": "1381年",
+    "temporal": {
+      "start": {
+        "year": 1381,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "作为副将随傅友德入云南，参与曲靖、昆明和大理方向作战。",
+        "claimIds": [
+          8201519
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101350,
+    "personId": 7001959,
+    "personSlug": "mu-ying",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "留镇云南",
+    "dateLabel": "1382年",
+    "temporal": {
+      "start": {
+        "year": 1382,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "战争后留在云南，组织卫所、屯田与地方关系，军事接收转为长期治理。",
+        "claimIds": [
+          8201520
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

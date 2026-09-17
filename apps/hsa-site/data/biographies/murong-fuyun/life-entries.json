@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101351,
+    "personId": 7001013,
+    "personSlug": "murong-fuyun",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "吐谷浑王族",
+    "dateLabel": "619年",
+    "temporal": {
+      "start": {
+        "year": 619,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "早年事迹需以吐谷浑相关本传和通鉴为准。",
+        "claimIds": [
+          8201521
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101352,
+    "personId": 7001013,
+    "personSlug": "murong-fuyun",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "面对隋军西进",
+    "dateLabel": "608年",
+    "temporal": {
+      "start": {
+        "year": 608,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "隋军进入河湟后退避，王族与部众流动加剧。",
+        "claimIds": [
+          8201522
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101353,
+    "personId": 7001013,
+    "personSlug": "murong-fuyun",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "唐初战事",
+    "dateLabel": "635年",
+    "temporal": {
+      "start": {
+        "year": 635,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "唐军西进后其政权继续承受压力，结局记载有异文。",
+        "claimIds": [
+          8201523
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

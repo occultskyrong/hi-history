@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100418,
+    "personId": 7000339,
+    "personSlug": "corpus-8d3e-8be9",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "李傕郭汜攻入长安夺取朝廷",
+    "dateLabel": "192年",
+    "temporal": {
+      "start": {
+        "year": 192,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "初平三年，王允与吕布杀董卓后掌握长安朝廷，却未能妥善安置董卓旧部；李傕、郭汜等求赦未获，本想解散逃亡，贾诩则劝其收集凉州兵西攻长安以求自保；王允依赖吕布守城，试图以朝廷诏令和城防阻止旧部回攻；李傕、郭汜在进军途中联络董卓旧部，兵力扩大后持续围攻长安；城中守军压力加大，吕布出战失利后离开；李傕、郭汜攻入长安，杀王允并控制献帝与百官；董卓被杀后短暂由王允主持的中枢随即被另一批军阀取代；",
+        "claimIds": [
+          8200502
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100419,
+    "personId": 7000339,
+    "personSlug": "corpus-8d3e-8be9",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "曹操败张绣于宛城",
+    "dateLabel": "197年",
+    "temporal": {
+      "start": {
+        "year": 197,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "197年，曹操进攻宛城，张绣先降后反。张绣夜袭曹营，曹操军败退，曹昂、曹安民和典韦死于战事，曹操率余部撤出。张绣仍控制宛城。",
+        "claimIds": [
+          8200503
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

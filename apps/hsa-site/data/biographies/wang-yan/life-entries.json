@@ -1,0 +1,349 @@
+[
+  {
+    "id": 8101762,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "王建幼子，生于899年",
+    "dateLabel": "唐光化二年（899年）",
+    "temporal": {
+      "start": {
+        "year": 899,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《十国春秋·前蜀后主本纪》载其生于光化二年（899年）；王建907年称帝，王衍为幼子，生年据诸书系于899年。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "王衍，本名王宗衍，字化源，是前蜀高祖王建最小的儿子，母亲为徐贤妃。他生于899年（唐光化二年）。",
+        "claimIds": [
+          8201954,
+          8201955
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101763,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "被立为皇太子",
+    "dateLabel": "918年",
+    "temporal": {
+      "start": {
+        "year": 918,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101762
+    ],
+    "paragraphs": [
+      {
+        "text": "王建晚年，原太子王元膺死于宫中变乱，储位空缺。因徐贤妃得宠，加之王衍善于应对，王建最终在918年立王衍为皇太子。",
+        "claimIds": [
+          8201956
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101764,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "嗣位为前蜀后主",
+    "dateLabel": "918年",
+    "temporal": {
+      "start": {
+        "year": 918,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101763
+    ],
+    "paragraphs": [
+      {
+        "text": "918年，王建去世，王衍嗣位，成为前蜀后主。",
+        "claimIds": [
+          8201957
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101765,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "在位与奢靡统治（918—925）",
+    "dateLabel": "918—925年",
+    "temporal": {
+      "start": {
+        "year": 918,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 925,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101764
+    ],
+    "paragraphs": [
+      {
+        "text": "王衍在位期间（918—925），先后改元乾德、咸康。",
+        "claimIds": [
+          8201958
+        ]
+      },
+      {
+        "text": "他宠信宦官王承休、佞臣韩昭等，大兴土木，营建宣华苑等宫苑，奢侈游乐，不修军政，前蜀边备由此松弛。",
+        "claimIds": [
+          8201959
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101766,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "出巡蜀北，闻警奔还",
+    "dateLabel": "925年秋",
+    "temporal": {
+      "start": {
+        "year": 925,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《新五代史·前蜀世家》叙王衍北巡、闻唐师来伐在925年（同光三年）伐蜀之役中，故系于是年；具体月日未载。",
+    "afterEntryIds": [
+      8101765
+    ],
+    "paragraphs": [
+      {
+        "text": "925年秋，王衍出巡蜀北，后唐出兵伐蜀的消息传来，他仓促撤回成都。",
+        "claimIds": [
+          8201960
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101767,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "后唐入蜀，升迁桥出降",
+    "dateLabel": "925年十一月",
+    "temporal": {
+      "start": {
+        "year": 925,
+        "month": 11,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101766
+    ],
+    "paragraphs": [
+      {
+        "text": "925年秋，后唐魏王李继岌、枢密使郭崇韬率军自凤州入蜀，连克兴州、凤州等地，进逼成都。",
+        "claimIds": [
+          8201961
+        ]
+      },
+      {
+        "text": "同年十一月，王衍在升迁桥（升仙桥）面缚衔璧出降，后唐军进入成都，前蜀灭亡。",
+        "claimIds": [
+          8201962
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101768,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "residence-travel",
+    "title": "举族迁往洛阳",
+    "dateLabel": "925—926年",
+    "temporal": {
+      "start": {
+        "year": 925,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 926,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "temporalBasis": null,
+    "afterEntryIds": [
+      8101767
+    ],
+    "paragraphs": [
+      {
+        "text": "出降后，王衍奉后唐之命，举族迁往洛阳。",
+        "claimIds": [
+          8201963
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101769,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "秦川驿被诛",
+    "dateLabel": "926年",
+    "temporal": {
+      "start": {
+        "year": 926,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "《新五代史·前蜀世家》《资治通鉴》系王衍之死于同光四年（926年）李嗣源即位后；具体月份诸书记载不一，故系年不系月。",
+    "afterEntryIds": [
+      8101768
+    ],
+    "paragraphs": [
+      {
+        "text": "926年，后唐庄宗李存勖死于兴教门之变，明宗李嗣源即位。伶人景进对李嗣源进言，称王衍党羽仍在，宜尽诛以绝后患。",
+        "claimIds": [
+          8201964
+        ]
+      },
+      {
+        "text": "李嗣源遂遣使于秦川驿将王衍及其宗族全部诛杀。",
+        "claimIds": [
+          8201965
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101770,
+    "personId": 7001333,
+    "personSlug": "wang-yan",
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "身后：宗室覆灭与宫物北迁",
+    "dateLabel": "926年以后",
+    "temporal": {
+      "start": {
+        "year": 926,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 930,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：王衍被诛在同光四年（926年）；宗室覆灭与宫物北迁在其后数年，取926—930年。",
+    "afterEntryIds": [
+      8101769
+    ],
+    "paragraphs": [
+      {
+        "text": "王衍被诛后，前蜀宗室覆灭，宫人财物被迁往洛阳。",
+        "claimIds": [
+          8201966
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

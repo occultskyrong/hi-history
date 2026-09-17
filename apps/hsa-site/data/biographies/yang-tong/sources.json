@@ -1,0 +1,39 @@
+[
+  {
+    "id": 8402498,
+    "workId": "work-dianshu",
+    "title": "隋书",
+    "authors": [
+      "魏徵等"
+    ],
+    "sourceType": "official-history",
+    "compositionLabel": "唐初武德、贞观年间撰；本轮未核定各篇具体定稿年月",
+    "compositionTime": null,
+    "edition": null,
+    "url": "https://zh.wikisource.org/wiki/隋書"
+  },
+  {
+    "id": 8402499,
+    "workId": "work-zizhi-tongjian",
+    "title": "资治通鉴",
+    "authors": [
+      "司马光"
+    ],
+    "sourceType": "chronicle",
+    "compositionLabel": "北宋元丰七年（1084年）成书",
+    "compositionTime": {
+      "start": {
+        "year": 1084,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "gregorian",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "edition": null,
+    "url": "https://zh.wikisource.org/wiki/資治通鑑"
+  }
+]

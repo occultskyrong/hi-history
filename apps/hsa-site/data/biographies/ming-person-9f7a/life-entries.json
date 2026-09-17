@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101339,
+    "personId": 7002094,
+    "personSlug": "ming-person-9f7a",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "邓茂七的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "邓茂七",
+        "claimIds": [
+          8201509
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

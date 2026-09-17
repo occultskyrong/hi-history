@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101976,
+    "personId": 7001553,
+    "personSlug": "zhao-gou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与出使",
+    "dateLabel": "1107年",
+    "temporal": {
+      "start": {
+        "year": 1107,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "靖康危机中曾出使金营，后在外组织兵马。",
+        "claimIds": [
+          8202186
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101977,
+    "personId": 7001553,
+    "personSlug": "zhao-gou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位与南渡",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "应天府即位，在战事中辗转南移。",
+        "claimIds": [
+          8202187
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101978,
+    "personId": 7001553,
+    "personSlug": "zhao-gou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "临安与绍兴体制",
+    "dateLabel": "1138年",
+    "temporal": {
+      "start": {
+        "year": 1138,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以临安为中心重建中央、议和并收兵权。",
+        "claimIds": [
+          8202188
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

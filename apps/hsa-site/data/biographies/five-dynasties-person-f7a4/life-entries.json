@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100800,
+    "personId": 7001377,
+    "personSlug": "five-dynasties-person-f7a4",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "即位",
+    "dateLabel": "954年",
+    "temporal": {
+      "start": {
+        "year": 954,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "柴荣为后周世宗，推行改革，整顿军政，均定田赋，限制佛教，扩张领土。",
+        "claimIds": [
+          8200938
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100713,
+    "personId": 7001064,
+    "personSlug": "dou-jiande",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "西援洛阳",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "集结河北夏军，由洺州方向向西南推进，沿黄河水陆并进，准备救援被唐军包围的王世充。",
+        "claimIds": [
+          8200851
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100714,
+    "personId": 7001064,
+    "personSlug": "dou-jiande",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "虎牢战败被俘",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "夏军在汜水列阵，唐军渡水夹击；窦建德受伤坠马后被俘。",
+        "claimIds": [
+          8200852
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100715,
+    "personId": 7001064,
+    "personSlug": "dou-jiande",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "夏政权终结",
+    "dateLabel": "621年",
+    "temporal": {
+      "start": {
+        "year": 621,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "被押至洛阳后，王世充失去外援并投降；窦建德随后被送往长安处死。",
+        "claimIds": [
+          8200853
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

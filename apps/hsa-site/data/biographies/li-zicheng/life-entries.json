@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101119,
+    "personId": 7001955,
+    "personSlug": "li-zicheng",
+    "scope": "lifetime",
+    "category": "family",
+    "title": "早年与从军",
+    "dateLabel": "1606年",
+    "temporal": {
+      "start": {
+        "year": 1606,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在陕北生计危机中加入起事军。",
+        "claimIds": [
+          8201277
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101120,
+    "personId": 7001955,
+    "personSlug": "li-zicheng",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "流动作战与扩张",
+    "dateLabel": "1628年",
+    "temporal": {
+      "start": {
+        "year": 1628,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "由多首领之一成长为强大集团。",
+        "claimIds": [
+          8201278
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101121,
+    "personId": 7001955,
+    "personSlug": "li-zicheng",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "入京与败亡",
+    "dateLabel": "1644年",
+    "temporal": {
+      "start": {
+        "year": 1644,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "入北京后失去华北，次年死于湖北。",
+        "claimIds": [
+          8201279
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

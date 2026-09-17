@@ -1,0 +1,81 @@
+[
+  {
+    "id": 8200354,
+    "subjectIds": [
+      7000606
+    ],
+    "statement": "胡济官至镇西大将军。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300303,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "「镇西大将军胡济」由《三国志》卷四十四《蒋琬费祎姜维传》直接记载。本轮核读维基文库转录，未与影印底本校勘；作者所据具体原始记录及证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-huji-evidence-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200355,
+    "subjectIds": [
+      7000606,
+      7000549
+    ],
+    "statement": "延熙十九年，姜维与镇西大将军胡济期会上邽。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300303,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "「与镇西大将军胡济期会上邽」由《三国志》卷四十四《蒋琬费祎姜维传》直接记载。本轮核读维基文库转录，未与影印底本校勘；作者所据具体原始记录及证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-huji-evidence-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200356,
+    "subjectIds": [
+      7000606
+    ],
+    "statement": "胡济未能按约抵达上邽，致使姜维军为邓艾所破于段谷。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300303,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "「济失誓不至，故维为魏大将邓艾所破于段谷」由《三国志》卷四十四《蒋琬费祎姜维传》直接记载。本轮核读维基文库转录，未与影印底本校勘；作者所据具体原始记录及证据链独立性未核定，现有支持有限，已检范围未见相反记载。",
+      "review": {
+        "reviewerId": "codex-terra-huji-evidence-review",
+        "reviewedAt": "2026-09-15T10:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100511,
+    "personId": 7000595,
+    "personSlug": "corpus-90ed-5faa",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "费祎遇刺与姜维扩军北出",
+    "dateLabel": "253年",
+    "temporal": {
+      "start": {
+        "year": 253,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "253年正月，蜀汉大将军费祎在汉寿与诸将大会，魏降人郭循在席间刺杀费祎；费祎去世后，姜维率数万人从石营出发，经董亭进围南安；魏雍州刺史陈泰率军到洛门解围，姜维因粮尽撤军。",
+        "claimIds": [
+          8200608
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

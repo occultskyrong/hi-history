@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100101,
+    "personId": 7000665,
+    "personSlug": "completion-three-kingdoms-0255-dong-guan-zhi-luan-42a9e686",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"毌丘俭文钦起兵反司马师\"",
+    "dateLabel": "255年",
+    "temporal": {
+      "start": {
+        "year": 255,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "255年，毌丘俭、文钦矫太后诏，起兵于寿春，移檄州郡，以讨司马师为名；司马师率中外诸军讨之，使荆州刺史王基为前军，使诸葛诞督豫州军向寿春，使征东将军胡遵督青、徐军出谯宋之间，使监军王基督前锋诸军在汝阳。毌丘俭、文钦进不能战，退恐寿春见袭，计穷不知所为；淮南吏士家皆在北，众心沮散，降者相属。毌丘俭为安",
+        "claimIds": [
+          8200135
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100102,
+    "personId": 7000665,
+    "personSlug": "completion-three-kingdoms-0255-dong-guan-zhi-luan-42a9e686",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "王基督的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200136
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": 8200091,
+    "subjectIds": [
+      7000512
+    ],
+    "statement": "张辽：官渡之战（建安五年。公元200年，袁绍军从黎阳南下，曹操先后在白马、延津迎击，随后退守官渡。两军相持数月后，曹操袭击乌巢粮营，袁绍军撤回河北。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300069,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "张辽：官渡之战（建安五年。公元200年，袁绍军从黎阳南下，曹操先后在白马、延津迎击，随后退守官渡。两军相持数月后，曹操袭击乌巢粮营，袁绍军撤回河北。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  },
+  {
+    "id": 8200092,
+    "subjectIds": [
+      7000512
+    ],
+    "statement": "张辽：曹操北征乌桓（建安十二年（207年）。207年，曹操出卢龙塞北征乌桓，行军经白檀、平冈而向柳城。八月，曹军在白狼山与蹋顿等部相遇，张辽为先锋击破乌桓军，蹋顿被斩，袁尚、袁熙逃往辽东。",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8300070,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "张辽：曹操北征乌桓（建安十二年（207年）。207年，曹操出卢龙塞北征乌桓，行军经白檀、平冈而向柳城。八月，曹军在白狼山与蹋顿等部相遇，张辽为先锋击破乌桓军，蹋顿被斩，袁尚、袁熙逃往辽东。",
+      "review": {
+        "reviewerId": "batch-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

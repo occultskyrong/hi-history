@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101945,
+    "personId": 7001562,
+    "personSlug": "zhang-hongfan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "将门与从军",
+    "dateLabel": "1238年",
+    "temporal": {
+      "start": {
+        "year": 1238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "出身张柔家族，进入蒙古—元军体系并参与北方与襄樊方向战事。",
+        "claimIds": [
+          8202155
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101946,
+    "personId": 7001562,
+    "personSlug": "zhang-hongfan",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "南征与追击流亡宋廷",
+    "dateLabel": "1276年",
+    "temporal": {
+      "start": {
+        "year": 1276,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "随元军推进江南，后奉命追击宋朝沿海流亡力量。",
+        "claimIds": [
+          8202156
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101947,
+    "personId": 7001562,
+    "personSlug": "zhang-hongfan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "崖山与身后",
+    "dateLabel": "1279年",
+    "temporal": {
+      "start": {
+        "year": 1279,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "统军攻破崖山，次年去世。",
+        "claimIds": [
+          8202157
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

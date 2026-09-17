@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101529,
+    "personId": 7001726,
+    "personSlug": "song-person-478a",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "章惇的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "章惇",
+        "claimIds": [
+          8201707
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

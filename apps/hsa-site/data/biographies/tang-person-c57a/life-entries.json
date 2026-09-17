@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101673,
+    "personId": 7001292,
+    "personSlug": "tang-person-c57a",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "太子李弘暴卒",
+    "dateLabel": "675年",
+    "temporal": {
+      "start": {
+        "year": 675,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "李弘为唐高宗太子，仁孝，为武后所忌。从上幸合壁宫，暴卒。",
+        "claimIds": [
+          8201851
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

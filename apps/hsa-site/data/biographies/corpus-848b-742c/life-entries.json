@@ -1,0 +1,105 @@
+[
+  {
+    "id": 8100331,
+    "personId": 7000559,
+    "personSlug": "corpus-848b-742c",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "诸葛亮北驻汉中，蒋琬统留府事",
+    "dateLabel": "建兴五年（227年）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "建兴五年，诸葛亮率蜀汉诸军北驻汉中，把后方整备转化为北伐前沿部署。诸葛亮离开成都时，命张裔与蒋琬统留府事，明确区分前线统兵与首都留守两项责任。这一安排使北驻把政务、赋役和物资调度继续置于可运作的文官体系中，并保持前后方文书往来。",
+        "claimIds": [
+          8200393
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100332,
+    "personId": 7000559,
+    "personSlug": "corpus-848b-742c",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "蒋琬在涪县病重，费祎接任尚书令进入中枢",
+    "dateLabel": "延熙九年（246年）",
+    "temporal": {
+      "start": {
+        "year": 246,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100331
+    ],
+    "paragraphs": [
+      {
+        "text": "蒋琬长期在涪县主持蜀汉军政，病势加重后不能继续承担原有事务。费祎先接替蒋琬担任尚书令，掌握朝廷奏章和政务协调，并在蒋琬仍在世时逐步熟悉军国事务。这个职位转换让蜀汉不必等到蒋琬去世后才临时寻找新的文书负责人，尚书台开始承担交接。",
+        "claimIds": [
+          8200394
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100333,
+    "personId": 7000559,
+    "personSlug": "corpus-848b-742c",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "蒋琬在涪县病卒，费祎承接辅政",
+    "dateLabel": "延熙九年（246年）",
+    "temporal": {
+      "start": {
+        "year": 246,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100332
+    ],
+    "paragraphs": [
+      {
+        "text": "蒋琬病卒后，刘禅认可费祎的才干和资望，使他承担蒋琬之后的辅政责任。费祎正式成为蜀汉军政中枢的主要主持者，姜维则继续承担北方边防和出兵任务。蜀廷以职位交接而非仓促大战回应丞相系统变化，内政与汉中守备因此连续下来，边镇军令未因此中断。",
+        "claimIds": [
+          8200395
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  }
+]

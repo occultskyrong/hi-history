@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100957,
+    "personId": 7001872,
+    "personSlug": "jin-person-df1e",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "刘豫的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘豫",
+        "claimIds": [
+          8201099
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

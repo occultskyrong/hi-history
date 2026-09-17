@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101389,
+    "personId": 7002279,
+    "personSlug": "qing-person-01d9",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "福康安的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "福康安",
+        "claimIds": [
+          8201561
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101001,
+    "personId": 7001565,
+    "personSlug": "li-gang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入仕与边政议论",
+    "dateLabel": "1083年",
+    "temporal": {
+      "start": {
+        "year": 1083,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "经科举入仕，逐步参与中央政务，在宋金关系恶化前已关注军政与边防。",
+        "claimIds": [
+          8201148
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101002,
+    "personId": 7001565,
+    "personSlug": "li-gang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "开封守御与援太原",
+    "dateLabel": "1126年",
+    "temporal": {
+      "start": {
+        "year": 1126,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "反对弃守开封，组织第一次围城防御；夜袭失败后一度被罢，因军民请愿复职，后反对割让三镇并奉命援太原。",
+        "claimIds": [
+          8201149
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101003,
+    "personId": 7001565,
+    "personSlug": "li-gang",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "南宋初政与反复起落",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "高宗即位后一度入相，继续主张整顿军政与抗金，此后多次被贬斥、起用。",
+        "claimIds": [
+          8201150
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

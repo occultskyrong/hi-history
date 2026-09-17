@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101210,
+    "personId": 7001882,
+    "personSlug": "liu-futong",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "颍州起兵",
+    "dateLabel": "1351年",
+    "temporal": {
+      "start": {
+        "year": 1351,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "以白莲教网络和韩山童号召为基础发动起事，迅速扩大到淮河流域。",
+        "claimIds": [
+          8201368
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101211,
+    "personId": 7001882,
+    "personSlug": "liu-futong",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "拥立韩林儿与进入汴梁",
+    "dateLabel": "1355年",
+    "temporal": {
+      "start": {
+        "year": 1355,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "拥立小明王建立宋政权，分路北伐并一度据有汴梁。",
+        "claimIds": [
+          8201369
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101212,
+    "personId": 7001882,
+    "personSlug": "liu-futong",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "军事退却与战死",
+    "dateLabel": "1359年",
+    "temporal": {
+      "start": {
+        "year": 1359,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元军反攻后退守安丰，1363年在张士诚部进攻中战败身亡。",
+        "claimIds": [
+          8201370
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

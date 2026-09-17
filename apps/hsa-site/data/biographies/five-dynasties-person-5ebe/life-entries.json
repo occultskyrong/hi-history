@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100754,
+    "personId": 7001440,
+    "personSlug": "five-dynasties-person-5ebe",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "刘鋹的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘鋹",
+        "claimIds": [
+          8200892
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

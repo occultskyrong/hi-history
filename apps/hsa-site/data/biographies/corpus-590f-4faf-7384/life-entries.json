@@ -1,0 +1,375 @@
+[
+  {
+    "id": 8100192,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "弱冠为散骑黄门侍郎",
+    "dateLabel": "约225年前后（弱冠时）",
+    "temporal": {
+      "start": {
+        "year": 225,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《三国志》仅载'弱冠为散骑黄门侍郎'，未系年；据夏侯尚黄初六年（225年）卒、玄嗣爵推定。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "夏侯玄字太初，沛国谯人，夏侯尚之子。少年时即有文名，弱冠之年官拜散骑黄门侍郎。",
+        "claimIds": [
+          8200246,
+          8200247
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100193,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "与毛曾并坐被贬羽林监",
+    "dateLabel": "明帝时（具体年月不详）",
+    "temporal": {
+      "start": {
+        "year": 227,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传仅记明帝时，未系年；据明帝即位（226年）推定于此。",
+    "afterEntryIds": [
+      8100192
+    ],
+    "paragraphs": [
+      {
+        "text": "夏侯玄尝进见，与皇后弟毛曾并坐，以与出身卑微的外戚同坐为耻，不悦形于色。魏明帝曹叡因此怀恨，将他左迁为羽林监。",
+        "claimIds": [
+          8200248
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100194,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "正始初累迁散骑常侍、中护军",
+    "dateLabel": "正始初（240年）",
+    "temporal": {
+      "start": {
+        "year": 240,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100193
+    ],
+    "paragraphs": [
+      {
+        "text": "正始初年，大将军曹爽辅政。夏侯玄因是曹爽姑姑的儿子（中表亲），受到重用，累迁至散骑常侍、中护军。在中护军任上，拔用的武官参戟牙门皆为一时俊杰，所立法度成为后式。",
+        "claimIds": [
+          8200249,
+          8200250
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100195,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "social",
+    "title": "上书司马懿论时政改革三事",
+    "dateLabel": "正始年间（约240-244年）",
+    "temporal": {
+      "start": {
+        "year": 240,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《三国志》载'太傅司马宣王问以时事'，未系年；据司马懿为太傅在正始初，玄任中护军后。",
+    "afterEntryIds": [
+      8100194
+    ],
+    "paragraphs": [
+      {
+        "text": "太傅司马懿向夏侯玄询问时事，夏侯玄上书提出三项改革建议：其一为审官择人，主张中正只考行迹高下，台阁总揽选官，内外相参以防朋党；其二为除重官（省郡守），认为应省郡守但任刺史，合郡县以简政富民；其三为改服制，批评世俗弥文，主张车舆服章皆从质朴，禁除华丽。司马懿回信称'大善'，但以时机不成熟、缺乏贤才为由未及施行。",
+        "claimIds": [
+          8200251
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100196,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "迁征西将军、假节都督雍凉州诸军事",
+    "dateLabel": "约243-244年",
+    "temporal": {
+      "start": {
+        "year": 243,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《三国志》载'顷之，为征西将军'，未系年；据曹爽伐蜀在正始五年（244年），玄任征西将军当略早于此。",
+    "afterEntryIds": [
+      8100195
+    ],
+    "paragraphs": [
+      {
+        "text": "夏侯玄不久迁任征西将军，假节都督雍州、凉州诸军事，统辖西线军政。",
+        "claimIds": [
+          8200252
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100197,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "骆谷之役与曹爽伐蜀",
+    "dateLabel": "正始五年（244年）",
+    "temporal": {
+      "start": {
+        "year": 244,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100196
+    ],
+    "paragraphs": [
+      {
+        "text": "正始五年，夏侯玄以征西将军与大将军曹爽率十余万人由骆谷入汉中伐蜀。太傅司马懿告诫夏侯玄：'春秋责大德重，昔武皇帝再入汉中几至大败，今兴平路势至险，蜀已先据；若进不获战退见徼绝，覆军必矣。'夏侯玄恐惧，劝说曹爽退兵。",
+        "claimIds": [
+          8200253,
+          8200254
+        ]
+      },
+      {
+        "text": "退兵途中遭蜀将费祎截击，魏军争险苦战仅得通过。所发牛马转运死失略尽，羌胡怨叹，关右悉虚耗。此役为时人所讥笑。",
+        "claimIds": [
+          8200255
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000434
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100198,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "高平陵之变后征为大鸿胪",
+    "dateLabel": "正始十年（249年）",
+    "temporal": {
+      "start": {
+        "year": 249,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100197
+    ],
+    "paragraphs": [
+      {
+        "text": "正始十年，司马懿发动高平陵之变族灭曹爽后，夏侯玄被征召回朝廷，任大鸿胪，失去兵权。此前夏侯霸欲奔蜀，邀玄同行，玄拒绝：'吾岂苟存自客于寇虏乎？'遂接受诏命前往京师。",
+        "claimIds": [
+          8200256
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100199,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "由大鸿胪徙太常",
+    "dateLabel": "嘉平年间（约250-253年）",
+    "temporal": {
+      "start": {
+        "year": 250,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：《三国志》载'数年徙太常'，未系年；据玄嘉平元年（249年）征大鸿胪，推数年徙太常约在250-253年。",
+    "afterEntryIds": [
+      8100198
+    ],
+    "paragraphs": [
+      {
+        "text": "夏侯玄由大鸿胪迁任太常。因受曹爽牵连被抑制贬黜，内常怏怏不得意。司马懿（太傅）去世后，许允对玄说'无复忧矣'，玄叹道：'士宗，卿何不见事乎？此人犹能以通家年少遇我，子元、子上不吾容也。'",
+        "claimIds": [
+          8200257
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100200,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "卷入李丰张缉谋废司马师案",
+    "dateLabel": "嘉平六年（254年）二月",
+    "temporal": {
+      "start": {
+        "year": 254,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100199
+    ],
+    "paragraphs": [
+      {
+        "text": "中书令李丰虽被大将军司马师所亲待，然私心向夏侯玄，遂结皇后父光禄大夫张缉，谋欲以夏侯玄辅政。嘉平六年二月当拜贵人时，李丰等欲趁皇帝临轩、诸营有陛兵之机，诛杀大将军司马师，以夏侯玄为大将军、张缉为骠骑将军。李丰密告黄门监苏铄、永宁署令乐敦、冗从仆射刘贤等，皆许诺从命。",
+        "claimIds": [
+          8200258
+        ]
+      },
+      {
+        "text": "司马师微闻其谋，请李丰相见质问，李丰不以实告，司马师怒以刀环击杀之。事下有司，收夏侯玄、张缉、苏铄、乐敦、贤等送廷尉。廷尉钟毓奏其'谋迫胁至尊，擅诛冢宰，大逆无道'。公卿朝臣议皆以为应依法治罪。",
+        "claimIds": [
+          8200259
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000442
+    ],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100201,
+    "personId": 7000574,
+    "personSlug": "corpus-590f-4faf-7384",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "下狱考掠、拒钟会、临刑东市",
+    "dateLabel": "嘉平六年二月庚戌（254年3月27日）",
+    "temporal": {
+      "start": {
+        "year": 254,
+        "month": 2,
+        "day": 27,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "day",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100200
+    ],
+    "paragraphs": [
+      {
+        "text": "夏侯玄被收捕后，廷尉钟毓之弟钟会先前与玄不相交好，趁机对玄表示狎昵。夏侯玄正色拒绝：'虽复刑余之人，未敢闻命！'遭受拷打审讯，始终不发一言。",
+        "claimIds": [
+          8200260
+        ]
+      },
+      {
+        "text": "庚戌日，夏侯玄在东市被处斩。临斩时格量弘济，神色不变，举动自若，时年四十六岁。其与张缉、苏铄、乐敦、刘贤等皆被夷三族，其余亲属徙乐浪郡。",
+        "claimIds": [
+          8200261
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

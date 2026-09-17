@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101685,
+    "personId": 7001302,
+    "personSlug": "tang-person-fc98",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "田承嗣据魏博",
+    "dateLabel": "763年",
+    "temporal": {
+      "start": {
+        "year": 763,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "田承嗣为安史旧将，据魏博，割据河北。",
+        "claimIds": [
+          8201863
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

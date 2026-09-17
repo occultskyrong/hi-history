@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101713,
+    "personId": 7001880,
+    "personSlug": "toghon-temur",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "皇子流转与即位",
+    "dateLabel": "1320年",
+    "temporal": {
+      "start": {
+        "year": 1320,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "明宗死后曾被迁往高丽、广西，1333年在燕帖木儿死后被迎立。",
+        "claimIds": [
+          8201891
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101714,
+    "personId": 7001880,
+    "personSlug": "toghon-temur",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "脱脱改革、灾害与红巾起事",
+    "dateLabel": "1340年",
+    "temporal": {
+      "start": {
+        "year": 1340,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朝廷恢复科举、修三史并治理黄河，但财政和徭役压力与灾荒共同引发大规模战争。",
+        "claimIds": [
+          8201892
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101715,
+    "personId": 7001880,
+    "personSlug": "toghon-temur",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "地方军阀化与北退",
+    "dateLabel": "1355年",
+    "temporal": {
+      "start": {
+        "year": 1355,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "中央对各地军队控制削弱，1368年明军逼近大都后北撤，此后继续以元帝身份统治漠南。",
+        "claimIds": [
+          8201893
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

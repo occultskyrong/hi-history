@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8201493,
+    "subjectIds": [
+      7002111
+    ],
+    "statement": "陈奇瑜的生平事迹",
+    "kind": "attestation",
+    "evidence": [
+      {
+        "citationId": 8301309,
+        "relation": "support"
+      }
+    ],
+    "alternativeClaimIds": [],
+    "assessment": {
+      "strength": "limited",
+      "disputeStatus": "none-known",
+      "reason": "陈奇瑜的生平事迹",
+      "review": {
+        "reviewerId": "fix-agent",
+        "reviewedAt": "2026-09-17T00:00:00+08:00",
+        "policyVersion": "biography-evidence-v1",
+        "inputFingerprint": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101982,
+    "personId": 7001552,
+    "personSlug": "zhao-huan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "皇子与皇太子",
+    "dateLabel": "1100年",
+    "temporal": {
+      "start": {
+        "year": 1100,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在徽宗朝成长并被立为皇太子。",
+        "claimIds": [
+          8202192
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101983,
+    "personId": 7001552,
+    "personSlug": "zhao-huan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "即位与开封危机",
+    "dateLabel": "1125年",
+    "temporal": {
+      "start": {
+        "year": 1125,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "受禅后面对金军两度围攻，朝廷在守战、求和与调兵之间反复。",
+        "claimIds": [
+          8202193
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101984,
+    "personId": 7001552,
+    "personSlug": "zhao-huan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "北迁与羁押",
+    "dateLabel": "1127年",
+    "temporal": {
+      "start": {
+        "year": 1127,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "靖康二年与徽宗、宗室官员被押北去，长期羁押于金境。",
+        "claimIds": [
+          8202194
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

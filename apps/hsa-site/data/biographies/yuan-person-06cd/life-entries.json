@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101911,
+    "personId": 7001922,
+    "personSlug": "yuan-person-06cd",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "王坚的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "王坚",
+        "claimIds": [
+          8202121
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

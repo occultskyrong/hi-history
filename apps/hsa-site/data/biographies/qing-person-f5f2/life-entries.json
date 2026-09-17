@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101432,
+    "personId": 7002297,
+    "personSlug": "qing-person-f5f2",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "溥仪的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "溥仪",
+        "claimIds": [
+          8201604
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

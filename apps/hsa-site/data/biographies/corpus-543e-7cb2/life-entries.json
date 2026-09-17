@@ -1,0 +1,620 @@
+[
+  {
+    "id": 8100173,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "family",
+    "title": "出身与幼年异相",
+    "dateLabel": "幼年；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 215,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 220,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未系其生年与幼年具体年月；《吴录》称孤城妪见而赞其有卿相之骨，按吾粲活跃于黄武元年（222年）前后，推定其幼年约在汉末建安年间（约215—220年）之间。",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "吾粲字孔休，吴郡乌程人。他幼年时，孤城一位老妇人见到他，对他的母亲说，这个孩子有卿相的骨相。",
+        "claimIds": [
+          8200220,
+          8200221
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100174,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "为孙河提拔，出仕县吏",
+    "dateLabel": "孙河任县长时；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 205,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传仅记「孫河為縣長，粲為小吏，河深奇之」，未系年；据孙河活跃于孙策时期（约200年前后），推定其入仕在此前后。",
+    "afterEntryIds": [
+      8100173
+    ],
+    "paragraphs": [
+      {
+        "text": "孙河任县长时，吾粲为小吏，孙河十分赏识他。后来孙河担任将军，能够自选长吏，于是上表推荐吾粲任曲阿丞。",
+        "claimIds": [
+          8200222,
+          8200223
+        ]
+      },
+      {
+        "text": "吾粲升任长史，在任上有显著的治理名迹。他虽出身孤微，但与同郡的陆逊、卜静等人齐名并列。",
+        "claimIds": [
+          8200224
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100175,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "孙权召为主簿、任山阴令",
+    "dateLabel": "孙权任车骑将军时；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 209,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 221,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：孙权为车骑将军在建安十四年（209年），黄武元年已迁都并称帝；本传「孫權為車騎將軍，召為主簿，出為山陰令，還為參軍校尉」叙于黄武元年洞口战前，故推定在209—221年间。",
+    "afterEntryIds": [
+      8100174
+    ],
+    "paragraphs": [
+      {
+        "text": "孙权担任车骑将军时，征召吾粲为主簿。后外放任山阴县县令，返朝后任参军校尉。",
+        "claimIds": [
+          8200225,
+          8200226
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100176,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "洞口拒曹休，舟师遇大风",
+    "dateLabel": "黄武元年（222年），洞口之战",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100175
+    ],
+    "paragraphs": [
+      {
+        "text": "黄武元年，吾粲与吕范、贺齐等人一起率领水军在洞口抵御魏将曹休。当时遇到极大风浪，各船的缆绳都被吹断，船只漂到岸边，有的被魏军俘获，有的翻覆沉没。",
+        "claimIds": [
+          8200227,
+          8200228
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100177,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "力主救援落水兵卒",
+    "dateLabel": "黄武元年（222年），洞口之战中",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100176
+    ],
+    "paragraphs": [
+      {
+        "text": "当时残存的大船上，落水未死的兵卒攀附着船舷大声呼救。其他官兵害怕人多会使船倾覆沉没，都用戈矛撞击落水者，不让他们上船。唯独吾粲与黄渊独自下令船上的人将落水者拉上来。左右之人认为船只超载必定出事。吾粲说，船若出事，我们便一起死；人家陷入绝境，怎能抛弃他们。吾粲与黄渊救活了一百多人。",
+        "claimIds": [
+          8200229,
+          8200230
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100178,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "迁会稽太守",
+    "dateLabel": "黄武元年（222年），洞口战后",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100177
+    ],
+    "paragraphs": [
+      {
+        "text": "战后，吾粲被升迁为会稽太守。",
+        "claimIds": [
+          8200231
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100179,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "social",
+    "title": "召谢谭为功曹，不就",
+    "dateLabel": "任会稽太守期间；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未系年月；按吾粲任会稽太守在洞口战（黄武元年，222年）后，平山越与拜昭义中郎将在此后不久，故推定其召谢谭在此后的数年间（约222—228年）。",
+    "afterEntryIds": [
+      8100178
+    ],
+    "paragraphs": [
+      {
+        "text": "吾粲征召处士谢谭为功曹，谢谭推说有病不来。吾粲教导他说，应龙以屈伸为神，凤凰以嘉鸣为贵，为什么一定要藏身于天外、潜鳞于深渊呢。",
+        "claimIds": [
+          8200232,
+          8200233
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100180,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "拜昭义中郎将，与吕岱平山越",
+    "dateLabel": "任会稽太守后不久；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 229,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未系年月；「粲募合人眾，拜昭義中郎將，與呂岱討平山越」叙于召谢谭后、入朝为屯骑校尉前，故推定在黄武年间（222—229年）中期。",
+    "afterEntryIds": [
+      8100179
+    ],
+    "paragraphs": [
+      {
+        "text": "吾粲招募聚合人马，被授任为昭义中郎将，与吕岱一同讨伐并平定了山越。",
+        "claimIds": [
+          8200234
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100181,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "入朝任屯骑校尉、少府",
+    "dateLabel": "平山越之后；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 229,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未系年月；平山越与入朝迁官的时间未详，按二宫之争在赤乌五年（242年）前后，太子太傅之任在此前不久，故推定在黄龙至嘉禾年间（229—238年）左右。",
+    "afterEntryIds": [
+      8100180
+    ],
+    "paragraphs": [
+      {
+        "text": "平山越后，吾粲入朝担任屯骑校尉，后迁任少府。",
+        "claimIds": [
+          8200235
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100182,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "office",
+    "title": "迁太子太傅",
+    "dateLabel": "少府之后；具体年月无考",
+    "temporal": {
+      "start": {
+        "year": 238,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 242,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：本传未系年月；迁太子太傅的时间不晚于二宫之争（赤乌五年，242年），结合其在朝任职履历，推定在赤乌初年（约238—242年）。",
+    "afterEntryIds": [
+      8100181
+    ],
+    "paragraphs": [
+      {
+        "text": "吾粲升任太子太傅。",
+        "claimIds": [
+          8200236
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100183,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "赤乌年间抗言嫡庶之分",
+    "dateLabel": "赤乌年间（约242—245年）",
+    "temporal": {
+      "start": {
+        "year": 242,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：二宫之争始于赤乌五年（242年），吾粲下狱诛在赤乌八年（245年）前后；本传「遭二宮之變，抗言執正，明嫡庶之分」叙于任太子太傅之后、下狱之前，故系于此区间。",
+    "afterEntryIds": [
+      8100182
+    ],
+    "paragraphs": [
+      {
+        "text": "遭遇二宫之变，吾粲坚持正道，明确嫡庶之分，想让鲁王孙霸出驻夏口，遣送杨竺不让他留在都邑。",
+        "claimIds": [
+          8200237,
+          8200238
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100184,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "数次致书陆逊通报朝情",
+    "dateLabel": "赤乌年间（约242—245年）",
+    "temporal": {
+      "start": {
+        "year": 242,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：本传「又數以消息語陸遜，遜時駐武昌，連表諫爭」与抗言嫡庶同期，陆逊驻武昌并连表谏争在赤乌年间，故系于242—245年。",
+    "afterEntryIds": [
+      8100183
+    ],
+    "paragraphs": [
+      {
+        "text": "吾粲又多次将朝中情况通报给陆逊。陆逊当时驻守武昌，连续上表谏诤。",
+        "claimIds": [
+          8200239
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100185,
+    "personId": 7000583,
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "被霸、竺等谮害，下狱诛",
+    "dateLabel": "赤乌八年（245年）前后",
+    "temporal": {
+      "start": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "A级：本传「由此為霸、竺等所譖害，下獄誅」与陆逊之卒（赤乌八年，245年）直接关联；陆逊因孙权遣使责让而愤恚卒，吾粲之死在陆逊被责与去世之前不久，故系于245年。",
+    "afterEntryIds": [
+      8100184
+    ],
+    "paragraphs": [
+      {
+        "text": "因此，吾粲遭到孙霸、杨竺等人的谮毁陷害，被关入监狱处死。",
+        "claimIds": [
+          8200240
+        ]
+      }
+    ],
+    "relatedEventIds": [
+      3000435
+    ],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100186,
+    "personId": 7000583,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "陈寿评吾粲以正丧身",
+    "dateLabel": "西晋泰始年间（约265—274年）撰《三国志》时",
+    "temporal": {
+      "start": {
+        "year": 265,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": {
+        "year": 274,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "B级：陈寿《三国志》成书于西晋泰始年间（约265—274年），本传评语的撰作时间与成书相近，不视为史实发生的年代。",
+    "afterEntryIds": [
+      8100185
+    ],
+    "paragraphs": [
+      {
+        "text": "陈寿评价说，吾粲、朱据遭遇艰难困厄，因为坚守正道而丧身，可悲啊。",
+        "claimIds": [
+          8200241
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100187,
+    "personId": 7000583,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "孙登临终举荐吾粲",
+    "dateLabel": "赤乌四年（241年），孙登卒前",
+    "temporal": {
+      "start": {
+        "year": 241,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "孙登在临终上书中举荐吾粲，称诸葛瑾、步骘、朱然、全琮、朱据、吕岱、吾粲、阚泽、严畯、张承、孙怡忠心为国、通达治体，希望孙权亲近任用他们。",
+        "claimIds": [
+          8200242
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  },
+  {
+    "id": 8100188,
+    "personId": 7000583,
+    "scope": "posthumous",
+    "category": "reception",
+    "title": "身后评价总结",
+    "dateLabel": "身后历年",
+    "temporal": {
+      "start": {
+        "year": 245,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100185
+    ],
+    "paragraphs": [
+      {
+        "text": "吾粲身后受到多方肯定。孤城老妇人幼称其有卿相骨相；孙登临终举荐其为忠诚通达之臣；陈寿论其因正道而死，叹为可悲。他的言行在二宫之争中成为东吴政治分裂的象征人物。",
+        "claimIds": [
+          8200221,
+          8200242,
+          8200241
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "personSlug": "corpus-543e-7cb2"
+  }
+]

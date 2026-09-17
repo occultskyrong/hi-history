@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100732,
+    "personId": 7001382,
+    "personSlug": "five-dynasties-person-0682",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "参与周世宗北伐",
+    "dateLabel": "959年",
+    "temporal": {
+      "start": {
+        "year": 959,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "韩通为后周将领，参与周世宗北伐。",
+        "claimIds": [
+          8200870
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

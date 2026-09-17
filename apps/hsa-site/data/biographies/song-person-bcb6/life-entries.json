@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101592,
+    "personId": 7001678,
+    "personSlug": "song-person-bcb6",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "完颜宗弼的生平",
+    "dateLabel": "200年",
+    "temporal": {
+      "start": {
+        "year": 200,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "完颜宗弼",
+        "claimIds": [
+          8201770
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

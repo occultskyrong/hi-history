@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100727,
+    "personId": 7001549,
+    "personSlug": "fan-zhongyan",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "求学与入仕",
+    "dateLabel": "989年",
+    "temporal": {
+      "start": {
+        "year": 989,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刻苦求学，进士及第后从地方官起步。",
+        "claimIds": [
+          8200865
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100728,
+    "personId": 7001549,
+    "personSlug": "fan-zhongyan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "西北边防",
+    "dateLabel": "1040年",
+    "temporal": {
+      "start": {
+        "year": 1040,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "参与对西夏防务和边地治理。",
+        "claimIds": [
+          8200866
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100729,
+    "personId": 7001549,
+    "personSlug": "fan-zhongyan",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "庆历新政",
+    "dateLabel": "1043年",
+    "temporal": {
+      "start": {
+        "year": 1043,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "入执政并上陈十事，随后外任。",
+        "claimIds": [
+          8200867
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

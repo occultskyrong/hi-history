@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101709,
+    "personId": 7000524,
+    "personSlug": "three-kingdoms-person-dc35",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "伏皇后被曹操下令处死",
+    "dateLabel": "214年",
+    "temporal": {
+      "start": {
+        "year": 214,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "214年，曹操以伏皇后与其父伏完谋划反叛为由，遣华歆率兵入宫收捕伏后。伏后被处死，伏氏宗族中多人同时遭杀。伏皇后所生的两位皇子也被鸩杀。",
+        "claimIds": [
+          8201887
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

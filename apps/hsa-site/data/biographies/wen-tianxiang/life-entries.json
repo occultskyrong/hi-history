@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101798,
+    "personId": 7001563,
+    "personSlug": "wen-tianxiang",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "科举与仕宦",
+    "dateLabel": "1236年",
+    "temporal": {
+      "start": {
+        "year": 1236,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "状元及第后历任地方和中央官职。",
+        "claimIds": [
+          8201994
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101799,
+    "personId": 7001563,
+    "personSlug": "wen-tianxiang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "勤王与东南抵抗",
+    "dateLabel": "1275年",
+    "temporal": {
+      "start": {
+        "year": 1275,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "组织军队、出使元营后逃脱，继续拥护流亡宋廷。",
+        "claimIds": [
+          8201995
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101800,
+    "personId": 7001563,
+    "personSlug": "wen-tianxiang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "被俘与就义",
+    "dateLabel": "1278年",
+    "temporal": {
+      "start": {
+        "year": 1278,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "五坡岭被俘，长期囚禁后在大都被处死。",
+        "claimIds": [
+          8201996
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

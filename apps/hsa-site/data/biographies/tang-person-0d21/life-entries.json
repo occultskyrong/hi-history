@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101647,
+    "personId": 7001325,
+    "personSlug": "tang-person-0d21",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "赐名李国昌",
+    "dateLabel": "869年",
+    "temporal": {
+      "start": {
+        "year": 869,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "朱邪赤心为沙陀首领，因平定庞勋之功，赐名李国昌。",
+        "claimIds": [
+          8201825
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

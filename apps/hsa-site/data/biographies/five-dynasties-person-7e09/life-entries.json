@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100763,
+    "personId": 7001387,
+    "personSlug": "five-dynasties-person-7e09",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "在幽州称帝建燕",
+    "dateLabel": "910年",
+    "temporal": {
+      "start": {
+        "year": 910,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘守光在幽州称帝建燕，后被晋军攻破。",
+        "claimIds": [
+          8200901
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

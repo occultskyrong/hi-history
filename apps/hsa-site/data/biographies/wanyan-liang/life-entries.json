@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8101776,
+    "personId": 7001559,
+    "personSlug": "wanyan-liang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "宗室与夺位",
+    "dateLabel": "1122年",
+    "temporal": {
+      "start": {
+        "year": 1122,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在金廷任职并结交权臣，1149年弑熙宗后即位。",
+        "claimIds": [
+          8201972
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101777,
+    "personId": 7001559,
+    "personSlug": "wanyan-liang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "迁都与统治重组",
+    "dateLabel": "1149年",
+    "temporal": {
+      "start": {
+        "year": 1149,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "迁都燕京，调整金朝政治中心并筹划对宋战争。",
+        "claimIds": [
+          8201973
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101778,
+    "personId": 7001559,
+    "personSlug": "wanyan-liang",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "南侵与兵变身亡",
+    "dateLabel": "1161年",
+    "temporal": {
+      "start": {
+        "year": 1161,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "率军南下至长江北岸，采石渡江受阻，转兵瓜洲后在军中被杀。",
+        "claimIds": [
+          8201974
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

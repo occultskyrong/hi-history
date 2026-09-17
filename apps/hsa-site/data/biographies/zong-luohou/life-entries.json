@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8102058,
+    "personId": 7001053,
+    "personSlug": "zong-luohou",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "聚党起事",
+    "dateLabel": "201年",
+    "temporal": {
+      "start": {
+        "year": 201,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "先在陇右聚集部众，后与薛举集团合流。",
+        "claimIds": [
+          8202270
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102059,
+    "personId": 7001053,
+    "personSlug": "zong-luohou",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "西秦将领",
+    "dateLabel": "617年",
+    "temporal": {
+      "start": {
+        "year": 617,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "在西秦政权中受封并承担军事指挥，成为薛仁杲麾下主要将领。",
+        "claimIds": [
+          8202271
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8102060,
+    "personId": 7001053,
+    "personSlug": "zong-luohou",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "高墌与浅水原战事",
+    "dateLabel": "618年",
+    "temporal": {
+      "start": {
+        "year": 618,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "率军与李世民交战，在浅水原方向失利，西秦军势随之崩解。",
+        "claimIds": [
+          8202272
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

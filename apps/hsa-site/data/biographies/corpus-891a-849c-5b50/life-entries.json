@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100370,
+    "personId": 7000799,
+    "personSlug": "corpus-891a-849c-5b50",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "晋哀帝崩与司马奕即位",
+    "dateLabel": "365年",
+    "temporal": {
+      "start": {
+        "year": 365,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "兴宁三年二月，东晋哀帝司马丕在建康去世，未留下能够立即承统的皇子，朝廷的选择转向宗室近支；褚太后以皇太后身份颁诏，迎立琅邪王司马奕，完成由先帝丧事到新帝即位的宫廷程序；司马奕入建康后即皇帝位，朝臣奉诏行礼，未有以其他藩王名义公开拒立的军镇；新帝即位时保留晋室帝号与建康朝廷的连续性，外戚、士族和桓温等强臣仍在既有权力结构内活动；，说明继位不是从边镇兵变中产生；司马奕后来被废为海西公，但365年的叙事只能写他由琅邪王受立为帝，不能把后来的封号或结局提前安在即位日；即时结果是哀帝无嗣造成的空位被司马奕填补，建康中枢继续以新帝和太后诏令运转。",
+        "claimIds": [
+          8200432
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

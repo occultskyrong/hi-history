@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100097,
+    "personId": 7000661,
+    "personSlug": "completion-three-kingdoms-0251-wang-ling-zhi-luan-0addbb2e",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入\"王凌起兵谋立曹彪\"",
+    "dateLabel": "251年",
+    "temporal": {
+      "start": {
+        "year": 251,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "251年，太尉王凌与甥兖州刺史令狐愚谋立曹彪为帝，王凌遣将军杨弘以废立事告兖州刺史黄华，华、弘连名以白司马懿；懿将中军乘水道讨王凌，先下赦赦凌罪，又将尚书广东，使为书喻凌；大军掩至百尺堰，凌势穷，面缚水次，懿执凌送洛阳；凌至项城，饮药死；懿遂考实其辞，彪赐死，诸相连者悉夷三族。王凌之乱是淮南三叛之首",
+        "claimIds": [
+          8200131
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100098,
+    "personId": 7000661,
+    "personSlug": "completion-three-kingdoms-0251-wang-ling-zhi-luan-0addbb2e",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "行动与选择",
+    "dateLabel": "222年",
+    "temporal": {
+      "start": {
+        "year": 222,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "杨弘的作用只按史料明确记录的行动描述，不从最终结果反推其全部动机。",
+        "claimIds": [
+          8200132
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

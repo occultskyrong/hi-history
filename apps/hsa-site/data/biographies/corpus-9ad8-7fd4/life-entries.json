@@ -1,0 +1,217 @@
+[
+  {
+    "id": 8100669,
+    "personId": 7000570,
+    "personSlug": "corpus-9ad8-7fd4",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "汉中之战屯兵阳平，被曹真徐晃击破",
+    "dateLabel": "建安二十四年（219年），汉中之战期间",
+    "temporal": {
+      "start": {
+        "year": 219,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "高翔随刘备参与汉中之战。刘备率军进攻汉中，与魏将夏侯渊在阳平关对峙。夏侯渊被黄忠斩杀后，曹操亲自率军前来争夺汉中。高翔作为别将，奉命屯兵阳平关一带。曹操以曹真为征蜀护军，都督徐晃等将前往攻击。高翔军在阳平被曹真、徐晃击破。此战高翔虽败，但并未影响整个战局，刘备最终取得汉中之战的胜利。",
+        "claimIds": [
+          8200789,
+          8200790,
+          8200791
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100670,
+    "personId": 7000570,
+    "personSlug": "corpus-9ad8-7fd4",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "第一次北伐屯守列柳城，被郭淮击败",
+    "dateLabel": "建兴六年（228年），第一次北伐期间",
+    "temporal": {
+      "start": {
+        "year": 228,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100669
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴六年春，诸葛亮发动第一次北伐，兵出祁山。曹魏天水、南安、安定三郡叛魏响应，关中震动。魏明帝派张郃督诸军抵御蜀军。诸葛亮以马谡为先锋镇守街亭，同时派高翔屯驻列柳城，作为街亭防线的侧翼据点。马谡违背诸葛亮部署，舍水上山，被张郃大破。与此同时，魏将郭淮率军攻击高翔营寨，高翔列柳城失守。街亭、列柳城相继失守后，蜀军进退失据，诸葛亮被迫撤回汉中，第一次北伐失败。",
+        "claimIds": [
+          8200792,
+          8200793,
+          8200794
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100671,
+    "personId": 7000570,
+    "personSlug": "corpus-9ad8-7fd4",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "第四次北伐以督前部身份出征",
+    "dateLabel": "建兴九年（231年）春二月，第四次北伐开始",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 2,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100670
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴九年春二月，诸葛亮再次出兵围攻祁山，开始以木牛运输粮草。高翔以督前部的身份随军出征。此时曹魏大司马曹真已病逝，魏明帝命司马懿统率雍、凉诸军抵御蜀军。蜀军进至祁山附近，与司马懿军形成对峙。",
+        "claimIds": [
+          8200795,
+          8200796
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100672,
+    "personId": 7000570,
+    "personSlug": "corpus-9ad8-7fd4",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "卤城之战与魏延吴班大破司马懿",
+    "dateLabel": "建兴九年（231年）五月，第四次北伐期间",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 5,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100671
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴九年五月，司马懿在诸将催促下分兵两路进攻蜀军：派张郃攻打王平驻守的南围，自己亲率主力进攻诸葛亮中军。诸葛亮派魏延、高翔、吴班三将率军迎战。蜀军在卤城大破魏军，斩获披甲首级三千颗、铁甲五千领、角弩三千一百张。司马懿被迫退回营垒坚守，不敢再战。此役是诸葛亮历次北伐中取得的最大规模野战胜利。高翔作为出战主将之一，与魏延、吴班并列指挥。",
+        "claimIds": [
+          8200797,
+          8200798,
+          8200799
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100673,
+    "personId": 7000570,
+    "personSlug": "corpus-9ad8-7fd4",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "联名上书弹劾李严",
+    "dateLabel": "建兴九年（231年）八月，北伐退还后",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": 8,
+        "day": null,
+        "leapMonth": false
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "month",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100672
+    ],
+    "paragraphs": [
+      {
+        "text": "建兴九年夏六月，因连降大雨、粮草运输不继，诸葛亮被迫撤军。负责督运粮草的李严为推卸责任，上表后主称蜀军伪退欲诱敌。诸葛亮将李严前后手笔书疏本末呈上，李严辞穷认罪。八月，诸葛亮联合群臣联名上书弹劾李严，请求免其官爵。高翔在联名名单中署名「督前部右将军玄乡侯臣高翔」，位列第三，排在刘琰、魏延、袁綝、吴壹之后，而在费祎、邓芝等人之前。",
+        "claimIds": [
+          8200800,
+          8200801,
+          8200802
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《公文上尚书》原文未系年月，据《李严传》诸葛亮弹劾在建兴九年北伐退还后；八月为推定月份。"
+  },
+  {
+    "id": 8100674,
+    "personId": 7000570,
+    "personSlug": "corpus-9ad8-7fd4",
+    "scope": "lifetime",
+    "category": "office",
+    "title": "官至杂号大将军，此后事迹失载",
+    "dateLabel": "建兴十五年（237年），据《华阳国志》记载",
+    "temporal": {
+      "start": {
+        "year": 237,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "afterEntryIds": [
+      8100673
+    ],
+    "paragraphs": [
+      {
+        "text": "，綝征西将军。」此时蜀汉大将军为蒋琬，高翔所任「大将军」当为杂号大将军（如镇北大将军、征西大将军之类），常璩省称为「大将军」。此后正史中再无高翔事迹记载。杨戏于延熙四年所著，其卒年、最终结局均不可考。",
+        "claimIds": [
+          8200803,
+          8200804,
+          8200805
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": "《华阳国志·刘后主志》载「十五年，魏景初元年也……颍川袁綝、南郡高翔至大将军」，此为高翔最后一次见于史载。"
+  }
+]

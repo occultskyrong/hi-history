@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8100614,
+    "personId": 7000338,
+    "personSlug": "corpus-97e9-99a5",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“关东诸州起兵组成讨董联盟”",
+    "dateLabel": "190年",
+    "temporal": {
+      "start": {
+        "year": 190,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "初平元年，董卓控制洛阳朝廷并废立皇帝后，关东州郡的军政首领相继举兵；袁绍被推为盟主，曹操、袁术、韩馥等人以讨董名义在酸枣、河内等地集结；联盟利用朝廷名义发布檄文，指控董卓擅杀大臣、专断废立；各军虽共有讨董旗号，却分别掌握粮饷、部曲和行军路线，难以形成单一指挥；董卓面对关东联军，没有只守洛阳，而是迁徙百姓与宫室器物，准备西撤；联军在关隘与城外长期观望，补给和诸将猜忌逐步暴露；",
+        "claimIds": [
+          8200713
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100615,
+    "personId": 7000338,
+    "personSlug": "corpus-97e9-99a5",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "故事线当前终点：关东州郡起兵讨董卓",
+    "dateLabel": "190年",
+    "temporal": {
+      "start": {
+        "year": 190,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "初平元年，关东州郡官员分别起兵，以讨伐董卓为名会集，推袁绍为盟主。董卓胁迫献帝及洛阳居民西迁长安，并焚毁宫室；各路军队进止不一，联盟随后分裂。",
+        "claimIds": [
+          8200714
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100856,
+    "personId": 7000484,
+    "personSlug": "han-person-e2d3",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "进入“淮南王刘安案发自杀，淮南国除”",
+    "dateLabel": "122年",
+    "temporal": {
+      "start": {
+        "year": 122,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "元狩元年，淮南王刘安、衡山王刘赐相关谋反案件先后被告发。廷尉等审讯宾客、官属和宗室，刘安在使者到达前自杀；朝廷诛治涉案者，废除淮南国。",
+        "claimIds": [
+          8200994
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 8100836,
+    "personId": 7001883,
+    "personSlug": "han-liner",
+    "scope": "lifetime",
+    "category": "death-burial",
+    "title": "父死后的流亡",
+    "dateLabel": "1351年",
+    "temporal": {
+      "start": {
+        "year": 1351,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "韩山童起事未成被捕杀后，韩林儿与家属辗转逃避元廷搜捕。",
+        "claimIds": [
+          8200974
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100837,
+    "personId": 7001883,
+    "personSlug": "han-liner",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "亳州即位",
+    "dateLabel": "1355年",
+    "temporal": {
+      "start": {
+        "year": 1355,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "刘福通等拥立其为帝，国号宋、改元龙凤，作为各路反元力量的名义中心。",
+        "claimIds": [
+          8200975
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8100838,
+    "personId": 7001883,
+    "personSlug": "han-liner",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "依附朱元璋与遇溺",
+    "dateLabel": "1363年",
+    "temporal": {
+      "start": {
+        "year": 1363,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "安丰失守后由朱元璋军接应，后在赴应天途中于瓜步附近遇溺，具体责任存在争议。",
+        "claimIds": [
+          8200976
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

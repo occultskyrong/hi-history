@@ -1,0 +1,138 @@
+[
+  {
+    "id": 8100516,
+    "personId": 7000572,
+    "personSlug": "corpus-90ed-6dee",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "祁山之役：编入司马懿救援军",
+    "dateLabel": "建兴九年（231年），曹真有疾后",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "曹真有疾后，魏明帝命司马懿西屯长安，统张郃、费曜、戴陵、郭淮等人救援祁山。",
+        "claimIds": [
+          8200613
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100517,
+    "personId": 7000572,
+    "personSlug": "corpus-90ed-6dee",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "上邽迎战诸葛亮遭击败",
+    "dateLabel": "建兴九年（231年）",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100516
+    ],
+    "paragraphs": [
+      {
+        "text": "诸葛亮分兵围祁山、亲迎司马懿於上邽，郭淮、费曜等徼亮，亮破之，因大芟刈其麥。上邽附近麦田被蜀军割取。",
+        "claimIds": [
+          8200614
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100518,
+    "personId": 7000572,
+    "personSlug": "corpus-90ed-6dee",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "祁山之役后续：木门张郃阵亡",
+    "dateLabel": "建兴九年（231年）六月",
+    "temporal": {
+      "start": {
+        "year": 231,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [
+      8100517
+    ],
+    "paragraphs": [
+      {
+        "text": "祁山之役中郭淮遭击败后，战事延续至木门，张郃为蜀军伏弩射杀。",
+        "claimIds": [
+          8200616
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  },
+  {
+    "id": 8100519,
+    "personId": 7000572,
+    "personSlug": "corpus-90ed-6dee",
+    "scope": "lifetime",
+    "category": "public-action",
+    "title": "姜维出陇西：以雍州刺史身份与战洮西",
+    "dateLabel": "延熙十年（247年）",
+    "temporal": {
+      "start": {
+        "year": 247,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "chinese-lunisolar",
+      "precision": "year",
+      "certainty": "confirmed"
+    },
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "雍州刺史郭淮得知蜀军招抚羌胡，认定姜维意在夺取河陇人心，立即西向。郭淮与姜维、夏侯霸战於洮西。战后姜维率军退还，狄道未能成为蜀军长期据点。",
+        "claimIds": [
+          8200615
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": [],
+    "temporalBasis": null
+  }
+]

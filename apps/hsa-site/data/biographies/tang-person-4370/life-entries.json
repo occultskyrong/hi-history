@@ -1,0 +1,68 @@
+[
+  {
+    "id": 8101652,
+    "personId": 7001290,
+    "personSlug": "tang-person-4370",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "参与废王皇后",
+    "dateLabel": "655年",
+    "temporal": {
+      "start": {
+        "year": 655,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "许敬宗在唐高宗朝任礼部尚书，参与废王皇后、陷害长孙无忌。",
+        "claimIds": [
+          8201830
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  },
+  {
+    "id": 8101653,
+    "personId": 7001290,
+    "personSlug": "tang-person-4370",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "诬告长孙无忌谋反",
+    "dateLabel": "659年",
+    "temporal": {
+      "start": {
+        "year": 659,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "许敬宗诬告长孙无忌谋反，高宗逼其自尽。",
+        "claimIds": [
+          8201831
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

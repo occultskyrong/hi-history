@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8101655,
+    "personId": 7001311,
+    "personSlug": "tang-person-55c4",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "与张巡共守睢阳",
+    "dateLabel": "757年",
+    "temporal": {
+      "start": {
+        "year": 757,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "许远与张巡共守睢阳，与叛军交战四百余次。",
+        "claimIds": [
+          8201833
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": 8100742,
+    "personId": 7001378,
+    "personSlug": "five-dynasties-person-253c",
+    "scope": "lifetime",
+    "category": "other",
+    "title": "建立宋朝",
+    "dateLabel": "960年",
+    "temporal": {
+      "start": {
+        "year": 960,
+        "month": null,
+        "day": null,
+        "leapMonth": null
+      },
+      "end": null,
+      "calendar": "unknown",
+      "precision": "year",
+      "certainty": "probable"
+    },
+    "temporalBasis": "原文未系年，据史料叙次推定",
+    "afterEntryIds": [],
+    "paragraphs": [
+      {
+        "text": "赵匡胤为后周禁军将领，在陈桥被拥立，接受后周恭帝禅位，建立宋朝。",
+        "claimIds": [
+          8200880
+        ]
+      }
+    ],
+    "relatedEventIds": [],
+    "relatedSubEventIds": []
+  }
+]
